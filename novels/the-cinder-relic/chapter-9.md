@@ -3,7 +3,7 @@ title: "Bab 9: Blaze"
 chapter: 9
 ---
 
-Fajar datang ke Gang Tembaga seperti uap yang merembes dari celah-celah atap: perlahan, tanpa suara, tanpa meminta izin. Di dalam bengkel Empu Danu, udara panas dan kering dan berbau arang, dan di dinding, simbol-simbol Penempa Sangha berjajar di antara palu-palu tua dan cetakan-cetakan tembaga yang menggantung seperti lonceng yang tidak pernah berbunyi. Di sudut ruangan, tungku besar menyala — api yang tidak pernah padam sejak dua puluh tahun lalu.
+Fajar Hari 8 menemukan Gang Tembaga masih berbau asap pertempuran kemarin. Di dalam bengkel Empu Danu, palu-palu tua dan cetakan tembaga di dinding tampak sama seperti pagi pertama Raka di sana — tetapi kali ini kotak di meja kerja tidak akan ditutup lagi. Di sudut ruangan, tungku besar menyala — api yang tidak pernah padam sejak dua puluh tahun lalu.
 
 Empu Danu duduk di meja kerjanya, dan di depannya, sebuah kotak besi berlapis kain beludru hitam — kotak yang sama yang ia buka ketika Raka tiba, tetapi kali ini ia tidak menutupnya. Di dalamnya, di atas kain itu, sebuah modul tembaga — lebih besar dari Harmonizer, dengan simbol-simbol yang menyala redup ketika Raka mendekat.
 
@@ -39,7 +39,7 @@ Raka menatap modul itu. Di lengan kanannya, sarung tembaga itu berdenyut — dan
 
 "Aku mau," kata Raka.
 
-Ia mengambil modul itu, dan di bawah pengawasan Empu Danu, ia menempelkannya ke sarung tembaga di lengannya. Sesaat tidak terjadi apa-apa. Lalu, dari dalam sarung itu, terdengar bunyi seperti katup yang akhirnya terkunci pada ulirnya: Blaze itu menyatu, mengisi rongga kedua, dan untuk pertama kalinya sejak malam di Tungku Tujuh, Raka merasakan relik itu lengkap — dua rongga, dua cahaya, satu kesatuan.
+Raka mengangkat modul Blaze dengan kedua tangan. Empu Danu tidak menyentuhnya; ia hanya mengangguk, dan Raka sendiri yang menekankannya ke rongga kedua sarung tembaga itu. Sesaat tidak terjadi apa-apa. Lalu, dari dalam sarung itu, terdengar bunyi seperti katup yang akhirnya terkunci pada ulirnya: Blaze itu menyatu, mengisi rongga kedua, dan untuk pertama kalinya sejak malam di Tungku Tujuh, Raka merasakan relik itu lengkap — dua rongga, dua cahaya, satu kesatuan.
 
 "Itu dia," kata Empu Danu. "Cinder Relic, lengkap. Pertama kalinya dalam dua abad."
 

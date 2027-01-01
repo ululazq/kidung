@@ -39,7 +39,7 @@ Tengah hari itu, Pak Hasan datang dengan delapan pengemudinya, membawa karung-ka
 
 "Kalian tidak perlu—"
 
-"Kami memilih." Pak Hasan menyeringai, dan untuk sesaat Raka melihat Empu Danu di dalam senyum itu — cara orang tua yang sudah memutuskan dan tidak akan berubah pikiran. "Kau menghabiskan lima tahun memperbaiki katup-katup kami, Raka. Sekarang giliran kami membawakanmu besi."
+"Kami memilih." Pak Hasan menyeringai, dan untuk sesaat Raka melihat Empu Danu di dalam senyum itu — cara orang tua yang sudah memutuskan dan tidak akan berubah pikiran. "Lima tahun kau memperbaiki katup kami tanpa minta dibayar, Raka. Sekarang besi ini giliran kami yang membawakan."
 
 Raka menatap karung-karung itu. Lalu ia mengangguk. "Kalau begitu, kita mulai."
 
@@ -67,7 +67,7 @@ Murid-muridnya datang dari mana-mana — penempa dari sektor lain, teknisi reakt
 
 Pada malam pertama, di depan para penempa Sangha, Pak Hasan, dan pekerja-pekerja Tungku Tujuh yang datang untuk belajar, Raka berkata: "Aku tidak bisa menahan semuanya sendirian. Itu yang Empu Danu ajarkan kepadaku — dan itu sebabnya bengkel ini ada. Bara ini tidak memintamu menanggungnya sendirian. Ia memintamu menyalakannya bersama."
 
-Murid pertama yang berhasil membuka perisai adalah seorang penempa muda dari Gang Tembaga. Kubah itu lahir kecil — selebar telapak tangan, bergetar seperti air yang baru saja belajar tenang — dan penempa muda itu menatapnya seperti menatap sesuatu yang mustahil.
+Murid pertama yang berhasil membuka perisai dari cetakan latihan tembaga — bukan relik, hanya modul perisai kecil hasil tempaan stasiun — adalah seorang penempa muda dari Gang Tembaga. Kubah itu lahir kecil — selebar telapak tangan, bergetar seperti air yang baru saja belajar tenang — dan penempa muda itu menatapnya seperti menatap sesuatu yang mustahil.
 
 "Perisai pertamaku," bisiknya. "Aku tidak menyangka ia bisa menjadi milikku."
 

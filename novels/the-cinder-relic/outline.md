@@ -14,7 +14,7 @@ Raka (25), penempa tungku uap di Pesisir Kuno, secara tak sengaja menerima relik
 | Akhir Babak I | 4 | Raka bergabung dengan Empu Danu untuk mempelajari sirkuit Cinder Harmonizer |
 | Titik tengah | 8 | Pertempuran Gang Tembaga; Raka menemukan Covenant meretas reaktor sentral |
 | Titik terendah | 12 | Empu Danu gugur; Raka menderita demam tinggi sementara |
-| Klimaks | 14 | Penyerbuan Benteng Brata; Raka menguasai harmoni Cinder Shield & Aether Blaze |
+| Klimaks | 14 | Penyerbuan Fondasi via lorong Kuno; harmoni penuh (bab 13) dipakai membayar harga Blaze |
 | Resolusi | 15 | Covenant terusir; Raka & Sinar meresmikan stasiun penempa bara baru |
 
 ## Bab

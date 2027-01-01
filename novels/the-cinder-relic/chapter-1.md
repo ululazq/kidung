@@ -13,7 +13,7 @@ Raka memutar sekrup pengaman katup dengan ketelitian mikroskopis, menghentikan s
 
 "Katup kompresor ini sudah terkunci rapat, Pak Marto," kata Raka seraya mendongak menatap pedagang tua pemilik kapal. "Jangan paksakan muatan kapal melampaui empat ton kalau tidak ingin kompresor tembaganya bocor lagi. Tungku tua ini punya batas tekanan mekanis yang harus dijaga."
 
-Pedagang tua itu menepuk bahu Raka dengan rasa lega yang mendalam, mengembuskan asap pipa tembakaunya pelan. "Terima kasih banyak, Raka. Cuma kamu mekanik di Tungku Tujuh yang tahu cara menjinakkan mesin uap tua ini tanpa meminta bayaran tinggi. Kalau harus menyewa teknisi korporasi dari permukaan Neo-Batavia, hasil daganganku sebulan bisa ludes."
+Pedagang tua itu menepuk bahu Raka dengan rasa lega yang mendalam, mengembuskan asap pipa tembakaunya pelan. "Terima kasih banyak, Raka. Cuma kau mekanik di Tungku Tujuh yang tahu cara menjinakkan mesin uap tua ini tanpa meminta bayaran tinggi. Kalau harus menyewa teknisi korporasi dari permukaan Neo-Batavia, hasil daganganku sebulan bisa ludes."
 
 Raka tersenyum tipis, menganggukkan kepalanya pelan. "Simpan saja uangmu untuk persediaan suku cadang bulan depan, Pak Marto. Kita para pekerja Bawah-Batavia harus saling menjaga."
 
@@ -25,7 +25,7 @@ Pintu palka kayu bengkel terdorong buka secara kasar. Seorang gadis muda berjake
 
 "Raka!" panggil gadis itu dengan suara tertahan dan cemas.
 
-Raka melepaskan kacamata gogelnya, menatap kaget seraya meletakkan kunci pasnya. "Sinar? Ada apa malam-malam begini? Kenapa kamu berlari seperti dikejar pasukan pemburu?"
+Raka melepaskan kacamata gogelnya, menatap kaget seraya meletakkan kunci pasnya. "Sinar? Ada apa malam-malam begini? Kenapa kau berlari seperti dikejar pasukan pemburu?"
 
 Sinar, teknisi kompresor muda dan peneliti sirkuit Kuno di Pesisir Kuno, mengunci selak pintu palka rapat-rapat. Matanya berbinar kecemasan di balik kacamata tipisnya. Ia mendekati meja kerja Raka dan meletakkan sebuah peti kayu berbalut pelat tembaga tebal berukir simbol-simbol geometris tua.
 
@@ -119,7 +119,7 @@ Raka memungut kunci pas perunggu dan tas perkakasnya dari balik puing-puing, men
 
 Di tengah perjalanan menuruni tangga kanal, sarung lengan tembaga di tangan kanannya bergetar dan memanas seiring dentuman kompresor raksasa yang mengalun dari arah Reaktor Bara Sentral. Raka berhenti, menatap Sinar.
 
-"Itu bukan kebetulan," kata Sinar pelan, mengikuti arah pandang Raka. "Relik ini terhubung dengan reaktor kota. Kalau Covenant sampai mengurasnya, kamu akan merasakannya sebelum siapa pun."
+"Itu bukan kebetulan," kata Sinar pelan, mengikuti arah pandang Raka. "Relik ini terhubung dengan reaktor kota. Kalau Covenant sampai mengurasnya, kau akan merasakannya sebelum siapa pun."
 
 Raka mengangguk, lalu melangkah turun ke palka terowongan kanal di bawahnya. "Kalau begitu kita sampai ke Gang Tembaga sebelum mereka menyentuh reaktor itu, Sinar."
 

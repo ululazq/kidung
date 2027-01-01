@@ -39,7 +39,6 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 |---|---|
 | Cinder Relic | lempengan tembaga membara berukir simbol kuno Aether |
 | Cinder Shield | kubah perisai bara hampa pembalik kinetik |
-| Aether Blaze | gelombang kejutan panas pemutus sirkuit musuh |
 | Cinder Harmonizer | modul penyeimbang beban demam fisik relik; dipasang ke Raka bab 4 → demam naik separuh |
 | Aether Blaze | modul kedua relik — gelombang kejutan panas pemutus sirkuit (bisa memutus sirkuit apa pun, termasuk sirkuit reaktor); dilepas Empu Aether; cetakan disimpan Empu Danu 20 tahun → diserahkan & menyatu bab 9 (relik lengkap pertama dalam 2 abad). Catatan Empu Aether: "bara yang menyala untuk membalas adalah bara yang paling cepat padam" |
 | Kunci Reaktor Bara Sentral | simbol inti relik = simbol kunci pengaman reaktor; relik adalah kunci darurat yang bisa mematikan daya kota (bab 3) |
@@ -51,7 +50,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Lie**: "Aku harus menanggung seluruh panas dan ancaman sendirian agar orang lain tidak terbakar."
 - **Want**: Mengamankan bengkel tungku dan melindungi pekerja Pesisir Kuno dari pemerasan Obsidian Covenant.
 - **Need**: Menyadari bahwa keberanian sejati adalah berbagi beban bersama barisan perlawanan warga.
-- **Suara**: Ringkas, lugas, mengandalkan istilah mekanik dan panas. Register "aku/kamu". Kebiasaan: mengusap luka bakar di lehernya saat berpikir.
+- **Suara**: Ringkas, lugas, mengandalkan istilah mekanik dan panas. Register "aku/kau" (bab 1 diselaraskan pada audit 2027-01-02). Kebiasaan: mengusap luka bakar di lehernya saat berpikir.
 
 ## Antagonis: Kapten Brata
 
@@ -158,3 +157,10 @@ Penomoran hari mengikuti **Audit timeline harian (2026-08-09)**: rentang Malam 1
 | 11 | Janji Raka: tidak memakai Blaze kecuali tidak ada pilihan | Aktif — bab 11 | Payoff bab 14 |
 | 11 | Perisai retak lagi (bola baja) | Ya — bab 11 | Benih bab 12–14 |
 | 5 | Latihan batas resonansi ("tahu di mana batasmu berada") | Ditanam bab 5 | Payoff bab 6–8 |
+
+## Keputusan kanon (audit 2027-01-02)
+
+- Register baku novel ini **aku/kau**; bab 1 yang semula memakai "kamu" diselaraskan.
+- Sinar tidak memakai tablet elektronik: alatnya papan sensor tembaga dan kompas tembaga, konsisten dengan catatan bahwa ia bekerja dari hafalan arsip agar tak meninggalkan jejak sensor.
+- Perisai murid-murid stasiun (bab 15) berasal dari cetakan latihan tembaga (modul perisai kecil hasil tempaan stasiun), bukan relik kedua; Cinder Relic tetap satu-satunya relik lengkap dan rongga Blaze-nya tetap padam.
+- Konvoi lorong uap utara: disebut bab 4 sebagai "tiga hari lagi" (Hari 2 → berangkat fajar Hari 5), konsisten timeline.

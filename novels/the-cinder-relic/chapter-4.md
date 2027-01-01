@@ -75,7 +75,7 @@ Di ruang belakang bengkel, di balik deretan cetakan tembaga, ada sebuah peta bes
 
 "Brata akan memutus titik-titik suplai," katanya, menunjuk satu demi satu. "Bengkel-bengkel yang memasok Sangha, kanal-kanal yang kita lalui, dan galangan tempat kau bekerja — Tungku Tujuh. Ia akan memutus semua jalan yang bisa membawamu ke Bentengnya."
 
-"Kalau begitu kita harus bergerak lebih awal," kata Sinar. "Ada konvoi pasokan yang lewat lorong uap utara dua hari lagi — batu bara dan suku cadang untuk bengkel-bengkel barat. Kalau Covenant mengadangnya, tiga sektor kehilangan daya sekaligus."
+"Kalau begitu kita harus bergerak lebih awal," kata Sinar. "Ada konvoi pasokan yang lewat lorong uap utara tiga hari lagi — batu bara dan suku cadang untuk bengkel-bengkel barat. Kalau Covenant mengadangnya, tiga sektor kehilangan daya sekaligus."
 
 "Dan aku yang akan berdiri di depannya," kata Raka.
 

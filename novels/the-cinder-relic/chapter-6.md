@@ -105,7 +105,7 @@ Jeda. Lalu:
 
 "Reaktor Bara Sentral sekarang berada di bawah kendali Obsidian Covenant. Sektor demi sektor akan padam — kecuali kau datang ke Bentengku dan menyerahkan dirimu sebelum matahari terbenam."
 
-Raka menatap Sinar. Di tablet Sinar yang gelap — ia tidak berani menyalakannya di tengah patroli — sensor-sensor yang ia pasang di sepanjang kanal selatan berkedip merah, semuanya, sekaligus.
+Raka menatap Sinar. Pada papan sensor tembaga Sinar yang ia redupkan agar tak terbaca patroli, jarum-jarum penanda yang ia pasang di sepanjang kanal selatan berkedip merah, semuanya, sekaligus.
 
 "Jebakan," bisik Sinar. "Konvoi ini bukan targetnya. Targetnya adalah menjauhkanmu dari reaktor."
 
@@ -115,7 +115,7 @@ Raka menatap Sinar. Di tablet Sinar yang gelap — ia tidak berani menyalakannya
 
 "Dan reaktor itu?"
 
-"Reaktor itu sudah di tangan mereka." Sinar menatap tabletnya yang berkedip merah. "Kalau kita lari ke sana sekarang, kita berlari ke dalam jebakan kedua. Empu Danu bertahan dua puluh tahun tanpa relik — ia tahu kapan harus menata ulang. Kita kembali ke Gang Tembaga, kumpulkan Sangha, dan rencanakan serangan yang tidak menunggu kita di pintunya."
+"Reaktor itu sudah di tangan mereka." Sinar menatap papan sensornya yang jarumnya bergetar merah. "Kalau kita lari ke sana sekarang, kita berlari ke dalam jebakan kedua. Empu Danu bertahan dua puluh tahun tanpa relik — ia tahu kapan harus menata ulang. Kita kembali ke Gang Tembaga, kumpulkan Sangha, dan rencanakan serangan yang tidak menunggu kita di pintunya."
 
 Raka menatap ke arah selatan, ke arah Gang Tembaga yang tidak terlihat dari koridor ini, lalu ke arah gerobak-gerobak yang mulai berjalan lagi di belakangnya. Di dalam dadanya, denyut lengan itu naik — seperti kompas yang berputar ke arah rumah — dan untuk pertama kalinya ia menyadari bahwa ia tidak lagi sendirian dalam memilih arah.
 

@@ -13,7 +13,7 @@ Hari pertama, Raka belajar membuka perisai kecil — selebar tubuh, menempel di 
 
 "Kau bisa apa?" Empu Danu berlutut di depannya, menatap matanya. "Kau bisa menahan lebih lama dari kemarin. Itu bagus. Tapi kau menahannya dengan cara yang sama seperti kau menanggung semuanya sendirian — dengan gigi terkatup, seolah meminta bantuan adalah kekalahan. Bara ini tidak memintamu menanggungnya sendirian, Raka. Ia memintamu menyalakannya bersama."
 
-Raka tidak menjawab. Di dalam kepalanya, lima tahun lalu masih hidup dengan jelas: tangan adiknya di tengah ledakan uap, wajah yang memanggil namanya, dan keheningan setelahnya. Ia yang memutar katup itu terlambat. Ia yang tidak bisa menahan panasnya. Sejak malam itu, ia tidak pernah membiarkan siapa pun membawa beban bersamanya — karena beban yang ia bawa adalah beban yang ia ciptakan sendiri.
+Raka tidak menjawab. Di dalam kepalanya, lima tahun lalu masih hidup dengan jelas: tangan adiknya di tengah ledakan uap, wajah yang memanggil namanya, dan keheningan setelahnya. Ia yang memutar katup itu terlambat. Ia yang tidak bisa menahan panasnya. Lima tahun ia memikul panas itu sendirian, seolah membaginya berarti membakar orang lain.
 
 "Kau memikulnya sendirian," kata Empu Danu — seolah ia telah mendengar beban itu di dalam langkahmu. "Dan kau pikir meminta orang lain memikulnya berarti kau gagal lagi. Kau salah, Raka. Api tidak pernah menyala sendirian. Ia selalu memakan sesuatu — dan kalau ia tidak memakan kayu, ia memakan tangan yang menyalakannya."
 
