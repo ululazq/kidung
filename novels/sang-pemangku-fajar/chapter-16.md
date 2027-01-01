@@ -19,7 +19,7 @@ Ia bekerja sendirian pada awalnya — mengangkat batu, membersihkan lumut, mempe
 
 "Kusen pintu," kata Malcor, yang sedang mengukir kayu di dekatnya. "Kusen pintu selalu lebih sulit. Karena pintu harus terbuka — dan membuka selalu lebih sulit daripada menutup."
 
-Ferra menatapnya lama. Lalu ia berkata: "Kau tahu, Malcor, tiga bulan lalu aku bersumpah akan membunuhmu."
+Ferra menatapnya lama. Lalu ia berkata: "Kau tahu, Malcor, tiga bulan lalu aku ingin membunuhmu."
 
 "Dan sekarang, apa yang kau lakukan?"
 
@@ -29,9 +29,9 @@ Ferra menatapnya lama. Lalu ia berkata: "Kau tahu, Malcor, tiga bulan lalu aku b
 
 ---
 
-Caelen kembali ke Ashvale pada pagi pertama fajar yang sejati.
+Jauh sebelum kuil itu selesai dibangun — pada pagi pertama fajar yang sejati — Caelen kembali ke Ashvale.
 
-Ia berjalan menyusuri jalan setapak yang sama yang ia lalui tiga bulan lalu — jalan setapak yang dulu ia lewati dengan Brann, ketika Ordo Penegak mengejar dan lentera-lentera desa menyala di belakang mereka. Sekarang, tidak ada Ordo Penegak. Tidak ada asap. Hanya lentera-lentera yang menyala dengan cahaya yang hangat — lentera-lentera yang telah ia nyalakan, yang tidak pernah padam sejak malam itu.
+Ia berjalan menyusuri jalan setapak yang sama yang ia lalui tiga bulan lalu — jalan setapak yang dulu ia lewati bersama Serena, ketika Ordo Penegak mengejar dan lentera-lentera desa menyala di belakang mereka. Sekarang, tidak ada Ordo Penegak. Tidak ada asap. Hanya lentera-lentera yang menyala dengan cahaya yang hangat — lentera-lentera yang telah ia nyalakan, yang tidak pernah padam sejak malam itu.
 
 Di gerbang desa, seorang gadis kecil berdiri — dengan rambut acak-acakan dan mata yang berkilau.
 
@@ -41,7 +41,7 @@ Elia berlari — berlari dengan tangan terbuka, dengan air mata yang mengalir �
 
 "Elia." Suaranya pecah. "Elia... kau selamat."
 
-"Brann menyembunyikanku di gua di balik tebing," kata Elia, wajahnya menempel di bahunya. "Ia bilang aku harus menunggu sampai fajar datang. Ia bilang kau akan datang bersama fajar."
+"Brann menyembunyikanku di gua di balik tebing," kata Elia, wajahnya menempel di bahunya. "Warga desa bergantian membawakanku makanan diam-diam. Ia bilang aku harus menunggu sampai fajar datang. Ia bilang kau akan datang bersama fajar."
 
 "Dan aku datang." Caelen melepaskan pelukannya dan berlutut sejajar dengan adiknya. "Kau tahu, aku berjanji padamu: kau akan melihat fajar sungguhan."
 
@@ -99,7 +99,7 @@ Minggu berikutnya, para Pemangku datang ke Ashvale.
 
 Bukan untuk berperang — untuk berkumpul. Barok datang dari Krag dengan hadiah: sebuah pedang yang telah ia tumpulkan — sengaja — sebagai tanda bahwa ia tidak akan pernah lagi menggunakannya untuk membunuh. Mara datang dari Solaris dengan sekarung benih — benih bunga-bunga yang tumbuh di tanah yang telah lama hangus. Orin membawa air dari laut yang telah mencair. Ferra membawa lonceng yang ia tempa — lonceng pertama yang ia buat sejak ia menempa pedang. Terna membawa roti yang dipanggang dari gandum yang tumbuh di ladang yang telah kering. Dan Nyx membawa cermin yang telah ia perbaiki — cermin yang kini tidak menunjukkan kebenaran yang menyakitkan, tetapi kebenaran yang membebaskan.
 
-Mereka duduk di halaman bengkel Caelen — tujuh Pemangku dan satu penjaga kuil dan satu anak perempuan yang berlarian di antara mereka — dan mereka makan, dan mereka tertawa, dan mereka berbicara tentang hal-hal kecil: tentang roti yang enak, tentang laut yang hangat, tentang fajar yang datang setiap pagi.
+Mereka duduk di halaman bengkel Caelen — tujuh cahaya, Pemangku Fajar, satu penjaga kuil, dan satu anak perempuan yang berlarian di antara mereka — dan mereka makan, dan mereka tertawa, dan mereka berbicara tentang hal-hal kecil: tentang roti yang enak, tentang laut yang hangat, tentang fajar yang datang setiap pagi.
 
 "Kau tahu," kata Barok, menatap lingkaran itu, "kita dulu adalah musuh. Bangsa-bangsa kita saling berperang selama bertahun-tahun. Dan sekarang—"
 
@@ -133,7 +133,7 @@ Keesokan paginya, ketika fajar pertama menyinari Ashvale, Caelen berdiri di beng
 
 Lentera itu — lentera tua yang dibuat kakeknya, lentera yang membawa nama Eos di dalam kacanya, lentera yang telah padam pada malam Malcor menyerang kuil — kini menyala lagi. Bukan dengan api. Dengan cahaya yang hangat, yang keemasan, yang tidak pernah padam.
 
-"Kau tahu," kata Elia, berdiri di ambang pintu dengan kalung yang menggantung di lehernya — kalung yang ia berikan sebelum ia pergi, yang kini berkilau di bawah cahaya fajar, "lenteraku tidak pernah padam lagi sejak kau pulang."
+"Kau tahu," kata Elia, berdiri di ambang pintu dengan kalung yang menggantung di lehernya — kalung yang diberikan kakaknya sebelum ia pergi, yang kini berkilau di bawah cahaya fajar, "lenteraku tidak pernah padam lagi sejak kau pulang."
 
 "Itu karena fajar sudah kembali," kata Caelen. "Dan lentera yang membawa nama fajar tidak akan pernah padam lagi."
 
@@ -151,7 +151,7 @@ E. O. S.
 
 Fajar.
 
-Dan di bawah cahaya fajar pertama yang sejati — fajar yang telah ditunggu selama seribu tahun, fajar yang telah dimenangkan oleh tujuh Pemangku dan satu pembuat lentera — Caelen Voss, Pemangku Fajar, berdiri di depan bengkelnya dengan adiknya di sisinya, dan tersenyum.
+Dan di bawah cahaya fajar pertama yang sejati — fajar yang telah ditunggu selama seribu tahun, fajar yang telah dimenangkan oleh tujuh cahaya dan satu pembuat lentera — Caelen Voss, Pemangku Fajar, berdiri di depan bengkelnya dengan adiknya di sisinya, dan tersenyum.
 
 "Itu namanya, ya?" Elia menatap huruf-huruf itu dengan mata yang berbinar. "Nama yang terukir di lenteraku."
 

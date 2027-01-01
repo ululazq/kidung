@@ -25,11 +25,11 @@ Ia membalik halaman berikutnya, memperlihatkan gambar-gambar yang mengerikan: ku
 
 "Tetapi kau menyimpan manuskrip ini," kata Serena. "Selama seribu tahun."
 
-"Keluargaku adalah penjaga terakhir," kata Brann. "Kakekku, ayahku, dan aku — kami menjaga manuskrip ini, dan kami menjaga nama itu hidup, dalam diam. Dan kami menjaga satu hal lagi." Ia menatap Caelen. "Kami menjaga lentera itu — lentera tua yang kau wariskan pada Elia. Lentera yang dibuat oleh kakekmu, dengan nama Eos yang terukir di dalam kacanya, tidak terlihat oleh mata biasa."
+"Keluargaku adalah penjaga manuskrip ini," kata Brann. "Kakekku, ayahku, dan aku — kami menjaga nama itu hidup, dalam diam. Dan keluargamu menjaga satu hal lagi." Ia menatap Caelen. "Lentera itu — lentera tua yang diwariskan kakekmu kepadamu dan Elia. Lentera yang dibuat oleh kakekmu, dengan nama Eos yang terukir di dalam kacanya, tidak terlihat oleh mata biasa."
 
 Caelen menatap Brann dengan mata yang lebar. "Kakekku adalah penjaga?"
 
-"Kakekmu adalah penjaga terakhir sebelum aku." Brann tersenyum. "Dan ia tahu apa artinya ketika seorang anak lahir di Ashvale dengan cahaya di dalam dadanya. Ia tahu, karena ia sendiri tidak memilikinya — tetapi ia pernah melihatnya, sekali, dalam mimpi."
+"Kakekmu adalah penjaga lentera itu sebelum kau." Brann tersenyum. "Dan ia tahu apa artinya ketika seorang anak lahir di Ashvale dengan cahaya di dalam dadanya. Ia tahu, karena ia sendiri tidak memilikinya — tetapi ia pernah melihatnya, sekali, dalam mimpi."
 
 "Jadi... kau tahu aku Pemangku Fajar?"
 
@@ -39,7 +39,7 @@ Serena menatap Caelen dengan ekspresi yang sulit dibaca. "Kalau begitu, kau bena
 
 "Dan kau," kata Caelen, "Pemangku Cinta. Kau tahu apa artinya?"
 
-Serena menunduk. "Aku tahu apa yang diajarkan bangsaku. Bahwa Pemangku adalah manusia yang mewujudkan domain dewanya. Bahwa tanpa Pemangku, domain itu menjadi lemah — dan bangsa yang dewa-nya lemah akan runtuh."
+Serena menunduk. "Aku tahu apa yang diajarkan bangsaku. Bahwa Pemangku adalah manusia yang mewujudkan domain dewanya. Bahwa tanpa Pemangku, domain itu menjadi lemah — dan bangsa yang dewanya lemah akan runtuh."
 
 "Dan kau percaya itu?"
 
@@ -93,7 +93,7 @@ Caelen bangkit. "Aku harus pergi."
 
 Caelen meraih lentera tua Elia — lentera yang kini tidak pernah padam — dan menggantungnya di pinggangnya. Ia menggenggam tangan adiknya yang masih tertidur di kamar, mencium dahinya, dan berbisik: "Kau akan lihat fajar sungguhan, Elia. Aku janji."
 
-Elia menggerutu dalam tidurnya, dan Caelen tersenyum — tersenyum meskipun dadanya terasa seperti diremas. Ia meletakkan tangan kecil adiknya kembali ke bawah selimut, lalu menutup pintu kamar dengan pelan, seperti menutup pintu pada satu-satunya rumah yang pernah ia kenal.
+Elia menggerutu dalam tidurnya, dan Caelen tersenyum — tersenyum meskipun dadanya terasa seperti diremas. Ia mengalungkan kalung kecil buatannya ke leher adiknya — janji yang bisa Elia genggam selama ia pergi — lalu meletakkan tangan kecil adiknya kembali ke bawah selimut dan menutup pintu kamar dengan pelan, seperti menutup pintu pada satu-satunya rumah yang pernah ia kenal.
 
 Brann menunggunya di ambang pintu dengan sebuah bungkusan. "Makanan untuk tiga hari. Dan ini." Ia menyerahkan sebuah kantong kulit berisi butiran pasir yang berkilau. "Pasir Ashvale. Konon, kalau fajar sejati menyentuhnya, ia akan berubah menjadi emas."
 

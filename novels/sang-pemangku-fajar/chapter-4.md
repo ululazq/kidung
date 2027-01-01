@@ -55,7 +55,7 @@ Para prajurit Krag memandang Caelen dengan cara yang baru — bukan sebagai oran
 
 "Kalau begitu," kata Dane, dan untuk sesaat, di mata prajurit muda itu ada sesuatu yang dalam, "tetap lakukan itu. Karena dunia ini butuh lebih banyak orang yang melakukan apa yang benar — dan lebih sedikit orang yang melakukan apa yang diperintahkan."
 
-Di kejauhan, dari arah selatan, cahaya keemasan mulai terlihat di cakrawala — Ordo Penegak, yang terus mengejar.
+Di kejauhan, dari arah utara, cahaya keemasan mulai terlihat di cakrawala — Ordo Penegak, yang terus mengejar dari belakang mereka.
 
 "Mereka semakin dekat," kata Serena. "Kita harus pergi."
 
@@ -69,11 +69,11 @@ Ia menatap Caelen sekali lagi. "Kau bilang fajar tidak pernah membiarkan sesuatu
 
 Dan ketika cahaya keemasan itu semakin dekat, Dane berdiri di tengah jalan setapak dengan tombaknya — sendirian, terluka, tetapi menyala dari dalam — dan menunggu pasukan yang datang.
 
-Caelen dan Serena berlari ke arah utara, menuju pegunungan Krag, sementara di belakang mereka, terdengar suara tombak yang menghantam perisai — dan teriakan perang yang tidak lagi terdengar seperti teriakan yang putus asa, melainkan seperti teriakan yang yakin.
+Caelen dan Serena berlari ke arah selatan, menuju pegunungan Krag, sementara di belakang mereka, terdengar suara tombak yang menghantam perisai — dan teriakan perang yang tidak lagi terdengar seperti teriakan yang putus asa, melainkan seperti teriakan yang yakin.
 
 ---
 
-Ketika mereka melanjutkan perjalanan melewati sisa-sisa pertempuran, mereka bertemu dengan seorang pengungsi yang berjalan ke arah utara dengan wajah pucat — dan Caelen mengenalinya.
+Ketika mereka melanjutkan perjalanan melewati sisa-sisa pertempuran, mereka bertemu dengan seorang pengungsi yang berjalan ke arah selatan dengan wajah pucat — dan Caelen mengenalinya.
 
 Ia adalah pemilik warung roti di Ashvale.
 
@@ -93,7 +93,7 @@ Caelen menutup matanya. Di dalam benaknya, wajah Brann muncul — Brann yang mem
 
 "Ia mengorbankan dirinya untuk kita," bisik Serena, meraih tangan Caelen.
 
-"Ia tidak mengorbankan dirinya." Suara Caelen serak. "Ia memilih. Seperti Barok memilih. Seperti semua orang yang kusentuh memilih." Ia membuka matanya. "Dan itulah yang membuatnya berat. Karena setiap fajar yang kuselakan, ada orang yang rela membayar harganya."
+"Ia tidak mengorbankan dirinya." Suara Caelen serak. "Ia memilih. Seperti Dane memilih. Seperti semua orang yang kusentuh memilih." Ia membuka matanya. "Dan itulah yang membuatnya berat. Karena setiap fajar yang kunyalakan, ada orang yang rela membayar harganya."
 
 "Bukan harga fajar," kata Serena pelan. "Itu adalah harga kebebasan. Mereka membayarnya karena mereka akhirnya bebas — dan bebas itu selalu lebih berharga daripada aman."
 
@@ -107,7 +107,7 @@ Caelen menutup matanya lagi, menggenggam lentera Elia yang tergantung di pinggan
 
 "Caelen—"
 
-"Fajar tidak datang sendirian." Caelen membuka matanya, dan di dalamnya, sesuatu yang baru menyala — bukan kesedihan, melainkan tekad. "Brann bilang begitu. Dan aku mulai mengerti apa maksudnya. Aku tidak bisa melawan Ordo Penegak sendirian. Aku tidak bisa mengalahkan Pemangku Malam sendirian. Aku butuh yang lain — para Pemangku yang telah lupa siapa mereka, seperti Barok lupa, seperti Serena hampir lupa."
+"Fajar tidak datang sendirian." Caelen membuka matanya, dan di dalamnya, sesuatu yang baru menyala — bukan kesedihan, melainkan tekad. "Brann bilang begitu. Dan aku mulai mengerti apa maksudnya. Aku tidak bisa melawan Ordo Penegak sendirian. Aku tidak bisa mengalahkan Pemangku Malam sendirian. Aku butuh yang lain — para Pemangku yang telah lupa siapa mereka, seperti Serena hampir lupa."
 
 "Dan kau akan menyalakan mereka semua?"
 

@@ -5,13 +5,13 @@ chapter: 11
 
 Perjalanan ke Kuil Fajar memakan waktu lima hari — lima hari melewati lereng-lereng yang semakin curam, melewati hutan-hutan yang pepohonannya mulai layu, melewati sungai-sungai yang airnya berhenti mengalir. Peredupan Agung menyebar lebih cepat daripada mereka, dan dengan setiap hari, langit semakin redup, semakin dingin, semakin mati.
 
-Delapan orang berjalan — tujuh Pemangku dan satu pemuda pembuat lentera yang membawa cahaya. Mereka tidak lagi menjadi musuh: para Pemangku yang dulu saling berperang kini berjalan berdampingan, berbagi makanan, berbagi cerita, berbagi ketakutan.
+Delapan orang berjalan — tujuh cahaya dan Caelen, Pemangku Fajar. Pagi keberangkatan dari Verdell, Barok menyusul mereka: pincang, berlumur darah kering, tetapi hidup. Ia bertahan di gerbang Krag sampai Ordo Penegak mundur, lalu mengikuti jejak kabar tentang lentera yang menyala sampai menemukan rombongan itu. Untuk pertama kalinya, ketujuh cahaya benar-benar lengkap. Mereka tidak lagi menjadi musuh: para Pemangku yang dulu saling berperang kini berjalan berdampingan, berbagi makanan, berbagi cerita, berbagi ketakutan.
 
 Malam kedua, di lereng pegunungan, Serena duduk di samping Caelen di bawah cahaya lentera Elia.
 
-"Kau tahu," katanya, "ketika aku meninggalkan Velmora, aku tidak pernah membayangkan bahwa aku akan berakhir di sini — di lereng pegunungan di ujung dunia, menuju kuil dewa yang telah dihapus, dengan enam Pemangku di sisiku."
+"Kau tahu," katanya, "ketika aku meninggalkan Velmora, aku tidak pernah membayangkan bahwa aku akan berakhir di sini — di lereng pegunungan di ujung dunia, menuju kuil dewa yang telah dihapus, dengan tujuh Pemangku lain di sisiku."
 
-"Aku juga tidak pernah membayangkan bahwa aku akan berakhir di sini." Caelen menatap langit yang redup. "Seminggu yang lalu, aku hanyalah pembuat lentera di desa kecil. Sekarang... sekarang aku membawa harapan seluruh dunia."
+"Aku juga tidak pernah membayangkan bahwa aku akan berakhir di sini." Caelen menatap langit yang redup. "Sebulan lebih yang lalu, aku hanyalah pembuat lentera di desa kecil. Sekarang... sekarang aku membawa harapan seluruh dunia."
 
 "Dan itu membuatmu takut?"
 
@@ -38,8 +38,6 @@ Mereka mulai mendaki — dan di tengah pendakian, sesuatu yang aneh terjadi.
 Angin berhenti.
 
 Bukan berhenti sekejap — berhenti sepenuhnya, seperti dunia menahan napas. Daun-daun berhenti berdesir. Kabut berhenti bergerak. Dan di dalam keheningan yang tiba-tiba itu, terdengar suara langkah kaki — banyak langkah kaki, mendekat dari segala arah.
-
-"Serangan!" teriak Barok — tetapi Barok tidak ada di sana.
 
 Caelen berbalik. Barok tidak ada. Mara tidak ada. Orin tidak ada. Hanya Serena, berdiri di sampingnya di tengah kabut yang tiba-tiba menebal, dengan mata yang lebar.
 
@@ -137,11 +135,11 @@ Para Pemangku saling menatap.
 
 ---
 
-Malam itu, di bawah reruntuhan kuil yang telah lama terlupakan, tujuh Pemangku — Cinta, Perang, Matahari, Bulan, Laut, Tempa, dan Panen, dengan Cinta yang tidak hadir tetapi hadir — duduk dalam lingkaran, dan mulai mempersiapkan ritual Fajar Pertama.
+Malam itu, di bawah reruntuhan kuil yang telah lama terlupakan, enam cahaya yang hadir — Perang, Matahari, Bulan, Laut, Tempa, dan Panen — duduk dalam lingkaran bersama Caelen, dan mulai mempersiapkan ritual Fajar Pertama. Cinta tidak hadir, tetapi Caelen bersikeras ia tetap bagian dari lingkaran itu.
 
 "Kita tidak bisa menunggu lebih lama lagi," kata Nyx, menatap langit yang semakin redup. "Setiap jam, Peredupan semakin dalam. Dan ketika malam mencapai puncaknya, bahkan Fajar Pertama pun tidak akan cukup."
 
-"Malam ini, kata Mara, "atau tidak sama sekali." Ia menatap Caelen. "Kau yakin Serena akan merasakannya?"
+"Malam ini," kata Mara, "atau tidak sama sekali." Ia menatap Caelen. "Kau yakin Serena akan merasakannya?"
 
 "Aku yakin." Caelen menatap reruntuhan itu. "Fajar tidak mengenal dinding. Dan cinta — cinta yang sejati, yang membebaskan — tidak mengenal jarak. Serena adalah bagian dari ritual ini, di mana pun ia berada."
 
@@ -153,11 +151,11 @@ Satu per satu, para Pemangku itu berbicara — berbicara tentang domain mereka, 
 
 Caelen menarik napas. "Aku bukan pembuat lentera lagi," katanya pelan. "Dan aku belum menjadi apa-apa — bukan raja, bukan pahlawan, bukan dewa. Aku hanyalah seseorang yang belajar bahwa fajar tidak meminta apa pun. Ia hanya datang. Dan malam ini — malam ini, kita akan mengingatkan dunia bahwa fajar masih ingat caranya datang."
 
-Ia mengangkat lentera Elia — lentera yang telah menyala sejak malam pertama, yang tidak pernah padam, yang membawa nama Eos di dalam kacanya. Dan di dalam kegelapan kuil yang telah lama terlupakan itu, tujuh Pemangku mulai menyebut nama yang telah dihapus.
+Ia mengangkat lentera Elia — lentera yang telah menyala sejak malam pertama, yang tidak pernah padam, yang membawa nama Eos di dalam kacanya. Dan di dalam kegelapan kuil yang telah lama terlupakan itu, enam cahaya dan Caelen mulai menyebut nama yang telah dihapus.
 
 Dan di kejauhan, di Menara Obsidian, Serena duduk di sel batu yang gelap, menatap lentera yang padam di ambang jendelanya — dan di dalam dadanya, untuk pertama kalinya sejak ia diculik, sesuatu yang hangat mulai menyala.
 
-Bukan karena ia disalakan.
+Bukan karena ia dinyalakan.
 
 Karena ia tahu — dengan keyakinan yang tidak bisa dijelaskan — bahwa di suatu tempat, di puncak gunung yang jauh, seseorang sedang menyebut namanya dengan cahaya.
 
@@ -165,4 +163,4 @@ Ia menggenggam tangannya sendiri — tangan yang dulu terikat kontrak, tangan ya
 
 "Pergilah, Caelen," bisiknya pelan. "Fajar tidak bisa menunggu."
 
-Di kejauhan, di puncak gunung yang jauh, di dalam reruntuhan kuil yang telah lama terlupakan, tujuh Pemangku mengangkat lentera mereka — dan untuk pertama kalinya dalam seribu tahun, nama Eos diucapkan dengan lantang, di hadapan langit yang meredup, di hadapan malam yang sedang datang.
+Di kejauhan, di puncak gunung yang jauh, di dalam reruntuhan kuil yang telah lama terlupakan, enam cahaya dan Caelen mengangkat lentera mereka — dan untuk pertama kalinya dalam seribu tahun, nama Eos diucapkan dengan lantang, di hadapan langit yang meredup, di hadapan malam yang sedang datang.

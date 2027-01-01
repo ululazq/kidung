@@ -6,7 +6,7 @@ Aspect ratio 900×1200 (portrait). Epic fantasy, pantheon theme, dawn-vs-night.
 
 - **Latar**: puncak tebing Ashvale saat **transisi malam-ke-fajar** — setengah langit masih gelap biru pekat dengan bintang, setengah lagi memerah oranye-emas. Di cakrawala, bayangan **Menara Obsidian** (menara hitam tinggi dengan mata merah) menjulang.
 - **Figur tengah**: **Caelen Voss** (24), pemuda pembuat lentera, memegang **sebuah lentera kaca** yang menyala emas hangat — cahayanya menembus kegelapan. Jubah cokelat sederhana, rambut gelap. Ekspresi tenang, tekad. Di tangannya yang lain, cahaya kecil seperti bintang di telapak — **Sentuh Fajar**.
-- **Detail kunci**: di belakang Caelen, **delapan sosok cahaya redup** (para Pemangku) berdiri dalam lingkaran — masing-masing dengan warna domain: emas (Matahari), merah (Perang), merah muda (Cinta), perak (Bulan), biru (Laut), oranye (Tempa), hijau (Panen), dan satu sosok gelap yang terpisah (Malam). Ini cover tentang panteon dan cahaya yang kembali.
+- **Detail kunci**: di belakang Caelen, **delapan sosok redup** (tujuh cahaya para Pemangku + Pemangku Malam) berdiri dalam lingkaran — masing-masing dengan warna domain: emas (Matahari), merah (Perang), merah muda (Cinta), perak (Bulan), biru (Laut), oranye (Tempa), hijau (Panen), dan satu sosok gelap yang terpisah (Malam). Ini cover tentang panteon dan cahaya yang kembali.
 - **Judul**: **SANG PEMANGKU FAJAR** — tipografi epik, emas pucat di atas langit gelap; subtitle: "Fajar tidak meminta apa pun. Ia hanya datang."
 - Palette: biru malam + oranye fajar + emas lentera + satu aksen merah menara.
 

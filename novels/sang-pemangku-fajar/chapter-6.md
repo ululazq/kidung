@@ -43,7 +43,7 @@ Caelen merasakan dingin merambat di punggungnya. "Pemangku Malam."
 
 "Kenapa ia belum menyerangku?"
 
-"Karena ia sedang bersiap." Nyx berjalan mengelilingi cermin itu. "Malcor tidak seperti Pemangku-pemangku lain. Ia tidak bertarung dengan api atau pedang. Ia bertarung dengan harapan — atau lebih tepatnya, dengan kehancuran harapan. Ia memakan keputusasaan. Setiap orang yang berhenti percaya, setiap hati yang patah, setiap harapan yang mati — semua itu memberi makan Malcor."
+"Karena ia sedang bersiap." Nyx berjalan mengelilingi cermin itu. "Malcor tidak seperti para Pemangku lain. Ia tidak bertarung dengan api atau pedang. Ia bertarung dengan harapan — atau lebih tepatnya, dengan kehancuran harapan. Ia memakan keputusasaan. Setiap orang yang berhenti percaya, setiap hati yang patah, setiap harapan yang mati — semua itu memberi makan Malcor."
 
 "Dan perang abadi antar bangsa..." Serena menatapnya dengan mata yang lebar.
 
@@ -163,4 +163,4 @@ Caelen menggenggam lentera Elia di pinggangnya — lentera yang masih menyala de
 
 "Bagus." Nyx tersenyum — senyum yang pertama kali tidak menyembunyikan apa pun. "Karena aku sudah lama tidak memiliki siapa pun untuk diajak berlari."
 
-Dan di bawah kuil perak Luneth, tiga orang turun ke jalan bawah tanah yang gelap — menuju Solaris, menuju Pemangku Matahari, dan menuju malam yang sedang menunggu di ujung jalan.
+Sebelum turun, Nyx mengambil cermin perak kecil dari sisi altar — pasangan Cermin Lunara, yang bisa ia bawa — dan menyimpannya di balik jubahnya. Dan di bawah kuil perak Luneth, tiga orang turun ke jalan bawah tanah yang gelap — menuju Solaris, menuju Pemangku Matahari, dan menuju malam yang sedang menunggu di ujung jalan.

@@ -93,7 +93,7 @@ Dan ia pergi, meninggalkan Caelen dan Brann sendirian di ruangan yang sunyi.
 
 ---
 
-"Kau keberanian yang besar, Caelen," kata Brann setelah Serena pergi. "Pemangku Cinta bukan orang yang sebaiknya kau sakiti hatinya."
+"Keberanianmu besar, Caelen," kata Brann setelah Serena pergi. "Pemangku Cinta bukan orang yang sebaiknya kau sakiti hatinya."
 
 "Aku tidak menyakiti hatinya. Aku melihatnya." Caelen menatap pintu yang telah ditutup Serena. "Dan aku tidak bisa membiarkan orang yang fajarnya tentang kebebasan terikat oleh kontrak."
 
@@ -139,7 +139,7 @@ Caelen menatap luka itu. "Dan luka ini?"
 
 Caelen merasakan sesuatu yang hangat menggenang di dadanya. "Serena..."
 
-"Jangan menyalakanku." Serena mengangkat tangannya, menghentikannya. "Belum. Aku belum siap. Kau bilang fajarku tentang kebebasan — kalau begitu, biarkan aku memilih kapan aku akan disalakan. Bukan kau yang memutuskan."
+"Jangan menyalakanku." Serena mengangkat tangannya, menghentikannya. "Belum. Aku belum siap. Kau bilang fajarku tentang kebebasan — kalau begitu, biarkan aku memilih kapan aku akan dinyalakan. Bukan kau yang memutuskan."
 
 Caelen menatapnya lama. Lalu ia mengangguk. "Baik. Aku akan menunggu."
 
@@ -147,7 +147,7 @@ Caelen menatapnya lama. Lalu ia mengangguk. "Baik. Aku akan menunggu."
 
 Caelen menatapnya. Di dalam dadanya, cahaya kedua itu bergetar — bukan karena ia menyalakan sesuatu, tetapi karena untuk pertama kalinya, ia merasakan sesuatu yang tidak pernah ia rasakan sebelumnya.
 
-Sesuatu yang tidak perlu disalakan untuk menjadi nyata.
+Sesuatu yang tidak perlu dinyalakan untuk menjadi nyata.
 
 "Kalau begitu," katanya, "kita punya banyak waktu untuk menunggumu siap."
 
@@ -171,7 +171,7 @@ Caelen menatapnya. "Kau tahu apa yang membuat fajar berbeda dari semua cahaya la
 
 "Apa?"
 
-"Fajar tidak pernah menetap. Fajar selalu pergi — meninggalkan satu tempat untuk menyalakan tempat lain. Itulah esensinya." Caelen tersenyum — senyum yang pertama kali muncul di wajahnya malam itu. "Dan aku, Serena, baru saja belajar bahwa aku adalah fajar."
+"Fajar tidak pernah menetap. Fajar selalu pergi — meninggalkan satu tempat untuk menyalakan tempat lain. Itulah esensinya." Caelen tersenyum — senyum yang pertama kali muncul di wajahnya pagi itu. "Dan aku, Serena, baru saja belajar bahwa aku adalah fajar."
 
 Serena menatapnya lama. Lalu, pelan, ia berkata: "Kalau begitu, aku ikut."
 
@@ -179,4 +179,4 @@ Serena menatapnya lama. Lalu, pelan, ia berkata: "Kalau begitu, aku ikut."
 
 "Aku tahu aku tidak perlu." Serena menatapnya. "Tapi aku memilih. Itu bedanya dengan kontrak, Caelen Voss — aku memilih, karena aku ingin."
 
-Dan di malam yang dipenuhi asap dari kejauhan, di desa yang lentera-lenteranya menyala lebih terang dari sebelumnya, dua orang berdiri di ambang bengkel — dan untuk pertama kalinya, mereka berdua memilih untuk berjalan ke arah yang sama.
+Dan di pagi yang dipenuhi asap dari kejauhan, di desa yang lentera-lenteranya menyala lebih terang dari sebelumnya, dua orang berdiri di ambang bengkel — dan untuk pertama kalinya, mereka berdua memilih untuk berjalan ke arah yang sama.

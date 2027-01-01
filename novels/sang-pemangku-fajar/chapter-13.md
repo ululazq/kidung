@@ -41,7 +41,7 @@ Mereka menemukan sungai bawah tanah di balik bukit — sungai yang airnya hitam 
 
 "Kalau sesuatu bisa memadamkanku," kata Caelen, "maka aku harus berada di sana. Karena sesuatu yang bisa memadamkan fajar adalah sesuatu yang harus dihadapi oleh fajar."
 
-Mereka menyusuri sungai itu — tujuh Pemangku, merayap di dalam air yang hitam dan dingin, dengan cahaya biru Orin sebagai satu-satunya penerang. Dan di ujung sungai itu, di bawah jantung menara, mereka menemukan pintu besi yang besar — dengan ukiran sembilan lingkaran cahaya, dan satu lingkaran yang telah dicoret.
+Mereka menyusuri sungai itu — Caelen dan enam cahaya, merayap di dalam air yang hitam dan dingin, dengan cahaya biru Orin sebagai satu-satunya penerang. Dan di ujung sungai itu, di bawah jantung menara, mereka menemukan pintu besi yang besar — dengan ukiran sembilan lingkaran cahaya, dan satu lingkaran yang telah dicoret.
 
 "Sembilan dewa," bisik Nyx. "Dengan Eos yang dicoret."
 
@@ -133,7 +133,7 @@ Di dalam kegelapan menara itu, bayangan-bayangan mulai berteriak — bukan denga
 
 "Apa yang terjadi pada mereka?" teriak Barok, menatap bayangan-bayangan yang berhenti bertarung.
 
-"Mereka mendengar nama itu," kata Nyx, suaranya bergetar. "Nama yang telah mereka layani selama seribu tahun — nama yang menghapus mereka. Dan sekarang, nama itu telah ditulis kembali... mereka tidak tahu harus mengikuti siapa."
+"Mereka mendengar nama itu," kata Nyx, suaranya bergetar. "Nama yang telah dihapus selama seribu tahun — nama yang dulu mereka takuti. Dan sekarang, nama itu telah ditulis kembali... mereka tidak tahu harus mengikuti siapa."
 
 Di tengah ruangan, Malcor berdiri di hadapan Caelen — dengan kegelapan yang berkobar di sekelilingnya, tetapi untuk pertama kalinya, kegelapan itu goyah.
 

@@ -9,16 +9,6 @@ Dermaga-dermaga kayu yang dulu dipenuhi perahu kini kosong, dengan es yang meray
 
 Orin, Pemangku Laut, berusia lima puluh dua tahun — tetapi tampak lebih tua, seperti orang yang telah lama memikul sesuatu yang terlalu berat. Ia tidak menoleh ketika Caelen dan yang lainnya mendekat. Ia hanya terus menatap laut yang membeku, dengan tangan di pangkuan, seperti patung yang menunggu sesuatu yang tidak akan pernah datang.
 
-"Pemangku Laut," kata Nyx, suaranya lembut. "Kami datang."
-
-"Kalian datang terlambat." Suara Orin tua dan serak, seperti kayu yang retak. "Laut sudah mati. Sudah tiga minggu, ia membeku — dan tidak ada yang bisa kucairkan. Aku adalah Pemangku Laut, dan aku tidak bisa menyelamatkan lautku sendiri."
-
-"Kau tidak perlu menyelamatkannya sendirian." Caelen berlutut di sampingnya. "Itulah sebabnya kami di sini."
-
-Orin menoleh — dan di matanya, untuk sesaat, ada sesuatu yang hampir seperti harapan. Lalu harapan itu padam, seperti api yang ditiup angin. "Kalian tidak bisa menyelamatkan laut. Kalian tidak bisa menyelamatkan apa pun. Tidak ada yang bisa."
-
-"Aku bisa." Caelen menatapnya. "Kalau kau mau membiarkanku."
-
 Orin menatapnya lama. "Kau Pemangku Fajar, kan? Aku sudah mendengar tentangmu — lentera-lentera yang menyala, fajar palsu di Ashvale. Aku sudah tua, Bocah. Aku sudah melihat terlalu banyak fajar palsu datang dan pergi. Dan setiap fajar palsu itu berakhir dengan cara yang sama: malam yang semakin dalam."
 
 "Kau benar." Caelen tidak membantah. "Aku mungkin fajar palsu. Tapi kau tahu apa yang kulihat di dalam dirimu, Pemangku Laut?"
@@ -87,11 +77,11 @@ Orin bangkit dari dermaga, dan untuk pertama kalinya sejak mereka tiba, ia berdi
 
 ---
 
-Malam itu, di dermaga yang mulai hidup kembali, empat Pemangku berkumpul di sekitar api unggun — Cinta, Matahari, Bulan, dan Laut.
+Malam itu, di dermaga yang mulai hidup kembali, empat dari tujuh cahaya berkumpul di sekitar api unggun — Cinta, Matahari, Bulan, dan Laut — bersama Caelen, Pemangku Fajar. Perang masih tertinggal jauh di Krag, entah hidup entah gugur.
 
-"Empat cahaya," kata Nyx. "Perang, Cinta, Matahari, dan Laut. Tiga lagi: Tempa, Panen, dan—"
+"Lima cahaya sudah menyala atau bergabung," kata Nyx. "Perang, Cinta, Matahari, Bulan, dan Laut. Dua lagi: Tempa dan Panen. Dan di tengahnya—"
 
-"Fajar itu sendiri." Orin menatap Caelen. "Kau bilang tujuh pemangku ditambah fajar. Tapi kau — kau adalah fajar. Jadi untuk apa kau butuh yang lain?"
+"Fajar itu sendiri." Orin menatap Caelen. "Kau bilang tujuh cahaya ditambah fajar. Tapi kau — kau adalah fajar. Jadi untuk apa kau butuh yang lain?"
 
 "Karena fajar tidak datang sendirian." Caelen menatapnya. "Brann — orang yang mengajarkanku tentang Eos — berkata begitu sebelum ia mati. Dan aku mulai mengerti artinya. Fajar adalah momen ketika semua cahaya bersatu — ketika bintang-bintang meredup dan matahari mulai naik. Tanpa cahaya lain, fajar hanyalah secercah pucat di ufuk timur. Dengan cahaya lain — ia menjadi hari yang penuh."
 
@@ -147,7 +137,7 @@ Keheningan yang panjang.
 
 Dan di belakang Ferra, tungku yang telah padam selama berminggu-minggu itu bergetar — sekali, seperti sesuatu yang sedang dibangunkan.
 
-"Jadi kalian datang," katanya, suaranya seperti logam yang bergesekan. "Pemangku Cinta yang melarikan diri dari kontraknya. Pemangku Matahari yang membakar desa-desanya sendiri. Pemangku Bulan yang melihat terlalu banyak. Dan..." Ia menatap Caelen. "...Pemangku Fajar. Yang telah menghidupkan kembali dewa yang telah mati."
+"Jadi kalian datang," katanya, suaranya seperti logam yang bergesekan. "Pemangku Cinta yang melarikan diri dari kontraknya. Pemangku Matahari yang membakar desa-desanya sendiri. Pemangku Bulan yang melihat terlalu banyak. Pemangku Laut yang lautnya baru mencair. Dan..." Ia menatap Caelen. "...Pemangku Fajar. Yang telah menghidupkan kembali dewa yang telah mati."
 
 "Ember tidak mati, Ferra," kata Caelen pelan. "Ia hanya menunggu."
 

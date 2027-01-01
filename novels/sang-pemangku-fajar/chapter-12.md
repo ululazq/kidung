@@ -1,11 +1,11 @@
 ---
-title: "Bab 12: Fajar Pertama"
+title: "Bab 12: Nama yang Disebut Sepanjang Malam"
 chapter: 12
 ---
 
 Mereka menyebut nama Eos sepanjang malam.
 
-Di dalam reruntuhan Kuil Fajar yang Terlupakan, tujuh Pemangku duduk dalam lingkaran, dengan lentera-lentera menyala di hadapan mereka, dan menyebut nama yang telah dihapus — berulang-ulang, tanpa henti, seperti air yang mengikis batu. Nyx memimpin, membacakan kata-kata kuno dari gulungan yang ia bawa dari Luneth, dan para Pemangku lain mengikuti — masing-masing dengan cahaya domainnya sendiri yang mulai menyala di dalam dada mereka.
+Di dalam reruntuhan Kuil Fajar yang Terlupakan, enam cahaya dan Caelen duduk dalam lingkaran, dengan lentera-lentera menyala di hadapan mereka, dan menyebut nama yang telah dihapus — berulang-ulang, tanpa henti, seperti air yang mengikis batu. Nyx memimpin, membacakan kata-kata kuno dari gulungan yang ia bawa dari Luneth, dan para Pemangku lain mengikuti — masing-masing dengan cahaya domainnya sendiri yang mulai menyala di dalam dada mereka.
 
 "Eos," bisik mereka. "Eos. Eos."
 
@@ -145,7 +145,7 @@ Suara itu datang dari kegelapan — suara Serena, lembut dan jelas, seolah ia be
 
 "Serena, kau di—"
 
-"Dengar, Caelen." Suara Serena tegas. "Malcor berkata bahwa harapan selalu dikhianati. Tapi kau tahu apa yang ia lupakan? Bahwa harapan tidak pernah tentang hasil. Harapan adalah tentang tidak berhenti. Kau — kau tidak berhenti. Kau menyalakan Brann, Dane, Barok, Mara, Orin, Ferra, Terna — dan mereka semua tidak berhenti. Karena kau tidak berhenti."
+"Dengar, Caelen." Suara Serena tegas. "Malcor berkata bahwa harapan selalu dikhianati. Tapi kau tahu apa yang ia lupakan? Bahwa harapan tidak pernah tentang hasil. Harapan adalah tentang tidak berhenti. Kau — kau tidak berhenti. Kau menyalakan Dane, Barok, Mara, Orin, Ferra, Terna — dan mereka semua tidak berhenti. Karena kau tidak berhenti."
 
 Caelen menatap lentera yang padam itu. "Tapi lentera ini—"
 

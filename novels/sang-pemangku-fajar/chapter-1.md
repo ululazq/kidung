@@ -109,7 +109,7 @@ Pada sore harinya, seluruh Ashvale tahu. Para wanita yang menjemur kain di halam
 
 Hanya satu orang yang tidak bingung.
 
-Brann, kepala desa Ashvale, adalah pria tertua yang masih hidup di desa itu. Ia telah melihat enam puluh fajar — dan satu fajar yang tidak seharusnya datang. Ia berdiri lama di depan rumahnya sore itu, menatap lentera yang menyala dengan cahaya yang tidak biasa, dan ketika ia menoleh ke arah bengkel Caelen di ujung jalan, ada sesuatu yang berubah di matanya — sesuatu yang telah lama tidak ia lihat.
+Brann, kepala desa Ashvale, adalah pria tertua yang masih hidup di desa itu. Ia telah melihat enam puluh tahun fajar yang pucat — dan satu fajar yang tidak seharusnya datang. Ia berdiri lama di depan rumahnya sore itu, menatap lentera yang menyala dengan cahaya yang tidak biasa, dan ketika ia menoleh ke arah bengkel Caelen di ujung jalan, ada sesuatu yang berubah di matanya — sesuatu yang telah lama tidak ia lihat.
 
 "Fajar," bisiknya pelan, dan untuk pertama kalinya dalam empat puluh tahun, ia menyebut nama yang telah dihapus.
 
@@ -135,7 +135,7 @@ Caelen merasakan sesuatu yang dingin merambat di punggungnya. "Dewa yang dihapus
 
 "Fajar punya dewa?"
 
-"Semua domain punya dewa, Caelen. Cinta, perang, matahari, bulan, laut, tempa, panen — dan fajar. Fajar adalah momen ketika kegelapan berakhir dan cahaya mulai. Momen pilihan: apakah kau akan berjalan ke dalam hari, atau tetap di dalam malam." Brann menatapnya. "Dan seribu tahun lalu, Eos dihapus dari panteon."
+"Semua domain punya dewa, Caelen. Cinta, perang, matahari, bulan, laut, tempa, panen, malam — dan fajar. Fajar adalah momen ketika kegelapan berakhir dan cahaya mulai. Momen pilihan: apakah kau akan berjalan ke dalam hari, atau tetap di dalam malam." Brann menatapnya. "Dan seribu tahun lalu, Eos dihapus dari panteon."
 
 "Kenapa?"
 

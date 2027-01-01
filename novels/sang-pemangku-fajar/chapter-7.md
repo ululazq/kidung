@@ -155,7 +155,7 @@ Mara berlutut di samping tunas itu, menyentuhnya dengan tangan yang gemetar — 
 
 Malam itu, di perkemahan mereka di lereng bukit, empat orang duduk di sekitar api unggun — api yang kecil dan hangat, bukan api yang membakar.
 
-"Jadi," kata Nyx, "kita punya Cinta, Perang, dan Matahari. Tiga dari tujuh cahaya. Tiga lagi: Laut, Tempa, dan Panen. Dan kemudian — fajar pertama."
+"Jadi," kata Nyx, "kita punya Cinta, Perang, Matahari, dan Bulan. Empat dari tujuh cahaya. Tiga lagi: Laut, Tempa, dan Panen. Dan kemudian — fajar pertama."
 
 "Dan Malcor?" tanya Serena.
 
@@ -185,7 +185,7 @@ Serena duduk di sampingnya. "Kau tahu, aku tidak pernah membayangkan bahwa aku a
 
 Caelen menatapnya lama. Lalu ia meraih tangan Serena — bukan untuk menyalakan apa pun, hanya untuk memegangnya. "Kalau malam menang, Serena, ia akan menang melawan kita berdua. Bukan melawan satu orang. Dan itu — itu membuatku tidak takut."
 
-Serena menatap tangan mereka yang saling menggenggam. Dan di bawah langit yang meredup, di antara tiga Pemangku yang sedang belajar untuk percaya, dua hati yang sedang belajar untuk saling memegang — fajar kecil menyala di antara mereka, tanpa perlu disalakan.
+Serena menatap tangan mereka yang saling menggenggam. Dan di bawah langit yang meredup, di antara tiga Pemangku yang sedang belajar untuk percaya, dua hati yang sedang belajar untuk saling memegang — fajar kecil menyala di antara mereka, tanpa perlu dinyalakan.
 
 Di kejauhan, di atas Solaris, malam merayap lebih dekat — tetapi di lereng bukit itu, sesuatu yang kecil dan hangat terus menyala, dan menolak untuk padam.
 

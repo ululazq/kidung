@@ -31,11 +31,11 @@ Malcor menatap Serena dengan mata yang tidak bisa dibaca. "Ia membebaskan diri,"
 
 "Fajar yang telah kau tulis di buku tua." Malcor tertawa — tawa yang kosong. "Kau pikir menulis nama di kertas akan mengubah sesuatu? Nama itu telah dihapus dari dunia — dari langit, dari tanah, dari hati orang-orang. Kertas tidak bisa mengembalikannya."
 
-"Bukan kertas yang mengembalikannya." Caelen berhenti tiga langkah dari Malcor. "Kau yang mengembalikannya, Malcor. Kau yang telah menyimpannya selama tiga puluh tahun — di dalam hatimu, di dalam kuil yang kau jaga, di dalam lentera yang kau simpan di ruanganmu. Kau tidak pernah benar-benar menghapusnya. Kau hanya berpura-pura."
+"Bukan kertas yang mengembalikannya." Caelen berhenti tiga langkah dari Malcor. "Kau yang mengembalikannya, Malcor. Kau yang telah menyimpannya selama tiga puluh tahun — di dalam hatimu, di dalam kuil yang kau jaga, di dalam lentera tua yang tidak pernah sanggup kau hancurkan. Kau tidak pernah benar-benar menghapusnya. Kau hanya berpura-pura."
 
 Wajah Malcor berubah. "Jangan—"
 
-"Aku tahu tentang lentera itu." Caelen menatapnya. "Lentera tua yang kau simpan di kamarmu — yang bergetar pada malam lentera-lentera Ashvale menyala. Kau menyimpannya selama tiga puluh tahun, Malcor. Kau bisa saja menghancurkannya. Tapi kau tidak. Karena di dalam dirimu, ada bagian yang masih percaya — bagian yang masih menunggu fajar."
+"Aku tahu tentang lentera itu." Caelen menatapnya. "Lentera tua peninggalan kuil Eos — aku bisa merasakan jejaknya di dalam fajarmu, seperti aku merasakan nama Eos di dalam lentera Elia. Kau menyimpannya selama tiga puluh tahun, Malcor. Kau bisa saja menghancurkannya. Tapi kau tidak. Karena di dalam dirimu, ada bagian yang masih percaya — bagian yang masih menunggu fajar."
 
 "DIAM!"
 
@@ -83,9 +83,9 @@ Caelen bangkit perlahan, dengan darah mengalir dari pelipisnya. Ia menatap langi
 
 Malcor menatapnya lama. Dan untuk sesaat — hanya sesaat — sesuatu di matanya yang kosong mulai goyah.
 
-"Aku tidak punya fajar," bisiknya. "Aku telah memadamkannya tiga puluh tahun lalu. Di kuil ini. Ketika aku menyaksikan para pelayan kuil Eos dibakar oleh Ordo Penegak — dan aku tidak bisa menyelamatkan mereka. Ketika aku menyaksikan fajar tidak datang untuk menyelamatkan mereka — dan aku tahu bahwa fajar tidak pernah datang untuk siapa pun."
+"Aku tidak punya fajar," bisiknya. "Aku telah memadamkannya tiga puluh tahun lalu. Di kuil Eos. Ketika aku menyaksikan para pelayan kuil Eos — penjaga rahasia terakhirnya — dibakar oleh Ordo Penegak — dan aku tidak bisa menyelamatkan mereka. Ketika aku menyaksikan fajar tidak datang untuk menyelamatkan mereka — dan aku tahu bahwa fajar tidak pernah datang untuk siapa pun."
 
-Caelen menatapnya. Dan di dalam kegelapan itu, untuk pertama kalinya, ia melihat fajar Malcor — fajar yang sangat tua, yang telah lama padam, tetapi yang jejaknya masih terlihat: Malcor muda, berdiri di kuil ini, dengan lentera di tangannya, percaya bahwa fajar akan datang. Malcor yang percaya — sebelum dunia memadamkannya.
+Caelen menatapnya. Dan di dalam kegelapan itu, untuk pertama kalinya, ia melihat fajar Malcor — fajar yang sangat tua, yang telah lama padam, tetapi yang jejaknya masih terlihat: Malcor muda, berdiri di kuil Eos, dengan lentera di tangannya, percaya bahwa fajar akan datang. Malcor yang percaya — sebelum dunia memadamkannya.
 
 "Malcor," kata Caelen pelan. "Fajar tidak datang untuk menyelamatkan siapa pun. Fajar datang supaya orang bisa menyelamatkan dirinya sendiri. Itulah yang tidak pernah kau pahami."
 
@@ -121,7 +121,7 @@ Caelen melangkah maju — dan menyalakan fajar Malcor.
 
 Dan untuk sesaat — hanya sesaat — sesuatu yang ajaib terjadi.
 
-Di dalam dada Pemangku Malam itu, di balik tiga puluh tahun kegelapan, di balik iman yang telah lama padam, di balik semua harapan yang telah ia kubur — sesuatu yang sangat tua mulai menyala. Fajar Malcor: Malcor muda, berusia dua puluh tahun, berdiri di kuil ini dengan lentera di tangannya, percaya dengan seluruh hatinya bahwa fajar akan datang untuk semua orang — bahkan untuk orang yang telah berbuat salah.
+Di dalam dada Pemangku Malam itu, di balik tiga puluh tahun kegelapan, di balik iman yang telah lama padam, di balik semua harapan yang telah ia kubur — sesuatu yang sangat tua mulai menyala. Fajar Malcor: Malcor muda, berusia tiga puluh tahun, berdiri di kuil Eos dengan lentera di tangannya, percaya dengan seluruh hatinya bahwa fajar akan datang untuk semua orang — bahkan untuk orang yang telah berbuat salah.
 
 "Aku... aku bisa merasakannya," bisik Malcor, dengan air mata mengalir di wajahnya yang tua. "Aku bisa merasakan fajar. Setelah tiga puluh tahun... aku bisa merasakannya lagi."
 

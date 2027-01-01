@@ -43,7 +43,7 @@ Caelen menatapnya. "Kau ditinggalkan karena kau memberi tanpa syarat. Dan orang-
 
 "Kau mengerti."
 
-"Aku mengerti." Caelen menatapnya. "Tapi dengarkan, Terna: kau bukan satu-satunya yang pernah memberi tanpa syarat dan ditinggalkan. Brann — kepala desaku — memberi segalanya untuk menyelamatkanku, dan ia mati. Dane — seorang prajurit yang kusalakan — berdiri di jalan setapak dan menahan pasukan Ordo Penegak untukku, sendirian. Dan aku — aku masih memberi. Aku masih menyalakan fajar setiap orang yang kutemui. Bukan karena aku tidak takut ditinggalkan. Karena aku tahu: kelimpahan yang sejati tidak pernah datang dari menimbun. Ia datang dari membagi — bahkan ketika tidak ada yang tersisa untuk dibagi."
+"Aku mengerti." Caelen menatapnya. "Tapi dengarkan, Terna: kau bukan satu-satunya yang pernah memberi tanpa syarat dan ditinggalkan. Brann — kepala desaku — memberi segalanya untuk menyelamatkanku, dan ia mati. Dane — seorang prajurit yang kunyalakan fajarnya — berdiri di jalan setapak dan menahan pasukan Ordo Penegak untukku, sendirian. Dan aku — aku masih memberi. Aku masih menyalakan fajar setiap orang yang kutemui. Bukan karena aku tidak takut ditinggalkan. Karena aku tahu: kelimpahan yang sejati tidak pernah datang dari menimbun. Ia datang dari membagi — bahkan ketika tidak ada yang tersisa untuk dibagi."
 
 Terna menatapnya lama. Dan di dalam matanya yang tenang, untuk pertama kalinya, sesuatu yang hangat mulai bergetar.
 
@@ -77,19 +77,19 @@ Terna menyentuh tunas itu dengan tangan yang gemetar — dan untuk pertama kalin
 
 ---
 
-Malam itu, di Verdell yang mulai hidup kembali, tujuh Pemangku berkumpul untuk pertama kalinya.
+Malam itu, di Verdell yang mulai hidup kembali, enam dari tujuh cahaya berkumpul untuk pertama kalinya. Hanya Perang yang belum ada — Barok masih tertinggal di Krag, dan tidak ada yang tahu apakah ia selamat.
 
-Di sekitar api unggun yang besar, duduk: Serena, Pemangku Cinta — yang telah membebaskan dirinya dari kontrak Velmora; Mara, Pemangku Matahari — yang telah belajar menghidupkan alih-alih membakar; Nyx, Pemangku Bulan — yang telah menunjukkan kebenaran yang terkubur; Orin, Pemangku Laut — yang lautnya telah mencair; Ferra, Pemangku Tempa — yang tungkunya menyala lagi; Terna, Pemangku Panen — yang ladangnya mulai menghijau. Dan di tengah mereka, berdiri Caelen, Pemangku Fajar.
+Di sekitar api unggun yang besar, duduk: Serena, Pemangku Cinta — yang telah meninggalkan kontrak Velmora, meski belum benar-benar bebas darinya; Mara, Pemangku Matahari — yang telah belajar menghidupkan alih-alih membakar; Nyx, Pemangku Bulan — yang telah menunjukkan kebenaran yang terkubur; Orin, Pemangku Laut — yang lautnya telah mencair; Ferra, Pemangku Tempa — yang tungkunya menyala lagi; Terna, Pemangku Panen — yang ladangnya mulai menghijau. Dan di tengah mereka, berdiri Caelen, Pemangku Fajar.
 
-Untuk sesaat, tidak ada yang berbicara. Tujuh orang yang tidak pernah duduk bersama sebelumnya — tujuh Pemangku dari tujuh bangsa yang telah saling berperang selama bertahun-tahun — duduk di sekitar api yang sama, dan tidak ada yang tahu harus berkata apa.
+Untuk sesaat, tidak ada yang berbicara. Tujuh orang yang tidak pernah duduk bersama sebelumnya — enam Pemangku dari enam bangsa yang telah saling berperang selama bertahun-tahun, dan Pemangku Fajar dari Ashvale — duduk di sekitar api yang sama, dan tidak ada yang tahu harus berkata apa.
 
 Lalu Ferra — yang tidak pernah banyak bicara — berkata: "Aku tidak pernah menyangka akan duduk di api unggun yang sama dengan Pemangku Matahari. Bangsa Emberhold dan Solaris telah saling membenci selama tiga generasi."
 
-"Aku juga tidak pernah menyangka akan duduk bersamamu, Pemangku Tempa," kata Mara, dan ada senyum yang aneh di wajahnya — senyum yang tidak membakar. "Tapi sekarang, setelah kau membantuku menyalakan tungku-tungkumu... aku mulai berpikir bahwa kebencian itu mungkin bukan sesuatu yang diwariskan. Mungkin ia hanya... kebiasaan."
+"Aku juga tidak pernah menyangka akan duduk bersamamu, Pemangku Tempa," kata Mara, dan ada senyum yang aneh di wajahnya — senyum yang tidak membakar. "Tapi sekarang, setelah tungkumu menyala lagi untuk mencipta, bukan untuk berperang... aku mulai berpikir bahwa kebencian itu mungkin bukan sesuatu yang diwariskan. Mungkin ia hanya... kebiasaan."
 
-"Dan kebiasaan bisa diubah," kata Terna, yang sedang membagi roti kepada semua orang — roti dari tepung yang tiba-tiba tumbuh di ladangnya sore itu. "Seperti tanah. Tanah yang terbiasa kering bisa belajar subur lagi. Kalau ia diberi waktu, dan diberi air, dan diberi orang yang percaya padanya."
+"Dan kebiasaan bisa diubah," kata Terna, yang sedang membagi roti kepada semua orang — roti dari gandum simpanan terakhirnya. "Seperti tanah. Tanah yang terbiasa kering bisa belajar subur lagi. Kalau ia diberi waktu, dan diberi air, dan diberi orang yang percaya padanya."
 
-Mereka semua menatap Caelen — pemuda yang telah menyalakan mereka satu per satu, yang telah mengubah musuh-musuh menjadi sekutu, yang telah membuat tujuh Pemangku dari tujuh bangsa yang berperang duduk di sekitar api yang sama.
+Mereka semua menatap Caelen — pemuda yang telah menyalakan mereka satu per satu, yang telah mengubah musuh-musuh menjadi sekutu, yang telah membuat enam Pemangku dari enam bangsa yang berperang duduk di sekitar api yang sama.
 
 "Kau tahu," kata Orin pelan, "selama tiga puluh tahun, aku menjaga laut. Aku pikir itulah cara untuk menjaga dunia — dengan menjaga domainku sendiri, di bangsaku sendiri, untuk rakyatku sendiri. Tapi malam ini, aku melihat sesuatu yang lebih besar. Kau, Bocah — kau tidak menjaga domainmu. Kau menjaga *orang-orangnya*. Dan itulah mengapa mereka semua ada di sini."
 
@@ -111,13 +111,13 @@ Mereka semua menatap Caelen — pemuda yang telah menyalakan mereka satu per sat
 
 Nyx menatapnya lama. "Siap untuk bertaruh bahwa fajar lebih kuat daripada malam." Ia menatap lingkaran itu. "Fajar Pertama bukan ritual yang bisa dipaksakan. Ia adalah pengorbanan — bukan darah, bukan nyawa — tetapi kepercayaan. Ketika kita menyebut nama Eos, kita sedang mengakui bahwa ada sesuatu yang lebih besar dari bangsa-bangsa kita, dari perang kita, dari ketakutan kita. Dan pengakuan itu — itu adalah hal yang paling sulit dilakukan oleh manusia."
 
-Caelen menatap lingkaran para Pemangku itu — orang-orang yang telah ia salakan satu per satu, yang telah ia lihat bangkit dari kegelapan mereka masing-masing. Dan di dalam dadanya, cahaya kedua itu berdenyut — bukan dengan ketakutan, tetapi dengan sesuatu yang baru: kekuatan yang datang dari mengetahui bahwa ia tidak sendirian.
+Caelen menatap lingkaran para Pemangku itu — orang-orang yang telah ia nyalakan satu per satu, yang telah ia lihat bangkit dari kegelapan mereka masing-masing. Dan di dalam dadanya, cahaya kedua itu berdenyut — bukan dengan ketakutan, tetapi dengan sesuatu yang baru: kekuatan yang datang dari mengetahui bahwa ia tidak sendirian.
 
 "Kalau begitu," katanya, "kita pergi ke Kuil Fajar."
 
 "Ada satu hal lagi." Nyx mengeluarkan dari balik jubahnya sebuah benda kecil yang dibungkus kain — dan ketika ia membukanya, semua orang menahan napas. Di dalam kain itu, terbaring sebuah mahkota kecil dari perak yang sudah menghitam, dengan ukiran matahari yang setengah terbenam.
 
-"Mahkota Eos," kata Nyx. "Disimpan di Luneth selama seribu tahun, oleh para penjaga yang tidak berani menyebut nama pemiliknya. Kata orang, ketika nama Eos disebut di hadapan mahkota ini, fajar pertama akan datang."
+"Mahkota Eos," kata Nyx. "Disimpan di Luneth selama seribu tahun, oleh para penjaga yang tidak berani menyebut nama pemiliknya. Ia bukan syarat ritual — hanya pusaka, pengingat bahwa Eos pernah benar-benar ada."
 
 Ferra menatap mahkota itu dengan mata yang berkilau. "Boleh kulihat?"
 

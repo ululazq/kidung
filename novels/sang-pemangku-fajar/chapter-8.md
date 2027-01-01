@@ -9,7 +9,7 @@ Pagi itu, ketika mereka bersiap melanjutkan perjalanan ke Maridel, matahari tida
 
 "Apa ini?" bisik Serena.
 
-"Peredupan Agung," kata Nyx, dan untuk pertama kalinya, suaranya bergetar. "Malcor telah memulainya."
+"Peredupan Agung," kata Nyx, dan untuk pertama kalinya, suaranya bergetar. "Yang kita lihat di Solaris baru permulaannya. Sekarang ia memasuki tahap penuhnya."
 
 "Secepat ini?"
 
@@ -53,7 +53,7 @@ Mereka meninggalkan desa itu dengan anak kecil yang tersenyum di belakang mereka
 
 "Kau tahu," kata Serena pelan, ketika mereka berjalan menjauh, "kau melakukan ini di setiap desa. Menyalakan fajar setiap orang yang kau temui. Tidakkah itu melelahkan?"
 
-"Tidak." Caelen menatap jalan di depannya. "Itulah hal yang aneh tentang fajar, Serena. Setiap fajar yang kuselakan tidak membuatku lebih lelah — ia membuatku lebih terang. Seperti lentera: satu lentera tidak menjadi redup karena menyalakan lentera lain. Ia hanya... berbagi."
+"Tidak." Caelen menatap jalan di depannya. "Itulah hal yang aneh tentang fajar, Serena. Setiap fajar yang kunyalakan tidak membuatku lebih lelah — ia membuatku lebih terang. Seperti lentera: satu lentera tidak menjadi redup karena menyalakan lentera lain. Ia hanya... berbagi."
 
 "Dan tidak pernah kehilangan apa pun?"
 
@@ -73,7 +73,7 @@ Pria itu mengenakan jubah hitam, dan di matanya, ada kegelapan yang begitu pekat
 
 Caelen merasakan dingin merambat di punggungnya. "Malcor."
 
-"Kau bisa memanggilku begitu." Malcor tersenyum. "Atau kau bisa memanggilku dengan nama yang lebih jujur: orang yang telah menunggu seribu tahun untuk malam yang abadi."
+"Kau bisa memanggilku begitu." Malcor tersenyum. "Atau kau bisa memanggilku dengan nama yang lebih jujur: orang yang telah menunggu malam yang abadi."
 
 "Kau datang untuk membunuhku?"
 
@@ -125,7 +125,7 @@ Caelen diam lama. Lalu, pelan, ia berkata: "Ada. Ada bagian dari diriku yang tak
 
 "Dan jawabanmu?"
 
-"Jawabanku adalah ini." Caelen menatapnya. "Brann mati dengan senyum di wajahnya — bukan karena ia menang, tetapi karena ia berharap sampai akhir. Dane berdiri di jalan setapak dengan tombaknya, sendirian, terluka, tetapi menyala dari dalam. Kalau mereka berhenti berharap, mereka mungkin masih hidup — tetapi mereka akan hidup sebagai orang yang berbeda. Sebagai orang yang sudah mati di dalam."
+"Jawabanku adalah ini." Caelen menatapnya. "Brann mati sambil berharap sampai akhir — bukan karena ia menang, tetapi karena ia tidak berhenti percaya. Dane berdiri di jalan setapak dengan tombaknya, sendirian, terluka, tetapi menyala dari dalam. Kalau mereka berhenti berharap, mereka mungkin masih hidup — tetapi mereka akan hidup sebagai orang yang berbeda. Sebagai orang yang sudah mati di dalam."
 
 "Jadi harapan—"
 

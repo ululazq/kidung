@@ -49,7 +49,7 @@ Dan para Pemangku di belakangnya mulai menyebut nama itu — masing-masing denga
 
 "Eos," kata Terna, dengan cahaya hijau.
 
-Tujuh cahaya. Tujuh Pemangku. Dan di tengah mereka, Caelen berdiri dengan cahaya yang bukan miliknya — cahaya fajar, cahaya Eos — yang menyala dari dalam kitab itu, dari dalam lentera yang telah lama padam, dari dalam setiap hati yang telah ia salakan sepanjang perjalanan.
+Tujuh cahaya. Tujuh Pemangku. Dan di tengah mereka, Caelen berdiri dengan cahaya yang bukan miliknya — cahaya fajar, cahaya Eos — yang menyala dari dalam kitab itu, dari dalam lentera yang telah lama padam, dari dalam setiap hati yang telah ia nyalakan sepanjang perjalanan.
 
 "EOS!"
 
@@ -121,7 +121,7 @@ Caelen menoleh. Serena berdiri di sampingnya, dengan cahaya merah muda yang masi
 
 "Aku tidak bebas karena kontrakku terputus. Aku tidak bebas karena Velmora runtuh. Aku bebas karena aku memilih untuk bebas." Serena menatapnya. "Dan aku memilih itu karena kau menunjukkan padaku bahwa ada cara lain."
 
-Caelen menatapnya lama. Di dalam dadanya, cahaya kedua itu berdenyut — bukan dengan kekuatan, tetapi dengan sesuatu yang lain. Sesuatu yang tidak perlu disalakan untuk menjadi nyata.
+Caelen menatapnya lama. Di dalam dadanya, cahaya kedua itu berdenyut — bukan dengan kekuatan, tetapi dengan sesuatu yang lain. Sesuatu yang tidak perlu dinyalakan untuk menjadi nyata.
 
 "Serena," katanya pelan. "Ada satu hal yang ingin kutanyakan padamu."
 
@@ -151,7 +151,7 @@ Di bawah mereka, di kaki menara, para Pemangku berkumpul — Barok, Mara, Nyx, O
 
 "Dan tempa," kata Ferra. "Aku belum pernah menempa sesuatu untuk dibangun. Aku ingin mencobanya."
 
-Di kejauhan, di cakrawala, matahari terus naik — fajar yang pertama, fajar yang telah ditunggu selama seribu tahun. Dan di bawah cahayanya, tujuh Pemangku dan satu penjaga kuil berdiri bersama — musuh-musuh yang telah menjadi teman, orang-orang asing yang telah menjadi keluarga — dan menatap hari yang baru.
+Di kejauhan, di cakrawala, matahari terus naik — fajar yang pertama, fajar yang telah ditunggu selama seribu tahun. Dan di bawah cahayanya, tujuh cahaya, Pemangku Fajar, dan satu penjaga kuil berdiri bersama — musuh-musuh yang telah menjadi teman, orang-orang asing yang telah menjadi keluarga — dan menatap hari yang baru.
 
 "Ada satu hal yang ingin kutanyakan," kata Nyx, menatap langit yang terang. "Tentang Malcor. Tentang fajar yang dinyalakan di dalam dirinya."
 
@@ -161,7 +161,7 @@ Di kejauhan, di cakrawala, matahari terus naik — fajar yang pertama, fajar yan
 
 Caelen menatap Malcor — lelaki tua yang berdiri sedikit terpisah, dengan cahaya yang masih menyala di dadanya, menatap kuil yang telah lama runtuh.
 
-"Karena ia menyimpan lentera itu," kata Caelen. "Lentera tua di kamarnya. Selama tiga puluh tahun, ia bisa saja menghancurkannya — tetapi ia tidak. Ia menyimpannya, seperti orang menyimpan sesuatu yang tidak berani ia buang." Ia tersenyum. "Fajar tidak pernah benar-benar padam, Nyx. Ia hanya menunggu. Bahkan di dalam hati orang yang paling gelap sekalipun."
+"Karena ia menyimpan lentera itu," kata Caelen. "Lentera tua peninggalan kuil Eos. Selama tiga puluh tahun, ia bisa saja menghancurkannya — tetapi ia tidak. Ia menyimpannya, seperti orang menyimpan sesuatu yang tidak berani ia buang." Ia tersenyum. "Fajar tidak pernah benar-benar padam, Nyx. Ia hanya menunggu. Bahkan di dalam hati orang yang paling gelap sekalipun."
 
 "Bahkan di dalam hatiku?"
 
@@ -179,4 +179,4 @@ Fajar tidak meminta apa pun.
 
 Ia hanya datang — dan kali ini, ia datang untuk semua orang.
 
-Di bawah cahaya fajar pertama itu, di puncak menara yang telah runtuh, tujuh Pemangku dan satu penjaga kuil berdiri bersama — dan menatap hari yang baru, hari yang tidak lagi menakutkan.
+Di bawah cahaya fajar pertama itu, di puncak menara yang telah runtuh, tujuh cahaya, Pemangku Fajar, dan satu penjaga kuil berdiri bersama — dan menatap hari yang baru, hari yang tidak lagi menakutkan.

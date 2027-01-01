@@ -135,7 +135,7 @@ Barok berdiri di depan prajurit-prajuritnya, menahan api itu dengan tubuhnya —
 
 "LARI!" teriaknya pada Caelen dan Serena. "Ke arah utara! Ke Luneth! Cari Pemangku Bulan!"
 
-Caelen menatapnya — Barok, yang baru saja ia salakan, yang kini berdiri di antara api dan orang-orangnya.
+Caelen menatapnya — Barok, yang baru saja ia nyalakan, yang kini berdiri di antara api dan orang-orangnya.
 
 "Aku tidak akan meninggalkanmu—"
 
@@ -153,7 +153,7 @@ Malam itu, di sebuah lereng di sebelah utara Krag, Caelen duduk di bawah batu be
 
 "Aku tidak tahu." Serena duduk di sampingnya. "Tapi aku tahu satu hal: ia bertarung sebagai dirinya sendiri. Bukan sebagai pedang. Sebagai pelindung. Dan itu — itu lebih dari yang ia miliki selama dua puluh tahun."
 
-"Kenapa setiap fajar yang kuselakan harus dibayar dengan nyawa?" Caelen menggenggam tangannya sendiri. "Brann. Dane. Sekarang Barok. Semua orang yang kusentuh... mereka selalu berakhir di antara api dan aku."
+"Kenapa setiap fajar yang kunyalakan harus dibayar dengan nyawa?" Caelen menggenggam tangannya sendiri. "Brann. Dane. Sekarang Barok. Semua orang yang kusentuh... mereka selalu berakhir di antara api dan aku."
 
 "Kau tidak menyalakan mereka untuk mati, Caelen." Serena menatapnya. "Kau menyalakan mereka supaya mereka bisa hidup — hidup sebagai diri mereka sendiri. Dan kalau mereka memilih untuk mempertahankan hidup itu dengan nyawa mereka, itu adalah pilihan mereka — bukan harga yang kau minta."
 
