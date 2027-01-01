@@ -14,7 +14,7 @@ Di sepanjang Jalan Pintu Besar, spanduk-spanduk baru tergantung di tiang-tiang l
 > *Gratis. Untuk Semua. Untuk Ketenangan.*
 > *Lupa Corp — Wellness untuk Jiwa Modern*
 
-Nadia berdiri di depan toko, menatap spanduk itu, dan merasakan sesuatu yang dingin menjalar dari tengkuknya ke punggungnya — dingin yang tidak ada hubungannya dengan suhu udara pagi. Dingin yang ia kenal. Dingin yang sama yang ia rasakan ketika pertama kali membuka guci Tuan Lupa dan menemukan sesuatu yang bernapas di dalamnya.
+Nadia berdiri di depan toko, menatap spanduk itu, dan merasakan sesuatu yang dingin menjalar dari tengkuknya ke punggungnya — dingin yang tidak ada hubungannya dengan suhu udara pagi. Dingin yang ia kenal. Dingin yang sama yang ia rasakan ketika pertama kali melihat guci Tuan Lupa dan merasakan sesuatu yang bernapas di dalamnya.
 
 "Festival," bisiknya. "Kecil benar. Mereka benar-benar meluncurkannya."
 
@@ -323,13 +323,13 @@ takut, lebih daripada tenda-tenda putih itu.
 "Berapa?" tanya Nadia.
 
 Kecil mengangkat bahu kecilnya. "Tidak bisa kuhitung. Yang di gang
-sempit tadi sudah Dim waktu kita lewat. Yang di dekat panggung…" Ia
+sempit tadi sudah Ghost waktu kita lewat. Yang di dekat panggung…" Ia
 berhenti. "Ada yang berhenti di tengah kalimat, Nadia. Ia sedang bilang
 namanya sendiri, lalu tidak ingat lanjutannya."
 
 Genta meletakkan tiga gelas di lantai, karena meja penuh guci. Ia
 menyebutkan angkanya tanpa diminta, seperti biasa. "Sesi pertama mulai
-pukul sembilan lewat empat. Kursi yang terlihat dari pagar belakang ada
+pukul sepuluh. Kursi yang terlihat dari pagar belakang ada
 empat puluh delapan. Kalau satu sesi empat menit dan mereka jalan terus
 sampai pukul enam sore, itu lebih dari enam ribu orang hanya di
 alun-alun. Belum cabang lain. Belum kota lain."

@@ -9,17 +9,17 @@ Ia bukan orang yang percaya kebetulan. Jurnalis investigasi dengan memori fotogr
 
 Dan dalam tiga hari terakhir, kekacauan itu punya nama: fenomena jam berhenti.
 
-Tiga hari lalu, pukul 14:47, semua jam tangan di Kota Tua berhenti. Bukan jam dinding. Bukan jam di ponsel. Hanya jam tangan — arloji, jam tangan digital, jam tangan anak-anak dengan gambar robot. Semua berhenti pada angka yang sama: 14:47. Selama enam menit penuh. Lalu semua berjalan lagi, seperti tidak terjadi apa-apa.
+Tiga hari lalu, pukul 14:47, semua jam di Kota Tua berhenti. Jam dinding, jam di ponsel, arloji, jam tangan digital, jam tangan anak-anak dengan gambar robot. Semua berhenti pada angka yang sama: 14:47. Selama enam menit penuh. Lalu semua berjalan lagi, seperti tidak terjadi apa-apa.
 
 Tidak ada penjelasan ilmiah. Tidak ada gangguan magnetik. Tidak ada pemadaman listrik. Hanya... enam menit ketika waktu berhenti untuk arloji.
 
-Genta sudah mewawancarai tujuh belas saksi. Tukang jam di Pasar Senen yang arlojinya berhenti tepat saat ia sedang memperbaiki arloji orang. Siswi SMA yang jam tangannya berhenti di tengah ujian matematika — ia bilang enam menit itu terasa seperti enam jam. Pasangan muda yang baru pertama kali bertemu di halte bus, jam mereka berhenti, dan mereka tertawa karena mengira takdir sedang memberi isyarat.
+Genta sudah mewawancarai tujuh belas saksi. Tukang jam di Pasar Senen yang arlojinya berhenti tepat saat ia sedang memperbaiki arloji orang. Siswi SMA yang jam tangannya berhenti di tengah ujian matematika — ia bilang enam menit itu terasa seperti enam jam. Pasangan muda yang sudah dua bulan berkencan dan bertemu di halte bus, jam mereka berhenti, dan mereka tertawa karena mengira takdir sedang memberi isyarat.
 
 Tujuh belas saksi. Tujuh belas cerita. Dan tidak satu pun dari mereka bisa menjelaskan kenapa.
 
 Kecuali satu kesamaan yang membuat Genta terus menggali: semua saksi bilang enam menit itu terasa seperti kehilangan. Bukan kehilangan waktu — kehilangan sesuatu yang lebih dalam, sesuatu yang tidak bisa mereka tunjuk dengan jari. Tukang jam itu bilang ia merasa seperti kehilangan teman lama. Seorang ibu bilang ia merasa seperti lupa mematikan kompor di rumah, padahal ia sudah memeriksa tiga kali. Seorang anak SD bilang ia merasa seperti namanya dipanggil dari kejauhan, padahal tidak ada yang memanggil. Genta menuliskan semua itu. Tidak ada yang menjelaskan apa pun — tapi Genta belajar sejak lama bahwa saksi yang bingung kadang lebih jujur daripada saksi yang yakin.
 
-Tapi Genta bisa. Atau setidaknya, Genta punya satu petunjuk: sebuah toko tua di ujung Jalan Melati, dengan papan nama miring yang bertuliskan "Toko Guci Malam", yang tutup selama bertahun-tahun — dan tiba-tiba dibuka kembali tiga hari lalu, oleh seorang perempuan muda yang tidak pernah dilihat siapa pun sebelumnya.
+Tapi Genta bisa. Atau setidaknya, Genta punya satu petunjuk: sebuah toko tua di ujung Jalan Melati, dengan papan nama miring yang bertuliskan "Toko Guci Malam", yang baru dibuka kembali tiga hari lalu, oleh seorang perempuan muda yang tidak pernah dilihat siapa pun sebelumnya.
 
 Jalan Melati sore itu berbau gorengan dan knalpot, seperti semua jalan lain di Kota Tua. Tapi ada satu hal yang berbeda: di depan toko itu, udara terasa lebih dingin. Bukan dingin yang bisa diukur dengan termometer — dingin yang dirasakan di tengkuk, dingin yang sama seperti ketika ia berdiri di koridor rumah sakit sepuluh tahun lalu, menunggu sesuatu yang tidak ingin ia tunggu. Genta tidak percaya pada firasat. Ia percaya pada data. Tapi data tidak bisa menjelaskan kenapa tengkuknya merinding setiap kali ia melewati toko ini.
 
@@ -37,7 +37,7 @@ Genta mengeluarkan ponselnya, membuka aplikasi catatan, dan mulai mengetik:
 
 Ia berhenti mengetik. Menatap toko itu. Sesuatu yang lain. Genta tidak percaya pada "sesuatu yang lain". Ia percaya pada fakta, pada data, pada jejak kaki di lumpur dan sidik jari di kaca. Ia percaya pada hal-hal yang bisa diukur, dicatat, dan dibuktikan.
 
-Tapi ia juga percaya pada satu hal yang tidak bisa dijelaskan oleh sains: ibunya. Wajah ibunya. Suara ibunya. Malam ketika ibunya pergi ke rumah sakit dan tidak pernah kembali. Genta ingat semua detailnya — warna lantai rumah sakit yang abu-abu kehijauan, nama perawat yang menyambutnya di pintu masuk, Suharti, suara sepatu di koridor yang bergema seperti palu di kayu, bahkan bau alkohol di udara yang bercampur dengan bau bunga di meja resepsionis. Ia ingat cara ibunya menggenggam tangannya di ruang tunggu — genggaman yang hangat, sedikit lembap, dengan cincin di jari manis yang selalu ia putar-putar ketika gugup. Ia ingat kalimat terakhir ibunya: "Jangan takut, Genta. Ibu cuma pergi sebentar." Ia ingat segalanya. Setiap hari, selama sepuluh tahun.
+Tapi ia juga percaya pada satu hal yang tidak bisa dijelaskan oleh sains: ibunya. Wajah ibunya. Suara ibunya. Malam ketika ibunya pergi ke rumah sakit dan tidak pernah kembali. Genta ingat semua detailnya — warna lantai rumah sakit yang abu-abu kehijauan, nama perawat yang menyambutnya di pintu masuk, Bu Ratna, suara sepatu di koridor yang bergema seperti palu di kayu, bahkan bau alkohol di udara yang bercampur dengan bau bunga di meja resepsionis. Ia ingat cara ibunya menggenggam tangannya di ruang tunggu — genggaman yang hangat, sedikit lembap, dengan cincin di jari manis yang selalu ia putar-putar ketika gugup. Ia ingat kalimat terakhir ibunya: "Jangan takut, Genta. Ibu cuma pergi sebentar." Ia ingat segalanya. Setiap hari, selama sepuluh tahun.
 
 Ia juga ingat hal-hal yang tidak ingin ia ingat: bahwa kalimat itu bohong, bahwa ibunya pergi lebih lama dari "sebentar", bahwa selama sepuluh tahun ia bangun setiap pagi dengan harapan yang sama dan kecewa yang sama. Kamera di kepalanya merekam semuanya — dan tidak pernah berhenti memutar ulang.
 
@@ -75,7 +75,7 @@ Nadia merasakan sesuatu yang dingin merayap di punggungnya. Ia menatap pria itu 
 
 Nadia membeku. "Kau tahu nama nenekku?"
 
-"Rukmini Wulandari. Pemilik Toko Guci Malam sejak 1987. Tutup tahun 2019 — sakit, lalu meninggal tahun lalu." Genta menutup buku catatannya. "Aku menulis berita duka untuknya. Berita lokal, kecil, halaman belakang. Tapi aku ingat semua yang kutulis. Itu... kebiasaan."
+"Rukmini Wulandari. Pemilik Toko Guci Malam sejak 1987. Meninggal tiga hari lalu." Genta menutup buku catatannya. "Aku menulis berita duka untuknya. Berita lokal, kecil, halaman belakang. Tapi aku ingat semua yang kutulis. Itu... kebiasaan."
 
 Hening.
 
@@ -353,11 +353,11 @@ Malam itu, Nadia menutup toko lebih awal.
 
 Ia duduk di meja, membuka buku catatan neneknya, dan menulis di halaman kosong pertama:
 
-*Hari ke-4. Dua pengunjung: jurnalis yang tidak bisa melupakan, dan pria tanpa bayangan dari Lupa Corp. Aku tidak tahu mana yang lebih aneh. Tapi aku tahu satu hal: Lupa Corp tahu tentang tokoku. Mereka tahu tentang nenekku. Dan mereka menawarkan untuk menghapus ingatanku.*
+*Malam ini. Dua pengunjung: jurnalis yang tidak bisa melupakan, dan pria tanpa bayangan dari Lupa Corp. Aku tidak tahu mana yang lebih aneh. Tapi aku tahu satu hal: Lupa Corp tahu tentang tokoku. Mereka tahu tentang nenekku. Dan mereka menawarkan untuk menghapus ingatanku.*
 
 *Nenek, apa yang kau sembunyikan dari mereka?*
 
-Ia menutup buku itu, menatap rak-rak guci yang bernapas pelan dalam kegelapan. Di luar, di bawah lampu jalan yang berkedip, sebuah mobil hitam dengan logo Lupa Corp — lingkaran dengan garis putus di tengahnya — meluncur pelan melewati toko, lalu menghilang di tikungan.
+Ia menutup buku itu, menatap rak-rak guci yang bernapas pelan dalam kegelapan. Di luar, di bawah lampu jalan yang berkedip, sebuah mobil hitam dengan logo Lupa Corp — lingkaran utuh dengan garis tipis di tengahnya — meluncur pelan melewati toko, lalu menghilang di tikungan.
 
 Di dalam toko, guci-guci berdenyut pelan. Seperti jantung yang berdetak lebih cepat.
 

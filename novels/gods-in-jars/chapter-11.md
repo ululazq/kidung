@@ -40,7 +40,7 @@ Lobi itu lebih besar dari yang terlihat dari luar. Jauh lebih besar. Lantainya m
 Di sudut, sebuah papan nama kecil di atas meja resepsionis:
 
 *SELAMAT DATANG DI LUPA CORP*
-*Kami membantumu melupakan yang menyakitkan.*
+*Kami membantu Anda melupakan yang menyakitkan.*
 
 Tidak ada resepsionis. Kursinya kosong. Nampan kopinya masih mengepul — tapi tidak ada yang meminumnya.
 
@@ -204,7 +204,7 @@ Suara-suara.
 
 Ribuan suara. Bisikan-bisikan yang saling menimpa, yang saling mengisi, yang membentuk paduan suara yang tidak Nadia kenali. Suara-suara itu berbicara tentang hal-hal yang dilupakan manusia: nama-nama yang tidak lagi diingat, wajah-wajah yang tidak lagi dikenal, perasaan-perasaan yang sudah dibuang.
 
-"Ini yang kulakukan setiap hari," kata Tuan Lupa, berjalan mendekati mesin itu. "Aku mengumpulkan energi pemudaran. Dari klinik-klinikku. Dari festival-festivalku. Dari air minum yang kudistribusikan. Dan aku menggunakannya untuk membantu manusia."
+"Ini yang kulakukan setiap hari," kata Tuan Lupa, berjalan mendekati mesin itu. "Aku mengumpulkan energi pemudaran. Dari klinik-klinikku. Dari festival-festivalku. Dan aku menggunakannya untuk membantu manusia."
 
 "Membantu mereka melupakan?"
 

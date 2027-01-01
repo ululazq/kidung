@@ -9,7 +9,7 @@ Buku itu tebal — lebih tebal dari yang terlihat. Sampul kulitnya lusuh, jahita
 
 Buku ini bukan catatan belanja. Bukan novel. Bukan buku harian.
 
-Ini adalah daftar nama. Ratusan nama. Setiap nama ditulis dengan tulisan tangan yang sama — tinta biru yang sudah pudar, tulisan miring ke kanan — diikuti oleh keterangan yang mengikuti pola tertentu: domain, ritual, tahap, dan catatan kecil di margin.
+Ini adalah daftar nama. Puluhan nama. Setiap nama ditulis dengan tulisan tangan yang sama — tinta biru yang sudah pudar, tulisan miring ke kanan — diikuti oleh keterangan yang mengikuti pola tertentu: domain, ritual, tahap, dan catatan kecil di margin.
 > *Dewa Payung Rusak. Domain: payung yang tidak bisa diperbaiki lagi — dan orang-orang yang tetap memegangnya. Ritual: dupa + cerita hujan. Tiga puluh tahun di guci. Masih Faint. Masih bertahan.*
 
 > *Dewa Kaus Kaki Hilang. Domain: kaus kaki yang hilang di antara cucian — satu dari sepasang. Ritual: dupa + cerita mesin cuci. Tidak pernah kuat. Sekarang Dim. Khawatir.*
@@ -188,9 +188,9 @@ Nadia duduk di lantai toko. Perlahan. Seperti orang yang baru saja dipukul di ul
 
 "Untuk berapa banyak dewa?"
 
-Kecil menunduk. "Ratusan. Mungkin tiga ratus. Mungkin lebih."
+Kecil menunduk. "Empat puluh tujuh yang tersisa."
 
-Nadia menatap buku catatan di meja — ratusan halaman, ratusan nama, ratusan ritual. Lalu ia menatap guci-gucinya.
+Nadia menatap buku catatan di meja — puluhan halaman, puluhan nama, puluhan ritual. Lalu ia menatap guci-gucinya.
 
 "Tiga puluh tahun," gumamnya. "Berapa banyak yang dia lupakan?"
 

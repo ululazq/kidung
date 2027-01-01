@@ -207,7 +207,7 @@ Alarm masih berbunyi — sirene yang naik turun, merah yang berputar di langit-l
 
 "Yah, kita salah pikir."
 
-Nadia menatap guci-guci stainless steel di rak. Tujuh belas guci. Tujuh belas makhluk yang terjebak di dalam baja dingin, lemah, menunggu untuk dilupakan. Ia menarik napas — udara ruangan itu terasa seperti logam, dingin dan tajam di tenggorokan — lalu ia berjalan ke rak terdekat dan mulai menghitung dalam hati.
+Nadia menatap guci-guci stainless di rak. Tujuh belas guci. Tujuh belas makhluk yang terjebak di dalam baja dingin, lemah, menunggu untuk dilupakan. Ia menarik napas — udara ruangan itu terasa seperti logam, dingin dan tajam di tenggorokan — lalu ia berjalan ke rak terdekat dan mulai menghitung dalam hati.
 
 "Genta," kata Nadia. "Bisakah kau membuka guci itu?"
 
@@ -321,7 +321,7 @@ Nadia merasakan sesuatu yang dingin mengalir di punggungnya. "Siapa kau?"
 
 "Itu bukan urusanmu."
 
-"Bukan." Tuan Lupa mengangguk. "Tapi izinkan aku memberi sedikit informasi gratis: Klinik ini punya tiga puluh cabang di seluruh Indonesia. Setiap cabang, setiap hari, menampung rata-rata lima ratus ingatan yang dilupakan pasien. Itu dua ratus lima puluh ribu ingatan per hari. Satu setengah juta per minggu."
+"Bukan." Tuan Lupa mengangguk. "Tapi izinkan aku memberi sedikit informasi gratis: Klinik ini punya tiga puluh cabang di seluruh Indonesia. Setiap cabang, setiap hari, menampung rata-rata lima ratus ingatan yang dilupakan pasien. Itu lima belas ribu ingatan per hari. Lebih dari seratus ribu per minggu."
 
 Genta merasakan bulu kuduknya berdiri. "Apa yang kau lakukan dengan ingatan-ingatan itu?"
 
@@ -429,7 +429,7 @@ Mereka melangkah jauh dari gedung itu, ke jalan sempit, trotoar sepi, tempat kop
 
 Di toko, Nadia meletakkan Dewa Kaus Kaki di atas meja. Makhluk kecil itu berguling-guling, menatap sekeliling dengan dua mata yang penuh rasa ingin tahu, lalu melompat ke rak kedua — rak tempat guci tanah liat kecil dengan sigil lingkaran utuh berdiri, kosong, menunggu.
 
-"Lima belas guci," kata Nadia pelan. "Lima belas dewa. Tapi Tuan Lupa — dia tahu betapa banyak yang kau simpan. Tapi apakah dia tahu berapa yang sudah hilang?"
+"Empat puluh tujuh guci," kata Nadia pelan. "Empat puluh tujuh dewa. Tapi Tuan Lupa — dia tahu betapa banyak yang kau simpan. Tapi apakah dia tahu berapa yang sudah hilang?"
 
 "Hapus satu guci," bisik Kecil dari pinggir meja. "Dan satu domain mati. Jalan di sana tak bisa dikembalikan. Orang yang pernah berjalan tak ingat mereka pernah ada."
 
@@ -451,7 +451,7 @@ Nadia menatap guci hitam tanpa label di rak kelima. "Dia tidak bisa mengira kami
 
 Nadia tak jawab. Pertanyaannya menggema, bersama dengungan ratusan guci di gudang tidur mereka.
 
-"Lima belas dewa," ulang Nadia, "dan satu guci hitam tanpa label. Dan satu Tuan Lupa yang tahu kita datang."
+"Empat puluh tujuh dewa," ulang Nadia, "dan satu guci hitam tanpa label. Dan satu Tuan Lupa yang tahu kita datang."
 
 "Dan kita semua tahu," kata Kecil. "Karena kita butuh saling mengingat. Yang tak teringat — tak ada."
 

@@ -21,15 +21,15 @@ Nadia berhenti menjahit. Menatap guci itu — dan untuk pertama kalinya malam it
 
 "Dulu kau belum siap mendengarnya." Suara itu berdesir lagi, kali ini lebih dekat — dan dari dalam guci, sesuatu muncul: tumpukan kain biru yang menggeliat, dengan dua kancing hitam di tempat yang seharusnya menjadi mata. Ia duduk di tepi guci, menggantungkan "kaki"-nya — dua ujung kain yang tidak pernah sama panjang — dan menatap Nadia dengan kedua kancing itu.
 
-"Kau siap sekarang," kata Dewa Kaus Kaki. "Karena malam ini, aku akan bercerita tentang mesin cuci."
+"Kau siap sekarang," kata Dewa Kaus Kaki Hilang. "Karena malam ini, aku akan bercerita tentang mesin cuci."
 
-Di luar, hujan mulai turun — pelan, ragu-ragu, seperti orang yang tidak yakin mau basah atau tidak. Bau tanah basah merembes masuk melalui celah pintu, bercampur dengan bau kemenyan yang masih menggantung di udara toko. Nadia meletakkan jarumnya, duduk bersila di lantai, dan menatap dewa kaus kaki itu.
+Di luar, hujan mulai turun — pelan, ragu-ragu, seperti orang yang tidak yakin mau basah atau tidak. Bau tanah basah merembes masuk melalui celah pintu, bercampur dengan bau kemenyan yang masih menggantung di udara toko. Nadia meletakkan jarumnya, duduk bersila di lantai, dan menatap Dewa Kaus Kaki Hilang itu.
 
-"Aku lahir dari mesin cuci," kata Dewa Kaus Kaki. "Bukan dari satu mesin. Dari semua mesin. Dari suara putaran yang berputar-putar, dari air sabun yang berputar-putar, dari kaus kaki yang masuk dua dan keluar satu. Manusia tidak pernah mengerti ke mana perginya kaus kaki yang hilang. Mereka mengumpat, mereka membongkar mesin, mereka bertengkar dengan pasangan mereka. Dan di dalam semua kebingungan itu, aku lahir. Aku adalah jawaban dari pertanyaan yang tidak pernah mereka tanyakan dengan benar."
+"Aku lahir dari mesin cuci," kata Dewa Kaus Kaki Hilang. "Bukan dari satu mesin. Dari semua mesin. Dari suara putaran yang berputar-putar, dari air sabun yang berputar-putar, dari kaus kaki yang masuk dua dan keluar satu. Manusia tidak pernah mengerti ke mana perginya kaus kaki yang hilang. Mereka mengumpat, mereka membongkar mesin, mereka bertengkar dengan pasangan mereka. Dan di dalam semua kebingungan itu, aku lahir. Aku adalah jawaban dari pertanyaan yang tidak pernah mereka tanyakan dengan benar."
 
 "Ke mana perginya kaus kaki yang hilang?"
 
-"Ke aku." Dewa Kaus Kaki tertawa — tawa yang berdesir, seperti kain yang berkibar di jemuran. "Mereka tidak hilang, Nadia. Mereka... dijaga. Aku menjaga mereka. Semua kaus kaki yang hilang di dunia ini — yang tersangkut di balik mesin, yang jatuh di belakang lemari, yang dimakan kucing, yang hilang entah ke mana — mereka tidak pergi. Mereka datang kepadaku. Dan aku menyimpannya."
+"Ke aku." Dewa Kaus Kaki Hilang tertawa — tawa yang berdesir, seperti kain yang berkibar di jemuran. "Mereka tidak hilang, Nadia. Mereka... dijaga. Aku menjaga mereka. Semua kaus kaki yang hilang di dunia ini — yang tersangkut di balik mesin, yang jatuh di belakang lemari, yang dimakan kucing, yang hilang entah ke mana — mereka tidak pergi. Mereka datang kepadaku. Dan aku menyimpannya."
 
 "Untuk apa?"
 
@@ -37,43 +37,43 @@ Di luar, hujan mulai turun — pelan, ragu-ragu, seperti orang yang tidak yakin 
 
 Nadia menatapnya. "Dan Lupa Corp?"
 
-Dewa Kaus Kaki diam sejenak. Ketika ia berbicara lagi, suaranya berubah — tidak lagi berdesir, tapi bergetar, seperti kain yang ditarik terlalu kencang.
+Dewa Kaus Kaki Hilang diam sejenak. Ketika ia berbicara lagi, suaranya berubah — tidak lagi berdesir, tapi bergetar, seperti kain yang ditarik terlalu kencang.
 
 "Lupa Corp punya mesin cuci," katanya. "Mungkin kau tidak tahu. Mungkin tidak ada yang tahu. Di belakang klinik-klinik mereka — di ruangan-ruangan bawah tanah yang tidak tercantum di peta — mereka punya tempat pencucian. Bukan untuk pakaian. Untuk... domain."
 
 Nadia merasakan bulu kuduknya berdiri. "Domain?"
 
-"Mesin-mesin itu," kata Dewa Kaus Kaki, "tidak mencuci pakaian. Mereka mencuci keyakinan. Kau memasukkan sesuatu yang penuh — pakaian yang kotor, yang bau, yang sudah dipakai — dan yang keluar adalah sesuatu yang bersih. Kosong. Tanpa sisa. Aku tidak tahu bagaimana mereka membuat mesin itu. Tapi aku tahu rasanya: seperti dimasukkan ke dalam air yang terlalu bersih, dan keluar dengan perasaan bahwa separuh dirimu sudah tidak ada."
+"Mesin-mesin itu," kata Dewa Kaus Kaki Hilang, "tidak mencuci pakaian. Mereka mencuci keyakinan. Kau memasukkan sesuatu yang penuh — pakaian yang kotor, yang bau, yang sudah dipakai — dan yang keluar adalah sesuatu yang bersih. Kosong. Tanpa sisa. Aku tidak tahu bagaimana mereka membuat mesin itu. Tapi aku tahu rasanya: seperti dimasukkan ke dalam air yang terlalu bersih, dan keluar dengan perasaan bahwa separuh dirimu sudah tidak ada."
 
 "Kau... kau pernah di dalam mesin itu?"
 
-"Tidak." Dewa Kaus Kaki menggeleng — gerakan yang aneh untuk tumpukan kain, tapi entah bagaimana terlihat alami. "Kau menyelamatkanku sebelum mereka sempat memasukkanku ke sana. Tapi aku melihatnya. Malam itu, ketika aku dibawa ke ruang panen — ketika aku bangun di dalam guci stainless itu — aku melihat mesin-mesin itu berbaris di dinding. Dan aku melihat guci-guci stainless lainnya."
+"Tidak." Dewa Kaus Kaki Hilang menggeleng — gerakan yang aneh untuk tumpukan kain, tapi entah bagaimana terlihat alami. "Kau menyelamatkanku sebelum mereka sempat memasukkanku ke sana. Tapi aku melihatnya. Malam itu, ketika aku dibawa ke ruang panen — ketika aku bangun di dalam guci stainless itu — aku melihat mesin-mesin itu berbaris di dinding. Dan aku melihat guci-guci stainless lainnya."
 
 Nadia menahan napas.
 
-"Berjajar," lanjut Dewa Kaus Kaki, "sampai ke ujung ruangan. Ratusan. Setiap guci punya label — bukan angka, bukan kode. Nama domain. 'Dewa Kunci yang Hilang.' 'Dewa Janji yang Diingkari.' 'Dewa Uang Kembalian yang Tidak Pernah Tepat.' 'Dewa Rasa Malu di Pagi Hari.' Dan di dalam setiap guci, ada dewa — masih hidup, tapi... dihisap."
+"Berjajar," lanjut Dewa Kaus Kaki Hilang, "sampai ke ujung ruangan. Ratusan. Setiap guci punya label — bukan angka, bukan kode. Nama domain. 'Dewa Kunci yang Hilang.' 'Dewa Janji yang Diingkari.' 'Dewa Uang Kembalian yang Tidak Pernah Tepat.' 'Dewa Rasa Malu di Pagi Hari.' Dan di dalam setiap guci, ada dewa — masih hidup, tapi... dihisap."
 
 "Dihisap?"
 
 "Seperti sedotan di dalam gelas." Suara dewa itu pelan. "Mereka tidak mati, Nadia. Itu yang paling mengerikan. Mereka tidak dimakan, tidak dibunuh, tidak dilupakan. Mereka dikosongkan. Sedikit demi sedikit. Setiap hari, sesuatu keluar dari mereka — bukan keyakinan, bukan energi, tapi sesuatu yang lebih dalam. Ruang. Ruang keyakinan yang mereka pegang. Dan setiap kali ruang itu habis, dewa itu... menyusut."
 
-Nadia membayangkannya: dewa-dewa di dalam guci baja, dikosongkan seperti botol yang dituang. Ia pernah melihat guci stainless itu sendiri — malam ia menyusup ke klinik cabang bersama Genta, malam ia membuka tutup guci milik Dewa Kaus Kaki dan merasakan kehampaan di dalamnya. Tapi malam itu ia pikir yang ia lihat hanyalah tempat penyimpanan. Ia tidak pernah membayangkan prosesnya — sedotan yang menghisap, ruang yang mengalir keluar, dewa yang menyusut seperti balon kempis.
+Nadia membayangkannya: dewa-dewa di dalam guci baja, dikosongkan seperti botol yang dituang. Ia pernah melihat guci stainless itu sendiri — malam ia menyusup ke klinik cabang bersama Genta, malam ia membuka tutup guci milik Dewa Kaus Kaki Hilang dan merasakan kehampaan di dalamnya. Tapi malam itu ia pikir yang ia lihat hanyalah tempat penyimpanan. Ia tidak pernah membayangkan prosesnya — sedotan yang menghisap, ruang yang mengalir keluar, dewa yang menyusut seperti balon kempis.
 
 "Sampai jadi apa?"
 
-"Sampai jadi Ghost," kata Dewa Kaus Kaki. "Aku melihatnya terjadi. Dewa Kunci yang Hilang — ia dulu dewa yang besar, kurasa. Ia menjaga semua kunci yang hilang di kota ini; aku pernah mendengarnya tertawa dari seberang lorong, malam-malam ketika orang-orang menggoyang-goyangkan kunci yang macet dan mengumpat. Tapi di dalam guci itu, ia menyusut. Dari Radiant, ke Faint. Dari Faint, ke Dim. Dari Dim... ia bergumam, 'kunci... kunci... kunci...' — berulang-ulang, seperti mesin yang macet. Dan setiap kali ia bergumam, sesuatu keluar darinya. Seperti udara yang keluar dari balon yang bocor."
+"Sampai jadi Ghost," kata Dewa Kaus Kaki Hilang. "Aku melihatnya terjadi. Dewa Kunci yang Hilang — ia dulu dewa yang besar, kurasa. Ia menjaga semua kunci yang hilang di kota ini; aku pernah mendengarnya tertawa dari seberang lorong, malam-malam ketika orang-orang menggoyang-goyangkan kunci yang macet dan mengumpat. Tapi di dalam guci itu, ia menyusut. Dari Radiant, ke Faint. Dari Faint, ke Dim. Dari Dim... ia bergumam, 'kunci... kunci... kunci...' — berulang-ulang, seperti mesin yang macet. Dan setiap kali ia bergumam, sesuatu keluar darinya. Seperti udara yang keluar dari balon yang bocor."
 
 "Dan kalian berdua — kau dan dia — kalian bisa saling mendengar?"
 
-"Kami bisa merasakan satu sama lain. Di dalam baja itu, semua terasa — dengungan, getaran, rasa sakit. Kami seperti pakaian di jemuran yang sama, tertiup angin yang sama." Dewa Kaus Kaki berhenti, dan untuk sesaat, tumpukan kain biru itu bergetar. "Malam ketiga, ia berhenti bergumam. Aku menunggu. Aku mendengarkan. Tidak ada apa-apa. Kosong. Seperti mesin cuci yang berhenti di tengah putaran. Dan keesokan paginya, mereka membuka gucinya — dan guci itu... bersih. Bukan kosong. Bersih. Seperti tidak pernah ada apa-apa di dalamnya."
+"Kami bisa merasakan satu sama lain. Di dalam baja itu, semua terasa — dengungan, getaran, rasa sakit. Kami seperti pakaian di jemuran yang sama, tertiup angin yang sama." Dewa Kaus Kaki Hilang berhenti, dan untuk sesaat, tumpukan kain biru itu bergetar. "Malam ketiga, ia berhenti bergumam. Aku menunggu. Aku mendengarkan. Tidak ada apa-apa. Kosong. Seperti mesin cuci yang berhenti di tengah putaran. Dan keesokan paginya, mereka membuka gucinya — dan guci itu... bersih. Bukan kosong. Bersih. Seperti tidak pernah ada apa-apa di dalamnya."
 
 Hening. Hujan di luar semakin deras — dan Nadia menyadari bahwa ia sudah berhenti bernapas.
 
-"Lalu aku mengerti," kata Dewa Kaus Kaki. "Mereka tidak makan dewa-dewa itu. Mereka makan ruang yang ditinggalkan dewa-dewa itu. Ketika Dewa Kunci yang Hilang Gone, domainnya tidak ikut mati — domainnya dipanen. Semua keyakinan yang pernah ia pegang — semua kebiasaan manusia yang mencari kunci, semua doa kecil yang diucapkan orang ketika menggoyang-goyangkan kunci yang macet, semua harapan yang menggantung di gantungan kunci di dekat pintu — semua itu tidak menguap. Semua itu mengalir. Ke suatu tempat."
+"Lalu aku mengerti," kata Dewa Kaus Kaki Hilang. "Mereka tidak makan dewa-dewa itu. Mereka makan ruang yang ditinggalkan dewa-dewa itu. Ketika Dewa Kunci yang Hilang Gone, domainnya tidak ikut mati — domainnya dipanen. Semua keyakinan yang pernah ia pegang — semua kebiasaan manusia yang mencari kunci, semua doa kecil yang diucapkan orang ketika menggoyang-goyangkan kunci yang macet, semua harapan yang menggantung di gantungan kunci di dekat pintu — semua itu tidak menguap. Semua itu mengalir. Ke suatu tempat."
 
 "Ke mana?"
 
-Dewa Kaus Kaki menatap Nadia — dua kancing hitam itu, dalam cahaya biru, tiba-tiba terlihat sangat tua.
+Dewa Kaus Kaki Hilang menatap Nadia — dua kancing hitam itu, dalam cahaya biru, tiba-tiba terlihat sangat tua.
 
 "Ke atas," katanya. "Pipa-pipa di ruang panen itu tidak menurun. Mereka naik. Ke lantai paling atas gedung itu. Ke ruangan tempat Tuan Lupa bekerja. Dan di sanalah aku mengerti apa yang sebenarnya terjadi."
 
@@ -81,7 +81,7 @@ Nadia duduk di lantai toko, di antara guci-guci yang bernapas, dan merasakan din
 
 "Tuan Lupa tidak makan dewa untuk energi."
 
-"Ia makan domain," kata Dewa Kaus Kaki. "Setiap domain yang mati — setiap ruang keyakinan yang ditinggalkan manusia — ia serap. Seperti orang yang membeli rumah-rumah kosong di lingkungan yang sedang sekarat, satu per satu, sampai seluruh blok jadi miliknya. Bukan untuk ditinggali. Untuk memastikan tidak ada yang bisa kembali."
+"Ia makan domain," kata Dewa Kaus Kaki Hilang. "Setiap domain yang mati — setiap ruang keyakinan yang ditinggalkan manusia — ia serap. Seperti orang yang membeli rumah-rumah kosong di lingkungan yang sedang sekarat, satu per satu, sampai seluruh blok jadi miliknya. Bukan untuk ditinggali. Untuk memastikan tidak ada yang bisa kembali."
 
 "Kalau begitu, ia tidak perlu memburu dewa-dewa. Ia hanya perlu membuat manusia melupakan. Dan dewa-dewa akan mati dengan sendirinya. Dan setiap kematian — setiap domain yang mati — adalah ruangan kosong yang jatuh ke tangannya."
 
@@ -89,13 +89,13 @@ Nadia duduk di lantai toko, di antara guci-guci yang bernapas, dan merasakan din
 
 "Dan kalau semua domain mati... kalau semua dewa Gone..."
 
-"Yang tersisa hanya satu dewa," kata Dewa Kaus Kaki, dengan suara yang sangat pelan. "Dewa Melupakan. Satu-satunya ruangan yang lampunya masih menyala di gedung yang gelap."
+"Yang tersisa hanya satu dewa," kata Dewa Kaus Kaki Hilang, dengan suara yang sangat pelan. "Dewa Melupakan. Satu-satunya ruangan yang lampunya masih menyala di gedung yang gelap."
 
 Atau — dan di sini suara dewa itu bergetar, seperti kain yang ditarik oleh dua tangan yang berlawanan — "atau tidak ada dewa sama sekali. Mungkin itu yang ia inginkan. Mungkin ia ingin menjadi yang terakhir. Mungkin ia ingin menjadi yang pertama yang berhasil membebaskan manusia dari semua dewa. Aku tidak tahu, Nadia. Aku hanya tahu satu hal: ia sabar. Ia sudah menunggu tiga puluh tahun. Dan ia tidak akan berhenti."
 
 "Kau tidak pernah memikirkan itu sebelumnya?" tanya Nadia. "Bahwa ia mungkin membebaskan manusia dari dewa?"
 
-Dewa Kaus Kaki diam sejenak. "Aku memikirkannya setiap malam," katanya akhirnya. "Ketika aku masih di dalam guci stainless itu, ketika aku mendengar dewa-dewa lain menyusut satu per satu, aku bertanya pada diriku sendiri: kalau aku bisa memilih — kalau aku bisa membuat semua manusia bebas dari semua keyakinan, bebas dari semua beban, bebas dari kami — apakah aku akan melakukannya?"
+Dewa Kaus Kaki Hilang diam sejenak. "Aku memikirkannya setiap malam," katanya akhirnya. "Ketika aku masih di dalam guci stainless itu, ketika aku mendengar dewa-dewa lain menyusut satu per satu, aku bertanya pada diriku sendiri: kalau aku bisa memilih — kalau aku bisa membuat semua manusia bebas dari semua keyakinan, bebas dari semua beban, bebas dari kami — apakah aku akan melakukannya?"
 
 "Dan jawabanmu?"
 
@@ -105,11 +105,11 @@ Nadia tidak menjawab. Di dalam dadanya, pertanyaan itu menggantung — pertanyaa
 
 ---
 
-Setelah Dewa Kaus Kaki selesai bercerita, Nadia tidak bisa tidur.
+Setelah Dewa Kaus Kaki Hilang selesai bercerita, Nadia tidak bisa tidur.
 
 Ia duduk di meja toko dengan Catatan Altar terbuka di pangkuannya, dan lampu bohlam tunggal di langit-langit berdengung pelan — dengung yang sama seperti dengungan guci-guci di rak, seperti paduan suara yang tidak pernah benar-benar berhenti. Bau kertas tua dan minyak tanah naik dari halaman-halaman yang menguning, dan Nadia membaliknya dengan hati-hati, seperti orang yang mengunjungi makam.
 
-Ia sudah membaca halaman-halaman ini sebelumnya. Tapi malam ini, dengan cerita Dewa Kaus Kaki masih menggantung di telinganya, halaman-halaman itu berbicara dengan suara yang berbeda.
+Ia sudah membaca halaman-halaman ini sebelumnya. Tapi malam ini, dengan cerita Dewa Kaus Kaki Hilang masih menggantung di telinganya, halaman-halaman itu berbicara dengan suara yang berbeda.
 
 > *Dewa Telepon Koin. Di puncaknya, tahun 1990-an, ia makan dari jutaan koin yang jatuh ke lubang telepon setiap hari... Orang-orang tidak berdoa ke telepon. Tapi mereka berharap. Dan harapan — harapan itu rasa yang sama dengan doa.*
 >
@@ -143,7 +143,7 @@ Guci itu tidak menjawab. Tapi Nadia merasa, daripada mendengar, bahwa sesuatu di
 
 Genta datang keesokan malamnya, basah kuyup, dengan buku catatan yang ia lindungi dari hujan dengan jaketnya.
 
-"Aku dengar dari Mbok Darmi," katanya, meletakkan buku itu di meja dengan hati-hati. "Katanya Dewa Kaus Kaki bercerita. Katanya kau perlu orang yang bisa diajak berpikir."
+"Aku dengar dari Mbok Darmi," katanya, meletakkan buku itu di meja dengan hati-hati. "Katanya Dewa Kaus Kaki Hilang bercerita. Katanya kau perlu orang yang bisa diajak berpikir."
 
 "Aku perlu orang yang bisa diajak berdebat," kata Nadia. "Ada bedanya."
 
@@ -155,7 +155,7 @@ Genta menghentikan gerakannya — tangan yang sedang mengeringkan rambutnya deng
 
 "Aku tidak pernah lebih serius." Nadia menunjuk kursi di depannya. "Duduk. Kau akan butuh waktu lama."
 
-Malam itu, di lantai toko yang berbau tanah liat dan kemenyan, dengan hujan yang mengguyur atap seng di atas kepala mereka, Nadia menceritakan semuanya — cerita Dewa Kaus Kaki tentang mesin cuci, tentang guci-guci stainless, tentang domain yang dipanen, tentang pipa-pipa yang mengalir ke atas. Genta mendengarkan tanpa menyela, mencatat dengan pensil yang ujungnya sudah tumpul, dan ketika Nadia selesai, ia duduk diam untuk waktu yang lama.
+Malam itu, di lantai toko yang berbau tanah liat dan kemenyan, dengan hujan yang mengguyur atap seng di atas kepala mereka, Nadia menceritakan semuanya — cerita Dewa Kaus Kaki Hilang tentang mesin cuci, tentang guci-guci stainless, tentang domain yang dipanen, tentang pipa-pipa yang mengalir ke atas. Genta mendengarkan tanpa menyela, mencatat dengan pensil yang ujungnya sudah tumpul, dan ketika Nadia selesai, ia duduk diam untuk waktu yang lama.
 
 "Jadi," katanya akhirnya, "Tuan Lupa tidak makan dewa untuk energi. Ia makan ruang keyakinan mereka. Dan ia membuat manusia melupakan supaya ruang-ruang itu terus kosong."
 
@@ -213,7 +213,7 @@ Nadia menoleh. "Kecil—"
 
 Genta menatap bocah itu. "Kau bilang 'kami.'"
 
-"Ya." Kecil menunduk, memegang payung rusaknya. "Aku, Dewa Kaus Kaki, Dewa Pasar Malam, Dewa Antrian, semua yang tersisa di rak-rak ini. Kami semua. Ketika Tuan Lupa membuat manusia melupakan, ia tidak hanya menghapus luka mereka — ia menghapus kami. Satu per satu. Pelan-pelan. Dan tidak ada yang bertanya kepada kami apakah kami mau mati."
+"Ya." Kecil menunduk, memegang payung rusaknya. "Aku, Dewa Kaus Kaki Hilang, Dewa Pasar Malam, Dewa Antrian, semua yang tersisa di rak-rak ini. Kami semua. Ketika Tuan Lupa membuat manusia melupakan, ia tidak hanya menghapus luka mereka — ia menghapus kami. Satu per satu. Pelan-pelan. Dan tidak ada yang bertanya kepada kami apakah kami mau mati."
 
 Hening. Hujan berhenti sepenuhnya — dan dalam keheningan yang tiba-tiba, dengungan guci-guci itu terdengar seperti jantung yang berdetak di dalam tanah.
 
@@ -299,7 +299,7 @@ Nadia menatap guci itu. Lalu menatap kertas itu. Lalu, dengan kejernihan yang me
 
 Neneknya gagal karena ia tidak mengerti. Ia mengira Tuan Lupa memakan dewa-dewa untuk kekuatan — dan ia menyimpannya, memberinya ritual, memberinya cerita, memberinya keyakinan. Ia memberi makan dewa kelaparan tanpa tahu apa yang sebenarnya ia lapar. Dan ketika Tuan Lupa kabur — ketika tiga dewa Gone dalam satu malam — neneknya menyalahkan dirinya sendiri. Ia menulis "Aku gagal" dan menyembunyikannya di dalam kaleng, di dalam laci, di dalam meja, karena ia tidak bisa memaafkan dirinya sendiri.
 
-Tapi kalau cerita Dewa Kaus Kaki benar — kalau Tuan Lupa tidak makan dewa untuk energi, tapi memanen domain — maka kegagalan neneknya bukan di malam itu. Kegagalan neneknya adalah: ia tidak pernah bertanya mengapa.
+Tapi kalau cerita Dewa Kaus Kaki Hilang benar — kalau Tuan Lupa tidak makan dewa untuk energi, tapi memanen domain — maka kegagalan neneknya bukan di malam itu. Kegagalan neneknya adalah: ia tidak pernah bertanya mengapa.
 
 Kenapa Tuan Lupa lapar? Kenapa ia tidak pernah kenyang? Kenapa ia kabur setelah tiga puluh tahun disimpan dengan baik?
 

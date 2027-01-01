@@ -228,7 +228,7 @@ Nadia diam lama. Lalu ia berdiri, berjalan ke meja, dan mengambil buku catatan n
 Halaman-halaman berikutnya berisi daftar. Bukan daftar harga. Daftar nama.
 
 > *Dewa Payung Rusak — Faint. Ritual: cerita hujan. Terakhir dibangunkan: 12 Maret.*
-> *Dewa Jam Tangan Mati — Dim. Ritual: cerita waktu yang berhenti. Terakhir dibangunkan: 3 Februari.*
+> *Dewa Jam Tangan Mati — Ghost. Ritual: cerita waktu yang berhenti. Terakhir dibangunkan: 3 Februari.*
 > *Dewa Pasar Malam — Faint. Ritual: cerita stan-stan lama. Terakhir dibangunkan: 28 Desember.*
 > *Dewa Kaus Kaki Hilang — Dim. Ritual: cerita mesin cuci. Terakhir dibangunkan: 17 November.*
 > *Dewa Antrian — Faint. Ritual: cerita orang yang menunggu. Terakhir dibangunkan: 9 Oktober.*

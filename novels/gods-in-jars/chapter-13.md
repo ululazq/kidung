@@ -35,7 +35,7 @@ Nadia berjalan di antara rak-rak itu, menyentuh guci-guci yang lewat. Dingin. Se
 
 "Bukan Gone," kata Kecil dari belakang. Nadia menoleh — bocah itu berdiri di bawah pilar terjauh, dan di bawah cahaya senter yang memantul, wajahnya terlihat lebih muda dari biasanya. Lebih takut. "Domain mereka... diambil. Mereka meninggalkan tubuh — guci — tapi domain mereka sudah menjadi bagian dari Tuan Lupa."
 
-"Ini yang kamu ceritakan soal Tuan Lupa makan domain," kata Nadia. "Ini buktinya."
+"Ini yang kau ceritakan soal Tuan Lupa makan domain," kata Nadia. "Ini buktinya."
 
 Genta sudah mulai menulis — buku catatannya terbuka, tangan kirinya menunjuk guci, tangan kanannya mencatat. "Dewa... Tinta... yang... Tidak... pernah... kering..." Ia membaca nama yang terukir di guci kayu. "Dewa Surat yang Tidak Pernah Sampai. Sudah lama. Sudah puluhan tahun."
 
@@ -103,7 +103,7 @@ Suara sepatu. Banyak sepatu — berirama, serempak, seperti barisan.
 
 Genta menekan tombol senter. Kegelapan menggulung mereka seperti selimut. Nadia menarik Kecil — tidak berguna, Kecil bisa menembus apa saja — dan menarik Genta ke balik pilar, di samping rak kayu tua itu. Jantungnya berdebar di tenggorokan. Di lantai, debu masih berputar di tempat mereka berdiri.
 
-Langkah kaki itu semakin dekat. Dua orang — Nadia bisa mendengar dua irama yang berbeda, satu berat, satu ringan. Cahaya senter menyapu lorong, lewat di atas kepala mereka, menyala di dinding kaca ruang Panen di kejauhan.
+Langkah kaki itu semakin dekat. Dua orang — Nadia bisa mendengar dua irama yang berbeda, satu berat, satu ringan. Cahaya senter menyapu lorong, lewat di atas kepala mereka, menyala di dinding kaca Ruang Panen di kejauhan.
 
 "Rutin," kata suara berat. "Kamar ini. Lantai ini. Setiap dua jam."
 
@@ -135,7 +135,7 @@ Nadia membuka mulut untuk memanggilnya — tapi Kecil sudah berjalan keluar dari
 
 "Sana!" teriak suara ringan. "Ada cahaya!"
 
-Kedua penjaga berlari — melewati pilar, melewati rak kayu, mengejar cahaya yang tidak akan pernah bisa mereka tangkap. Kecil tidak berlari. Ia berjalan, pelan, seperti anak yang mengajak kejar-kejaran, dan tubuhnya menembus dinding kaca ruang Panen, menembus lorong berikutnya, menghilang.
+Kedua penjaga berlari — melewati pilar, melewati rak kayu, mengejar cahaya yang tidak akan pernah bisa mereka tangkap. Kecil tidak berlari. Ia berjalan, pelan, seperti anak yang mengajak kejar-kejaran, dan tubuhnya menembus dinding kaca Ruang Panen, menembus lorong berikutnya, menghilang.
 
 Nadia tidak menunggu.
 
@@ -199,7 +199,7 @@ Nadia menatap ratusan guci di belakangnya, lalu wadah kaca di depannya, lalu Kec
 
 "Kau ikut." Nadia menatapnya. "Kau sudah ikut sejak kau mengetuk guci itu dua kali di tokoku."
 
-Kecil membuka mulut, lalu menutupnya. Untuk sesaat, di balik kaca ruang Panen, cairan itu berputar lagi — pelan, seperti detak jantung yang baru sadar bahwa ia masih hidup.
+Kecil membuka mulut, lalu menutupnya. Untuk sesaat, di balik kaca Ruang Panen, cairan itu berputar lagi — pelan, seperti detak jantung yang baru sadar bahwa ia masih hidup.
 
 "Dan itu..." Nadia menelan ludah. "Apa yang Tuan Lupa lakukan dengan semua itu?"
 
@@ -233,7 +233,7 @@ Tuan Lupa tertawa kecil — tawa yang tulus, yang tidak mengejek. "Karena membun
 
 "Apa?"
 
-"Ketika dewa mati, domain mereka tidak mati." Tuan Lupa melangkah maju, menunjuk wadah kaca raksasa di ruang Panen. "Domain adalah ruang keyakinan. Ruang keyakinan tidak bisa dimusnahkan — hanya bisa dikosongkan. Dan ruang kosong... menjadi liar. Tidak terkendali. Seperti api yang berkobar tanpa arah."
+"Ketika dewa mati, domain mereka tidak mati." Tuan Lupa melangkah maju, menunjuk wadah kaca raksasa di Ruang Panen. "Domain adalah ruang keyakinan. Ruang keyakinan tidak bisa dimusnahkan — hanya bisa dikosongkan. Dan ruang kosong... menjadi liar. Tidak terkendali. Seperti api yang berkobar tanpa arah."
 
 "Jadi kau mengumpulkannya."
 
@@ -251,7 +251,7 @@ Nadia menatap wadah kaca raksasa itu. Di dalamnya, cairan yang berkilau berputar
 
 "Dan berapa lama kau bisa menampung semua itu?" tanya Nadia.
 
-Tuan Lupa tidak menjawab langsung. Ia berjalan ke kaca, menatap ruang Panen, dan untuk pertama kalinya, Nadia melihat sesuatu yang berbeda di posturnya — bahu yang turun, punggung yang membungkuk, tangan yang gemetar pelan.
+Tuan Lupa tidak menjawab langsung. Ia berjalan ke kaca, menatap Ruang Panen, dan untuk pertama kalinya, Nadia melihat sesuatu yang berbeda di posturnya — bahu yang turun, punggung yang membungkuk, tangan yang gemetar pelan.
 
 "Sudah hampir penuh," bisiknya. "Wadah ini sudah hampir penuh. Dan ketika wadah ini penuh... aku harus memilih."
 

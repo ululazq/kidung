@@ -15,7 +15,7 @@ Seperti ada sesuatu yang hilang, sesuatu yang seharusnya ada di sana, tapi tidak
 
 "Keheningan," kata Kecil. "Seperti hujan yang berhenti sebelum turun. Seperti lagu yang berhenti di tengah nada." Ia menoleh ke Nadia. "Itu bau kematian, Nadia. Dewa-dewa mulai Gone."
 
-Nadia mengepalkan tangan. Sejak festival "Hari Melupakan" tiga hari lalu — sejak truk-truk air Lupa Corp berhenti di setiap sudut kota — sesuatu telah berubah. Orang-orang di Kota Tua berjalan dengan langkah yang lebih ringan — terlalu ringan. Mereka tersenyum lebih sering — terlalu sering. Mereka tidak lagi berhenti di depan toko guci, tidak lagi bertanya-tanya tentang apa pun. Mereka berjalan melewati toko itu seperti melewati pagar yang sudah tidak ada.
+Nadia mengepalkan tangan. Sejak festival "Hari Melupakan" tiga minggu lalu — sejak truk-truk air Lupa Corp berhenti di setiap sudut kota — sesuatu telah berubah. Orang-orang di Kota Tua berjalan dengan langkah yang lebih ringan — terlalu ringan. Mereka tersenyum lebih sering — terlalu sering. Mereka tidak lagi berhenti di depan toko guci, tidak lagi bertanya-tanya tentang apa pun. Mereka berjalan melewati toko itu seperti melewati pagar yang sudah tidak ada.
 
 Dan setiap malam, Nadia mendengar dengungan di dalam guci-guci itu semakin pelan. Satu per satu. Seperti detak jantung yang mulai lelah.
 
@@ -319,7 +319,7 @@ Ia melangkah keluar, ke dalam malam yang dingin, meninggalkan Nadia sendirian di
 
 Di dalam toko, Nadia duduk di lantai, dikelilingi guci-guci yang padam.
 
-Tiga puluh delapan guci mati. Dua puluh tiga diselamatkan — lalu mati lagi malam ini. Tiga tersisa.
+Empat puluh empat guci mati. Dua puluh tiga diselamatkan — lalu mati lagi malam ini. Tiga tersisa.
 
 Kecil duduk di sampingnya, diam. Dewa Kaus Kaki Hilang — makhluk kecil berbentuk tumpukan kain yang berkedip — bergoyang pelan di rak, seperti menangis tanpa suara.
 
@@ -498,4 +498,4 @@ Tidak ada yang menjawab. Tapi di rak paling bawah, guci tanpa label itu berdenyu
 
 Nadia menutup pintu toko di belakangnya. Di luar, Kota Tua baru saja mulai bangun — pedagang membuka kios, burung-burung mulai berkicau, dan di kejauhan, menara Lupa Corp berdiri diam di antara awan pagi, menunggu.
 
-Di luar, malam semakin larut. Dan di kejauhan, menara Lupa Corp berdiri diam, tidak tahu bahwa di dalam toko guci kecil itu, sebuah pintu baru saja terbuka.
+Di kejauhan, menara Lupa Corp berdiri diam dalam cahaya pagi, tidak tahu bahwa di dalam toko guci kecil itu, sebuah pintu baru saja terbuka.

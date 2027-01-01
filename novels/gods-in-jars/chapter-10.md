@@ -191,7 +191,7 @@ Cerita tentang kunci yang tidak mau berputar, tentang orang-orang yang menggoyan
 
 Ritual kelima: Dewa Sinyal yang Hilang.
 
-Cerita tentang tiga bar sinyal yang tiba-tiba hilang di tengah panggilan penting, tentang pesan yang terkirim "nanti", tentang orang-orang yang mengangkat ponsel ke langit seperti memohon pada sesuatu. Nadia membacakan — dan kehilangan suara telepon rumah neneknya. Deriknya. Derik panjang yang dulu selalu ia dengar setiap kali menelepon ke toko ini. Hilang.
+Cerita tentang tiga garis sinyal yang tiba-tiba hilang di tengah panggilan penting, tentang pesan yang terkirim "nanti", tentang orang-orang yang mengangkat ponsel ke langit seperti memohon pada sesuatu. Nadia membacakan — dan kehilangan suara telepon rumah neneknya. Deriknya. Derik panjang yang dulu selalu ia dengar setiap kali menelepon ke toko ini. Hilang.
 
 Ritual keenam: Dewa Sedotan Minuman.
 
@@ -293,7 +293,7 @@ Tiga hari setelah ritual itu, Kota Tua mulai melupakan Nadia.
 
 Pagi pertama, ia pergi ke warung kopi langganannya di ujung jalan — warung dengan bau kopi tubruk dan gorengan, tempat ia biasa duduk di kursi pojok sambil membaca Catatan Altar. Ia berdiri di depan konter selama lima menit. Pemilik warung — Bapak tua dengan celemek yang selalu berlumuran saus — menyajikan tiga pelanggan lain, menguap, membersihkan meja, dan tidak pernah menoleh ke arahnya.
 
-"Nak," panggil Nadia. "Kopi tubruk satu, Pak. Seperti biasa."
+"Pak," panggil Nadia. "Kopi tubruk satu, Pak. Seperti biasa."
 
 Bapak itu menoleh — menatap ke arah Nadia, tepat ke arahnya — dan... menembusnya. Matanya berhenti di rak rokok di belakangnya. Ia mengambil lap, mengelap konter, dan kembali ke dapur.
 
