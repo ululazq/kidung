@@ -59,7 +59,7 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 |---|---|---|---|---|
 | 1 | Ivet | 2 (GCD, RDD) | Ivet menemukan berkas kematian Prel bertanggal 11 putaran ke depan → kecelakaan mesin jadi kasus yang tidak boleh ada | selesai |
 | 2 | Ivet | 2 (GCD, RDD) | Osric menunjukkan buku 312 nama tanpa attestation → rekan jadi kaki tangan | selesai |
-| 3 | Ivet | 2 (GCD, GCD) | pembandingan tinta membuktikan Prel menandatangani enam gilir sebelum mati; Penetapan Penjagaan membebankan 11 putaran Hardening pada Ivet → korban jadi peserta, pemeriksa jadi penanggung | selesai |
+| 3 | Ivet | 2 (GCD, GCD) | pembandingan tinta menduga Prel menandatangani pada gilir keenam, tiga gilir sebelum mati; Penetapan Penjagaan membebankan 11 putaran Hardening pada Ivet → korban jadi peserta, pemeriksa jadi penanggung | selesai |
 | 4 | Ivet | 2 (RDD, GCD) | rekaman kamar ditahan, jadi Ivet menuntut shard koridor: ketukan dua-jeda-dua tanpa langkah, lalu gulungan di lubang paku → orang asing jadi seseorang yang ia kenal | selesai |
 | 5 | Ivet | 3 (GCD, RDD, RDD) | Ivet membayar 4 grain dari tubuhnya ke Iyra; urutan terungkap: Prel menandatangani setelah mendengar Burnread List; di sela poros ada yang tidak terbaca → penyelidik jadi pembeli, dan yang diburu jadi yang mengikuti | selesai |
 | 6 | Ivet | 3 (GCD, RDD, GCD) | batch tinta membuktikan tanda tangan dibubuhkan setelah Prel mati; Vharin menunda audit Ivet dan Osric ditawari pemulihan status Mera → audit rutin jadi ancaman, rekan jadi orang yang bisa dibeli | selesai |

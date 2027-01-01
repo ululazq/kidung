@@ -129,7 +129,7 @@ saja menuntut 90 grain dari tunjangan 40.
 ## Sistem Kekuatan: Attestation
 
 - **Bisa**: seorang Witness bisa **Hardening** (menambah enam puluh napas pada satu benda atau orang) dan **Striking** (menarik attestation, benda mulai luruh). Tallyglass memperlihatkan sisa napas sebagai garis. Attestation permanen hanya keluar dari Ledger Court.
-- **Harga**: setiap tindakan dibayar dengan grain milik Witness sendiri, langsung dan terlihat. Burnread bertambah satu garis per sepuluh grain. Ketika grain seorang Witness habis, catatan tentang dirinya yang mulai luruh — bukan ingatan orang lain. Namanya tidak bisa lagi ditulis; tinta memudar, tanda tangan kosong, arsip tidak menerimanya. Orang tetap ingat. Kertas yang menolak.
+- **Harga**: setiap tindakan dibayar dengan grain milik Witness sendiri, langsung dan terlihat. Burnread merambat sejak grain pertama; satu garis penuh setara sepuluh grain. Garis Ivet mencapai lipatan siku pada grain ketujuh, dan dua grain berikutnya (bab 6 dan 8) mulai melebarkan garis — pelebaran awal yang belum terasa di ruang sidang, tetapi tercatat sebagai jam pasir menuju bab 29. Ketika grain seorang Witness habis, catatan tentang dirinya yang mulai luruh — bukan ingatan orang lain. Namanya tidak bisa lagi ditulis; tinta memudar, tanda tangan kosong, arsip tidak menerimanya. Orang tetap ingat. Kertas yang menolak.
 - **Siapa yang bisa memakai**: warga yang attestation-nya diaudit bersih tiga putaran berturut-turut dan lulus Bench. Anggota Lathe Order tidak pernah memakai grain sendiri; mereka memakai blank dari Cradlework — dan itu satu-satunya keistimewaan mereka.
 - **Tidak bisa**:
   - Tidak bisa membuat attestation baru dari nol; Nemhara tidak menambah, hanya memindahkan (Fixed Tally).
@@ -238,7 +238,7 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 |---|---|---|
 | Kematian Prel bertanggal 11 putaran ke depan | Ivet, Osric, Sennet | 1 |
 | Halvic Prel menandatangani kematiannya sendiri | Ivet | 3 |
-| Berkas Prel ditandatangani enam gilir sebelum kematiannya (tinta batch 13) | Ivet, Sennet | 3 |
+| Berkas Prel diduga ditandatangani pada gilir keenam, tiga gilir sebelum kematiannya (tinta batch 13) | Ivet, Sennet | 3 |
 | Ada bunyi ketukan dua-jeda-dua tanpa langkah di koridor Prel | Ivet | 4 |
 | Lengan Prel sengaja dikeraskan menunjuk lubang paku | Ivet | 4 |
 | Papan yang tergantung di rumah Prel = salinan Burnread List | Ivet (dari gulungan) | 4 |
@@ -278,3 +278,13 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 - **Konvensi khusus**: waktu selalu disebut dalam napas/gilir/kuartal/putaran — tidak pernah dalam jam, menit, detik, atau nama hari, termasuk di dalam dialog. "Hari ini" ditulis "pada gilir ini"; "besok" ditulis "gilir berikutnya". Kutipan berkas, plakat, dan entri arsip ditulis sebagai blok kutipan `>`. ALLCAPS hanya untuk label resmi mesin di dalam blok kutipan, atau satu kata penekanan dalam dialog.
 - **Ragam baku (audit bab 1)**: pakai `memiliki` bukan `punya`; `utang` bukan `hutang`; `daripada` untuk pembanding (`lebih keras daripada`), `dari` hanya untuk asal; `dua pertiga` bukan `dua per tiga`; penanda lampau wajib `silam` (`dua gilir silam`). Angka putaran ditulis terbilang di dalam prosa dan dialog (`putaran seribu delapan ratus empat puluh sembilan`), digit hanya di dalam blok kutipan berkas (`putaran 1849`). Kalka Inggris yang dilarang: `mengambil napas dalam`, `membuat X terlihat/merasa`, `mendapati dirinya`, `ada sesuatu tentang`, `Untuk beberapa napas` (pakai `Beberapa napas lamanya`).
 - **Penutup bab**: aforisme hangat diperbolehkan maksimal satu kalimat, dan hanya kalau kalimat itu memuat benda konkret dari adegan tersebut.
+
+## Klarifikasi audit 1 Januari 2027
+
+- Pengerasan jasad Prel pada akhir gilir kesepuluh menanggung gilir
+  kesebelas; pembayaran berikutnya gilir kedua belas dan ketiga belas.
+- Dempul tanpa entri register tidak menunjukkan garis karena tidak pernah
+  masuk pembukuan; benda Underlathe penuh karena attestation-nya belum
+  ditagih. Dua keadaan berbeda, bukan kontradiksi.
+- Bab 2–4 yang padat di gilir kesepuluh disengaja: satu gilir panjang
+  sembilan ratus napas, bukan tiga hari.
