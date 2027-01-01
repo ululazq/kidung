@@ -11,7 +11,7 @@ Pondok itu ramai malam itu — penghubung yang meluncur masuk dan keluar, pedaga
 
 Dua akar yang saling melingkar, seperti dua tangan yang berpegangan.
 
-Ia mengenal ukiran itu. Ia telah menggambarnya kembali seribu kali di tepi surat ayahnya, di halaman-halaman yang ia baca sampai huruf-hurufnya melekat di matanya. Ia telah mencarinya di setiap pondok, di setiap wajah, di setiap tabung yang lewat di jalur ini sejak ia tahu bahwa ayahnya pernah ada. Dan sekarang ukiran itu ada di sana — tiga puluh langkah darinya, di tangan seorang perempuan yang tidak ia kenal.
+Ia mengenal ukiran itu. Ukiran yang sama tergores di sudut surat ayahnya — surat yang telah ia baca berulang-ulang sampai huruf-hurufnya melekat di matanya. Dan sekarang ukiran itu ada di sana — tiga puluh langkah darinya, di tangan seorang perempuan yang tidak ia kenal.
 
 Jaya tidak bergerak. Ia menunggu, seperti penghubung menunggu, dan ia mengamati perempuan itu sepanjang malam: cara ia memegang tabung itu, cara ia tidak pernah membukanya, cara ia sesekali menekannya ke telapak tangannya seperti orang yang mendengarkan sesuatu yang tidak bisa didengar orang lain. Penjalin gila dari Ranting, bisik kabar di jalur ini, yang membawa suara orang mati. Jaya tidak pernah mempercayai kabar itu — sampai malam ini.
 
@@ -39,13 +39,13 @@ Mereka duduk di tepi jalur, di bawah akar yang menjulang, dan sebelum Ayu meneka
 
 "Kau datang dari utara," katanya. "Ada yang mengikutimu?"
 
-"Tidak ada yang mengikutiku." Jaya menggeleng. "Mereka terlalu sibuk menghapus jejak. Tiga hari yang lalu mereka membersihkan arsip penghubung — kemarin mereka membakar pondok tempat Pak Wiryo mati." Ia berhenti, memilih kata-katanya dengan hati-hati. "Tapi ada satu hal yang tidak bisa mereka hapus. Juru arsip yang kutemui memberitahuku: perintah menghapus catatan ayahku tidak datang dengan stempel Dewan. Ia datang dengan stempel pribadi — lingkaran dengan satu akar di dalamnya."
+"Tidak ada yang mengikutiku." Jaya menggeleng. "Mereka terlalu sibuk menghapus jejak. Beberapa hari yang lalu mereka membersihkan arsip penghubung." Ia berhenti, memilih kata-katanya dengan hati-hati. "Tapi ada satu hal yang tidak bisa mereka hapus. Juru arsip yang kutemui memberitahuku: perintah menghapus catatan ayahku tidak datang dengan stempel Dewan. Ia datang dengan stempel pribadi — lingkaran dengan satu akar di dalamnya."
 
 Ayu menegang. Ia tidak bertanya bagaimana Jaya tahu itu penting. Ia hanya berkata, dengan suara yang tiba-tiba berhati-hati: "Kalau kau sampai di ruang Dewan dan mereka memintamu membuktikan bahwa kau anak Rangga — jangan tunjukkan suratmu. Surat bisa dipalsukan. Tunjukkan stempel itu. Orang yang memakai stempel pribadi tidak bisa menyangkal bahwa ia pernah memakainya."
 
-"Itu untukmu," kata Jaya. "Kau yang akan berhadapan dengan Dewan."
+"Bawa kabar itu untukku," kata Jaya. "Kau yang akan berhadapan dengan Dewan lebih dulu."
 
-"Maka aku akan membawanya." Ayu mengulurkan tangan, dan Jaya menekan telapak tangannya ke tabung itu.
+"Maka akan kusampaikan." Ayu mengangkat tabung Rangga dan menekannya ke telapak tangan Jaya, tangannya sendiri tetap memegang ukiran itu — menyalurkan, seperti penjalin menyalurkan denyut ke tangan yang tidak bisa menyimak.
 
 Suara itu tidak masuk melalui telinga. Ia masuk melalui kulit — melalui ukiran yang hangat, melalui akar-akar halus yang bergetar di dalam tabung itu, melalui sesuatu yang lebih tua daripada pendengaran. Dan untuk pertama kalinya dalam hidupnya, Jaya mendengar suara ayahnya.
 
@@ -71,11 +71,11 @@ Ayu tidak terkejut. Jaya melihat itu — perempuan ini telah mengetahui kebenara
 
 "Aku tahu. Aku sudah mendengar semuanya dari akar — dan sekarang dari tabung ini." Ayu menatapnya. "Ada yang dikubur di bawah Titik kampungku, Jaya. Ayahmu benar. Dan orang-orang yang menguburnya tahu bahwa kau akan datang mencarinya."
 
-"Juru Potong," kata Jaya. "Ia sudah di Ranting. Ia menutup semua pintu."
+"Juru Potong," kata Jaya. "Kabarnya ia sudah di Ranting. Ia menutup semua pintu."
 
 "Kau mengenalnya?"
 
-"Aku mengenal caranya." Jaya mengeringkan wajahnya dengan lengan bajunya. "Ia membunuh Pak Wiryo. Ia menggeledah asramaku dan mengancam perempuan yang membesarkanku. Ia menutup setiap pondok di jalur ini dengan kabar bahwa aku pengkhianat yang membawa pesan palsu. Tapi aku tidak butuh pondok. Aku penghubung — aku tumbuh di jalur ini. Dan aku sudah tidak punya apa-apa yang bisa dirampas, jadi aku bisa bergerak lebih cepat daripada siapa pun." Ia berdiri. "Aku akan ke Kampung Ranting. Kalau ada yang dikubur di bawah Titiknya, aku yang akan menggali — kalau tidak ada yang percaya pada suara, biarkan mereka melihat dengan mata mereka sendiri."
+"Aku mengenal caranya." Jaya mengeringkan wajahnya dengan lengan bajunya. "Orang-orangnya memburu Pak Wiryo sampai ia mati. Ia datang ke asramaku dan menanyai perempuan yang membesarkanku. Ia menutup setiap pondok di jalur ini dengan kabar bahwa aku pengkhianat yang membawa pesan palsu. Tapi aku tidak butuh pondok. Aku penghubung — aku tumbuh di jalur ini. Dan aku sudah tidak punya apa-apa yang bisa dirampas, jadi aku bisa bergerak lebih cepat daripada siapa pun." Ia berdiri. "Aku akan ke Kampung Ranting. Kalau ada yang dikubur di bawah Titiknya, aku yang akan menggali — kalau tidak ada yang percaya pada suara, biarkan mereka melihat dengan mata mereka sendiri."
 
 "Juru Potong sudah ada di sana," kata Ayu. "Ia menggali lebih dulu darimu."
 

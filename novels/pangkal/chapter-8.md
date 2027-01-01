@@ -49,11 +49,11 @@ Potongan Pangkal. Yang mereka sebut Benih.
 
 Dina merayap mendekat. "Dibungkus," katanya pelan, meraba simpul itu dengan ujung jarinya. "Ibuku membungkusnya. Ia menguburnya, tetapi ia membungkusnya dulu — seperti orang yang mengubur sesuatu yang ia harap suatu hari bisa digali kembali."
 
-Jaya menatap simpul itu dalam kegelapan. Simpul itu — simpul penghubung. Ia mengenalinya dari asrama, dari pelajaran Bu Nilam: simpul yang dipakai penghubung untuk mengikat pesan yang tidak boleh rusak. Simpul yang sama dengan simpul pada surat ayahnya, pada tabung yang membawa suaranya.
+Jaya menatap simpul itu dalam kegelapan. Simpul itu — simpul penghubung. Ia mengenalinya dari asrama, dari pelajaran Bu Nilam: simpul yang dipakai penghubung untuk mengikat pesan yang tidak boleh rusak. Simpul yang hanya diajarkan kepada penghubung.
 
 "Simpul penghubung," bisik Jaya. "Yang mengubur ini — ia pernah dekat dengan penghubung."
 
-Dina menunduk. "Ayahku tidak pernah ada di kampung ini. Aku tidak pernah tahu apa pekerjaannya. Aku hanya tahu ibuku pandai menenun." Ia berhenti. "Mungkin ia belajar dari seseorang yang pernah ia simpan rahasianya."
+Dina menunduk. "Ibuku pandai menenun." Ia berhenti. "Mungkin ia belajar dari seseorang yang pernah ia simpan rahasianya."
 
 Mereka tidak membuka bungkusan itu. Mereka tidak berani — tidak di sini, tidak di bawah Titik, tidak dengan fajar yang sedang merayap naik di atas kepala mereka. Jaya membalut potongan itu kembali dengan serat yang sama, menekan tanah di atasnya sampai tidak ada bekas, dan ia duduk bersandar pada dinding lorong itu dengan denyut itu di dalam dadanya — denyut yang sekarang memiliki nama, memiliki bungkusan, memiliki tempat.
 
@@ -71,7 +71,7 @@ Dina menatapnya lama. "Kau sangat yakin kau akan bisa keluar dari sini hidup-hid
 
 Mereka mundur ke ceruk di sisi lorong — ruang sempit di antara dua akar yang menjulur, tempat anak-anak menyembunyikan diri ketika permainan menjadi terlalu berbahaya. Sebelum fajar, Dina merayap kembali ke arah kampung: ia harus berada di atas ketika semuanya mulai, anak kepala kampung yang hilang dari gubuknya akan dicari, dan ia tidak bisa menjadi alasan siapa pun bertanya. Ia berhenti di belokan terakhir, dan untuk sesaat wajahnya tersembunyi dalam kegelapan.
 
-"Jaya," katanya pelan. "Kalau kau tidak keluar dari sini — kalau mereka menangkapmu — aku akan bilang kepada semua orang bahwa akulah yang menggali. Aku sudah menjaga mulut ibuku selama empat belas tahun. Aku bisa menjaga mulutmu juga."
+"Jaya," katanya pelan. "Kalau kau tidak keluar dari sini — kalau mereka menangkapmu — aku akan bilang kepada semua orang bahwa akulah yang menggali. Aku sudah menjaga mulut ibuku seumur yang kuingat. Aku bisa menjaga mulutmu juga."
 
 "Kau tidak perlu—"
 

@@ -28,11 +28,11 @@ Di dunia tempat akar mengingat segalanya, Jaya harus memilih antara aturan pengh
 
 - **Jaya (24)**: penghubung; putra Rangga; aturan pertama baginya adalah tidak penasaran — dan ia belajar melanggarnya demi pesan ayahnya
 - **Rangga**: ayah Jaya, penghubung; hilang 12 tahun lalu; pembawa akar kedua; namanya dipulihkan di sidang Dewan
-- **Pak Wiryo (60s)**: penghubung senior yang mati menyerahkan pesan terakhir; meninggalkan daftar nama yang dihapus
+- **Pak Wiryo (60-an)**: penghubung senior yang mati menyerahkan pesan terakhir; meninggalkan daftar nama yang dihapus
 - **Bu Nilam**: kepala asrama penghubung yang membesarkan Jaya; menyimpan catatan Rangga
 - **Wibawa**: anggota Dewan baru; teman Pak Wiryo
 - **Dina (14)**: anak Mak Inah; menuntun Jaya lewat Jalur Tua
-- **Juru Potong**: operatif Pemangkas; dua bayangan di Jembatan Mati
+- **Juru Potong**: operatif Pemangkas; memerintah penggalian Titik Ranting
 - **Mak Inah**: kepala Kampung Ranting (menyilang dari `sang-penjalin`)
 - **Ayu**: penjalin Ranting; Penjaga Akar Kedua di Pangkal (menyilang dari `sang-penjalin`)
 

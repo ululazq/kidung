@@ -7,7 +7,7 @@ Jaya sudah menghitung tiga puluh dua denyut sejak pondok itu bergetar, dan pengh
 
 "Tiga puluh tiga," gumamnya.
 
-Di pinggangnya tergantung dua tabung serap: satu berisi pesan dari Pulau Karang untuk Dewan Jalin, satu lagi kosong. Ia adalah penghubung, dan aturan pertama penghubung adalah tidak pernah penasaran dengan isi tabung. Aturan kedua adalah tidak pernah menunggu lebih dari tiga puluh denyut di satu pondok.
+Di pinggangnya tergantung satu tabung serap kosong. Ia adalah penghubung, dan aturan pertama penghubung adalah tidak pernah penasaran dengan isi tabung. Aturan kedua adalah tidak pernah menunggu lebih dari tiga puluh denyut di satu pondok.
 
 Tiga puluh tiga sudah lewat.
 
@@ -35,7 +35,7 @@ Ia berdiri di sana cukup lama, memegang tabung serap yang masih hangat dari geng
 
 Aturan pertama penghubung: jangan pernah penasaran dengan isi tabung. Tapi Pak Wiryo baru saja memberitahunya bahwa isi tabung itu adalah jawaban atas pertanyaan yang tidak pernah Jaya berani tanyakan — pertanyaan tentang ayahnya, Rangga, yang hilang dua belas tahun lalu di jalur yang sama dengan tempat Pak Wiryo mati.
 
-Jaya menyelipkan tabung itu ke pinggangnya, di samping tabung kosongnya, dan mulai berlari.
+Jaya menyelipkan tabung Pak Wiryo itu ke pinggangnya, di samping tabung kosongnya, dan mulai berlari.
 
 Jembatan Mati membentang di antara dua pulau yang tidak berpenghuni, dan namanya bukan kiasan: akar-akarnya abu-abu, kering, dan tidak berdenyut sama sekali. Penghubung mana pun yang waras akan memutar lewat jalur utara, tetapi jalur utara butuh dua hari, dan Pak Wiryo tidak mati untuk pesan yang sampai dua hari terlambat. Jaya memilih jembatan mati, dan ia tahu itu keputusan yang sama yang diambil Pak Wiryo.
 
@@ -55,7 +55,7 @@ Pemangkas.
 
 Itu jawaban yang Jaya butuhkan. Ia berlari.
 
-Meluncur di akar mati terasa seperti meluncur di atas es yang retak — setiap langkah mengirim getaran, dan di belakangnya ia mendengar suara pisau memotong serat, suara yang sama dengan yang ia dengar dalam mimpi buruk sejak kecil. Ia tidak menoleh. Ia melompati celah di mana akar putus, mendarat di sisi lain dengan bahu yang terkilir, dan terus berlari sementara dua bayangan itu mengejar di belakangnya dengan kecepatan yang membuat dadanya sesak.
+Meluncur di akar mati terasa seperti meluncur di atas es yang retak — setiap langkah mengirim getaran, dan di belakangnya ia mendengar suara pisau memotong serat, suara yang sama dengan yang ia dengar dalam mimpi buruk sejak kecil. Ia tidak menoleh. Ia melompati celah di mana akar putus, mendarat di sisi lain dengan bahu menghantam serat, dan terus berlari sementara dua bayangan itu mengejar di belakangnya dengan kecepatan yang membuat dadanya sesak.
 
 Di ujung jembatan mati, kabut berubah menjadi lebih tebal, dan Jaya melakukan satu-satunya hal yang tidak akan diduga pengejar mana pun: ia berhenti, berbalik, dan berlari ke arah mereka.
 
@@ -69,7 +69,7 @@ Bukan ke Laut Bawah. Ke jalur tua di bawah Jembatan Mati, yang tidak berdenyut t
 
 Ia tidak berhenti sampai pondok kedua, di tepi luar Sarang, tempat ia akhirnya membiarkan dirinya jatuh terduduk di lantai anyaman dan menarik napas yang membuat paru-parunya terbakar.
 
-Tabung serap itu masih di pinggangnya. Utuh. Disetujui oleh takdir yang tidak pernah ia minta.
+Tabung serap itu masih di pinggangnya. Utuh.
 
 Jaya menatapnya lama. Lilin merahnya retak di satu sisi — retakan kecil yang mungkin terjadi saat ia jatuh, mungkin juga tidak. Dan lewat retakan itu, ia bisa melihat sesuatu yang tidak seharusnya terlihat: selembar kertas di dalam tabung, dengan tulisan tangan yang dikenalnya.
 
@@ -81,7 +81,9 @@ Jaya mengeluarkan tabung itu, memeriksa segelnya sekali lagi, dan menemukan bahw
 
 Tulisan tangan itu bukan milik Pak Wiryo. Itu milik ayahnya.
 
-"Untuk Jaya. Kalau kau membaca ini, berarti aku sudah lama tidak ada, dan kau sudah cukup dewasa untuk tahu. Bukan aku yang meninggalkan kalian — aku dibunuh di Kampung Ranting, di jembatan yang mereka bilang putus sendiri. Yang aku bawa waktu itu bukan pesan biasa: itu potongan Pangkal, akar kedua yang mereka sebut Benih supaya orang berhenti mencarinya. Aku menguburnya di bawah Titik Ranting sebelum mereka menangkapku. Jangan bawa ini ke Dewan. Dewan yang menyuruh mereka menangkapku. Cari Inah, kepala kampung Ranting — dia yang mengubur mayatku supaya kalian tidak tahu. Dan Jaya: jangan percaya siapa pun yang menyebut nama Pangkal."
+"Untuk Jaya. Kalau kau membaca ini, berarti aku sudah lama tidak ada, dan kau sudah cukup dewasa untuk tahu. Bukan aku yang meninggalkan kalian — aku dibunuh di Kampung Ranting, di jembatan yang mereka bilang putus sendiri. Yang aku bawa waktu itu bukan pesan biasa: itu potongan Pangkal, akar kedua yang mereka sebut Benih supaya orang berhenti mencarinya. Potongan itu kutitipkan pada Inah, kepala kampung Ranting, sebelum mereka menangkapku. Jangan bawa ini ke Dewan. Dewan yang menyuruh mereka menangkapku. Cari Inah — dia yang mengubur mayatku supaya kalian tidak tahu. Dan Jaya: jangan percaya siapa pun yang menyebut nama Pangkal."
+
+Di sudut kertas itu, digores dengan tinta yang sama, ada ukiran kecil: dua akar yang saling melingkar, seperti dua tangan yang berpegangan.
 
 Jaya membaca surat itu tiga kali. Lalu ia membaca sekali lagi, perlahan, dan ketika ia selesai, pondok itu terasa lebih dingin daripada Laut Bawah.
 
@@ -95,7 +97,7 @@ Di belakangnya, di arah Jembatan Mati, dua bayangan meluncur menembus kabut menu
 
 "Kalau kau mengingat, Ayah," bisiknya pada akar di bawah kakinya, "maka ingatlah bahwa aku datang."
 
-Sebelum meluncur, ia berhenti sejenak di tepi jembatan dan mengeluarkan tabung serap kosong di pinggangnya — tabung yang sejak asrama selalu ia bawa kemana-mana, karena aturan kedua puluh penghubung: penghubung tidak pernah bepergian tanpa tabung kosong, sebab pesan bisa datang kapan saja. Ia memasukkan surat ayahnya ke dalam tabung itu, menutupnya, dan menggantungkannya kembali di pinggangnya, di tempat yang paling dekat dengan jantungnya.
+Sebelum meluncur, ia berhenti sejenak di tepi jembatan dan memasukkan surat ayahnya kembali ke dalam tabung Pak Wiryo, lalu menutupnya dan menggantungkannya kembali di pinggangnya, di tempat yang paling dekat dengan jantungnya. Tabung kosongnya — tabung yang sejak asrama selalu ia bawa ke mana-mana, karena aturan kedua puluh penghubung: penghubung tidak pernah bepergian tanpa tabung kosong, sebab pesan bisa datang kapan saja — tetap kosong di sisinya.
 
 "Mulai sekarang," katanya pada dirinya sendiri, "pesan ini yang aku bawa."
 

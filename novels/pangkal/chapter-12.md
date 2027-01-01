@@ -19,7 +19,7 @@ Penjaga Pangkal itu diam untuk waktu yang lama. Ketika ia berbicara, suaranya da
 
 "Racun ini sudah ditanam sejak empat puluh tahun yang lalu," katanya. "Sebelum kau lahir. Sebelum kebanyakan orang di Sarang lahir. Pangkal mulai mengeluh, dan Dewan merahasiakannya — dan kemudian ada yang menemukan cara untuk membuat keluhan itu semakin dalam. Setiap pemangkasan besar, setiap kabar tentang Pangkal Layu — semua itu berasal dari luka ini. Orang-orang yang menuangkannya berganti. Yang memerintahkannya tidak pernah."
 
-Jaya duduk di antara akar-akar itu, dan untuk pertama kalinya ia melihat pola yang selama ini tersembunyi di balik semua yang ia ketahui. Pemangkasan besar bukanlah hukuman bagi kampung-kampung yang melawan — ia adalah cara memberi makan luka. Pangkal yang sakit membuat Jalinan butuh Dewan. Jalinan yang butuh membuat pemangkasan dibenarkan. Dan pemangkasan yang dibenarkan membuat siapa pun yang menentangnya menjadi musuh dunia. Satu orang yang memegang seluruh lingkaran itu — satu orang yang telah memegangnya selama bertahun-tahun, yang memotong potongan dari Pangkal itu, yang menyuruhnya dibawa jauh dan dikubur supaya obatnya tidak pernah sampai.
+Jaya duduk di antara akar-akar itu, dan untuk pertama kalinya ia melihat pola yang selama ini tersembunyi di balik semua yang ia ketahui. Pemangkasan besar bukanlah hukuman bagi kampung-kampung yang melawan — ia adalah cara memberi makan luka. Pangkal yang sakit membuat Jalinan butuh Dewan. Jalinan yang butuh membuat pemangkasan dibenarkan. Dan pemangkasan yang dibenarkan membuat siapa pun yang menentangnya menjadi musuh dunia. Satu orang yang memegang seluruh lingkaran itu — satu orang yang telah memegangnya selama bertahun-tahun, yang menyuruh potongan itu dipotong dari Pangkal, lalu dibawa jauh dan dikubur supaya obatnya tidak pernah sampai.
 
 Dan yang membuatnya sakit, yang membuat dadanya sesak dengan cara yang tidak bisa ia jelaskan, adalah bahwa ia tahu jaringan itu dari dalam. Ia telah dibesarkan olehnya. Ia telah menghafal aturannya — pesan lebih penting daripada orang, penghubung tidak pernah berbohong — dan ia telah percaya bahwa jaringan penghubung adalah tulang punggung dunia. Ternyata jaringan yang sama yang mengajarinya meluncur juga yang menghapus nama ayahnya dari catatan, yang menutup pintu-pintu pondok di hadapannya, yang mengantarkan perintah pemangkasan ke kampung-kampung yang tidak tahu apa yang sedang mereka ikuti. Bukan aturannya yang salah, ia menyadari untuk kedua kalinya. Yang salah adalah siapa yang memegangnya.
 
@@ -37,13 +37,13 @@ Pada hari ketiga, kabar itu tiba.
 
 Bukan kabar yang diantar kepadanya — kabar yang ditemukannya. Jaya berjalan ke tepi Pangkal, ke tempat jalur-jalur bertemu, dan ia mendengar penghubung-penghubung yang sedang beristirahat di bawah akar yang menjulang, berbicara dengan suara yang tidak lagi berbisik.
 
-"Widura digulingkan," kata yang satu. "Di Ranting. Kampung yang hanyut itu — mereka membuka kuburan, mereka memutar suara, dan Ketua Dewan itu berdiri di depan seluruh kampung dan tidak bisa berkata apa-apa."
+"Widura digulingkan," kata yang satu. "Kata orang, di Ranting. Kampung yang hanyut itu — mereka membuka kuburan, mereka memutar suara, dan Ketua Dewan itu tidak bisa berkata apa-apa."
 
 "Dan potongannya?" tanya yang lain.
 
 "Pergi. Dibawa ke Pangkal oleh anak penghubung yang mereka tuduh membunuh Pak Wiryo. Kata orang, potongan itu sudah disambungkan — dan Pangkal yang selama empat puluh tahun mengeluh itu, sekarang berdetak seperti jantung yang baru saja dibangunkan."
 
-Jaya berdiri di balik akar itu, mendengarkan namanya disebut oleh orang-orang yang tidak mengenalnya, dan untuk sesaat ia merasakan sesuatu yang aneh: ia telah menjadi kabar. Selama berminggu-minggu ia membawa kabar; sekarang kabar itu membawanya. Ia tidak tahu apakah ia menyukai perasaannya.
+Jaya berdiri di balik akar itu, mendengarkan namanya disebut oleh orang-orang yang tidak mengenalnya, dan untuk sesaat ia merasakan sesuatu yang aneh: ia telah menjadi kabar. Selama berhari-hari ia membawa kabar; sekarang kabar itu membawanya. Ia tidak tahu apakah ia menyukai perasaannya.
 
 Penghubung muda yang mencuri tabung berstempel Dewan — itu bukan ia. Pembunuh penghubung senior — itu bukan ia. Tetapi sekarang, di mulut orang-orang ini, ia telah menjadi sesuatu yang lain: anak penghubung yang membawa potongan Pangkal ke tempat asalnya. Jaya menyadari, dengan cara yang aneh dan tenang, bahwa kabar tidak pernah benar-benar tentang orang yang dibawanya. Kabar selalu tentang apa yang dipercayai orang. Dan untuk pertama kalinya dalam perjalanan ini, kabar tentang dirinya adalah kabar yang ia bisa percaya.
 
@@ -53,9 +53,9 @@ Penghubung muda yang mencuri tabung berstempel Dewan — itu bukan ia. Pembunuh 
 
 "Dan Ranting?" tanya suara pertama, dan Jaya merasakan denyut di dadanya ketika nama itu disebut. "Kampung yang hanyut itu?"
 
-"Disambungkan kembali. Kabarnya Penjaga Pangkal sendiri yang menariknya — dan perempuan penjalin yang berdiri melawan Widura, yang hampir menjadi Pohon Manusia di tengah kampungnya itu, sekarang menjaga Titik barunya. Kampung yang pernah dijual, kata orang, sekarang menjadi tempat yang paling dijaga di seluruh Jalinan."
+"Disambungkan kembali. Kabarnya Penjaga Pangkal sendiri yang menariknya — dan perempuan penjalin yang berdiri di antara Juru Potong dan lubang itu sekarang menjaga Titik barunya. Kampung yang pernah dijual, kata orang, sekarang menjadi tempat yang paling dijaga di seluruh Jalinan."
 
-Jaya menutup matanya di balik akar itu. Dina. Pak Leman. Ayu yang menjaga Titik baru. Ia telah meninggalkan mereka di kampung yang hanyut — dan mereka telah disambungkan kembali, seperti potongan yang ia bawa, seperti semua yang telah ia percayakan kepada Jalinan. Di dalam dadanya, sesuatu yang telah lama ia tahan mulai melunak.
+Jaya menutup matanya di balik akar itu. Dina. Ayu yang menjaga Titik baru. Kabar di jalur memang sering simpang siur — Widura belum tentu benar-benar berdiri di Ranting — tetapi arahnya jelas: dunia di belakangnya sudah berubah. Ia telah meninggalkan mereka di kampung yang hanyut — dan mereka telah disambungkan kembali, seperti potongan yang ia bawa, seperti semua yang telah ia percayakan kepada Jalinan. Di dalam dadanya, sesuatu yang telah lama ia tahan mulai melunak.
 
 Jaya mundur dari tepi jalur itu, dan ia duduk di antara akar-akar yang besar, memikirkan apa yang baru saja ia dengar. Dewan yang baru. Penjaga yang berbicara. Racun yang harus dijelaskan. Semua pintu yang selama ini tertutup baginya — pintu asrama, pintu arsip, pintu pondok-pondok yang takut menampungnya — sedang terbuka satu per satu, bukan karena ia membukanya, tetapi karena dunia di belakangnya sedang berubah.
 
@@ -67,7 +67,7 @@ Ia berdiri, dan ia menatap ke arah utara — ke arah Sarang, ke arah kota yang t
 
 "Juru arsip tua itu berkata aku membawa sesuatu yang lebih berat daripada pesan apa pun yang pernah lewat di jalur ini," bisik Jaya pada denyut yang berdetak pelan di bawah kakinya. "Sekarang aku tahu apa itu. Aku membawa nama yang mereka hapus."
 
-Ia mengeluarkan surat itu sekali lagi, membukanya di antara akar-akar yang besar itu, dan membacanya sampai selesai — membaca setiap kata yang telah ia hafal, yang telah menjadi bagian dari dirinya, yang telah menuntunnya melewati asrama, arsip, pondok, kuburan, dan gunung. Ketika ia selesai, ia menggulungnya dengan hati-hati, dan ia memasukkan kembali ke dalam tabungnya — tempat yang sama yang telah membawanya sejauh ini.
+Ia mengeluarkan surat itu sekali lagi, membukanya di antara akar-akar yang besar itu, dan membacanya sampai selesai — membaca setiap kata yang telah ia hafal, yang telah menjadi bagian dari dirinya, yang telah menuntunnya melewati asrama, arsip, pondok, kuburan, dan Pangkal. Ketika ia selesai, ia menggulungnya dengan hati-hati, dan ia memasukkan kembali ke dalam tabungnya — tempat yang sama yang telah membawanya sejauh ini.
 
 "Bagaimana kalau mereka tidak percaya?" tanyanya, tanpa menoleh — ia tidak tahu apakah ia bertanya kepada Penjaga Pangkal itu, atau kepada denyut di bawah kakinya, atau kepada dirinya sendiri.
 

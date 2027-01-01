@@ -33,9 +33,9 @@ Jaya tidak bertanya kenapa lelaki tua itu membantunya. Ia tidak perlu. Di jaring
 
 "Kalau begitu aku tidak akan berjalan di jalur yang mereka jaga."
 
-Penjaga itu mengangkat wajahnya, dan untuk sesaat ada sesuatu di matanya — sesuatu yang mungkin disebut hormat, atau mungkin hanya kelegaan bahwa ada orang yang masih memilih untuk berlari daripada menyerah. "Ada jalur yang tidak pernah dicatat, di bawah jembatan-jembatan tua. Aku mendengar mereka menyebutnya Jalur Tua. Penghubung muda seperti kau biasanya tidak tahu itu — kecuali kau pernah belajar dari orang yang tidak pernah kembali."
+Penjaga itu mengangkat wajahnya, dan untuk sesaat ada sesuatu di matanya — sesuatu yang mungkin disebut hormat, atau mungkin hanya kelegaan bahwa ada orang yang masih memilih untuk berlari daripada menyerah. "Ada jalur-jalur tua yang tidak pernah dicatat, di bawah jembatan-jembatan tua. Penghubung muda seperti kau biasanya tidak tahu itu — kecuali kau pernah belajar dari orang yang tidak pernah kembali."
 
-Jaya mengangguk. "Aku tahu jalur itu."
+Jaya mengangguk. "Aku tahu jalur semacam itu."
 
 Ia meninggalkan pondok itu tanpa menoleh, dan di belakangnya, lonceng itu tidak berbunyi. Ia tidak tahu apakah lelaki tua itu akan selamat dari pertanyaannya sendiri. Penghubung yang tidak melapor dianggap ikut bersalah — dan di jaringan yang sedang ketakutan, tidak melapor adalah cara tercepat untuk menjadi buruan. Jaya berharap ia tidak baru saja menjadikan lelaki tua itu target. Ia berharap banyak hal malam itu, dan hampir tidak ada yang ia percaya.
 

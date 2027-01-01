@@ -43,7 +43,7 @@ Jaya membaca catatan itu dua kali — tulisan tangan Bu Nilam, rapi dan tua, den
 
 "Bu Nilam." Jaya menatapnya. "Kau tidak pernah bertanya kenapa aku tidak punya nama ayah?"
 
-"Aku bertanya sekali." Bu Nilam tersenyum — senyum yang sedih. "Ketika kau berumur tujuh tahun, dan kau bertanya kepadaku dengan cara yang tidak bisa kubohongi. Aku pergi ke Sarang untuk mencari jawaban. Aku bertemu penghubung senior bernama Pak Wiryo — ia satu-satunya yang mau bicara. Ia berkata: jangan pernah bertanya lagi, kalau kau ingin anak itu hidup. Jadi aku tidak bertanya lagi." Ia berhenti. "Aku menyesalinya setiap hari. Tetapi aturan pertama penghubung adalah bertahan hidup, supaya bisa menyampaikan pesan lain."
+"Aku bertanya sekali." Bu Nilam tersenyum — senyum yang sedih. "Ketika kau berumur tujuh tahun, dan kau bertanya kepadaku dengan cara yang tidak bisa kubohongi. Aku pergi ke Sarang untuk mencari jawaban. Aku bertemu penghubung senior bernama Pak Wiryo — ia satu-satunya yang mau bicara. Ia berkata: jangan pernah bertanya lagi, kalau kau ingin anak itu hidup. Jadi aku tidak bertanya lagi." Ia berhenti. "Aku menyesalinya setiap hari. Tetapi penghubung diajari bertahan hidup, supaya bisa menyampaikan pesan lain."
 
 Jaya menatap gulungan serat itu di tangannya — catatan terakhir ayahnya, diselamatkan oleh perempuan yang membesarkannya, yang selama bertahun-tahun menyimpan pertanyaan yang sama dengannya dalam diam.
 
@@ -71,9 +71,9 @@ Jaya berdiri. "Kalau begitu aku akan lebih cepat dari keduanya."
 
 "Ke mana?"
 
-"Ke Pangkal." Bu Nilam menatapnya lama. "Aku tidak tahu apa yang kau cari, tapi aku tahu satu hal: apa pun yang membuat ayahmu dibunuh, ia pasti berasal dari Pangkal. Dan hal-hal yang berasal dari Pangkal harus kembali ke Pangkal."
+"Ke Pangkal." Bu Nilam menatapnya lama. "Dan kalau suatu hari kau harus masuk Sarang lagi, cari Wibawa — rumah berpintu biru serap di cabang timur. Ia teman Pak Wiryo." "Aku tidak tahu apa yang kau cari, tapi aku tahu satu hal: apa pun yang membuat ayahmu dibunuh, ia pasti berasal dari Pangkal. Dan hal-hal yang berasal dari Pangkal harus kembali ke Pangkal."
 
-Jaya menggulung catatan itu dan menyimpannya di dalam jaketnya, di sebelah surat ayahnya. Dua dokumen — surat ayahnya dan catatan Bu Nilam — yang bersama-sama membentuk sesuatu yang lebih besar daripada keduanya: jejak. Jejak yang tidak bisa dihapus dari arsip mana pun, karena ia tidak pernah berada di arsip. Ia berada di tangan-tangan orang yang mengingat. Ia melangkah ke pintu, lalu berhenti.
+Jaya menggulung catatan itu dan menyimpannya di dalam jaketnya. Surat ayahnya tetap aman di dalam tabung Pak Wiryo di pinggangnya. Dua dokumen — surat ayahnya dan catatan Bu Nilam — yang bersama-sama membentuk sesuatu yang lebih besar daripada keduanya: jejak. Jejak yang tidak bisa dihapus dari arsip mana pun, karena ia tidak pernah berada di arsip. Ia berada di tangan-tangan orang yang mengingat. Ia melangkah ke pintu, lalu berhenti.
 
 "Bu," katanya, tanpa menoleh. "Terima kasih sudah menunggu."
 

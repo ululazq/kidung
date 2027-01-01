@@ -5,15 +5,17 @@ chapter: 10
 
 Jaya berlari sepanjang pagi, dan kabut itu berlari bersamanya.
 
-Ia tidak berhenti untuk bernapas sampai denyut Jalinan di bawah telapak kakinya berubah — dari denyut kampung yang sekarat, yang berdetak dengan irama patah-patah, menjadi denyut jalur yang tua, yang berdetak pelan dan tidak pernah terburu-buru. Di sinilah ia pernah hampir mati. Ia mengenali jalur itu dari bab-bab pertama pelariannya: Jalur Utara, bagian jalur Pangkal yang paling tua dan paling tidak terawat, tempat kabut tidak pernah menunggu matahari.
+Ia tidak berhenti untuk bernapas sampai denyut Jalinan di bawah telapak kakinya berubah — dari denyut kampung yang sekarat, yang berdetak dengan irama patah-patah, menjadi denyut jalur yang tua, yang berdetak pelan dan tidak pernah terburu-buru. Di sinilah ia pernah hampir mati. Ia mengenali jalur itu dari pelariannya beberapa hari yang lalu: Jalur Utara, bagian jalur Pangkal yang paling tua dan paling tidak terawat, tempat kabut tidak pernah menunggu matahari.
 
 Ia berhenti di tepi jalur itu dan menekan potongan itu ke dadanya. Potongan itu berdenyut — pelan, teratur, seperti jantung yang tidak mengenal lelah — dan Jaya merasakan denyut itu menyebar melalui serat-serat di bawahnya, melalui akar-akar yang tua, melalui air yang tidak terlihat. Ia menutup matanya sejenak. Ia tahu apa artinya itu. Denyut itu adalah undangan — dan undangan tidak pernah lewat tanpa dijawab.
 
 Di belakangnya, dari arah Ranting, kabut bergetar. Langkah kaki — dua, yang sama yang telah mengejarnya sejak ia meninggalkan lubang itu. Jaya tidak menoleh. Ia menekan potongan itu lebih erat dan berlari ke arah Jembatan Mati.
 
-Jembatan Mati bukan jembatan. Itu sisa jembatan — rentang akar yang dipotong di tengahnya, yang ujung-ujungnya menggantung di atas air seperti tangan yang terputus. Tidak ada yang memperbaikinya. Tidak ada yang ingat kapan ia putus, atau mengapa, atau siapa yang memotongnya. Ada yang bilang jembatan ini dipotong oleh pemangkas zaman dahulu untuk memutus kampung yang melawan. Ada yang bilang ia roboh sendiri karena tidak ada yang menyulamnya lagi. Tidak ada yang tahu — dan tidak ada yang mau tahu, karena di tempat seperti ini, nama adalah cara untuk tidak mendekat. Orang-orang Sarang menyebutnya jembatan yang mati — jalan yang berhenti di tengah, seperti kalimat yang tidak pernah selesai — dan semua orang menghindarinya, karena di bawahnya, di dalam air yang tidak pernah tenang, kabut berkumpul seperti sesuatu yang menunggu.
+Jembatan Mati bukan jembatan. Itu sisa jembatan — akar-akar abu-abu yang tidak berdenyut, dengan celah di tengahnya tempat akar putus, yang ujung-ujungnya menggantung di atas air seperti tangan yang terputus. Tidak ada yang memperbaikinya. Orang-orang Sarang menyebutnya jembatan yang mati — jalan yang berhenti di tengah, seperti kalimat yang tidak pernah selesai — dan semua orang menghindarinya, karena di bawahnya, di dalam air yang tidak pernah tenang, kabut berkumpul seperti sesuatu yang menunggu. Hanya di sisi utaranya, seperti dicatat Pak Wiryo di petanya, akar-akar tua masih hidup diam-diam.
 
-Jaya pernah membaca catatan Bu Nilam tentang jembatan ini, di malam-malam terakhir di asrama, ketika ia sudah tahu bahwa ia harus pergi. "Jembatan Mati tidak mati," tulis Bu Nilam dengan tinta yang hampir pudar. "Ia hanya memilih siapa yang boleh lewat. Bagi yang tahu di mana akar-akar yang masih hidup berada, ia adalah jalan pintas. Bagi yang tidak tahu, ia adalah jebakan." Di tepi catatan itu, di margin yang hampir tidak terlihat, ada goresan kedua — tulisan yang berbeda, tulisan yang tidak pernah ia lihat sebelumnya: "Pak Wiryo — sudah kuperiksa sendiri. Akar-akar utaranya masih hidup. Ia bisa memikul satu orang."
+Jaya mengingat catatan kecil Pak Wiryo di peta itu: akar-akar utaranya masih hidup; ia bisa memikul satu orang. Bagi yang tahu di mana akar-akar yang masih hidup berada, jembatan ini adalah jalan pintas. Bagi yang tidak tahu, ia adalah jebakan.
+
+Pada malam Pak Wiryo mati, Jaya menyeberangi jembatan ini dari bawah — merayap di jalur tua di antara dua akar raksasa, dengan pisau bersiul di atas kepalanya dan lampu Sarang berkedip di balik kabut. Kali ini ia datang dari Ranting, membawa potongan Pangkal di dadanya, dan yang menunggunya di seberang bukan lampu kota, melainkan Pangkal itu sendiri. Yang menunggunya hanya akar-akar utara yang masih hidup itu, dan jalan yang ditandai Pak Wiryo untuk orang yang semua pintunya sudah ditutup. Ia mengikat tali serat di lengannya sekali lagi, merasakan denyut potongan itu menjawab denyut akar di bawah kakinya, lalu melangkah.
 
 Jaya berlari ke arah ujung jembatan itu dan berhenti di tepinya. Kabut sudah menebal di bawahnya, dan di dalam kabut itu, sesuatu bergerak.
 
@@ -21,7 +23,7 @@ Ia mengenal gerakan itu. Ia telah melihatnya di jalur yang sama, di pagi yang sa
 
 Jaya berdiri di ujung jembatan yang mati itu, dengan Belut Kabut di bawahnya dan Pemangkas di belakangnya, dan untuk sesaat ia merasakan apa yang mungkin dirasakan ayahnya di atas Jembatan Utara: dunia yang menutup dari semua sisi, dan satu-satunya jalan ke depan adalah jalan yang sudah mati.
 
-Lalu ia ingat catatan Pak Wiryo, yang menandai akar-akar utara jembatan itu sebagai satu-satunya bagian yang masih hidup.
+Lalu ia ingat catatan Pak Wiryo di petanya, yang menandai akar-akar utara jembatan itu sebagai satu-satunya bagian yang masih hidup.
 
 Jaya melompat.
 
@@ -29,7 +31,7 @@ Ia mendarat di atas rentang pertama, dan jembatan itu mengerang — bukan patah,
 
 Di belakangnya, suara Juru Potong pecah dari kabut: "Jangan biarkan ia menyeberang! Potong jembatan itu!"
 
-Jaya tidak menoleh. Ia berlari ke arah celah di tengah jembatan itu — celah yang telah ia lihat di mata pikirannya sejak ia membaca catatan Bu Nilam, celah yang terlalu lebar untuk orang biasa, cukup lebar untuk penghubung yang telah dilatih melompat di atas celah-celah yang tidak pernah dicatat — dan ia melompat.
+Jaya tidak menoleh. Ia berlari ke arah celah di tengah jembatan itu — celah yang sama yang pernah ia lompati pada malam Pak Wiryo mati, celah yang terlalu lebar untuk orang biasa, cukup lebar untuk penghubung yang telah dilatih melompat di atas celah-celah yang tidak pernah dicatat — dan ia melompat.
 
 Untuk satu denyut, ia terbang di atas air yang gelap, di atas kabut yang bergolak, di atas dua mata kuning yang menatapnya dari bawah. Lalu kakinya menemukan rentang yang lain — rentang yang lebih tua, lebih hidup, rentang yang telah menunggu bertahun-tahun untuk memikul seseorang yang tahu di mana ia berada — dan Jaya berlari lagi.
 

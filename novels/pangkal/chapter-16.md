@@ -5,21 +5,21 @@ chapter: 16
 
 Pangkal tidak lagi seperti Pangkal yang ia tinggalkan.
 
-Jaya merasakannya sebelum ia melihatnya — denyut yang dulu berdetak pelan, seperti jantung yang sedang sakit, sekarang berdetak penuh dan dalam, seperti jantung yang telah pulih dan tidak lagi ingat rasa sakitnya. Dan ketika ia tiba di kaki gunung itu, ia melihat perubahannya dengan matanya sendiri: luka yang dulu menganga di sisi Pangkal itu telah tertutup sempurna — kulit akar yang baru, yang masih muda, yang tumbuh di atas tempat potongan itu disambungkan. Jaya berlutut dan menekan telapak tangannya pada kulit akar yang baru itu, dan untuk sesaat ia membiarkan denyut itu mengalir ke seluruh tubuhnya — denyut yang pernah ia bawa di dadanya, yang pernah ia lepaskan, yang sekarang menjadi bagian dari gunung ini, seperti ia tidak pernah dipisahkan.
+Jaya merasakannya sebelum ia melihatnya — denyut yang dulu berdetak pelan, seperti jantung yang sedang sakit, sekarang berdetak penuh dan dalam, seperti jantung yang telah pulih dan tidak lagi ingat rasa sakitnya. Dan ketika ia tiba di kaki Pangkal itu, ia melihat perubahannya dengan matanya sendiri: luka yang dulu menganga di sisi Pangkal itu telah tertutup sempurna — kulit akar yang baru, yang masih muda, yang tumbuh di atas tempat potongan itu disambungkan. Jaya berlutut dan menekan telapak tangannya pada kulit akar yang baru itu, dan untuk sesaat ia membiarkan denyut itu mengalir ke seluruh tubuhnya — denyut yang pernah ia bawa di dadanya, yang pernah ia lepaskan, yang sekarang menjadi bagian dari Pangkal ini, seperti ia tidak pernah dipisahkan.
 
 Dan di depannya, duduk di antara akar-akar seperti ia selalu ada di sana, menunggu, seorang perempuan menatapnya.
 
 "Ayu," kata Jaya.
 
-"Jaya." Ayu berdiri. "Aku tahu kau akan datang. Dina mengirim kabar melalui penghubung yang lewat — katanya kau membawa pesan untukku. Aku sudah menunggu sejak kabar itu tiba."
+"Jaya." Ayu berdiri. "Aku tahu kau akan datang. Denyut Titik baru berubah ketika tali seratmu terikat di pangkalnya — dan penghubung selalu kembali untuk pesan yang dijanjikan."
 
-Jaya tertawa pelan. "Penghubung yang lewat. Jadi kabar masih lebih cepat dariku." Ia berhenti di depan perempuan itu — perempuan yang telah ia temui di pondok penghubung, yang telah memegang suara ayahnya, yang telah berdiri di antara Juru Potong dan jalur keluarnya — dan untuk sesaat mereka hanya saling menatap, dua orang yang telah melihat bagian-bagian dari cerita yang sama dari arah yang berlawanan.
+Jaya tertawa pelan. "Jadi denyut masih lebih cepat dariku." Ia berhenti di depan perempuan itu — perempuan yang telah ia temui di pondok penghubung, yang telah memegang suara ayahnya, yang telah berdiri di antara Juru Potong dan jalur keluarnya — dan untuk sesaat mereka hanya saling menatap, dua orang yang telah melihat bagian-bagian dari cerita yang sama dari arah yang berlawanan.
 
 "Kau membawa pesan dari Ranting?" tanya Ayu.
 
-"Dari Dina." Jaya mengeluarkan selembar serat yang dilipat dari balik jaketnya — serat yang telah diberikan Dina kepadanya di bawah Titik baru itu, yang ia bawa sejauh ini tanpa membukanya, karena penghubung tidak membaca pesan yang bukan untuknya. "Ia berkata: bilang pada Ayu, jalin yang ditunda itu bisa dimulai kapan saja. Kampung sudah siap. Aku sudah siap."
+"Dari Dina." Jaya mengeluarkan selembar serat yang terlipat dari tabungnya sendiri — serat yang telah diberikan Dina kepadanya di bawah Titik baru itu, yang ia bawa sejauh ini tanpa membukanya, karena penghubung tidak membaca pesan yang bukan untuknya. "Ia berkata: bilang pada Ayu, jalin yang ditunda itu bisa dimulai kapan saja. Kampung sudah siap. Aku sudah siap."
 
-Ayu menerima serat itu dengan kedua tangan, seperti menerima sesuatu yang berharga. Ia membukanya, membacanya — dan untuk sesaat, sesuatu yang lembut melintas di wajahnya, sesuatu yang Jaya belum pernah lihat pada wajah perempuan yang telah melihat terlalu banyak.
+Ayu menerima serat itu dengan kedua tangan, seperti menerima sesuatu yang berharga. Ia menekannya ke telapak tangannya dan menyimaknya — dan untuk sesaat, sesuatu yang lembut melintas di wajahnya, sesuatu yang Jaya belum pernah lihat pada wajah perempuan yang telah melihat terlalu banyak.
 
 "Anak itu," kata Ayu pelan. "Ia menunggu jalinnya sejak ia tahu bahwa ia bisa mendengar. Dan sekarang ia berkata: aku sudah siap." Ia melipat serat itu dan menyimpannya. "Ini pesan pertama yang kuterima sebagai penjaga akar kedua ini. Dan ini berasal dari Ranting. Aku rasa itu pertanda yang baik."
 
@@ -29,7 +29,7 @@ Ayu menatapnya lama. Lalu ia berjalan ke antara akar-akar, dan ketika ia kembali
 
 Tabung ayahnya.
 
-Tabung tua tanpa stempel, dengan ukiran di sisinya: dua akar yang saling melingkar, seperti dua tangan yang berpegangan. Tabung yang telah membawa suara ayahnya selama dua belas tahun. Tabung yang telah ia serahkan kepada Ayu di pondok penghubung itu, dengan janji bahwa ia akan kembali.
+Tabung tua tanpa stempel, dengan ukiran di sisinya: dua akar yang saling melingkar, seperti dua tangan yang berpegangan. Tabung yang telah membawa suara ayahnya selama dua belas tahun. Tabung yang Ayu pegang sejak pondok penghubung itu, dengan janji bahwa ia akan mengembalikannya.
 
 "Aku berjanji di pondok itu," kata Ayu, "bahwa aku akan mengembalikannya padamu, kalau semua ini selesai. Semua ini sudah selesai." Ia menyerahkan tabung itu dengan kedua tangan. "Suara di dalamnya sudah habis — ia mengalir keluar di Titik itu, di hadapan seluruh kampung, dan ia tidak akan pernah terdengar lagi. Tetapi tabungnya tetap di sini. Dan sekarang ia kembali kepada pemiliknya."
 
@@ -41,7 +41,7 @@ Ia mengusap ukiran itu dengan ibu jarinya — dua akar yang saling melingkar, se
 
 Jaya tidak menjawab. Ia tidak perlu. Ia duduk di antara akar-akar itu, dengan tabung ayahnya di tangannya, dan untuk sesaat ia membiarkan dirinya merasakan semua yang telah terjadi: asrama dan arsip, kabut dan jembatan, kuburan yang terbuka dan sidang yang memulihkan nama. Semua jalan itu telah menuntunnya ke sini — ke kaki Pangkal, ke tabung ini, ke perempuan yang telah memegang suara ayahnya selama ia mencarinya.
 
-"Aku ingin membawa sesuatu di dalamnya," kata Jaya akhirnya. "Bukan suara. Pesan." Ia mengeluarkan surat ayahnya dari tabungnya sendiri — surat yang telah ia bawa sejauh ini, yang telah ia bacakan di hadapan Dewan — dan ia menggulungnya dengan hati-hati, dan ia memasukkannya ke dalam tabung ayahnya, ke tempat yang selama dua belas tahun telah menahan suara yang sama. "Surat ini dan tabung ini pernah terpisah," katanya. "Sekarang mereka bersama lagi. Seperti yang seharusnya."
+"Aku ingin membawa sesuatu di dalamnya," kata Jaya akhirnya. "Bukan suara. Pesan." Ia mengeluarkan surat ayahnya dari tabung Pak Wiryo — surat yang telah ia bawa sejauh ini, yang telah ia bacakan di hadapan Dewan — dan ia menggulungnya dengan hati-hati, dan ia memasukkannya ke dalam tabung ayahnya, ke tempat yang selama dua belas tahun telah menahan suara yang sama. "Surat ini dan tabung ini pernah terpisah," katanya. "Sekarang mereka bersama lagi. Seperti yang seharusnya." Tabung Pak Wiryo yang kini kosong ia tinggalkan di antara akar-akar itu, di sisi Penjaga Pangkal — pesan terakhirnya sudah sampai, dan tabungnya beristirahat di tempat pesan itu pulang.
 
 Ayu menatap tabung itu, lalu menatap Jaya. "Dan tabungmu sendiri?"
 
@@ -61,15 +61,15 @@ Jaya menerima serat itu. Ia membalutnya dengan serat yang bersih, mengikatnya de
 
 "Aku akan mengantarnya," katanya. "Aku akan mengantarnya sampai."
 
-"Aku tahu." Ayu tersenyum — senyum yang jarang, yang membuat wajahnya yang keras menjadi muda. "Kau sudah membuktikannya, Jaya. Kau membawa potongan Pangkal sejauh ini, melewati kuburan, kabut, dan jembatan yang mati — dan kau tidak pernah menyerahkannya kepada orang yang salah. Aku tidak khawatir dengan pesan pertamamu."
+"Aku tahu." Ayu tersenyum — senyum yang jarang, yang membuat wajahnya yang keras menjadi muda. "Kau sudah membuktikannya, Jaya. Kau membawa potongan Pangkal sejauh ini, melewati kuburan, kabut, dan jembatan yang mati — dan kau tidak pernah menyerahkannya kepada orang yang salah. Aku tidak khawatir dengan pesan yang kau bawa."
 
 Mereka berdiri di kaki Pangkal itu — penjaga akar kedua dan penghubung yang bebas — dan untuk sesaat tidak ada yang berbicara. Di belakang Ayu, di antara akar-akar, sosok Penjaga Pangkal yang lama berdiri seperti bagian dari lanskap itu, dan Jaya merasakan bahwa makhluk itu menatapnya — bukan dengan mata, tetapi dengan sesuatu yang lebih tua: pengakuan, seperti akar yang mengenali akar.
 
-"Jaga ia baik-baik," kata Ayu. "Pesan pertamamu. Dan jangan pernah membawanya kepada orang yang salah."
+"Jaga ia baik-baik," kata Ayu. "Pesan pulang ini. Dan jangan pernah membawanya kepada orang yang salah."
 
 "Penghubung tidak pernah menyerahkan pesan kepada orang yang salah," kata Jaya. "Ayahku mengajarkan itu — meskipun ia tidak pernah sempat mengatakannya. Tapi ia mengajarkannya dengan cara ia mati, dan itu lebih dari cukup."
 
-Jaya menekan telapak tangannya sekali lagi pada tanah di kaki Pangkal itu — merasakan denyut yang telah ia bawa, yang telah ia lepaskan, yang sekarang menjadi bagian dari segala sesuatu — dan ia berbalik ke arah selatan, ke arah Ranting, ke arah pesan pertamanya yang belum diantarkan.
+Jaya menekan telapak tangannya sekali lagi pada tanah di kaki Pangkal itu — merasakan denyut yang telah ia bawa, yang telah ia lepaskan, yang sekarang menjadi bagian dari segala sesuatu — dan ia berbalik ke arah selatan, ke arah Ranting, ke arah pesan pulang yang belum diantarkan.
 
 Ia meluncur ketika fajar baru mulai memutih di ufuk, dan di pinggangnya, tabung ayahnya membawa surat yang telah sampai, dan tabungnya sendiri membawa pesan yang belum lahir. Dua tabung, dua zaman, satu rute.
 

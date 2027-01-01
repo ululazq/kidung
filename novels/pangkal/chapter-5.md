@@ -19,7 +19,7 @@ Bu Nilam pernah berkata bahwa arsip tidak pernah benar-benar menghapus apa pun �
 
 "Wilayah utara sudah dipangkas dua kali sejak itu," kata juru arsip itu tanpa mengangkat wajah. "Kebanyakan catatan lama dibuang atau dimakan air. Kalau kau mencari sesuatu yang spesifik, kau harus memberitahuku."
 
-"Aku mencari jejak seorang penghubung senior yang mati seminggu yang lalu. Namanya Pak Wiryo."
+"Aku mencari jejak seorang penghubung senior yang mati beberapa hari yang lalu. Namanya Pak Wiryo."
 
 Untuk pertama kalinya, juru arsip itu berhenti bekerja. Ia mengangkat wajahnya — wajah tua, wajah yang telah melihat terlalu banyak nama masuk dan keluar dari arsip ini — dan menatap Jaya dengan mata yang tiba-tiba berhati-hati.
 
@@ -35,7 +35,7 @@ Jaya merasakan dingin di dadanya. "Dan kau menghapusnya?"
 
 "Boleh aku bertanya satu hal?" kata Jaya. "Perintah untuk menghapus — bagaimana bentuknya?"
 
-"Surat berstempel." Juru arsip itu menatapnya lama. "Bukan stempel Dewan — aku sudah tiga puluh tahun menatap stempel Dewan, aku tahu perbedaannya. Stempel pribadi: lingkaran dengan satu akar di dalamnya, seperti cincin yang dipakai di tangan kanan seseorang." Ia berhenti. "Dan aku ingat stempel itu, Nak, karena dalam empat puluh tahun aku hanya melihatnya dua kali. Dua kali untuk menghapus dua nama. Satu dua belas tahun yang lalu. Satu minggu yang lalu."
+"Surat berstempel." Juru arsip itu menatapnya lama. "Bukan stempel Dewan — aku sudah tiga puluh tahun menatap stempel Dewan, aku tahu perbedaannya. Stempel pribadi: lingkaran dengan satu akar di dalamnya, seperti cincin yang dipakai di tangan kanan seseorang." Ia berhenti. "Dan aku ingat stempel itu, Nak, karena dalam empat puluh tahun aku hanya melihatnya dua kali. Dua kali untuk menghapus dua nama. Satu dua belas tahun yang lalu. Satu lagi beberapa hari yang lalu, setelah Pak Wiryo mati."
 
 Jaya merasakan dingin menjalar di dadanya. Dua nama. Ia tahu keduanya bahkan sebelum juru arsip itu mengucapkannya.
 
@@ -71,9 +71,9 @@ Jaya menerima peta itu. Di atasnya, di tempat yang ditandai dengan goresan yang 
 
 Ranting.
 
-Jaya menggulung peta itu, menyimpannya di dalam jaketnya di sebelah surat ayahnya dan catatan Bu Nilam, dan melangkah keluar dari kantor arsip itu ke malam yang mulai turun.
+Jaya menggulung peta itu dan menyimpannya di dalam jaketnya, bersama catatan Bu Nilam, dan melangkah keluar dari kantor arsip itu ke malam yang mulai turun.
 
-Malam itu, Jaya tidak langsung melanjutkan perjalanan. Ia bermalam di balik dapur kantor arsip, dengan peta Pak Wiryo terbentang di pangkuannya dan surat ayahnya di dadanya. Di atas peta itu, di samping titik Ranting, ada goresan kedua yang nyaris tak terlihat — garis pendek menuju utara, dan di ujungnya, tulisan tangan yang sama dengan yang menuliskan nama Ranting: Jembatan Mati. Jaya mengenali tulisan itu; ia telah melihatnya di catatan Bu Nilam, halaman yang ia hafal sebelum segalanya mulai terbakar. Pak Wiryo tidak menandai Jembatan Mati sebagai jalan — ia menandainya sebagai pengingat: kalau semua pintu ditutup, selalu ada satu jalan yang tidak dijaga oleh orang yang menutupnya.
+Malam itu, Jaya tidak langsung melanjutkan perjalanan. Ia bermalam di balik dapur kantor arsip, dengan peta Pak Wiryo terbentang di pangkuannya dan tabung berisi surat ayahnya di pinggangnya. Di atas peta itu, di samping titik Ranting, ada goresan kedua yang nyaris tak terlihat — garis pendek menuju utara, dan di ujungnya, tulisan tangan yang sama dengan yang menuliskan nama Ranting: Jembatan Mati. Di bawahnya ada catatan kecil, juga tulisan Pak Wiryo: akar-akar utaranya masih hidup; ia bisa memikul satu orang. Pak Wiryo tidak menandai Jembatan Mati sebagai jalan biasa — ia menandainya sebagai pengingat: kalau semua pintu ditutup, selalu ada satu jalan yang tidak dijaga oleh orang yang menutupnya.
 
 Menjelang tengah malam, dua Pemangkas lewat di jalur di depannya, menyisir ke selatan dengan langkah yang terlatih. Jaya menekan punggungnya ke anyaman yang dingin dan menunggu sampai langkah itu hilang di balik kabut. Ia tidak tidur malam itu. Ia menghitung denyut Jalinan di bawah telapak kakinya — denyut yang sejak ia melarikan diri semakin sering mengingatkannya pada sesuatu: denyut yang sama dengan denyut yang ia rasakan ketika surat ayahnya pertama kali jatuh ke tangannya. Seperti sesuatu yang sedang menunggu untuk diambil.
 

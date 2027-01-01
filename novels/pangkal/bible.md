@@ -11,16 +11,16 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 | Nama baku | Peran | Catatan |
 |---|---|---|
 | Jaya | protagonis, penghubung | 24 tahun; putra Rangga; tali serat di lengan kiri (dilepas ke Titik baru bab 15); tabung kosong peninggalan asrama |
-| Rangga | ayah Jaya, penghubung | hilang 12 tahun lalu; mayat dijalin ke akar di bawah Titik Ranting; nama dipulihkan di sidang (bab 14) |
+| Rangga | ayah Jaya, penghubung wilayah utara | hilang 12 tahun lalu; menitipkan potongan Pangkal ke Mak Inah sebelum Jembatan Utara dipotong di bawah kakinya; mayat dijalin ke akar di bawah Titik Ranting; nama dipulihkan di sidang (bab 14) |
 | Pak Wiryo | penghubung senior | mati bab 1; pembawa pesan terakhir Rangga; meninggalkan daftar nama penghubung yang dihapus (bab 13) |
-| Bu Nilam | kepala asrama penghubung | membesarkan Jaya; menyimpan catatan Rangga; berkata "hal-hal dari Pangkal harus kembali ke Pangkal" (bab 3) |
-| Mak Inah | kepala Kampung Ranting | memotong Jembatan Utara & mengubur mayat Rangga atas perintah Widura; mengaku di sidang (bab 14); dikembalikan ke Ranting |
+| Bu Nilam | kepala asrama penghubung | membesarkan Jaya; menyimpan catatan Rangga; berkata "hal-hal yang berasal dari Pangkal harus kembali ke Pangkal" (bab 3); menunjuk Wibawa di Sarang (bab 3) |
+| Mak Inah | kepala Kampung Ranting | memotong Jembatan Utara & mengubur mayat Rangga bersama potongan yang dititipkan kepadanya, atas perintah Widura; mengaku di sidang (bab 14); divonis kembali ke Ranting, masih menyelesaikan pencatatan di Sarang saat bab 15 |
 | Dina | anak Mak Inah | 14 tahun; menuntun Jaya ke Jalur Tua (bab 7–8); luka di lengan kiri dari Juru Potong; jalin dijadwalkan (bab 15–16) |
-| Ayu | penjalin Ranting, POV sang-penjalin | memegang tabung Rangga; bertemu Jaya di pondok (bab 6); menjadi Penjaga Akar Kedua di Pangkal (bab 16) |
+| Ayu | penjalin Ranting, POV sang-penjalin | memegang tabung Rangga; bertemu Jaya di pondok (bab 6), berangkat ke Sarang lalu berbalik ke Ranting untuk penggalian (bab 9); menjadi Penjaga Akar Kedua di Pangkal (bab 15–16) |
 | Widura | Ketua Dewan Jalin (lama) | memerintahkan racun 40 tahun, pembunuhan Rangga, penutupan arsip; dipecat & diserahkan ke Penjaga Pangkal (bab 14) |
 | Wibawa | anggota Dewan baru | teman Pak Wiryo; memberi Jaya daftar nama (bab 13) |
-| Juru Potong | operatif Pemangkas | tanpa nama pribadi; memerintah penggalian Titik (bab 7–9); keraguan muncul bab 9 |
-| Penjaga Pangkal | makhluk akar penjaga | berbicara lewat denyut & suara; menuntun penyambungan (bab 11–12) |
+| Juru Potong | operatif Pemangkas | tanpa nama pribadi; memerintah penggalian Titik (bab 7–9); terakhir terdengar memerintahkan pemotongan Jembatan Mati (bab 10) — nasibnya tidak dikonfirmasi di teks |
+| Penjaga Pangkal | makhluk akar penjaga | berbicara lewat denyut & suara; muncul setelah penyambungan dan menceritakan racun 40 tahun (bab 11–12) |
 
 ### Tempat
 | Nama baku | Catatan |
@@ -34,7 +34,7 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 | Jembatan Mati | jembatan yang dipotong; akar utara masih hidup; dipotong Jaya (bab 10) |
 | Jalur Tua | lorong di bawah Kampung Ranting; bermuara di bawah Titik |
 | Kampung Ranting | tujuan Jaya; Titik baru ditanam (bab 15) |
-| Pangkal | akar asal; luka potongan 12 tahun disambung (bab 11) |
+| Pangkal | akar asal (bukan gunung); di utara Ranting, di selatan Sarang, dicapai lewat Jembatan Mati; luka potongan 12 tahun disambung (bab 11) |
 
 ### Faksi
 | Nama baku | Tujuan | Cara mengenali |
@@ -53,6 +53,11 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 | Benih | nama penyesat Dewan untuk akar kedua |
 | stempel pribadi | lingkaran satu akar; penanda perintah penghapusan Widura (bab 5) |
 | daftar nama Pak Wiryo | nama penghubung yang dihapus 20 tahun; bukti sidang (bab 13–14) |
+| tabung Pak Wiryo | tabung bersegel lilin merah berisi surat Rangga; dibawa Jaya bab 1–16, ditinggalkan kosong di Pangkal (bab 16) |
+| tabung kosong Jaya | tabung asrama Jaya; kosong sampai membawa serat Dina ke Ayu (bab 15) lalu serat Pangkal untuk Dina (bab 16) |
+| tabung Rangga | tabung berukir dua akar melingkar berisi rekaman suara Rangga; dipegang Ayu, dikembalikan ke Jaya (bab 16), lalu berisi surat Rangga |
+| tanpa-jalin | orang yang belum/tidak menjalani Jalin (mis. juru arsip bab 5) |
+| Pemangkasan Besar | masa pemangkasan besar-besaran di masa lalu; penanda era arsip (bab 5), tanggalnya tidak disebut |
 
 ## Protagonis
 
@@ -92,9 +97,9 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 ## Sistem Kekuatan: Jalin (spesifik novel)
 
 - **Bisa**: meluncur di akar hidup; membaca denyut; menemukan jalur tua; penghubung tidak bisa menyimak (hanya penjalin).
-- **Harga**: Akar Menjalar — di Jaya baru di telapak tangan; kecepatan meluncur memakai stamina tubuh.
+- **Harga**: kecepatan meluncur memakai stamina tubuh. (Akar Menjalar dari kanon universe tidak didemonstrasikan pada Jaya di novel ini.)
 - **Siapa yang bisa memakai**: penjalin (penghubung terlatih).
-- **Tidak bisa**: tidak bisa menghidupkan akar mati; tidak bisa meluncur tanpa akar; tidak bisa menyimak ingatan akar.
+- **Tidak bisa**: tidak bisa menghidupkan akar mati; tidak bisa meluncur tanpa akar; penghubung tidak bisa menyimak ingatan akar — tetapi rekaman suara di tabung Rangga bisa didengar penghubung bila penjalin menyalurkannya lewat sentuhan (bab 6).
 - **Sudah didemonstrasikan di bab**: meluncur (bab 1–16), membaca denyut (bab 1, 5, 8, 11), jalur tua (bab 1, 4, 10), penyambungan akar oleh akar itu sendiri (bab 11).
 
 ## Timeline
@@ -118,19 +123,21 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 | 15 | hari 16–18 | Kampung Ranting | Jaya, Dina, kampung |
 | 16 | hari 18–19 | Pangkal → jalur selatan | Jaya, Ayu, Penjaga Pangkal |
 
+Catatan arah & hari: urutan selatan→utara adalah Kampung Ranting → Pangkal (di luar jalur utama, dicapai lewat Jembatan Mati) → Sarang. Pondok Penghubung Terakhir berada di jalur Sarang–Ranting; Ayu berangkat ke utara (bab 6) lalu berbalik ke Ranting sebelum penggalian (bab 9). Angka hari di tabel adalah rekonstruksi dari penanda waktu di prosa (fajar/senja/tiga hari di Pangkal), bukan label yang muncul di teks.
+
 ## Chekhov's Gun
 
 | Ditanam di bab | Apa | Sudah ditembakkan? |
 |---|---|---|
-| 1 | tabung serap kosong di pinggang Jaya | bab 16 — jadi tabung kerja pertama |
-| 1 | surat Rangga "jangan percaya siapa pun yang menyebut nama Pangkal" | bab 6 (peringatan ke Ayu), bab 12 (terbukti) |
-| 2 | aturan penghubung yang dikhianati | bab 3–4 (Bu Nilam & jalur luar aturan), bab 14 (aturan dipulihkan) |
+| 1 | tabung serap kosong di pinggang Jaya | bab 15–16 — membawa pesan pertama Jaya sebagai penghubung bebas (serat Dina, lalu serat Pangkal) |
+| 1 | surat Rangga "jangan percaya siapa pun yang menyebut nama Pangkal" | bab 6 (peringatan ke Ayu), bab 14 (dibacakan di sidang) |
+| 2 | aturan penghubung yang dikhianati | bab 3–4 (Bu Nilam & jalur luar aturan), bab 14 (nama Jaya dibersihkan) |
 | 3 | catatan Bu Nilam: "ke Pangkal" | bab 11 (tujuan penyambungan) |
-| 5 | stempel pribadi lingkaran satu akar | bab 6 (diserahkan ke Ayu), bab 14 (bukti sidang) |
+| 5 | stempel pribadi lingkaran satu akar | bab 6 (kabarnya dititipkan ke Ayu), bab 14 (kesaksian Jaya + cincin Widura di sidang) |
 | 5 | peta Pak Wiryo: goresan Jembatan Mati | bab 10 (rute pelarian) |
 | 6 | tabung Rangga dijanjikan dikembalikan | bab 16 (Ayu menepati) |
 | 7 | tungku Mak Inah dingin | bab 15 (kampung menunggu Inah pulang) |
-| 8 | simpul penghubung pada bungkusan akar kedua | bab 13–14 (Inah belajar dari Rangga) |
+| 8 | simpul penghubung pada bungkusan akar kedua | bab 13 (Inah mengaku diajari Rangga) |
 | 9 | tali serat Jaya | bab 15 (penanda rute di Titik baru) |
 | 13 | daftar nama Pak Wiryo | bab 14 (dibacakan di sidang) |
 
@@ -141,10 +148,10 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 | Isi tabung = surat Rangga | Jaya | bab 1 |
 | Dewan menyuruh membunuh Rangga | Rangga (surat), Jaya | bab 1 |
 | Akar kedua di bawah Titik Ranting | Rangga, Mak Inah, Dewan | sebelum bab 1 |
-| Stempel pribadi = penanda perintah Widura | juru arsip → Jaya → Ayu → sidang | bab 5–14 |
-| Inah yang memotong Jembatan Utara | Inah (pelaku), Ayu (SP bab 8), Jaya (bab 13) | bab 13 |
+| Stempel pribadi = penanda perintah Widura | juru arsip → Jaya (bab 5) → kabarnya ke Ayu (bab 6) → kesaksian Jaya & cincin Widura (bab 14) | bab 5–14 |
+| Inah yang memotong Jembatan Utara | Inah (pelaku), Ayu (SP bab 8), Jaya mendengar tuduhan Juru Potong (bab 7), pengakuan Inah ke Jaya (bab 13) | bab 7/13 |
 | Racun 40 tahun di Pangkal | Penjaga → Jaya | bab 12 |
-| Suara Rangga (tabung) | Ayu, Jaya, kampung Ranting | bab 6, 9 |
+| Suara Rangga (tabung) | Ayu, Jaya (disalurkan Ayu, bab 6), kampung Ranting (bab 9) | bab 6, 9 |
 | Nama Rangga dipulihkan | Dewan baru | bab 14 |
 
 ## Suara & Gaya Novel

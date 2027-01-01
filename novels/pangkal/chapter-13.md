@@ -23,7 +23,7 @@ Jaya masuk, dan Wibawa menutup pintu di belakangnya. Rumah itu kecil dan sederha
 
 "Dan sekarang?"
 
-"Dan sekarang Dewan yang lama sudah tidak ada." Wibawa menyandarkan punggungnya pada kursi. "Widura ditahan di rumahnya sendiri, menunggu sidang. Mak Inah, kepala kampung Ranting, ditahan di sel — ia meminta diadili di tempat yang sama dengan tempat ia diadili dulu, kata orang, supaya ia bisa melihat wajah-wajah yang pernah ia khianati. Penjaga Pangkal telah berbicara — berbicara dengan suara, yang tidak pernah terjadi dalam ingatan siapa pun — dan memerintahkan agar racun itu dijelaskan di depan semua orang. Dan sidang itu akan dimulai besok pagi."
+"Dan sekarang Dewan yang lama sudah tidak ada." Wibawa menyandarkan punggungnya pada kursi. "Widura ditahan di rumahnya sendiri, menunggu sidang. Mak Inah, kepala kampung Ranting, ditahan di sel — ia meminta diadili di Sarang, kata orang, supaya ia bisa melihat wajah-wajah yang pernah ia khianati. Penjaga Pangkal telah berbicara — berbicara dengan suara, yang tidak pernah terjadi dalam ingatan siapa pun — dan memerintahkan agar racun itu dijelaskan di depan semua orang. Dan sidang itu akan dimulai besok pagi."
 
 Jaya menyerap semuanya. Besok pagi. Ia telah berlari sejauh ini, dan sidang itu akan dimulai besok pagi.
 
@@ -35,7 +35,7 @@ Jaya merasakan dadanya sesak. Ia mengingat lelaki tua yang menghafal arsip selam
 
 "Maka aku akan bersaksi untuknya juga," kata Jaya pelan. "Untuk dia, untuk Bu Nilam yang tidak berani bertanya, untuk Pak Wiryo, untuk ayahku. Mereka semua menyimpan kebenaran selama bertahun-tahun — satu per satu, tanpa saling tahu. Sekarang kebenaran itu punya satu suara yang tersisa. Dan suara itu akan berbicara."
 
-Wibawa menatapnya lama. Lalu ia berdiri, berjalan ke dinding, dan mengambil sebuah gulungan dari antara peta-peta itu — gulungan yang sama, Jaya bisa melihatnya, dengan goresan yang sama yang ia kenal dari catatan Bu Nilam.
+Wibawa menatapnya lama. Lalu ia berdiri, berjalan ke dinding, dan mengambil sebuah gulungan dari antara peta-peta itu.
 
 "Pak Wiryo meninggalkan ini untukku," kata Wibawa, "dua minggu sebelum ia mati. Ia berkata: kalau ada anak Rangga yang datang ke Sarang, berikan ini padanya. Dan kalau ia bertanya kenapa — katakan bahwa penghubung tidak pernah benar-benar mati selama pesannya masih berjalan."
 
@@ -45,7 +45,7 @@ Di bagian bawah halaman itu, tulisan Pak Wiryo:
 
 "Aku menyimpan daftar ini karena aku tahu suatu hari akan ada yang bertanya. Kalau kau membaca ini, Nak, maka hari itu telah tiba. Jangan biarkan mereka mencabut nama-nama ini untuk kedua kalinya."
 
-Jaya menggulung halaman itu dan menyimpannya di dalam jaketnya, di sebelah surat ayahnya. Dua dokumen sekarang. Surat ayahnya, dan daftar nama Pak Wiryo. Dua pesan yang telah menunggu bertahun-tahun untuk dibaca — dan besok pagi, keduanya akan dibaca di depan dunia.
+Jaya menggulung halaman itu dan menyimpannya di dalam jaketnya. Di pinggangnya, surat ayahnya tetap di dalam tabung Pak Wiryo. Dua pesan sekarang: surat ayahnya, dan daftar nama Pak Wiryo. Dua pesan yang telah menunggu bertahun-tahun untuk dibaca — dan besok pagi, keduanya akan dibaca di depan dunia.
 
 "Ada satu hal lagi," kata Wibawa, dan suaranya tiba-tiba lebih rendah. "Mak Inah meminta bertemu denganmu. Sebelum sidang. Ia berkata: kalau anak Rangga ada di Sarang, ia ingin melihat wajahnya lebih dulu — supaya ia tahu kepada siapa ia harus mengatakannya."
 
@@ -67,7 +67,7 @@ Jaya melihat wajah yang telah ia cari selama dua belas tahun. Wajah yang telah i
 
 Mak Inah menutup matanya. Untuk sesaat, ia hanyalah perempuan tua yang lelah, duduk di sel yang terang, dengan tangan yang masih tenang di pangkuannya.
 
-"Aku yang memotong jembatan itu," katanya. "Aku yang memotong Jembatan Utara di bawah kaki ayahmu, dua belas tahun yang lalu. Aku yang mengubur mayatnya dan potongan itu di bawah Titik, atas perintah Ketua Dewan. Dan aku yang menjaga rahasia itu selama dua belas tahun — karena aku pikir diam adalah harga yang harus kubayar untuk menjaga kampungku tetap hidup."
+"Aku yang memotong jembatan itu," katanya. "Aku yang memotong Jembatan Utara di bawah kaki ayahmu, dua belas tahun yang lalu. Potongan itu sudah ia titipkan kepadaku sebelumnya; mayatnya kutemukan setelah ia jatuh, lalu kukubur bersama potongan itu di bawah Titik, atas perintah Ketua Dewan. Simpul penghubung pada bungkusannya — itu ia yang mengajariku, malam sebelum ia mati." Dan aku yang menjaga rahasia itu selama dua belas tahun — karena aku pikir diam adalah harga yang harus kubayar untuk menjaga kampungku tetap hidup."
 
 Jaya mendengar kata-kata itu, dan ia merasakan sesuatu yang aneh: bukan kemarahan, bukan kebencian. Ia telah membawa kemarahan itu selama dua belas tahun, dan sekarang, ketika ia akhirnya menghadap sumbernya, kemarahan itu terasa seperti beban yang telah ia bawa terlalu lama — beban yang tidak lagi terasa berat, tetapi yang telah menjadi bagian dari tubuhnya.
 
@@ -75,7 +75,7 @@ Jaya mendengar kata-kata itu, dan ia merasakan sesuatu yang aneh: bukan kemaraha
 
 Air mata pertama jatuh di wajah Mak Inah. Ia tidak menyekanya. Ia hanya duduk di sel yang terang itu, dengan air mata yang mengalir, dan untuk pertama kalinya — mungkin untuk pertama kalinya dalam dua belas tahun — ia membiarkan dirinya menangis di depan seseorang.
 
-"Besok," katanya, dengan suara yang akhirnya pecah, "aku akan mengatakannya di depan semua orang. Aku akan mengatakannya seperti aku seharusnya mengatakannya dua belas tahun yang lalu. Dan kau — kau akan membawa nama ayahmu keluar dari sel ini, dan kau tidak akan pernah membiarkan siapa pun menguburnya lagi."
+"Sampaikan pada Dina," katanya, "bahwa pada malam Juru Potong memotong lengannya dan aku tidak menjawab, itu karena aku takut — bukan karena aku tidak peduli. Sekarang aku tidak takut lagi, dan aku tidak akan pernah lagi membiarkan siapa pun memotong anakku di depanku tanpa jawaban. Aku masih harus menyelesaikan pencatatan di Sarang setelah sidang, jadi aku akan menyusul pulang." Ia berhenti. "Besok," katanya, dengan suara yang akhirnya pecah, "aku akan mengatakannya di depan semua orang. Aku akan mengatakannya seperti aku seharusnya mengatakannya dua belas tahun yang lalu. Dan kau — kau akan membawa nama ayahmu keluar dari sel ini, dan kau tidak akan pernah membiarkan siapa pun menguburnya lagi."
 
 Jaya berdiri di depan sel itu, dan untuk sesaat ia ingin berkata banyak hal — ingin bertanya mengapa, ingin marah, ingin memaafkan, ingin pergi. Ia tidak melakukan satu pun dari hal-hal itu. Ia hanya menatap perempuan yang telah mengubur ayahnya, dan ia mengangguk — satu anggukan, pelan, seperti orang yang akhirnya meletakkan beban yang telah ia bawa terlalu lama.
 

@@ -11,7 +11,7 @@ Jaya ingin mengantar tabung serap ke Sarang sesuai aturan penghubung, dihalangi 
 | Titik | Bab | Isi |
 |---|---|---|
 | Kejadian pemicu | 1 | Pak Wiryo mati; surat Rangga terbuka; Jaya memilih ke Kampung Ranting |
-| Akhir Babak I | 4 | Jalur Utara & Kabut Belut; Jaya tahu Juru Potong sudah menunggu di Ranting |
+| Akhir Babak I | 4 | Jalur Utara & Belut Kabut; Jaya tahu Juru Potong sudah menunggu di Ranting |
 | Titik tengah | 8 | Jaya menemukan bungkusan akar kedua di bawah Titik; memilih menunggu pembukaan publik |
 | Titik terendah | 9–10 | Mayat ayahnya terbuka; Jaya kabur dengan akar kedua, dikejar ke Jembatan Mati |
 | Klimaks | 11 + 14 | Akar kedua disambung ke Pangkal; kebenaran dibuka di sidang Dewan |
@@ -42,8 +42,8 @@ Apa yang dia capai, andaikan protagonis tidak menghalangi.
 
 | Subplot | Kenalan (bab) | Sentuhan (bab) | Resolusi (bab) |
 |---|---|---|---|
-| Jaya & Ayu (sang-penjalin) | 6 | 9, 12 | 16 (tabung Rangga dikembalikan) |
-| Bu Nilam & asrama penghubung | 3 | 5, 12 | 14 (pesan Bu Nilam terbayar) |
+| Jaya & Ayu (sang-penjalin) | 6 | 9 (Ayu berbalik ke Ranting), 15–16 | 16 (tabung Rangga dikembalikan) |
+| Bu Nilam & asrama penghubung | 3 | disebut 5, 11–14 | 11 ("hal-hal dari Pangkal harus kembali ke Pangkal" terbayar) |
 | Tabung serap kosong milik Jaya | 1 | 8, 15 | 16 (jadi tabung kerja pertama) |
 | Dina & Jalur Tua | 7 | 8–9 | 15–16 (pesan untuk Ayu; jalin dijadwalkan) |
 
@@ -56,9 +56,9 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 1 | Jaya | 3 (Pondok Sela, Jembatan Mati, pondok kedua) | Jaya penghubung patuh → pembawa pesan buronan | selesai |
 | 2 | Jaya | 3 (pondok tertutup, kabar pengkhianat, pondok keempat) | Jaya dikejar → tahu Dewan menutup jejak | selesai |
 | 3 | Jaya | 2 (asrama, catatan Bu Nilam) | Jaya paham kenapa dibesarkan tanpa nama ayah → memilih tetap pergi | selesai |
-| 4 | Jaya | 3 (Jalur Utara, Kabut Belut, patroli Pemangkas) | Jaya lolos dari Belut → tahu Juru Potong menunggu di Ranting | selesai |
+| 4 | Jaya | 3 (Jalur Utara, Belut Kabut, patroli Pemangkas) | Jaya lolos dari Belut → tahu Juru Potong menunggu di Ranting | selesai |
 | 5 | Jaya | 2 (arsip, peta Pak Wiryo) | Jaya tahu nama Rangga dihapus + stempel pribadi → membawa peta & jejak | selesai |
-| 6 | Jaya | 2 (pondok penghubung terakhir, suara Rangga) | Jaya bertemu Ayu & mendengar suara ayahnya → Ayu ke Sarang, Jaya ke Ranting | selesai |
+| 6 | Jaya | 2 (pondok penghubung terakhir, suara Rangga) | Jaya bertemu Ayu & mendengar suara ayahnya → Ayu berangkat ke Sarang (lalu berbalik ke Ranting, bab 9), Jaya ke Ranting | selesai |
 | 7 | Jaya | 3 (Pondok Sela dibakar, Ranting, Dina) | Jaya tiba di Ranting, tungku dingin → Dina menuntunnya ke Jalur Tua | selesai |
 | 8 | Jaya | 3 (Jalur Tua, di bawah Titik, bungkusan ditemukan) | Akar kedua ditemukan → Jaya memilih menunggu pembukaan publik | selesai |
 | 9 | Jaya | 3 (gali fajar, mayat Rangga, kabur) | Kuburan terbuka → Jaya merebut akar kedua & kabur | selesai |

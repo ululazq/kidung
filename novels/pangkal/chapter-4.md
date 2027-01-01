@@ -1,5 +1,5 @@
 ---
-title: "Bab 4: Kabut Belut"
+title: "Bab 4: Belut Kabut"
 chapter: 4
 ---
 

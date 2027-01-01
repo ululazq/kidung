@@ -23,7 +23,7 @@ Celah itu terbuka di balik gubuk yang sudah kosong, di antara ember-ember yang t
 
 Lubang itu terbuka di bawah Titik. Di tepinya, Juru Potong berdiri dengan potongan Pangkal di tangannya — sepanjang lengan, gelap, terbungkus serat yang basah, berdenyut. Di dalam lubang itu, mayat yang terbungkus akar — bentuk lelaki, bentuk penghubung, dengan tali serat yang masih melingkar di lengannya — berbaring di antara akar-akar yang telah menjadikannya bagian dari tanah. Dan di antara lubang itu dan kerumunan kampung yang diam, seorang perempuan berdiri dengan tabung di tangannya.
 
-Ayu. Ia menoleh, dan matanya bertemu mata Jaya — dan di dalam matanya tidak ada keterkejutan. Hanya pengakuan, seperti orang yang telah menunggu.
+Ayu. Ia pasti berbalik sebelum mencapai Sarang — kabar penggalian ini pasti menariknya pulang, karena suara ayahnya harus didengar di Titik ini lebih dulu, bukan di ruang Dewan. Ia menoleh, dan matanya bertemu mata Jaya — dan di dalam matanya tidak ada keterkejutan. Hanya pengakuan, seperti orang yang telah menunggu.
 
 Jaya berdiri di tepi kampung yang hanyut itu, dan untuk satu denyut penuh ia tidak bisa bergerak. Tali serat itu. Di lengan mayat yang terbungkus akar itu, tali serat masih melingkar — tali yang sama dengan yang ia kenakan, yang telah ia kenakan sejak ia meninggalkan asrama, tanpa pernah tahu mengapa ia memilihnya di antara semua tali yang digantung di gudang serat. Ia merasakan lengannya sendiri, merasakan serat yang sama di bawah jarinya, dan untuk sesaat ia ingin berlutut di tempat ia berdiri. Ia telah membayangkan pertemuan ini selama dua belas tahun — telah membayangkan kata-kata yang akan ia ucapkan, wajah yang akan ia lihat, cara ayahnya akan memanggilnya. Tidak satu pun dari bayangan itu yang menyerupai ini: kuburan yang terbuka di tengah kampung, orang-orang asing yang menyaksikan, dan Juru Potong yang berdiri di antara Jaya dan ayahnya dengan potongan Pangkal yang berdenyut di tangannya.
 
@@ -41,7 +41,7 @@ Jaya melompat keluar dari lubang itu dengan potongan itu di dadanya, dan pisau m
 
 Jaya tidak mendengar sisanya — angin, kabut, dan jarak memotong kata-kata itu menjadi potongan-potongan — tetapi ia mendengar nada suaranya, dan ia mengenalinya: nada suara orang yang berdiri di antara sesuatu yang berharga dan sesuatu yang datang untuk mengambilnya. Ia telah mendengar nada itu sekali sebelumnya, dari Bu Nilam, di malam ketika ia berkata: kalau kau menemukan apa yang kau cari, jangan bawa ia ke Sarang.
 
-Jaya tidak menoleh. Ia tidak bisa menoleh. Ia berlari melintasi kampung yang bergoyang — kampung yang hanyut, yang tanahnya bergerak di bawah kakinya seperti geladak kapal — dan di belakangnya, langkah-langkah berat mulai mengejar. Dua Pemangkas. Ia mendengar mereka tanpa melihat: langkah yang terlatih, yang tidak mengenal lelah, yang telah mengejar banyak orang yang lebih lambat darinya.
+Jaya tidak menoleh. Ia tidak bisa menoleh. Ia berlari melintasi kampung yang bergoyang — kampung yang hanyut sejak akar-akar penopang Titiknya terpotong oleh penggalian, yang tanahnya bergerak di bawah kakinya seperti geladak kapal — dan di belakangnya, langkah-langkah berat mulai mengejar. Dua Pemangkas. Ia mendengar mereka tanpa melihat: langkah yang terlatih, yang tidak mengenal lelah, yang telah mengejar banyak orang yang lebih lambat darinya.
 
 Tetapi Jaya bukan orang yang lebih lambat.
 
@@ -59,6 +59,6 @@ Bu Nilam telah berkata, di malam ia melepasnya dari asrama: hal-hal yang berasal
 
 Jaya berlari, dan untuk pertama kalinya dalam hidupnya, ia mengerti mengapa penghubung disebut pembawa jantung dunia: bukan karena mereka membawa pesan, tetapi karena kadang-kadang, sekali dalam hidup mereka, mereka membawa sesuatu yang membuat seluruh Jalinan berdetak mengikutinya.
 
-Namanya sendiri berarti penghubung — yang menyambungkan yang putus. Ayahnya telah mulai menyambungkan dua belas tahun yang lalu, dan putus di tengah jalan. Sekarang anaknya sedang menyambungkan kembali apa yang pernah putus itu — dan ia tidak akan membiarkan sambungan itu lepas lagi.
+Penghubung adalah yang menyambungkan yang putus. Ayahnya telah mulai menyambungkan dua belas tahun yang lalu, dan putus di tengah jalan. Sekarang anaknya sedang menyambungkan kembali apa yang pernah putus itu — dan ia tidak akan membiarkan sambungan itu lepas lagi.
 
 "Kita pulang, Ayah," bisiknya pada denyut itu, pada potongan yang hangat di dadanya, pada jantung yang telah ia tunggu selama dua belas tahun. "Kita pulang bersama."
