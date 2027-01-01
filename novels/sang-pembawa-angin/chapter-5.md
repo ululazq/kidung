@@ -121,7 +121,7 @@ Serin menangkap dirinya di tepi batu, cakar logamnya menghunjam ke pelat batu. I
 
 "Kalau kau melepasku," katanya, "aku akan mengejarmu sampai ujung dunia."
 
-"Kalau aku melepaskanmu," jawab Mira, "kau akan mati di jurang ini — dan aku tidak ingin membunuhmu, Serin. Kau satu-satunya orang di Armada yang pernah jujur padaku."
+"Kau melepaskan cakarmu sendiri, Serin," jawab Mira. "Aku tidak ingin membunuhmu. Kau satu-satunya orang di Armada yang pernah jujur padaku."
 
 Serin menatapnya lama. Lalu ia tertawa — tawa yang aneh, hampir hangat — dan melepaskan cakarnya dari batu, jatuh ke jurang di bawah.
 

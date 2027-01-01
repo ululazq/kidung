@@ -85,7 +85,7 @@ Suatu sore, Aldus akhirnya berbicara.
 
 "Aku tidak tahu kau merindukannya."
 
-"Aku merindukan semuanya." Aldus menatapnya. "Tapi yang paling aku rindukan adalah suaramu, Anakku. Suara yang dulu membacakan dongeng untukku — dan kemudian, selama sepuluh tahun, satu-satunya suara yang kudengar adalah suaraku sendiri di dalam sel."
+"Aku merindukan semuanya." Aldus menatapnya. "Tapi yang paling aku rindukan adalah suaramu, Anakku. Suara yang dulu kubacakan dongeng untuknya — dan kemudian, selama sepuluh tahun, satu-satunya suara yang kudengar adalah suaraku sendiri di dalam sel."
 
 Aldric duduk di sampingnya. "Aku tidak tahu harus berkata apa, Ayah."
 
@@ -139,7 +139,7 @@ Di sore hari, ketika Aldric menyelesaikan perbaikannya dan bersiap pulang ke Aur
 
 "Apa yang kau lakukan di sini?" tanya Aldric.
 
-"Aku pulang." Mira menatap desa yang bernapas — roda penangkap angin yang berputar, ladang yang mulai hijau, anak-anak yang berlari mengejar air. "Bukan ke Silyra. Ke sini."
+"Aku pulang." Mira menatap desa yang bernapas — roda penangkap angin yang berputar, ladang yang mulai hijau, anak-anak yang berlari mengejar air. "Silyra rumah masa kecilku, dan aku akan selalu kembali ke sini. Tapi pulangku yang sesungguhnya bukan menetap di Silyra — pulangku ke Aurelith, ke sisimu."
 
 "Aku tidak mengerti."
 

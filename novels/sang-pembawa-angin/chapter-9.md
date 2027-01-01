@@ -79,7 +79,7 @@ Dan di depan barisan itu, seorang perempuan tua dengan kerudung biru — nenek M
 
 "Kalian tidak seharusnya datang—"
 
-"Kami datang untuk membantu." Nenek itu mengangkat penangkap anginnya yang kecil — roda bambu yang sama yang Aldric perbaiki tiga hari lalu. "Kami membawa angin kami sendiri."
+"Kami datang untuk membantu." Nenek itu mengangkat penangkap anginnya yang kecil — roda bambu yang sama yang Aldric perbaiki beberapa hari lalu, sebelum perjalanan panjang ke Veyr dan Gunung Zephyr. "Kami membawa angin kami sendiri."
 
 Di belakangnya, barisan penduduk Silyra mengangkat penangkap angin mereka — dan kemudian, mereka mulai memutarnya.
 
@@ -105,7 +105,7 @@ Di sekeliling lingkaran batu, para prajurit Armada mulai berhenti — penangkap 
 
 "Angin curian," katanya pelan, "tidak tahan menghadapi angin bebas."
 
-Dan di kejauhan, dari arah Veyr, terdengar suara gemuruh — Menara Senyap, yang mulai runtuh, pipa-pipanya meledak satu per satu, melepaskan angin yang telah dikurung selama sepuluh tahun.
+Dan di kejauhan, dari arah Veyr, terdengar suara gemuruh — Menara Senyap, yang mulai retak, pipa-pipanya berderak dan bocor satu per satu, melepaskan sebagian angin yang telah dikurung selama sepuluh tahun.
 
 Angin itu terbang ke barat — ke arah Gunung Zephyr.
 
@@ -159,61 +159,7 @@ Angin Zephyra kembali.
 
 Di kaki gunung, penangkap angin Silyra berputar — dan penduduk yang membawanya bersorak. Di Aurelith, roda-roda penangkap angin kota mulai menangkap udara yang tidak pernah mereka rasakan sejak sepuluh tahun lalu. Di seluruh Zephyra — di lembah, di gurun, di pesisir — angin bangun, dan dunia mulai bernapas.
 
-Di tengah lingkaran batu, di bawah hujan puing dan teriakan pertarungan, Aldric berdiri dengan botol kaca di tangannya. Angin dari ratusan suara mengalir di dalam dirinya — hangat, kuat, siap — tetapi kata-kata yang ia cari masih belum menemukan bentuknya.
-
-Ia menatap botol itu. Retakan di kacanya masih ada — tetapi angin di dalamnya tidak lagi bocor. Ia berputar, cepat, seperti jantung yang menunggu untuk dilahirkan. Menunggu satu hal terakhir: janji yang tanpa syarat.
-
-"Ucapkan," kata Mordecai, dari seberang lingkaran, lelah tetapi masih berdiri. "Aku ingin melihat apakah dunia yang kau perjuangkan lebih baik dari dunia yang aku bangun."
-
-Aldric menatapnya. Di antara mereka, angin gunung bertiup — dan di dalam keheningan itu, ia akhirnya mengerti.
-
-Bukan janji untuk dunia. Bukan janji untuk kebenaran. Bukan janji untuk menebus nama ayahnya. Janji yang tidak bisa ia tawar-menawar — janji yang sudah ada di dalam dirinya sejak sepuluh tahun lalu, yang menunggu ia mengakuinya.
-
-Ia membuka mulut.
-
-Dan pada saat itu, di kejauhan, kapal udara Kanselir — yang tidak lagi punya angin curian untuk menopangnya — miring liar, kehilangan kendali, dan mulai jatuh.
-
-Ke arah lingkaran batu. Ke arah Mira.
-
-Mira melihatnya lebih dulu. Ia berdiri di antara kapal yang jatuh dan Aldric, matanya terbelalak — bukan ketakutan, tetapi keputusan. Ia melompat ke arah Aldric, mendorongnya keluar dari lintasan kapal itu.
-
-"Tepati janjimu!" teriaknya, sambil mendorong. "JANGAN LIHAT KE BELAKANG!"
-
-Kapal itu menghantam — pelan, seperti daun yang gugur — tepat di tempat Aldric berdiri sepersekian detik sebelumnya. Puing meledak, debu membubung, dan Mira — yang mendorong Aldric keluar — tertinggal di dalam lintasan itu.
-
-"MIRA!"
-
-Aldric berlari. Anginnya meledak — menahan puing-puing yang berhamburan, membersihkan debu, mencari — dan di antara puing kapal yang hancur, ia melihatnya: Mira terbaring, luka di bahunya, tetapi hidup. Napasnya tersengal, matanya terbuka.
-
-"Aku baik-baik saja," katanya, suaranya serak. "Sekarang — tepati janjimu. SEKARANG."
-
-Aldric menatapnya — lalu menatap botol di tangannya — lalu menatap Titik Asal di tengah lingkaran batu, tempat angin pertama lahir, tempat satu-satunya janji yang tinggal akan diucapkan.
-
-Kapal-kapal udara di langit mulai runtuh satu per satu. Para prajurit Armada mundur — angin curian mereka habis, senjata-senjata mereka mati. Di kejauhan, dari arah Veyr, gemuruh Menara yang runtuh semakin dekat. Dan di tengah lingkaran batu, angin yang baru mulai berputar — menunggu satu kata terakhir.
-
-Aldric berdiri di atas lubang batu itu, mengangkat botol yang retak, dan menutup matanya.
-
-Angin berhenti. Dunia berhenti. Dan di dalam keheningan itu, ia mendengar satu suara — suara yang sudah ia kenal sejak sepuluh tahun lalu, suara yang berjanji di tepi sumur kering, suara yang baru saja mendorongnya keluar dari kematian.
-
-Ia tahu jawabannya.
-
-"Aku berjanji," katanya — dan angin menahan napas — "akan selalu menjagamu."
-
-Botol itu bergetar.
-
-"Mira." Suaranya tidak sendirian lagi — ia membawa ratusan suara, tetapi yang terdengar hanyalah satu. "Aku berjanji akan selalu menjagamu. Tanpa syarat. Tanpa mengharapkan balasan. Karena itulah satu-satunya janji yang tidak bisa aku tawar-menawar."
-
-Botol itu pecah — bukan meledak, tetapi pecah, seperti telur yang menetas — dan angin keperakan yang selama sepuluh tahun terkurung di dalam kaca itu keluar, naik, dan meledak ke langit.
-
-Angin itu menyentuh lingkaran batu satu per satu — menghidupkan ukiran kuno, membuatnya bersinar seperti bara — lalu jatuh ke lubang di tengah lingkaran itu.
-
-Dan dari dalam bumi, suara naik.
-
-Suara angin yang pertama.
-
-Aldric berdiri di atas lubang itu, botol yang pecah di tangannya, dan merasakan dunia di bawah kakinya mulai bernapas. Di kejauhan, di kaki gunung, penangkap angin Silyra mulai berputar. Di Aurelith, roda-roda penangkap angin mulai menangkap udara. Di seluruh Zephyra, angin bangun.
-
-Dan di tengah lingkaran batu, Mira — yang masih terbaring di antara puing — mengangkat tangannya, dan untuk pertama kalinya dalam sepuluh tahun, ia mendengar angin.
+Dan di tengah lingkaran batu, Mira — yang masih terbaring di antara puing kapal, bahunya terluka — mengangkat tangannya, dan untuk pertama kalinya dalam sepuluh tahun, ia mendengar angin. Jimat di lehernya mulai berputar.
 
 "Aku mendengarnya," bisiknya, air mata mengalir di wajahnya. "Anginnya. Untuk pertama kali."
 
@@ -221,4 +167,4 @@ Aldric menatapnya — lalu menatap langit yang mulai cerah — lalu menatap lela
 
 Angin Zephyra telah kembali.
 
-Di kejauhan barat, Menara Senyap Veyr runtuh — dan angin yang dikurung di dalamnya terbang bebas, bergabung dengan angin yang baru. Satu janji akhirnya ditepati — dan dunia mulai bernapas.
+Di kejauhan, Menara Senyap Veyr berderak retak — runtuhnya yang sesungguhnya masih akan menyusul — dan angin yang bocor darinya terbang bebas, bergabung dengan angin yang baru. Satu janji akhirnya ditepati — dan dunia mulai bernapas.

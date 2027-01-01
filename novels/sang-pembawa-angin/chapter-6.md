@@ -3,6 +3,8 @@ title: "Bab 6: Dewan Senyap"
 chapter: 6
 ---
 
+Gunung Zephyr tinggal dua hari ke barat — tetapi mereka tidak pergi ke sana dulu. Kata-kata Serin di jembatan tentang rahasia Kanselir membuat Mira memutar jauh ke utara, beberapa hari perjalanan menyusuri tepi Lautan Pasir, menuju Veyr. Barulah setelah urusan di kota Dewan Senyap itu selesai mereka akan kembali ke barat.
+
 Veyr tidak seperti kota. Kota punya pasar, alun-alun, dan orang-orang yang saling menyapa. Veyr adalah benteng yang berpura-pura menjadi kota: jalan-jalan lurus dan gelap, rumah-rumah batu tanpa ornamen, dan di tengah semuanya, Menara Senyap — menara hitam ramping yang menjulang ke langit seperti kuku yang menunjuk ke atas, dengan pipa-pipa logam menjalar dari puncaknya ke seluruh penjuru kota.
 
 "Kita tidak seharusnya ke sini," kata Aldric, menatap menara itu dari balik dinding pasar yang sepi.
@@ -89,7 +91,7 @@ Aldric mengepalkan tangannya. "Jadi ayahku bukan pengkhianat."
 
 Aldric membeku. "Apa?"
 
-"Ayahmu masih hidup." Mordecai berhenti beberapa langkah darinya. "Ia tidak menghilang ke dalam pasir sepuluh tahun lalu. Ia datang kepadaku — menyerahkan dirinya — dengan satu syarat: aku tidak akan menyentuh keluarganya. Dan aku menepati janji itu. Ia hidup di bawah menara ini, di dalam sel, dan suaranya — suara peniup angin terbesar Zephyra — digunakan untuk menggerakkan Menara Senyap."
+"Ayahmu masih hidup." Mordecai berhenti beberapa langkah darinya. "Ia tidak menghilang ke dalam pasir sepuluh tahun lalu. Ia datang kepadaku — menyerahkan dirinya — dengan satu syarat: aku tidak akan menyentuh keluarganya. Dan aku menepati janji itu. Ia hidup di bawah menara ini, di dalam sel, dan suaranya — suara peniup angin terbesar Zephyra — dicoba dipanen cincin besi di lehernya untuk menggerakkan Menara Senyap. Ia menahan sebagian besarnya; yang bocor hanya sisa, dan itu pun menyakitinya."
 
 Aldric merasa dadanya meledak — campuran marah, haru, dan kebingungan yang tidak bisa ia proses. "Kau memenjarakan ayahku?"
 
@@ -113,7 +115,7 @@ Mereka menuruni tangga spiral — tiga tingkat, seperti kata Mordecai — mengik
 
 Aldric mendorong pintu itu.
 
-Di dalam sel — ruangan sempit dengan tempat tidur sederhana, meja kayu, dan jendela kecil yang menatap langit malam — duduk seorang lelaki dengan rambut putih jarang, janggut tidak terawat, dan mata yang lelah. Di lehernya melingkar cincin besi, tebal, dengan pipa tipis yang menyambung ke dinding, mengalirkan sesuatu dari tubuhnya ke batu.
+Di dalam sel — ruangan sempit dengan tempat tidur sederhana, meja kayu, dan jendela kecil yang menatap langit malam — duduk seorang lelaki dengan rambut putih jarang, janggut tidak terawat, dan mata yang lelah. Di lehernya melingkar cincin besi, tebal, dengan pipa tipis yang menyambung ke dinding — alat panen yang berusaha mengalirkan suaranya ke batu, dan yang selama sepuluh tahun ia tahan agar tidak pernah mengalir utuh.
 
 Ia menoleh ketika pintu terbuka.
 
@@ -137,7 +139,7 @@ Aldric berlutut di depannya. "Mereka bilang kau menghilang. Mereka bilang kau me
 
 "Apa?"
 
-"Aku tidak melanggar janjiku kepada dunia." Aldus menatap botol kaca yang tersembunyi di jubah Aldric. "Janjiku kepada dunia adalah: angin tidak akan pernah mati selama aku hidup. Dan aku masih hidup. Jadi angin itu — Angin Terakhir yang kau bawa — adalah janjiku yang masih menunggu untuk ditepati."
+"Janjiku kepada dunia belum gugur." Aldus menatap botol kaca yang tersembunyi di jubah Aldric. "Janjiku adalah: angin tidak akan pernah mati selama aku hidup. Angin dunia memang dipadamkan Mordecai — itu pengkhianatannya, dan kegagalanku menahannya — tetapi Angin Terakhir masih hidup, dan aku masih hidup. Jadi janji itu masih menunggu untuk ditepati, bukan sudah kulanggar sampai habis."
 
 Aldric mengeluarkan botol itu, menatapnya. "Guru Dario berkata angin tidak diwariskan. Angin dijanjikan."
 
@@ -171,7 +173,7 @@ Aldric menatap ayahnya — dan untuk sesaat, dua orang yang sepuluh tahun dipisa
 
 "Aku tahu." Aldus tersenyum — senyum yang sama dengan senyum yang dulu menemaninya tidur. "Tapi sebelum kau pergi, ada satu hal lagi yang harus kau tahu. Tentang suling kerang di lehermu."
 
-Aldric menyentuh suling kerang yang menggantung di lehernya — peninggalan ayahnya, satu-satunya benda yang ia bawa keluar dari Aurelith ketika masih anak-anak.
+Aldric menyentuh suling kerang yang menggantung di lehernya — peninggalan ayahnya, satu-satunya benda peninggalan ayahnya yang ia bawa keluar dari Aurelith malam pelariannya.
 
 "Aku memberimu suling itu ketika kau berusia delapan tahun," kata Aldus. "Kau mengira itu mainan. Tapi itu bukan mainan. Suling itu adalah kunci — kunci Titik Asal. Di puncak Gunung Zephyr, di tengah lingkaran batu, ada lubang di batu yang paling dalam. Tiup suling itu di sana, dan angin akan mendengar suaramu."
 
@@ -193,9 +195,9 @@ Di dalam sel yang gelap itu, untuk pertama kalinya dalam sepuluh tahun, Aldus Ka
 
 "Aku juga, Anakku," katanya. "Aku juga."
 
-Mereka berlari naik — tangga spiral, lorong gelap, dan di puncak, Mira menunggu di ambang pintu ruang pengumpul angin, dengan pedangnya di tangan.
+Mereka berlari naik — tangga spiral, lorong gelap — dan Mira, yang tadi ikut turun dan menunggu di balik pintu sel, berlari di sampingnya dengan pedangnya di tangan.
 
-"Aku dengar semuanya," katanya pelan. "Dari balik pintu."
+"Aku dengar semuanya," katanya pelan. "Dari balik pintu sel tadi."
 
 "Aku tidak tahu apa yang harus kurasakan."
 

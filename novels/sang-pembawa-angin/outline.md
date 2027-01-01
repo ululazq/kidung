@@ -23,13 +23,13 @@ Action Fantasy + sub-plot romance. 12 bab, ~2.000 kata per bab. Setiap bab: satu
 **Aksi**: perbaikan penangkap angin (aksi halus), pertarungan Mira vs patrolinya sendiri.
 **Tanam**: aturan suara kedua, kebobrokan Dewan Senyap, Mira mulai memilih.
 **Romance**: malam di Silyra, Aldric mengajarkan Mira "mendengar" — bukan dengan angin, tapi dengan pasir yang bergetar. Mira mendengar sesuatu yang tidak ia dengar sepuluh tahun: ketenangan.
-**Tutup**: Mira membakar seragam letnannya: "Kalau kau mau membawa botol itu ke Gunung Zephyr, kau butuh orang yang tahu cara membaca langit. Aku ikut."
+**Tutup**: Mira tetap memakai seragam letnannya (akan dipakai menyamar di bab 4–5): "Kalau kau mau membawa botol itu ke Gunung Zephyr, kau butuh orang yang tahu cara membaca langit. Aku ikut."
 
 **Status**: selesai
 ## Bab 4 — Dua Suara
-**Beat**: Perjalanan menyeberangi Lautan Pasir. Mira melatih Aldric membaca langit (angin kering, angin basah, badai mendekat); Aldric mengajarkan anginnya. Penyergapan udara: Kapten Serin mengirim skuadron kecil — Mira menyembunyikan Aldric di bawah pasir, berhadapan dengan krunya sendiri, berbohong bahwa Aldric mati. Setelah skuadron pergi, ia menangis untuk pertama kali — bukan karena takut, tapi karena ia membohongi orang-orang yang membesarkannya. Aldric melindunginya dari badai pasir malam — anginnya meluas, dan ia merasakan suara ketiga: suara Mira.
+**Beat**: Perjalanan menyeberangi Lautan Pasir. Mira melatih Aldric membaca langit (angin kering, angin basah, badai mendekat); Aldric mengajarkan anginnya. Penyergapan udara: Kapten Serin mengirim skuadron kecil — Mira menyembunyikan Aldric di bawah pasir, berhadapan dengan krunya sendiri, berbohong bahwa Aldric mati. Setelah skuadron pergi, ia menangis untuk pertama kali — bukan karena takut, tapi karena ia membohongi orang-orang yang membesarkannya. Aldric melindunginya dari badai pasir malam — anginnya meluas, tetapi suara tetap ketiga belum terbentuk (ikatan mereka masih bertumbuh).
 **Aksi**: penyergapan udara, badai pasir malam.
-**Tanam**: Kapten Serin sebagai ancaman, suara ketiga (Mira jadi orang yang ia lindungi), Mira mulai percaya.
+**Tanam**: Kapten Serin sebagai ancaman, Mira mulai percaya; dusta melindungi nyawa bukan pengingkaran janji.
 **Romance**: Mira: "Kau melindungiku. Kenapa?" Aldric: "Karena janji tidak punya tanggal kedaluwarsa." — Mira diam lama.
 **Tutup**: Mira melihat ke langit: "Kalau angin kembali, kau benar-benar akan menepati janji itu?" — bukan pertanyaan, hampir harapan.
 
@@ -38,12 +38,12 @@ Action Fantasy + sub-plot romance. 12 bab, ~2.000 kata per bab. Setiap bab: satu
 **Beat**: Mereka mencapai pegunungan tepi barat. Di celah gunung, Armada Langit berlabuh di atas jembatan batu — jembatan itu dijaga. Mira menyamar sebagai letnan yang membawa tawanan (Aldric); mereka hampir lolos sampai Kapten Serin muncul — ia tidak percaya. Duel pendek: Serin memakai cakar angin buatan (angin dari Menara Senyap); Mira melukainya, jembatan runtuh sebagian, mereka jatuh ke lembah. Selamat dengan luka. Di dasar lembah, mereka melihat Gunung Zephyr untuk pertama kali.
 **Aksi**: penyamaran, duel di jembatan, jembatan runtuh.
 **Tanam**: cakar angin buatan Serin, Gunung Zephyr terlihat, jarak tersisa.
-**Romance**: di dasar lembah, Mira membalut luka Aldric; ia bercerita: sepuluh tahun lalu ia tidak ditinggalkan — ia dibawa Dewan Senyap dari Silyra sebagai "anak yang diselamatkan". Ia tidak pernah tahu ia dicuri sampai malam ini.
+**Romance**: di dasar lembah, Mira membalut luka Aldric; ia bercerita: sepuluh tahun lalu ia tidak ditinggalkan — ia dibawa Dewan Senyap dari Silyra sebagai "anak yang diselamatkan". Pembaca dan Aldric sudah tahu sejak bab 2; malam ini Mira menegaskan sendiri masa lalunya itu.
 **Tutup**: Mira: "Aku tidak tahu lagi siapa aku — letnan yang membelot, atau anak yang menunggumu." Aldric: "Kau Mira yang berjanji. Itu saja."
 
 **Status**: selesai
 ## Bab 6 — Dewan Senyap (TITIK TENGAH / TWIST)
-**Beat**: Mereka menyusup ke Veyr, kota Dewan Senyap, untuk mencari tahu mengapa Menara Senyap menyerap angin. Di bawah menara, Aldric menemukan sesuatu yang mengubah segalanya: **Aldus Kael, ayahnya, masih hidup** — ditahan sepuluh tahun, "dipanen" suaranya untuk menggerakkan Menara. Aldus tidak melanggar janji karena serakah: Dewan Senyap mengancam keluarganya. Ia membakar janjinya sendiri demi menyelamatkan istri dan anaknya. Kanselir Mordecai muncul — mengakui semuanya dengan tenang. Mira di sisi Aldric saat ia hampir membunuh Mordecai — ia menahannya: "Ini bukan caramu. Angin tidak dibalas dengan dendam."
+**Beat**: Mereka menyusup ke Veyr, kota Dewan Senyap, untuk mencari tahu mengapa Menara Senyap menyerap angin. Di bawah menara, Aldric menemukan sesuatu yang mengubah segalanya: **Aldus Kael, ayahnya, masih hidup** — ditahan sepuluh tahun; cincin besi mencoba memanen suaranya, tetapi ia menahan sebagian besarnya. Aldus tidak melanggar janji karena serakah: Dewan Senyap mengancam keluarganya. Ia membakar janjinya sendiri demi menyelamatkan istri dan anaknya. Kanselir Mordecai muncul — mengakui semuanya dengan tenang. Mira di sisi Aldric saat ia hampir membunuh Mordecai — ia menahannya: "Ini bukan caramu. Angin tidak dibalas dengan dendam."
 **Aksi**: infiltrasi, pertarungan penjaga bawah tanah, konfrontasi Mordecai.
 **Tanam**: Aldus hidup, cincin besi di leher Aldus (tanda panen), kebenaran tentang janji ayah.
 **Romance**: di sel gelap, Mira memegang tangan Aldric: "Aku di sini. Kau tidak sendirian — tidak seperti sepuluh tahun lalu."
@@ -51,9 +51,9 @@ Action Fantasy + sub-plot romance. 12 bab, ~2.000 kata per bab. Setiap bab: satu
 
 **Status**: selesai
 ## Bab 7 — Suling Kerang
-**Beat**: Melarikan diri dari Veyr — dan membebaskan Aldus. Pertarungan melarikan diri yang besar: Menara, jembatan, gerbang. Aldus lemah — suaranya hampir habis — tapi sebelum terpisah (ia menolak ikut, ia terlalu lemah dan akan memperlambat), ia memberikan rahasia terakhir: suling kerang yang dibawa Aldric bukan sekadar pusaka — itu kunci Titik Asal; dan kalimatnya: "Angin tidak diwariskan. Angin dijanjikan. Kau bukan aku — kau tidak perlu membayar janjiku." Aldus memilih tinggal untuk memperlambat pengejar.
+**Beat**: Melarikan diri dari Veyr — Aldus tetap ditahan (dibebaskan setelah klimaks). Pertarungan melarikan diri yang besar: Menara, jembatan, gerbang. Aldus lemah — suaranya hampir habis — tapi sebelum terpisah (ia menolak ikut, ia terlalu lemah dan akan memperlambat), ia memberikan rahasia terakhir: suling kerang yang dibawa Aldric bukan sekadar pusaka — itu kunci Titik Asal; dan kalimatnya: "Angin tidak diwariskan. Angin dijanjikan. Kau bukan aku — kau tidak perlu membayar janjiku." Aldus memilih tinggal untuk memperlambat pengejar.
 **Aksi**: pelarian besar dari Veyr, duel di gerbang.
-**Tanam**: suling kerang = kunci, Aldus mengorbankan diri (bukan mati — ditahan lagi), Aldric berdamai dengan aib ayahnya.
+**Tanam**: suling kerang = kunci Titik Asal (ditiup bab ini), Aldus tetap ditahan, Aldric berdamai dengan aib ayahnya.
 **Romance**: Mira dan Aldric hampir tertangkap; Mira memilih tetap di sisi Aldric meski Serin menawarkan pengampunan: "Kembalilah, letnan." Mira: "Aku bukan letnanmu lagi."
 **Tutup**: Di bukit di luar Veyr, Aldric meniup suling kerang — bukan untuk memanggil, tapi untuk mengucapkan selamat tinggal pada ayahnya. Angin menjawab dengan suara yang anehnya familiar.
 
@@ -66,18 +66,18 @@ Action Fantasy + sub-plot romance. 12 bab, ~2.000 kata per bab. Setiap bab: satu
 **Tutup**: Aldric menatap botol di tangannya: "Kalau bukan untuk kau, untuk siapa lagi?" — dan botol itu mulai bergetar.
 
 **Status**: selesai
-## Bab 9 — Pertempuran di Gunung (KLIMAKS BAGIAN 1)
+## Bab 9 — Pertempuran di Gunung (KLIMAKS)
 **Beat**: Pertempuran besar di lereng Gunung Zephyr. Armada Langit menembak, Serin menerjang dengan cakar angin curian, Aldric melawan dengan angin dua-tiga suara. Mira bertarung dengan tangan kosong melawan pasukan — ia belajar memakai cakar angin yang dijatuhkan Serin (angin curian tetap bisa dipakai yang tahu cara mendengar). Momen kritis: Aldric hampir kalah, anginnya nyaris padam — lalu penduduk Silyra, yang ia lindungi di bab 3, muncul di puncak bukit di kejauhan membawa penangkap angin yang ia perbaiki — dan angin Aldric meledak menjadi puluhan suara.
 **Aksi**: pertempuran gunung penuh, tiga front.
 **Tanam**: kekuatan dari yang ia lindungi datang kembali, Serin terluka.
 **Romance**: di tengah pertempuran, Mira dan Aldric bertarung saling membelakangi: "Kau tidak akan jatuh — aku di belakangmu."
-**Tutup**: Serin tumbang — tapi cakar anginnya pecah, dan angin yang keluar dari dalamnya MENARI ke arah Titik Asal: angin curian mengenali rumahnya.
+**Tutup**: Kapal Kanselir jatuh ke arah Mira; Aldric mengucap janji tanpa syarat "Aku akan selalu menjagamu", botol pecah, angin kembali, Mira mendengar angin dan jimatnya berputar. Menara Senyap mulai retak.
 
 **Status**: selesai
-## Bab 10 — Janji Tanpa Syarat (KLIMAKS)
-**Beat**: Mordecai turun ke Titik Asal dengan pasukan terakhir. Konfrontasi: ia menjelaskan bahwa ia juga korban — putrinya mati kehausan saat angin pertama gagal; ia menimbun angin karena tidak percaya janji. Aldric mencoba melepaskan botol — angin menanyakan janjinya lagi. Di tengah pertarungan, kapal udara Serin yang terbakar jatuh ke arah Mira — Aldric harus memilih: capai Titik Asal atau selamatkan Mira. Ia memilih menyelamatkan Mira — dan sambil menangkapnya di udara, ia mengucap: "Aku akan menjagamu. Tanpa syarat." Angin Terakhir keluar dari botol tanpa ia buka — karena itulah janji yang ditunggu dunia. Angin kembali ke seluruh Zephyra; Menara Senyap runtuh; Mordecai melihat putrinya dalam angin dan melepaskan semuanya. Mira mendengar angin untuk pertama kali dalam sepuluh tahun — jimatnya berputar.
+## Bab 10 — Janji Tanpa Syarat (pasca-pelepasan)
+**Beat**: Setelah angin kembali di bab 9: Mordecai menyerah dan bercerita putrinya Iselda mati kehausan; cincin panen ternyata tidak pernah mengalirkan suara Aldus secara utuh; Menara Senyap runtuh final; Serin melepas cakarnya dan diutus membebaskan Aldus; Aldric menyusul ke Veyr menyambut ayahnya.
 **Aksi**: pertarungan terakhir, kapal jatuh, pelepasan angin.
-**Tanam**: suling kerang dibunyikan — Titik Asal terbuka; janji tanpa syarat terucap.
+**Tanam**: Mordecai memilih membongkar sisa Menara dan menanam pohon.
 **Romance**: Mira di pelukan Aldric: "Aku mendengarnya. Anginnya. Untuk pertama kali." — dan jimatnya berputar.
 **Tutup**: Di seluruh Zephyra, penangkap angin berputar. Angin kembali — dan Aldric berdiri di Titik Asal dengan botol kosong di tangan, bukan sebagai orang yang menyelamatkan dunia, tapi sebagai orang yang menepati janji.
 
@@ -85,7 +85,7 @@ Action Fantasy + sub-plot romance. 12 bab, ~2.000 kata per bab. Setiap bab: satu
 ## Bab 11 — Kota yang Bernapas
 **Beat**: Pasca. Dewan Senyap runtuh; Mordecai dibiarkan hidup (ia tidak lagi berbahaya tanpa Menara); Menara Senyap dirobohkan, anginnya dilepas. Aldric kembali ke Aurelith — kota menangis dan bernapas. Ia dihormati sebagai Pembawa Angin, ditawari jabatan Windmaster (kepala penangkap angin kota). Aldric menolak jabatan itu — ia ingin menjadi penari angin jalanan seperti gurunya. Aldus kembali — lemah, tapi hidup; ayah dan anak berdamai tanpa kata-kata. Mira diterima warga Silyra sebagai anak yang pulang.
 **Aksi**: minimal — satu momen aksi kecil (menyelamatkan anak yang terjebak angin liar).
-**Romance**: Mira memutuskan tinggal di Aurelith — bukan karena janji, tapi karena pilihan: "Aku pulang, Aldric. Bukan ke Silyra. Ke sini."
+**Romance**: Mira memutuskan tinggal di Aurelith — bukan karena janji, tapi karena pilihan: ia mengunjungi Silyra tetapi pulang menetap di Aurelith, di sisi Aldric.
 **Tutup**: Aldric dan Mira duduk di puncak menara penangkap angin, menonton angin menerbangkan layar kota untuk pertama kalinya dalam sepuluh tahun.
 
 **Status**: selesai

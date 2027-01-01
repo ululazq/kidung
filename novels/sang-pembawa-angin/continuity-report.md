@@ -1,33 +1,20 @@
-# Laporan Kontinuitas: Sang Pembawa Angin
+# Continuity Report — Sang Pembawa Angin
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–12 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Audit penuh 2027-01-02 terhadap bible, outline, dan bab 1–12. Laporan lama yang mengklaim nol drift dan seluruh Chekhov tuntas **tidak benar** dan telah diganti laporan jujur ini. Alur besar tidak diubah.
 
-## Ringkasan
+## Temuan utama dan perbaikan
 
-Dua belas bab diperiksa: nama kanon, sistem angin (Hukum Suara, tanpa biaya hidup), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov ditembakkan; twist bab 6 (Aldus hidup, Mira anak curian) dan klimaks bab 9–10 (janji tanpa syarat, angin kembali) konsisten. Satu koreksi diterapkan di `bible.md`: nama ibu Aldric "Ika" → **Eleyna** (bab 12 memakai Eleyna — kanon).
+1. **Klimaks ganda bab 9 (paling besar).** Janji "akan selalu menjagamu" diucapkan, botol pecah, angin kembali — lalu narasi reset: botol masih retak, kapal Kanselir jatuh lagi, janji dan pecahnya botol diulang. Segmen reset dihapus; bagian Mira akhirnya mendengar angin dan jimatnya berputar digabung ke klimaks pertama. Menara Senyap kini mulai retak di bab 9 dan runtuh final di bab 10 (sebelumnya runtuh dua kali).
+2. **Hitungan suara.** Ledakan perlindungan bab 1, suara kedua Silyra bab 3, dan klaim suara ketiga Mira di bab 4 tidak rapi. Keputusan kanon dicatat di bible: suara tetap terbentuk dari ikatan berlanjut saling melindungi; ledakan sesaat belum suara tetap. Klaim suara ketiga di bab 4 dihapus dari bible/outline.
+3. **Dusta vs janji.** Mira berbohong melindungi Aldric (bab 4–5) sementara tema lama menyebut angin berpaling dari pendusta. Kanon ditajamkan: yang memadamkan suara adalah melanggar janji; dusta melindungi nyawa bukan pengingkaran janji.
+4. **Geografi.** Gunung Zephyr dua hari ke barat (bab 5), lalu bab 6 tiba-tiba di Veyr utara dan bab 7 terasa sehari kembali. Ditambah transisi detour beberapa hari ke Veyr dan perjalanan beberapa hari kembali ke barat; "roda diperbaiki tiga hari lalu" (bab 9) disesuaikan.
+5. **Janji dan panen Aldus.** Janji Aldus ditegaskan belum gugur karena Angin Terakhir dan Aldus masih hidup, bukan seolah angin tidak pernah mati. Cincin panen disamakan bab 6/10: cincin mencoba mengalirkan, Aldus menahan sebagian besar, hanya sisa yang bocor dan menyakitinya. Suling kerang bukan lagi "dibawa keluar saat anak-anak"; posisi Mira di akhir bab 6 dirapikan.
+6. **Duplikasi bab 8**: kedatangan Mordecai dan kapal-kapalnya yang terjadi dua kali dihapus satu; "Menaramu sudah runtuh" sebelum waktunya diperbaiki.
+7. **Kesalahan jelas**: klaim tembakan aman/tidak melukai siapa pun (bab 2, padahal anak terluka); hitungan patroli enam prajurit + perwira vs "enam lawan satu" (bab 3); dialog Serin jatuh karena melepaskan cakarnya sendiri (bab 5); rencana ganda membebaskan Aldus dan luka bahu Mira yang hilang (bab 10); dialog pulang Mira yang membingungkan dan dongeng Aldus yang terbalik (bab 11); "gagal ujian tiga tahun lalu", palem "masih muda" setelah sebelas tahun, dan Aldric "tidak pernah tahu nama ibunya" (bab 12) diluruskan.
+8. **Bible/outline Chekhov diperbaiki**: seragam Mira tidak dibakar di bab 3 (masih dipakai menyamar bab 4–5); suling kerang kunci Titik Asal yang ditiup bab 7, bukan kunci Menara bab 10; cakar Serin dilepas/ditinggalkan, bukan hancur; Mira anak curian diketahui sejak bab 2–5; janji tanpa syarat dan pelepasan angin di bab 9, bab 10 pasca-pelepasan meski judulnya tetap.
 
-## Konsistensi terkonfirmasi
+## Sisa risiko / terbuka
 
-- **Nama kanon**: Aldric Kael, Mira Veyn, Master Dario, Aldus Kael, Eleyna Kael, Kanselir Mordecai Veyn, Kapten Serin, Iselda; Zephyra, Kalhara, Aurelith, Lautan Pasir, Oasis Silyra, Veyr, Gunung Zephyr, Menara Senyap, Titik Asal, Jembatan Bayangan. Nol drift.
-- **Sistem angin**: penari angin = bisa mendengar + menyuruh angin; Hukum Suara — setiap orang yang dilindungi menjadi suara; **TIDAK ADA BIAYA HIDUP** (angin = kepercayaan, bukan bahan bakar); satu-satunya kelemahan = melanggar janji (memadamkan satu suara, angin liar sampai janji ditepati); penari senyap (semua suara putus — Mira sejak Kesenyapan Agung); Angin Terakhir = benih, dilepas di Titik Asal dengan janji tanpa syarat; angin hanya menjawab satu kali. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: botol Angin Terakhir (bab 1 → bab 9–10 dilepaskan); suling kerang Aldus (bab 1 → bab 7 kunci Titik Asal → bab 10 ditiup); kalimat Dario "Angin tidak diwariskan. Angin dijanjikan." (bab 1 → bab 8 ujian → bab 10); jimat angin Mira (bab 2 → bab 10 berputar lagi — suara pulang); janji masa kecil "Kalau angin kembali, kita terbang bersama" (bab 2 → bab 12 mereka terbang); penangkap angin Silyra (bab 3 → bab 9–10 ditiup angin yang dilepas); cakar angin buatan Serin (bab 5 → bab 9 hancur — angin curian tak tahan angin bebas); tanda panen cincin besi leher Aldus (bab 6 → bab 7 dilepas dengan suling kerang); ujian Angin Terakhir menolak janji bersyarat (bab 8 → bab 10 "Aku akan menjagamu. Tanpa syarat.").
-- **Siapa tahu apa**: Mira penari senyap (bab 2–4); janji masa kecil (bab 2); Aldus dipaksa melanggar janji (bab 6–7); Aldus hidup ditahan (bab 6); Mira anak curian (bab 6–7); syarat Angin Terakhir (bab 1 setengah, bab 8, bab 10); suling kerang kunci Menara (bab 7, dipakai bab 10). Konsisten.
-- **Timeline**: Hari 1 (bab 1) → Hari 2–6 (bab 2–3) → Minggu 1–3 (bab 4–10) → Bulan 1–6 (bab 11) → Tahun 1 (bab 12 epilog). Rantai tidak putus; bab 12 cermin bab 1 (hari ujian).
-- **Panjang bab**: 12/12 dalam band (min 1.812, maks 2.210). Nol H1, nol duplikasi.
-
-## Perbaikan yang diterapkan
-
-1. **Nama ibu Aldric di bible** — seksi demo bab 12 menulis "makam Ika"; bab 12 yang terbit memakai **Eleyna** (dua penyebutan eksplisit). Bible dikoreksi ke Eleyna (nama kanon di tabel karakter). Tidak ada perubahan bab.
-2. **Eleyna Kael** — "nama pertama kali disebut bab 12" kini konsisten (bab 12:168 "Aldric tidak pernah tahu nama ibunya — Eleyna").
-
-## Potensi masalah (untuk penulis, bukan vonis)
-
-1. **Serin hidup setelah jatuh (bab 5)** — muncul lagi bab 7–9; tidak ada penjelasan luka, tapi konsisten dengan "tidak dipastikan mati" di bab 5.
-2. **Eleyna hanya muncul lewat makam** — peran ibu dipegang sebagai beban emosional, bukan plot; sah.
-
-## Catatan lintas novel
-
-- **Nama gema**: Mira **Veyn** (novel ini) vs Director **Vane** (the-neon-cipher) — dua nama hampir sama lintas novel; dicatat sebagai gema, tidak disatukan. Veyr (kota) tidak bertabrakan dengan istilah universe lain (audit anti-bocor seksi 9: nol bocoran).
-- **Tema "kekuatan dari janji yang ditepati"** — satu dari klaster tanpa-trade-off Kidungverse; kontras sang-garuda (tahun hidup).
-- **Kanon lintas novel**: tidak ada istilah Auren/Skyroot yang bocor; sistem angin unik novel ini.
+- Judul bab 10 "Janji Tanpa Syarat" kini merujuk janji bab 9; dibiarkan sebagai judul tematik, dicatat di bible/outline.
+- Timeline minggu/hari antar-bab masih longgar (perjalanan gurun), tetapi tidak lagi bertabrakan secara eksplisit.
+- Tidak ada temuan yang mengubah alur besar.

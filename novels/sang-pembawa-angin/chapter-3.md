@@ -159,7 +159,7 @@ Perwira itu tertawa. "Kau melawan seragammu sendiri?"
 
 "Bukan." Mira mengangkat pedangnya. "Aku melawan orang yang sepuluh tahun lalu mengambil desaku."
 
-Pertarungan itu singkat dan tidak seimbang — enam lawan satu — tetapi Mira bertarung seperti orang yang tidak punya apa-apa untuk dilindungi, dan itu membuatnya berbahaya. Ia menjatuhkan dua prajurit pertama dalam hitungan detik, melukai yang ketiga, dan bertahan melawan yang keempat dan kelima dengan gerakan yang presisi dan kejam.
+Pertarungan itu singkat dan tidak seimbang — tujuh lawan satu, enam prajurit dan perwiranya — tetapi Mira bertarung seperti orang yang tidak punya apa-apa untuk dilindungi, dan itu membuatnya berbahaya. Ia menjatuhkan dua prajurit pertama dalam hitungan detik, melukai yang ketiga, dan bertahan melawan yang keempat dan kelima dengan gerakan yang presisi dan kejam.
 
 Aldric tidak bisa berdiri diam. Ia maju — dan angin menjawab. Tidak kuat seperti malam menara itu, tetapi terarah: ia meniupkan pasir ke wajah prajurit keenam, membuatnya terhuyung, memberi Mira celah untuk menjatuhkannya.
 
@@ -167,7 +167,7 @@ Perwira itu — yang terakhir, yang paling berpengalaman — menatap mereka deng
 
 "Beritahu Kanselir," kata Mira, napasnya tersengal, "bahwa letnannya sudah tidak ada lagi."
 
-Duel itu berlangsung lama — perwira itu kuat, terlatih, dan tidak membuat kesalahan. Mira kelelahan setelah enam lawan, dan untuk sesaat, pedang perwira itu nyaris menembus bahunya. Tapi Aldric bergerak — angin meledak dari telapak tangannya, bukan untuk menyerang, tetapi untuk menahan: sebuah dinding udara yang membelokkan serangan itu sepersekian detik, cukup bagi Mira untuk menangkis dan menekan.
+Duel itu berlangsung lama — perwira itu kuat, terlatih, dan tidak membuat kesalahan. Mira kelelahan setelah melawan tujuh orang, dan untuk sesaat, pedang perwira itu nyaris menembus bahunya. Tapi Aldric bergerak — angin meledak dari telapak tangannya, bukan untuk menyerang, tetapi untuk menahan: sebuah dinding udara yang membelokkan serangan itu sepersekian detik, cukup bagi Mira untuk menangkis dan menekan.
 
 Pedang perwira itu jatuh. Ia berdiri, napasnya memburu, menatap mereka berdua.
 

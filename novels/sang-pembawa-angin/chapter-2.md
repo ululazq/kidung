@@ -59,9 +59,9 @@ Mira menatapnya. Wajahnya berubah — tidak marah, tetapi sulit dibaca. "Aku tid
 
 "Kapalmu menembak menara penangkap angin."
 
-"Kapalku menembak karena aku menyuruh mereka menembak — ke arah yang aman, supaya mereka tidak menembakmu." Mira menurunkan tangannya. "Aku tahu kau tidak akan percaya. Tapi itu benar."
+"Kapalku menembak karena aku menyuruh mereka menembak — kuarahkan tembakannya menjauh darimu sebisa mungkin, supaya mereka tidak membunuhmu. Tetap saja ada anak yang terluka kakinya malam itu. Itu salahku juga." Mira menurunkan tangannya. "Aku tahu kau tidak akan percaya. Tapi itu benar."
 
-Aldric terdiam. Ia mengingat malam itu — panah-panah angin beku yang menghantam menara di dekat mereka, tepat setelah Mira memberinya waktu untuk lari. Menara itu jatuh ke arah yang tidak melukai siapa pun.
+Aldric terdiam. Ia mengingat malam itu — panah-panah angin beku yang menghantam menara di dekat mereka, tepat setelah Mira memberinya waktu untuk lari. Menara itu jatuh nyaris menimpa mereka; seorang anak terluka kakinya malam itu.
 
 "Kenapa?" tanyanya akhirnya.
 

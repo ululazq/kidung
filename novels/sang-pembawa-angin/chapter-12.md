@@ -7,7 +7,7 @@ Setahun kemudian, angin Zephyra tidak lagi menjadi keajaiban. Ia menjadi kehidup
 
 Tapi bagi Aldric, angin tidak pernah menjadi biasa.
 
-Ia berdiri di tepi panggung batu — panggung yang sama tempat ia gagal ujian tiga tahun lalu — dan menatap anak-anak yang berbaris di depannya. Hari ujian penari angin. Kini ia yang menguji.
+Ia berdiri di tepi panggung batu — panggung yang sama tempat ia gagal ujian tahun lalu — kegagalan ketiganya berturut-turut — dan menatap anak-anak yang berbaris di depannya. Hari ujian penari angin. Kini ia yang menguji.
 
 Bocah pertama — laki-laki ramping dengan rambut ikal — mengulurkan tangannya. Angin kecil berputar di telapaknya, sebesar buah jeruk, berwarna keperakan samar. Persis seperti milik Aldric dulu.
 
@@ -159,17 +159,17 @@ Aldric menunduk. Ia tidak pernah tahu di mana ibunya dimakamkan — ia terlalu k
 
 "Aku ikut." Aldric menatap ayahnya. "Ada hal yang harus kukatakan padanya juga."
 
-Mereka berangkat subuh keesokan harinya. Makam itu di tepi gurun, di bawah pohon palem yang masih muda — ditanam oleh Aldus, kata para tetangga, sepuluh tahun lalu, seminggu sebelum ia menghilang. Batu nisannya sederhana, tanpa nama — hanya ukiran angin yang berputar.
+Mereka berangkat subuh keesokan harinya. Makam itu di tepi gurun, di bawah pohon palem yang kini sudah tinggi — ditanam oleh Aldus, kata para tetangga, sepuluh tahun lalu, seminggu sebelum ia menghilang. Batu nisannya sederhana, tanpa nama — hanya ukiran angin yang berputar.
 
 Aldus berlutut di depannya. Aldric berdiri di sampingnya, tidak tahu harus berkata apa.
 
 "Aku pulang, Eleyna," kata Aldus pelan. "Aku membawa anak kita. Dan aku membawa angin yang kembali — angin yang kau percaya akan kembali, pada malam terakhir kita bersama."
 
-Aldric tidak pernah tahu nama ibunya — Eleyna. Ia tidak pernah berpikir untuk bertanya. Sekarang, di hadapan batu nisan itu, ia merasa sesuatu yang tidak bisa ia jelaskan: bukan sedih, tetapi lengkap. Seperti bagian dari dirinya yang selama ini hilang akhirnya menemukan tempatnya.
+Nama ibunya — Eleyna — sudah bertahun-tahun tidak pernah disebut siapa pun di hadapan Aldric, dan ingatannya tentang wajah sang ibu telah kabur sejak kecil. Ia tidak pernah berani bertanya. Sekarang, di hadapan batu nisan itu, ia merasa sesuatu yang tidak bisa ia jelaskan: bukan sedih, tetapi lengkap. Seperti bagian dari dirinya yang selama ini hilang akhirnya menemukan tempatnya.
 
 "Ibu," katanya, pelan — dan suaranya serak, tetapi tidak patah. "Aku tidak ingat wajahmu. Tapi aku ingat satu hal — kau selalu berkata angin akan membawa kabar baik, suatu hari nanti. Angin sudah kembali. Dan aku di sini, membawa kabar itu."
 
-Di kejauhan, angin bertiup — lembut, hangat — dan untuk sesaat, pohon palem muda itu berdesir seperti sesuatu yang tersenyum.
+Di kejauhan, angin bertiup — lembut, hangat — dan untuk sesaat, pohon palem itu berdesir seperti sesuatu yang tersenyum.
 
 Di puncak menara penangkap angin, di bawah bintang-bintang yang tak terhitung, Aldric dan Mira duduk berdampingan — tangan yang saling menggenggam, jimat angin yang berputar di leher Mira, dan di kejauhan, angin Zephyra bertiup — lembut, hangat, dan tidak pernah berhenti.
 

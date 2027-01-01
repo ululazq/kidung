@@ -7,7 +7,7 @@ Keheningan di puncak Gunung Zephyr berubah menjadi sesuatu yang baru. Angin yang
 
 Aldric berdiri di atas lubang Titik Asal dengan pecahan botol di tangannya. Di sekelilingnya, lingkaran batu masih bersinar samar, dan di udara, angin yang baru menyapu debu dari ukiran-ukiran kuno — seperti menyapa teman lama.
 
-Di antara puing kapal yang hancur, Mira mengangkat tangannya — dan jimat di lehernya, liontin logam berbentuk baling-baling yang selama sepuluh tahun tidak pernah bergerak, mulai berputar. Pelan, lalu makin cepat, lalu gembira, seperti sesuatu yang akhirnya ingat cara hidup.
+Di antara puing kapal yang hancur, Mira — bahunya yang terluka kini terbalut kain robekan jubah Aldric — mengangkat tangannya — dan jimat di lehernya, liontin logam berbentuk baling-baling yang selama sepuluh tahun tidak pernah bergerak, mulai berputar. Pelan, lalu makin cepat, lalu gembira, seperti sesuatu yang akhirnya ingat cara hidup.
 
 Ia menatap jimat itu lama. Lalu, pelan, ia berkata: "Ia berputar."
 
@@ -45,7 +45,7 @@ Mordecai menatapnya. Di matanya yang tua, untuk pertama kalinya, ada sesuatu sel
 
 "Apa?"
 
-"Cincin besi di lehernya — alat panen suara — tidak pernah benar-benar mengalirkan suaranya ke Menara." Mordecai menatapnya. "Aldus menolak memberikannya. Selama sepuluh tahun, ia duduk di sel itu dan menolak membiarkan suaranya dipanen — meskipun itu berarti ia harus menanggung rasa sakitnya sendiri. Ia tidak pernah menyerah, Aldric. Ia hanya menunggu."
+"Cincin besi di lehernya — alat panen suara — tidak pernah berhasil mengalirkan suaranya secara utuh ke Menara." Mordecai menatapnya. "Aldus menahannya. Selama sepuluh tahun, ia duduk di sel itu dan menolak menyerahkan suaranya; yang bocor hanya sisa yang menyakitinya. Ia tidak pernah menyerah, Aldric. Ia hanya menunggu."
 
 Aldric merasa sesuatu di dadanya — berat yang selama sepuluh tahun ia bawa, yang ia kira adalah kemarahan — mulai mengendur.
 
@@ -163,7 +163,7 @@ Mira menatapnya lama. Lalu, pelan, ia mengulurkan tangannya — dan meletakkanny
 
 Di bawah bintang-bintang, angin bertiup — dan di puncak Gunung Zephyr, dua orang yang pernah berjanji di tepi sumur kering itu akhirnya berpegangan tangan, tanpa perlu berkata apa-apa lagi.
 
-"Besok," kata Aldric akhirnya, "aku akan kembali ke Veyr. Aku akan membebaskan ayahku."
+"Besok," kata Aldric akhirnya, "aku akan menyusul Serin ke Veyr. Ayahku akan dibebaskan — dan aku ingin ada di sana saat pintu selnya dibuka."
 
 "Aku akan ikut."
 

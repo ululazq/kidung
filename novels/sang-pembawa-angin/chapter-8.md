@@ -7,7 +7,7 @@ Pada dirimu sendiri.
 
 Kata-kata Mira bergema di kepala Aldric seperti lonceng yang tidak mau berhenti. Ia berdiri di tengah lingkaran batu, botol kaca di tangannya, sementara di belakangnya duel Mira dan Serin terus berlangsung — dentang logam, semburan angin beku, teriakan yang tertahan. Tapi di dalam kepalanya, yang ada hanya kata-kata itu.
 
-Mereka telah mendaki sejak fajar. Tangga batu yang dipahat di tebing Gunung Zephyr — jalur peziarah yang ditinggalkan sepuluh tahun lalu — ternyata masih ada, tetapi lapuk di ribuan tempat: anak tangga yang retak, pagar yang patah, gua-gua persinggahan yang runtuh sebagian. Dua kali mereka hampir jatuh. Dua kali angin Aldric menahan mereka sebelum tubuh mereka menyentuh jurang. Di ketinggian itu, botol kaca di jubahnya bergetar semakin kuat — seperti jantung yang semakin dekat dengan rumahnya.
+Perjalanan dari Veyr ke kaki Gunung Zephyr memakan beberapa hari — memutar kembali ke barat melewati hutan batu yang dulu mereka lihat dari Jembatan Bayangan. Mereka telah mendaki sejak fajar. Tangga batu yang dipahat di tebing Gunung Zephyr — jalur peziarah yang ditinggalkan sepuluh tahun lalu — ternyata masih ada, tetapi lapuk di ribuan tempat: anak tangga yang retak, pagar yang patah, gua-gua persinggahan yang runtuh sebagian. Dua kali mereka hampir jatuh. Dua kali angin Aldric menahan mereka sebelum tubuh mereka menyentuh jurang. Di ketinggian itu, botol kaca di jubahnya bergetar semakin kuat — seperti jantung yang semakin dekat dengan rumahnya.
 
 "Gunung ini mengenal botol itu," kata Mira, ketika mereka berhenti di gua terakhir sebelum puncak. "Atau ia mengenal angin di dalamnya."
 
@@ -95,7 +95,7 @@ Dan kemudian, dari dalam keheningan itu, sesuatu muncul. Bukan kata-kata. Bukan 
 
 Ia membuka matanya.
 
-"Serin," katanya, "kenapa kau masih bertarung? Menaramu sudah runtuh. Angin curianmu sudah melemah. Kenapa kau tidak menyerah?"
+"Serin," katanya, "kenapa kau masih bertarung? Menaramu sudah mulai retak. Angin curianmu sudah melemah. Kenapa kau tidak menyerah?"
 
 Serin berhenti. Cakar logamnya turun — dan untuk sesaat, wajahnya — yang sepanjang hidupnya dingin — terlihat tua.
 
@@ -181,7 +181,7 @@ Ia membuka matanya. Dan untuk pertama kalinya, ia tahu jawabannya — bukan seba
 
 Tapi sebelum ia bisa mengucapkannya, langit di atasnya gelap.
 
-Kapal udara terbesar — kapal Kanselir — bergerak di atas lingkaran batu, dan dari lambungnya, tangga-tangga diturunkan, dan ratusan prajurit mulai turun ke puncak gunung. Di depan mereka, berjalan pelan, berdiri Kanselir Mordecai sendiri — tongkat di tangan, jubah hitam berkibar oleh angin yang ia sendiri tidak bisa lagi kendalikan.
+Kapal udara terbesar — kapal Kanselir — bergerak di atas lingkaran batu, dan dari lambungnya tangga-tangga diturunkan; gelombang prajurit berikutnya mulai turun ke puncak gunung, bergabung dengan pasukan Mordecai yang sudah lebih dulu tiba.
 
 "Kau sudah punya jawabannya, bukan?" kata Mordecai, dari kejauhan, seolah ia bisa membaca pikiran Aldric. "Aku bisa melihatnya di matamu."
 
