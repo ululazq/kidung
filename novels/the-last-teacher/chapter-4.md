@@ -7,7 +7,7 @@ Sensus Bakat tiba di Moqiao pada pagi hari, dan seluruh desa sudah berkumpul di 
 
 Rombongannya lebih besar dari yang Gu Yan bayangkan. Tiga belas tandu, dua gerobak, lima puluh tentara, dan di tengahnya sebuah tandu besar berhias sutra merah yang membawa penaksir utama — pria berjubah ungu dengan wajah seperti dokumen resmi: tidak ada ekspresi, tidak ada celah, tidak ada yang bisa dibaca. Di belakang rombongan itu, dua kapten Ordo Tebas naik kuda hitam. Yang satu adalah Kapten Jiao — Gu Yan mengenalinya dari cara ia memandang desa seperti orang memandang rumput liar. Yang satunya lebih muda, kurus, dengan pedang di punggung dan mata yang terus bergerak.
 
-Upacara berlangsung sama seperti tahun lalu — lingkaran merah, penaksir, wujud jiwa di telapak tangan. Satu per satu anak Moqiao melangkah masuk. Sabit. Kail. Benang. Sebuah keranjang anyaman, yang membuat para ibu tertawa pelan.
+Upacara berlangsung seperti upacara kebangkitan — lingkaran merah, penaksir, wujud jiwa di telapak tangan — kecuali satu hal: Sensus Bakat tidak menunggu anak berusia dua belas tahun. Anak yang lebih kecil pun dipaksa masuk lingkaran, dan jiwa mereka ditarik muncul sebelum waktunya. Satu per satu anak Moqiao melangkah masuk. Sabit. Kail. Benang. Sebuah keranjang anyaman, yang membuat para ibu tertawa pelan.
 
 Lalu Xiao-er melangkah masuk.
 
@@ -69,7 +69,7 @@ Gu Yan melangkah maju. Ia tahu apa yang akan terjadi — sebagian dari dirinya s
 
 "Ajar aku satu hal lagi," kata Su Ling. "Sebelum aku pergi. Satu hal yang akan kuingat di kota itu."
 
-Gu Yan menatapnya. Tiga tahun ia mengajari gadis ini membaca pedangnya, membaca angin, membaca dirinya sendiri. Dan sekarang, di tengah lapangan, di depan lima puluh tentara dan dua kapten Ordo Tebas, ia mengajari satu hal terakhir:
+Gu Yan menatapnya. Sejak upacara kebangkitan itu ia mengajari gadis ini membaca pedangnya, membaca angin, membaca dirinya sendiri. Dan sekarang, di tengah lapangan, di depan lima puluh tentara dan dua kapten Ordo Tebas, ia mengajari satu hal terakhir:
 
 "Kau ingat jimat yang kutulis untuk Xiao-er?" katanya. "Aksara 'Tahan' itu. Ada aksara lain yang lebih penting — '**Tanya**'. Di kota itu, kau akan dikelilingi orang-orang yang mengajarimu cara menunduk. Jangan lupa cara bertanya. Karena setiap guru yang baik —" ia berhenti, memilih kata-katanya — "setiap guru yang baik mengajari muridnya bertanya, bukan menjawab."
 
@@ -141,7 +141,7 @@ Gu Yan berdiri di sana sampai bintang-bintang keluar, dan ketika ia akhirnya mas
 
 Malam itu, Gu Yan mengemas.
 
-Kitab Lembar Kosong ia bungkus dalam tiga lapis kain dan dua lapis kertas lilin — seperti orang membungkus bayi. Jimat tua dari Guru Mo ia selipkan di balik lapisan terdalam. Sebentar ia menatap rumahnya — rumah yang penuh kertas jemuran, rumah yang ibunya tinggalkan, rumah yang selama tujuh belas tahun menjadi satu-satunya tempat ia tahu cara pulang.
+Kitab Lembar Kosong ia bungkus dalam tiga lapis kain dan dua lapis kertas lilin — seperti orang membungkus bayi. Jimat tua dari Guru Mo ia selipkan di balik lapisan terdalam. Sebentar ia menatap rumahnya — rumah yang penuh kertas jemuran, rumah yang ibunya tinggalkan, rumah yang seumur hidupnya menjadi satu-satunya tempat ia tahu cara pulang.
 
 Ia tidak membawa apa-apa lagi. Kertas buatannya sendiri, dua helai. Mangkuk. Sebuah kuas tua.
 

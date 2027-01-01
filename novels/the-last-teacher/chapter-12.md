@@ -5,7 +5,7 @@ chapter: 12
 
 Danyang tidak berubah.
 
-Ketika Gu Yan memasuki kota itu lagi — tiga minggu setelah ia melarikan diri, dengan tiga puluh murid Lanyun yang menyamar sebagai pedagang dan pengungsi dan rombongan penari — kota itu menyambutnya dengan cara yang sama seperti dulu: dengung latihan akademi, hiruk-pikuk pasar, gerbang batu berukir naga yang tidak peduli siapa yang masuk selama mereka membayar tol. Tidak ada yang mencari guru dari Moqiao. Tidak ada yang tahu bahwa di dalam gerobak sayur yang lewat di jalan belakang, tersembunyi dua kitab kosong yang telah dicari seorang Kanselir selama tiga ratus tahun.
+Ketika Gu Yan memasuki kota itu lagi — enam minggu setelah ia melarikan diri, dengan tiga puluh murid Lanyun yang menyamar sebagai pedagang dan pengungsi dan rombongan penari — kota itu menyambutnya dengan cara yang sama seperti dulu: dengung latihan akademi, hiruk-pikuk pasar, gerbang batu berukir naga yang tidak peduli siapa yang masuk selama mereka membayar tol. Tidak ada yang mencari guru dari Moqiao. Tidak ada yang tahu bahwa di dalam gerobak sayur yang lewat di jalan belakang, tersembunyi kitab kosong yang telah dicari seorang Kanselir selama tiga ratus tahun.
 
 Mereka bermalam di rumah persembunyian — gudang kosong yang ditemukan Xiao Man, di distrik penyalin, di bawah atap yang bocor. Malam itu, Gu Yan membagikan rencana.
 
@@ -53,7 +53,7 @@ Mereka tidak tidur. Mereka tidak sadar. Mereka duduk seperti buku yang terbuka d
 
 Di relung pertama, Gu Yan mengenali wajahnya.
 
-**Wei Chen.** Murid yang "pensiun" enam minggu lalu — murid yang berjalan dengan tatapan kosong di lorong akademi. Sekarang ia duduk di relungnya, matanya menatap dinding yang tidak ia lihat, dan di alisnya, samar-samar, tergambar aksara yang tidak bisa dibaca siapa pun kecuali Gu Yan: jejak panen.
+**Wei Chen.** Murid yang "pensiun" berbulan-bulan lalu — murid yang berjalan dengan tatapan kosong di lorong akademi. Sekarang ia duduk di relungnya, matanya menatap dinding yang tidak ia lihat, dan di alisnya, samar-samar, tergambar aksara yang tidak bisa dibaca siapa pun kecuali Gu Yan: jejak panen.
 
 Gu Yan berjalan menyusuri relung-relung itu, menghitung. Ratusan. Murid-murid yang "dipindahkan ke program lanjutan", murid-murid yang "pensiun", murid-murid yang "tidak ada catatan lebih lanjut" — semuanya di sini, duduk di relung mereka, kosong.
 
@@ -121,7 +121,7 @@ Ia membayangkan monster. Yang berdiri di ujung koridor itu adalah orang tua yang
 
 "Kau tahu Lao Shu?"
 
-"Lao Shu adalah murid terakhir guruku," kata Yin Fu. "Ia lulus memahami 'akar' — tetapi ia terlalu takut untuk menjadi akar. Ia memilih menjadi penjaga. Dan ia menyimpan kitab itu selama lima puluh tahun, menunggu." Ia tersenyum — senyum yang tidak sampai ke matanya. "Kau tahu di mana ia sekarang?"
+"Lao Shu adalah pewaris terakhir ajaran guruku," kata Yin Fu. "Ia lulus memahami 'akar' — tetapi ia terlalu takut untuk menjadi akar. Ia memilih menjadi penjaga. Dan ia menyimpan kitab itu selama lima puluh tahun, menunggu." Ia tersenyum — senyum yang tidak sampai ke matanya. "Kau tahu di mana ia sekarang?"
 
 Gu Yan tidak menjawab.
 

@@ -41,6 +41,8 @@ Keheningan yang panjang.
 
 Penjaga itu tidak menjawab. Tapi bayangannya berhenti di depan sel Gu Yan — dan tidak bergerak untuk waktu yang lama.
 
+Dan di dalam dada Gu Yan, satu titis jatuh — titis dari seorang penjaga yang baru memahami jalurnya sendiri. Di rantai selnya, samar-samar, terbentuk satu aksara kecil yang tidak ia tulis dengan tangan: aksara pengertian, jimat yang lahir karena seorang murid memahami.
+
 ---
 
 Malam kedua, Yin Fu datang.
@@ -51,7 +53,7 @@ Ia berjalan menyusuri koridor dengan pelan — jubah hitamnya terseret di lantai
 
 Bocah itu tidak menendang, tidak berteriak. Ia berjalan dengan kaki yang patuh, mata yang kosong, seperti orang yang sudah lupa cara takut. Ia dibawa ke depan sel Gu Yan dan dipaksa berdiri di sana, di bawah cahaya lampu, dan tidak ada satu pun otot di wajahnya yang bergerak.
 
-"Aku membawakanmu hadiah," kata Yin Fu, dengan suara yang hangat dan ramah seperti kakek yang membawakan permen. "Anak yang kau kenal. Adik muridmu. Ia menunggumu di relungnya selama seminggu, dan sekarang—" ia mengangkat kotak kayu itu — "ia bisa pulang. Dengan satu syarat."
+"Aku membawakanmu hadiah," kata Yin Fu, dengan suara yang hangat dan ramah seperti kakek yang membawakan permen. "Anak yang kau kenal. Adik muridmu. Ia menunggumu di relungnya selama ini, dan sekarang—" ia mengangkat kotak kayu itu — "ia bisa pulang. Dengan satu syarat."
 
 "Apa syaratnya?"
 
@@ -99,7 +101,7 @@ Su Ling menatapnya.
 
 Su Ling mengerjap. "Jadi—"
 
-"Jadi Kanselir tidak bisa mengosongkan Ruang Panen dalam satu hari," kata Gu Yan. "Kalau ia bisa, ia sudah melakukannya sejak dulu. Ia menggertak. Ia menggertak kau, dan ia menggertak aku — karena kalau aku menulis surat itu, jalur ini mati selamanya, dan kalau kau membunuhku, kau jadi murid yang membunuh gurunya, dan jalur ini mati selamanya. Ia tidak butuh empat ratus dua puluh tiga nyawa. Ia butuh satu kemenangan: membuat kita berhenti mengajar."
+"Jadi Kanselir tidak bisa mengosongkan Ruang Panen dalam satu hari *dan tetap memilikinya*," kata Gu Yan. "Kalau ia memaksa semuanya sekaligus, pemahaman itu akan pecah dan kembali ke pemiliknya — itulah sebabnya ia memanen perlahan, musim demi musim. Ancaman besok pagi itu gertakan yang separuh benar: ia bisa mencoba, tetapi percobaan itu akan menghancurkan apa yang ia kumpulkan. Yang benar-benar ia butuhkan bukan empat ratus dua puluh tiga nyawa. Ia butuh satu kemenangan: membuat kita berhenti mengajar — kau membunuh gurumu, atau aku menandatangani surat itu, dan jalur ini mati selamanya."
 
 Su Ling menatapnya lama. "Kau yakin?"
 

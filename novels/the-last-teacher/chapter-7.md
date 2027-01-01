@@ -3,7 +3,7 @@ title: "Bab 7: Bangkit dari Nol"
 chapter: 7
 ---
 
-Xiao Man naik ke realm pertama pada malam yang tidak istimewa.
+Xiao Man menemukan kembali pemahamannya pada malam yang tidak istimewa — bukan naik realm, karena jiwa yang bolong tidak bisa naik realm, melainkan sesuatu yang lebih dulu dari realm.
 
 Ia sedang berlatih di aula belakang — Gu Yan sudah mengajarinya dua bulan, dan setiap malam ia berlatih dengan cara yang sama: membentuk qi pelindung, membiarkannya bocor, menulis bentuknya di udara, mengulang. Seribu kali. Dua ribu. Jari-jarinya lecet, lalu kapalan, lalu lecet lagi di atas kapalan itu. Ia tidak pernah mengeluh, karena ia sudah sepuluh tahun terbiasa dengan gagal.
 
@@ -19,9 +19,9 @@ Di dalam dadanya, jiwa yang bolong itu tidak sembuh — tidak mungkin sembuh, pi
 
 Di kamar baraknya, Gu Yan terbangun di tengah malam dengan batu tintanya bergetar.
 
-Sembilan puluh. Seratus. Seratus dua puluh. Seratus enam puluh satu — titis-titis yang selama dua bulan jatuh pelan, satu per satu, dari murid-muridnya yang bertumbuh dalam diam: Xiao Man yang belajar melihat, Batu yang belajar membaca, Miao yang belajar membedakan, Dong yang belajar berhenti takut.
+Tujuh puluh. Tujuh puluh enam. Delapan puluh — titis-titis yang selama dua bulan jatuh pelan, satu per satu, dari murid-muridnya yang bertumbuh dalam diam: Xiao Man yang belajar melihat, Batu yang belajar membaca, Miao yang belajar membedakan, Dong yang belajar berhenti takut.
 
-Dan di antara semua itu, satu titis yang paling besar — titis yang jatuh tepat ketika Xiao Man menulis kata "berani" di udara — mendorong segalanya melewati batas.
+Dan di antara semua itu, satu titis yang paling besar — titis kedelapan puluh satu, yang jatuh tepat ketika Xiao Man menulis kata "berani" di udara — mendorong segalanya melewati batas.
 
 **Bab Berbicara.**
 
@@ -91,7 +91,7 @@ Gao Xiu berhenti. Untuk sesaat, wajahnya berubah — senyumnya hilang, dan yang 
 
 Gu Yan tidak menjawab. Ia menatap Gao Xiu — dan untuk pertama kalinya, ia menggunakan realm kelimanya dengan sengaja.
 
-Ia tidak menyerang. Ia *membaca*. Bab Berbicara memungkinkan ia merasakan halaman-halaman murid-muridnya — dan sekarang, ia mencobanya pada Gao Xiu. Ia merasakan sesuatu di dalam instruktur itu: bukan pemahaman yang bertumbuh, tetapi pemahaman yang menumpuk — bertumpuk tidak wajar, seperti barang curian yang ditimbun di gudang. Dan di antara timbunan itu, satu suara yang samar, seperti suara anak-anak yang menangis di dalam dinding.
+Ia tidak menyerang. Ia *membaca* — bukan Gao Xiu, karena Bab Berbicara hanya membuka halaman murid-muridnya sendiri, melainkan halaman anak yang pernah menangis di lorong itu: pemahaman yang robek di tengah, seperti halaman yang disobek dari jilidnya. Robekan itu punya bentuk. Dan bentuk itu menunjuk ke satu orang.
 
 "Aku tahu apa yang kau lakukan pada murid-muridmu," kata Gu Yan pelan.
 
@@ -131,7 +131,7 @@ Gu Yan menatapnya. Di bawah cahaya bintang, wajah Xiao Man — yang biasanya taj
 
 "Kau ingat gurumu," kata Gu Yan.
 
-"Setiap hari." Xiao Man tertawa pelan. "Aku pernah berdoa, dulu — sebelum aku tahu tidak ada yang mendengarkan. Aku berdoa supaya aku bisa menjadi separuh dari gurunya. Supaya aku bisa berdiri di gerbang seperti ia berdiri, dan tidak mundur." Ia menatap Gu Yan. "Menurutmu aku sudah setengah jalan?"
+"Setiap hari." Xiao Man tertawa pelan. "Aku pernah berdoa, dulu — sebelum aku tahu tidak ada yang mendengarkan. Aku berdoa supaya aku bisa menjadi separuh dari guruku. Supaya aku bisa berdiri di gerbang seperti ia berdiri, dan tidak mundur." Ia menatap Gu Yan. "Menurutmu aku sudah setengah jalan?"
 
 Gu Yan memikirkan kata itu — "berani" — yang masih menggantung di aula belakang. Ia memikirkan Xiao Man yang berlatih dua ribu kali semalam. Ia memikirkan gadis yang jiwanya bolong tapi tidak pernah berhenti.
 
@@ -151,7 +151,7 @@ Di bawah, di lantai atas akademi, di ruangan tanpa jendela, Yin Fu mendengar lap
 
 "Ia perlu dijaga dari jauh," kata Yin Fu. "Guru seperti ini tidak bisa dibunuh begitu saja — karena kalau kau membunuhnya, murid-muridnya akan bertanya kenapa. Dan murid yang bertanya adalah benih yang paling sulit dibakar." Ia berhenti, lalu bertanya: "Pedang Suci masih di utara?"
 
-"Ia baru saja selesai dengan pemberontakan di Chang'an, Kanselir."
+"Ia baru saja selesai dengan pemberontakan di perbatasan utara, Kanselir."
 
 "Panggil ia kembali ke Danyang," kata Yin Fu. "Katakan padanya ada guru yang harus diselidiki. Dan katakan padanya —" ia tersenyum, senyum yang tidak hangat — "bahwa gurunya berasal dari Moqiao."
 

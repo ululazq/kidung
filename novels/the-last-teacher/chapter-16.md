@@ -7,13 +7,13 @@ Tiga tahun kemudian, sekolah di gerbang timur Danyang tidak memiliki nama.
 
 Papan kayu di gerbangnya kosong — Gu Yan menolak menamainya, dengan alasan yang sama setiap kali ditanya: "Sekolah tidak butuh nama. Ia butuh murid." Dan murid-muridnya banyak — tidak sebanyak akademi, tidak pernah sebanyak itu, tetapi cukup: seratus murid tetap, dan ratusan lagi yang datang dan pergi seperti musim. Anak-anak pedagang, anak-anak penyalin, anak-anak dari desa-desa yang dulunya takut pada Sensus Bakat. Mereka belajar membaca, menulis, menggambar — dan yang paling penting, mereka belajar satu pertanyaan yang tidak bisa dipanen: *apa yang kau lihat?*
 
-Di dalam sekolah itu, pada pagi hari ketika cerita ini dimulai, seorang anak laki-laki berusia sembilan tahun duduk di halaman belakang, menggambar jaring ikan di atas tanah dengan ranting.
+Di dalam sekolah itu, pada pagi itu, seorang anak laki-laki berusia sembilan tahun duduk di halaman belakang, menggambar jaring ikan di atas tanah dengan ranting.
 
 Di dinding belakang sekolah itu, tertulis sebuah kalimat — ditulis oleh Gu Yan sendiri, pada hari pertama sekolah dibuka, dengan tinta yang tidak bisa pudar: *Pemahaman adalah milik orang yang memahaminya.* Di bawah kalimat itu, ratusan nama — ditulis oleh empat ratus dua puluh tiga murid yang tidak punya tempat tinggal, yang kini menjadi guru, juru tulis, penjaga, dan pembuat jaring. Tidak ada yang pernah menghapus nama mereka. Tidak ada yang akan pernah.
 
 "Kau menggambar jaring," kata sebuah suara.
 
-Anak itu menoleh. Di belakangnya berdiri seorang pria muda — rambut hitam, jubah sederhana, dengan batu tinta kecil yang menggantung di lehernya. Ia tidak tampak seperti guru. Ia tampak seperti orang yang sedang melihat sesuatu yang tidak dilihat orang lain.
+Anak itu menoleh. Di belakangnya berdiri seorang pria muda — rambut hitam, jubah sederhana, dengan batu tinta kecil yang menggantung di lehernya — jiwa batunya, yang sejak Pena Abadi ia wujudkan sebagai liontin agar murid-muridnya bisa melihatnya. Ia tidak tampak seperti guru. Ia tampak seperti orang yang sedang melihat sesuatu yang tidak dilihat orang lain.
 
 "Aku belum selesai," kata anak itu. "Jaring ini bocor di tiga titik. Aku mencari cara menambalnya."
 
@@ -65,7 +65,7 @@ Anak itu menatap gambar itu lama. Lalu matanya berbinar.
 
 "Siapa nama gurunya?"
 
-"Guru Mo," kata pria muda itu. "Dan muridnya — murid yang mengajarkanku — bernama Lao Shu. Ia mengajarkanku hampir segalanya. Tapi ada satu hal yang ia tidak bisa ajarkan: cara berhenti takut. Itu yang harus kupelajari sendiri."
+"Guru Mo," kata pria muda itu. "Dan pewaris ajarannya — guru yang mengajarkanku — bernama Lao Shu. Ia mengajarkanku hampir segalanya. Tapi ada satu hal yang ia tidak bisa ajarkan: cara berhenti takut. Itu yang harus kupelajari sendiri."
 
 Anak itu berpikir lama. "Aku juga takut, kadang," katanya, pelan. "Takut jaringku tidak pernah selesai."
 
@@ -75,7 +75,7 @@ Anak itu menatapnya. Lalu ia tertawa — tawa anak-anak, murni, tanpa beban — 
 
 ---
 
-"Kau berbicara dengan murid baru itu," kata Xiao Man, ketika pria muda itu masuk ke dapur.
+"Kau berbicara dengan murid baru itu," kata Xiao Man, ketika pria muda itu masuk ke dapur. Mereka menikah musim lalu, sederhana saja, di halaman sekolah di depan murid-murid mereka — dan sampai sekarang masih saling memanggil Guru, karena tidak ada panggilan lain yang terasa lebih benar.
 
 Gu Yan — karena pria muda itu adalah Gu Yan — tersenyum. "Ia menggambar jaring yang bocor di tiga titik. Ia ingatkan aku pada seseorang."
 
@@ -111,13 +111,17 @@ Gu Yan menatap tangan yang menutupi tangannya. Di dalam dadanya, batu tinta itu 
 
 Pada sore hari, gerbang sekolah dibuka untuk pendaftaran musim gugur.
 
-Bukan pendaftaran resmi — sekolah Gu Yan tidak pernah punya pendaftaran resmi. Ia hanya membuka gerbang, dan orang-orang datang. Dan sore itu, seorang wanita muda datang dari arah barat — berjalan kaki, tanpa pengawal, dengan gulungan kertas di tangannya — dan berdiri di depan gerbang yang tidak bernama itu.
+Bukan pendaftaran resmi — sekolah Gu Yan tidak pernah punya pendaftaran resmi. Ia hanya membuka gerbang, dan orang-orang datang. Sore itu, sebelum yang lain, seorang ibu membawa anaknya yang berusia dua belas tahun untuk upacara kebangkitan kecil di halaman sekolah. Lingkaran taksir digambar, telapak tangan ditempelkan — dan di atasnya terbentuk sebuah batu tinta, kusam, dengan kolam kecil yang kering. Halaman itu tertawa, seperti Desa Moqiao dulu tertawa. Semua orang tertawa, kecuali Gu Yan.
+
+Ia berlutut di depan anak itu. "Kau tahu apa itu batu tinta?" Anak itu menggeleng. "Itu jiwa guru," kata Gu Yan. "Dan di sekolah ini, tidak ada yang akan menertawakannya."
+
+Dan sore itu pula, seorang wanita muda datang dari arah barat — berjalan kaki, tanpa pengawal, dengan gulungan kertas di tangannya — dan berdiri di depan gerbang yang tidak bernama itu.
 
 "Kau mencari sesuatu?" tanya Xiao Man dari gerbang.
 
-"Aku mencari guruku," kata wanita itu. "Tiga tahun lalu, ia mengajarkanku satu hal di lapangan desa. Aku tidak pernah berhenti bertanya sejak itu. Dan sekarang —" ia membuka gulungan kertas itu — "aku membawa sesuatu untuknya."
+"Aku mencari guruku," kata wanita itu. "Dulu, di lapangan desa Moqiao, ia mengajarkanku membuat simpul dari benang jiwaku. Namaku Jin. Aku tidak pernah berhenti bertanya sejak itu. Dan sekarang —" ia membuka gulungan kertas itu — "aku membawa sesuatu untuknya."
 
-Di dalam gulungan itu, tertulis surat yang panjang — surat yang ditulis dari Moqiao, dengan tulisan tangan yang tidak rata, tulisan orang yang sudah sangat tua: *Gu Yan, aku tahu kau sudah sampai. Aku selalu tahu. Kitab itu menunggu gurunya, dan kau gurunya. Aku tidak takut lagi sekarang — tidak seperti lima puluh tahun yang lalu. Kalau kau ingin tahu caranya berhenti takut, datanglah ke kuil. Aku akan mengajarkanmu hal terakhir yang kupelajari dari Guru Mo: cara berhenti.*
+Di dalam gulungan itu, tertulis surat yang panjang — surat yang ditulis dari Moqiao, dengan tulisan tangan yang tidak rata, tulisan orang yang sudah sangat tua: *Gu Yan, aku tahu kau sudah sampai. Aku selalu tahu. Kitab itu menunggu gurunya, dan kau gurunya. Aku tidak takut lagi sekarang — tidak seperti lima puluh tahun yang lalu. Kalau kau ingin tahu caranya berhenti takut, datanglah ke kuil. Aku akan mengajarkanmu hal terakhir yang kupelajari dari ajaran Guru Mo: cara berhenti.*
 
 Gu Yan membaca surat itu dua kali. Lalu ia menatap gerbang selatan — arah Moqiao, arah kuil, arah pria tua yang menunggu selama lima puluh tahun untuk menjadi akar.
 

@@ -13,7 +13,7 @@ Ia tidak memukul. Ia tidak menghafalkan. Ia duduk di antara mereka, menulis aksa
 
 Karena anak-anak itu tahu jawabannya, karena mereka sudah melihat air sejak lahir — mengalir, jatuh, menenangkan, menghanyutkan. Dan setiap kali salah satu dari mereka menjawab dengan sesuatu yang benar-benar mereka lihat — bukan yang mereka dengar dari orang tua — Gu Yan merasakan sesuatu di dadanya. Seperti titisan air yang jatuh ke kolam yang kering.
 
-Sembilan titis. Lalu dua puluh lima.
+Satu demi satu titis itu jatuh, sampai jumlahnya sembilan.
 
 Pada minggu kelima, ia naik ke **Tinta Mengalir**, dan tinta itu benar-benar mengalir — bukan hanya di dasar batu, tapi di dalam dirinya, tipis seperti benang, dari ujung jarinya ke sikunya. Ia bisa merasakan qi untuk pertama kalinya — bukan untuk menyerap, tapi untuk menulis: goresan yang ia gambar di udara kini bertahan lebih lama, seperti bekas jari di kaca berembun.
 
@@ -33,7 +33,7 @@ Lalu Xiao-er, anak bungsu kelas Gu Yan — bocah delapan tahun yang baru belajar
 
 "Bapak," katanya sopan, "kertas kami tidak bisa lebih banyak dari ini. Tapi kalau Bapak mau, aku bisa menunjukkan cara membuat kertas yang lebih bagus. Kata Guru, kalau kita paham caranya, kita bisa—"
 
-Petugas itu tidak mendengarkan. Ia menyambar ranting dari tangah Xiao-er dan memukul punggungnya — satu pukulan, cepat, seperti orang memukul anjing.
+Petugas itu tidak mendengarkan. Ia menyambar ranting dari tangan Xiao-er dan memukul punggungnya — satu pukulan, cepat, seperti orang memukul anjing.
 
 Xiao-er menangis. Suara tangisannya memecah keheningan lapangan.
 
@@ -115,7 +115,7 @@ Minggu berikutnya, Gu Yan mulai mengajarkan sesuatu yang baru.
 
 Bukan membaca. Bukan menulis. Tetapi hal yang paling sederhana dan paling sulit di dunia ini: cara melihat.
 
-"Setiap benda punya bentuk yang benar," katanya pada kelasnya yang kini berjumlah tiga belas — sembilan anak desa, dua remaja penggilingan yang diam-diam datang, dan Su Ling yang duduk di tepi dengan pedangnya, mendengarkan seperti ia mendengarkan angin. "Kalau kau melihat bentuk yang benar, kau bisa menirunya. Kalau kau menirunya, kau memahaminya. Dan kalau kau memahaminya, kau tidak akan pernah kehilangannya."
+"Setiap benda punya bentuk yang benar," katanya pada kelasnya yang kini berjumlah tiga belas — sepuluh anak desa, dua remaja penggilingan yang diam-diam datang, dan Su Ling yang duduk di tepi dengan pedangnya, mendengarkan seperti ia mendengarkan angin. "Kalau kau melihat bentuk yang benar, kau bisa menirunya. Kalau kau menirunya, kau memahaminya. Dan kalau kau memahaminya, kau tidak akan pernah kehilangannya."
 
 Ia mengajar mereka menggambar. Bukan seni — pengamatan. Daun murbei, jemuran kertas, garis punggung kucing yang sedang mengintai tikus. Setiap kali salah satu dari mereka menangkap sesuatu yang benar — garis punggung itu, lekukan daun itu — Gu Yan merasakan titis itu jatuh.
 

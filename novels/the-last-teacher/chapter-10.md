@@ -5,7 +5,7 @@ chapter: 10
 
 Tiga minggu setelah mereka memutuskan untuk kembali, Gu Yan mencapai **Satu Jilid**.
 
-Itu terjadi tanpa perayaan — di tengah malam, di aula Lanyun, ketika ia sedang mengajar Anjing Li cara menulis namanya sendiri dengan tangan kiri (tangan kanannya hilang dua jari karena panen, dan ia ingin menulis lagi). Anjing Li menuliskan namanya — goresan pertama, miring, tidak rata — dan menatapnya dengan rasa takjub seperti orang yang baru melihat wajahnya sendiri di cermin.
+Itu terjadi tanpa perayaan — di tengah malam, di aula Lanyun, ketika ia sedang mengajar Anjing Li cara menulis namanya sendiri dengan tangan kiri (tangan kanannya hilang dua jari dalam serangan sepuluh tahun lalu, dan ia ingin menulis lagi). Anjing Li menuliskan namanya — goresan pertama, miring, tidak rata — dan menatapnya dengan rasa takjub seperti orang yang baru melihat wajahnya sendiri di cermin.
 
 "Guru," katanya, "ini namaku. Aku menulisnya."
 
@@ -27,19 +27,17 @@ Ia melihat — di semua jilid itu, di semua tiga puluh jiwa yang bolong — satu
 
 Gu Yan membuka matanya. Tangannya gemetar — dan ia tidak bisa berhenti membayangkan tangan yang sama, tiga ratus tahun lalu, mengambil pemahaman Guru Mo.
 
-Malam itu, Gu Yan berjalan melewati reruntuhan Sekte Lanyun dengan jilid-nya terbuka. Ia menyentuh gerbang batu — dan merasakan bayangan pemahaman gurunya: pria yang berdiri di gerbang ini selama tiga hari, mengajarkan cara lari sampai napas terakhirnya. Ia menyentuh altar — dan merasakan nama-nama yang diambil. Dua puluh tujuh. Diambil, dibawa ke utara, ke kota yang tidak punya jendela.
+Malam itu, Gu Yan berjalan melewati reruntuhan Sekte Lanyun dengan jilidnya terbuka. Dari jilid para penyintas ia merasakan bayangan pemahaman guru mereka: pria yang berdiri di gerbang ini selama tiga hari, mengajarkan cara lari sampai napas terakhirnya. Dan nama-nama yang diambil. Dua puluh tujuh. Diambil, dibawa ke utara, ke kota yang tidak punya jendela.
 
-Dan di dasar semua bayangan itu, ia merasakan sesuatu yang lain: jejak yang lebih tua. Jauh lebih tua. Seperti tulisan yang terhapus, yang masih meninggalkan bekas di kertas.
+Dan di dasar semua bayangan itu, ia merasakan sesuatu yang lain: jejak yang lebih tua. Jauh lebih tua. Seperti tulisan yang terhapus, yang masih meninggalkan bekas di kertas — dan jejak itu berdenyut dari balik bajunya sendiri.
 
-Ia mengikuti jejak itu ke ruangan bawah altar — ruangan yang tidak diketahui siapa pun — dan di sana, di antara akar-akar pohon tua yang menembus dinding, ia menemukan sebuah kotak batu.
+Ia turun ke ruangan bawah altar — ruangan yang tidak diketahui siapa pun — dan di sana, di antara akar-akar pohon tua yang menembus dinding, ia mengeluarkan **Kitab Lembar Kosong** yang selama ini dibawanya.
 
-Di dalam kotak itu, terbungkus kain yang sudah lapuk: **Kitab Lembar Kosong.**
-
-Bukan kitabnya — kitab aslinya ada di balik bajunya, aman. Ini kitab yang lain. Sama tua, sama kosong, dengan satu perbedaan: di halaman pertamanya, ada tulisan.
+Kitab itu masih sama tua, sama kosong seperti hari Lao Shu menyerahkannya. Dengan satu perbedaan: malam ini, di halaman pertamanya, ada tulisan. Satu Jilid telah membukanya.
 
 Tulisan tangan yang tegas, sabar, seperti orang yang menulis untuk dibaca seratus tahun kemudian:
 
-*Kalau kau menemukan ini, kau pasti sudah membawa kitabku. Bagus. Berarti kau mewarisi batu tinta itu — dan kau sudah sampai di realm di mana kau bisa membaca ini.*
+*Kalau kau membaca ini, kau pasti sudah membawa kitabku. Bagus. Berarti kau mewarisi batu tinta itu — dan kau sudah sampai di realm di mana kau bisa membaca ini.*
 *Duduklah. Ini pelajaran terakhirku.*
 
 ---
@@ -56,7 +54,7 @@ Surat itu panjang — ditulis di atas kertas yang tidak pernah membusuk, karena 
 
 *Ia berhasil — sebagian. Aku kehilangan sebagian besar pemahamanku malam itu. Tapi aku selamat, karena ada satu hal yang tidak bisa ia panen: cara aku mengajar. Ia bisa mengambil semua yang kupahami — tetapi cara aku mengajarkan tidak pernah menjadi pemahaman; ia adalah cara hidup. Ia tidak bisa mengambil cara hidup.*
 
-*Aku melarikan diri. Aku bersembunyi. Dan aku menulis kitab ini — kitab kosong yang hanya bisa menerima tinta dari gurunya — lalu aku menyebarkannya, dengan harapan bahwa suatu hari, seorang guru yang tidak bisa dipanen akan menemukannya.*
+*Aku melarikan diri. Aku bersembunyi. Dan aku menulis kitab ini — kitab kosong yang hanya bisa menerima tinta dari gurunya — lalu menitipkannya dari tangan ke tangan, dengan harapan bahwa suatu hari, seorang guru yang tidak bisa dipanen akan membawanya pulang.*
 
 *Karena begitulah akhirnya: Yin Fu tidak bisa menghentikan jalur ini dengan membunuhku. Ia harus menghentikannya dengan membuat dunia takut pada guru-guru. Ordo Tebas. Sensus Bakat. Kisah-kisah tentang "guru sesat". Semua itu didirikan untuk satu tujuan: membuat para guru takut mengajar.*
 
@@ -78,9 +76,7 @@ Lalu ia membaca bagian terakhir — bagian yang ditulis dengan tangan yang berbe
 
 ---
 
-Gu Yan menutup kitab itu.
-
-Ia menempatkan kitab kedua itu di samping kitab yang ia bawa — dua kitab kosong, dari guru yang sama, yang menunggu tiga ratus tahun untuk ditulis. Untuk sesaat, ia berpikir untuk menulis sesuatu di salah satu dari mereka — lalu ia mengurungkan niatnya. Kitab itu hanya menerima tinta dari gurunya, dan ia belum tahu apa yang ingin ia tulis.
+Surat Guru Mo kini tertulis di halaman pertamanya; halaman-halaman berikutnya tetap kosong, menunggu tiga ratus tahun untuk ditulis. Untuk sesaat, ia berpikir untuk menulis sesuatu di sana — lalu ia mengurungkan niatnya. Kitab itu hanya menerima tinta dari gurunya, dan ia belum tahu apa yang ingin ia tulis.
 
 Ia duduk di ruangan bawah altar untuk waktu yang lama — begitu lama sampai akar-akar pohon itu terasa seperti kursi yang dibuat khusus untuknya. Di atas kepalanya, Lanyun tidur. Di dalam dadanya, batu tinta itu berdenyut pelan — seratus enam puluh sembilan titis, realm ketujuh, dan sekarang ia tahu: Yin Fu bukan hanya Kanselir. Yin Fu adalah murid pertama Guru Mo. Yin Fu adalah orang yang memanen gurunya sendiri. Dan Yin Fu — yang tangannya bergetar — adalah orang yang telah tiga ratus tahun mencari kitab yang sekarang berada di balik baju Gu Yan.
 

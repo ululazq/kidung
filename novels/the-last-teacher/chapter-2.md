@@ -21,6 +21,8 @@ Gu Yan duduk. Lao Shu menuang air ke tinta batu itu dan menggosok — gerakan me
 
 "Orang-orang yang namanya sekarang tertulis di kitab sejarah sebagai pendiri sekte. Semua sekte besar di Suzhi — mereka semua punya satu hal yang sama: gurunya pernah belajar dari satu orang, dan orang itu tidak pernah menulis namanya di mana pun, karena ia terlalu sibuk mengajar untuk mencatat."
 
+"Pemahaman adalah kekayaan," kata Lao Shu, "dan kekayaan paling aman dibagikan."
+
 Lao Shu berhenti menggosok. Tinta di cawan itu sudah pekat — hitam, mengkilat, seperti cermin yang menunggu ditulis.
 
 "Lalu," lanjutnya, "sesuatu terjadi. Sekte-sekte itu berbalik. Mereka menuduh Guru Mo sesat — 'guru tanpa kekuatan tidak mungkin mengajar kekuatan' — dan **Ordo Tebas** didirikan untuk satu tujuan: menebas jalur itu sampai ke akarnya. Guru-guru tua diburu. Kitab-kitab mereka dibakar. Dan Guru Mo sendiri... menghilang. Ada yang bilang ia gila. Ada yang bilang ia mati. Tidak ada yang tahu pasti."
@@ -133,9 +135,9 @@ Su Ling menatapnya lama. Lalu ia tertawa — tawa pertama yang pernah Gu Yan den
 
 Ia pergi. Dari balik pagar, dua pemuda desa — sepasang saudara yang bekerja di tempat penggilingan — sudah menonton dari tadi, dan sekarang mereka berjalan mendekat dengan senyum yang tidak ramah.
 
-"Guru aneh," kata yang pertama, meniru suara Su Ling. "Ajarin aku juga, Guru. Aku ingin punya titis tinta juga."
+"Guru aneh," kata yang pertama, meniru suara Su Ling. "Ajarin aku juga, Guru. Aku ingin bisa menulis di udara juga."
 
-"Jangan dijauh-jauh," kata yang kedua. "Batu tinta tidak bisa menyerap qi. Kata penaksir sendiri. Semua titis tinta di dunia tidak akan membuatmu bisa mengangkat pedang."
+"Jangan jauh-jauh," kata yang kedua. "Batu tinta tidak bisa menyerap qi. Kata penaksir sendiri. Semua goresan di dunia tidak akan membuatmu bisa mengangkat pedang."
 
 Gu Yan tidak menjawab. Ia berbalik untuk pergi — tapi yang pertama meraih bahunya.
 
@@ -167,7 +169,7 @@ Malam itu, di kuil, Lao Shu menatapnya dari seberang meja.
 
 Lao Shu menatapnya lama. Lalu ia mengeluarkan jimat tua dari sakunya — jimat yang sama dari semalam — dan meletakkannya di atas meja.
 
-"Ini," katanya, "jimat yang ditulis oleh guruku. Guru Mo. Ditulis untuk murid pertamanya — seorang pemuda bernama Yin Fu, yang kemudian menjadi orang pertama yang mengkhianatinya."
+"Ini," katanya, "jimat yang ditulis oleh guruku. Guru Mo. Ditulis untuk murid pertamanya — pemuda yang kemudian menjadi orang pertama yang mengkhianatinya. Namanya tidak akan kusebut malam ini; nama itu bukan pelajaran pertama yang harus kau bawa."
 
 Gu Yan menatap jimat itu. Aksaranya nyaris terhapus, tapi masih bisa dibaca: *Apa yang kau pelajari, kau miliki selamanya. Apa yang kau ajarkan, kau miliki dua kali.*
 

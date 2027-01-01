@@ -5,7 +5,7 @@ chapter: 15
 
 Gu Yan tidak menghitung titis-titis itu.
 
-Ia tahu angkanya ada di suatu tempat di dalam dirinya — dua ratus delapan puluh sembilan, atau lebih — tetapi ia tidak menghitung, karena menghitung membuatnya berpikir tentang kekuatan, dan ia tidak pernah mengajar demi kekuatan. Namun pada malam ketiga setelah Ruang Panen, ketika ia sedang duduk di aula gudang yang bocor — dikelilingi empat ratus dua puluh tiga murid yang tidak punya tempat tinggal, yang ia ajari menulis nama mereka kembali — batu tintanya berhenti berdenyut.
+Ia tahu angkanya ada di suatu tempat di dalam dirinya — dua ratus delapan puluh sembilan — tetapi ia tidak menghitung, karena menghitung membuatnya berpikir tentang kekuatan, dan ia tidak pernah mengajar demi kekuatan. Namun pada malam ketiga setelah Ruang Panen, ketika ia sedang duduk di aula gudang yang bocor — dikelilingi empat ratus dua puluh tiga murid yang tidak punya tempat tinggal, yang ia ajari menulis nama mereka kembali — batu tintanya berhenti berdenyut.
 
 Batu itu menjadi tenang. Sempurna. Seperti kolam yang berhenti beriak.
 
@@ -15,7 +15,7 @@ Ia tidak merasakan ledakan. Ia tidak merasakan gelombang qi. Ia merasakan sesuat
 
 Ia mengambil Kitab Lembar Kosong dari balik bajunya.
 
-Untuk pertama kalinya sejak ia menerimanya dari Lao Shu, kitab itu tidak terasa seperti beban. Ia membukanya — halaman pertama yang kosong, yang telah menunggu tiga ratus tahun — dan ia mengangkat kuasnya.
+Untuk pertama kalinya sejak ia menerimanya dari Lao Shu, kitab itu tidak terasa seperti beban. Ia membukanya — melewati halaman pertama, tempat surat Guru Mo kini tertulis, ke halaman kosong berikutnya yang telah menunggu tiga ratus tahun — dan ia mengangkat kuasnya.
 
 "Kau yakin?" tanya Xiao Man dari pintu.
 
@@ -37,13 +37,13 @@ Gu Yan menatap kitab itu. Ia memikirkan Guru Mo — guru yang memilih menjadi ak
 
 Ia menulis satu kalimat.
 
-Bukan kalimat yang panjang. Bukan kalimat yang megah. Satu kalimat pendek, dengan aksara yang sederhana, di halaman pertama Kitab Lembar Kosong yang telah menunggu tiga ratus tahun:
+Bukan kalimat yang panjang. Bukan kalimat yang megah. Satu kalimat pendek, dengan aksara yang sederhana, di halaman kosong pertama Kitab Lembar Kosong yang telah menunggu tiga ratus tahun:
 
 *Pemahaman adalah milik orang yang memahaminya.*
 
 Tinta itu masuk ke halaman itu seperti air masuk ke tanah yang kering — dan untuk sesaat, seluruh kitab itu bersinar, seperti lembaran yang baru saja dibasahi cahaya. Lalu cahaya itu meredup, dan kalimat itu tertinggal — tertulis, permanen, tidak bisa dihapus, tidak bisa dipanen.
 
-Gu Yan menatap kalimat itu. Ia menulis namanya di bawahnya — *Gu Yan* — dan untuk sesaat, ia merasakan sesuatu yang aneh: bukan kekuatan, tetapi kelegaan. Seperti orang yang akhirnya menyelesaikan ujian yang sudah ia takuti seumur hidupnya.
+Gu Yan menatap kalimat itu. Ia menulis namanya di bawahnya — *Gu Yan — 师, Guru* — aksara tua yang sama dengan yang terukir samar di dasar batu tintanya sejak upacara kebangkitan, yang baru malam ini bisa ia baca. Dan untuk sesaat, ia merasakan sesuatu yang aneh: bukan kekuatan, tetapi kelegaan. Seperti orang yang akhirnya menyelesaikan ujian yang sudah ia takuti seumur hidupnya.
 
 "Kalimat itu," kata Xiao Man, membaca dari balik bahunya, "adalah hal yang kau ajarkan sepanjang hidupmu."
 
@@ -67,7 +67,7 @@ Keesokan paginya, kaisar datang.
 
 **Kaisar Yu** — pemuda berusia sembilan belas tahun yang selama ini dibayangi Kanselirnya — turun dari tandunya di depan gudang yang bocor itu, dengan seluruh istana di belakangnya, dan berlutut di depan Gu Yan.
 
-"Ini yang tidak pernah kulakukan untuk Kanselirku," kata Kaisar Yu. "Aku berlutut untuk guruku. Kau mengajarkan sesuatu yang tidak bisa dipanen, dan kau mengajarkannya kepada empat ratus dua puluh tiga murid yang seharusnya sudah mati. Istana tidak bisa membalas itu dengan uang."
+"Ini yang tidak pernah kulakukan untuk Kanselirku," kata Kaisar Yu. "Aku berlutut untuk guruku. Kau mengajarkan sesuatu yang tidak bisa dipanen, dan kau mengajarkannya kepada empat ratus dua puluh tiga muridku yang seharusnya sudah mati. Kabarnya sampai ke istana sebelum Kanselirku sempat membungkamnya. Istana tidak bisa membalas itu dengan uang."
 
 "Aku tidak minta uang," kata Gu Yan.
 
@@ -77,7 +77,7 @@ Gu Yan menatap dekrit itu. Tiga ratus tahun Ordo Tebas, Sensus Bakat, program la
 
 "Kaisar," kata Gu Yan, "apa kau tahu bahwa kau baru saja melakukan hal yang tidak bisa dilakukan tiga ratus tahun terakhir?"
 
-"Ya," kata Kaisar Yu, dan untuk pertama kalinya, pemuda itu tersenyum — tersenyum seperti orang yang baru saja bebas. "Tapi tiga ratus tahun terakhir, tidak ada guru yang mengajarkan kaisar muda cara melihat."
+"Ya," kata Kaisar Yu, dan untuk pertama kalinya, pemuda itu tersenyum — tersenyum seperti orang yang baru saja bebas. "Tapi tiga ratus tahun terakhir, tidak ada guru yang berani mengajarkan rakyat seorang kaisar muda cara melihat."
 
 Gu Yan menandatangani dekrit itu. Dan ketika ia menandatanganinya, ia menulis — di bawah namanya, dengan tinta yang sama — satu kalimat lagi, yang membuat para pejabat istana menarik napas: *Dekrit ini tidak bisa dicabut, karena ia tertulis di dalam hati setiap murid yang membacanya.*
 
@@ -87,7 +87,7 @@ Gu Yan menandatangani dekrit itu. Dan ketika ia menandatanganinya, ia menulis �
 
 Ordo Tebas dibubarkan pada minggu yang sama.
 
-Bukan dengan dekrit — dengan keputusan mereka sendiri. Ketika kabar tentang Ruang Panen menyebar, ketika empat ratus dua puluh tiga murid yang "pensiun" kembali ke keluarga mereka, ketika para penebas itu menyadari bahwa selama tiga ratus tahun mereka telah menebas guru-guru yang tidak melakukan apa-apa selain mengajar — Ordo Tebas mulai kosong dengan sendirinya. Beberapa pergi. Beberapa kembali ke desa mereka. Dan beberapa — termasuk Kapten Jiao — datang menemui Gu Yan.
+Bukan dengan dekrit — dengan keputusan mereka sendiri. Ketika kabar tentang Ruang Panen menyebar, ketika murid-murid yang "pensiun" itu mulai kembali ke keluarga mereka, ketika para penebas itu menyadari bahwa selama tiga ratus tahun mereka telah menebas guru-guru yang tidak melakukan apa-apa selain mengajar — Ordo Tebas mulai kosong dengan sendirinya. Beberapa pergi. Beberapa kembali ke desa mereka. Dan beberapa — termasuk Kapten Jiao — datang menemui Gu Yan.
 
 Kapten Jiao berdiri di depan gudang itu dengan pedang hitamnya — pedang yang teknik-tekniknya semua pinjaman — dan menaruhnya di tanah di depan Gu Yan.
 
@@ -103,7 +103,7 @@ Kapten Jiao menatapnya lama. Lalu ia mengambil pedangnya, dan untuk pertama kali
 
 "Di mana aku mulai?" tanyanya.
 
-"Ada sekolah yang baru dibuka," kata Gu Yan. "Namanya belum diputuskan. Murid pertamanya adalah empat ratus dua puluh tiga orang yang tidak punya tempat tinggal. Mereka butuh guru yang tahu cara bertahan."
+"Ada sekolah yang baru dibuka," kata Gu Yan. "Namanya belum diputuskan. Murid pertamanya adalah mereka dari empat ratus dua puluh tiga orang itu yang tidak punya tempat tinggal untuk pulang. Mereka butuh guru yang tahu cara bertahan."
 
 Kapten Jiao mengangguk — satu anggukan, pelan, seperti orang yang sedang belajar gerakan pertama — dan berbalik.
 
@@ -113,7 +113,7 @@ Kapten Jiao mengangguk — satu anggukan, pelan, seperti orang yang sedang belaj
 
 Malam itu, Gu Yan duduk sendirian di atap gudang.
 
-Di bawahnya, Danyang terbentang — lampu-lampu, suara, kota yang sedang belajar tidur tanpa takut. Di tangannya, Kitab Lembar Kosong — kini tidak lagi kosong, dengan satu kalimat dan satu nama di halaman pertamanya. Dan di dalam dadanya, batu tinta itu — yang telah menampung dua ratus delapan puluh sembilan titis — terasa ringan, seperti pekerjaan yang selesai.
+Di bawahnya, Danyang terbentang — lampu-lampu, suara, kota yang sedang belajar tidur tanpa takut. Di tangannya, Kitab Lembar Kosong — kini tidak lagi kosong, dengan surat Guru Mo di halaman pertamanya, dan satu kalimat serta satu nama di halaman berikutnya. Dan di dalam dadanya, batu tinta itu — yang telah menampung dua ratus delapan puluh sembilan titis — terasa ringan, seperti pekerjaan yang selesai.
 
 "Kau menangis," kata Xiao Man, duduk di sampingnya tanpa suara.
 

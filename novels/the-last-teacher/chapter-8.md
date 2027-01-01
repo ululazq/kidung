@@ -97,7 +97,7 @@ Keheningan mengalir di antara mereka.
 
 "Aku harus memilih sebelum Kanselir memilihkan untukku."
 
-Gu Yan menatapnya. Ia memikirkan kelasnya yang berjumlah dua puluh tiga, Xiao Man yang baru saja belajar menulis kata "berani", kitab yang tersembunyi di balik papan lantai. Dan ia mengambil keputusan — keputusan yang tidak pernah ia bayangkan akan ia ambil malam itu.
+Gu Yan menatapnya. Ia memikirkan kelasnya yang berjumlah dua puluh tiga, Xiao Man yang pernah belajar menulis kata "berani", kitab yang tersembunyi di balik papan lantai. Dan ia mengambil keputusan — keputusan yang tidak pernah ia bayangkan akan ia ambil malam itu.
 
 "Kalau begitu," katanya, "aku yang akan pergi."
 

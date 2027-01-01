@@ -15,13 +15,17 @@ Cara masuknya ternyata sederhana: akademi selalu butuh juru tulis. Tiga puluh ri
 
 Gu Yan mengajukan diri. Ia menunjukkan tangannya — tangan yang menulis tiga belas anak desa, tangan yang menulis aksara Tahan di udara — dan berkata ia bisa menyalin seribu aksara sehari tanpa kesalahan.
 
-Kepala juru tulis — wanita gemuk bernama Bu Nyonya Ting, yang mengunyah biji labu sambil berbicara — mengujinya. Gu Yan menyalin tiga halaman dalam setengah jam, tanpa satu kesalahan pun.
+Kepala juru tulis — wanita gemuk bernama Nyonya Ting, yang mengunyah biji labu sambil berbicara — mengujinya. Gu Yan menyalin tiga halaman dalam setengah jam, tanpa satu kesalahan pun.
 
 "Kerja mulai besok," kata Nyonya Ting, sambil mengunyah. "Gaji enam keping sebulan, kamar di barak barat, dan satu aturan: jangan bicara dengan murid. Penyalin tidak bicara dengan murid. Kalau kau bicara dengan murid, kau dipecat. Kalau kau dipecat, kau keluar dari Danyang. Paham?"
 
 "Paham," kata Gu Yan.
 
-Ia bekerja di lantai bawah selama dua minggu. Dan pada hari ketiga belas, ia melihatnya.
+Ia bekerja di lantai bawah hampir tiga tahun.
+
+Tiga tahun menyalin catatan orang lain sambil mencari dua nama yang tidak pernah muncul di catatan mana pun: Lao Shu, yang hilang dari gerobak besi itu, dan Su Ling, yang jarang sekali berada di Danyang — akademi mengirim Pedang Langkanya ke perbatasan utara, dan adiknya yang ditahan membuat Gu Yan tidak berani mendekat kalaupun ia pulang. Tiga tahun pula Gu Yan menahan diri untuk tidak mengajar secara terbuka; Ordo Tebas sudah mengenal wajahnya, dan kitab di balik bajunya terlalu berbahaya untuk dipertaruhkan. Batu tintanya tetap berdenyut di kisaran enam puluhan titis, seperti kelas yang dibubarkan sebelum selesai.
+
+Sampai pada suatu hari di tahun ketiganya, ia melihatnya.
 
 ---
 
@@ -35,7 +39,7 @@ Gu Yan menghitungnya. Dari seratus murid yang berhenti berkembang setiap musim, 
 
 Ia mulai menandai nama-nama itu. Wei Chen. Program lanjutan. Tidak ada catatan lebih lanjut.
 
-Pada hari ketiga belas, seorang gadis jatuh di depannya.
+Pada hari itu, seorang gadis jatuh di depannya.
 
 Ia keluar dari aula latihan — seorang gadis kurus dengan seragam pelayan abu-abu, bukan seragam murid — dan ia berjalan seperti orang yang baru saja melihat sesuatu yang tidak boleh ia lihat. Gu Yan menangkapnya sebelum ia jatuh.
 
@@ -47,7 +51,7 @@ Ia keluar dari aula latihan — seorang gadis kurus dengan seragam pelayan abu-a
 
 "Cerita apa?"
 
-Xiao Man menatapnya sebentar. Lalu ia berkata, dengan nada datar seperti orang yang sudah bosan menangis: "Aku dari Sekte Lanyun. Sepuluh tahun lalu, sekte kami dipanen. Semua muridnya — pemahamannya diambil sampai jiwanya bolong. Aku selamat karena aku terlalu kecil untuk dipanen. Aku jadi pelayan di sini karena... karena begini juga kerja."
+Xiao Man menatapnya sebentar. Lalu ia berkata, dengan nada datar seperti orang yang sudah bosan menangis: "Aku dari Sekte Lanyun. Sepuluh tahun lalu, sekte kami dipanen. Semua muridnya — pemahamannya diambil sampai jiwanya bolong. Aku selamat karena aku terlalu kecil untuk dipanen sampai habis — mereka mengambil cukup banyak untuk membuat jiwaku bolong, lalu meninggalkanku. Aku jadi pelayan di sini karena... karena begini juga kerja."
 
 "Dipanen?" Gu Yan merasakan kata itu seperti merasakan dingin di gigi. "Maksudmu?"
 
@@ -81,8 +85,6 @@ Ah Ren tertawa — tawa yang tidak terdengar seperti tawa. "Penyalin tidak berta
 
 Gu Yan menatapnya. Di dalam dadanya, batu tinta itu berdenyut.
 
-Ia berbaring di barak barat, mendengarkan dengkur penyalin lain, dan memikirkan dua hal.
-
 Ia berbaring di barak barat, mendengarkan dengkur penyalin lain, dan memikirkan dua hal. Pertama: enam puluh tujuh murid hilang setiap musim, dan tidak ada yang bertanya. Kedua: seorang gadis dengan jiwa bolong, yang tahu apa itu dipanen, yang masih bisa tertawa.
 
 Ia mengambil kuasnya. Di atas selembar kertas — kertas akademi, bukan kertas buatannya sendiri — ia menulis:
@@ -95,7 +97,7 @@ Lalu ia mencoret kalimat itu. Ia menulis lagi:
 
 Gu Yan menatap kata-kata itu lama. Ia bukan kultivator — ia tidak pernah bisa menyerap qi. Tapi ia tahu satu hal yang tidak diketahui para kultivator akademi ini: pemahaman tidak harus datang dari dalam. Pemahaman bisa diajarkan.
 
-Di dasar batu tintanya, satu titis baru terbentuk — titis yang tidak ia sadari jatuh, titis dari malam ketika ia melihat Xiao Man dan memutuskan, tanpa menyadarinya, bahwa ia tidak akan membiarkan gadis itu tetap bolong.
+Di dasar batu tintanya, tidak ada titis baru yang terbentuk malam itu — titis hanya lahir dari pemahaman murid, bukan dari keputusan guru. Tetapi batu itu berdenyut, sekali, seperti kelas yang menunggu murid pertamanya masuk.
 
 ---
 
@@ -103,7 +105,7 @@ Malam itu, di luar barak, Gu Yan menemukan Xiao Man duduk di tangga dapur belaka
 
 "Aku tidak bisa tidur," katanya tanpa menoleh, seolah ia sudah tahu Gu Yan akan datang. "Setiap kali aku tidur, aku bermimpi sekteku. Suara guruku. Ia mempertahankan kami — ia berdiri di gerbang, sendirian, melawan orang-orang yang datang memanen. Ia bertahan tiga hari. Lalu ia jatuh, dan pemahaman kami —" Xiao Man berhenti. "Kau pernah kehilangan sesuatu yang tidak bisa kau jelaskan kehilangannya?"
 
-Gu Yan duduk di sampingnya. "Aku kehilangan guruku. Dua bulan lalu. Ia dibawa orang-orang berseragam hitam, dan aku tidak bisa melakukan apa-apa."
+Gu Yan duduk di sampingnya. "Aku kehilangan guruku. Tiga tahun lalu. Ia dibawa orang-orang berseragam hitam, dan aku tidak bisa melakukan apa-apa."
 
 Xiao Man menoleh. Mereka saling memandang — dua orang yang kehilangan guru mereka dengan cara yang berbeda, di tempat yang berbeda, tetapi dengan lubang yang sama di dada.
 

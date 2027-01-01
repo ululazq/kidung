@@ -115,7 +115,7 @@ Empat ratus dua puluh tiga benang cahaya putus dalam satu napas.
 
 Dan pemahaman itu kembali.
 
-Bukan sebagai qi. Bukan sebagai kekuatan. Sebagai hal yang lebih tua dan lebih sederhana: sebagai ingatan. Di relung ketiga belas, seorang murid mengerjap — dan untuk pertama kalinya dalam bertahun-tahun, ia ingat nama ibunya. Di relung ketujuh belas, Su Han menggerakkan jarinya — dan ia ingat cara menulis namanya sendiri. Di relung keempat puluh satu, Han — murid Gu Yan yang realm-nya mandek tujuh tahun — membuka matanya, dan ia ingat malam ketika ia pertama kali melihat qi-nya sendiri.
+Bukan sebagai qi. Bukan sebagai kekuatan. Sebagai hal yang lebih tua dan lebih sederhana: sebagai ingatan. Di relung ketiga belas, seorang murid mengerjap — dan untuk pertama kalinya dalam bertahun-tahun, ia ingat nama ibunya. Di relung ketujuh belas dari ujung, Su Han menggerakkan jarinya — dan ia ingat cara menulis namanya sendiri. Di relung keempat puluh satu, Han — murid Gu Yan yang realm-nya mandek tujuh tahun — membuka matanya, dan ia ingat malam ketika ia pertama kali melihat qi-nya sendiri.
 
 Empat ratus dua puluh tiga orang bangun.
 
@@ -173,8 +173,6 @@ Gu Yan berdiri di tengah mereka. Tulang rusuknya retak. Darahnya mengering di da
 
 Bukan satu titis. Bukan seratus.
 
-Empat ratus dua puluh tiga orang, yang baru saja mengingat pemahaman pertama mereka — yang baru saja mendengar pertanyaan yang tidak bisa dipanen — yang baru saja memahami, dalam satu malam, bahwa apa yang mereka miliki tidak pernah benar-benar hilang.
-
-Titis-titis itu jatuh seperti hujan.
+Empat ratus dua puluh tiga orang, yang baru saja mengingat pemahaman pertama mereka — yang baru saja mendengar pertanyaan yang tidak bisa dipanen. Tidak semuanya memahami hal baru malam itu; kebanyakan hanya mengingat. Tetapi cukup banyak yang benar-benar memahami — bahwa apa yang mereka miliki tidak pernah benar-benar hilang — untuk membuat titis-titis jatuh seperti hujan, satu demi satu, sampai kolam batu tinta itu penuh pada angka yang telah menunggu sejak Gores Pertama: dua ratus delapan puluh sembilan.
 
 Dan Gu Yan tahu, di dalam hatinya, bahwa realm kesembilan tidak lagi menunggu.

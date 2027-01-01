@@ -9,7 +9,7 @@
 - Su Ling (15) bangkit setelahnya: **Pedang** Kelas Langka — desa gempar.
 - Malam: Gu Yan mencoba menyerap qi sendirian; batu tinta menolak; ia menemukan aksara 师 samar di dasar batu.
 - Lao Shu (penjaga kuil) memanggilnya; memperlihatkan **Kitab Lembar Kosong** — satu halaman kosong, tidak bisa ditulis apa pun; Lao Shu bilang "kitab ini menunggu gurunya".
-- Penutup: patroli Ordo Tebas lewat jalan desa menanyakan "guru-guru tua"; Lao Shu menjawab datar; Gu Yan bertanya kenapa, Lao Shu: "Karena dunia takut pada orang yang tidak bisa dikalahkan." — informasi baru, bukan ringkasan.
+- Penutup: dua orang Ordo Tebas yang mengawal penaksir menulis laporan; Lao Shu memperingatkan Gu Yan bahwa mereka mencari guru-guru tua: "Karena dunia takut pada orang yang tidak bisa dikalahkan." Su Ling berlatih sendirian, pedangnya menyimpang ke kiri.
 
 **Bab 2 — Tinta Pertama**
 **Status**: selesai
@@ -18,13 +18,13 @@
 - Su Ling datang meminta diajari "membaca" pedangnya — ia bisa berlatih 10.000 kali tapi tidak mengerti kenapa pedangnya menyimpang saat angin.
 - Gu Yan mengajarinya sekali: membacakan satu kalimat tentang "mendengarkan bilah". Su Ling memahami — TITIS PERTAMA terbentuk. Gu Yan naik **Gores Pertama**.
 - Konflik: dua pemuda desa mencemooh "guru tanpa kekuatan"; Gu Yan membuktikan goresan qi — kecil, tapi nyata.
-- Penutup: malam, Gu Yan melihat batu tintanya berkilau; Su Ling berlatih dengan senyum pertama; di kejauhan, Sensus Bakat kekaisaran dikabarkan datang musim depan — Su Ling resah; keputusan: ia ingin diajari lebih banyak.
+- Penutup: malam, Lao Shu memberi Gu Yan jimat Guru Mo untuk murid pertamanya yang berkhianat (nama pengkhianat ditahan); Su Ling meminta diajari lagi besok.
 
 **Bab 3 — Guru Desa**
 **Status**: selesai
 - Beberapa minggu kemudian: Gu Yan mengajar anak-anak desa membaca + Su Ling "membaca" pedang. Titis bertambah (9 → naik **Tinta Mengalir**).
-- Konflik: petugas pajak + anak buah Kapten Jiao datang menagih; seorang anak (murid Gu Yan) dihina; Gu Yan menulis **jimat pertama** — aksara "Tahan" di udara — menahan cambuk petugas; naik **Aksara Berdiri** (25 titis).
-- Kapten Jiao memperhatikan: "ada guru di desa ini" — mencatat nama Gu Yan.
+- Konflik: petugas pajak datang menagih dengan dua puluh tentara; Xiao-er dipukul; Gu Yan menulis **jimat pertama** — aksara "Tahan" di udara — menahan pukulan kedua; naik **Aksara Berdiri** (25 titis), lalu dalam minggu-minggu berikutnya **Kalimat Bernapas** (49, berakhir ±64 titis).
+- Di kejauhan Kapten Jiao memperhatikan desa itu: "ada guru di desa ini" — memerintahkan laporan ke Danyang.
 - Adegan romansa awal? (belum) — fokus: Su Ling menatap Gu Yan berbeda.
 - Penutup: Lao Shu menasihati Gu Yan untuk tidak menulis jimat di depan orang; Gu Yan menolak — "kalau tidak kupakai untuk melindungi muridku, untuk apa aku paham?" Lao Shu diam; kabar: Sensus Bakat tiba musim depan, dan Ordo Tebas ikut datang.
 
@@ -40,7 +40,7 @@
 
 **Bab 5 — Danyang**
 **Status**: selesai
-- Gu Yan menyusul ke ibukota; menjadi juru tulis rendahan Akademi Danyang (gelar: "penyalin catatan").
+- Gu Yan menyusul ke ibukota; menjadi juru tulis rendahan Akademi Danyang (gelar: "penyalin catatan") dan bertahan hampir tiga tahun di sana mencari jejak Lao Shu/Su Ling sambil menahan diri mengajar terbuka — jeda ini yang membuat Su Han 9 (bab 4) menjadi 12 (bab 8).
 - Bertemu **Xiao Man** — bekas murid Sekte Lanyun yang jadi pelayan akademi; jiwanya "lubang": bisa menyerap qi tapi tidak bisa naik realm; sinis.
 - Gu Yan diam-diam mengajarinya membaca teknik; Xiao Man menolak — "tidak ada gunanya, aku sudah bolong."
 - Adegan: Gu Yan menunjukkan batu tintanya; Xiao Man pertama kali melihat "guru yang tidak menyerah pada murid yang gagal".
@@ -57,8 +57,8 @@
 
 **Bab 7 — Bangkit dari Nol**
 **Status**: selesai
-- Gu Yan mengajar Xiao Man dari nol; pemahaman pertamanya dalam 3 tahun → titis besar; Gu Yan naik **Bab Berbicara** (81 titis) — pelajarannya kini bisa dipahami siapa pun pada levelnya.
-- Gao Xiu mencurigai Gu Yan merampas muridnya; konfrontasi terbuka; Gu Yan membongkar panen Gao Xiu dengan "membaca" pemahaman murid yang hilang — Gao Xiu tersingkir (ditangkap Ordo Tebas "karena mencuri dari akademi" — ironi, Yin Fu menyingkirkan saingan kecil).
+- Gu Yan mengajar Xiao Man dari nol; ia menemukan kembali pemahamannya (bukan naik realm — jiwa bolong belum sembuh) → titis ke-81; Gu Yan naik **Bab Berbicara** — pelajarannya kini bisa dipahami siapa pun pada levelnya.
+- Gao Xiu mencurigai Gu Yan merampas muridnya; konfrontasi terbuka; Gu Yan membongkar panen Gao Xiu dari robekan halaman muridnya sendiri (Bab Berbicara tidak membaca jilid orang lain — itu Satu Jilid) — Gao Xiu tersingkir (dipanggil Kanselir soal murid hilang; Yin Fu menyingkirkan saingan kecil).
 - Romansa: malam di teras, Xiao Man bercerita tentang Sekte Lanyun — gurunya mati mempertahankan murid-muridnya; ia menangis; Gu Yan mendengarkan tanpa menghakimi.
 - Penutup: Gu Yan memutuskan — ia akan membuka sekolah kecilnya sendiri di Danyang, diam-diam; Xiao Man murid pertama; kabar: **Pedang Suci** kekaisaran akan datang ke Danyang.
 
@@ -83,8 +83,8 @@
 **Bab 10 — Kitab Lembar Kosong**
 **Status**: selesai
 - Gu Yan mencapai **Satu Jilid** (169) — bisa membaca "jilid" pemahaman orang lain; ia membaca jilid penyintas tua → melihat jejak panen Yin Fu.
-- Kitab Lembar Kosong terbuka pertama kali (butuh 169 titis): isinya bukan teknik — surat Guru Mo.
-- Kebenaran: **Yin Fu adalah murid pertama Guru Mo**. Ia memanen gurunya sendiri demi realm kesembilan; Guru Mo memilih mati sebagai akar; ia menyembunyikan kitab + batu tinta; legenda "Pena Abadi menulis ulang dunia" adalah umpan yang ditanam Yin Fu untuk menarik sisa Jalur Tinta.
+- Kitab Lembar Kosong yang dibawa Gu Yan terbuka pertama kali (butuh 169 titis): halaman pertamanya kini berisi surat Guru Mo — bukan kitab kedua.
+- Kebenaran: **Yin Fu adalah murid pertama Guru Mo**. Ia memanen gurunya sendiri demi realm kesembilan; Guru Mo memilih jadi akar; ia menitipkan kitab + batu tinta; legenda "Pena Abadi menulis ulang dunia" adalah umpan yang ditanam **Guru Mo** agar Yin Fu sibuk mencari yang tidak ada.
 - Kalimat kunci Guru Mo: "Kau boleh jadi pohon tertinggi, atau akar tempat semua pohon tumbuh. Aku memilih akar — dan dunia tetap tumbuh di atasku."
 - Emosional: Gu Yan membaca nama-nama di kitab — daftar murid yang dipanen 300 tahun, termasuk Sekte Lanyun; Xiao Man menangis di bahunya.
 - Penutup: Gu Yan memutuskan — bukan menghancurkan Yin Fu; **mengajarkan kembali semua yang dipanen**; rencana infiltrasi.
@@ -110,7 +110,7 @@
 
 **Bab 13 — Pilihan Su Ling**
 **Status**: selesai
-- Gu Yan di sel; Yin Fu memperlihatkan **Su Han** (adik Su Ling) yang dipanen; memaksa **Su Ling** memilih: bunuh Gu Yan, atau semua tahanan dipanen sekaligus.
+- Gu Yan di sel; Yin Fu memperlihatkan **Su Han** (adik Su Ling) yang kosong dan memaksa Gu Yan menandatangani surat pengakuan tipuan, sementara Su Ling diperintah membunuh gurunya; ancaman mengosongkan Ruang Panen sekaligus adalah gertakan separuh benar (pemaksaan sekaligus akan memecah pemahaman curian).
 - Su Ling hancur; Gu Yan, dari sel, tidak menyerah — ia mulai **mengajar penjaga**: seorang penjaga muda (bekas murid gagal akademi); pelajaran tentang "menjaga" → penjaga memahami → jimat pengertian terbentuk di rantai (Chekhov 5 & 13).
 - Su Ling berdiri di depan sel; percakapan terakhir dengan Gu Yan (ia menyesal "aku tidak bisa menyelamatkan adikku"); Gu Yan: "kau tidak perlu menyelamatkannya. Kau perlu mengajarinya — dan mengajarku cara sampai ke array."
 - Penutup: malam eksekusi; penjaga muda membuka sel; Su Ling mengambil keputusan — membawa Gu Yan menuju Ruang Panen; di belakang, Yin Fu menyaksikan dari bayangan: "guruku memang selalu punya cara membuat orang mengkhianati."
@@ -127,16 +127,15 @@
 **Bab 15 — Pena Abadi**
 **Status**: selesai
 - **289 titis** tercapai — Gu Yan naik **Pena Abadi**; Lembar Kosong menunggu.
-- Momen: Gu Yan menulis di Lembar Kosong — bukan menulis ulang dunia; **menulis namanya**: "Gu Yan — Guru." Satu kalimat menjadi benar bagi semua muridnya: "Pemahaman adalah milik yang memahaminya."
-- Setelah perang: Kaisar Yu menandatangani **Dekrit Tinta** (akademi tidak boleh memanen; setiap murid bebas memahami); Yin Fu dimakamkan sebagai "murid yang kembali"; mitos Pena Abadi dibongkar — bukan kekuatan untuk menulis ulang dunia, melainkan keberanian jadi akar; Guru Mo tidak gila, ia berduka.
-- Penawaran: Kaisar menawari Gu Yan kepala akademi baru — Gu Yan menolak; ia memilih sekolah kecil.
+- Momen: Gu Yan menulis di halaman kosong setelah surat Guru Mo — bukan menulis ulang dunia; satu kalimat menjadi benar bagi semua muridnya: "Pemahaman adalah milik orang yang memahaminya", ditandatangani "Gu Yan — 师, Guru" (aksara di dasar batu tinta akhirnya terbaca).
+- Setelah perang: Kaisar Yu membawa **Dekrit Tinta** (akademi tidak boleh memanen; setiap murid bebas memahami; setiap orang berhak mengajar selama tidak mengambil) dan menandatanganinya bersama Gu Yan; Yin Fu lenyap seperti tinta larut, tanpa jenazah untuk dimakamkan; mitos Pena Abadi dibongkar — bukan kekuatan untuk menulis ulang dunia, melainkan keberanian jadi akar; Guru Mo tidak gila, ia berduka.
+- Gu Yan memilih sekolah kecil di gudang bocor, bukan akademi.
 - Penutup: Gu Yan dan Xiao Man — kini setara — berdiri di gerbang sekolah kecil pertama; murid-muridnya menunggu; keputusan: "kita mulai dari yang bisa diajarkan."
 
 **Bab 16 — Akar (epilog)**
 **Status**: selesai
-- Tiga tahun kemudian: sekolah Gu Yan kecil dan ramai; murid-murid lamanya tersebar — Su Ling kini guru pedang; Kapten Jiao mengajar "teknik pinjaman yang dikembalikan"; penjaga muda jadi guru; Su Han mengelola perpustakaan.
-- Orang-orang terkuat di dunia adalah mantan muridnya — mereka datang setiap musim untuk "mengaji ulang".
-- Xiao Man dan Gu Yan menikah; ia kini guru setara — mereka mengajar kelas yang sama.
-- Seorang anak baru datang — dibawa ibunya; upacara kebangkitan kecil: **batu tinta** — dan semua orang tertawa, kecuali Gu Yan.
-- Gu Yan berlutut di depan anak itu: "Kau tahu apa itu batu tinta?" Anak itu menggeleng. "Itu jiwa guru."
-- Penutup: "Guru terakhir telah selesai. Kini ada banyak guru." — plus satu adegan kecil: di kuil Moqiao, Lao Shu yang sudah tua tersenyum melihat kitab kosong di tangannya — kini penuh.
+- Tiga tahun kemudian: sekolah Gu Yan tanpa nama, seratus murid tetap; Su Ling guru kelas; Kapten Jiao mengajar cara bertahan; Su Han (15) mengelola perpustakaan sambil belajar dari awal.
+- Xiao Man dan Gu Yan menikah musim lalu, sederhana di halaman sekolah; ia guru setara — mereka mengajar kelas yang sama dan masih saling memanggil Guru.
+- Anak usia 12 yang dibawa ibunya menjalani upacara kebangkitan kecil: **batu tinta** — halaman tertawa, kecuali Gu Yan. Ia berlutut: "Kau tahu apa itu batu tinta?" Anak itu menggeleng. "Itu jiwa guru."
+- Jin dari Moqiao membawa surat Lao Shu yang mengundangnya pulang belajar "cara berhenti"; Gu Yan berangkat ke selatan meninggalkan kelas pada Xiao Man.
+- Penutup: "Guru terakhir telah selesai. Kini ada banyak guru."

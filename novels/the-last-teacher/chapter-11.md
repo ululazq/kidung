@@ -9,7 +9,7 @@ Ia tidak tahu bagaimana mereka menemukan tempat ini — mungkin pengintai, mungk
 
 "Guru Gu Yan," teriak Kapten Jiao, dari jarak yang membuat suaranya terdengar seperti batu yang bergeser. "Kanselir mengirim salam. Ia bilang: batu tinta dan kitab itu miliknya. Serahkan, dan kami pergi. Lanyun tidak perlu terbakar dua kali."
 
-Di aula, tiga puluh penyintas berdiri di balik Gu Yan. Di belakang mereka, dinding nama-nama — ratusan nama yang ditulis tangan-tangan yang tidak bisa menulis lurus. Xiao Man berdiri di samping Gu Yan dengan pedang tinta di tangannya.
+Di aula, tiga puluh penyintas berdiri di balik Gu Yan. Di belakang mereka, dinding nama-nama — puluhan nama yang ditulis tangan-tangan yang tidak bisa menulis lurus. Xiao Man berdiri di samping Gu Yan dengan pedang tinta di tangannya.
 
 "Guru," kata Bibi Ren, pelan, "tiga puluh orang melawan dua ratus. Kita tidak bisa menang."
 
@@ -47,7 +47,7 @@ Mereka menyerang.
 
 Tapi serangan itu tidak seperti serangan yang direncanakan. Gu Yan telah menanamkan sesuatu di dalam dua ratus pikiran itu — pertanyaan yang tidak bisa dijawab, ingatan yang tidak bisa dihapus — dan ketika Ordo Tebas maju, mereka maju dengan ragu. Dan keraguan adalah celah.
 
-"Batu! Miao! Dong!" teriak Gu Yan, dan tiga muridnya — yang diam-diam mengikutinya dari Danyang, yang menyusul semalam dan bersembunyi di lereng — muncul dari balik reruntuhan. "Kalian ingat pelajaran tentang melihat? Sekarang lihat."
+"Batu! Miao! Dong!" teriak Gu Yan, dan tiga muridnya — yang diam-diam menyusul dari Danyang mengikuti tanda-tanda jalan yang ditinggalkan Xiao Man, tiba semalam, dan bersembunyi di lereng — muncul dari balik reruntuhan. "Kalian ingat pelajaran tentang melihat? Sekarang lihat."
 
 Dan di tengah pertempuran, Gu Yan mengajar.
 
@@ -57,7 +57,7 @@ Bukan di ruang kelas. Di medan perang. Setiap gerakan Ordo Tebas, ia baca — da
 
 "Miao — mundur tiga langkah! Teknik itu membutuhkan ruang untuk melepaskan qi, kalau kau berdiri terlalu dekat ia tidak bisa memakainya!"
 
-"Batu — jangan takut! Lawanmu memegang pedang dengan dua jari yang mati rasa — ia kehilangan grip di tebasan ketiga!"
+"Batu — jangan takut! Lawanmu memegang pedang dengan dua jari yang mati rasa — genggamannya lepas di tebasan ketiga!"
 
 Dan kata-kata itu bekerja seperti yang selalu mereka lakukan: sebagai cahaya.
 
@@ -75,13 +75,13 @@ Seorang penebas Ordo menyerang Bibi Ren dari belakang — dan Gu Yan, tanpa meli
 
 Bibi Ren menebas tiga kali ke kiri. Lawannya mundur. Lalu ke kanan — dan lawan itu jatuh, karena kakinya memang tidak pernah sembuh.
 
-Dua puluh murid Lanyun mendengarkan. Dan karena mereka mendengarkan — karena dua bulan Gu Yan mengajarkan mereka cara melihat — mereka mengerti. Dan karena mereka mengerti, mereka mulai menang.
+Tiga puluh murid Lanyun mendengarkan. Dan karena mereka mendengarkan — karena berminggu-minggu Gu Yan mengajarkan mereka cara melihat — mereka mengerti. Dan karena mereka mengerti, mereka mulai menang.
 
-Kapten Jiao menyaksikan dari atas kudanya dengan mata yang melebar. Pasukannya yang dua ratus — pasukan yang tidak pernah kalah, yang tidak pernah ragu — terhuyung, mundur, kehilangan arah di hadapan dua puluh orang yang jiwanya bolong tetapi yang gurunya mengajar di tengah hujan pedang.
+Kapten Jiao menyaksikan dari atas kudanya dengan mata yang melebar. Pasukannya yang dua ratus — pasukan yang tidak pernah kalah, yang tidak pernah ragu — terhuyung, mundur, kehilangan arah di hadapan tiga puluh orang yang jiwanya bolong tetapi yang gurunya mengajar di tengah hujan pedang.
 
-"Kalian hanya dua puluh!" raung Kapten Jiao. "Dua puluh orang bolong melawan dua ratus!"
+"Kalian hanya tiga puluh!" raung Kapten Jiao. "Tiga puluh orang bolong melawan dua ratus!"
 
-"Kalian dua ratus," kata Gu Yan, "tapi kalian satu per satu. Kami dua puluh — tapi kami satu kelas."
+"Kalian dua ratus," kata Gu Yan, "tapi kalian satu per satu. Kami tiga puluh — tapi kami satu kelas."
 
 ---
 
@@ -103,7 +103,7 @@ Wajah Kapten Jiao berubah — dan untuk pertama kalinya, Gu Yan melihat apa yang
 
 Ia menyerang.
 
-Dan Gu Yan — guru yang tidak bisa berkultivasi, yang tidak pernah bisa menyerap qi, yang realm kedelapannya baru saja selesai dibaca — mengajar.
+Dan Gu Yan — guru yang tidak bisa berkultivasi, yang tidak pernah bisa menyerap qi, yang realm kedelapannya baru saja terbuka — mengajar.
 
 "Pedang itu," katanya, mundur selangkah, "bisa dibaca. Tebasan pertama — dari murid di utara — selalu meninggalkan bahu kanannya terbuka satu napas. Tunggu."
 
@@ -165,6 +165,6 @@ Keesokan paginya, seorang pengintai datang dengan kabar: Kanselir Yin Fu telah m
 
 "Kita punya," kata Gu Yan, "kalau kita tidak berhenti."
 
-Ia menatap murid-muridnya — dua puluh murid Lanyun, tiga murid dari Danyang, dan satu gadis dengan jiwa bolong yang membawa pedang tinta — dan mengambil keputusan.
+Ia menatap murid-muridnya — tiga puluh murid Lanyun, tiga murid dari Danyang, dan satu gadis dengan jiwa bolong yang membawa pedang tinta — dan mengambil keputusan.
 
 "Kita pulang," katanya. "Kita pulang untuk mengajarkan kota itu hal yang tidak bisa dipanen."

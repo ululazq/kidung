@@ -51,7 +51,7 @@ Tiga puluh penyintas. Semua jiwanya bolong — beberapa lebih parah dari yang la
 
 "Kami tidak punya pemahaman lagi," kata Bibi Ren, ketika Gu Yan bertanya tentang aula itu. "Yang tersisa hanya ingatan. Jadi kami berbagi ingatan. Itu satu-satunya cara kami bisa mengingat bahwa kami pernah punya sesuatu."
 
-Gu Yan berdiri di pintu aula itu pada malam pertama — aula dengan lantai kayu yang dipoles tiga puluh orang, dinding yang ditutupi goresan-goresan: nama-nama. Ratusan nama, ditulis dengan tangan yang tidak bisa menulis lurus lagi, dari murid-murid yang tidak pernah kembali.
+Gu Yan berdiri di pintu aula itu pada malam pertama — aula dengan lantai kayu yang dipoles tiga puluh orang, dinding yang ditutupi goresan-goresan: nama-nama. Puluhan nama, ditulis dengan tangan yang tidak bisa menulis lurus lagi, dari murid-murid yang tidak pernah kembali.
 
 Di bagian paling bawah dinding, dengan goresan yang lebih kecil dari yang lain, tertulis: **Xiao Man.**
 
@@ -83,7 +83,7 @@ Keheningan.
 
 Bibi Ren tertawa — tawa pertama yang Gu Yan dengar darinya. "Kau bicara seperti guru kami. Guru Lanyun dulu juga bicara seperti itu." Ia menatap Gu Yan dengan mata yang tiba-tiba tajam. "Siapa kau sebenarnya?"
 
-"Nama ku Gu Yan," kata Gu Yan. "Dan aku guru."
+"Namaku Gu Yan," kata Gu Yan. "Dan aku guru."
 
 Malam itu, tiga puluh penyintas Sekte Lanyun mendengarkan pelajaran pertama mereka tentang melihat — dan tiga puluh jiwa yang bolong, yang selama sepuluh tahun tidak percaya pada apa pun, mulai percaya pada satu hal: bahwa ada cara untuk memulai dari nol.
 
@@ -97,7 +97,7 @@ Setiap malam, Gu Yan duduk di aula dan mengajar. Setiap siang, ia berjalan di an
 
 "Kata-kata yang baik," kata Gu Yan.
 
-"Kata-kata yang membuat ia mati," kata Xiao Man. "Mereka mengambil pemahamannya. Semuanya. Sampai ia lupa nama murid-muridnya sendiri. Tapi di detik-detik terakhir, sebelum ia jatuh — ia masih mengajarkan." Xiao Man menelan ludah. "Ia berbalik ke arah kami — kami yang kecil, yang belum dipanen — dan ia mengajarkan kami satu hal terakhir: cara lari. Ia mengajarkan cara lari, supaya kami bisa hidup. Dan kami hidup. Karena ia mengajar sampai akhir."
+"Kata-kata yang membuat ia mati," kata Xiao Man. "Mereka mengambil pemahamannya. Semuanya. Sampai ia lupa nama murid-muridnya sendiri. Tapi di detik-detik terakhir, sebelum ia jatuh — ia masih mengajarkan." Xiao Man menelan ludah. "Ia berbalik ke arah kami — kami yang kecil, yang belum dipanen sampai habis — dan ia mengajarkan kami satu hal terakhir: cara lari. Ia mengajarkan cara lari, supaya kami bisa hidup. Dan kami hidup. Karena ia mengajar sampai akhir."
 
 Gu Yan berdiri diam, mendengarkan. Ketika Xiao Man selesai, ia berkata: "Ia bukan orang terkuat di sekte ini."
 
@@ -155,7 +155,7 @@ Gu Yan menatap kalimat itu lama.
 
 "Dua puluh tujuh murid yang tidak pernah kembali," kata Bibi Ren. "Sepuluh tahun, kami mengira mereka mati. Ternyata..." ia menelan ludah, "ternyata mereka mungkin masih di sana. Di kota itu. Di ruangan yang tidak punya jendela."
 
-Gu Yan menutup buku itu. Ia menatap nama-nama di dinding aula — ratusan nama — dan ia berpikir tentang Ruang Panen di bawah akademi, tentang enam puluh tujuh murid yang hilang setiap musim, tentang Wei Chen yang berjalan dengan tatapan kosong.
+Gu Yan menutup buku itu. Ia menatap nama-nama di dinding aula — puluhan nama — dan ia berpikir tentang Ruang Panen di bawah akademi, tentang enam puluh tujuh murid yang hilang setiap musim, tentang Wei Chen yang berjalan dengan tatapan kosong.
 
 "Bibi Ren," katanya, "apakah kalian masih ingin pulang?"
 
