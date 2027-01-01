@@ -57,7 +57,7 @@ Lelaki itu menatap cincin di tangannya. Lalu ia menatap Wulan. Dan untuk sesaat,
 
 "Apa yang harus kulakukan?" tanyanya.
 
-"Aku tidak tahu," kata Wulan. "Aku hanya tahu satu hal: tidak ada yang bisa memilihkan lupa untukmu. Kau harus memilih sendiri. Dan selama kau belum memilih, barang ini tetap di sini — tidak kujual, tidak kukembalikan. Kau bisa datang lagi. Kau bisa tidak datang. Tapi aku tidak akan menjual cincin yang digosok oleh tangan yang mencintai."
+"Aku tidak tahu," kata Wulan. "Aku hanya tahu satu hal: tidak ada yang bisa memilihkan lupa untukmu. Kau harus memilih sendiri. Dan selama kau belum memilih, barang ini tetap bersamamu — tidak kujual, dan tidak perlu kau titipkan. Kau bisa datang lagi. Kau bisa tidak datang. Tapi aku tidak akan menjual cincin yang digosok oleh tangan yang mencintai."
 
 Lelaki itu berdiri. Ia memegang cincin itu — menggenggamnya, bukan menyimpannya — dan berjalan pergi tanpa berkata apa-apa lagi.
 

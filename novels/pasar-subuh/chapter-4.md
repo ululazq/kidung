@@ -81,7 +81,7 @@ Wulan menatapnya. "Lampion? Aku tidak ingat apa-apa. Aku hanya tahu ia selalu be
 
 "Aku tidak ingat siapa pun dari sebelum Mbah."
 
-Mbah Reso menatapnya lama. "Kau ditemukan di gerai tujuh, Nduk. Malam sebelum pasar pertama kali terbuka. Kau terbungkus kain, dengan lampion ini di sampingmu. Aku sudah bercerita itu kepadamu."
+Mbah Reso menatapnya lama. "Kau ditemukan di gerai tujuh, Nduk. Malam sebelum gerai tujuh pertama kali dibuka. Kau terbungkus kain, dengan lampion ini di sampingmu. Aku sudah bercerita itu kepadamu."
 
 "Aku tahu."
 

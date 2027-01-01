@@ -31,7 +31,7 @@ Wulan menatapnya. Di belakangnya, Rukmini duduk di lantai gerai tiga belas — d
 
 Jatmiko menatapnya. "Aku tidak ingin melupakannya lagi," katanya. "Aku tidak tahu siapa yang kau bicarakan. Aku tidak ingat istri yang kau sebut. Aku tidak ingat anak yang kau sebut. Tetapi aku tahu — " ia menatap kunci di tangannya, " — aku tahu bahwa selama dua puluh dua tahun, aku telah mencari sesuatu yang lebih berharga daripada semua yang pernah kulupakan."
 
-"Ayah," kata Wulan, "aku anakmu. Namaku Wulan. Dan ibumu — " ia menunjuk ke gerai tiga belas, " — ibumu ada di sana. Ia telah menunggu dua puluh dua tahun."
+"Ayah," kata Wulan, "aku anakmu. Namaku Wulan. Dan istrimu — " ia menunjuk ke gerai tiga belas, " — istrimu ada di sana. Ia telah menunggu dua puluh dua tahun."
 
 Jatmiko menatap Rukmini. Rukmini menatapnya. Dan untuk sesaat, di antara mereka, ada keheningan yang lebih tua dari pasar itu sendiri — keheningan dari dua puluh dua tahun yang hilang, dari kata-kata yang tidak pernah diucapkan, dari wajah yang tidak pernah dikenali.
 
@@ -57,7 +57,7 @@ Jatmiko menatap kunci itu. Lalu ia menatap Rukmini — istri yang tidak ia ingat
 
 Wulan menatapnya. Ia menatap ibunya — ibu yang telah menunggu dua puluh dua tahun, yang telah memilih untuk menjadi penutup supaya anaknya bisa hidup, yang urusannya akan selesai ketika anaknya tahu siapa ibunya.
 
-"Ibumu," kata Wulan, dan suaranya pecah, "ibumu akan pergi. Urusannya akan selesai. Ia akan berhenti menunggu."
+"Istri Ayah," kata Wulan, dan suaranya pecah, "ia akan pergi. Urusannya akan selesai. Ia akan berhenti menunggu."
 
 Jatmiko menatapnya. "Dan kau?"
 
@@ -171,7 +171,7 @@ Pasar itu runtuh.
 
 Gerai-gerai berjatuhan. Lampu-lampu padam. Kabut bergerak seperti gelombang, menyapu rel, menyapu tanah, menyapu semua yang telah berdiri selama tiga puluh tahun. Dan di tengah semua itu, Wulan berlutut di lantai gerai tiga belas, memegang anting itu — anting perak berbentuk daun sirih, yang telah menunggu dua puluh dua tahun, yang telah menyatukan kembali sebuah keluarga yang telah hancur oleh lupa — dan merasakan dunia berputar di sekelilingnya.
 
-Di kejauhan, di gerai nomor satu, Mbah Reso duduk di balik karung berasnya yang telah kosong — karung yang telah ia jaga selama tiga puluh tahun, yang telah ia jaga sampai titipannya diambil, yang sekarang sudah tidak berisi apa pun.
+Di kejauhan, di gerai nomor satu, Mbah Reso duduk di balik karung berasnya yang telah kosong — karung yang telah ia jaga selama dua puluh dua tahun, yang telah ia jaga sampai titipannya diambil, yang sekarang sudah tidak berisi apa pun.
 
 Ia tersenyum.
 

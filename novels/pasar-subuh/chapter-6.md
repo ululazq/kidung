@@ -77,7 +77,7 @@ Wulan duduk di lantai gerai tiga belas, di depan ibunya — ibu yang telah ia ca
 
 ---
 
-"Namaku Rukmini," kata ibunya. "Dan dua puluh dua tahun lalu, aku menaruhmu di gerai tujuh — malam sebelum pasar pertama kali dibuka."
+"Namaku Rukmini," kata ibunya. "Dan dua puluh dua tahun lalu, aku menaruhmu di gerai tujuh — malam sebelum gerai tujuh pertama kali dibuka."
 
 Wulan menatapnya. "Mengapa? Mengapa harus seperti ini?"
 
@@ -91,7 +91,7 @@ Wulan menatapnya. "Kau kenal dia?"
 
 Rukmini menatapnya lama. Lalu ia berkata, dengan suara yang pelan, seperti orang yang sedang membuka luka yang telah lama ia tutup:
 
-"Ia suamimu, Wulan. Ayahmu."
+"Ia suamiku, Wulan. Ayahmu."
 
 Wulan menatapnya. Kata-kata itu jatuh ke dalam dirinya seperti batu yang jatuh ke dalam air yang dalam — dan untuk sesaat, ia tidak bisa merasakan apa-apa, tidak bisa memikirkan apa-apa, kecuali satu hal:
 
@@ -127,7 +127,7 @@ Wulan duduk di lantai gerai tiga belas, di depan ibunya, dan merasakan air mata 
 
 "Ibu," katanya, dan suaranya pecah. "Aku tidak tahu. Aku tidak pernah tahu."
 
-"Kau tidak bisa tahu," kata Rukmini. "Aku yang memilih agar kau tidak tahu." Ia menatap anting itu — anting yang masih berada di antara mereka, di dalam kotak kayu yang bersih. "Anting ini adalah pemberianku kepada ayahmu, pada hari pernikahan kami. Aku memakainya setiap hari. Dan ketika aku tahu ia akan datang ke pasar ini untuk mencari barang yang tidak ia ingat — ketika aku tahu ia akan mencari apa pun yang tersisa dari hidupnya yang dulu — aku menaruhnya di gerai tujuh, di bawah semua barang titipan, tempat kau akan menemukannya."
+"Kau tidak bisa tahu," kata Rukmini. "Aku yang memilih agar kau tidak tahu." Ia menatap anting itu — anting yang masih berada di antara mereka, di dalam kotak kayu yang bersih. "Anting ini adalah pemberian ayahmu kepadaku, pada hari pernikahan kami. Aku memakainya setiap hari. Dan ketika aku tahu ia akan datang ke pasar ini untuk mencari barang yang tidak ia ingat — ketika aku tahu ia akan mencari apa pun yang tersisa dari hidupnya yang dulu — aku menaruhnya di gerai tujuh, di bawah semua barang titipan, tempat kau akan menemukannya."
 
 "Mengapa, Bu?" tanya Wulan. "Mengapa kau menyimpannya? Mengapa kau tidak membuangnya? Mengapa kau tidak membiarkannya mencari selamanya tanpa pernah menemukannya?"
 

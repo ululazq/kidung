@@ -137,7 +137,7 @@ Ia tahu apa yang akan terjadi besok. Anak laki-laki dari perempuan tua itu akan 
 
 Wulan menutup matanya, dan untuk sesaat, ia membayangkan wajah ibunya. Ia tidak ingat wajah ibunya. Ia tidak ingat apa pun tentang ibunya — hanya lampion ini, dan nama yang Mbah Reso sebutkan sekali, bertahun-tahun lalu, ketika Wulan bertanya dari mana ia berasal.
 
-"Kau ditemukan di gerai tujuh," kata Mbah Reso waktu itu. "Malam sebelum pasar pertama kali dibuka. Kau terbungkus kain, dengan lampion ini di sampingmu, dan tidak ada siapa pun di sekitar."
+"Kau ditemukan di gerai tujuh," kata Mbah Reso waktu itu. "Malam sebelum gerai tujuh pertama kali dibuka. Kau terbungkus kain, dengan lampion ini di sampingmu, dan tidak ada siapa pun di sekitar."
 
 "Siapa yang menaruhku di sana?"
 

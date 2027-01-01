@@ -35,7 +35,7 @@ Wulan menatapnya lama. Ia bisa merasakan anting itu di dalam kotak — kotak kay
 
 Jatmiko menatapnya. "Kau tahu?"
 
-"Anting ini adalah pemberian seorang istri kepada suaminya, pada hari pernikahan mereka," kata Wulan. "Ia memakainya setiap hari. Dan ketika suaminya mulai melupakannya — ketika ia mulai melupakan segalanya — ia menyimpannya di tempat yang bisa ditemukan oleh orang yang tepat, supaya suatu hari, suaminya akan ingat bahwa ia pernah mencintai seseorang."
+"Anting ini adalah pemberian seorang suami kepada istrinya, pada hari pernikahan mereka," kata Wulan. "Ia memakainya setiap hari. Dan ketika suaminya mulai melupakannya — ketika ia mulai melupakan segalanya — ia menyimpannya di tempat yang bisa ditemukan oleh orang yang tepat, supaya suatu hari, suaminya akan ingat bahwa ia pernah mencintai seseorang."
 
 Jatmiko menatapnya. Di dalam matanya yang kosong itu, untuk pertama kalinya dalam sepuluh tahun — mungkin dalam dua puluh dua tahun — ada sesuatu yang lain. Sesuatu yang tidak bisa ia sembunyikan, tidak bisa ia lari dari.
 
@@ -101,7 +101,7 @@ Wulan duduk di depan gerai nomor satu. Mbah Reso menatapnya lama — wajah arwah
 
 "Kau mendengar?"
 
-"Seluruh pasar mendengar, Nduk. Malam ini, untuk pertama kalinya dalam sepuluh tahun, pemburu itu duduk dan berbicara." Mbah Reso menatapnya. "Dan untuk pertama kalinya dalam sepuluh tahun, ia tidak mengambil apa yang ia cari."
+"Seluruh pasar mendengar, Nduk. Malam ini, untuk pertama kalinya dalam sepuluh tahun, pemburu itu berbicara tentang apa yang ia cari." Mbah Reso menatapnya. "Dan untuk pertama kalinya dalam sepuluh tahun, ia tidak mengambil apa yang ia cari."
 
 "Ia belum siap," kata Wulan.
 
@@ -125,7 +125,7 @@ Wulan menatapnya. "Mbah juga sedang menunggu sesuatu?"
 
 Mbah Reso menatapnya. Dan untuk sesaat, di wajah arwah tua yang telah melihat seribu malam pasar itu, ada sesuatu yang tidak pernah dilihat Wulan sebelumnya: sesuatu yang tua, yang lembut, yang telah lama disimpan.
 
-"Aku menunggu beras ini terjual, Nduk," katanya. "Aku menunggu selama tiga puluh tahun. Tidak ada yang pernah membelinya. Tetapi aku tidak bisa pergi sebelum ia terjual — karena ia bukan beras. Ia adalah sesuatu yang dititipkan kepadaku, oleh seseorang yang memintaku menjaganya sampai ia kembali."
+"Aku menunggu beras ini terjual, Nduk," katanya. "Aku menunggu selama dua puluh dua tahun. Tidak ada yang pernah membelinya. Tetapi aku tidak bisa pergi sebelum ia terjual — karena ia bukan beras. Ia adalah sesuatu yang dititipkan kepadaku, oleh seseorang yang memintaku menjaganya sampai ia kembali."
 
 Wulan menatap karung beras di belakang Mbah Reso — karung yang tidak pernah berkurang, yang telah ada di gerai nomor satu selama Wulan bisa mengingat.
 

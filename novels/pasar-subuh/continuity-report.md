@@ -1,32 +1,33 @@
 # Laporan Kontinuitas: Pasar Subuh
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–10 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Tanggal audit ulang: 2 Januari 2027
+Metode: baca penuh 10 bab terhadap bible/outline/README. Laporan lama (2026-08-10) yang mengklaim "nol pelanggaran, tidak ada perubahan bab" diganti laporan ini karena beberapa klaimnya terbukti keliru. Alur besar tidak diubah; keputusan kanon di bible bagian "Keputusan kanon audit 2 Jan 2027".
 
-## Ringkasan
+## Status
 
-Sepuluh bab diperiksa: nama kanon, sistem pasar (penutup, harga = bentuk, lapuk, gerai, kunci pemburu, bakar pasar), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov ditembakkan; klimaks bakar pasar (bab 9) konsisten dengan semua aturan yang ditanam bab 1–8. Tidak ada perubahan bab.
+**Complete terverifikasi** dari frontmatter README (`status: "Complete"`), 10 bab ada, 1.832–2.195 kata per bab, total ±19.000 kata bab.
 
-## Konsistensi terkonfirmasi
+## Temuan nyata (klaim lama yang keliru)
 
-- **Nama kanon**: Wulan (25), Mbah Reso, Jatmiko, Rukmini, Dimas, Mbok Darmi, Mbok Yem; Kota Karang, Rel Karang, Gerai 7, Gerai 13, Pasar Pagi Karang. Nol drift.
-- **Sistem pasar**: buka 03.00–04.30 tiap malam; penjual = arwah berurusan; barang penutup (harga = bentuk pembeli, kenangan berpindah ke barang); lapuk (penitip tak laku / penjaga menahan barang); gerai 13 & arwah berkerudung; kunci pemburu (barang milik dua orang yang saling melupakan); bakar pasar = kenangan kembali + pasar mati. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: lampion Wulan (bab 1 → 9 kunci gerai 7, padam = terbuka); gerai 13 (bab 1 → 6 Rukmini → 9 keluar); aturan "barang tidak boleh dimusnahkan" (bab 2 → 9 dilanggar sadar); cincin Dimas (bab 3 → 4 ke ibu, Dimas selesai); lapuk penjaga (bab 3 → 4 gerai 12 → 6 gerai 7 tak pernah lapuk); anting daun sirih (bab 5 → 6 milik Rukmini, suami = Jatmiko → 9); Jatmiko tak ingat alasan (bab 5 → 6); buku gerai (bab 7 → 8 entri terakhir); "gerai kosong = gerai yang dijual" (bab 7 → 8 Rukmini menjual diri); kunci pemburu (bab 8 → 9 dipakai, lalu dipecahkan Wulan).
-- **Siapa tahu apa**: Wulan = titipan Rukmini (bab 6); Jatmiko mencari anting (bab 5); Rukmini menjual diri sebagai penutup (bab 8); bakar pasar = kenangan kembali (bab 8–9). Konsisten.
-- **Timeline**: Malam 1 (bab 1–2) → Malam 2–3 (bab 3–4) → Malam 4–6 (bab 5–6) → Malam 7 (bab 7–8) → Malam 8 (bab 9) → Fajar (bab 10). Dua puluh dua tahun antara penitipan Wulan dan bab 6; Jatmiko datang 10 tahun; rel mati 30 tahun. Konsisten.
-- **Panjang bab**: 10/10 dalam band (min 1.500, maks 2.500). Nol H1, nol duplikasi.
+1. **Usia Wulan.** Dokumen lama: 25 tahun, dititipkan sebagai bayi 22 tahun lalu, dan laporan lama menyebutnya "konsisten". Itu tidak konsisten. Diputuskan usia **22**; README/bible/outline dikoreksi.
+2. **Ibu Dimas meninggal lalu hidup.** Bab 3 menyatakan ibu Dimas meninggal tiga tahun lalu, lalu malam berikutnya ia datang hidup-hidup ke gerai 7. Pernyataan kematiannya dihapus; ia masih hidup, Dimas pergi sepuluh tahun tanpa pulang. Hitungan malam kematiannya juga diselaraskan (empat malam lalu saat ibunya datang).
+3. **"Membakar pasar" tidak pernah terjadi.** Klimaks bab 9 adalah Jatmiko menekan kunci pemburu ke gerai 13 sampai pasar runtuh. Bible/outline/README lama yang menyebut bakar pasar (dan lampion padam sebagai kunci gerai 7, kunci dipecahkan Wulan) dikoreksi: lampion tidak pernah padam, kunci tidak dipecahkan.
+4. **Pasar vs gerai tujuh.** Teks lama: Wulan dititipkan "malam sebelum pasar pertama kali dibuka" 22 tahun lalu, padahal Jatmiko sudah membeli penutup di pasar itu sebelum Wulan lahir dan pasar disebut berdiri 30 tahun. Diselaraskan: yang pertama dibuka 22 tahun lalu adalah gerai tujuh.
+5. **Arah pemberian anting terbalik-balik** (bab 6–8: pemberian istri ke suami tetapi istri yang memakainya; catatan harian bab 8 bahkan menyangkal dirinya sendiri). Diputuskan: pemberian Jatmiko kepada Rukmini, dipakai Rukmini tiap hari.
+6. **Salah sebut hubungan**: "Ia suamimu, Wulan. Ayahmu" (bab 6) dan Wulan menyebut Rukmini "ibumu" kepada ayahnya (bab 9, dua kali). Diperbaiki menjadi suamiku/istrimu.
+7. **Mbok Darmi ganda**: bible lama menjadikannya pembeli hidup bab 1 (padahal pembeli itu tidak bernama) sekaligus arwah gerai 12 bab 4. Diputuskan Mbok Darmi hanya arwah gerai 12.
+8. **Timeline dokumen lama salah** (malam 1 = bab 1–2, klimaks malam 8, cincin selesai bab 4, Rukmini menjual diri bab 8). Timeline sebenarnya bab 1–9 = malam 1, 2, 3–4, 5, 6, 7, 8, 9, 9; cincin selesai di bab 3; Rukmini sudah menjadi penutup sejak 22 tahun lalu. Bible/outline dikoreksi.
+9. **Detail kecil**: cincin pemuda bab 2 dibilang "tetap di sini, tidak kukembalikan" padahal ia pergi membawanya; tanda daun sirih disebut "dua hari lalu" padahal empat malam; "pertama kali pemburu duduk" bab 7 padahal ia duduk bab 5; karung beras dijaga "tiga puluh tahun" padahal dititipkan bersama buku 22 tahun lalu (bab 7, 9, 10); kekasih pertama tukang sayur dilupakan "empat puluh tahun" sebelum pasar ada; Dimas bab 10 diharap "menemukan jalan pulang" padahal sudah selesai bab 3; entri terakhir buku gerai dikutip bab 8 tetapi tidak ditampilkan di kutipan bab 8—kini ditambahkan.
 
-## Perbaikan yang diterapkan
+## Sisa masalah yang diakui
 
-Tidak ada — bab dan bible sinkron; outline kini bertabel `Status | selesai` per bab (penyeragaman 27 outline, 2026-08-10).
+- **Mekanisme penutup bab 1 menyimpang**: ibu menitipkan kancing agar *anaknya* melupakan mantan ipar, padahal aturan umum adalah pembeli/penitip yang melupakan dan membayar dengan bentuknya. Harga bentuk juga tidak pernah ditunjukkan dibayar siapa pun secara konkret. Tidak ditambal paksa; dicatat.
+- **Jatmiko datang tiap malam 10 tahun** tetapi Wulan yang dibesarkan di pasar baru memperhatikannya malam 2, dan ia tahu cerita lampion Wulan tanpa sumber jelas (bab 5). Tanda daun sirih tergores di kios tembakau siang hari (bab 2) tidak pernah dijelaskan siapa yang menggoresnya.
+- **Rukmini di buku harian** digambarkan penjaga gerai yang jatuh cinta pada pedagang pembeli penutup (bab 8), sedangkan bab 6 menggambarkan pasangan menikah yang suaminya menemukan pasar. Dua versi asal-usul ini belum sepenuhnya menyatu.
+- **Kenangan kembali tidak merata**: kota mengingat lagi, tetapi Jatmiko tetap tidak ingat wajah istri dan hari pernikahannya (bab 10). Dicatat sebagai batas aturan di bible.
+- Gerai 1 disebut "gerai sebelah" gerai 7; penomoran gerai tidak spasial. Dibiarkan.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Yang terverifikasi benar
 
-1. **Nasib arwah yang "lapuk" saat bakar pasar** — bible: "semua arwah yang ditahan lapuk hilang selamanya"; bab 9 tidak merinci siapa; aman karena tidak ada arwah bernama yang lapuk di malam itu.
-2. **Usia Wulan 25 vs peristiwa 22 tahun lalu** — konsisten (bayi dititipkan 22 tahun lalu, ia kini 25).
-
-## Catatan lintas novel
-
-- **Tema**: melupakan = ikatan — paralel dengan pegadaian-bunga (menaksir = membaca pesan) dan kidung-tanah-karam (warisan = percakapan).
-- **Lupa Corp**: tidak disebut — pasar Subuh berdiri sendiri (kosakata semesta nol), konsisten dengan audit anti-bocor seksi 9.
-- **Nama gema**: Mbok Darmi (pembeli bab 1, novel ini) — klaster gema Kidungverse, dicatat tanpa disatukan.
+- Rantai utama utuh: penolakan Wulan → pemburu → Dimas → lapuk → anting → Rukmini → buku gerai → kunci → pasar runtuh → gerai titipan.
+- Nama baku konsisten di teks bab (Wulan, Mbah Reso, Jatmiko, Rukmini, Dimas, Mbok Darmi, Mbok Yem, Pak Darmo); tidak ada H1 dan tidak ada paragraf duplikat verbatim di dalam bab yang sama (pemeriksaan otomatis; kemiripan bab 8/10 adalah motif yang disengaja).

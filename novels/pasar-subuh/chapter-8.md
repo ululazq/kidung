@@ -15,7 +15,7 @@ Wulan membaca halaman demi halaman. Halaman-halaman pertama ditulis dengan tinta
 
 Wulan membalik halaman. Halaman-halaman berikutnya ditulis dengan tangan yang mulai gemetar — catatan tentang pernikahan, tentang anting yang ia berikan, tentang kebahagiaan yang pendek, lalu tentang kekosongan yang perlahan datang.
 
-*Anting itu satu-satunya hal yang ia berikan kepadaku,* tulis Rukmini. *Tidak — aku yang memberikannya kepadanya. Ia tidak ingat memberikannya. Ia tidak ingat hari pernikahan kami. Aku memakainya setiap hari, dan ia tidak pernah bertanya mengapa aku memakainya. Ia tidak pernah melihatnya.*
+*Anting itu satu-satunya hal yang ia berikan kepadaku,* tulis Rukmini. *Ia tidak ingat memberikannya. Ia tidak ingat hari pernikahan kami. Aku memakainya setiap hari, dan ia tidak pernah bertanya mengapa aku memakainya. Ia tidak pernah melihatnya.*
 
 Lalu halaman-halaman terakhir. Tangan yang menulisnya berhenti gemetar — menjadi tenang, menjadi pasti, seperti orang yang telah mengambil keputusan.
 
@@ -23,7 +23,9 @@ Lalu halaman-halaman terakhir. Tangan yang menulisnya berhenti gemetar — menja
 
 *Malam ini, aku menaruh anakku di gerai tujuh. Aku menitipkannya kepada Mbah Reso — tidak, aku menitipkannya kepada pasar itu sendiri, karena pasar tidak akan pernah melupakannya. Pasar menyimpan semua yang dititipkan. Pasar tidak pernah menjual apa yang diminta untuk disimpan.*
 
-*Anting ini kutinggalkan di bawah semua barang titipan, di dalam kotak yang tidak akan pernah kau temukan sampai kau mencarinya. Karena suatu hari, Wulan, kau akan mencari. Kau akan bertanya dari mana kau berasal. Dan ketika kau menemukan anting ini — ketika kau menemukan buku ini — kau akan tahu bahwa aku tidak pernah berhenti mengingatmu, meskipun aku tidak bisa mengingat apa pun lagi.*
+*Anting ini kutinggalkan di bawah semua barang titipan, di dalam kotak yang tidak akan pernah kau temukan sampai kau mencarinya. Karena suatu hari, Wulan, kau akan mencari. Kau akan bertanya dari mana kau berasal. Dan ketika kau menemukan anting ini — ketika kau menemukan buku ini — kau akan tahu bahwa aku tidak pernah berhenti mengingatmu.*
+
+*Wulan — dititipkan Rukmini — dijual hanya jika pemburu datang.*
 
 Wulan membaca halaman terakhir itu tiga kali. Lalu ia menutup buku itu, dan duduk di kamar kosnya, di bawah cahaya lampion yang tidak pernah berkedip, dan menangis.
 

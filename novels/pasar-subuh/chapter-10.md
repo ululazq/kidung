@@ -21,7 +21,7 @@ Wulan menatapnya, dan untuk sesaat, ia ingin turun, ingin memberitahunya bahwa t
 
 Tetapi ia tidak turun. Ia berdiri di ambang jendela, memegang anting itu — anting perak berbentuk daun sirih, yang telah menunggu dua puluh dua tahun, yang telah menyatukan kembali keluarganya — dan menatap kota yang sedang mengingat.
 
-Sepanjang hari itu, Wulan mendengar cerita-cerita yang kembali. Dari Mbok Yem, pemilik toko kelontong di bawah kamarnya: "Aku bermimpi tentang kakakku tadi malam, Nduk. Ia meninggal tiga puluh tahun lalu — aku tidak ingat pernah punya kakak. Tetapi pagi ini aku ingat. Aku ingat namanya. Aku ingat wajahnya. Aku ingat — " ia berhenti, dan mengusap matanya, " — aku ingat bahwa aku pernah mencintainya." Dari tukang sayur di pasar: "Aku ingat nama kekasih pertamaku. Empat puluh tahun aku tidak ingat. Aku tidak tahu mengapa aku lupa. Aku tidak tahu mengapa aku ingat lagi. Tetapi aku ingat." Dari anak kecil yang berhenti di depan kios permen: "Bu, siapa nama nenek?"
+Sepanjang hari itu, Wulan mendengar cerita-cerita yang kembali. Dari Mbok Yem, pemilik toko kelontong di bawah kamarnya: "Aku bermimpi tentang kakakku tadi malam, Nduk. Ia meninggal tiga puluh tahun lalu — aku tidak ingat pernah punya kakak. Tetapi pagi ini aku ingat. Aku ingat namanya. Aku ingat wajahnya. Aku ingat — " ia berhenti, dan mengusap matanya, " — aku ingat bahwa aku pernah mencintainya." Dari tukang sayur di pasar: "Aku ingat nama kekasih pertamaku. Dua puluh tahun aku tidak ingat. Aku tidak tahu mengapa aku lupa. Aku tidak tahu mengapa aku ingat lagi. Tetapi aku ingat." Dari anak kecil yang berhenti di depan kios permen: "Bu, siapa nama nenek?"
 
 Wulan mendengarkan semuanya. Ia tidak menjelaskan. Tidak ada yang akan mengerti — tidak ada yang akan percaya bahwa selama tiga puluh tahun, ada sebuah pasar di ujung kota yang menjual lupa, dan bahwa pada satu malam, pasar itu runtuh, dan semua lupa kembali.
 
@@ -61,11 +61,11 @@ Pasar Subuh tidak terbuka.
 
 Wulan berdiri di ambang jendela, menatap kegelapan yang tenang, dan merasakan sesuatu yang tidak bisa ia jelaskan: bukan kesedihan, bukan kelegaan, tetapi sesuatu di antara keduanya. Sesuatu yang terasa seperti akhir — dan awal.
 
-Ia memikirkan Mbah Reso — arwah tua yang telah menjaga karung beras selama tiga puluh tahun, yang telah menunggu sampai titipannya diambil, yang telah tersenyum ketika pasar mulai runtuh. "Aku bisa pergi sekarang." Wulan tidak tahu ke mana ia pergi. Ia hanya berharap, dengan cara yang tidak bisa ia jelaskan, bahwa Mbah Reso akhirnya menemukan tempat di mana tidak ada yang perlu menunggu.
+Ia memikirkan Mbah Reso — arwah tua yang telah menjaga karung beras selama dua puluh dua tahun, yang telah menunggu sampai titipannya diambil, yang telah tersenyum ketika pasar mulai runtuh. "Aku bisa pergi sekarang." Wulan tidak tahu ke mana ia pergi. Ia hanya berharap, dengan cara yang tidak bisa ia jelaskan, bahwa Mbah Reso akhirnya menemukan tempat di mana tidak ada yang perlu menunggu.
 
 Ia memikirkan Mbok Darmi — penjaga gerai dua belas, yang memilih hilang daripada melupakan anaknya, yang menatap jam tangan yang berhenti pada pukul empat sore. Wulan tidak pernah tahu apakah Mbok Darmi selesai sebelum pasar runtuh. Ia hanya berharap — dengan cara yang sama, dengan cara yang tidak bisa ia jelaskan — bahwa di suatu tempat, jam tangan itu akhirnya berdetak lagi.
 
-Ia memikirkan Dimas — arwah muda yang ingin ibunya tahu bahwa ia menyesal — dan ia berharap Dimas telah menemukan jalannya pulang sebelum semuanya runtuh. Ia memikirkan semua arwah yang telah ia lihat, semua penjaga yang telah ia kenal, semua barang yang telah ia simpan dan tidak pernah ia jual.
+Ia memikirkan Dimas — arwah muda yang ingin ibunya tahu bahwa ia menyesal, dan yang telah selesai ketika ibunya memilih mengingat. Ia memikirkan semua arwah yang telah ia lihat, semua penjaga yang telah ia kenal, semua barang yang telah ia simpan dan tidak pernah ia jual.
 
 Dan ia berharap, dengan cara yang tidak bisa ia jelaskan, bahwa mereka semua akhirnya bisa berhenti menunggu.
 

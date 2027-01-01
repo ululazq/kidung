@@ -79,7 +79,7 @@ Wulan tidak menjawab.
 
 Wulan menatap lampionnya. Api di dalamnya tidak berkedip.
 
-"Kau tahu," kata lelaki itu, "ada sesuatu yang bisa kujual untukku. Aku tidak ingat apa. Tetapi aku tahu ia ada di suatu tempat — dan aku tahu ia milik seseorang yang pernah kukenal. Seseorang yang — " ia berhenti, dan untuk sesaat, di matanya yang kosong itu, ada sesuatu yang tidak bisa ia sembunyikan: rasa sakit, yang tua, yang dalam, yang telah ia lupakan tetapi tidak pernah benar-benar pergi, " — seseorang yang kucintai."
+"Kau tahu," kata lelaki itu, "ada sesuatu yang bisa kau jual untukku. Aku tidak ingat apa. Tetapi aku tahu ia ada di suatu tempat — dan aku tahu ia milik seseorang yang pernah kukenal. Seseorang yang — " ia berhenti, dan untuk sesaat, di matanya yang kosong itu, ada sesuatu yang tidak bisa ia sembunyikan: rasa sakit, yang tua, yang dalam, yang telah ia lupakan tetapi tidak pernah benar-benar pergi, " — seseorang yang kucintai."
 
 Wulan menatapnya. "Kau tidak ingat siapa orang itu?"
 
@@ -149,7 +149,7 @@ Kotak itu tidak seperti yang lain. Kotak itu bersih — tidak berdebu, tidak ter
 
 Sebuah lingkaran. Dan di dalamnya, dua garis yang menyilang. Seperti daun. Seperti sirih yang terbelah.
 
-Tanda yang sama dengan yang ia lihat di papan kios tembakau, dua hari lalu. Tanda yang sama yang tergores di siang hari, oleh tangan yang tidak pernah ia lihat.
+Tanda yang sama dengan yang ia lihat di papan kios tembakau, empat hari lalu. Tanda yang sama yang tergores di siang hari, oleh tangan yang tidak pernah ia lihat.
 
 Wulan menatap tanda itu lama. Lalu — dengan tangan yang gemetar, seperti orang yang takut menemukan jawaban yang telah lama ia hindari — ia membuka kotak itu.
 

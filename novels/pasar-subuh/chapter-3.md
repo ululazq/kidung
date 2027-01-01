@@ -11,7 +11,7 @@ Wulan telah melihat banyak arwah baru. Mereka selalu datang dengan cara yang sam
 
 Dimas memegang sebuah cincin emas.
 
-"Cincin ibuku," katanya, sebelum Wulan bertanya. "Ia memberikannya kepadaku untuk dijaga. Sebelum ia meninggal — ibuku, bukan — " ia menggeleng, " — ia memberikannya kepadaku. Sepuluh tahun lalu. Dan aku kehilangan ibuku tiga tahun lalu, dan aku tidak pernah sempat mengucapkan selamat tinggal."
+"Cincin ibuku," katanya, sebelum Wulan bertanya. "Ia memberikannya kepadaku untuk dijaga. Sepuluh tahun lalu, sebelum aku pergi. Dan aku tidak pernah pulang, dan aku tidak pernah sempat mengucapkan selamat tinggal."
 
 Wulan menatapnya. "Kau bukan dari pasar ini."
 
@@ -19,9 +19,9 @@ Wulan menatapnya. "Kau bukan dari pasar ini."
 
 "Kepada ibumu," kata Wulan.
 
-"Ibuku sudah meninggal."
+"Ibuku masih hidup. Tetapi aku tidak pernah pulang kepadanya."
 
-"Arwah tidak peduli soal itu." Wulan menatapnya. "Urusan yang belum selesai tidak mengenal mati. Kau membawa cincin ini — cincin yang ia berikan kepadamu untuk dijaga — dan kau tidak pernah mengucapkan selamat tinggal. Itu urusanmu."
+"Urusan yang belum selesai tidak mengenal jarak." Wulan menatapnya. "Kau membawa cincin ini Kau membawa cincin ini — cincin yang ia berikan kepadamu untuk dijaga — dan kau tidak pernah mengucapkan selamat tinggal. Itu urusanmu."
 
 Dimas menatap cincin itu lama. "Aku menabrak — " ia berhenti, dan matanya kosong, " — aku menabrak sesuatu. Di persimpangan. Tiga malam lalu. Aku sedang mengendarai sepeda motor, dan aku tidak ingat apa-apa setelah itu. Aku baru saja menyadari — " ia menatap tangannya, yang tembus pandang di bawah cahaya lampion, " — bahwa aku tidak bisa memegang apa pun lagi. Kecuali ini. Cincin ini satu-satunya yang masih terasa seperti milikku."
 
@@ -95,7 +95,7 @@ Wulan mengenalinya sebelum ia duduk — seorang perempuan tua dengan kerudung bi
 
 Wulan menatapnya. "Kau mencari cincin emas."
 
-"Aku mencari anakku." Perempuan tua itu duduk di tikar, dan menatap Wulan dengan mata yang tidak bisa dibohongi. "Ia meninggal tiga malam lalu. Di persimpangan Rel Karang. Polisi bilang ia kehilangan kendali — hujan, jalan licin, sepeda motor yang terlalu cepat. Tetapi aku tidak percaya itu." Ia berhenti. "Aku tidak percaya anakku meninggal dengan cara itu. Ia tidak pernah mengendarai sepeda motor terlalu cepat. Ia takut. Sejak kecil, ia takut pada kecepatan."
+"Aku mencari anakku." Perempuan tua itu duduk di tikar, dan menatap Wulan dengan mata yang tidak bisa dibohongi. "Ia meninggal empat malam lalu. Di persimpangan Rel Karang. Polisi bilang ia kehilangan kendali — hujan, jalan licin, sepeda motor yang terlalu cepat. Tetapi aku tidak percaya itu." Ia berhenti. "Aku tidak percaya anakku meninggal dengan cara itu. Ia tidak pernah mengendarai sepeda motor terlalu cepat. Ia takut. Sejak kecil, ia takut pada kecepatan."
 
 Wulan menatapnya. "Kau datang ke pasar untuk mencari tahu?"
 
@@ -119,7 +119,7 @@ Perempuan tua itu menatapnya, dan untuk sesaat, wajahnya berubah — dari tegas 
 
 Wulan menatapnya lama. Lalu ia berkata, pelan:
 
-"Ia pulang malam itu. Tiga malam lalu. Ia pulang ke rumahmu — dengan cincinmu, yang ia bawa selama sepuluh tahun — dan ia tidak pernah sampai."
+"Ia pulang malam itu. Empat malam lalu. Ia pulang ke rumahmu — dengan cincinmu, yang ia bawa selama sepuluh tahun — dan ia tidak pernah sampai."
 
 Perempuan tua itu menatapnya. Sesuatu dalam dirinya pecah — sesuatu yang telah ia tahan selama sepuluh tahun, yang telah ia jaga dengan tenang dan tegas — dan untuk sesaat, ia menutup wajahnya dengan kedua tangan, dan tidak berkata apa-apa.
 
@@ -147,7 +147,7 @@ Ia menoleh. Di antara gerai-gerai, di batas kabut, Dimas berdiri — dan menatap
 
 Wulan menaruh cincin itu di telapak tangan perempuan tua itu.
 
-"Pulanglah, Bu," katanya pelan. "Bawalah cincin ini. Simpanlah. Dan ingatlah anakmu — bukan sebagai orang yang pergi, tetapi sebagai orang yang pulang, tiga malam lalu, membawa cincinmu, dan tidak pernah sampai."
+"Pulanglah, Bu," katanya pelan. "Bawalah cincin ini. Simpanlah. Dan ingatlah anakmu — bukan sebagai orang yang pergi, tetapi sebagai orang yang pulang, empat malam lalu, membawa cincinmu, dan tidak pernah sampai."
 
 Perempuan tua itu menggenggam cincin itu — menggenggamnya seperti barang yang paling berharga di dunia — dan berdiri.
 
