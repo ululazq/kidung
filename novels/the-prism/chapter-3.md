@@ -37,7 +37,7 @@ Ia berdiri di tengah lapangan pada sore hari, dengan seluruh desa berkumpul di s
 
 Desa itu hening. Lalu, seperti ombak, suara itu datang — bisik-bisik, lalu teriakan, lalu desakan.
 
-"Wil!" teriak seseorang. "Wil yang menghampakan ternak kita!"
+"Wil!" teriak seseorang. "Wil yang mengosongkan ternak kita!"
 
 "Wil yang membuat anak-anakku sakit!"
 
@@ -71,7 +71,7 @@ Kerumunan itu masih berteriak — "Bakar! Bakar!" — dan tidak ada yang mendeng
 
 Kerumunan itu berhenti.
 
-Untuk sesaat, semuanya hening. Lalu Vance Marlowe tertawa — tawa yang hangat, tawa yang ramah, tawa pahlawan yang dimengerti oleh desa yang ia selamatkan. "Anak yang berani," katanya, dengan suara yang penuh kelembutan. "Level 1 yang menuduh Gold 35. Aku menghormati keberanianmu, Nak. Tapi kau masih muda, dan kau salah."
+Untuk sesaat, semuanya hening. Lalu Vance Marlowe tertawa — tawa yang hangat, tawa yang ramah, tawa pahlawan yang dimengerti oleh desa yang ia selamatkan. "Anak yang berani," katanya, dengan suara yang penuh kelembutan. "Level 2 yang menuduh Gold 35. Aku menghormati keberanianmu, Nak. Tapi kau masih muda, dan kau salah."
 
 "Kau yang salah—"
 
@@ -99,7 +99,7 @@ Liora tidak menjawab. Ia menatap ke arah balai desa, tempat Vance telah menghila
 
 Sir Corvan menemui Arden di kandang malam itu.
 
-"Kau menuduh Silver di depan satu desa," kata pria tua itu, tanpa basa-basi. "Tanpa bukti. Seer muda, kau harus belajar satu hal: dunia tidak melihat apa yang kau lihat. Dunia melihat apa yang bisa ia percaya. Dan orang-orang lebih mudah percaya pahlawan daripada percaya bocah level 2 yang berbicara tentang retakan di Hearth."
+"Kau menuduh seorang Gold di depan satu desa," kata pria tua itu, tanpa basa-basi. "Tanpa bukti. Seer muda, kau harus belajar satu hal: dunia tidak melihat apa yang kau lihat. Dunia melihat apa yang bisa ia percaya. Dan orang-orang lebih mudah percaya pahlawan daripada percaya bocah level 2 yang berbicara tentang retakan di Hearth."
 
 "Tapi aku benar."
 

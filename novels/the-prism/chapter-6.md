@@ -21,7 +21,7 @@ Dan di sudut penonton, seorang pria berjubah dengan tudung menutupi wajahnya men
 
 Ujian pertama adalah **penaksiran**.
 
-Setiap peserta berdiri di depan **Stone of Sight** dan membacakan apa yang ia lihat — menguji ketajaman Sight para Seer, dan bagi yang bukan Seer, menguji pengetahuan mereka tentang class dan tier. Tiga puluh enam peserta. Kebanyakan menyebut level dan class dengan benar.
+Setiap peserta berdiri di depan **Stone of Sight** dan membacakan apa yang ia lihat — menguji ketajaman Sight para Seer, dan bagi yang bukan Seer, menguji pengetahuan mereka tentang class dan tier. Tiga puluh enam peserta yang lolos dari tiga ratus dua belas pendaftar. Kebanyakan menyebut level dan class dengan benar.
 
 Arden melangkah maju ketika gilirannya tiba.
 
@@ -47,7 +47,7 @@ Ujian kedua adalah **skill**.
 
 Setiap peserta menunjukkan satu skill yang ia kuasai — skill line class mereka, yang dipoles lewat latihan bertahun-tahun. Stormcaller menampilkan bola api. Windrunner menampilkan panah yang membelah daun dari seratus langkah. Stonesinger membuat dinding batu tumbuh dari tanah.
 
-Giliran Arden — dan pelataran itu menahan napas, karena semua orang tahu ia hanya punya satu skill: **Sickle** — skill bertani, level satu, yang tidak pernah berguna untuk apa pun kecuali memotong rumput.
+Giliran Arden — dan pelataran itu menahan napas, karena semua orang tahu ia hanya punya satu skill: **Sickle** — jejak class bertani — belum ada slot skill resmi di level 3 — yang tidak pernah berguna untuk apa pun kecuali memotong rumput.
 
 Arden berdiri di tengah arena. Ia mengangkat sabitnya. Dan kemudian — alih-alih memotong — ia **menyalin**.
 
@@ -65,9 +65,9 @@ Seer guild itu menatapnya lama. Lalu ia menulis sesuatu di catatannya, dan suara
 
 Ujian ketiga adalah **duel**.
 
-Dan pelataran itu, yang tadi hening, kini bergemuruh — karena undian menempatkan Arden Ash, Level 3, Iron, Swordarm, melawan **Rowan Vess**, Level 21, Silver, Swordarm — juara muda guild, keturunan keluarga Vess yang terkenal, yang belum pernah kalah di ujian mana pun.
+Dan pelataran itu, yang tadi hening, kini bergemuruh — karena undian menempatkan Arden Ash, Level 3, Iron, Swordarm, melawan **Rowan Hale**, Level 21, Silver, Swordarm — juara muda guild, keturunan keluarga Hale yang terkenal, yang belum pernah kalah di ujian mana pun.
 
-Rowan Vess berdiri di tengah arena dengan pedang terhunus, menatap Arden dari atas ke bawah. "Kau lucu," katanya. "Level 3 melawan Level 21. Sistem ini tidak adil."
+Rowan Hale berdiri di tengah arena dengan pedang terhunus, menatap Arden dari atas ke bawah. "Kau lucu," katanya. "Level 3 melawan Level 21. Sistem ini tidak adil."
 
 "Sistem tidak pernah adil," kata Arden. "Ia hanya jujur."
 
@@ -107,7 +107,7 @@ Mereka berdiri. Dan mereka bertepuk.
 
 ---
 
-Setelah sorakan mereda, Rowan Vess menemui Arden di lorong belakang arena.
+Setelah sorakan mereda, Rowan Hale menemui Arden di lorong belakang arena.
 
 "Aku ingin kau tahu sesuatu," kata Rowan, tanpa basa-basi. "Aku tidak pernah kalah dalam tiga tahun. Dan aku tidak pernah — sekali pun — merasa kalah dengan cara yang tidak menyakitkan. Malam ini, aku kalah dengan cara yang tidak menyakitkan sama sekali. Kau menyentuh bahuku dengan gagang sabit. Kau tidak melukai aku. Kau mengajariku."
 
@@ -127,6 +127,16 @@ Malam itu, Liora menemuinya di halaman sayap Order — dengan dua mangkuk sup da
 
 Mereka makan sup dalam diam — dan untuk pertama kalinya sejak Fallowmere, Arden merasakan sesuatu yang tidak ia rasakan selama berminggu-minggu: tenang. Di dalam dadanya, Hearth-nya berdenyut pelan — dan ketika Liora meneguk supnya dan mengerutkan hidung karena terlalu asin, ia tertawa — tawa pertama sejak desanya terbakar.
 
+Di tribun, Sir Corvan berdiri, menatap Arden di tengah arena — dan untuk pertama kalinya sejak Fallowmere, wajahnya tidak lelah. Wajahnya tampak seperti wajah orang yang baru saja melihat harapan.
+
+"Kau tahu apa artinya ini?" bisiknya, kepada Liora, yang berdiri di sampingnya dengan mata yang berkilau. "Ia bukan hanya Seer. Ia Prism. Dan malam ini, sembilan ratus orang melihatnya — tanpa tahu apa yang mereka lihat."
+
+"Tapi Vance akan tahu," kata Liora pelan. "Vance akan mendengar."
+
+"Ya," kata Sir Corvan. "Vance akan mendengar. Dan Vance akan datang." Ia menatap arena, tempat Arden berdiri di tengah sorakan yang tidak ia minta. "Maka kita harus memastikan bahwa ketika ia datang, Arden siap."
+
+Di sudut penonton, pria berjubah dengan tudung menutup bukunya — buku yang kini penuh dengan catatan tentang Arden Ash, Level 3, Iron, Swordarm, Seer dengan class yang tidak bisa dijelaskan — dan melangkah keluar dari arena.
+
 Tobin menemuinya keesokan paginya — dengan gerobak yang penuh barang aneh dan kabar yang tidak aneh sama sekali.
 
 "Kabar baik dan kabar buruk," kata Tobin, duduk di tepi gerobaknya. "Kabar baik: kau juara baru Rimbor. Tiga guild sudah mengirim utusan untuk merekrutmu. Kabar buruk: kabarmu sudah menyebar ke luar kota — dan aku dengar, dari seorang pedagang yang datang dari timur, bahwa Vance Marlowe menyebut namamu di depan umum."
@@ -143,16 +153,6 @@ Arden menggenggam medali ayahnya. "Berapa lama lagi ia sampai di Rimbor?"
 
 Tobin menatapnya sebentar — Hearthkin yang cerewet itu, untuk sesaat, tampak seperti orang yang sudah lama hidup dan sudah banyak melihat. "Kalau begitu," katanya, "hitunglah dengan aku di sisimu. Aku tidak bisa bertarung level tinggi, tapi aku bisa membuat kau tertawa — dan orang yang tertawa menghitung hari lebih lambat."
 
-Di tribun, Sir Corvan berdiri, menatap Arden di tengah arena — dan untuk pertama kalinya sejak Fallowmere, wajahnya tidak lelah. Wajahnya tampak seperti wajah orang yang baru saja melihat harapan.
-
-"Kau tahu apa artinya ini?" bisiknya, kepada Liora, yang berdiri di sampingnya dengan mata yang berkilau. "Ia bukan hanya Seer. Ia Prism. Dan malam ini, sembilan ratus orang melihatnya — tanpa tahu apa yang mereka lihat."
-
-"Tapi Vance akan tahu," kata Liora pelan. "Vance akan mendengar."
-
-"Ya," kata Sir Corvan. "Vance akan mendengar. Dan Vance akan datang." Ia menatap arena, tempat Arden berdiri di tengah sorakan yang tidak ia minta. "Maka kita harus memastikan bahwa ketika ia datang, Arden siap."
-
-Di sudut penonton, pria berjubah dengan tudung menutup bukunya — buku yang kini penuh dengan catatan tentang Arden Ash, Level 3, Iron, Swordarm, Seer dengan class yang tidak bisa dijelaskan — dan melangkah keluar dari arena.
-
 Di luar kota, di jalan berdebu yang menuju Rimbor, Vance Marlowe menepuk leher kudanya dan tersenyum.
 
-"Prism," bisiknya, kepada kuda yang tidak menjawab. "Akhirnya kau muncul ke permukaan. Aku sudah menunggumu."
+"Prism," bisiknya, kepada kuda yang tidak menjawab. "Kau muncul ke permukaan juga akhirnya. Mara benar — kau memang tidak bisa diam."

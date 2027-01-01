@@ -65,26 +65,6 @@ Old Mara menahan lengannya — pelan, tidak terlihat oleh yang lain. Matanya —
 
 ---
 
-Malamnya, ketika seluruh desa merayakan Kindling dengan bir dan daging panggang, Arden duduk di kandang bersama Barley dan menghitung lagi — bukan sapi, kali ini ia menghitung yang lain.
-
-Level 4. Level 9. Level 6. Ia menghitung tetangga-tetangganya, satu per satu, dalam hati — angka-angka yang telah ia hafal bertahun-tahun. Tiga puluh tujuh orang di atas Iron. Dua puluh di bawah. Tidak ada satu pun yang Hearth-nya retak.
-
-"Kau tidak ikut makan?" Ayahnya muncul di ambang kandang — **Harlan Ash**, pria besar dengan tangan yang kasar karena kerja dan mata yang tenang karena perang. Level 23, Silver, Swordarm. Arden selalu tahu bahwa angka itu terlalu tinggi untuk petani, dan ia selalu tahu bahwa pertanyaan itu tidak boleh ia tanyakan.
-
-"Aku menghitung," kata Arden.
-
-"Sapi tidak berkurang."
-
-"Bukan sapi." Arden menatap ayahnya sebentar — menatap angka 23 yang menggantung di atas bahu ayahnya, dan retakan... tidak, tidak ada retakan. Hearth ayahnya utuh. Bersih. Hanya bekas luka, seperti bekas luka di tangan Harlan: puluhan bekas yang sudah lama menutup. "Ayah," katanya, "waktu ayah berperang dulu — apa ayah pernah melihat orang yang Hearth-nya... rusak?"
-
-Harlan berhenti. Untuk sesaat, di cahaya lampu minyak, wajahnya menjadi wajah prajurit — wajah yang Arden hanya lihat dua kali dalam hidupnya. "Kenapa kau bertanya begitu?"
-
-"Karena aku melihat sesuatu hari ini. Di batu itu. Dan—" Arden hampir berkata *dan di Vance Marlowe*, tetapi sesuatu menghentikannya. Mungkin tatapan ayahnya. Mungkin bisikan Old Mara. "—dan aku ingin tahu apa artinya."
-
-Harlan menatapnya lama. Lalu ia menepuk bahu anaknya, pelan, seperti orang menepuk sesuatu yang ia takut tidak bisa ia lindungi. "Tidur, Nak. Besok kau punya ternak untuk dihitung. Dan dunia tidak akan lari."
-
-Ia pergi. Arden duduk di kandang, menggenggam jerami, dan memikirkan retakan di Hearth pahlawan itu — dan sesuatu di dalam dadanya yang berdenyut seperti peringatan.
-
 Sore itu, kabar datang: **Vance Marlowe** akan melewati Fallowmere.
 
 Vance Marlowe — Gold, Level 35, Swordarm. Pahlawan yang menyelamatkan tiga kota dari bandit, yang membunuh gerombolan serigala di dataran timur, yang wajahnya digambar di poster-poster yang ditempel di papan pengumuman setiap kota. Ia adalah bukti bahwa sistem Ascent memberi hadiah pada yang berani: naik level demi level, tier demi tier, dengan pedang dan keberanian.
@@ -125,12 +105,32 @@ Tapi Hearth Vance Marlowe retak. Dan di dalam retakan itu, warna-warna yang tida
 
 Arden berdiri di sana sampai Vance Marlowe menghilang ke dalam balai desa. Lalu ia berbalik, berjalan pulang ke kandang, dan menghitung lagi — sapi, kuda, angka-angka tetangga, angka 35 yang menggantung di atas pahlawan itu — dan ia tidak bisa berhenti memikirkan satu hal: mengapa batu Kindling retak ketika ia menyentuhnya, dan mengapa Hearth pahlawan yang menyelamatkan kota-kota juga retak.
 
-Di lapangan tengah, setelah semua orang pulang, Old Mara berdiri sendirian di samping Kindling Stone. Ia mengusap retakan di permukaan batunya dengan ujung jarinya — retakan yang tidak ada satu jam sebelumnya — dan untuk waktu yang lama ia hanya berdiri di sana, dalam diam.
+---
+
+Malamnya, ketika seluruh desa merayakan Kindling dengan bir dan daging panggang, Arden duduk di kandang bersama Barley dan menghitung lagi — bukan sapi, kali ini ia menghitung yang lain.
+
+Level 4. Level 9. Level 6. Ia menghitung tetangga-tetangganya, satu per satu, dalam hati — angka-angka yang telah ia hafal bertahun-tahun. Tiga puluh tujuh orang di atas Iron. Dua puluh di bawahnya — lima puluh tujuh jiwa, seluruh Fallowmere. Tidak ada satu pun yang Hearth-nya retak.
+
+"Kau tidak ikut makan?" Ayahnya muncul di ambang kandang — **Harlan Ash**, pria besar dengan tangan yang kasar karena kerja dan mata yang tenang karena perang. Level 23, Silver, Swordarm. Arden selalu tahu bahwa angka itu terlalu tinggi untuk petani, dan ia selalu tahu bahwa pertanyaan itu tidak boleh ia tanyakan.
+
+"Aku menghitung," kata Arden.
+
+"Sapi tidak berkurang."
+
+"Bukan sapi." Arden menatap ayahnya sebentar — menatap angka 23 yang menggantung di atas bahu ayahnya, dan retakan... tidak, tidak ada retakan. Hearth ayahnya utuh. Bersih. Hanya bekas luka, seperti bekas luka di tangan Harlan: puluhan bekas yang sudah lama menutup. "Ayah," katanya, "waktu ayah berperang dulu — apa ayah pernah melihat orang yang Hearth-nya... rusak?"
+
+Harlan berhenti. Untuk sesaat, di cahaya lampu minyak, wajahnya menjadi wajah prajurit — wajah yang Arden hanya lihat dua kali dalam hidupnya. "Kenapa kau bertanya begitu?"
+
+"Karena aku melihat sesuatu hari ini. Di batu itu. Dan—" Arden hampir berkata *dan di Vance Marlowe*, tetapi sesuatu menghentikannya. Mungkin tatapan ayahnya. Mungkin bisikan Old Mara. "—dan aku ingin tahu apa artinya."
+
+Harlan menatapnya lama. Lalu ia menepuk bahu anaknya, pelan, seperti orang menepuk sesuatu yang ia takut tidak bisa ia lindungi. "Tidur, Nak. Besok kau punya ternak untuk dihitung. Dan dunia tidak akan lari."
+
+Ia pergi. Arden duduk di kandang, menggenggam jerami, dan memikirkan retakan di Hearth pahlawan itu — dan sesuatu di dalam dadanya yang berdenyut seperti peringatan.
+
+Di lapangan tengah, setelah semua orang pulang, Old Mara berdiri sendirian di samping Kindling Stone. Ia mengusap retakan di permukaan batunya dengan ujung jarinya — retakan yang tidak ada pagi tadi — dan untuk waktu yang lama ia hanya berdiri di sana, dalam diam.
 
 "Empat puluh tahun," bisiknya pada batu itu. "Empat puluh tahun aku menjaga desa ini, dan tidak pernah sekali pun batu ini retak. Dan sekarang—" ia menatap ke arah rumah Vance Marlowe, "—pahlawan datang, dan retakan muncul di dua tempat sekaligus."
 
 Ia menghela napas — helaan yang sama yang mendahului semua keputusan sulit dalam hidupnya.
 
 "Semoga aku salah," katanya. "Demi semua Hearth di desa ini, semoga aku salah."
-
-Dan sesuatu di dalam dadanya — di balik angka Level 1 yang diremehkan semua orang — berdenyut seperti peringatan.

@@ -33,7 +33,7 @@ Arden membeku di tengah aula, dan untuk sesaat, seluruh dunia berhenti. Di dalam
 
 "Wanita tua itu," bisik Arden. "Di pintu. Pelayan itu."
 
-"Mara," kata Liora. "Aku mengenalnya — ia bekerja di istana selama bertahun-tahun. Orang-orang bilang ia dulunya Hearthwarden, pensiun, lalu menjadi pelayan. Kenapa?"
+"Siapa dia?" kata Liora. "Kau mengenalnya."
 
 Arden tidak menjawab. Ia melangkah — atau mencoba melangkah, karena kakinya terasa seperti terpaku — dan Old Mara menoleh tepat pada saat yang sama, tersenyum, dan mengangguk padanya.
 
@@ -51,9 +51,9 @@ Arden tidak menyentuh gelasnya. "Kau bukan pelayan."
 
 Arden merasakan hawa dingin merambat di punggungnya. "Kau ada di Fallowmere."
 
-"Selama dua puluh tahun." Old Mara mengangguk, tenang. "Bukan untuk memanen — desa kecil tidak layak dipanen. Aku ada di sana untuk menunggu. Untuk memastikan bahwa jika anak yang tepat lahir di tempat yang salah, ia tidak akan hilang." Ia mencondongkan tubuh. "Dan kau lahir, Arden. Kau lahir dengan Prism — dan aku yang merusak batu Kindling-mu supaya pembacaan itu tersembunyi dari semua orang."
+"Selama empat puluh tahun." Old Mara mengangguk, tenang. "Bukan untuk memanen — desa kecil tidak layak dipanen. Aku ada di sana untuk menunggu. Untuk memastikan bahwa jika anak yang tepat lahir di tempat yang salah, ia tidak akan hilang." Ia mencondongkan tubuh. "Dan kau lahir, Arden. Kau lahir dengan Prism — dan aku yang bertahun-tahun melemahkan batu Kindling itu, supaya ketika Prism menyentuhnya, retakannya menelan pembacaan yang sebenarnya dan hanya menyisakan catatan parsial: Level 1, Iron, Swordarm."
 
-Arden teringat. Hari Kindling — batu itu tidak bersinar, tidak bergetar, tidak membaca apa pun. Orang-orang mengira ia tidak punya Hearth sama sekali, sebelum Master Orin memeriksa ulang dan menemukan level 1, class Swordarm.
+Arden teringat. Hari Kindling — batu itu menyala putih, lalu retak halus, dan Old Mara buru-buru mengumumkan Level 1, Iron, Swordarm sebelum siapa pun sempat melihat aksara di bawah angka itu.
 
 "Kau yang merusaknya," bisik Arden.
 
@@ -85,7 +85,7 @@ Old Mara menghela napas — panjang, seperti orang tua yang lelah dengan anak ya
 
 Pesta itu berlangsung seperti pesta biasa — musik, tawa, Vance Marlowe berjalan di antara tamu-tamunya seperti matahari berjalan di antara bintang-bintang — sampai Corvan berdiri.
 
-Kapten Corvan. Amethyst level 63. Kepala Order of the Sealed — pria yang telah membela doktrin *level tidak bisa dicuri* selama tiga puluh tahun, yang menolak laporan Liora, yang menulis ulang Hearth yang menurun sebagai kelaparan.
+Sir Corvan. Amethyst level 63. Ksatria senior Order of the Seal — pria yang di depan publik membela doktrin *level tidak bisa dicuri* selama tiga puluh tahun, sementara laporan-laporan Hearth yang menurun ditulis ulang Order sebagai kelaparan.
 
 Ia berdiri di tengah pesta, memegang gelasnya, dan tidak menyadari bahwa Old Mara telah berdiri di belakangnya.
 
@@ -93,25 +93,27 @@ Arden melihatnya sebelum siapa pun — dengan Sight-nya, ia melihat retakan di H
 
 "Mara, tidak—" Arden melangkah maju, tapi Old Mara tidak menoleh.
 
-"Kau menolak tawaran kami, Kapten," bisik Old Mara, begitu pelan sehingga hanya Arden yang mendengar. "Kau menyembunyikan laporan. Kau menyembunyikan desa-desa. Kau menyembunyikan kenyataan bahwa level bisa dicuri, dan kau menguburnya di bawah doktrin. Selama tiga puluh tahun, kau melindungi sistem yang sedang dibangun di atas mayat. Sekarang sistem itu memanenmu."
+"Kau menolak tawaran kami, Ksatria," bisik Old Mara, begitu pelan sehingga hanya Arden yang mendengar. "Kau menyembunyikan laporan. Kau menyembunyikan desa-desa. Kau menyembunyikan kenyataan bahwa level bisa dicuri, dan kau menguburnya di bawah doktrin. Selama tiga puluh tahun, kau melindungi sistem yang sedang dibangun di atas mayat. Sekarang sistem itu memanenmu."
 
 Corvan berbalik — dan wajahnya berubah.
 
 Arden melihatnya terjadi. Melalui Sight-nya, ia melihat warna-warna Hearth Corvan — amethyst, dalam, kaya — mulai **bocor**. Bukan dipanen perlahan seperti distrik bawah. Bocor sekaligus, seperti bendungan yang pecah, seperti darah dari luka yang dibuka dengan pisau.
 
-"Kapten!" teriak seseorang.
+"Sir Corvan!" teriak seseorang.
 
-Corvan jatuh berlutut. Wajahnya — wajah pria yang telah memimpin Order selama tiga puluh tahun — mulai kosong. Matanya tetap terbuka, tapi sesuatu di belakangnya pergi, seperti lilin yang padam dari dalam.
+Corvan jatuh berlutut. Wajahnya — wajah pria yang telah mengabdi pada Order selama tiga puluh tahun — mulai kosong. Matanya tetap terbuka, tapi sesuatu di belakangnya pergi, seperti lilin yang padam dari dalam.
 
 "Apa yang terjadi padanya?!" teriak baron.
 
 "Seseorang meracuni anggurnya!" teriak Vance dari seberang aula, dengan suara yang penuh kepanikan yang sempurna. "Cari penyihirnya! Jangan biarkan siapa pun keluar!"
 
+Arden tahu Vance berbohong — sliver kecil di Hearth Corvan masih berdenyut. Corvan tidak mati; ia hollow, dan kultus tidak akan membiarkan tubuh seorang Amethyst tergeletak begitu saja.
+
 Aula itu meledak menjadi kekacauan. Para tamu berteriak, berlari ke pintu, saling menjatuhkan. Vance berdiri di tengahnya, berteriak memberi perintah, berusaha "menyelamatkan" situasi — dan tidak ada yang memperhatikan bahwa pelayan tua yang menuang anggur telah menghilang.
 
-Arden berlutut di samping Corvan. Dengan Sight-nya, ia melihat bahwa Hearth Kapten itu kosong — hampir. Ada sliver yang tersisa, tersembunyi di sudut paling dalam, seperti bara di abu.
+Arden berlutut di samping Corvan. Dengan Sight-nya, ia melihat bahwa Hearth ksatria itu kosong — hampir. Ada sliver yang tersisa, tersembunyi di sudut paling dalam, seperti bara di abu.
 
-"Kapten," bisik Arden, meraih bahunya. "Kapten, dengarkan aku."
+"Sir Corvan," bisik Arden, meraih bahunya. "Dengarkan aku."
 
 Corvan menatapnya — dan untuk sesaat, ada pengenalan di matanya. Bibirnya bergerak, dan Arden mencondongkan telinga untuk mendengar.
 
@@ -121,7 +123,7 @@ Corvan menatapnya — dan untuk sesaat, ada pengenalan di matanya. Bibirnya berg
 
 Tapi Corvan sudah pergi. Matanya tetap terbuka, tapi tidak ada apa-apa di belakangnya lagi.
 
-"Kapten Corvan sudah mati!" teriak Vance dari seberang aula, dengan suara yang dipenuhi kepanikan yang sangat meyakinkan. "Ordo ini telah kehilangan pemimpinnya! Kita harus berkumpul — kita harus menemukan siapa yang melakukan ini!"
+"Sir Corvan sudah mati!" teriak Vance dari seberang aula, dengan suara yang dipenuhi kepanikan yang sangat meyakinkan. "Order ini telah kehilangan ksatria seniornya! Kita harus berkumpul — kita harus menemukan siapa yang melakukan ini!"
 
 Dan di tengah semua itu, Arden merasakan tangan Liora menggenggam pergelangannya — erat, dingin.
 
@@ -139,13 +141,13 @@ Arden menatapnya. Di dalam dadanya, Hearth-nya berdenyut seperti alarm.
 
 "Ke utara." Arden mengingat kata-kata Corvan — *Eastern Scepter, di reruntuhan, Scepter of the Dawn*. "Ada sesuatu yang dicari kultus itu. Sesuatu yang bisa menghentikan mereka. Dan kita harus menemukannya sebelum mereka."
 
-"Dan Rimbor?" tanya Tobin, yang muncul di samping mereka dengan kotak yang masih di lengannya. "Kota ini akan percaya bahwa Corvan meninggal karena racun. Vance akan mengambil alih Order. Semua orang akan memujinya."
+"Dan Rimbor?" tanya Tobin, yang muncul di samping mereka dengan kotak yang masih di lengannya. "Kota ini akan percaya bahwa Corvan meninggal karena racun. Vance akan mengambil alih pengaruh Order di istana. Semua orang akan memujinya."
 
 "Biarkan mereka memujinya," kata Arden. "Selama dia percaya kita tidak tahu apa-apa."
 
 Mereka keluar melalui dapur, melewati para pelayan yang panik, melewati lorong-lorong yang berbau anggur dan lilin — dan di ambang pintu, Arden berhenti dan menoleh ke belakang, ke arah aula yang berkilauan di mana seorang pria berdiri di tengah reruntuhan kehormatannya sendiri, tersenyum seperti matahari yang tidak pernah tenggelam.
 
-Tobin menyusul di samping mereka, kotak di lengannya sudah dilempar ke tumpukan sampah. "Kau tahu," katanya, sambil menarik napas, "ketika aku bilang aku ingin hidup menarik, maksudku bukan ini. Maksudku — mungkin melihat gua yang berkilau, atau bertemu pedagang yang menjual ikan berbicara. Bukan lari dari kota yang baru saja menyaksikan Kapten Ordo menjadi hampa di depan dua ratus saksi."
+Tobin menyusul di samping mereka, kotak di lengannya sudah dilempar ke tumpukan sampah. "Kau tahu," katanya, sambil menarik napas, "ketika aku bilang aku ingin hidup menarik, maksudku bukan ini. Maksudku — mungkin melihat gua yang berkilau, atau bertemu pedagang yang menjual ikan berbicara. Bukan lari dari kota yang baru saja menyaksikan ksatria Order menjadi hampa di depan dua ratus saksi."
 
 "Kau bisa tinggal," kata Arden. "Vance tidak tahu kau ikut campur."
 
@@ -165,10 +167,10 @@ Liora tidak berkata apa-apa — tapi saat mereka melangkah ke jalan yang dingin,
 
 "Maka kita akan membuatmu tersenyum lagi," kata Liora. "Setelah kita menemukan Scepter of the Dawn, setelah kita menghentikan mereka, setelah semua ini selesai — kau akan tersenyum lagi. Itu janjiku."
 
-"Aku akan kembali untuk Liora," bisik Arden, dan ia tidak tahu apakah ia mengatakannya kepada Tobin, kepada Rimbor, atau kepada dirinya sendiri. "Aku akan kembali untuk semuanya."
+"Aku akan kembali," bisik Arden, dan ia tidak tahu apakah ia mengatakannya kepada Tobin, kepada Rimbor, atau kepada dirinya sendiri. "Untuk kota ini. Untuk semuanya."
 
 Lalu ia melangkah keluar ke malam yang dingin, dan Rimbor — kota yang pernah menjadi janji — tertinggal di belakangnya seperti lilin yang padam.
 
-Di kejauhan, di atap istana, dua mata memperhatikan mereka pergi — mata tua, mata yang telah menunggu selama dua puluh tahun. Old Mara mengangguk pelan, seperti seorang guru yang puas melihat muridnya mengambil jalan yang benar, lalu berbalik dan menghilang ke dalam bayangan.
+Di kejauhan, di atap istana, dua mata memperhatikan mereka pergi — mata tua, mata yang telah menunggu selama empat puluh tahun. Old Mara mengangguk pelan, seperti seorang guru yang puas melihat muridnya mengambil jalan yang benar, lalu berbalik dan menghilang ke dalam bayangan.
 
 Hollow King menawarkan selalu sebelum ia mengambil. Dan Arden baru saja menunjukkan bahwa ia akan mengambil jalan yang sulit — jalan yang persis seperti yang ingin dilihat Hollow King.

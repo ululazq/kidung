@@ -3,7 +3,7 @@ title: "Bab 9: Jalan ke Utara"
 chapter: 9
 ---
 
-Mereka meninggalkan Rimbor melalui gerbang utara pada tengah malam, ketika para penjaga masih sibuk membicarakan kematian Corvan. Tobin membeli — atau lebih tepatnya, meminjam tanpa izin — tiga ekor kuda dari istal yang sepi, dan sebelum fajar, kota itu sudah tertinggal di belakang mereka seperti mimpi buruk yang akhirnya berakhir.
+Mereka meninggalkan Rimbor melalui gerbang utara pada tengah malam, ketika para penjaga masih sibuk membicarakan tumbangnya Corvan. Tobin membeli — atau lebih tepatnya, meminjam tanpa izin — tiga ekor kuda dari istal yang sepi, dan sebelum fajar, kota itu sudah tertinggal di belakang mereka seperti mimpi buruk yang akhirnya berakhir.
 
 Liora tidak berbicara selama tiga jam pertama. Ia menunggang di samping Arden, dengan wajah menghadap ke utara, dan sesekali tangannya naik ke dadanya — tempat Hearth-nya berada — seperti orang yang memeriksa luka yang sudah menutup tapi masih terasa.
 
@@ -51,11 +51,11 @@ Arden turun dari kudanya dan berjalan ke desa itu. Dengan Sight-nya terbuka, ia 
 
 Mereka bertemu Bram di hari ketiga, di tepi sungai yang membeku.
 
-Bram adalah Durn — ras yang bertubuh besar, berambut kasar seperti surai, dengan lengan yang tebal seperti batang pohon. Ia duduk di atas batu di tepi sungai, dengan satu tangan — tangan kanannya berakhir di siku, dibungkus kain kotor — dan di dekatnya, sebuah palu besar bersandar di batu, dengan palu itu terlihat lebih tua dari segala sesuatu di sekitarnya.
+Bram adalah Durn dari Durvahl — ras yang bertubuh besar, berambut kasar seperti surai, dengan lengan yang tebal seperti batang pohon. Ia duduk di atas batu di tepi sungai, dengan satu tangan — tangan kanannya berakhir di siku, dibungkus kain kotor — dan di dekatnya, sebuah palu besar bersandar di batu, dengan palu itu terlihat lebih tua dari segala sesuatu di sekitarnya.
 
 "Kau kehilangan sesuatu?" tanya Tobin, dengan nada yang mencoba ramah.
 
-"Kehilangan banyak hal," kata Bram, tanpa menoleh. Suaranya dalam, seperti suara yang datang dari gua. "Tangan. Desa. Tujuh belas tetangga. Dan rasa percaya pada dunia yang menganggap level tidak bisa dicuri." Ia akhirnya menoleh, dan matanya — kuning, tajam, seperti mata binatang yang sudah tua — menatap Arden. "Kau melihat hal yang sama, bocah. Aku bisa tahu dari caramu berdiri."
+"Kehilangan banyak hal," kata Bram, tanpa menoleh. Suaranya dalam, seperti suara yang datang dari gua. "Tangan. Desa. Tujuh belas tetangga. Dan rasa percaya pada dunia yang menganggap level tidak bisa dicuri." Ia akhirnya menoleh, dan matanya — kuning, tajam, seperti mata binatang yang sudah tua — menatap Arden. Di atas bahunya, angka yang hanya Arden lihat: **Level 36. Gold. Stonesinger.** "Kau melihat hal yang sama, bocah. Aku bisa tahu dari caramu berdiri."
 
 Arden tidak menyangkal. "Desa kami juga dihollow."
 
@@ -79,7 +79,9 @@ Bram menatap palu itu lama. Lalu ia berdiri — besar, lambat, seperti gunung ya
 
 Mereka bertemu Sera di malam hari, ketika api unggun mereka hampir padam.
 
-Sera muncul dari kegelapan tanpa suara — Sil'vael, ras yang tinggi, ramping, dengan telinga yang panjang dan mata yang bersinar seperti bintang dalam gelap. Ia berdiri di tepi cahaya api, dengan panah di tangan yang sudah siap, dan menatap mereka dengan mata yang tidak berkedip.
+Sera muncul dari kegelapan tanpa suara — Sil'vael dari Golden Canopy, ras yang tinggi, ramping, dengan telinga yang panjang dan mata yang bersinar seperti bintang dalam gelap. Ia berdiri di tepi cahaya api, dengan panah di tangan yang sudah siap, dan menatap mereka dengan mata yang tidak berkedip.
+
+Di atas bahunya Arden membaca: **Level 28. Silver. Windrunner.**
 
 "Kalian bertiga," katanya, dengan suara yang pelan dan tajam, "sedang melacak hal yang sama seperti aku. Dan kalian tidak menyadarinya."
 
@@ -93,7 +95,7 @@ Sera menatapnya, dan di matanya — mata Sil'vael, yang bisa melihat lebih jauh 
 
 "Dan kalau kita menemukan hal yang berbahaya?" tanya Liora.
 
-"Maka aku akan membunuhnya," kata Sera, dengan tenang, "atau mati mencoba. Sil'vael tidak hidup lama. Kami hidup dengan baik."
+"Maka aku akan membunuhnya," kata Sera, dengan tenang, "atau mati mencoba. Sil'vael hidup lama. Kami tidak menyia-nyiakannya."
 
 ---
 
@@ -115,7 +117,7 @@ Di sekelilingnya, orang-orang desa menonton dengan mata yang bersinar — petani
 
 "Maka kita lakukan lebih dari sekadar menghentikannya," kata Arden. "Kita tunjukkan pada mereka bahwa level murah itu palsu — dan kita beri mereka sesuatu yang lebih baik."
 
-Ia melangkah ke depan, ke tengah kerumunan, dan berdiri di hadapan enforcer itu. "Tuan, " katanya, dengan suara yang tenang, "bolehkah aku menunjukkan kepada orang-orang ini apa yang sebenarnya ada di dalam bola kaca itu?"
+Ia melangkah ke depan, ke tengah kerumunan, dan berdiri di hadapan enforcer itu. "Tuan," katanya, dengan suara yang tenang, "bolehkah aku menunjukkan kepada orang-orang ini apa yang sebenarnya ada di dalam bola kaca itu?"
 
 Enforcer itu menatapnya — dan untuk sesaat, ada sesuatu yang waspada di matanya. "Kau siapa?"
 
@@ -147,7 +149,7 @@ Enforcer itu menelan ludah. Ia melihat Bram, melihat Sera yang panahnya sudah me
 
 Arden berlutut di samping bola kaca itu dan membukanya. Seratus sliver — seratus nyala api kecil — melayang keluar, dan satu per satu, ia mengirimkannya kembali ke pemiliknya. Ia tidak tahu siapa pemiliknya — tetapi Hearth tahu. Hearth selalu tahu jalan pulang.
 
-Ketika sliver terakhir terbang, Arden merasakan sesuatu yang lain: di dalam dadanya, Hearth-nya berdenyut — dan naik. Level 17. Level 18. Bronze.
+Ketika sliver terakhir terbang, Arden merasakan sesuatu yang lain: di dalam dadanya, Hearth-nya berdenyut — dan naik, melewati angka-angka yang selama ini terasa mustahil. Level 7. Level 11 — Bronze. Level 15. Lalu, ketika seratus Hearth selesai pulang: Level 18. Bronze.
 
 "Kau naik level," kata Liora, yang berdiri di sampingnya dengan mata yang berbinar. "Kau naik ke Bronze."
 
@@ -163,7 +165,7 @@ Bram menatapnya lama. Lalu ia mengangguk — satu anggukan, kecil, seperti gunun
 
 Dan setiap malam, ketika yang lain tidur, Arden menulis.
 
-Bukan buku catatan angka — buku catatan itu sudah penuh, dan angkanya tidak lagi bisa menjelaskan apa yang ia rasakan. Ia menulis surat.
+Bukan buku catatan angka — buku catatan itu sudah penuh, dan angkanya tidak lagi bisa menjelaskan apa yang ia rasakan. Ia menulis surat yang tidak akan pernah ia kirim — Liora tidur hanya beberapa langkah darinya, dan justru karena itu kata-kata itu harus tinggal di kertas.
 
 *"Liora —"* dimulai surat pertama. Lalu ia berhenti, membakar surat itu, dan menulis lagi.
 

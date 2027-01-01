@@ -35,7 +35,7 @@ Pria itu — **Sir Corvan** — berusia sekitar enam puluh tahun, berjanggut abu
 
 Gadis itu — **Liora** — berdiri di belakang Sir Corvan seperti bayangan yang tidak bisa diam. Usianya sekitar tiga belas tahun — setahun lebih tua dari Arden, tetapi tingginya nyaris sama — rambutnya diikat ke belakang, dan matanya bergerak cepat, memperhatikan semua orang. Arden membaca angkanya: **Level 17. Bronze. Hearthwarden.** Kelas langka — penyembuh. Fallowmere belum pernah kedatangan Hearthwarden sejak... tidak ada yang ingat kapan.
 
-"Mereka datang karena Vance," bisik Bibi Wren di sebelah Arden. "Ordo tidak suka Silver yang naik terlalu cepat."
+"Mereka datang karena Vance," bisik Bibi Wren di sebelah Arden. "Ordo tidak suka Gold yang naik terlalu cepat."
 
 Arden tidak menjawab. Ia sedang memperhatikan sesuatu yang lain.
 
@@ -69,7 +69,7 @@ Liora tersenyum — senyum kecil, menang. "Kau Seer. Jarang sekali. Desamu bilan
 
 ---
 
-Sir Corvan memeriksa Hearth desa selama tiga hari.
+Sir Corvan memeriksa Hearth desa selama tiga hari — hari itu juga, dan dua hari berikutnya, sementara Vance tetap tinggal di balai desa dengan alasan menjaga desa.
 
 Arden tidak tahu persis apa yang ia lakukan — ia hanya tahu bahwa setiap malam, Sir Corvan berdiri di tengah lapangan dengan tangan terulur, dan di sekitar tangannya, Hearth desa berkilau seperti ratusan lampu kecil, dan pria tua itu mengamati mereka seperti orang mengamati bintang. Pada hari kedua, Sir Corvan memanggil Liora ke rumah Harlan — rumah Arden — dan Liora menyembuhkan luka lama di bahu Harlan, luka yang membuat ayahnya tidak bisa mengangkat tangan kanannya melewati bahu selama bertahun-tahun.
 
@@ -145,7 +145,7 @@ Serigala itu hancur. Arden jatuh ke tanah dengan Pip di bawahnya, dan di dalam d
 
 Deed. Melindungi yang lemah dari bahaya nyata. Sistem mencatatnya — Arden bisa *merasakan* angka di dalam dirinya bergeser, satu tingkat naik, dan ia duduk di ladang itu dengan Pip menangis di lengannya, dan Vance Marlowe berdiri di kejauhan, menatapnya dengan ekspresi yang tidak bisa ia baca.
 
-"Membela yang lemah," kata Vance, akhirnya. Suaranya pelan. "Itu deeds pertama yang bagus. Level 2. Besok kau bisa menghitung ternak sambil memotong rumput."
+"Membela yang lemah," kata Vance, akhirnya. Suaranya pelan. "Itu deed pertama yang bagus. Level 2. Besok kau bisa menghitung ternak sambil memotong rumput."
 
 Ia berbalik dan berjalan pergi. Tapi sebelum ia menghilang ke dalam gelap, ia berhenti — dan tanpa menoleh, ia berkata: "Seer dengan Sight sebaik itu sebaiknya berhati-hati, Nak. Sistem Ascent memberi hadiah pada yang berani. Tapi ia juga menghukum yang melihat terlalu banyak."
 

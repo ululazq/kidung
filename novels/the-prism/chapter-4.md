@@ -9,7 +9,7 @@ Arden bangun karena Barley menggonggong — bukan gonggongan serigala, tetapi go
 
 "Ayah," bisik Arden, dan ia sudah berdiri sebelum kalimat itu selesai.
 
-Harlan sudah bangun — pria tua yang telah menjadi prajurit itu bangun sebelum bahaya datang, dan ia berdiri di ambang pintu dengan kapak di tangan. Level 23, Bronze, Swordarm — angka yang telah lama menjadi lelucon desa, karena petani tidak butuh level 23. Sekarang, di cahaya obor, angka itu tampak seperti sesuatu yang lain: peringatan.
+Harlan sudah bangun — pria tua yang telah menjadi prajurit itu bangun sebelum bahaya datang, dan ia berdiri di ambang pintu dengan kapak di tangan. Level 23, Silver, Swordarm — angka yang telah lama menjadi lelucon desa, karena petani tidak butuh level 23. Sekarang, di cahaya obor, angka itu tampak seperti sesuatu yang lain: peringatan.
 
 "Mereka datang untukmu," kata Harlan, tanpa menoleh. "Vance dan anak buahnya. Aku dengar mereka bicara di balai desa — mereka menyebutmu penyihir hampa, penyebar fitnah. Mereka akan menangkapmu sebagai 'Wil kedua'."
 
@@ -25,7 +25,7 @@ Arden menatap ayahnya, tidak bisa berkata-kata. Medali tua di dada Harlan — me
 
 "Kedua," kata Harlan, dan suaranya berubah, "kau Prism. Aku tidak tahu apa itu — aku tidak pernah melihatnya — tetapi aku melihat batu itu retak ketika kau menyentuhnya, dan aku melihat cara kau menatap Vance seperti kau sedang membaca buku. Prism lahir ketika sistem mendeteksi luka, Nak. Dan kau adalah jawaban sistem untuk apa yang sedang terjadi di dunia ini."
 
-"Tapi aku level 1—"
+"Tapi aku baru level 2—"
 
 "Level tidak menentukan siapa kau." Harlan menggenggam bahu Arden — tangan yang kasar, tangan yang telah memegang kapak dan pedang dan bajak. "Level menentukan seberapa kuat kau bisa memukul. Tapi ia tidak menentukan apa yang kau perjuangkan. Dan kau — kau memperjuangkan hal yang benar. Jangan lupa itu."
 
@@ -95,7 +95,7 @@ Dan Arden berlari — dengan Liora di sampingnya, dengan teriakan ayahnya di bel
 
 Di belakangnya, di halaman rumah, kapak Harlan Ash jatuh untuk terakhir kalinya.
 
-Dan medali tuanya — medali Order of the Seal yang telah ia simpan selama dua puluh tahun — jatuh ke tanah berlumur, tertinggal di antara obor dan bayangan.
+Dan medali tuanya — medali Order of the Seal yang telah ia simpan selama dua puluh tahun — jatuh ke tanah berlumur di antara obor dan bayangan. Arden menyambarnya sambil berlari, tanpa berhenti.
 
 ---
 
@@ -113,7 +113,7 @@ Arden tidak tahu berapa lama — ia hanya tahu bahwa kakinya terasa seperti batu
 
 "Kau menyelamatkannya — sebagian," kata Liora, dengan suara yang hati-hati. "Kau mengembalikan satu sliver. Itu lebih dari yang bisa dilakukan siapa pun." Ia menatap Arden. "Kau tahu apa artinya itu? Itu artinya pencurian level bukan mitos. Itu artinya Vance Marlowe — dan semua orang yang memujanya — adalah monster. Dan kau — kau satu-satunya orang di dunia ini yang bisa melawannya."
 
-"Level 1 melawan Gold 35?" Arden tertawa — tawa yang pahit, tawa yang tidak lucu. "Aku bukan pelawan. Aku hanya anak petani yang bisa menghitung."
+"Level 2 melawan Gold 35?" Arden tertawa — tawa yang pahit, tawa yang tidak lucu. "Aku bukan pelawan. Aku hanya anak petani yang bisa menghitung."
 
 "Anak petani yang bisa melihat kebenaran," kata Liora, "dan mengembalikan apa yang dicuri. Kau mungkin tidak bisa mengalahkannya dengan pedang. Tapi kau bisa mengalahkannya dengan cara yang lebih penting: kau bisa mengembalikan semua yang ia ambil."
 
@@ -141,16 +141,18 @@ Arden menggenggam medali ayahnya — medali yang ia pungut dari tanah sebelum la
 
 ---
 
-Mereka berjalan ke barat selama tiga hari. Di bukit terakhir, sebelum hutan berubah menjadi dataran, Arden menoleh ke belakang.
+Di bukit terakhir di tepi hutan, sebelum fajar benar-benar tiba, Arden menoleh ke belakang.
 
 Fallowmere terbakar. Obor-obor yang tadi malam berkumpul di halaman rumahnya sekarang menyala di atap-atap rumah — dan di tengah api itu, di tengah desa yang sedang mati, Arden bisa melihat, bahkan dari jauh, satu Hearth yang tidak ikut padam.
 
-Hearth Vance Marlowe. Penuh. Berkilau. Dan di sekelilingnya, ratusan Hearth Fallowmere yang redup — redup, tetapi belum padam — seperti ratusan lilin yang menunggu seseorang menyalakannya kembali.
+Hearth Vance Marlowe. Penuh. Berkilau. Dan di sekelilingnya, puluhan Hearth Fallowmere yang redup — redup, tetapi belum padam — seperti puluhan lilin yang menunggu seseorang menyalakannya kembali.
 
 Arden menggenggam medali ayahnya. Ia tidak menangis — ia sudah menangis sepanjang malam, dan sekarang matanya kering seperti musim kemarau.
 
 "Aku akan kembali," katanya, kepada desa yang tidak bisa mendengarnya, kepada ayah yang tidak bisa menjawab. "Aku akan mengembalikan semuanya."
 
-Ia berbalik, dan melanjutkan langkah ke barat — ke Rimbor, ke kota dengan sembilan tembok, ke masa depan yang tidak ia ketahui — dengan satu medali di tangan, satu sabit di punggung, dan satu aksara yang berkilau di balik angka Level 2-nya.
+Di dadanya, sesuatu bergeser pelan — sistem mencatat deed malam itu: melindungi yang lemah, mengembalikan sliver, dan tetap berlari membawa kebenaran. **Level 3.** Arden hampir tidak merasakannya.
+
+Ia berbalik, dan melanjutkan langkah ke barat — tiga hari perjalanan menuju Rimbor, kota ke kota dengan sembilan tembok, ke masa depan yang tidak ia ketahui — dengan satu medali di tangan, satu sabit di punggung, dan satu aksara yang berkilau di balik angka Level 3-nya.
 
 Prism.

@@ -5,11 +5,11 @@ chapter: 7
 
 Vance Marlowe tiba di Rimbor pada hari yang cerah, dan kota itu menyambutnya seperti menyambut matahari.
 
-Tidak — lebih dari itu. Matahari datang setiap pagi dan tidak ada yang berterima kasih. Vance Marlowe datang sekali, dan seluruh Rimbor berhenti bekerja untuk menontonnya. Ia menunggang kuda hitamnya melalui gerbang sembilan, diikuti oleh dua belas pengawal yang masing-masing levelnya di atas Gold, dan di belakang mereka: gerobak-gerobak berisi hasil rampasan dari desa-desa yang ia "selamatkan" — gandum, kain, perhiasan — yang ia bagikan kepada orang miskin di sepanjang jalan, satu kantong per sudut jalan, dengan senyum yang tidak pernah padam.
+Tidak — lebih dari itu. Matahari datang setiap pagi dan tidak ada yang berterima kasih. Vance Marlowe datang sekali, dan seluruh Rimbor berhenti bekerja untuk menontonnya. Ia menunggang kuda hitamnya melalui gerbang sembilan, diikuti oleh dua belas pengawal Gold, dan di belakang mereka: gerobak-gerobak berisi hasil rampasan dari desa-desa yang ia "selamatkan" — gandum, kain, perhiasan — yang ia bagikan kepada orang miskin di sepanjang jalan, satu kantong per sudut jalan, dengan senyum yang tidak pernah padam.
 
 "Pahlawan Timur!" teriak seorang pedagang. "Dia yang mengalahkan gerombolan bandit Dataran Emas!"
 
-"Level empat puluh!" teriak yang lain. "Dia naik dari tiga puluh lima dalam satu bulan!"
+"Level tiga puluh delapan!" teriak yang lain. "Dia naik dari tiga puluh lima dalam satu bulan!"
 
 Arden menonton dari atap sayap Order, dan ia tidak melihat pahlawan itu. Ia melihat angka-angka itu — Level 38, Gold — dan ia melihat retakan itu, retakan yang semakin lebar setiap minggu, dan di dalam retakan itu, warna-warna yang semakin banyak: hijau pucat petani, biru tua Stormcaller, kuning anak-anak.
 
@@ -61,7 +61,7 @@ Mereka berdiri diam di ruangan yang penuh laporan — dua orang yang melihat keb
 
 Malam itu, undangan tiba.
 
-Seorang utusan berdiri di gerbang sayap Order dengan gulungan bersegel emas di tangannya. "Untuk Arden Ash," katanya, dengan suara yang datar. "Dari Vance Marlowe. Ia mengundang Tuan Muda ke pestanya malam ini, di Istana Marlowe. Ia berkata —" utusan itu membuka gulungan itu dan membacanya, "—'pahlawan muda dari Fallowmere tidak boleh makan sendirian. Datanglah. Aku ingin mengenal orang yang mengalahkan Rowan Vess dengan sabit.'"
+Seorang utusan berdiri di gerbang sayap Order dengan gulungan bersegel emas di tangannya. "Untuk Arden Ash," katanya, dengan suara yang datar. "Dari Vance Marlowe. Ia mengundang Tuan Muda ke pestanya malam ini, di Istana Marlowe. Ia berkata —" utusan itu membuka gulungan itu dan membacanya, "—'pahlawan muda dari Fallowmere tidak boleh makan sendirian. Datanglah. Aku ingin mengenal orang yang mengalahkan Rowan Hale dengan sabit.'"
 
 Tobin menatap gulungan itu. "Itu undangan atau ancaman?"
 
@@ -89,9 +89,9 @@ Pesta Vance Marlowe berlangsung di aula besar Istana Marlowe — aula yang dipen
 
 Arden masuk dengan jubah yang dipinjam Tobin, dengan medali ayahnya di saku, dan dengan Sight-nya yang terbuka penuh. Ia melihat semua orang di aula itu — bangsawan, guild master, ksatria — dan di antara semua Hearth yang bersinar, satu Hearth berdiri di tengah seperti lubang yang menelan cahaya.
 
-Vance Marlowe. Level 40. Gold. Hearth yang retak di seratus tempat, penuh warna asing yang berkelahi, menyala seperti api yang membakar terlalu banyak kayu.
+Vance Marlowe. Level 38. Gold. Hearth yang retak di seratus tempat, penuh warna asing yang berkelahi, menyala seperti api yang membakar terlalu banyak kayu.
 
-"Arden Ash!" suara Vance menggema di aula, dan semua orang menoleh. "Pahlawan muda! Datanglah — aku ingin melihat orang yang mengalahkan Rowan Vess dengan sabit!"
+"Arden Ash!" suara Vance menggema di aula, dan semua orang menoleh. "Pahlawan muda! Datanglah — aku ingin melihat orang yang mengalahkan Rowan Hale dengan sabit!"
 
 Arden berjalan ke arahnya, melewati dua ratus pasang mata, dan berdiri di hadapan pria yang menghancurkan desanya.
 
@@ -111,7 +111,7 @@ Arden membeku.
 
 Aula itu bersorak. Arden berdiri di tengah sorakan, dengan medali ayahnya menggenggam di sakunya, dan merasakan dingin yang merambat di punggungnya — dingin yang tidak datang dari pesta.
 
-Ia tidak tahu apa yang Vance rencanakan. Tapi ia tahu satu hal dengan pasti: Vance Marlowe telah mengumumkan bahwa ia tahu apa itu Arden — dan di dunia ini, orang yang tahu rahasia Prism tidak akan pernah membiarkan Prism itu hidup bebas.
+Ia tidak tahu apa yang Vance rencanakan. Tapi ia tahu satu hal dengan pasti: Vance Marlowe — yang sudah tahu sejak Fallowmere — baru saja menunjukkan bahwa ia tidak takut mengatakannya di tengah istananya sendiri — dan di dunia ini, orang yang tahu rahasia Prism tidak akan pernah membiarkan Prism itu hidup bebas.
 
 ---
 
@@ -143,6 +143,6 @@ Mereka berjalan pulang berdampingan, melewati lorong-lorong kota yang malam itu 
 
 Arden berhenti. "Kenapa?"
 
-"Karena aku melihatmu mengembalikan sliver ayahmu di Fallowmere," kata Liora, "dan aku tidak bisa berhenti memikirkan hal itu. Bukan karena itu mustahil. Tapi karena kau melakukannya tanpa mengharapkan apa pun kembali. Seperti —" ia mencari kata, "— seperti itu bukan kekuatan. Itu kewajiban."
+"Karena aku melihatmu mengembalikan sliver Wil di Fallowmere, dan mencoba hal yang sama untuk ayahmu," kata Liora, "dan aku tidak bisa berhenti memikirkan hal itu. Bukan karena itu mustahil. Tapi karena kau melakukannya tanpa mengharapkan apa pun kembali. Seperti —" ia mencari kata, "— seperti itu bukan kekuatan. Itu kewajiban."
 
 Arden tidak tahu harus menjawab apa. Di dalam dadanya, Hearth-nya berdenyut — pelan, hangat, seperti api yang baru saja diberi kayu — dan untuk sesaat, kota yang dingin itu terasa sedikit kurang gelap.

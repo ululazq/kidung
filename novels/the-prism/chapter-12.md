@@ -9,7 +9,7 @@ Itu yang paling menakutkan. Kota itu berkilauan seperti biasa — pasar ramai, a
 
 Di bawah kota, di bawah jalan-jalan yang sibuk, di bawah rumah-rumah yang hangat — Arden melihat *jarum*.
 
-Ratusan jarum. Ribuan. Tertanam di tanah di bawah setiap rumah, setiap toko, setiap tempat tinggal — jarum-jarum hitam yang tipis seperti duri, yang menembus ke atas, masuk ke dalam setiap Hearth yang berada di atasnya. Dengan Sight-nya, Arden melihat Hearth-hanya itu berdenyut dengan ritme yang aneh — ritme yang tidak alami, ritme yang dipaksakan, seperti jantung yang dipompa oleh mesin.
+Ratusan jarum. Ribuan. Tertanam di tanah di bawah setiap rumah, setiap toko, setiap tempat tinggal — jarum-jarum hitam yang tipis seperti duri, yang menembus ke atas, masuk ke dalam setiap Hearth yang berada di atasnya. Dengan Sight-nya, Arden melihat Hearth mereka berdenyut dengan ritme yang aneh — ritme yang tidak alami, ritme yang dipaksakan, seperti jantung yang dipompa oleh mesin.
 
 "Mereka memasangnya di bawah seluruh kota," bisik Arden. "Ribuan jarum. Di bawah setiap rumah."
 
@@ -35,9 +35,9 @@ Tobin membuka surat itu, dan membacanya dengan suara yang pelan:
 
 *"'Kepada Voice of the Hollow —*
 
-*Jarum-jarum telah terpasang. Sebanyak dua puluh tiga ribu empat ratus tujuh jarum, di bawah dua puluh tiga ribu empat ratus tujuh Hearth, di seluruh sembilan distrik Rimbor. Semua siap.*
+*Jarum-jarum telah terpasang. Sebanyak dua puluh tiga ribu empat ratus tujuh simpul jarum, bercabang ke bawah dua ratus ribu Hearth, di seluruh sembilan distrik Rimbor. Semua siap.*
 
-*Hollow Night akan dimulai saat kedua bulan sejajar, tiga malam dari sekarang, tepat saat tengah malam. Semua jarum akan dibuka bersamaan. Seluruh Rimbor — dua ratus ribu Hearth, sembilan ratus ribu level — akan dikuras sekaligus. Energi itu akan mengalir ke Vessel di puncak Menara Matahari, dan dari sana, ke Heart of the World.*
+*Hollow Night akan dimulai saat kedua bulan sejajar, besok malam, tepat saat tengah malam. Semua jarum akan dibuka bersamaan. Seluruh Rimbor — dua ratus ribu Hearth, sembilan ratus ribu level — akan dikuras sekaligus. Energi itu akan mengalir ke Vessel di puncak Menara Matahari, dan dari sana, ke Heart of the World.*
 
 *Raja akan bangkit. Sistem akan ditulis ulang. Dan dunia yang mengikat kita semua akan berakhir.*
 
@@ -47,11 +47,11 @@ Ruang itu menjadi sunyi.
 
 "Hollow Night," bisik Liora. "Mereka memberi nama untuk malam itu."
 
-"Tiga malam," kata Arden. "Kita punya tiga malam."
+"Besok malam," kata Arden. "Kita punya satu hari."
 
 "Kita harus menghancurkan jarum-jarum itu," kata Bram, dengan palu yang menghantam lantai. "Aku bisa menghancurkannya. Aku bisa menghancurkan semuanya."
 
-"Jarum-jarum itu ada di bawah dua puluh tiga ribu rumah," kata Sera, dengan suara yang datar. "Kau tidak bisa menghancurkannya sebelum malam itu tiba. Dan kalau kita mencoba, kultus akan tahu kita tahu — dan mereka akan mempercepat rencana mereka."
+"Simpulnya saja dua puluh tiga ribu," kata Sera, dengan suara yang datar. "Kau tidak bisa menghancurkannya sebelum malam itu tiba. Dan kalau kita mencoba, kultus akan tahu kita tahu — dan mereka akan mempercepat rencana mereka."
 
 "Kita butuh cara lain," kata Arden, menatap surat itu. "Kita butuh seseorang yang bisa menghentikan ritual itu dari dalam. Seseorang yang memiliki kekuatan di kota ini."
 
@@ -65,7 +65,7 @@ Ruang itu menjadi sunyi.
 
 Istana Rimbor berdiri di tengah kota, dikelilingi oleh sembilan menara yang melambangkan sembilan Scepter — simbol yang kini terasa seperti ejekan. Arden dan Liora masuk melalui pintu pelayan, dengan surat Tobin di saku Arden, dan menunggu di lorong yang dingin sampai raja bersedia menerima mereka.
 
-King Aldred adalah pria tua yang berambut putih, dengan wajah yang lelah dan mata yang tajam — mata orang yang telah melihat banyak hal dan memutuskan untuk tidak mempercayai sebagian besarnya. Ia duduk di singgasana yang sederhana, dengan sebuah buku di pangkuannya, dan menatap mereka dengan tatapan yang tidak ramah.
+King Aldred adalah pria empat puluh tahun — Level 55, Sapphire, Swordarm, terbaca jelas di atas bahunya — dengan wajah yang lelah dan mata yang tajam — mata orang yang telah melihat banyak hal dan memutuskan untuk tidak mempercayai sebagian besarnya. Ia duduk di singgasana yang sederhana, dengan sebuah buku di pangkuannya, dan menatap mereka dengan tatapan yang tidak ramah.
 
 "Kau datang dengan cerita hollow," katanya, tanpa basa-basi. "Aku sudah mendengar cerita itu seribu kali. Dari para petani yang kehilangan ternak, dari para pengemis yang kehilangan ingatan, dari para saudagar yang kehilangan keuntungan. Cerita itu selalu sama: ada yang mencuri level. Dan selalu, jawabannya adalah: level tidak bisa dicuri."
 
@@ -87,7 +87,7 @@ Liora membawanya ke halaman istana, di mana seorang pelayan muda sedang menyapu 
 
 Raja menatap Scepter itu — dan untuk sesaat, sesuatu berubah di wajahnya. "Itu... itu simbol Scepter. Aku pernah melihatnya. Di buku-buku kuno Order."
 
-"Eastern Scepter," kata Arden. "Scepter of the Dawn. Disembunyikan oleh Kapten Corvan, yang dibunuh kultus untuk mencegah kebenaran ini sampai kepadamu."
+"Eastern Scepter," kata Arden. "Scepter of the Dawn. Disembunyikan oleh Sir Corvan, yang di-hollow kultus untuk mencegah kebenaran ini sampai kepadamu — dan yang meninggal setelah kami membebaskannya."
 
 Arden berlutut di samping pelayan muda itu, menggenggam Scepter itu — dan menarik.
 
@@ -129,7 +129,7 @@ Ruang itu hening sejenak.
 
 "Kalau aku tidak melakukannya," kata Arden, "sembilan ratus ribu orang akan kehilangan Hearth mereka selamanya. Dan Hollow King akan bangkit. Dan dunia ini akan ditulis ulang oleh orang yang membenci kebaikan." Ia menatap Liora. "Aku tidak punya pilihan."
 
-"Maka kita akan memastikan kau punya dukungan," kata Liora. "Bram akan melindungimu di menara. Sera akan membersihkan jalan. Tobin akan menyebarkan kabar ke distrik bawah — supaya orang-orang tahu bahwa ada yang sedang memperjuangkan mereka. Dan aku —" ia menggenggam tangan Arden, "— aku akan berdiri di sampingmu. Sampai akhir."
+"Maka kita akan memastikan kau punya dukungan," kata Liora. "Bram dan Sera akan bersamamu di bawah kota. Tobin akan menyebarkan kabar ke distrik bawah. Dan aku —" ia menggenggam tangan Arden, "— aku akan di permukaan, meminjamkan Hearth untuk yang jatuh, dan membuka saluran dari atas ketika kau memanggil. Sampai akhir."
 
 "Kau tahu kau bisa mati," kata Arden, dengan suara yang pelan.
 
@@ -153,7 +153,7 @@ Rimbor berkilauan seperti biasa — tetapi di bawah kota, sesuatu berubah. Arden
 
 "Dimulai," bisik Arden.
 
-Di bawah kota, di bawah dua ratus ribu rumah, dua ratus ribu Hearth berdenyut bersamaan — dan kemudian, mereka *ditarik*.
+Di bawah kota, di bawah rumah-rumah Rimbor, dua ratus ribu Hearth berdenyut bersamaan — dan kemudian, mereka *ditarik*.
 
 Arden merasakannya melalui Scepter: gelombang energi yang mengalir ke bawah, ke dalam jarum-jarum, seperti sungai yang mengalir mundur. Di jalan-jalan, orang-orang mulai tersentak — seorang pedagang jatuh dari kudanya, seorang ibu menggenggam dadanya, seorang anak berhenti tertawa dan menatap tangannya sendiri dengan bingung.
 

@@ -67,7 +67,7 @@ Ia bercerita tentang Age of Dawn, ketika Vael menulis sistem itu — bukan untuk
 
 "Kami menulis sembilan Scepter." Vess mengangguk. "Sembilan alat untuk menjaga sistem tetap sehat. Setiap Scepter adalah jangkar — ia menyimpan satu bagian dari sistem, menjaga agar aturan itu tidak berkarat, tidak bengkok, tidak dilupakan. Selama Scepter ada, sistem tidak bisa dihancurkan."
 
-"Tapi Order menyembunyikannya," kata Liora. "Order of the Sealed — aku tumbuh di dalamnya. Kami diajari bahwa Scepter adalah rahasia terbesar kami. Kami diajari bahwa satu Scepter harus dikorbankan setiap generasi untuk menjaga keseimbangan."
+"Tapi Order menyembunyikannya," kata Liora. "Order of the Seal — aku tumbuh di dalamnya. Kami diajari bahwa Scepter adalah rahasia terbesar kami. Kami diajari bahwa satu Scepter harus dikorbankan setiap generasi untuk menjaga keseimbangan."
 
 Wajah Vess menjadi gelap. "Itu bohong. Itu kebohongan yang ditanam Hollow King ribuan tahun lalu — bahwa sistem butuh pengorbanan, bahwa satu Hearth harus dikorbankan agar yang lain bisa hidup. Order mempercayai kebohongan itu, dan selama berabad-abad, Order mengorbankan Hearth yang tidak bersalah atas nama 'keseimbangan' — dan setiap pengorbanan itu memberi Hollow King kekuatan."
 
@@ -91,11 +91,11 @@ Ruang bundar itu menjadi sunyi.
 
 Arden merasakan dingin di punggungnya. "Maka kultus itu memisahkan Prism dari sekutunya."
 
-"Maka kultus itu memisahkan Prism dari sekutunya," ulang Vess, dengan tenang. "Itu sebabnya mereka menahan Hearthwardenmu. Itu sebabnya mereka selalu mencabut akar sebelum mencabut pohonnya."
+"Maka kultus itu memisahkan Prism dari sekutunya," ulang Vess, dengan tenang. "Itu sebabnya mereka mencoba mencabut Hearthwardenmu di pesta itu. Itu sebabnya mereka selalu mencabut akar sebelum mencabut pohonnya."
 
 Arden menoleh ke Liora — dan Liora menatapnya, dan untuk sesaat, tidak ada yang perlu dikatakan.
 
-"Vess," kata Arden, "Corvan — Kapten Order — berbisik kepadaku sebelum ia mati. Ia berkata: 'Eastern Scepter... di reruntuhan...' Kau tahu di mana ia?"
+"Vess," kata Arden, "Corvan berbisik kepadaku sebelum ia tumbang hollow. Ia berkata: 'Eastern Scepter... di reruntuhan...' Kau tahu di mana ia?"
 
 Vess menatapnya lama. Lalu ia berbalik, berjalan ke tengah ruangan, dan menekan tongkat kristalnya ke lantai.
 
@@ -105,7 +105,7 @@ Lantai itu bergeser — bukan dengan bunyi, tapi dengan keheningan — dan di ba
 
 "Kenapa ia melakukannya?" tanya Arden.
 
-"Karena Corvan menyadari kebenaran di akhir hidupnya," kata Vess, dengan mata yang tua dan lembut. "Ia menyadari bahwa doktrin yang ia bela selama tiga puluh tahun adalah kebohongan — dan ia memutuskan untuk menebusnya dengan satu tindakan terakhir: menyembunyikan Scepter dari Hollow King, dan menunggu Prism yang akan datang mencarinya."
+"Karena Corvan menyadari sebagian kebenaran itu dua puluh tahun lalu — dan tetap diam di depan publik," kata Vess, dengan mata yang tua dan lembut. "Ia menyadari bahwa doktrin yang ia bela selama tiga puluh tahun adalah kebohongan — dan ia memutuskan untuk menebus diamnya dengan satu tindakan: menyembunyikan Scepter dari Hollow King, dan menunggu Prism yang akan datang mencarinya."
 
 Vess berhenti di ambang tangga, dan menatap Arden dengan mata yang bersinar seperti senja.
 
@@ -143,7 +143,7 @@ Tongkat itu setinggi dada Arden, terbuat dari kayu yang gelap seperti malam, den
 
 "Eastern Scepter," bisik Arden.
 
-"Scepter of the Dawn," kata Bram, dengan suara yang penuh hormat. "Aku pernah mendengar cerita tentangnya — bahwa ia adalah jangkar matahari terbit, bahwa siapa pun yang memegangnya tidak akan pernah tersesat di malam hari."
+"Scepter of the Dawn," kata Bram, dengan suara yang penuh hormat. "Itu nama julukannya — Eastern Scepter, jangkar matahari terbit. Aku pernah mendengar cerita tentangnya: siapa pun yang memegangnya tidak akan pernah tersesat di malam hari."
 
 Arden melangkah maju. Ia mengulurkan tangannya — dan di kedalaman dadanya, Hearth-nya berdenyut lebih cepat, seperti jantung yang menyambut sesuatu yang telah lama hilang.
 

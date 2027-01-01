@@ -43,13 +43,13 @@ Vess diam lama. Ketika ia berbicara, suaranya sangat pelan. "Heart of the World 
 
 Pada hari ketiga, Tobin menemukan mereka di ruangan bundar itu, dengan wajah yang pucat.
 
-"Kabar dari Rimbor," katanya, tanpa basa-basi, sambil duduk di lantai dan menggenggam lututnya. "Mata-mataku — pedagang yang masih setia padaku — mengirim surat. Surat itu sampai hari ini." Ia mengeluarkan selembar kertas yang kusut. "Kultus menangkap Hearthwarden muda itu. Liora. Mereka menahannya di benteng Order cabang timur — benteng yang seharusnya melindungi, tapi sekarang dijaga oleh orang-orang kultus yang menyamar sebagai penjaga."
+"Kabar dari Rimbor," katanya, tanpa basa-basi, sambil duduk di lantai dan menggenggam lututnya. "Mata-mataku — pedagang yang masih setia padaku — mengirim surat. Surat itu sampai hari ini." Ia mengeluarkan selembar kertas yang kusut. "Kultus memindahkan Sir Corvan. Tubuhnya — hollow, masih hidup — ditahan di benteng Order cabang timur, benteng yang seharusnya melindungi, tapi sekarang dijaga oleh orang-orang kultus yang menyamar sebagai penjaga. Mereka menyebarkan kabar dengan sengaja: 'Prism, datang dan ambil dia.'"
 
 Arden bangkit berdiri. Scepter itu bergetar di tangannya — bergetar seperti jantung yang marah.
 
-"Kapan?"
+"Kapan surat ini ditulis?"
 
-"Lima hari lalu. Sejak malam kita kabur — mereka mengejarnya di jalan, dan mereka menangkapnya sebelum ia bisa keluar dari Rimbor." Tobin menatap Arden. "Mereka tidak membunuhnya. Itu yang aneh. Mereka menahannya hidup-hidup, dan mereka menyebarkan kabar: 'Prism, datang dan ambil dia.'"
+"Enam hari lalu, sejak malam kita kabur dari pesta. Mereka mengangkutnya malam itu juga, sebelum siapa pun sempat bertanya ke mana tubuh Amethyst itu pergi." Tobin menatap Arden. "Mereka tidak membunuhnya. Itu yang aneh. Mereka menahannya hidup-hidup sebagai umpan."
 
 "Itu jebakan," kata Sera, dengan suara yang datar.
 
@@ -57,7 +57,7 @@ Arden bangkit berdiri. Scepter itu bergetar di tangannya — bergetar seperti ja
 
 "Kau tidak bisa melawan kultus sendirian—"
 
-"Aku tidak sendirian." Arden menatap mereka satu per satu — Tobin, Sera, Bram, dan Vess yang berdiri di samping pintu dengan tongkat kristalnya. "Aku punya kalian. Dan aku punya Scepter ini. Dan aku punya satu hal yang tidak dimiliki kultus: aku tahu bahwa Liora akan melakukan hal yang sama untukku."
+"Aku tidak sendirian." Arden menatap mereka satu per satu — Tobin, Sera, Bram, Liora, dan Vess yang berdiri di samping pintu dengan tongkat kristalnya. "Aku punya kalian. Dan aku punya Scepter ini. Dan Corvan mempertaruhkan segalanya supaya aku sampai ke reruntuhan ini. Aku tidak akan membiarkannya menjadi cangkang di benteng kultus."
 
 Bram mengangkat palunya. "Kapan kita berangkat?"
 
@@ -87,11 +87,9 @@ Arden berjalan melewati gerbang yang roboh, dengan Scepter of the Dawn di tangan
 
 "Kita bisa mengembalikan mereka." Arden mengangkat Scepter itu — dan menarik.
 
-Melalui Scepter, jangkauannya meluas. Ia tidak lagi melihat hanya Hearth yang ada di dekatnya — ia melihat seluruh benteng: ratusan Hearth, ratusan nyala api, dan di antara semuanya, satu nyala yang ia kenal. Biru. Dalam. Mantap, meskipun redup.
+Melalui Scepter, jangkauannya meluas. Ia tidak lagi melihat hanya Hearth yang ada di dekatnya — ia melihat seluruh benteng: ratusan Hearth, ratusan nyala api, dan di antara semuanya, satu nyala yang ia kenal. Amethyst yang dalam, kini tinggal bara. *Corvan.*
 
-*Liora.*
-
-"Ia di menara barat," bisik Arden. "Masih hidup. Masih utuh. Mereka belum memakannya."
+"Ia di bawah," bisik Arden. "Masih hidup. Mereka belum menghabisinya."
 
 Ia menutup matanya — dan menarik lebih dalam.
 
@@ -99,39 +97,19 @@ Satu per satu, sliver-sliver melayang kembali ke penjaga-penjaga hollow itu. Sat
 
 "Kau... kau mengembalikannya," bisik salah satu dari mereka, menatap Arden dengan mata yang penuh keajaiban. "Aku ingat sekarang. Aku ingat semuanya. Aku ingat malam mereka mengambil—"
 
-"Tenang," kata Arden, yang wajahnya pucat — mengembalikan begitu banyak sliver sekaligus menguras tenaganya, bahkan dengan Scepter. "Kau aman sekarang. Kau harus keluar dari benteng ini. Bawa yang lain."
+"Tenang," kata Arden, yang wajahnya pucat — mengembalikan begitu banyak sliver sekaligus menguras tenaganya, bahkan dengan Scepter. Di dadanya, angka itu bergeser lagi, melewati batas yang selama ini hanya ia lihat pada orang lain: Level 19. Level 20. Lalu **Level 22 — Silver.** "Kau aman sekarang. Kau harus keluar dari benteng ini. Bawa yang lain."
 
 "Apa yang akan kau lakukan?"
 
-"Ada seseorang yang menungguku di menara barat."
+"Ada seseorang yang menungguku di bawah."
 
----
-
-Menara barat dijaga oleh dua penjaga yang tidak hollow — Hearth mereka bersinar penuh, dan mereka menatap Arden dengan senyum yang tidak ramah.
-
-"Prism kecil," kata yang pertama, dengan suara yang rendah. "Kami sudah menunggumu."
-
-"Kau tahu," kata Arden, "semua orang bilang begitu akhir-akhir ini."
-
-Ia tidak menunggu mereka menyerang. Dengan Scepter itu, ia mengangkat tangannya — dan menarik.
-
-Kedua penjaga itu tersentak. Hearth mereka berdenyut — bukan dicuri, tetapi *ditekan*: Arden tidak mengambil level mereka, tetapi ia menahan Hearth mereka di tempat, membuat mereka tidak bisa menggerakkan kaki mereka, tidak bisa mengangkat senjata mereka. Bukan kekuatan yang menyerang — kekuatan yang *menahan*.
-
-"Jangan khawatir," kata Arden, berjalan melewati mereka. "Itu hanya sementara. Kalian akan bebas dalam beberapa menit."
-
-Di dalam ruangan di belakang pintu, Liora duduk di lantai batu, dengan tangan terikat di belakang punggungnya dan mulut yang dibekukan dengan kain. Wajahnya pucat, dan matanya — matanya bersinar ketika melihat Arden.
-
-"Aku datang," kata Arden, berlutut di sampingnya dan membuka ikatannya. "Maaf, aku lama."
-
-Liora tidak bisa berbicara — mulutnya masih dibekukan. Tetapi ketika ikatan di tangannya terlepas, ia meraih kerah Arden dan menariknya ke dalam pelukan — pelukan yang erat, yang bergetar, yang berbicara lebih dari seribu kata.
-
-"Aku tahu," bisik Arden, dengan suara yang pecah. "Aku tahu. Aku di sini. Aku tidak akan pergi lagi."
+Liora, yang sejak tadi meminjamkan Hearth-nya untuk menstabilkan para penjaga yang baru pulih, berdiri di sampingnya. "Kita turun bersama," katanya. "Kalau Corvan masih punya sliver, aku ingin ada di sana ketika ia membuka mata."
 
 ---
 
 Di ruang bawah tanah benteng itu, mereka menemukan sesuatu yang tidak mereka duga: Corvan.
 
-Kapten Order itu duduk di sudut ruangan batu, dengan rantai di pergelangan tangan dan kakinya, dan mata yang menatap kosong ke dinding. Ia masih hidup — napasnya masih ada, dadanya masih naik-turun — tetapi tidak ada apa pun di balik matanya. Hearth-nya kosong.
+Ksatria Order itu duduk di sudut ruangan batu, dengan rantai di pergelangan tangan dan kakinya, dan mata yang menatap kosong ke dinding. Ia masih hidup — napasnya masih ada, dadanya masih naik-turun — tetapi tidak ada apa pun di balik matanya. Hearth-nya kosong.
 
 "Hollow," bisik Liora, berdiri di samping Arden. "Mereka memakannya."
 
@@ -155,9 +133,9 @@ Ia meraba dadanya dengan tangan yang gemetar, dan mengeluarkan sesuatu dari bali
 
 "Medali Scepter," bisik Corvan. "Tanda para penjaga rahasia. Order menyimpannya — satu untuk setiap Scepter yang tersembunyi. Aku adalah penjaga Eastern Scepter selama dua puluh tahun, dan aku menyembunyikannya di reruntuhan Vael, di tempat yang tidak akan pernah ditemukan kultus." Ia menatap Arden. "Sekarang, kau yang jaga rahasia itu. Scepter sudah milikmu. Dan rahasia itu —" ia menekan medali itu ke tangan Arden, "— sekarang milikmu juga."
 
-"Kapten—"
+"Sir Corvan—"
 
-"Corvan." Suara kapten tua itu lemah, tetapi tegas. "Panggil aku Corvan. Aku sudah tidak layak menyandang gelar Kapten lagi. Aku menghabiskan tiga puluh tahun membela kebohongan. Aku menulis ulang laporan. Aku menutup mata. Aku mengorbankan Hearth atas nama keseimbangan — dan setiap pengorbanan itu memberi Hollow King kekuatan." Ia menatap Arden dengan mata yang basah. "Aku tidak bisa menebusnya. Tapi aku bisa memastikan bahwa kau tahu kebenaran — semua kebenaran — sebelum kau berjalan ke jalan yang sama."
+"Corvan saja." Suara ksatria tua itu lemah, tetapi tegas. "Aku sudah tidak layak menyandang gelar apa pun lagi. Aku menghabiskan tiga puluh tahun membela kebohongan. Aku menulis ulang laporan. Aku menutup mata. Aku mengorbankan Hearth atas nama keseimbangan — dan setiap pengorbanan itu memberi Hollow King kekuatan." Ia menatap Arden dengan mata yang basah. "Aku tidak bisa menebusnya. Tapi aku bisa memastikan bahwa kau tahu kebenaran — semua kebenaran — sebelum kau berjalan ke jalan yang sama."
 
 "Aku tahu," kata Arden, menggenggam tangan Corvan. "Vess sudah memberitahuku."
 

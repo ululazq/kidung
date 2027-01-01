@@ -7,7 +7,7 @@ Pengadilan Vance Marlowe berlangsung di alun-alun utama Rimbor, di depan dua pul
 
 Vance tidak lagi terlihat seperti pahlawan. Ia memakai jubah penjara yang abu-abu, wajahnya pucat dan kusut, dan di matanya — mata yang pernah bersinar seperti matahari — sekarang hanya ada kekosongan. Level 2. Hearth yang hampir padam. Pria yang pernah memegang sembilan ratus ribu level di dalam tubuhnya sekarang tidak lebih kuat dari seorang anak yang baru saja melewati Kindling.
 
-"Vance Marlowe," kata King Aldred, berdiri di atas panggung dengan jubah kerajaan yang sederhana, "kau dituduh mencuri level. Bukan satu level. Bukan sepuluh. Dua ratus ribu Hearth — hampir satu juta level — yang kau sedot dari rakyat kota ini dan kota-kota lain selama dua tahun terakhir. Bagaimana kau menjawab tuduhan ini?"
+"Vance Marlowe," kata King Aldred, berdiri di atas panggung dengan jubah kerajaan yang sederhana, "kau dituduh mencuri level. Bukan satu level. Bukan sepuluh. Dua ratus ribu Hearth — hampir satu juta level — yang kau sedot dari rakyat kota ini malam itu, dan dari desa-desa lain selama bertahun-tahun sebelumnya. Bagaimana kau menjawab tuduhan ini?"
 
 Vance mengangkat kepalanya. Untuk sesaat, ada sesuatu di matanya — kilatan kebanggaan lama, senyum yang pernah membuat seluruh aula merasa aman. Lalu kilatan itu padam.
 
@@ -19,7 +19,7 @@ Kerumunan itu bergemuruh. Kemarahan. Kebingungan. Sedikit — sangat sedikit —
 
 Keheningan mengisi alun-alun itu.
 
-Aldred menatapnya lama. Lalu ia berkata, dengan suara yang pelan tetapi tegas: "Kau dijatuhi hukuman pengasingan seumur hidup dari Rimbor. Kau akan pergi ke utara, ke tanah yang tidak dihuni, dan kau akan menghabiskan sisa hidupmu tanpa level, tanpa nama, tanpa siapa pun yang mengenalmu. Itu hukumannya."
+Aldred menatapnya lama. Lalu ia berkata, dengan suara yang pelan tetapi tegas: "Kau dijatuhi hukuman pengasingan seumur hidup dari Rimbor — jauh dari utara, jauh dari Heart of the World. Kau akan bekerja di tambang selatan di bawah pengawasan Order yang direformasi, tanpa level, tanpa nama, tanpa siapa pun yang memujamu. Itu hukumannya."
 
 Vance menundukkan kepalanya. "Terima kasih," bisiknya — dan mungkin ia benar-benar bersyukur.
 
@@ -35,7 +35,7 @@ Ia membuka kebenaran Order.
 
 Ia mengangkat tangan, dan Scepter of the Dawn bersinar di tangannya.
 
-"Order of the Sealed — ordo yang melindungi kalian, ordo yang kalian percaya — telah menyimpan satu rahasia selama ribuan tahun: bahwa sistem ini, sistem level yang menjaga dunia kita, membutuhkan pengorbanan. Satu Scepter harus dikorbankan setiap generasi — satu Hearth yang tidak bersalah, dikorbankan atas nama keseimbangan."
+"Order of the Seal — ordo yang melindungi kalian, ordo yang kalian percaya — telah menyimpan satu rahasia selama ribuan tahun: bahwa sistem ini, sistem level yang menjaga dunia kita, membutuhkan pengorbanan. Setiap generasi, satu pemegang Scepter harus dikorbankan — satu Hearth yang tidak bersalah, dikosongkan atas nama keseimbangan segel."
 
 Kerumunan itu berubah menjadi riuh. Ketakutan. Kemarahan. Ketidakpercayaan.
 
@@ -57,7 +57,7 @@ Keheningan yang dalam mengisi alun-alun itu.
 
 Malam itu, King Aldred menandatangani Hearth Decree di ruang kerja istana, dengan Arden dan Vess sebagai saksi.
 
-"Dekrit Hearth," kata Aldred, membacakan gulungan itu dengan suaranya yang lelah tetapi tegas. "Pertama: pencurian level adalah kejahatan tertinggi kerajaan, setara dengan pembunuhan — karena ia membunuh bagian dari seseorang tanpa membunuh tubuhnya. Kedua: Prism dilindungi oleh mahkota; siapa pun yang melukai Prism akan diadili di hadapan raja. Ketiga: Order of the Sealed akan direformasi — catatannya dibuka untuk umum, ritual-ritual rahasianya dihentikan, dan setiap Hearthwarden akan bersumpah untuk tidak pernah menyembunyikan kebenaran lagi."
+"Dekrit Hearth," kata Aldred, membacakan gulungan itu dengan suaranya yang lelah tetapi tegas. "Pertama: pencurian level adalah kejahatan tertinggi kerajaan, setara dengan pembunuhan — karena ia membunuh bagian dari seseorang tanpa membunuh tubuhnya. Kedua: Prism dilindungi oleh mahkota; siapa pun yang melukai Prism akan diadili di hadapan raja. Ketiga: Order of the Seal akan direformasi — catatannya dibuka untuk umum, ritual-ritual rahasianya dihentikan, dan setiap Hearthwarden akan bersumpah untuk tidak pernah menyembunyikan kebenaran lagi."
 
 Ia meletakkan pena, dan menatap Arden. "Ada satu hal lagi."
 
@@ -129,7 +129,7 @@ Di jantung dunia — di kedalaman yang tidak bisa dijangkau siapa pun — segel 
 
 Arden terbangun di tengah malam, dengan Scepter yang hangat di sisi tempat tidurnya, dan merasakan getaran itu melalui tulang-tulangnya.
 
-"Kau merasakannya juga?" bisik Liora, yang terbangun di sampingnya.
+"Kau merasakannya juga?" bisik Liora dari ambang pintu — kamar bersebelahan, dan ia pun terbangun oleh getaran yang sama.
 
 "Ya." Arden menatap ke arah utara, ke arah kegelapan, ke arah tempat getaran itu berasal. "Sesuatu sedang menghitung hari."
 

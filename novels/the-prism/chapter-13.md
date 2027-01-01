@@ -25,7 +25,7 @@ Bram mengangkat palunya. "Cukup banyak. Aku bisa melakukannya."
 
 Ia menghantam jarum pertama — dan bunyinya seperti lonceng yang pecah. Cahaya merah itu berkedip, meredup, dan mati. Di atas, di permukaan, seorang wanita yang sedang jatuh di jalan berhenti jatuh — ia meraih dadanya, menatap tangannya sendiri dengan bingung, dan perlahan, warna kembali ke wajahnya.
 
-"Itu bekerja," bisik Liora, yang berdiri di samping Arden dengan Sight yang terbuka. "Setiap jarum yang hancur menghentikan pengurasan satu Hearth."
+"Itu bekerja," kata Sera. "Setiap jarum yang hancur menghentikan pengurasan satu Hearth."
 
 "Bagus." Bram menghantam jarum kedua. Lalu ketiga. Lalu keempat — dan setiap hantaman itu seperti denyut nadi yang kembali, satu per satu, ke kota yang sedang sekarat.
 
@@ -39,7 +39,7 @@ Mereka bergerak di bawah kota selama berjam-jam — melalui lorong yang gelap, m
 
 "Tidak tahu. Belum pernah mencoba." Arden menutup matanya, menggenggam Scepter itu, dan menarik.
 
-Melalui Scepter, ia merasakan aliran itu — sungai energi yang mengalir ke atas, ke menara, ke Vance. Ia merasakan Hearth-hanya — bukan energi tanpa nama, tetapi *orang*: seorang tukang roti yang bangun setiap pagi sebelum fajar, seorang gadis yang baru saja belajar berjalan, seorang prajurit tua yang masih menghafal wajah anaknya. Mereka bukan angka. Mereka bukan level. Mereka adalah orang-orang.
+Melalui Scepter, ia merasakan aliran itu — sungai energi yang mengalir ke atas, ke menara, ke Vance. Ia merasakan Hearth mereka — bukan energi tanpa nama, tetapi *orang*: seorang tukang roti yang bangun setiap pagi sebelum fajar, seorang gadis yang baru saja belajar berjalan, seorang prajurit tua yang masih menghafal wajah anaknya. Mereka bukan angka. Mereka bukan level. Mereka adalah orang-orang.
 
 "Aku tidak bisa membiarkan ini," bisik Arden, dan ia menarik balik.
 
@@ -89,9 +89,9 @@ Ia menarik — dan warna-warna asing itu keluar dari pemimpin enforcer itu seper
 
 "Kalau begitu," kata Arden, "aku akan menjadi orang pertama yang membuatnya kalah."
 
-Di dalam dadanya, Hearth-nya berdenyut — dan naik. Level 25. Level 26.
+Di dalam dadanya, Hearth-nya berdenyut — dan naik dari Level 22. Level 25. Level 26.
 
-"Deeds di tengah bahaya," bisik Liora, yang telah mengejar mereka ke bawah kota. "Sistem mencatatnya."
+"Deeds di tengah bahaya," kata Bram. "Sistem mencatatnya."
 
 "Atau mungkin," kata Arden, "sistem mencatat bahwa aku melakukan hal yang benar."
 
@@ -107,7 +107,7 @@ Sebelum mereka melanjutkan, Arden berhenti di samping sebuah jarum yang masih ut
 
 "Kita selalu punya waktu untuk lima orang." Arden berlutut, menggenggam jarum itu, dan menarik dengan hati-hati — satu per satu, lima nyala api keluar dari aliran itu, dan ia mendorongnya ke atas, kembali ke pemiliknya, kembali ke rumah yang hangat di atas sana. "Lima orang yang tidak akan pernah tahu bahwa malam ini, mereka hampir kehilangan segalanya."
 
-"Dan mereka tidak akan pernah tahu bahwa kau menyelamatkan mereka," kata Liora, dengan suara yang pelan.
+"Dan mereka tidak akan pernah tahu bahwa kau menyelamatkan mereka," kata Sera, dengan suara yang pelan.
 
 "Itu bukan masalahnya." Arden berdiri, dengan wajah yang pucat tetapi tenang. "Masalahnya adalah mereka selamat. Sisanya tidak penting."
 
@@ -151,15 +151,15 @@ Old Mara melangkah keluar dari kegelapan.
 
 Ia tidak lagi terlihat seperti pelayan tua yang bungkuk. Ia berdiri tegak — sangat tegak, seperti pohon yang telah berdiri selama berabad-abad — dan wajahnya, wajah yang pernah hangat, sekarang terlihat seperti sesuatu yang telah menahan terlalu banyak hal terlalu lama. Matanya bersinar merah, dan di sekelilingnya, Hearth-nya — Hearth yang berisi ribuan warna, ribuan nyala api yang berkelahi — berdenyut dengan kekuatan yang hampir mustahil.
 
-"Diamond," bisik Liora, yang baru saja tiba di belakang Arden. "Ia Diamond. Level delapan puluh — tidak, lebih. Aku tidak bisa membaca levelnya. Ia telah meminum terlalu banyak."
+"Diamond," bisik Arden. "Mendekati level delapan puluh — batas atas Diamond. Aku tidak bisa membaca angka pastinya. Ia telah meminum terlalu banyak."
 
 "Kau datang," kata Mara, dengan suara yang sekarang berbeda — lebih dalam, lebih tua, seperti suara yang telah berbicara selama empat ratus tahun. "Aku tahu kau akan datang. Prism selalu datang ke pusat ritual. Itulah yang membuat kalian mudah diprediksi — dan mudah dikalahkan."
 
 "Aku tidak datang untuk dikalahkan," kata Arden.
 
-"Semua Prism bilang begitu." Mara tersenyum — senyum yang mengerikan, senyum yang telah menyaksikan ribuan Prism gagal. "Dan semua Prism mati di tempat yang sama: di hadapan mahkota, dengan keyakinan bahwa kebaikan akan menang. Kebaikan tidak pernah menang, Arden. Kebaikan hanya bertahan — cukup lama untuk dikalahkan."
+"Prism yang terakhir pun bilang begitu." Mara tersenyum — senyum yang mengerikan. "Dan ia mati di tempat yang sama: di hadapan mahkota, dengan keyakinan bahwa kebaikan akan menang. Kebaikan tidak pernah menang, Arden. Kebaikan hanya bertahan — cukup lama untuk dikalahkan."
 
-Arden menggenggam Scepter itu erat. Di belakangnya, Liora, Bram, dan Sera berdiri — dan di atas, di permukaan, ribuan orang menunggu, dengan Hearth yang hampir habis, dengan harapan yang hampir padam.
+Arden menggenggam Scepter itu erat. Di belakangnya, Bram dan Sera berdiri; jauh di atas mereka, di permukaan, Liora menjaga kota yang jatuh satu per satu — dan di atas, di permukaan, ribuan orang menunggu, dengan Hearth yang hampir habis, dengan harapan yang hampir padam.
 
 "Kali ini," kata Arden, "kebaikan punya senjata."
 

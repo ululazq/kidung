@@ -5,7 +5,7 @@ chapter: 16
 
 Satu tahun kemudian, Arden Ash masih menghitung.
 
-Ia menghitung di pagi hari, ketika ia dan Liora bangun di bawah langit yang masih gelap. Ia menghitung di siang hari, ketika mereka berjalan dari desa ke desa, dengan Scepter of the Dawn yang menggantung di punggungnya. Ia menghitung di malam hari, ketika api unggun mereka menyala dan Liora tertidur di sampingnya, dengan kepalanya di bahunya.
+Ia menghitung di pagi hari, ketika ia dan Liora bangun di perkemahan mereka di bawah langit yang masih gelap. Ia menghitung di siang hari, ketika mereka berjalan dari desa ke desa, dengan Scepter of the Dawn yang menggantung di punggungnya. Ia menghitung di malam hari, ketika api unggun mereka menyala dan Liora tertidur di sampingnya, dengan kepalanya bersandar di bahunya di dekat api.
 
 Tetapi angka-angka yang ia hitung telah berubah.
 
@@ -35,11 +35,23 @@ Arden menatapnya lama. "Kau berubah, Tobin."
 
 "Aku menjadi lebih pintar," koreksi Tobin, dengan senyum yang kembali lebar. "Jual beli jauh lebih menguntungkan daripada berjudi. Dan kalian berdua —" ia menunjuk Arden dan Liora dengan tusuk gigi, "— adalah pelanggan terbaikku. Karena kalian tidak pernah membayar dengan uang. Kalian membayar dengan cerita. Dan cerita, di pasar, lebih berharga daripada emas."
 
-Sebelum mereka masuk, Tobin memberi mereka kabar dari teman-teman lama. Bram, kata Tobin, telah kembali ke pegunungan barat, menjaga daerah yang dulu desanya berdiri — dan setiap kali ada kultus yang mencoba menanam jarum baru di tanah itu, ia menghancurkannya dengan palu yang ia pinjam. Sera sedang berburu jejak hollow di selatan, bersama dua Sil'vael muda yang ia latih sebagai pelacak. Vess telah meninggalkan reruntuhan Vael untuk pertama kalinya dalam ribuan tahun — dan sekarang berdiri di Rimbor, sebagai penasihat kerajaan, mengajarkan hal-hal yang telah lama dilupakan.
+Sebelum mereka masuk, Tobin memberi mereka kabar dari teman-teman lama. Bram, kata Tobin, telah kembali ke pegunungan barat, menjaga daerah yang dulu desanya berdiri — dan setiap kali ada kultus yang mencoba menanam jarum baru di tanah itu, ia menghancurkannya dengan palunya sendiri. Sera sedang berburu jejak hollow di selatan, bersama dua Sil'vael muda yang ia latih sebagai pelacak. Vess telah meninggalkan reruntuhan Vael untuk pertama kalinya dalam ribuan tahun — dan sekarang berdiri di Rimbor, sebagai penasihat kerajaan, mengajarkan hal-hal yang telah lama dilupakan.
 
 "Kalian semua baik-baik saja," kata Arden, dengan nada yang lebih hangat dari yang ia maksudkan.
 
 "Kami semua sibuk," kata Tobin. "Itu lebih baik daripada baik-baik saja. Orang yang sibuk tidak punya waktu untuk takut."
+
+Dan di gerbang itu juga, seseorang menunggu yang membuat Arden berhenti berjalan.
+
+Harlan Ash berdiri dengan kapak di bahu dan Barley yang sudah tua di kakinya — lebih kurus dari yang Arden ingat, rambutnya lebih putih, tetapi matanya hidup. Di belakangnya, Wil tertawa sambil membagikan roti, dan Pip yang kini lebih tinggi melambai. Ketika aliran pengembalian berbalik di Rimbor, timbunan Vance ikut pulang ke Fallowmere; desa itu mendapatkan kembali Hearth-nya, dan Harlan mendapatkan kembali namanya, ingatannya, dan anaknya.
+
+"Kau pulang," kata Harlan.
+
+"Aku pulang, Ayah." Arden mengeluarkan medali tua dari sakunya dan meletakkannya di telapak tangan ayahnya. "Ini milik Ayah. Aku hanya meminjamnya untuk perjalanan."
+
+Harlan menutup jari-jarinya di atas medali itu, lalu — setelah lama — mengembalikannya ke tangan Arden. "Simpan. Medali itu sudah melihat lebih banyak bersamamu daripada bersamaku. Tapi malam ini kau makan di rumah, Nak. Ibumu sudah menunggu sejak pagi, dan ia tidak menerima alasan soal desa berikutnya."
+
+Di samping Arden, Liora tersenyum. Angka di atas bahunya kini terbaca jelas bagi Arden: **Level 24. Silver. Hearthwarden** — naik setahun penuh dari desa ke desa, deed demi deed yang jujur. Dan ketika Arden, iseng, membaca Hearth-nya sendiri, ia menemukan hal yang belum pernah ia lihat di sana: bersih. Tanpa retakan. Tanpa warna asing. Seperti Hearth Liora pada hari pertama mereka bertemu.
 
 Ladang-ladang yang dulu kering sekarang hijau, dengan gandum yang bergoyang di bawah angin. Rumah-rumah yang dulu kosong sekarang berasap dari cerobongnya, dengan suara anak-anak yang tertawa di halaman. Pasar yang dulu sunyi sekarang ramai, dengan para pedagang yang berteriak menawarkan barang dagangan mereka.
 
@@ -49,21 +61,21 @@ Ladang-ladang yang dulu kering sekarang hijau, dengan gandum yang bergoyang di b
 
 "Bisakah kau melihatnya? Hearth mereka?"
 
-Arden membuka Sight-nya — dan melihat. Hearth-hanya bersinar. Tidak semua — beberapa masih redup, masih menyembuhkan, masih mengingat luka yang pernah mereka alami. Tetapi sebagian besar bersinar — terang, hangat, hidup.
+Arden membuka Sight-nya — dan melihat. Hearth mereka bersinar. Tidak semua — beberapa masih redup, masih menyembuhkan, masih mengingat luka yang pernah mereka alami. Tetapi sebagian besar bersinar — terang, hangat, hidup.
 
 Dan di antara mereka, satu Hearth yang berbeda.
 
-Arden menoleh, mengikuti cahaya itu — dan ia melihat seorang anak laki-laki berusia sekitar delapan tahun, yang sedang duduk di pinggir sumur desa, menatap tangannya sendiri dengan mata yang bingung.
+Arden menoleh, mengikuti cahaya itu — dan ia melihat seorang anak laki-laki berusia dua belas tahun — baru saja melewati Kindling-nya, yang sedang duduk di pinggir sumur desa, menatap tangannya sendiri dengan mata yang bingung.
 
-Arden mengenal wajah itu. Itu adalah wajah yang ia lihat dalam mimpi — wajah anak yang baru saja melewati Kindling, yang batu Kindling-nya tidak bersinar, tidak bergetar, tidak membaca apa pun.
+Arden mengenal wajah itu. Itu adalah wajah yang ia lihat dalam mimpi — wajah anak yang baru saja melewati Kindling dan merasa batu itu gagal membacanya.
 
-Anak itu. Dirinya sendiri. Dua belas tahun yang lalu.
+Anak itu. Dirinya sendiri, setahun yang lalu.
 
 "Kau baik-baik saja?" tanya Arden, duduk di sampingnya.
 
 Anak itu menatapnya, dan matanya — mata yang belum belajar menyembunyikan apa pun — penuh dengan kebingungan. "Kindling-ku gagal," katanya, dengan suara yang kecil. "Batu itu tidak membaca apa pun. Aku tidak punya level. Aku tidak punya class. Orang tuaku bilang tidak apa-apa, tetapi aku tahu mereka khawatir."
 
-Arden menatap anak itu, dan untuk sesaat, dua belas tahun terasa seperti satu hari.
+Arden menatap anak itu, dan untuk sesaat, setahun terasa seperti satu hari.
 
 "Kau tahu apa yang tidak bisa dilakukan batu Kindling?" katanya pelan. "Ia tidak bisa membaca hal-hal yang belum terjadi. Level yang belum kau dapatkan. Class yang belum kau temukan. Orang-orang yang akan kau selamatkan. Batu itu hanya bisa membaca apa yang sudah ada — dan kau, bocah, masih terlalu besar untuk dimuat di dalam batu."
 
@@ -87,13 +99,13 @@ Arden diam lama. Lalu ia tersenyum — senyum yang pelan, senyum yang memahami. 
 
 ---
 
-Malam itu, mereka berkemah di bukit di sebelah timur Fallowmere — bukit yang sama tempat Arden berdiri pada malam setelah Kindling-nya, menatap desa yang tidak tahu bahwa ia telah dilahirkan kembali.
+Malam itu, mereka berkemah di bukit di sebelah timur Fallowmere — bukit yang sama tempat Arden menoleh untuk terakhir kalinya saat melarikan diri, menatap desa yang terbakar.
 
 Angin bertiup pelan, membawa bau gandum yang matang dan asap dari cerobong-cerobong desa yang hidup. Di kejauhan, lampu-lampu rumah berkedip satu per satu, seperti bintang yang turun ke bumi untuk beristirahat.
 
-"Kau ingat malam pertama kita di sini?" tanya Arden, tanpa menoleh.
+"Kau ingat malam kita lari dari sini?" tanya Arden, tanpa menoleh.
 
-"Malam kita menemukan desa itu kosong?" Liora duduk di sampingnya. "Aku ingat. Kau tidak berbicara selama berjam-jam. Aku pikir kau sedang menghitung."
+"Malam ayahmu menghadang Vance?" Liora duduk di sampingnya. "Aku ingat. Kau tidak berbicara selama berjam-jam. Aku pikir kau sedang menghitung."
 
 "Aku menghitung." Arden menatap lampu-lampu itu. "Aku menghitung berapa banyak yang bisa kukembalikan sebelum aku berhenti. Aku menghitung berapa banyak yang harus kukorbankan untuk mengembalikan semuanya." Ia berhenti. "Aku salah soal satu hal, malam itu."
 
@@ -131,7 +143,7 @@ Bukan suara. Bukan angin. Sesuatu yang lebih dalam, yang datang dari arah jantun
 
 *"Prism."*
 
-Arden menegang. Scepter of the Dawn di sisi tempat tidurnya berdenyut — hangat, waspada.
+Arden menegang. Scepter of the Dawn di sisi alas tidurnya berdenyut — hangat, waspada.
 
 *"Kau mengembalikan semuanya,"* bisik suara itu, dari utara, dari kegelapan, dari kedalaman yang paling dalam. *"Kau mengambil kembali semua yang diambil. Kau membuat sistem ini bersih — lebih bersih daripada yang pernah ada selama ribuan tahun. Dan kau tahu apa artinya itu?"*
 
@@ -153,7 +165,7 @@ Arden menatap ke utara, ke arah kegelapan, ke arah tempat bisikan itu berasal. L
 
 "Salah soal apa?" tanya Liora, dengan suara yang pelan.
 
-"Ia bilang ia menguasai menunggu." Arden menggenggam medali ayahnya yang tergantung di lehernya — medali perak yang telah menjadi milik seorang pria yang percaya pada angka, dan yang sekarang menjadi milik pria yang percaya pada manusia. "Tapi aku sudah menghabiskan seluruh hidupku untuk menunggu hal yang sama — menunggu untuk menjadi cukup kuat, menunggu untuk menemukan jawaban, menunggu untuk mengembalikan apa yang telah hilang. Dan aku sudah belajar bahwa menunggu bukanlah kekuatan. Menunggu hanyalah cara untuk menyembunyikan ketakutan."
+"Ia bilang ia menguasai menunggu." Arden menggenggam medali ayahnya yang tergantung di lehernya — medali tua yang telah menjadi milik seorang pria yang percaya pada angka, dan yang sekarang menjadi milik pria yang percaya pada manusia. "Tapi aku sudah menghabiskan seluruh hidupku untuk menunggu hal yang sama — menunggu untuk menjadi cukup kuat, menunggu untuk menemukan jawaban, menunggu untuk mengembalikan apa yang telah hilang. Dan aku sudah belajar bahwa menunggu bukanlah kekuatan. Menunggu hanyalah cara untuk menyembunyikan ketakutan."
 
 Ia berdiri, dengan Scepter of the Dawn di tangannya, dengan medali ayahnya di dadanya, dengan Liora di sampingnya — dan untuk pertama kalinya, ia tidak merasa seperti anak yang menunggu dunia untuk mengizinkannya.
 

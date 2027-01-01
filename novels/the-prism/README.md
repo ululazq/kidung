@@ -15,13 +15,13 @@ language: "Indonesian"
 
 # The Prism
 
-> **Status: Complete** — 16 bab · ±31.000 kata
+> **Status: Complete** — 16 bab · ±32.000 kata
 
 ## Sinopsis
 
 Di dunia **Auren**, sistem **Ascent** bekerja seperti permainan: setiap makhluk lahir dengan **Hearth**, dan Kindling mengungkap level serta class. Level naik hanya dari deeds yang jujur — dan sistem tidak bisa dibohongi.
 
-**Arden Ash** (16) membangkitkan Level 1 Iron, Swordarm — ditertawakan satu desa. Tapi ia melihat angka di balik semua orang, dan ketika pahlawan populer **Vance Marlowe** "menyelamatkan" desanya, Arden melihat kebenaran yang tidak boleh dilihat siapa pun: retakan di Hearth Vance — karena Vance meminum Hearth orang.
+**Arden Ash** (12) membangkitkan Level 1 Iron, Swordarm — ditertawakan satu desa. Tapi ia melihat angka di balik semua orang, dan ketika pahlawan populer **Vance Marlowe** "menyelamatkan" desanya, Arden melihat kebenaran yang tidak boleh dilihat siapa pun: retakan di Hearth Vance — karena Vance meminum Hearth orang.
 
 **The Prism** adalah novel pertama universe Auren: kisah tentang kelas yang lahir untuk memperbaiki sistem — yang tidak bisa mencuri, hanya mengembalikan. Dari Fallowmere yang hollow sampai **Hollow Night** di Rimbor, bersama **Liora** sang Hearthwarden (satu-satunya Hearth yang bersih di matanya), pedagang Hearthkin **Tobin**, dan sekutu dari semua ras, Arden harus naik level demi level — dan menemukan bahwa kekuatan sejati bukan level, melainkan siapa yang kau percaya.
 

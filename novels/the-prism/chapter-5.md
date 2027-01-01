@@ -57,7 +57,7 @@ Bukan pertemuan yang mulia — Tobin menabrak Arden dari belakang, menjatuhkan s
 
 "Arden."
 
-"Arden. Nama yang bagus untuk petani." Tobin menatap Arden — menatap dengan mata yang berkilau, dan Arden menyadari, dengan kejutan, bahwa Tobin adalah **Seer**. "Level 3, Iron, Swordarm. Dan kau berjalan seperti orang yang sedang melarikan diri." Ia memiringkan kepala. "Jangan khawatir — aku tidak akan tanya. Tapi aku akan bilang satu hal: di Rimbor, orang level rendah yang berjalan seperti buronan biasanya mati muda. Kecuali mereka punya teman."
+"Arden. Nama yang bagus untuk petani." Di belakang gerobaknya, seekor kuda gerobak tua mengunyah jerami dengan tenang — Nibble, kata Tobin kemudian, satu-satunya mitra dagang yang tidak pernah menipunya. Tobin menatap Arden — menatap dengan mata yang berkilau, dan Arden menyadari, dengan kejutan, bahwa Tobin adalah **Seer**. "Level 3, Iron, Swordarm. Dan kau berjalan seperti orang yang sedang melarikan diri." Ia memiringkan kepala. "Jangan khawatir — aku tidak akan tanya. Tapi aku akan bilang satu hal: di Rimbor, orang level rendah yang berjalan seperti buronan biasanya mati muda. Kecuali mereka punya teman."
 
 "Apakah itu tawaran?"
 
@@ -67,7 +67,7 @@ Arden menatap Hearthkin itu — Level 14, Bronze, class yang tidak bisa ia baca:
 
 "Aku punya cerita," katanya. "Tapi kau belum siap mendengarnya."
 
-"Bagus," kata Tobin, "karena aku tidak pernah siap mendengarkan apa pun. Ayo — aku kenal kedai yang menjual sup terbaik di Rimbor, dan aku butuh teman makan."
+"Bagus," kata Tobin, "karena aku tidak pernah siap mendengarkan apa pun. Ayo — aku kenal kedai yang menjual sup terbaik di Rimbor, dan aku butuh teman makan. Sambil jalan, akan kuceritakan gosip paling aneh musim ini: di Ashes Market, orang mulai berbisik soal level yang bisa dibeli. Level, Arden. Seperti membeli sepatu."
 
 ---
 
@@ -147,7 +147,7 @@ Liora berdiri di sampingnya, memandang kota yang sama. Untuk waktu yang lama, ia
 
 Liora menatapnya lama. Di cahaya lampu kota, wajahnya — wajah yang selalu tajam, yang selalu siap membalas — tampak lebih lembut, lebih muda, lebih dekat dengan gadis yang pernah meninggalkan desanya sendiri untuk menjadi Hearthwarden.
 
-"Karena kau satu-satunya orang yang pernah kulihat yang tidak menatap level-ku," katanya akhirnya. "Semua orang melihat Hearthwarden Level 17 dan melihat masa depan yang cerah. Kau melihat Hearth-ku — dan kau melihat bahwa ia bersih. Itu hal pertama yang pernah kau katakan padaku: bahwa Hearth-ku bersih. Tidak ada yang pernah memperhatikan itu. Semua orang hanya memperhatikan angkanya."
+"Karena kau satu-satunya orang yang pernah kulihat yang tidak menatap level-ku," katanya akhirnya. "Semua orang melihat Hearthwarden Level 17 dan melihat masa depan yang cerah. Kau melihat Hearth-ku — dan kau melihat bahwa ia bersih. Kau menatap Hearth-ku — dan kau melihat bahwa ia bersih, bukan sekadar membaca angkanya. Tidak ada yang pernah memperhatikan itu. Semua orang hanya memperhatikan angkanya."
 
 Arden tidak tahu harus menjawab apa. Di dalam dadanya, sesuatu bergerak — sesuatu yang tidak bisa ia jelaskan dengan angka.
 

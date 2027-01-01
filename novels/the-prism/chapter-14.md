@@ -13,7 +13,7 @@ Crown of the Hollow berputar di atas altar — semakin cepat, semakin cepat, sep
 
 "Aku tidak perlu mengalahkanmu," kata Arden. "Aku hanya perlu mengembalikan apa yang kau curi."
 
-"Prism." Mara tertawa — tawa yang mengerikan, tawa yang telah menyaksikan ribuan Prism mencoba hal yang sama. "Kau pikir kau yang pertama? Aku telah melihat Prism mencoba ini seratus kali. Mereka selalu mencoba mengembalikan. Dan mereka selalu mati — karena mengembalikan apa yang telah dimakan membutuhkan kekuatan, dan kekuatan mereka habis sebelum pengembalian itu selesai."
+"Prism." Mara tertawa — tawa yang mengerikan, tawa yang telah menyaksikan satu Prism mencoba hal yang sama. "Kau pikir kau yang pertama? Aku telah membaca kisah Prism yang mencoba ini, dan menyaksikan sendiri bagaimana yang terakhir mati sendirian. Ia mencoba mengembalikan sendirian. Dan ia mati — karena mengembalikan apa yang telah dimakan membutuhkan kekuatan, dan kekuatannya habis sebelum pengembalian itu selesai."
 
 "Kali ini berbeda," kata Arden.
 
@@ -63,7 +63,7 @@ Ia berdiri di tengah ritual, dengan tangan terbuka, menerima sembilan ratus ribu
 
 Di bawah kota, Mara berteriak. "Hentikan! Hentikan dia!" Ia melompat ke arah Arden, dengan tangan yang menyala merah — tetapi Bram berdiri di hadapannya, dengan palu yang besar, dan menghantam.
 
-"Mundur," kata Bram, dengan suara yang dalam. "Palu ini bukan milikku — aku meminjamnya dari desa yang kau hancurkan. Dan ia punya urusan yang belum selesai denganmu."
+"Mundur," kata Bram, dengan suara yang dalam. "Palu ini datang dari desa yang kau hancurkan. Dan ia punya urusan yang belum selesai denganmu."
 
 Sera bergerak di antara bayang-bayang, panahnya terbang ke arah Mara — tidak untuk membunuh, tetapi untuk mengalihkan, untuk membuatnya berhenti, untuk memberi Arden waktu. Dan Arden, dengan mata tertutup, dengan Scepter di tangannya, dengan Hearth Liora yang meminjamkan kekuatannya, terus bekerja.
 
@@ -79,7 +79,7 @@ Seorang anak laki-laki yang berhenti di tengah permainannya mulai tertawa lagi.
 
 Dan di puncak menara, Vance Marlowe berteriak.
 
-Levelnya mulai turun. Emerald 41. Gold 39. Gold 35. Ia merasakan setiap level meninggalkannya — setiap level yang ia curi, setiap nyala api yang ia minum, setiap kekuatan yang bukan miliknya — dan ia menjerit, mencengkeram dadanya, mencoba menahannya.
+Levelnya mulai turun dari Emerald 41 — angka yang baru ia capai malam itu, ketika ritual memberinya makan. Gold 39. Gold 35. Ia merasakan setiap level meninggalkannya — setiap level yang ia curi, setiap nyala api yang ia minum, setiap kekuatan yang bukan miliknya — dan ia menjerit, mencengkeram dadanya, mencoba menahannya.
 
 "Tidak! Tidak! Aku membayarnya! Aku menyelamatkan kota-kota! Aku—"
 
@@ -125,7 +125,7 @@ Dan mahkota itu — Crown of the Hollow, salinan yang menggantung di atas altar 
 
 Arden berdiri di tengah ruangan yang sekarang sunyi, dengan Scepter of the Dawn di tangannya yang gemetar.
 
-Aliran itu telah berbalik. Dua ratus ribu Hearth telah kembali ke pemiliknya — ia merasakannya, satu per satu, seperti ribuan lilin yang menyala di dalam kegelapan. Kota itu hidup kembali.
+Aliran itu telah berbalik. Dua ratus ribu Hearth Rimbor telah kembali ke pemiliknya — dan bersama mereka, timbunan lama Vance dan Mara ikut pulang ke pemilik asalnya, sejauh Fallowmere sekalipun — ia merasakannya, satu per satu, seperti ribuan lilin yang menyala di dalam kegelapan. Kota itu hidup kembali.
 
 Tetapi sesuatu yang lain terjadi.
 
@@ -133,7 +133,7 @@ Di dalam dadanya, Hearth-nya — nyala api yang telah menjadi jangkar untuk semu
 
 "Membalikkan aliran itu membutuhkan kekuatan," bisik Arden, merasakan hal itu, merasakan tubuhnya sendiri yang mulai kosong. "Semakin banyak yang kukembalikan, semakin banyak yang ditarik dariku. Seperti —" ia tersenyum lemah, "— seperti aku membayar untuk setiap nyala yang kukembalikan."
 
-"Arden!" Liora berlutut di sampingnya, meraih tangannya. "Hearth-mu — aku bisa melihatnya. Ia hampir—"
+Langkah kaki berlari menuruni lorong — Liora, yang meninggalkan permukaan begitu aliran berbalik, tiba di ruangan itu dan berlutut di sampingnya, meraih tangannya. "Hearth-mu — aku bisa melihatnya. Ia hampir—"
 
 "Hollow." Arden menyelesaikan kalimat itu untuknya, dengan suara yang pelan. "Aku tahu."
 

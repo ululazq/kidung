@@ -50,25 +50,25 @@
 **Status**: selesai
 - Ujian: tiga tahap — penaksiran, skill, duel. Stone of Sight dipakai di tahap penaksiran: semua peserta membaca level satu sama lain; Arden, tanpa batu, membaca *lebih dalam* — ia melihat retakan pada dua peserta (korban hollow ringan).
 - Tahap skill: Arden hampir gagal — satu-satunya skillnya adalah Sabit (skill bertani); ia "menyalin" jejak class lawan (Prism) dan menampilkan bentuknya — tidak sempurna, tapi cukup. Corvan menyaksikan dari tribun; wajahnya berubah.
-- Tahap duel: Arden (L4) melawan Silver muda (L21). Ia menang bukan dengan kekuatan — dengan membaca: ia melihat slot skill lawan, cooldown, dan satu retakan di tekniknya. Menang dengan trik yang jujur.
-- Setelah ujian: Corvan memanggil Arden. "Kau Prism." Arden mengaku. Corvan: "Kalau Order tahu, kau barang berharga — dan barang berharga selalu dicuri." Rahasia.
+- Tahap duel: Arden (L3) melawan Rowan Hale, Silver muda (L21). Ia menang bukan dengan kekuatan — dengan membaca: ia melihat slot skill lawan, cooldown, dan satu retakan di tekniknya. Menang dengan trik yang jujur.
+- Corvan sudah tahu Arden Prism sejak bab 4; dari tribun ia menegaskan pada Liora bahwa 900 penonton baru saja melihat Prism tanpa menyadarinya.
 - Penutup: di tribun, seorang pria berjubah mencatat nama Arden — dan pergi ke arah rumah Vance.
 
 **Bab 7 — Bintang yang Naik Terlalu Cepat**
 **Status**: selesai
-- Vance tiba di Rimbor sebagai pahlawan Timur; King Aldred memberinya gelar; kota merayakannya. Arden melihat Hearth Vance: **Gold 38, dan bertambah setiap minggu.**
+- Vance tiba di Rimbor sebagai pahlawan Timur; kota merayakannya. Arden melihat Hearth Vance: **Gold 38** (naik dari 35 dalam sebulan); di pesta pertamanya malam itu juga ia berbisik "Prism" ke Arden — ia sudah tahu sejak bab 3.
 - Arden + Tobin menyelidiki: setiap "penyelamatan" Vance diikuti hollowing — desa-desa, lalu kini *kelas bawah Rimbor*: pelayan istana "pensiun", kuli hilang, pengemis kosong.
 - Liora (Hearthwarden) merasakan Hearth kota menipis — mulai percaya Arden sepenuhnya. Konflik: Corvan melarang mereka menyentuh Vance ("ia dilindungi istana; Order mengawasinya").
 - Adegan romansa: Liora dan Arden di atap Order — "Kau bilang kau hanya percaya angka." "Aku mulai percaya yang lain." — jembatan.
-- Penutup: Vance mengundang "pahlawan muda Ujian Guild" — Arden — ke pestanya. Undangan yang tidak bisa ditolak.
+- Penutup: Liora berjanji menjadi saksi Hearth distrik bawah yang hilang.
 
 **Bab 8 — Voice of the Hollow (midpoint)**
 **Status**: selesai
-- Pesta Vance: semua elit Rimbor. Arden diundang; Vance ramah, penasaran. Di tengah pesta, **Old Mara** muncul — pelayan tua yang tersenyum. Arden membeku.
+- Pesta **kedua** Vance (tujuh hari setelah pesta pertama bab 7; Vance kini Gold 40): semua elit Rimbor. **Old Mara** muncul sebagai pelayan tua. Arden membeku.
 - Mara mengungkap: ia Voice of the Hollow; Hollow Cult bekerja untuk membangunkan Hollow King; ia tahu Arden Prism sejak Kindling (ia yang merusak batu Kindling supaya pembacaan tersembunyi).
 - Tawaran Mara: "Bantu kami — kau bisa mengembalikan level *pada siapa pun yang kami pilih*. Kami menawarkan kebebasan dari cap level. Hollow King membebaskan." Arden menolak.
-- Konfrontasi: Corvan datang — dan Mara hollowing Corvan (Amethyst 63 → hollow) di depan semua; Liora ditangkap kultus; Vance "menyelamatkan" pesta itu (drama publik — ia pura-pura melawan kultus).
-- Arden + Tobin kabur dari Rimbor dengan Scepter-tip: Corvan sempat berbisik: "Eastern Scepter... di reruntuhan..." — penutup: Arden berjanji kembali untuk Liora.
+- Konfrontasi: Mara hollowing Corvan (Amethyst 63 → hollow, **bukan mati**) di depan semua; percobaan menculik Liora gagal (setengah level terambil); Vance berpura-pura panik dan mengumumkan Corvan mati.
+- Arden + Liora + Tobin kabur dari Rimbor; Corvan sempat berbisik: "Eastern Scepter... di reruntuhan... Scepter of the Dawn..." — penutup: Arden berjanji kembali untuk kota itu.
 
 ## Babak III — Silver (bab 9–12)
 
@@ -76,7 +76,7 @@
 **Status**: selesai
 - Arden + Tobin melarikan diri ke utara (reruntuhan Vael). Di jalan, bertemu **Bram** (Durn Stonesinger, Gold 36, satu tangan) yang desanya dihollow kultus; dan **Sera** (Sil'vael Windrunner, Silver 28) yang melacak jejak hollow.
 - Rombongan menyelamatkan sebuah desa dari enforcer Cult yang menjual "level murah" — Arden mengembalikan sliver demi sliver; level naik ke 18 (Bronze).
-- Adegan romansa-jarak: Arden menulis surat (tidak terkirim) untuk Liora — kebiasaannya: angka; sekarang: nama.
+- Arden menulis surat yang tidak terkirim untuk Liora (yang tidur beberapa langkah darinya) — kebiasaannya: angka; sekarang: nama.
 - Penutup: mereka tiba di tepi Ruins of the Vael — dan sesuatu di dalam reruntuhan *memanggil* Arden (Hearth-nya berdenyut).
 
 **Bab 10 — Penjaga Reruntuhan**
@@ -90,15 +90,15 @@
 **Bab 11 — Pembebasan**
 **Status**: selesai
 - Arden mengambil Eastern Scepter (berat, hangat, "mendengarkan" Hearth-nya). Vess: Scepter menguatkan Prism — jangkauan pengembalian meluas.
-- Kabar dari Tobin (mata-mata di Rimbor): Liora ditahan di benteng Order cabang timur — kultus memakainya sebagai umpan.
-- Penyerbuan benteng: Bram menghancurkan gerbang (Stonesinger), Sera membersihkan menara, Arden mengembalikan sliver para penjaga yang hollow. Mereka menemukan Corvan — hidup tapi hollow, dipertahankan kultus sebagai tawar-menawar.
-- Corvan (hollow, suaranya lemah) menyerahkan "warisan" terakhir: "Scepter sudah milikmu... sekarang kau yang jaga rahasia itu." Ia menghembuskan napas terakhir dengan tenang. Liora dibebaskan — reunion emosional.
+- Kabar dari Tobin (mata-mata di Rimbor): tubuh Corvan yang hollow ditahan di benteng Order cabang timur — kultus memakainya sebagai umpan. (Liora tidak pernah ditangkap; ia ikut rombongan sejak bab 8.)
+- Penyerbuan benteng: Bram menghancurkan gerbang, Sera membersihkan menara, Arden mengembalikan sliver para penjaga yang hollow dan naik ke **Silver 22**. Mereka menemukan Corvan — hidup tapi hollow.
+- Corvan (sliver-nya dipulihkan Arden) menyerahkan medali perak penjaga Scepter: "Scepter sudah milikmu... sekarang kau yang jaga rahasia itu." Ia menghembuskan napas terakhir dengan tenang dan dikubur saat fajar.
 - Penutup: Liora melihat Scepter di tangan Arden: "Kau akan kembali ke Rimbor." "Kita akan kembali."
 
 **Bab 12 — Hollow Night**
 **Status**: selesai
-- Kembali ke Rimbor (level Arden 22 Silver). Kota tampak normal — tapi Arden melihat: Hearth bawah kota dipasangi "jarum" (penyedot) — kultus siap menguras seluruh kota sekaligus.
-- Rencana kultus terungkap lewat Tobin (mencuri surat kultus): **Hollow Night** — ritual besok malam saat kedua bulan sejajar; seluruh Rimbor (ratusan ribu Hearth) dikuras sekaligus untuk "membuka" Heart of the World.
+- Kembali ke Rimbor (level Arden 22 Silver). Kota tampak normal — tapi Arden melihat: 23.407 simpul "jarum" di bawah kota, bercabang ke 200.000 Hearth.
+- Rencana kultus terungkap lewat Tobin (mencuri surat kultus): **Hollow Night** — ritual besok malam saat kedua bulan sejajar; 200.000 Hearth / 900.000 level dikuras sekaligus lewat Vessel (Vance) di Menara Matahari menuju Heart of the World.
 - Arden + Liora + Bram + Sera menyusun rencana: hancurkan jarum-jarum, temui King Aldred (yang skeptis — "cerita hollow"), dan hentikan ritual.
 - King Aldred menolak percaya — sampai Liora, Hearthwarden, menunjukkan padanya Hearth kota yang menipis lewat ritual Hearthwarden. Aldred ragu-ragu.
 - Penutup: malam ritual tiba; bulan-bulan sejajar; di bawah kota, jarum-jarum menyala — **Hollow Night dimulai.**
@@ -109,13 +109,13 @@
 **Status**: selesai
 - Ritual berlangsung: Hearth kota ditarik lewat jarum — orang-orang jatuh di jalan, Hearth meredup. Cult merayakan; Vance (Emerald 41) berdiri di puncak menara sebagai "penerima".
 - Arden + rombongan bergerak di bawah kota: Bram menghancurkan jarum satu per satu; setiap jarum hancur = ribuan Hearth berhenti dikuras.
-- Arden menggunakan Prism + Scepter untuk *mengembalikan* sebagian Hearth di tengah ritual — pertarungan dengan para enforcer kultus; level Arden naik ke 25–26 (deeds di tengah bahaya).
-- Liora, di permukaan, memimpin warga sipil (Hearthwarden meminjamkan Hearth untuk menyembuhkan yang jatuh — legal, gratis).
+- Arden menggunakan Prism + Scepter untuk *mengembalikan* sebagian Hearth di tengah ritual (213 jarum ditangani sebelum enforcer datang) — pertarungan dengan para enforcer kultus; level Arden naik 22 → 25–26 (deeds di tengah bahaya).
+- Liora tetap di permukaan memimpin warga sipil (meminjamkan Hearth untuk yang jatuh — legal, gratis) dan membuka saluran dari atas di bab 14; ia baru turun setelah aliran berbalik.
 - Penutup: Arden mencapai pusat ritual — dan di sana, **Mara menunggu**, dan di belakangnya: **Crown of the Hollow** — salinan, bukan yang asli, tapi cukup untuk menguatkan kultus.
 
 **Bab 14 — The Return (klimaks)**
 **Status**: selesai
-- Konfrontasi penuh: Mara (Diamond hollow, 400 tahun, wujud asli — wanita tua yang membusuk karena terlalu banyak meminum) + Vance (Emerald 41). Arden level 26 tidak bisa menang dengan kekuatan.
+- Konfrontasi penuh: Mara (Diamond mendekati level 80, 400 tahun) di bawah kota + Vance (mencapai Emerald 41 saat ritual memberinya makan) di Menara Matahari. Arden level 26 tidak bisa menang dengan kekuatan.
 - Arden melakukan yang tak terduga: ia **mengembalikan semua sekaligus**. Dengan Scepter sebagai jangkar + Liora meminjamkan Hearth (tanpa rugi) + ratusan ribu Hearth kota yang mengenali pemiliknya — Arden "membuka" saluran pengembalian masal.
 - Semua Hearth curian kembali ke pemiliknya: Vance menyusut level demi level di depan publik (Emerald 41 → Gold → Bronze → **Level 2**) — massa yang tadinya memujanya menyaksikan kebenaran. Mara kehilangan 400 tahun curiannya — ia menua dalam hitungan detik dan hancur.
 - Biaya: Arden hampir hollow sendiri (saluran pengembalian menarik Hearth-nya) — tapi Liora + Tobin + Bram + Sera + warga yang dipulihkan "meminjamkan" deeds mereka — sistem mengakui pengembalian itu sendiri sebagai deed: **Arden naik ke Silver 28, utuh.**
@@ -131,7 +131,7 @@
 
 **Bab 16 — Hearth yang Berjalan (epilog)**
 **Status**: selesai
-- Satu tahun kemudian: Arden & Liora mengembara sebagai **Hearth Returner** — desa demi desa, mengembalikan sisa-sisa Hearth curian; Tobin jadi pemasok logistik (dan gosip); Bram & Sera kembali ke rumah masing-masing, menjaga daerahnya.
-- Mereka tiba di desa yang mereka pulihkan setahun lalu: panen hidup kembali; anak-anak Kindling normal. Arden melihat desa itu — dan melihat **Hearth-nya sendiri: bersih.**
+- Satu tahun kemudian: Arden & Liora mengembara sebagai **Hearth Returner** — 73 desa dipulihkan; Tobin jadi pemasok logistik (dan gosip); Bram menjaga pegunungan barat, Sera melacak di selatan, Vess jadi penasihat kerajaan di Rimbor.
+- Mereka tiba di **Fallowmere** yang pulih: Harlan (medali ditawarkan kembali, ia meminta Arden menyimpannya), Wil, Pip, Barley hidup; anak Kindling berusia 12 tahun yang merasa gagal; Liora terbaca Level 24 Silver; Arden melihat **Hearth-nya sendiri: bersih.**
 - Adegan penutup: malam, Liora dan Arden di bukit — "Kau masih menghitung?" "Selalu. Tapi sekarang aku menghitung hal yang benar." — bisikan dari arah utara: **Hollow King** — "Prism... kau yang mengembalikan semuanya... maka kau juga yang akan membuka semuanya." — hook universe untuk novel berikutnya.
 - Baris terakhir: Arden menggenggam medali ayahnya dan Eastern Scepter — dan melanjutkan langkah ke desa berikutnya.
