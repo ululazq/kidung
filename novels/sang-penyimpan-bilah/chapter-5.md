@@ -113,7 +113,7 @@ Ren kembali ke istana tepat sebelum fajar. Ia berjalan melewati koridor gelap me
 
 Ia mengetuk. Tidak ada jawaban. Ia mendorong pintu — tidak terkunci.
 
-Yara duduk di tepi tempat tidurnya, menghadap jendela, dengan buntalan perkakasnya terbuka di pangkuannya. Di tangannya, ia memegang sebuah potongan besi kecil berbentuk matahari terbenam — gesper dari ikat pinggang besi yang diberikan Halvard kepada Ren di Aurenfall.
+Yara duduk di tepi tempat tidurnya, menghadap jendela, dengan buntalan perkakasnya terbuka di pangkuannya. Di tangannya, ia memegang sebuah potongan besi kecil berbentuk matahari terbenam — gesper dari ikat pinggang besi yang diberikan Halvard kepada Ren di Aurenfall, yang diam-diam ia ambil dari meja kamar Ren malam sebelumnya untuk ia simpan.
 
 "Kau tahu," kata Yara tanpa menoleh, "gesper ini adalah milikku. Aku menempa empat tahun lalu, sebagai hadiah perpisahan untuk Halvard — sebelum aku lari." Ia menoleh. "Kenapa kau tidak memberitahuku bahwa Halvard memberikannya padamu?"
 

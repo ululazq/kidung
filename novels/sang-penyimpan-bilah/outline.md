@@ -48,15 +48,15 @@ Genre: Action Fantasy + Romance. Setting: Kekaisaran Kaelvora (imajiner, non-Ind
 **Bab 6 — Tempat Tidur (TITIK TENGAH / TWIST)**
 **Status**: selesai
 - Vorn menguji Ren: memaksa duel melawan Serris dengan pedang sungguhan, terhunus. Ren tetap tidak mencabut.
-- Twist: Vorn membongkar rahasia sarung — sarung Bilah Senja bisa "menyarungkan" Pedang Selalu Terhunus. Yara = bekas pandai besi istana yang membelot, dan ia yang menempa "tempat tidur" itu.
+- Twist: konfrontasi terbuka — Vorn sudah menduga sejak bab 4 bahwa sarung Bilah Senja bisa "menyarungkan" Pedang Selalu Terhunus; Yara bekas pandai besi istana (diketahui Ren sejak bab 2) yang menempa lapisan penidur "tempat tidur" di dalam sarung tua itu.
 - Luka bakar tangan kiri Yara terbongkar: bekas tungku istana. Yara mengakui semuanya pada Ren.
 - Ren marah merasa dikhianati, tapi Yara menjelaskan: ia membelot karena melihat pandai besi lain dimakan api kutukan Vorn.
-- Hook: Vorn menawarkan tawaran: serahkan sarungnya, atau ia akan mengambilnya dengan paksa. Dan Yara akan menjadi jaminan.
+- Ren menarik bilah satu inci karena marah — kekuatan tersimpan terkikis/tumpul. Yara ditangkap sebagai jaminan; Serris menolak menebas orang tak bersalah.
 
 **Bab 7 — Bilah yang Tumpul**
 **Status**: selesai
-- Konfrontasi: Vorn menangkap Yara sebagai jaminan. Ren nyaris mencabut karena marah — Hukum Kemarahan terbukti: bilah menjadi tumpul, kekuatan terbuang. Ren paham aturannya dengan cara paling menyakitkan.
-- Ren dikurung; Serris menjaga. Serris menantang lagi — Ren, tanpa kekuatan, masih menang dengan teknik (sarung, bukan bilah).
+- Ren dikurung tiga hari; Serris membantunya dan mengatur jalan keluar. Halvard menyusup membawa lore Ersa Val: sarung harus ditawarkan, bukan dipaksakan.
+- Ren meninggalkan Bilah Senja terbungkus kain pada Serris dan membawa sarung kosong ke Anvilfall.
 - Halvard tiba diam-diam di Veyrad (ikut pawai pengungsi). Mengungkap lore terakhir: "Satu tarikan = satu keputusan. Bilah tidak pernah salah — pemiliknya yang salah."
 - Hook: rencana — menyerbu Anvilfall, menyelamatkan Yara, dan menyarungkan Pedang Selalu Terhunus.
 
@@ -73,14 +73,13 @@ Genre: Action Fantasy + Romance. Setting: Kekaisaran Kaelvora (imajiner, non-Ind
 **Bab 9 — Ritual**
 **Status**: selesai
 - Klimaks babak I. Lapangan istana, ribuan rakyat. Vorn memaksa Ren mencabut bilahnya — untuk dihancurkan, membuktikan Hukum Sarung palsu.
-- Ren menolak. Serris vs Ren — duel terakhir; Serris akhirnya mengerti Hukum Sarung dan menyerah (Chekhov tembak).
-- Vorn marah, melepaskan kendali; Pedang Selalu Terhunus mulai memakan kota. Istana runtuh sebagian.
-- Hook: Vorn memberi ultimatum — mencabut atau rakyat mati. Ren memegang sarungnya. Satu Tarikan siap.
+- Ren awalnya menolak, lalu mencabut sepenuhnya untuk melindungi Yara — bilah menjadi cahaya senja. Serris menegaskan keberpihakannya secara publik dan berlutut.
+- Vorn mengumumkan perang total besoknya.
 
 **Bab 10 — Senja (KLIMAKS)**
 **Status**: selesai
 - Vorn melepaskan Pedang Selalu Terhunus sepenuhnya; kota hancur.
-- Ren melakukan Satu Tarikan — bukan untuk membunuh, tetapi untuk *menyarungkan* pedang Vorn. Cahaya senja; ukiran matahari terbenam menyala.
+- Ren TIDAK mencabut. Ia menawarkan sarung kosongnya (Bilah Senja dititipkan kepada Serris) dan Vorn menaruh Pedang Selalu Terhunus sendiri ke dalamnya.
 - Kutukan berakhir: pedang Vorn tersarung untuk pertama kalinya. Vorn bebas — dan untuk pertama kalinya, menangis, tidak bisa bertarung lagi, tapi juga tidak bisa menyerang siapa pun lagi.
 - Kekaisaran bebas. Ren dan Yara berdiri di reruntuhan, tangan saling menggenggam.
 - Hook (romansa): "Sekarang kau bisa menaruh bilahmu untuk selamanya." "Hanya kalau kau yang menaruhnya."
@@ -89,14 +88,14 @@ Genre: Action Fantasy + Romance. Setting: Kekaisaran Kaelvora (imajiner, non-Ind
 **Status**: selesai
 - Bulan 3–6. Kaelvora membangun kembali. Vorn tanpa mahkota — hidup sebagai petani, damai pertama dalam 20 tahun.
 - Serris menjadi pelindung baru; pemberontak menjadi dewan.
-- Ren dan Yara: romansa memutuskan. Yara menempa sarung baru untuk Bilah Senja — sarung kedua yang "dibuat untuknya".
+- Ren dan Yara: romansa memutuskan. Yara menempa sarung baru untuk Ren, dijaga kosong; Bilah Senja disimpan dewan/akademi.
 - Hook: Ren diundang mengajar di akademi baru — mengajarkan Hukum Sarung kepada generasi baru.
 
 **Bab 12 — Penjaga Sarung (EPILOG)**
 **Status**: selesai
 - Tahun 1. Akademi Veyrad. Ren mengajar; murid bertanya "kapan guru mencabut?"
 - Ren menjawab dengan cerita; bilah tetap tersarung di sisinya.
-- Adegan terakhir: Ren dan Yara di bengkel; Yara menaruh Bilah Senja di sarung baru dengan kata-kata yang menggemakan awal novel. Ren tersenyum.
+- Adegan terakhir: Yara mengembalikan gesper matahari terbenam; Ren berjanji menawarkan sarungnya bagi bilah yang tidak bisa tidur.
 - Penutup tematik: bilah yang tidur adalah bilah yang paling berbahaya — dan paling damai.
 
 ---

@@ -29,7 +29,7 @@ Ren terdiam. Halvard benar — sejak malam tadi, pikirannya berputar di sekitar 
 
 Ren duduk di tepi halaman. Halvard berdiri di hadapannya, dan untuk pertama kalinya, sang guru menceritakan semuanya.
 
-"Bilah Senja ditempa seratus tahun lalu oleh pandai besi istana pertama Kaelvora, seorang wanita bernama Ersa Val. Ia menempa bilah yang konon paling tajam di dunia — tetapi setiap kali bilah itu dicabut, sesuatu yang berharga ikut hilang dari pemiliknya: kenangan, tahun hidup, orang yang mereka cintai. Bukan kutukan. Biaya."
+"Bilah Senja ditempa seratus tahun lalu oleh pandai besi istana pertama Kaelvora, seorang wanita bernama Ersa Val. Ia menempa bilah yang konon paling tajam di dunia — tetapi setiap kali bilah itu dicabut tanpa sarung penidurnya, atau dengan alasan yang salah, sesuatu yang berharga ikut hilang dari pemiliknya: kenangan, tahun hidup, orang yang mereka cintai. Bukan kutukan. Biaya bilah yang tidak ditidurkan dengan benar. Hukum Sarung yang benar — tersarung, disiplin, dicabut untuk melindungi — tidak meminta tahun hidup atau darah."
 
 "Tapi legenda bilang Hukum Sarung tidak meminta biaya apa pun."
 
@@ -91,23 +91,7 @@ Tangan Yara berhenti sesaat — hanya sesaat. "Dulu, waktu aku masih belajar. Ap
 
 "Justru yang tidak berbahaya itulah yang paling berbahaya." Sekarang ia menoleh, dan matanya berkilau. "Bilah yang tidak pernah dicabut tidak membunuh siapa pun — sampai ia dicabut. Sarung yang tidak pernah melukai siapa pun menjaga hal yang paling mematikan di kekaisaran ini. Kau dan aku, kita berdua penjaga yang tidak pernah disangka orang."
 
-"Master Halvard. Aku datang untuk menawarkan jasa." Ia mengangkat tangannya — bekas luka bakar tipis di sisi kiri, setengah tersembunyi balutan. "Sarungmu butuh perawatan sebelum pemiliknya menempuh perjalanan jauh."
-
-"Tidak perlu," kata Halvard datar. "Sarung itu sudah bertahan seratus tahun."
-
-"Seratus tahun lebih lama jika dirawat dengan benar." Yara tidak menyerah. "Dan kulit yang kering adalah kulit yang rapuh. Kau tidak ingin Bilah Senja kehilangan rumahnya di tengah jalan, bukan?"
-
-Ren menoleh ke Halvard, lalu ke Yara. "Kau tahu nama bilah itu."
-
-Wajah Yara berubah sepersekian detik — seperti air yang diaduk lalu tenang kembali. "Seluruh kekaisaran tahu nama itu, Ren Vael. Kau bukan satu-satunya yang mendengar rumor."
-
-"Tapi kau satu-satunya yang memanggilnya 'rumahnya'."
-
-Yara menahan tatapannya lebih lama dari yang nyaman. Lalu ia tertawa kecil — tawa yang tidak sepenuhnya tulus. "Kau pendekar yang jeli. Aku suka itu. Baiklah, aku akui — aku tahu lebih banyak tentang bilah ini daripada yang kukatakan. Tapi itu urusan yang belum waktunya kau dengar."
-
-"Kenapa tidak sekarang?"
-
-"Karena kau belum siap mendengarnya." Yara menatap sarung itu sekali lagi, lalu berbalik. "Aku akan kembali besok pagi untuk merawat sarung itu. Kalau kau mau mempercayaiku, biarkan aku bekerja. Kalau tidak, kau bisa mengusirku. Tapi aku akan tetap di sini, karena aku punya hutang pada orang yang mengajarkan segalanya padaku — dan hutang itu belum lunas."
+"Aku akan kembali besok pagi untuk merawat sarung itu," kata Yara sambil bangkit. "Aku punya hutang pada orang yang mengajarkan segalanya padaku — dan hutang itu belum lunas."
 
 Ia pergi tanpa menoleh. Ren menatap kepergiannya sampai sosoknya hilang di antara bayang-bayang sore.
 

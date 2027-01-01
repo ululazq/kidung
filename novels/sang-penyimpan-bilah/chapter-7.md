@@ -111,7 +111,7 @@ Ren berdiri. "Yara ada di Anvilfall. Vorn memaksanya menempa sarung kedua."
 
 "Kau akan menyelamatkannya," ulang Halvard, "bukan dengan bilah — tetapi dengan sarung. Kau lupa, Ren: sarung tidak pernah menjadi tumpul. Sarung tidak pernah marah. Sarung hanya menunggu — dan menunggu, dalam beberapa hal, adalah senjata yang paling tidak bisa dihentikan di dunia ini."
 
-Ia merogoh jubahnya dan mengeluarkan sebuah benda kecil — ikat pinggang besi dengan gesper berbentuk matahari terbenam, sama dengan yang ia berikan kepada Ren di Aurenfall. Tetapi kali ini, ia juga mengeluarkan sesuatu yang lain: selembar kulit tua, digulung rapat, dengan tulisan tangan yang halus.
+Ia merogoh jubahnya dan mengeluarkan selembar kulit tua, digulung rapat, dengan tulisan tangan yang halus.
 
 "Lore terakhir," kata Halvard. "Ditulis oleh Ersa Val sendiri, seratus tahun lalu. Ia menulisnya untuk pandai besi yang akan datang setelahnya — untuk orang yang akan menempa sarung kedua."
 
@@ -159,14 +159,14 @@ Ren menatap peta itu. "Kau tahu banyak tentang Anvilfall."
 
 Ia berbalik ke pintu, lalu berhenti. "Satu hal lagi, Ren Vael. Saluran udara itu sempit. Kau tidak bisa membawa pedang panjang melewatinya. Kau harus meninggalkan Bilah Senja di sini."
 
-Ren menatap sarung di pinggangnya. "Dan pergi tanpa bilah?"
+Ren menatap sarung di pinggangnya. "Dan pergi tanpa bilah? Sarung kosong saja yang kubawa?"
 
 "Bilah yang tidur tidak berguna di tempat sempit seperti itu." Serris menatapnya. "Tapi sarungnya — sarung itu selalu berguna. Sarung tidak pernah tidur, Ren Vael. Sarung hanya menunggu. Dan malam ini, yang kau butuhkan bukan kekuatan untuk menebas, melainkan kesabaran untuk menunggu saat yang tepat."
 
-Ren menatap panglima itu lama. Lalu ia melepaskan Bilah Senja dari pinggangnya dan menaruhnya di atas meja.
+Ren menatap panglima itu lama. Lalu ia mengeluarkan Bilah Senja dari sarungnya, membungkus bilah itu dengan kain tebal, dan menaruhnya di atas meja — sarung kosongnya tetap di pinggangnya.
 
 "Jagalah dia," katanya.
 
-Serris mengambil sarung itu dengan tangan yang tidak biasa — hati-hati, seperti orang yang memegang sesuatu yang jauh lebih berharga daripada sekadar pedang. "Aku akan menjaga tempat tidurnya," katanya pelan. "Kau pergi menjaga pemiliknya."
+Serris mengambil bilah terbungkus kain itu dengan tangan yang tidak biasa — hati-hati, seperti orang yang memegang sesuatu yang jauh lebih berharga daripada sekadar pedang. "Aku akan menjaga bilahnya," katanya pelan. "Kau bawa tempat tidurnya — dan pergi menjaga pemiliknya."
 
 Dan malam itu, ketika istana tidur — ketika tukul Anvilfall berhenti untuk pertama kalinya dalam berminggu-minggu — Ren Vael merayap keluar dari jendela sayap timur, tanpa bilah, tanpa kekuatan, hanya dengan sarung kosong di pinggangnya dan selembar lore berusia seratus tahun di balik jubahnya, menuju tempat Yara menunggunya di bawah tanah.

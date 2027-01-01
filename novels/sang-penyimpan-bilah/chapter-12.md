@@ -33,7 +33,7 @@ Yara duduk di sampingnya, membawa dua cangkir teh.
 
 "Mereka masih kecil," kata Ren. "Mereka belum mengerti mengapa sarung lebih penting daripada bilah."
 
-"Mereka akan mengerti." Yara menyerahkan teh itu. "Aku juga tidak mengerti, empat tahun lalu. Aku pikir aku hanya membuat sarung — sebuah wadah. Ternyata aku membuat sesuatu yang bisa menyelamatkan sebuah kekaisaran." Ia menatap Ren. "Kau akan menjadi guru yang baik, Ren. Seperti Halvard."
+"Mereka akan mengerti." Yara menyerahkan teh itu. "Aku juga tidak mengerti, empat tahun lalu. Aku pikir aku hanya membuat lapisan penidur sarung — sebuah wadah. Ternyata aku membuat sesuatu yang bisa menyelamatkan sebuah kekaisaran." Ia menatap Ren. "Kau akan menjadi guru yang baik, Ren. Seperti Halvard."
 
 Ren terdiam mendengar nama itu — nama yang ia simpan seperti menyimpan bilah di dalam sarung, tidak pernah benar-benar terasa hilang, hanya menunggu.
 
@@ -43,7 +43,7 @@ Ren terdiam mendengar nama itu — nama yang ia simpan seperti menyimpan bilah d
 
 Ren menatapnya. "Kapan ia berkata itu padamu?"
 
-"Di Anvilfall. Sebelum ia diseret ke hadapan Vorn." Yara menggenggam tangannya. "Ia berkata: 'Bilah yang tidur tidak pernah salah. Pemiliknya yang salah. Dan Ren — Ren tidak akan salah lagi. Aku tahu.'"
+"Lewat Serris. Halvard menitipkannya sebelum ia diseret ke hadapan Vorn, dan Serris menyampaikannya padaku." Yara menggenggam tangannya. "Ia berkata: 'Bilah yang tidur tidak pernah salah. Pemiliknya yang salah. Dan Ren — Ren tidak akan salah lagi. Aku tahu.'"
 
 Ren menunduk. Di matanya, sesuatu yang hangat menggenang — bukan kesedihan, melainkan rasa syukur. "Terima kasih," katanya akhirnya. "Karena mengingatkanku."
 
@@ -55,7 +55,7 @@ Minggu-minggu berlalu. Akademi itu tumbuh.
 
 Ren mengajari murid-muridnya cara bertarung dengan sarung — cara menangkis, cara melindungi, cara membaca lawan. Yara mengajari mereka cara menempa — cara membuat bilah, cara membuat sarung, cara memahami bahwa keduanya adalah dua sisi dari hal yang sama: sesuatu yang menunggu, dan sesuatu yang menahan.
 
-Dan Serris datang setiap hari Minggu, membawa anak-anak desa untuk berlatih. Ia tidak lagi menyebut dirinya panglima — ia hanya "Serris", seorang pria tua dengan bilah tersarung di sisinya, yang mengajari anak-anak cara berdiri tegak tanpa menakuti siapa pun.
+Dan Serris datang setiap hari Minggu, membawa anak-anak desa untuk berlatih. Ia tidak lagi menyebut dirinya panglima — ia hanya "Serris", seorang pria dengan bilah tersarung di sisinya, yang mengajari anak-anak cara berdiri tegak tanpa menakuti siapa pun.
 
 Suatu sore, ketika kelas telah usai dan anak-anak telah pulang, Serris duduk di bangku di bawah pohon tua itu, menatap langit yang mulai memerah.
 

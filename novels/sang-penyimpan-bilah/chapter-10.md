@@ -31,7 +31,7 @@ Di samping Ren, Yara menarik lengannya. "Ia semakin kuat setiap kali ia menyeran
 
 "Ren Vael!" Suaranya menggema. "Ini kekuatan yang sebenarnya! Bukan cahaya senja palsumu! Bukan dongeng tentang bilah yang tidur! Ini! Api yang tidak pernah padam!"
 
-Ren berdiri tegak di tengah lapangan yang hancur. Sarung Bilah Senja di tangannya — tenang, hangat, seperti biasa.
+Ren berdiri tegak di tengah lapangan yang hancur. Sarung Bilah Senja di tangannya — kosong, tenang, hangat, seperti biasa. Pagi itu, sebelum berangkat, ia mengeluarkan Bilah Senja dan menitipkannya terbungkus kain kepada Serris; yang ia bawa menghadapi Vorn hanyalah tempat tidurnya.
 
 "Kau salah, Yang Mulia," katanya. "Kau pikir ini kekuatan. Tapi ini bukan kekuatan — ini api yang memakan pemiliknya. Dan kau sudah dimakan sejak lama."
 
@@ -95,7 +95,7 @@ Ren tidak bergerak. Ia hanya memegang sarung itu, terbuka, menunggu — seperti 
 
 Di belakang Ren, Yara melangkah maju — dan berdiri di sampingnya, di hadapan api gelap itu, dengan tangan kosong.
 
-"Yang Mulia." Suara Yara tenang, meskipun tangannya gemetar. "Aku menempa sarung ini empat tahun lalu. Aku tahu setiap jahitan, setiap helai kulitnya, setiap helai benang yang mengikatnya. Aku membuatnya bukan untuk mengunci, bukan untuk menghukum — tetapi untuk menawarkan tempat tidur. Dan aku menawarkannya padamu sekarang. Bukan sebagai maharaja, bukan sebagai musuh. Tetapi sebagai orang yang lelah."
+"Yang Mulia." Suara Yara tenang, meskipun tangannya gemetar. "Lapisan penidur di dalam sarung ini kutempa empat tahun lalu. Aku tahu setiap jahitan, setiap helai kulitnya, setiap helai benang yang mengikatnya. Aku membuatnya bukan untuk mengunci, bukan untuk menghukum — tetapi untuk menawarkan tempat tidur. Dan aku menawarkannya padamu sekarang. Bukan sebagai maharaja, bukan sebagai musuh. Tetapi sebagai orang yang lelah."
 
 Vorn menatapnya — pandai besi muda yang telah membelot darinya, yang telah membawa sarung itu, yang telah berdiri di hadapannya sekarang dengan tangan kosong dan hati yang terbuka.
 

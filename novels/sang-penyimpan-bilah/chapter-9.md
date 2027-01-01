@@ -3,7 +3,7 @@ title: "Bab 9: Ritual"
 chapter: 9
 ---
 
-Tiga minggu setelah malam di Anvilfall, Maharaja Vorn mengumumkan ritual publik.
+Malam di Anvilfall itu juga, setelah Halvard gugur, pengawal Vorn menangkap kembali Ren dan Yara di halaman istana. Tiga minggu kemudian, Maharaja Vorn mengumumkan ritual publik.
 
 Pengumuman itu disebar ke seluruh Kaelvora melalui utusan dan terompet: di lapangan istana Veyrad, di hadapan ribuan rakyat, sang Maharaja akan menghancurkan legenda Hukum Sarung untuk selamanya. Pendekar yang tidak pernah mencabut itu — Ren Vael — akan dipaksa mencabut bilahnya di depan semua orang. Dan ketika bilah itu terbukti tumpul, tidak lebih dari besi biasa, seluruh kekaisaran akan melihat bahwa legenda itu hanyalah dongeng — dan bahwa satu-satunya kekuatan sejati di dunia ini adalah pedang yang tidak pernah berhenti terhunus.
 
@@ -13,7 +13,7 @@ Ren mendengar pengumuman itu dari selnya. Dan di dalam dadanya, sesuatu yang tel
 
 Lapangan istana pagi itu penuh sesak. Ribuan orang memenuhi setiap jengkal tanah — rakyat Veyrad, prajurit, pedagang, anak-anak yang kemarin masih memikul kayu bakar. Di tengah lapangan berdiri sebuah platform kayu yang ditinggikan, dan di atasnya, sebuah meja besi dengan dua tempat: satu untuk sarung Bilah Senja, dan satu lagi untuk pedang yang akan menghancurkannya.
 
-Di tribun kehormatan, Maharaja Vorn duduk dengan Pedang Selalu Terhunus di tangannya. Di belakangnya, Panglima Serris berdiri dengan tangan terlipat — dan di sisinya, untuk pertama kalinya, tidak ada pedang sama sekali.
+Di tribun kehormatan, Maharaja Vorn duduk dengan Pedang Selalu Terhunus di tangannya. Di belakangnya, Panglima Serris berdiri dengan tangan terlipat — dan di sisinya, untuk pertama kalinya, tidak ada pedang sama sekali; pedangnya ia tinggalkan tersarung di kamarnya pagi itu.
 
 Ren dibawa ke platform dengan tangan terikat. Para pengawal melepaskan ikatannya di depan meja besi itu, dan Ren berdiri bebas di hadapan ribuan pasang mata.
 
@@ -81,7 +81,7 @@ Ren mengangkatnya. Ia merasakan bobotnya — familiar, hangat, seperti tangan la
 
 Ia memegang gagangnya.
 
-Dan di dalam lapangan yang sunyi itu, di hadapan ribuan orang yang menahan napas, Ren Vael — untuk pertama kalinya dalam sepuluh tahun — mencabut Bilah Senja.
+Dan di dalam lapangan yang sunyi itu, di hadapan ribuan orang yang menahan napas, Ren Vael — untuk pertama kalinya dalam sepuluh tahun — mencabut Bilah Senja sepenuhnya. (Satu inci karena marah di aula takhta tidak ia hitung sebagai mencabut; itu luka, bukan pilihan.)
 
 ---
 

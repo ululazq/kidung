@@ -75,7 +75,7 @@ Di luar dewan, di halaman istana, sebuah patung baru sedang didirikan — bukan 
 
 ---
 
-Ren dan Yara tinggal di sebuah rumah kecil di tepi kota Veyrad, dengan bengkel di belakangnya.
+Bilah Senja sendiri, yang dititipkan Ren kepada Serris pagi pertempuran itu, kini disimpan dewan di Veyrad — kelak di akademi — tersarung dalam kain dan tidak lagi dibawa berkeliling. Ren dan Yara tinggal di sebuah rumah kecil di tepi kota Veyrad, dengan bengkel di belakangnya.
 
 Yara membangun kembali bengkel itu dengan tangannya sendiri — tungku baru, landasan baru, jendela yang menghadap ke timur supaya matahari pagi bisa masuk. Ia tidak lagi bekerja untuk istana, tidak lagi bekerja untuk maharaja. Ia bekerja untuk dirinya sendiri — dan untuk orang-orang yang datang membawa besi yang perlu diperbaiki, atau bilah yang perlu dibuat.
 
@@ -103,7 +103,7 @@ Ia bangkit dan berjalan ke bengkel. Ketika ia kembali, ia membawa sesuatu yang p
 
 Ren membuka kain itu.
 
-Di dalamnya, terbaring sebuah sarung — sarung baru, dari kulit yang lebih gelap, dengan jahitan yang sempurna dan ukiran matahari terbenam di permukaannya. Bukan sarung Bilah Senja yang kini menahan pedang Vorn — melainkan sarung yang baru, sarung yang dibuat dari awal, dengan tangan yang sama yang menempa sarung pertama.
+Di dalamnya, terbaring sebuah sarung — sarung baru, dari kulit yang lebih gelap, dengan jahitan yang sempurna dan ukiran matahari terbenam di permukaannya. Bukan sarung Bilah Senja yang kini menahan pedang Vorn — melainkan sarung yang baru, sarung yang dibuat dari awal, dengan tangan yang sama yang menempa lapisan penidur sarung pertama.
 
 "Bilah Senja sudah melakukan tugasnya," kata Yara. "Ia menidurkan pedang Vorn. Tapi kau — kau masih perlu sesuatu untuk dijaga. Dan aku ingin menjadi orang yang membuatkannya untukmu."
 

@@ -113,15 +113,15 @@ Ren menatap luka itu. Semua potongan mulai menyambung: mengapa Yara datang ke Au
 
 "Dan kau tahu tentang Bilah Senja lebih dari yang kau katakan."
 
-Yara menahan napas. Lalu ia mengangguk — satu anggukan kecil, berat, seperti menyerahkan sesuatu yang sudah lama ia simpan. "Sarung itu... Ren, sarung itu bukan sarung biasa. Sarung itu dibuat dengan satu tujuan: menjadi tempat tidur bagi bilah yang tidak bisa tidur. Bagi *pedang Vorn*."
+Yara menahan napas. Lalu ia mengangguk — satu anggukan kecil, berat, seperti menyerahkan sesuatu yang sudah lama ia simpan. "Sarung itu... Ren, sarung itu bukan sarung biasa. Kulit luarnya sarung tua Ersa Val, seratus tahun umurnya. Tetapi di dalamnya ada lapisan penidur yang kutempa dengan satu tujuan: menjadi tempat tidur bagi bilah yang tidak bisa tidur. Bagi *pedang Vorn*."
 
 Ren merasakan dunia berhenti.
 
-"Aku menempa sarung itu," kata Yara, suaranya hampir tidak terdengar. "Ketika aku berusia tujuh belas tahun, di Anvilfall. Vorn memerintahkan pandai besi terbaik istana untuk membuat sarung yang bisa menidurkan Pedang Selalu Terhunus. Empat orang mencoba dan gagal — mereka dimakan api kutukan itu. Aku berhasil. Dan ketika aku berhasil, aku melihat apa yang akan dilakukan Vorn dengan sarung itu: ia tidak akan menyarungkan pedangnya. Ia akan menghancurkan sarung itu, supaya tidak ada yang bisa menggunakannya untuk melawannya."
+"Aku menempa lapisan penidur itu," kata Yara, suaranya hampir tidak terdengar. "Ketika aku berusia tujuh belas tahun, di Anvilfall. Vorn memerintahkan pandai besi terbaik istana untuk membuat sarung yang bisa menidurkan Pedang Selalu Terhunus. Empat orang mencoba dan gagal — mereka dimakan api kutukan itu. Aku berhasil. Dan ketika aku berhasil, aku melihat apa yang akan dilakukan Vorn dengan sarung itu: ia tidak akan menyarungkan pedangnya. Ia akan menghancurkan sarung itu, supaya tidak ada yang bisa menggunakannya untuk melawannya."
 
 "Tapi sarung itu ada di sini," kata Ren. "Di pinggangku."
 
-"Karena aku membawanya lari, empat tahun lalu." Yara menatapnya dengan mata yang basah. "Aku menyembunyikannya di Aurenfall — di tempat yang tidak akan pernah dicari Vorn: di tangan seorang pendekar muda yang tidak pernah mencabut pedangnya. Yaitu kau, Ren. Aku tidak tahu bahwa Halvard akan menyerahkannya padamu. Aku tidak tahu bahwa rumor itu akan menyebar. Aku hanya tahu bahwa aku harus melindunginya — sampai seseorang yang layak datang untuk menggunakannya."
+"Karena aku membawanya lari, empat tahun lalu." Yara menatapnya dengan mata yang basah. "Aku menyembunyikannya di Aurenfall — di tempat yang tidak akan pernah dicari Vorn: Halvard menyelipkan lapisan itu ke dalam sarung tua yang sudah sepuluh tahun kau pegang, tanpa kau tahu. Aku hanya tahu bahwa aku harus melindunginya — sampai seseorang yang layak datang untuk menggunakannya."
 
 Ren menatap sarung di pinggangnya. Ukiran matahari terbenam itu — ia telah melihatnya setiap hari selama sepuluh tahun tanpa mengerti. Sekarang ia mengerti.
 

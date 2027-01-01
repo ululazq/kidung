@@ -13,7 +13,7 @@ Anvilfall bekerja bahkan di tengah malam. Para pandai besi — pria dan wanita d
 
 Yara ada di dalamnya.
 
-Ren bergerak melewati bayang-bayang, menghindari cahaya tungku, menunduk di balik tumpukan bilah yang belum selesai. Ia menghitung penjaga: dua di dekat sangkar, tiga di sekitar pintu utama, dan satu di galeri atas yang mengawasi seluruh ruangan. Delapan orang. Tidak banyak — tetapi Ren tidak punya bilah.
+Ren bergerak melewati bayang-bayang, menghindari cahaya tungku, menunduk di balik tumpukan bilah yang belum selesai. Ia menghitung penjaga: dua di dekat sangkar, tiga di sekitar pintu utama, dan satu di galeri atas yang mengawasi seluruh ruangan. Enam orang. Tidak banyak — tetapi Ren tidak punya bilah.
 
 Ia hanya punya sarung kosong dan sebuah lore berusia seratus tahun.
 
@@ -71,7 +71,7 @@ Mereka berlari. Para penjaga mengejar dari segala arah — tombak, pedang, peris
 
 Namun jumlah mereka terlalu banyak.
 
-Ren dan Yara terdesak ke dinding bengkel, di belakang tungku utama — dan di depan mereka, delapan penjaga membentuk setengah lingkaran, senjata terangkat.
+Ren dan Yara terdesak ke dinding bengkel, di belakang tungku utama — dan di depan mereka, enam penjaga membentuk setengah lingkaran, senjata terangkat.
 
 "Serahkan diri," kata salah satu dari mereka, "dan Maharaja mungkin berbelas kasih."
 
@@ -91,7 +91,7 @@ Ia menoleh ke tungku utama — tungku raksasa yang menyala tanpa henti, jantung 
 
 Yara menunjuk ke atas — ke galeri tempat Ren menjatuhkan pengawas tadi. "Di sana. Di belakang tiang besi."
 
-Ren menatap jarak antara mereka dan galeri itu — melintasi seluruh lantai bengkel, melewati delapan penjaga yang bersenjata. Lalu ia menatap sarung di tangannya.
+Ren menatap jarak antara mereka dan galeri itu — melintasi seluruh lantai bengkel, melewati enam penjaga yang bersenjata. Lalu ia menatap sarung di tangannya.
 
 "Tutup matamu," bisiknya pada Yara.
 

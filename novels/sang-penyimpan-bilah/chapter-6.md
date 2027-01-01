@@ -13,7 +13,7 @@ Ren memperhatikannya. Sejak duel di arena, Serris tidak pernah lagi memegang ped
 
 Ren berdiri di tengah aula, sarung Bilah Senja di pinggangnya. "Aku mendengarkan, Yang Mulia."
 
-"Sebelum kau datang," kata Vorn, "aku menyuruh orang-orangku menggali sejarah sarung itu. Kau ingin tahu apa yang mereka temukan? Sarung itu tidak dibuat seratus tahun lalu bersama bilahnya. Sarung itu dibuat baru-baru ini — empat tahun lalu, tepatnya. Di bengkelku sendiri. Di Anvilfall."
+"Sebelum kau datang," kata Vorn, "aku menyuruh orang-orangku menggali sejarah sarung itu. Kau ingin tahu apa yang mereka temukan? Kulit luar sarung itu memang tua. Tetapi lapisan penidur di dalamnya tidak dibuat seratus tahun lalu bersama bilahnya. Lapisan itu dibuat baru-baru ini — empat tahun lalu, tepatnya. Di bengkelku sendiri. Di Anvilfall."
 
 Ren merasakan darahnya mengalir lebih cepat. "Sarung yang mana, Yang Mulia?"
 
@@ -55,7 +55,7 @@ Yara.
 
 Tangannya terikat di belakang punggungnya, dan di wajahnya ada bekas luka baru di pipi — goresan tipis, seperti dari bilah pedang. Matanya menemukan mata Ren, dan di sana ada ketakutan — tetapi juga sesuatu yang lain: peringatan. *Jangan.*
 
-"Yara Bren," kata Vorn, suaranya datar. "Pandai besi termuda dalam sejarah istana Kaelvora. Membelot empat tahun lalu. Dan menurut laporanku — kau adalah orang yang menempa sarung Bilah Senja."
+"Yara Bren," kata Vorn, suaranya datar. "Pandai besi termuda dalam sejarah istana Kaelvora. Membelot empat tahun lalu. Dan menurut laporanku — kau adalah orang yang menempa lapisan penidur sarung Bilah Senja."
 
 Ren merasakan dadanya mengencang. "Lepaskan dia. Ini urusan antara aku dan Yang Mulia."
 
