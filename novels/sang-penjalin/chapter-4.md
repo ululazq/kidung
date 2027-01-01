@@ -31,11 +31,11 @@ Rangga melarikan diri malam itu. Ayu mengikuti jejaknya melalui ingatan akar —
 
 Sebelum Ranting, ingatan itu membawanya ke tempat yang tidak pernah dilihat mata manusia: kaki Pangkal itu sendiri, sebesar gunung, dengan denyut yang membuat udara di sekitarnya bergetar. Ayu melihat Rangga berlutut di sana, sendirian, dengan pisau penghubung di tangannya dan wajah yang berlinang air mata. "Maafkan aku," bisiknya pada akar raksasa itu, "aku memotongmu supaya mereka tidak bisa membunuhmu." Dan pisau itu turun, dan Pangkal itu tidak berteriak — tetapi Ayu merasakan potongan itu di tubuhnya sendiri, seperti gigi yang dicabut dari rahang dunia. Potongan itu tidak berdarah. Ia berdenyut — pelan, teratur, seperti jantung yang sedang dipindahkan dari satu tubuh ke tubuh lain.
 
-Lalu ingatan itu berhenti di Kampung Ranting.
+Lalu ingatan itu berhenti di ujung Jembatan Utara, di tepi Kampung Ranting — Rangga datang dari utara, dan ia tidak berniat tinggal.
 
 "Mak Inah," kata Rangga, dan Ayu merasakan dadanya sesak, karena suara itu persis suara yang ia dengar di Jembatan Utara — suara yang tenggelam, suara yang menyusun kata-kata terakhirnya. "Aku tahu kau diperintahkan untuk menyerahkan aku. Aku tidak akan menyalahkanmu. Tapi dengar ini: yang kubawa bukan Benih. Itu potongan Pangkal — jantung kedua dunia ini. Kalau kau menguburnya, kau mengubur satu-satunya cara menyelamatkan semuanya."
 
-Lalu tangan Inah yang muda mengambil benda itu, dan suara Rangga berkata pelan: "Kalau kau benar-benar akan menguburnya, kubur aku di tempat yang sama. Supaya suatu hari, kalau ada yang menggali, ia menemukan keduanya — dan ia tahu apa yang terjadi."
+Lalu tangan Inah yang muda mengambil benda itu, dan suara Rangga berkata pelan: "Kalau kau benar-benar akan menguburnya, kubur aku di tempat yang sama. Supaya suatu hari, kalau ada yang menggali, ia menemukan keduanya — dan ia tahu apa yang terjadi." Ia berbalik, menyeberang kembali ke utara untuk mengalihkan Pemangkas dari kampung itu — dan ingatan akar itu berhenti di tengah jembatan, seperti dipotong.
 
 Ayu tersentak keluar dari simakan itu dengan napas yang tersengal. Air mata mengalir di wajahnya tanpa ia sadari. Akar di lengannya terasa panas, dan ketika ia menatapnya, ia melihat akar-akar halus telah menjalar melewati sikunya, seperti sungai yang menemukan jalan baru.
 

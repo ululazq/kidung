@@ -51,7 +51,7 @@ Ayu duduk tegak. "Aku pikir itu kecelakaan. Pemangkasan Kepiting Senja."
 
 "Pemangkas," bisik Ayu.
 
-"Pemangkas, atau orang yang bekerja untuk mereka. Dan ada satu orang yang mengetahuinya — seorang penghubung bernama Rangga. Ia datang ke Ranting tiga hari sebelum jembatan itu roboh, membawa tabung serap untuk Mak Inah. Setelah jembatan roboh, tidak ada yang pernah melihatnya lagi."
+"Pemangkas, atau orang yang bekerja untuk mereka. Dan ada satu orang yang mengetahuinya — seorang penghubung bernama Rangga. Ia datang dari utara tiga hari sebelum jembatan itu roboh, membawa potongan yang ia percayakan pada Mak Inah di ujung Jembatan Utara, lalu berbalik menyeberang ke utara untuk mengalihkan Pemangkas dari kampung ini. Tabung serap pribadinya selalu tergantung di ikat pinggangnya — bukan pesan untuk siapa pun. Setelah jembatan roboh, tidak ada yang pernah melihatnya lagi."
 
 Ayu merasakan dingin menjalar dari ujung jarinya. "Suara yang kudengar di jembatan itu... dia bilang Inah tahu. Inah yang mengubur."
 
@@ -73,7 +73,7 @@ Sebelum tengah malam, Ayu menyempatkan diri singgah di rumah Mak Inah. Rumah kep
 
 "Dewan tidak akan memangkas Ranting," potong Mak Inah, dan untuk pertama kalinya ia menatap Ayu. Matanya tenang, tetapi ada sesuatu di sana yang membuat Ayu teringat pada air Laut Bawah — dalam, dan tidak pernah benar-benar diam. "Kampung ini sudah berdiri tiga ratus tahun. Mereka tidak akan membiarkannya hanyut."
 
-"Penghubung yang hilang dua belas tahun lalu," kata Ayu pelan, "yang datang membawa pesan untuk Mak. Namanya Rangga."
+"Penghubung yang hilang dua belas tahun lalu," kata Ayu pelan, "yang datang dari utara dan mempercayakan sesuatu pada Mak di ujung Jembatan Utara. Namanya Rangga."
 
 Tangan Mak Inah berhenti menenun. Hanya sekejap, tetapi Ayu melihatnya — jeda yang terlalu panjang untuk orang yang tidak menyembunyikan apa-apa.
 
@@ -105,9 +105,9 @@ Pemangkas. Di kampungnya. Di malam yang sama.
 
 Mereka tidak melihatnya — kegelapan di bawah jembatan melindunginya — tetapi mereka berdiri cukup dekat untuk Ayu mendengar percakapan mereka.
 
-"Titik ini sudah kering," kata yang satu, suaranya seperti serak yang ditekan. "Tinggal dua malam lagi, lalu potong."
+"Titik ini sudah kering," kata yang satu, suaranya seperti serak yang ditekan. "Dua malam, lalu potong. Malam ini dan besok malam — tenggatnya jatuh besok malam."
 
-"Kau yakin?" tanya yang lain. "Inah bilang jangan sampai besok."
+"Kau yakin?" tanya yang lain. "Inah bilang jangan sebelum tenggat itu."
 
 "Inah tidak memutuskan lagi. Juru Potong yang memutuskan sekarang."
 
@@ -117,7 +117,7 @@ Mak Inah telah mengubur sesuatu di bawah Titik Ranting dua belas tahun lalu, dan
 
 Di gubuknya, ia membuka peti kayu di bawah tempat tidurnya dan mengeluarkan gulungan tali serat yang belum pernah ia pakai — tali yang seharusnya menjadi miliknya pada Upacara Jalin, sebelum jalinnya salah dan ia belajar menyimak hal-hal yang seharusnya tidak didengar siapa pun. Ia menggulung tali itu ke lengannya, memeriksa pisau penyulam di pinggangnya, lalu berhenti di depan pintu untuk menatap Titik Kampung Ranting yang berdiri sunyi di tengah kabut.
 
-Dua malam. Itu semua waktu yang ia punya sebelum pemangkas itu kembali.
+Dua malam — malam ini dan besok malam. Itu semua waktu yang ia punya sebelum tenggat itu jatuh dan pemangkas itu kembali menagihnya.
 
 "Kalau akar ini mengingat," bisiknya pada Jalinan, "maka malam ini aku akan membuatnya mengingat aku juga."
 

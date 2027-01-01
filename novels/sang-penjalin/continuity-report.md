@@ -2,36 +2,35 @@
 
 ## Ringkasan
 
-**Tamat — 16 bab** (bab 3–16: 2026-08-11). Novel di universe **Lautan Akar** (kanon: `novels/lautan-akar/bible.md`). Semua istilah sistem (jalin, menyimak, Titik, serap, Jalinan, Pangkal, Pemangkas, Juru Potong, Sarang, akar kedua, Benih, Pohon Manusia) mengikuti kanon universe. Novel paralel `pangkal` menceritakan sisi Jaya; kedua novel berangkat dari satu peristiwa (Rangga, kuburan di bawah Titik Ranting, akar kedua) dari dua sisi dan bertemu di bab 6 (Ayu ↔ Jaya) dan bab 13–15 (penggalian Titik, penyambungan akar kedua ke Pangkal).
+**Tamat — 16 bab.** Novel di universe **Lautan Akar** (kanon: `novels/lautan-akar/bible.md`). Laporan ini ditulis ulang sesudah audit kontinuitas 16 bab; versi sebelumnya mengklaim beberapa hal yang ternyata tidak cocok dengan teks (timeline, tabung, gudang serap, Penjaga Pangkal, lokasi Pak Leman, arah akhir Jaya) dan klaim itu tidak dipertahankan. Keputusan perbaikan diserahkan penulis ke Alfia; alur besar tidak diubah, kanon hasil keputusan dicatat di `bible.md` bagian "Kanon keputusan audit".
 
-## Konsistensi terkonfirmasi
+## Kanon yang dikunci audit ini
 
-- **Nama kanon**: Ayu, Mak Inah, Pak Leman, Dina, Rangga, Jaya, Juru Potong (operatif tanpa nama pribadi — kanon), Widura (Ketua Dewan, baru di novel ini). Nol drift ejaan.
-- **Kanon universe**: akar mati tidak bisa disulam; ingatan akar tidak bisa diubah; Pangkal hanya satu dan akar kedua adalah potongannya (bukan Benih — mitos penyesatan); Pohon Manusia = wujud akhir "bicara lewat denyut"; Penjaga Pangkal tidak bicara, hanya berdenyut (Ayu membaca denyutnya — konsisten dengan keunikan simakannya); racun Pangkal ditanam ~40 tahun lalu (timeline universe); Rangga hilang 12 tahun lalu.
-- **Setup → payoff utama**:
-  - tali serat Upacara Jalin (bab 1) → diberikan ke Dina (bab 16)
-  - pisau penyulam (bab 1) → dipakai bab 4, 5, 9, 13
-  - tenggat "dua malam" (bab 1) → Pemangkas datang, Inah membuat perjanjian (bab 3)
-  - tabung serap Rangga (bab 3 dari Pak Leman) → dibaca (6), dikembalikan Penjaga (9), dipakai sebagai bukti (13–14)
-  - gudang serap (bab 2) → Inah mencari tabung di sana (bab 8)
-  - Pak Leman "setengah jalan menjadi Pohon" (bab 1) → kenalan (3), sentuhan (10), menjadi Pohon Manusia (12), jangkar Titik yang bicara lewat denyut (14)
-  - Dina tahu simakan Ayu (bab 2) → sentuhan 8 & 11, resolusi 15 (Dina memilih kebenaran; jalin yang ditunda akhirnya dijadwalkan)
-- **Lintas novel (pangkal)**: Jaya = putra Rangga, penghubung, punya surat Rangga (via Pak Wiryo — bab 6); Jaya menggali Titik & lolos membawa akar kedua (bab 13 = sisi Ayu dari pangkal bab 8–9); akar kedua disambung ke **Pangkal** (bab 14–15, dari sisi Ayu dirasakan sebagai denyut yang kembali), Ranting ditarik kembali (bab 15 = pangkal bab 15); Jaya menjadi penghubung bebas (bab 16 = pangkal bab 16). Pondok Sela, Jembatan Mati, Jalur Tua, asrama penghubung — konsisten dengan bible pangkal.
-- **Timeline**: bab 1 = hari 1 … bab 16 = beberapa hari kemudian (rinci di bible, tabel Timeline). Tenggat pemangkasan konsisten.
-- **Panjang bab**: 16/16 bab dalam band 1.500–2.500 kata.
+- **Timeline ±14 hari** (bab 1–15, bab 16 epilog hari ±15–17). Sel Sarang dipadatkan ±1–2 malam; bab 7–9 = hari 6–9. Jarak Ranting ↔ Sarang/Pangkal ±3 hari jalur utama, ±2 hari penghubung tercepat/Jalur Tua — tidak ada perjalanan yang selesai dalam sore yang sama. Rinci di tabel Timeline `bible.md`.
+- **Tenggat dua malam** (bab 1) jatuh pada malam bab 2; malam itu juga Mak Inah membuat perjanjian dengan utusan Pemangkas yang menunda penggalian. Ayu mengetahuinya bab 3. Satu versi di bab 1/3/8.
+- **Tabung = tabung pribadi Rangga**, bukan pesan untuk Mak Inah. Isinya persis rekaman bab 6; kutipan bab 13 diambil dari rekaman itu, bukan dari simakan bab 4. Tabung terlepas saat jembatan dipotong, tersangkut di reruntuhan, ditemukan Pak Leman; mayat Rangga dikubur Mak Inah di bawah Titik. Arah Rangga satu versi: dari utara ke Ranting, mempercayakan potongan pada Mak Inah di ujung Jembatan Utara, berbalik ke utara, jembatan dipotong di bawah kakinya.
+- **Gudang serap**: Mak Inah mencari tabung Rangga di sana diam-diam selama 12 tahun; Dina baru menangkap basah kebiasaan itu tiga malam terakhir sebelum Ayu pergi, dan menemukan ibunya di dalam gudang pada malam terakhir.
+- **Penjaga Pangkal hanya berdenyut, tidak pernah bicara** — termasuk bab 15; Ayu membaca denyutnya dan menyuarakannya. Bab 10 tidak lagi mendahului pengetahuan Ayu bahwa Pak Leman memegang Titik (itu baru ia ketahui bab 11).
+- **Pak Leman berakar di Titik** (tengah kampung, di samping lubang kuburan) sejak bab 12, bukan di tunggul Jembatan Utara.
+- **Kampung hanyut & jalur**: Jaya lolos ke utara lewat Jalur Tua/akar sisa sesaat sesudah penggalian (bab 13) dan butuh ±2 hari ke Pangkal; denyut sehat baru menguat pagi bab 15 (pagi ketiga hanyut), bukan sore bab 14. Rombongan Widura tiba sore bab 14 sesudah ±3 hari dari Sarang, menyeberang jembatan darurat, lalu terjebak di kampung hanyut sampai berlabuh bab 15 — itu sebabnya Widura masih di tepi lubang.
+- **Jaya/Juru Potong/penggalian tidak menggantung**: Juru Potong berbalik ke selatan sesudah bab 5, tiba Ranting, mengukur Titik dan melukai Dina sambil menunggu tanda menggali; Jaya tiba Ranting hari 9, bersembunyi di Jalur Tua bawah kampung, merebut akar kedua saat lubang terbuka. Jaya muncul bab 13 dari persembunyian itu, bukan "berlari dari Sarang".
+- **Penggalian satu urutan**: Ayu membuka kuburan dari bawah malam bab 11, kampung dipotong fajar bab 12, penggalian berlanjut pagi–siang bab 12–13. Tidak ada lagi "gali besok" yang bertabrakan dengan penggalian yang sudah jalan.
+- **Surat Pak Wiryo**: Wiryo memberitahu isinya ke Jaya, menyembunyikan surat asli di bawah papan Pondok Sela, ditemukan mati di sana; Jaya mengambilnya dari bawah papan dan membawanya sendiri.
+- **Progresi akar Ayu** satu tangga: pergelangan (3) → siku (4) → bahu (5) → tulang selangka (6–11) → leher pertama kali (12) → menebal di leher (14) → berhenti (16).
+- **Upacara Jalin Dina ditunda** sesudah bab 15; tali Ayu baru diberikan bab 16 (Dina tidak memangku tali sebelum itu) dan Ayu berjanji datang dari Pangkal.
+- **Arah akhir**: Jaya dan Ayu ke utara lewat jalur Pangkal menuju Pangkal (bab 16).
+- **Wound ibu Ayu dihapus dari bible** — tidak pernah muncul di teks; wound Ayu adalah jalin "salah" yang dianggap cacat.
+- **Outline disesuaikan dengan teks**: perjanjian terungkap lewat Juru Potong bab 5 (bukan Mak Inah bertemu Juru Potong), Ayu sudah tahu akar kedua bukan Benih sejak bab 1 (titik tengah bab 8 = pengakuan Mak Inah), klimaks bab 13–14 (penggalian, lalu Widura tiba sesudahnya).
 
-## Perbaikan yang diterapkan
+## Konsistensi terkonfirmasi sesudah perbaikan
 
-- Bab 2 (turn sebelumnya): jembatan yang dipotong di bab 2 membuat outline bab 12 "Jembatan Utara dipotong" ambigu → **interpretasi final**: bab 12 = pemotongan titik sambung kampung di bekas pangkal Jembatan Utara (penggal terakhir sebelum kampung hanyut), bukan pemotongan jembatan kedua.
-- Bab 5: nama operatif Pemangkas tidak diberi nama pribadi (kanon: "Juru Potong" = sebutan operatif, bukan nama) — menghindari bentrok nama lintas novel.
+- **Nama kanon**: Ayu, Mak Inah, Pak Leman, Dina, Rangga, Jaya, Juru Potong (operatif tanpa nama pribadi), Widura. Nol drift ejaan yang ditemukan audit ini.
+- **Setup → payoff**: tali serat (1 → diberikan 16, upacara ditunda), pisau penyulam (1 → 4, 5, 9, 13), tenggat dua malam (1 → malam 2, diketahui 3), tabung pribadi Rangga (3 → dibaca 6, dirampas 7, dikembalikan 9, dibuka 13), gudang serap (2 → 3 & 8), Pak Leman menjadi Pohon Manusia berakar di Titik (12, denyutnya menahan kampung 14–15).
+- **POV** orang ketiga terbatas Ayu, termasuk penutup bab 7 (denyut Pangkal dirasakan Ayu lewat dinding sel, bukan narasi mahatahu di bawah Sarang).
+- Label meta ("sejak bab pertama", "dua hari ini" yang tidak cocok) dibuang/diganti hitungan hari dalam dunia cerita.
 
-## Potensi masalah (dipantau)
+## Sisa / dipantau (jujur)
 
-- **Jadwal antagonis bab 9** ("Pemangkas menggali akar kedua dan membawanya ke Sarang") adalah rencana; di bab 13 penggalian terjadi tetapi **Jaya** yang membawa akar kedua ke **Pangkal**, bukan Sarang — penyimpangan disengaja (sesuai pangkal bab 8–9, 15) dan dianggap sebagai rencana yang digagalkan protagonis.
-- **"Akar kedua vs Benih"**: di seluruh novel yang dikubur adalah akar kedua (potongan Pangkal), bukan Benih; "Benih" hanya disebut sebagai mitos penyesatan Widura.
-- **Pak Leman** menjadi Pohon Manusia di bab 12 (bukan 14): outline subplot mencatat resolusi di 14 — fisiknya berubah di 12, perannya sebagai jangkar & denyut yang bicara rampung di 14. Dicatat agar novel `pangkal` tidak menyebut Leman "masih hidup sebagai orang" setelah bab 12.
-- **Ayu & Jaya di waktu yang sama**: sang-penjalin bab 6 (Ayu di Sarang) dan pangkal bab 6 (Jaya di Ranting) tidak sinkron jam-ke-jam; pertemuan mereka terjadi di tengah jalur (sisi Ayu di bab 6). Jika pangkal ditulis lebih lanjut, pertemuan bab 6-nya harus cocok dengan versi ini (Ayu membawa tabung, Jaya membawa surat, mereka berpisah: Jaya → Ranting, Ayu → Sarang).
-
-## Catatan lintas novel
-
-- Universe: Lautan Akar. Novel paralel: `pangkal` (kurir Jaya). Fakta bersama yang tidak boleh digeser: Rangga = penghubung, hilang 12 tahun lalu, mayat dijalin ke akar dekat Kampung Ranting; akar kedua = potongan Pangkal, dikubur di bawah Titik Ranting bersama mayat; Widura = Ketua Dewan yang memerintahkan pembunuhan; racun Pangkal = ~40 tahun; akar kedua disambung ke Pangkal (bab 14–15 kedua novel).
+- **Lintas novel `pangkal` belum diaudit ulang dalam perbaikan ini.** Fakta bersama yang tidak boleh digeser: Rangga penghubung hilang 12 tahun lalu, mayat + akar kedua dikubur di bawah Titik Ranting, Widura memerintahkan pembunuhan, racun Pangkal ±40 tahun, akar kedua disambung ke Pangkal oleh Jaya pada pagi hari ke-13 timeline novel ini (bab 15), Ranting berlabuh pagi ketiga sesudah dipotong. Bila `pangkal` menyebut jam/hari yang berbeda untuk pertemuan bab 6 atau penggalian, salah satu harus disesuaikan — belum diverifikasi di sini.
+- **Panjang bab** tidak dihitung ulang sebagai klaim band; audit ini fokus kontinuitas, bukan memangkas/menambah bab ke target kata.
+- Perjalanan Mak Inah ke Sarang (berangkat hari 3, tiba hari 5, pulang tiba Ranting hari 9) kini dinyatakan di teks, tetapi adegannya sendiri tidak ditulis — hanya dinyatakan sebagai fakta perjalanan.

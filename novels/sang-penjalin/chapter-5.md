@@ -57,7 +57,7 @@ Bukan ingatan. Bukan suara. Denyut. Ia menarik denyut Jalinan itu ke dalam dirin
 
 Akar di bawah Juru Potong itu melonjak. Bukan seperti akar yang tumbuh — seperti akar yang mengejang, yang merespons sesuatu yang tidak seharusnya ia respons, dan untuk sesaat Juru Potong itu kehilangan pijakan, lengannya terayun untuk menjaga keseimbangan.
 
-Simakan denyut — bukan sesuatu yang diajarkan siapa pun, tetapi sesuatu yang ia temukan di detik terakhir, seperti orang yang menemukan pintu di dinding yang selama ini ia pikir padat. Jalinan itu meraung di dalam dirinya, dan ia merasakan harganya seketika: akar-akar di lengannya menjalar lagi, melewati bahu, seperti sesuatu yang lapar.
+Simakan denyut — bukan sesuatu yang diajarkan siapa pun, tetapi sesuatu yang ia temukan di detik terakhir, seperti orang yang menemukan pintu di dinding yang selama ini ia pikir padat. Jalinan itu meraung di dalam dirinya, dan ia merasakan harganya seketika: akar-akar di lengannya menjalar lagi, untuk pertama kalinya mencapai bahunya, seperti sesuatu yang lapar.
 
 Ayu berlari.
 
@@ -73,7 +73,7 @@ Ia telah kalah. Ia tahu itu. Juru Potong itu lebih kuat, lebih cepat, lebih terl
 
 Tapi Ayu juga tahu sesuatu yang tidak diketahui Juru Potong itu: ia tahu apa yang dicari mereka di bawah Titik. Ia tahu itu potongan Pangkal — jantung kedua dunia ini. Dan ia tahu bahwa Mak Inah telah menyerahkannya, bersama nama Ayu, dengan harapan menyelamatkan kampungnya.
 
-Ada satu hal lagi yang ia sadari ketika ia duduk di ceruk itu, dengan luka yang masih mengalir: Juru Potong itu tidak mengejarnya. Ia membiarkan Ayu lari ke Sarang — karena Sarang adalah tempat di mana ia akan ditangkap, dan Ranting adalah tempat di mana ia akan dikubur. Juru Potong itu sedang pergi ke arah yang lain, ke arah kampungnya, dengan sesuatu di pinggangnya yang berstempel Dewan. Dan Mak Inah, yang menjual Titiknya untuk menyelamatkan kampung, akan mendapatkan apa yang selalu didapat orang yang menjual rahasia: tidak ada yang menyelamatkannya.
+Ada satu hal lagi yang ia sadari ketika ia duduk di ceruk itu, dengan luka yang masih mengalir: Juru Potong itu tidak mengejarnya. Ia membiarkan Ayu lari ke Sarang — karena Sarang adalah tempat di mana ia akan ditangkap, dan Ranting adalah tempat di mana ia akan dikubur. Juru Potong itu sedang berbalik ke selatan, ke arah kampungnya — perjalanan dua hari lewat jalur utama — dengan perintah berstempel Dewan di pinggangnya: perintah pemangkasan yang sudah ia pegang sejak perjanjian itu dibuat. Dan Mak Inah, yang menjual Titiknya untuk menyelamatkan kampung, akan mendapatkan apa yang selalu didapat orang yang menjual rahasia: tidak ada yang menyelamatkannya.
 
 Ayu menatap tabung Rangga di pinggangnya. Bukti tanpa pendengar tidak berarti apa-apa, dan satu-satunya pendengar yang bisa mengubah segalanya ada di Sarang. Potongan Pangkal itu bisa menunggu satu malam lagi di bawah Titik. Kebohongan tidak bisa. Ia memilih Sarang.
 

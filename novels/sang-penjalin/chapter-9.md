@@ -3,7 +3,7 @@ title: "Bab 9: Kabur"
 chapter: 9
 ---
 
-Ayu terbangun pada malam ketujuh — atau kedelapan — karena denyut sel itu berubah. Bukan denyut yang melambat, seperti menjelang malam; denyut yang berbeda, seperti irama yang berbicara. Ayu duduk tegak, dan di ambang pintu selnya, dalam kegelapan yang hanya diterangi pendar serap yang samar, berdiri seorang Penjaga Pangkal. Ia tidak bisa melihat wajahnya — Penjaga Pangkal tidak pernah menunjukkan wajah — tetapi ia bisa merasakan denyutnya: tenang, teratur, seperti denyut orang yang tidak takut pada apa pun yang akan datang. Ayu telah melihat banyak hal di Sarang. Tidak satu pun yang membuatnya merasa setenang denyut ini.
+Ayu terbangun pada malam berikutnya — malam keduanya di sel itu — karena denyut sel itu berubah. Bukan denyut yang melambat, seperti menjelang malam; denyut yang berbeda, seperti irama yang berbicara. Ayu duduk tegak, dan di ambang pintu selnya, dalam kegelapan yang hanya diterangi pendar serap yang samar, berdiri seorang Penjaga Pangkal. Ia tidak bisa melihat wajahnya — Penjaga Pangkal tidak pernah menunjukkan wajah — tetapi ia bisa merasakan denyutnya: tenang, teratur, seperti denyut orang yang tidak takut pada apa pun yang akan datang. Ayu telah melihat banyak hal di Sarang. Tidak satu pun yang membuatnya merasa setenang denyut ini.
 
 Ia tidak bergerak. Penjaga Pangkal tidak pernah bergerak tanpa alasan. Tetapi denyut di anyaman dinding itu berbicara — pelan, teratur, seperti orang yang mengetuk kode dengan jarinya di atas meja — dan Ayu, yang telah belajar membaca denyut sejak ia masih anak-anak, membacanya.
 
@@ -35,7 +35,7 @@ Koridor-koridor itu dingin dan berbau tanah, dan di beberapa tempat Ayu harus me
 
 Di tepi kota, di tempat akar-akar Sarang menyatu dengan jalur Pangkal, Penjaga itu berhenti.
 
-"Juru Potong telah meninggalkan Sarang," denyut itu berkata. "Tiga hari yang lalu. Ia membawa perintah yang berstempel Dewan — perintah yang tidak menyebut penggalian, tetapi menyebut pemangkasan. Kampungmu sudah diputuskan mati, Ayu. Penggalian hanyalah cara untuk menunggu."
+"Juru Potong telah berbalik ke selatan," denyut itu berkata. "Ia membawa perintah yang berstempel Dewan — perintah yang tidak menyebut penggalian, tetapi menyebut pemangkasan. Kampungmu sudah diputuskan mati, Ayu. Penggalian hanyalah cara untuk menunggu — dan ia menunggu tanda dari kota ini sebelum menggali."
 
 "Aku tahu," kata Ayu. "Mak Inah memberitahuku."
 
@@ -67,7 +67,7 @@ Ia duduk di ceruk itu sampai langit memutih, dan memikirkan apa yang dikatakan P
 
 Ia berdiri dan berlari lagi. Di belakangnya, Sarang tenggelam dalam kabut pagi, dan di depannya, jalur Pangkal membentang panjang — dan di ujungnya, kampungnya sedang menunggu untuk digali.
 
-Ia juga memikirkan Jaya — penghubung muda yang berlari ke selatan, yang akan menggali Titik itu sebelum Pemangkas. Mereka tidak merencanakan ini bersama; mereka hanya saling mengerti bahwa kebenaran tidak menunggu. Dan sekarang, dua orang berlari menuju tempat yang sama dari dua arah yang berbeda, seperti dua akar yang mencari jalan untuk saling bertemu di bawah tanah.
+Ia juga memikirkan Jaya — penghubung muda yang berlari ke selatan sejak kemarin pagi, yang seharusnya tiba di Ranting besok, sebelum Pemangkas sempat menggali. Mereka tidak merencanakan ini bersama; mereka hanya saling mengerti bahwa kebenaran tidak menunggu. Dan sekarang, dua orang berlari menuju tempat yang sama dari dua arah yang berbeda, seperti dua akar yang mencari jalan untuk saling bertemu di bawah tanah.
 
 Ayu menggenggam tabung Rangga itu erat-erat. Suara itu masih di dalam, menunggu untuk didengar — menunggu untuk didengar oleh orang yang tepat, di tempat yang tepat.
 

@@ -67,7 +67,7 @@ Denyut Pak Leman. Lambat. Seperti denyut yang sedang berjalan menuju sesuatu.
 
 "Apa yang terjadi di kampungku?" tanya Ayu.
 
-"Kampungmu sedang menunggu digali," jawab Penjaga itu. "Dan penjalin tertuamu sedang memegang Titiknya supaya tidak hanyut sebelum waktunya. Ia tahu harganya." Denyut itu berhenti. "Ia mengajarimu dengan cara yang sama seperti ia memegang kampungnya: dengan diam, dan dengan menahan."
+"Kampungmu sedang menunggu digali," jawab Penjaga itu. Denyut itu berhenti sejenak. "Dan ada denyut tua di sana yang menahan sesuatu dengan diam — seperti caramu diajari menahan. Lebih dari itu, kau harus melihatnya sendiri."
 
 Ayu membuka matanya. Di bawahnya, Pemangkas-pemangkas itu menuangkan racun terakhir mereka ke luka Pangkal, lalu mengumpulkan tabung-tabung kosong mereka dan pergi — meninggalkan luka yang masih merembes, seperti mulut yang masih terbuka.
 
@@ -79,7 +79,7 @@ Ayu membuka matanya. Di bawahnya, Pemangkas-pemangkas itu menuangkan racun terak
 
 "Ya."
 
-Ayu berbalik dan berlari — ke selatan, menjauhi gunung yang sakit itu, menuju kampung yang sedang menunggu. Jalur itu panjang, dan ia berlari dengan kecepatan yang tidak pernah ia miliki — bukan kecepatan tubuh, tetapi kecepatan orang yang tahu apa yang dipertaruhkan. Di setiap perhentian, ia menekan telapak tangannya pada akar dan mendengarkan denyut: Ranting semakin lemah, tetapi masih di sana; Pak Leman semakin dekat dengan sesuatu yang tidak berani ia namai; dan jauh di belakangnya, Sarang bergerak seperti sarang semut yang diaduk.
+Ayu berbalik dan berlari — ke selatan, menjauhi gunung yang sakit itu, menuju kampung yang sedang menunggu. Jalur Tua memotong perjalanan pulang menjadi dua hari, dan ia berlari dengan kecepatan yang tidak pernah ia miliki — bukan kecepatan tubuh, tetapi kecepatan orang yang tahu apa yang dipertaruhkan. Di setiap perhentian, ia menekan telapak tangannya pada akar dan mendengarkan denyut: Ranting semakin lemah, tetapi masih di sana; denyut Pak Leman semakin lambat, semakin dekat dengan sesuatu yang tidak berani ia namai; dan jauh di belakangnya, Sarang bergerak seperti sarang semut yang diaduk.
 
 Di belakangnya, Pangkal berdenyut pelan, seperti jantung yang menunggu operasi, dan di tangannya, tabung Rangga menggantung hangat — membawa suara, membawa kebenaran, membawa satu-satunya hal yang bisa mengubah segalanya.
 

@@ -29,9 +29,9 @@ Di ujung kampung, seseorang memanggil nama Dina — lelaki yang menganyam jembat
 
 "Kau akan datang ke upacaraku?" tanyanya.
 
-Ayu tidak menjawab untuk beberapa saat. Lalu ia menatap ke arah utara — ke arah jalur Pangkal, ke arah tempat sesuatu yang baru telah tumbuh — dan ia berkata: "Kalau aku bisa, Dina. Kalau aku bisa, aku akan datang."
+Ayu tidak menjawab untuk beberapa saat. Lalu ia menatap ke arah utara — ke arah jalur Pangkal, ke arah tempat sesuatu yang baru telah tumbuh — dan ia berkata: "Aku akan datang, Dina. Upacaramu ditunda sampai Titik yang baru siap — dan ketika hari itu tiba, aku datang dari Pangkal untuk melihatmu menjalin. Itu janjiku."
 
-Dina mengangguk, lalu berlari ke arah jembatan itu, dengan tali serat yang melingkar di lengannya. Ayu menatap punggungnya sampai ia menghilang di antara orang-orang yang sedang bekerja — dan ketika ia berbalik, Jaya berdiri di tepi kampung, dengan tabung kosong di pinggangnya dan tali serat di lengannya, seperti ia telah menunggu.
+Dina mengangguk, lalu berlari ke arah jembatan itu, dengan tali serat yang melingkar di lengannya. Ayu menatap punggungnya sampai ia menghilang di antara orang-orang yang sedang bekerja — dan ketika ia berbalik, Jaya berdiri di tepi kampung, dengan tabung kosong di pinggangnya dan tali serat di lengannya, seperti ia telah menunggu. Ia telah kembali dari Pangkal dua hari lalu — setelah menyambungkan akar kedua — membawa kabar bahwa denyut sehat itu bertahan, dan kini ia bersiap berangkat lagi.
 
 Di dekat jembatan yang sedang dianyam itu, lelaki yang dulu pernah berkata bahwa jembatan yang mati itu sudah seperti orang mati yang belum dikubur melihat Ayu, dan ia mengangkat tangannya — bukan untuk melambaikan selamat tinggal, tetapi untuk menunjuk ke arah jembatan yang sedang ia anyam, seperti orang yang berkata: kau lihat, kali ini kami mengubur yang mati dengan hormat, dan kami menanam yang hidup dengan tangan kami sendiri. Ayu mengangguk.
 
@@ -39,7 +39,7 @@ Di dekat jembatan yang sedang dianyam itu, lelaki yang dulu pernah berkata bahwa
 
 "Aku dengar kau juga."
 
-Jaya tersenyum — senyum yang sama seperti di cabang jalur itu, minggu yang lalu, ketika mereka masih dua orang asing yang membawa dua bagian dari kebenaran yang sama. "Aku tidak akan kembali ke asrama penghubung, Ayu. Aku tidak akan menjadi penghubung yang membawa pesan atas perintah siapa pun. Aku akan menjadi penghubung yang membawa pesan yang ia pilih sendiri — kebenaran, ke tempat yang bisa mendengarnya. Ayahku mengajariku itu, meskipun ia tidak pernah sempat mengatakannya."
+Jaya tersenyum — senyum yang sama seperti di cabang jalur itu, sepuluh hari yang lalu, ketika mereka masih dua orang asing yang membawa dua bagian dari kebenaran yang sama. "Aku tidak akan kembali ke asrama penghubung, Ayu. Aku tidak akan menjadi penghubung yang membawa pesan atas perintah siapa pun. Aku akan menjadi penghubung yang membawa pesan yang ia pilih sendiri — kebenaran, ke tempat yang bisa mendengarnya. Ayahku mengajariku itu, meskipun ia tidak pernah sempat mengatakannya."
 
 "Dan kalau kau bertemu penghubung lain yang membawa pesan yang mencurigakan, yang menuduh orang-orang yang berkuasa," lanjut Jaya, "jangan buru-buru memotongnya. Dengarkan dulu. Karena pesan yang paling berbahaya adalah pesan yang tidak ingin didengar siapa pun — dan itu biasanya pesan yang benar."
 
@@ -57,17 +57,17 @@ Jaya menatapnya lama. Lalu ia mengangguk — perlahan, seperti orang yang memaha
 
 "Aku tidak butuh nama," kata Ayu. "Aku butuh pekerjaan. Dan pekerjaan itu sudah menungguku."
 
-Mereka berdiri di tepi kampung itu, dua orang yang telah membawa kebenaran pulang, dan untuk sesaat tidak ada yang berkata apa-apa. Lalu Jaya mengangkat tangannya — penghubung yang memberi salam kepada penjalin — dan meluncur ke jalur Pangkal, ke arah selatan, membawa pesan yang tidak lagi ia sembunyikan.
+Mereka berdiri di tepi kampung itu, dua orang yang telah membawa kebenaran pulang, dan untuk sesaat tidak ada yang berkata apa-apa. Lalu Jaya mengangkat tangannya — penghubung yang memberi salam kepada penjalin — dan meluncur ke jalur Pangkal, ke arah utara menuju Pangkal, membawa pesan yang tidak lagi ia sembunyikan.
 
 Ayu menatap punggungnya sampai ia menghilang. Lalu ia berbalik dan berjalan ke arah utara.
 
-Jalur Pangkal itu tidak berubah — lebar, tua, berdenyut dengan irama yang lebih sehat daripada minggu lalu. Ayu berjalan di atasnya tanpa terburu-buru, dan untuk pertama kalinya dalam hidupnya, ia tidak menyimak. Ia tidak perlu. Denyut Jalinan itu berbicara kepadanya tanpa diminta — irama dua jantung yang telah menyatu, irama Pangkal yang telah disembuhkan dan akar kedua yang telah pulang — dan ia berjalan mengikuti irama itu seperti orang yang mengikuti suara yang ia kenal. Di sepanjang jalan, ia melihat tanda-tanda kehidupan yang baru: akar-akar yang mulai menghijau di tempat yang dulu abu-abu, serat-serat yang mulai berdenyut di tempat yang dulu mati. Pangkal yang disembuhkan menyembuhkan segala sesuatu di sekelilingnya — seperti air yang kembali ke sungai yang kering. Ayu berjalan di antara semua itu, dan untuk pertama kalinya, ia tidak merasa bahwa ia sedang meninggalkan sesuatu. Ia merasa bahwa ia sedang pulang.
+Jalur Pangkal itu tidak berubah — lebar, tua, berdenyut dengan irama yang lebih sehat daripada sepuluh hari lalu. Ayu berjalan di atasnya tanpa terburu-buru, dan untuk pertama kalinya dalam hidupnya, ia tidak menyimak. Ia tidak perlu. Denyut Jalinan itu berbicara kepadanya tanpa diminta — irama dua jantung yang telah menyatu, irama Pangkal yang telah disembuhkan dan akar kedua yang telah pulang — dan ia berjalan mengikuti irama itu seperti orang yang mengikuti suara yang ia kenal. Di sepanjang jalan, ia melihat tanda-tanda kehidupan yang baru: akar-akar yang mulai menghijau di tempat yang dulu abu-abu, serat-serat yang mulai berdenyut di tempat yang dulu mati. Pangkal yang disembuhkan menyembuhkan segala sesuatu di sekelilingnya — seperti air yang kembali ke sungai yang kering. Ayu berjalan di antara semua itu, dan untuk pertama kalinya, ia tidak merasa bahwa ia sedang meninggalkan sesuatu. Ia merasa bahwa ia sedang pulang.
 
 Ia melewati cabang yang sama, melewati jalan yang sama yang ia lalui bersama Penjaga itu, dan ketika ia akhirnya tiba di kaki Pangkal — gunung yang telah disembuhkan, yang denyutnya membuat udara bergetar — Penjaga Pangkal yang membebaskannya di Sarang berdiri di sana, menunggu.
 
 "Aku tahu kau akan datang," denyut itu berkata. "Kami menjaga Pangkal, Ayu. Tetapi kami tidak bisa mendengarnya seperti kau. Ia butuh seseorang yang bisa mendengar denyutnya — yang bisa tahu ketika ia mulai sakit lagi, sebelum racun itu sempat tumbuh."
 
-"Aku datang untuk itu," kata Ayu. "Aku datang untuk menjaga akar kedua. Aku akan tetap mendengar kampungku dari kejauhan melalui denyut, dan aku akan datang ke upacara Dina ketika waktunya tiba. Tetapi tempatku ada di sini — di samping potongan yang telah pulang. Karena kalau ada yang mencoba meracuninya lagi, aku ingin menjadi orang yang mendengarnya pertama kali."
+"Aku datang untuk itu," kata Ayu. "Aku datang untuk menjaga akar kedua. Aku akan tetap mendengar kampungku dari kejauhan melalui denyut, dan aku akan datang ke upacara Dina yang ditunda itu ketika waktunya tiba — itu janjiku padanya. Tetapi tempatku ada di sini — di samping potongan yang telah pulang. Karena kalau ada yang mencoba meracuninya lagi, aku ingin menjadi orang yang mendengarnya pertama kali."
 
 Penjaga itu tidak menjawab. Ia hanya melangkah ke samping — membuka jalan yang selama berabad-abad tidak pernah dibuka untuk orang luar — dan Ayu berjalan melewatinya, ke kaki Pangkal itu, ke tempat akar kedua telah disambungkan.
 

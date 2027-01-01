@@ -10,11 +10,11 @@ Ayu ingin menyelamatkan Kampung Ranting dari pemangkasan, dihalangi oleh rahasia
 
 | Titik | Bab | Isi |
 |---|---|---|
-| Kejadian pemicu | 1 | Ayu menyimak suara Rangga; Pemangkas datang dalam dua malam |
+| Kejadian pemicu | 1 | Ayu menyimak suara Rangga (sudah tahu akar kedua bukan Benih sejak bab 1); tenggat dua malam jatuh malam bab 2 |
 | Akhir Babak I | 4 | Ayu memutuskan menuju jalur Pangkal; kampung menolaknya |
-| Titik tengah | 8 | Mak Inah mengaku; Ayu tahu akar kedua bukan Benih |
+| Titik tengah | 8 | Mak Inah mengaku memotong jembatan & mengubur Rangga; Ayu tahu perintah pemangkasan dan perjanjian itu tidak berarti |
 | Titik terendah | 12 | Ayu hampir menjadi Pohon Manusia; Jembatan Utara dipotong |
-| Klimaks | 14 | Ayu membuka kuburan di bawah Titik di depan Dewan |
+| Klimaks | 13–14 | Titik digali, kuburan terbuka di depan kampung (13); Widura tiba sesudahnya dan dihadapi Ayu di kuburan yang terbuka (14) |
 | Resolusi | 15–16 | akar kedua disambung; Ranting selamat; Ayu memilih jalan sendiri |
 
 ## Arc protagonis
@@ -25,7 +25,7 @@ Ayu ingin menyelamatkan Kampung Ranting dari pemangkasan, dihalangi oleh rahasia
 | Retak pertama — kampung tidak percaya | 4 |
 | Melihat kebenaran, belum sanggup — Mak Inah mengaku | 8 |
 | Lie merenggut sesuatu — Dina terluka karena rahasia | 11 |
-| Bertindak dari Need — membuka kuburan, bukan membuktikan | 14 |
+| Bertindak dari Need — membiarkan kuburan terlihat & menghadapi Widura, bukan sekadar membuktikan | 13–14 |
 
 ## Jadwal antagonis
 
@@ -34,16 +34,16 @@ Apa yang dia capai, andaikan protagonis tidak menghalangi.
 | Bab | Yang dia capai |
 |---|---|
 | 2 | Mak Inah memangkas Jembatan Utara "demi keselamatan" |
-| 5 | Mak Inah menyerahkan lokasi Titik ke Juru Potong |
-| 9 | Pemangkas menggali akar kedua dan membawanya ke Sarang |
-| 13 | Kampung Ranting dipotong dari Jalinan dan hanyut |
+| 5 | Perjanjian malam bab 2 (Mak Inah menyerahkan lokasi Titik + nama Ayu ke utusan Pemangkas) terungkap ke Ayu lewat Juru Potong di jalur |
+| 9 | Perintah pemangkasan berjalan ke Ranting; Juru Potong tiba, mengukur Titik, melukai Dina (bab 11 diceritakan) sambil menunggu tanda menggali |
+| 12–13 | Kampung Ranting dipotong dari Jalinan dan hanyut (12); Titik digali (13) — Jaya yang membawa akar kedua ke Pangkal, bukan Pemangkas ke Sarang |
 
 ## Subplot
 
 | Subplot | Kenalan (bab) | Sentuhan (bab) | Resolusi (bab) |
 |---|---|---|---|
 | Dina menemukan simakan Ayu | 2 | 8, 11 | 15 |
-| Pak Leman mendekati Pohon Manusia | 3 | 10 | 14 |
+| Pak Leman mendekati Pohon Manusia | 3 | 11 (memegang Titik) | 12 (berakar di Titik), denyutnya menahan kampung 14–15 |
 | Tabung serap Rangga yang tersisa | 6 | 9 | 13 |
 
 ## Bab
@@ -62,9 +62,9 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 8 | Ayu | 2 (sel, Mak Inah datang) | Mak Inah mengaku → kebenaran jadi beban Ayu | selesai |
 | 9 | Ayu | 2 (kabur, jalur Pangkal) | Ayu lolos → mengejar Pemangkas yang menggali Titik | selesai |
 | 10 | Ayu | 3 (Pangkal, Penjaga, racun) | Ayu melihat Pangkal diracun → tahu racun bisa dihentikan | selesai |
-| 11 | Ayu | 2 (kembali, Dina terluka) | Dina terluka karena rahasia → Ayu hampir menyerah | selesai |
+| 11 | Ayu | 2 (kembali malam hari 10, Dina terluka) | Dina terluka karena rahasia → Ayu merencanakan membuka kuburan dari bawah malam itu juga | selesai |
 | 12 | Ayu | 2 (Jembatan Utara dipotong, hampir Pohon) | Ayu hampir jadi Pohon Manusia → diselamatkan Pak Leman | selesai |
-| 13 | Ayu | 2 (Titik digali, tabung serap) | Pemangkas menggali → Ayu memakai tabung serap Rangga | selesai |
-| 14 | Ayu | 3 (kuburan terbuka, Dewan, akar kedua) | Ayu membuka kuburan → akar kedua disambung | selesai |
-| 15 | Ayu | 2 (Ranting disambung, Dina) | Kampung selamat → Dina tahu kebenaran | selesai |
-| 16 | Ayu | 2 (perpisahan, Pangkal) | Ayu memilih menjaga akar kedua → jalan baru | selesai |
+| 13 | Ayu | 2 (Titik digali, tabung pribadi Rangga) | Pemangkas menggali → Ayu membuka tabung di depan kampung, Jaya merebut akar kedua ke utara | selesai |
+| 14 | Ayu | 3 (kuburan terbuka, Widura tiba sore, rombongan terjebak) | Ayu menghadapi Widura di kuburan terbuka → menunggu Jaya sampai ke Pangkal | selesai |
+| 15 | Ayu | 2 (Ranting berlabuh pagi ketiga, Dina) | Akar kedua disambung Jaya di Pangkal, kampung selamat → upacara Dina ditunda, Ayu berjanji datang | selesai |
+| 16 | Ayu | 2 (perpisahan, Pangkal) | Tali diberikan ke Dina; Ayu & Jaya ke utara lewat jalur Pangkal → Ayu menjaga akar kedua | selesai |

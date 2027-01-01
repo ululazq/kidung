@@ -9,9 +9,9 @@ Pak Leman membuka pintu sebelum ayam berkokok. Ia berjalan pelan, dengan cangkir
 
 "Kau sudah memutuskan," kata Pak Leman, tanpa bertanya.
 
-"Besok malam Pemangkas itu kembali," jawab Ayu. "Aku tidak akan ada di sini untuk menyaksikan mereka menggali."
+"Tenggat dua malam itu jatuh tadi malam," jawab Ayu. "Aku tidak akan ada di sini untuk menyaksikan mereka menggali."
 
-Pak Leman duduk di seberangnya dan meletakkan cangkirnya. "Mereka sudah datang tadi malam, Ayu. Bukan besok malam — tadi malam. Dua orang dengan pisau melengkung, bertemu Mak Inah di Titik. Mereka berbicara lama, lalu pergi ke arah selatan." Ia berhenti. "Kampung ini sudah membuat perjanjian."
+Pak Leman duduk di seberangnya dan meletakkan cangkirnya. "Mereka datang menagihnya tadi malam, Ayu. Dua utusan Pemangkas dengan pisau melengkung, bertemu Mak Inah di Titik. Mereka berbicara lama, lalu pergi ke utara, kembali ke jalur. Penggalian ditunda — tetapi bukan dibatalkan." Ia berhenti. "Kampung ini sudah membuat perjanjian."
 
 Ayu merasakan dingin di dadanya. "Perjanjian apa?"
 
@@ -31,13 +31,13 @@ Ia bangkit dan berjalan ke sudut gubuk, di mana sebuah papan lantai berderit ket
 
 Tabung serap. Tua, tanpa stempel Dewan, dengan ukiran kecil di sisinya — sebuah pola yang tidak pernah Ayu lihat sebelumnya: dua akar yang saling melingkar seperti dua tangan yang berpegangan. Pak Leman menyerahkannya dengan kedua tangan, seperti orang menyerahkan sesuatu yang telah ia jaga lebih lama daripada yang bisa diingatnya.
 
-"Tabung milik Rangga," kata Pak Leman. "Tabung pribadinya. Bukan pesan yang ia bawa untuk Mak Inah — ini miliknya sendiri, yang ia simpan di ikat pinggang penghubungnya. Aku mengambilnya dari reruntuhan Jembatan Utara, keesokan paginya, sebelum siapa pun tiba."
+"Tabung milik Rangga," kata Pak Leman. "Tabung pribadinya. Bukan pesan yang ia bawa untuk Mak Inah — ini miliknya sendiri, yang ia simpan di ikat pinggang penghubungnya. Ketika jembatan itu dipotong di bawah kakinya, tabung ini terlepas dan tersangkut di serat yang roboh. Aku menemukannya keesokan paginya, ketika memeriksa bekas potongan itu, sebelum siapa pun tiba. Mayatnya tidak ada di reruntuhan — Mak Inah sudah mengambilnya malam itu juga."
 
 Ayu menerimanya. Tabung itu hangat, anehnya, seperti sesuatu yang masih hidup. "Kau sudah membukanya?"
 
-"Aku menemukannya di sela-sela akar yang roboh, masih tergenggam di tangannya," kata Pak Leman. "Aku membukanya sekali — hanya sekali, untuk memastikan isinya tidak rusak air. Suara di dalamnya berbicara seolah ia tahu bahwa suatu hari akan ada yang datang mendengarnya." Ia mengangguk pelan. "Aku tidak tahu siapa yang akan datang. Tapi ketika aku mendengar suaramu di jembatan itu, Ayu — ketika kau bilang akar itu mengingat namanya — aku tahu. Kau orangnya."
+"Pernah, sekali," kata Pak Leman. "Hanya sekali, untuk memastikan isinya tidak rusak air. Suara di dalamnya berbicara seolah ia tahu bahwa suatu hari akan ada yang datang mendengarnya." Ia mengangguk pelan. "Aku tidak tahu siapa yang akan datang. Tapi ketika aku mendengar suaramu di jembatan itu, Ayu — ketika kau bilang akar itu mengingat namanya — aku tahu. Kau orangnya."
 
-"Belum." Pak Leman menatapnya lama. "Rangga berpesan sebelum ia pergi ke Ranting, dua belas tahun lalu. Ia bilang: kalau aku tidak kembali, jangan buka tabung ini di tempat yang sama dengan orang yang kubur. Bawa ia ke tempat yang jauh. Dan kalau ada anaknya yang datang mencarinya — berikan suara ini padanya."
+Pak Leman menatapnya lama. "Rangga berpesan padaku sebelum ia menemui Mak Inah, dua belas tahun lalu — ia singgah di gubukku sepulang dari utara. Ia bilang: kalau aku tidak kembali, jangan buka tabung ini di tempat yang sama dengan orang yang menguburku. Bawa ia ke tempat yang jauh. Dan kalau ada anaknya yang datang mencarinya — berikan suara ini padanya."
 
 "Anaknya?" Ayu mengangkat wajahnya. "Rangga punya anak?"
 
@@ -47,7 +47,7 @@ Ayu menggenggam tabung itu. Suara lelaki yang tenggelam di Jembatan Utara — su
 
 "Kenapa Mak Inah mencarinya setiap malam?" tanya Ayu. "Dina bilang ibunya pergi ke arah gudang serap tiap tengah malam."
 
-"Karena ia tahu aku mengambil sesuatu dari reruntuhan itu, dan ia tidak pernah bisa menemukannya." Pak Leman tertawa kecil — tawa yang kering, seperti daun yang sudah lama tidak disentuh hujan. "Ia mencari di gudang serap selama dua belas tahun, Ayu. Ia tidak pernah berpikir untuk mencari di bawah lantai gubuk seorang lelaki tua yang sedang menjadi Pohon."
+"Karena ia tahu ada sesuatu yang hilang dari reruntuhan itu, dan ia tidak pernah bisa menemukannya." Pak Leman tertawa kecil — tawa yang kering, seperti daun yang sudah lama tidak disentuh hujan. "Ia mencari di gudang serap selama dua belas tahun, Ayu — diam-diam, tengah malam, mengira tabung itu ikut tersimpan di sana. Dina baru menangkap basah kebiasaan itu tiga malam terakhir ini. Mak Inah tidak pernah berpikir untuk mencari di bawah lantai gubuk seorang lelaki tua yang sedang menjadi Pohon."
 
 "Pak," kata Ayu, dan suaranya serak, "jangan bicara seperti itu."
 
@@ -89,7 +89,7 @@ Di tepi kampung, di beranda rumahnya, Mak Inah berdiri dengan tangan terlipat. I
 
 Ayu tidak menoleh. Ia tidak bisa menoleh — karena kalau ia menoleh, ia akan melihat kampung itu seperti untuk terakhir kalinya, dan ia belum siap untuk itu.
 
-Ayu melompat dari tepi pulau-akar ke akar pertama jalur Pangkal, dan di belakangnya, Kampung Ranting tenggelam dalam kabut pagi seperti sesuatu yang sedang ditelan pelan-pelan.
+Ayu melompat dari tepi pulau-akar ke akar pertama jalur Pangkal, dan di belakangnya, Kampung Ranting tenggelam dalam kabut pagi seperti sesuatu yang sedang ditelan pelan-pelan. Ia tidak tahu bahwa sebelum matahari tinggi, Mak Inah juga akan meninggalkan kampung — ditandu penghubung lewat jalur utama menuju Sarang, untuk melaporkan perjanjian itu kepada Dewan dan memastikan penggalian benar-benar ditunda.
 
 Jalur Pangkal itu lebar dan tua, dipakai ratusan tahun oleh kaki-kaki penghubung, dan di bawahnya Jalinan berdenyut — lambat, lemah, tetapi hidup. Ayu berjalan tanpa menoleh. Di ikat pinggangnya, tabung Rangga menggantung hangat, dan untuk pertama kalinya sejak ia meninggalkan kampung, ia merasakan sesuatu yang bukan ketakutan.
 

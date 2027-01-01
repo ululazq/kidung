@@ -69,7 +69,7 @@ Widura tidak bertanya dari mana tabung itu berasal karena ia ingin tahu. Ia bert
 
 Ia akan mengubur suara itu. Dan tidak ada yang akan mengingatnya kecuali orang yang membawanya.
 
-Ayu menatap tangannya yang kosong — tangan yang telah menyimak begitu dalam, yang akarnya kini menjalar melewati bahu. Ia telah kehilangan tabungnya, tetapi ia belum kehilangan dirinya sendiri. Dan ada sesuatu yang tidak diketahui Widura: Ayu tidak membutuhkan tabung itu untuk mendengar Rangga. Ia telah menyimaknya berkali-kali — suara itu sekarang ada di dalam dirinya, di antara akar-akar yang tumbuh, dan tidak ada yang bisa mengubur apa yang sudah tersimpan di dalam tubuhnya sendiri.
+Ayu menatap tangannya yang kosong — tangan yang telah menyimak begitu dalam, yang akarnya kini menebal di bahu dan tulang selangkanya. Ia telah kehilangan tabungnya, tetapi ia belum kehilangan dirinya sendiri. Dan ada sesuatu yang tidak diketahui Widura: Ayu tidak membutuhkan tabung itu untuk mendengar Rangga. Ia telah menyimaknya berkali-kali — suara itu sekarang ada di dalam dirinya, di antara akar-akar yang tumbuh, dan tidak ada yang bisa mengubur apa yang sudah tersimpan di dalam tubuhnya sendiri.
 
 Ayu tidak punya senjata. Ia tidak punya sekutu di kota ini. Yang ia punya hanyalah suara orang mati di dalam kepalanya, akar-akar yang menjalar di tubuhnya, dan sebuah kampung yang sudah dijual yang menunggunya di selatan.
 
@@ -77,4 +77,4 @@ Ayu menutup matanya di sel itu, dengan akar-akar yang menjalar di lengannya dan 
 
 "Kau salah, Widura," bisik Ayu pada keheningan itu. "Akar tidak bisa dibohongi. Dan kau baru saja memutar suara yang akan mengingatmu."
 
-Di luar sel, jauh di bawah kota Sarang, di tempat yang tidak pernah dilihat siapa pun, denyut Pangkal yang sakit itu melambat — seperti jantung yang menunggu, seperti jantung yang tahu bahwa waktunya semakin singkat.
+Lewat anyaman dinding sel itu, jauh di bawah denyut Sarang, Ayu merasakan denyut lain yang lebih lemah — denyut Pangkal yang sakit, melambat seperti jantung yang menunggu, seperti jantung yang tahu bahwa waktunya semakin singkat. Ia menempelkan telapaknya ke dinding dan mendengarkan sampai denyut itu menjadi satu-satunya hal yang ia pegang malam itu.

@@ -3,7 +3,7 @@ title: "Bab 15: Ranting Disambung"
 chapter: 15
 ---
 
-Kampung Ranting berhenti hanyut pada pagi ketiga.
+Kampung Ranting berhenti hanyut pada pagi ketiga sejak dipotong — dua hari setelah Jaya merebut akar kedua dan berlari ke utara.
 
 Ayu merasakannya sebelum orang-orang lain: denyut di bawah kakinya, yang selama berhari-hari bergetar seperti jantung yang kehilangan irama, tiba-tiba berhenti bergoyang. Tidak berhenti — berlabuh. Seperti perahu yang akhirnya menemukan akar, seperti sesuatu yang telah lama tersesat yang akhirnya mendengar panggilan untuk pulang.
 
@@ -13,11 +13,11 @@ Ayu berdiri. Di sekelilingnya, orang-orang keluar dari gubuk-gubuk mereka dengan
 
 "Ranting," bisik Ayu, dan air mata mengalir di wajahnya. "Ranting kembali."
 
-Jaya telah sampai. Jaya telah menyambungkannya. Potongan Pangkal itu — akar kedua, jantung kedua dunia ini — telah kembali ke tempat ia berasal, dan Pangkal yang sakit itu telah mengingat bagaimana cara berdenyut yang sehat. Dan di dalam denyut itu, seperti sungai yang akhirnya menemukan semua anak sungainya, Kampung Ranting ditarik kembali — disambungkan, diikat, dihidupkan.
+Jaya telah sampai di Pangkal pagi ini. Jaya telah menyambungkannya. Potongan Pangkal itu — akar kedua, jantung kedua dunia ini — telah kembali ke tempat ia berasal, dan Pangkal yang sakit itu telah mengingat bagaimana cara berdenyut yang sehat. Dan di dalam denyut itu, seperti sungai yang akhirnya menemukan semua anak sungainya, Kampung Ranting ditarik kembali — disambungkan, diikat, dihidupkan.
 
 Di kejauhan, di tepi kampung, di tempat Jembatan Utara pernah berdiri, orang-orang berteriak. Bukan teriakan takut — teriakan yang tidak bisa mereka tahan, teriakan orang yang baru saja diselamatkan dari tenggelam. Ayu melihat mereka berlari ke tepi, berlutut, menekan tangan mereka ke tanah yang mulai hangat, seperti orang yang menyentuh orang yang mereka cintai setelah sekian lama. Di dekat Titik, seorang lelaki tua berlutut dan menekan dahinya ke tanah, seperti orang yang mencium orang yang ia cintai setelah sekian lama. Di antara mereka, Ayu melihat sesuatu yang belum pernah ia lihat di kampung ini: orang-orang saling berpegangan — tetangga yang selama bertahun-tahun hanya saling menyapa dari beranda, sekarang berdiri berdekatan, seperti orang yang baru saja selamat dari kapal yang karam.
 
-Dan di tengah semua itu, Widura berdiri di tepi lubang itu, dengan wajah yang tidak lagi bisa menyembunyikan apa-apa.
+Dan di tengah semua itu, Widura berdiri di tepi lubang itu — di tempat yang sama sejak sore penggalian, karena rombongannya terjebak di kampung yang hanyut ini dan tidak ada jalur kembali ke Sarang sampai kampung ini berlabuh — dengan wajah yang tidak lagi bisa menyembunyikan apa-apa.
 
 "Kau dengar itu?" Ayu menatapnya. "Itu Pangkal, Widura. Yang sudah kau racuni selama empat puluh tahun. Ia hidup — dan ia mengingat semua yang kau lakukan."
 
@@ -25,9 +25,9 @@ Widura tidak menjawab. Ia hanya berdiri di sana — Ketua Dewan Jalin, yang keku
 
 Empat Penjaga Pangkal tidak bergerak. Tetapi Ayu tahu — ia bisa merasakannya melalui denyut — bahwa mereka telah memilih. Ketika salah satu dari mereka akhirnya melangkah maju dan meletakkan tangannya di bahu Widura, bukan untuk menahannya, tetapi untuk mengawalnya, Ayu tahu bahwa perjalanan Ketua Dewan Jalin itu telah berakhir.
 
-"Bawa ia ke Sarang," kata Penjaga itu — bukan melalui denyut, tetapi melalui suara, suara pertama yang pernah Ayu dengar dari makhluk-makhluk diam itu, suara yang kasar seperti akar yang baru saja belajar berbicara. "Bawa ia ke hadapan Dewan yang baru. Biarkan ia menjelaskan racun itu di depan orang-orang yang pernah ia perintah untuk memangkas."
+Denyut Penjaga itu berubah — tegas, teratur, seperti ketukan yang tidak bisa disalahartikan. Ayu membacanya keras-keras untuk semua yang berdiri di sana, karena Penjaga Pangkal tidak pernah bicara, hanya berdenyut: "Bawa ia ke Sarang. Bawa ia ke hadapan Dewan yang baru. Biarkan ia menjelaskan racun itu di depan orang-orang yang pernah ia perintah untuk memangkas."
 
-Widura tidak melawan. Ia berjalan di antara para Penjaga itu, dengan punggung yang masih tegak — orang yang berkuasa bahkan ketika kekuasaannya sudah pergi — dan ketika ia lewat di depan Ayu, ia berhenti.
+Kampung yang berlabuh itu kembali menyentuh jalur utama, dan jembatan darurat dari anyaman serat disambung lagi ke tunggul Jembatan Utara. Widura tidak melawan. Ia berjalan di antara para Penjaga itu menyeberangi jembatan darurat itu, dengan punggung yang masih tegak — orang yang berkuasa bahkan ketika kekuasaannya sudah pergi — dan ketika ia lewat di depan Ayu, ia berhenti.
 
 "Kau pikir kau menang, penjalin?" katanya, pelan, hanya untuk Ayu. "Kau pikir kebenaran menyembuhkan segalanya? Pangkal hidup kembali. Tapi racun itu sudah berumur empat puluh tahun. Ia akan kembali. Dan kalau ia kembali, kau akan berdiri di tempat yang sama — sendirian, dengan kebenaran yang tidak bisa kau buktikan."
 
@@ -63,7 +63,7 @@ Mak Inah mengangkat wajahnya. Air mata mengalir di wajahnya — air mata pertama
 
 Tidak ada yang berbicara setelah itu. Mak Inah berdiri di tengah kampungnya dengan air mata yang mengalir, dan Dina berdiri di hadapannya dengan luka yang masih terbungkus — dan perlahan, tanpa suara, orang-orang mulai pergi satu per satu, kembali ke gubuk mereka, meninggalkan ibu dan anak itu di tepi kuburan yang terbuka.
 
-Ayu tetap tinggal. Ketika Mak Inah akhirnya berjalan pergi — di antara dua Penjaga yang akan membawanya ke Sarang untuk diadili — Ayu berdiri di samping Dina, dan mereka menatap punggung Mak Inah sampai ia menghilang di balik gubuk-gubuk.
+Ayu tetap tinggal. Ketika Mak Inah akhirnya berjalan pergi — di antara dua Penjaga yang akan membawanya menyeberangi jembatan darurat itu ke Sarang untuk diadili — Ayu berdiri di samping Dina, dan mereka menatap punggung Mak Inah sampai ia menghilang di balik gubuk-gubuk.
 
 Ayu tidak tahu apa yang akan terjadi pada Mak Inah di Sarang. Ia tidak tahu apakah ada pengadilan untuk kepala kampung yang mengubur kebenaran atas nama Dewan. Tetapi ia tahu satu hal: apa pun hukumannya, Mak Inah tidak akan lagi dikubur dalam diam. Kebenaran tentang Rangga — tentang potongan Pangkal, tentang racun, tentang semua yang terjadi di bawah Titik ini — sekarang berada di luar tanah, di luar Sarang, di luar jangkauan siapa pun yang ingin menguburnya lagi.
 
@@ -79,10 +79,10 @@ Ayu menatap lubang yang terbuka itu — mayat Rangga yang menunggu untuk dikubur
 
 Malam itu, untuk pertama kalinya sejak semua ini dimulai, Kampung Ranting menyalakan lampu-lampu serapnya. Tidak banyak — hanya beberapa — tetapi mereka menyala, dan orang-orang duduk di beranda mereka dengan wajah yang tidak lagi ketakutan. Di tengah kampung, di dekat Titik yang baru, orang-orang mulai menggambar rencana untuk jembatan baru — jembatan yang akan mereka anyam sendiri, dengan tangan mereka sendiri, tanpa menunggu perintah siapa pun.
 
-Dan di tepi lubang yang terbuka itu, Dina duduk di samping Ayu, dengan tali serat yang belum pernah dipakai di pangkuannya, dan ia bertanya:
+Dan di tepi lubang yang terbuka itu, Dina duduk di samping Ayu, dengan tangan kosong dan lengan yang masih dibalut, dan ia bertanya:
 
 "Kapan aku bisa menjalin?"
 
-Ayu menatapnya. "Besok," katanya. "Besok, di Titik yang baru, kita mulai lagi."
+Ayu menatapnya. "Tidak besok," katanya. "Upacaramu ditunda — sampai lukamu sembuh, sampai Titik yang baru siap, sampai jembatan kita tersambung lagi. Dan ketika waktunya tiba, aku akan datang dari Pangkal untuk melihatnya. Itu janjiku."
 
 Dina mengangguk. Dan untuk pertama kalinya, Ayu melihat senyum di wajah anak itu — senyum yang tidak menyembunyikan apa-apa, senyum yang telah menunggu dua belas tahun untuk keluar.

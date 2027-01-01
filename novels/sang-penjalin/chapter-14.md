@@ -3,13 +3,13 @@ title: "Bab 14: Kuburan yang Terbuka"
 chapter: 14
 ---
 
-Widura datang sore itu, bersama empat Penjaga Pangkal dan rombongan yang lebih besar daripada yang pernah dilihat Kampung Ranting.
+Widura datang sore itu juga, bersama empat Penjaga Pangkal dan rombongan yang lebih besar daripada yang pernah dilihat Kampung Ranting. Ia telah berangkat dari Sarang pagi setelah Ayu kabur dari selnya — tiga hari ditandu lewat jalur utama — dan rombongannya tiba di tunggul Jembatan Utara tepat ketika kampung ini baru bergeser sejauh lemparan anyaman. Pemangkas melempar jembatan darurat dari serat, dan rombongan itu menyeberang ke kampung yang hanyut sebelum jaraknya melebar. Mereka tidak tahu bahwa dengan menyeberang, mereka ikut terjebak: tidak ada jalan kembali sampai kampung ini berlabuh lagi.
 
 Ayu melihatnya dari jauh — rombongan itu bergerak di sepanjang jalur Pangkal seperti air yang mendekat, dan di depannya, di atas akar yang disulam menjadi tandu, duduk Ketua Dewan Jalin dengan tangan terlipat, seperti orang yang datang untuk meninjau pekerjaan. Bagi orang-orang Kampung Ranting, ini pertama kalinya mereka melihat Ketua Dewan — dan mereka tidak tahu apa yang lebih menakutkan: Dewan itu sendiri, atau kenyataan bahwa seorang lelaki yang bisa memutuskan hidup mati mereka telah melakukan perjalanan sejauh ini untuk satu potongan akar. Ia tidak terburu-buru. Ia tidak perlu terburu-buru. Kampung Ranting sudah hanyut, Titiknya sudah terbuka, dan satu-satunya hal yang masih ia butuhkan — potongan Pangkal itu — sedang dibawa lari oleh seorang penghubung muda yang tidak bisa berlari lebih cepat dari perintah yang sudah berjalan.
 
 Atau begitulah yang Widura pikirkan.
 
-Ketika tandu itu berhenti di tepi kampung, Widura turun dan berjalan ke arah Titik — ke arah lubang yang terbuka, ke arah mayat yang terbungkus akar, ke arah Ayu yang berdiri di sana dengan tangan yang berlumuran darah. Ia menatap lubang itu, menatap mayat itu, dan wajahnya tidak berubah.
+Ketika tandu itu berhenti di tepi kampung yang bergoyang, Widura turun dan berjalan ke arah Titik — ke arah lubang yang terbuka, ke arah mayat yang terbungkus akar, ke arah Ayu yang berdiri di sana dengan tangan yang berlumuran darah. Ia menatap lubang itu, menatap mayat itu, dan wajahnya tidak berubah.
 
 "Jadi ini kuburan yang kau bicarakan," kata Widura. "Penghubung yang hilang. Aku ingat kasusnya." Ia menatap Ayu. "Kau menggalinya. Kau membuka rahasia yang telah kami tutup dua belas tahun yang lalu. Dan sekarang kau berdiri di atasnya, dengan darah di lenganmu, seperti orang yang menang."
 
@@ -49,27 +49,21 @@ Mereka semua mendengarnya. Penjalin kampung. Pemangkas. Penjaga Pangkal. Bahkan 
 
 Ayu merasakan denyut itu di seluruh tubuhnya — di akar-akar di lengannya, di jantungnya sendiri, di sesuatu di dalam dirinya yang telah menyimak begitu dalam sehingga tidak bisa lagi memisahkan dirinya dari akar-akar itu. Ia tidak lagi menyimak. Ia sedang menjadi bagian dari denyut itu — dan untuk sesaat, ia memahami apa yang dirasakan Pak Leman ketika ia membiarkan dirinya menjadi akar: bukan kehilangan, tetapi pelepasan.
 
-Ketika simakan itu berakhir, Ayu membuka matanya. Wajahnya pucat, dan akar-akar di lengannya telah menjalar lebih jauh — menyentuh lehernya, seperti sesuatu yang lapar. Tetapi ia masih berdiri.
+Ketika simakan itu berakhir, Ayu membuka matanya. Wajahnya pucat, dan akar-akar yang sejak pagi tadi menyentuh lehernya berdenyut menebal di sana, seperti sesuatu yang lapar yang ditahan. Tetapi ia masih berdiri.
 
 "Itu," kata Ayu, "adalah kebenaran yang tidak bisa kau kubur, Widura. Dan ia tidak sendirian. Penghubung muda yang membawa potongan itu ke Pangkal adalah anak Rangga. Ia membawa surat ayahnya, dan sekarang ia membawa jantung ayahnya — dan ia akan menyambungkannya kembali, di tempat yang tidak bisa kau jangkau. Kau boleh menggali seribu kuburan. Kau tidak akan pernah bisa mengubur denyut itu."
 
 Widura berdiri diam di tepi lubang itu, dengan wajah yang tidak lagi tenang. Di belakangnya, empat Penjaga Pangkal tidak bergerak — tetapi Ayu, yang telah belajar membaca denyut, merasakannya: mereka telah mendengar. Mereka telah mendengar, dan mereka tidak akan lagi berdiri di belakang orang yang mengubur kebenaran.
 
-Dan saat itulah denyut itu datang.
+Dan saat itulah Ayu merasakan denyut yang jauh itu — bukan menguat, belum. Dari arah Pangkal, denyut Jalinan masih lemah seperti kemarin, dan di antara Ranting dan Pangkal ada denyut kecil yang bergerak ke utara: Jaya, membawa akar kedua, masih berhari-hari lagi dari tujuannya. Penghubung tercepat pun butuh dua hari untuk perjalanan itu. Sore ini tidak ada keajaiban yang datang.
 
-Bukan dari kampung. Bukan dari Sarang. Dari arah yang jauh — dari arah Pangkal — denyut Jalinan itu berubah. Bukan berhenti. Bukan melambat. Denyut itu menguat — pelan, seperti jantung yang baru saja dibangunkan, tetapi pasti, seperti air yang akhirnya menemukan jalan. Ayu merasakannya melalui telapak kakinya, melalui tanah, melalui akar-akar yang hanyut di bawah kampungnya yang sedang sekarat.
+"Belum," bisik Ayu, dan air mata mengalir di wajahnya. "Ia masih di jalan. Ia membawanya pulang — tetapi pulang itu butuh waktu."
 
-Jaya telah sampai.
-
-"Akar kedua," bisik Ayu, dan air mata mengalir di wajahnya. "Ia menyambungkannya. Ia membawanya pulang."
-
-Di kejauhan, di arah Pangkal, denyut itu semakin kuat — dua denyut yang saling mencari, saling menemukan, saling menyatu — dan di dalam denyut itu, untuk pertama kalinya dalam empat puluh tahun, Ayu mendengar sesuatu yang tidak pernah ia dengar sebelumnya: irama Pangkal yang sehat. Irama yang berdenyut seperti jantung yang telah disembuhkan.
-
-Ayu menutup matanya dan membiarkan irama itu masuk — irama yang lebih tua, lebih dalam, lebih kuat daripada apa pun yang pernah ia dengar. Di dalamnya ada denyut kedua — denyut akar kedua, yang telah ia bawa dalam simakan, yang telah ia tuntun dari Ranting ke Pangkal — dan denyut itu berkata: aku pulang.
+Ayu menutup matanya dan mendengarkan denyut kecil yang menjauh itu — denyut akar kedua yang telah ia tuntun dari Ranting, kini dibawa tangan lain ke utara. Kampungnya akan hanyut berhari-hari lagi sebelum denyut itu sampai. Dan Widura, yang baru saja menyeberang ke kampung ini, akan ikut hanyut bersama mereka.
 
 Di tepi lubang itu, Widura menoleh ke arah Sarang — ke arah kekuasaannya yang sedang runtuh — dan untuk sesaat, Ayu melihat sesuatu di wajahnya yang tidak pernah ia bayangkan bisa ia lihat: ketakutan.
 
-"Kau tidak bisa menghentikannya," kata Ayu pelan. "Tidak ada yang bisa. Potongan itu sudah pulang."
+"Kau tidak bisa menghentikannya," kata Ayu pelan. "Tidak ada yang bisa. Potongan itu sedang pulang — dan kita semua akan menunggu di kampung yang hanyut ini sampai ia sampai."
 
 Widura tidak menjawab. Ia hanya berdiri di tepi lubang yang terbuka itu — Ketua Dewan Jalin, di atas kuburan yang ia perintahkan, di bawah mata orang-orang yang telah ia khianati — dan untuk pertama kalinya dalam hidupnya yang panjang, ia tidak tahu harus berkata apa.
 
@@ -77,6 +71,6 @@ Juru Potong berdiri di tepi lubang itu, dan untuk sesaat, ia dan Ayu saling mena
 
 Di belakangnya, satu Penjaga Pangkal melangkah maju. Bukan untuk menangkap Ayu. Untuk berdiri di antara Widura dan lubang itu — seperti orang yang telah memilih sisi, dan tidak akan berpindah lagi. Penjaga yang lain mengikuti — satu demi satu, seperti empat pohon yang akhirnya berbalik mengikuti angin yang benar. Widura melihatnya, dan Ayu melihat sesuatu di wajahnya yang belum pernah ia lihat pada orang yang berkuasa: kesepian.
 
-Dan di kampung itu, di tengah semua orang yang telah mendengar kebenaran, Ayu berlutut di samping simpul akar yang dulunya Pak Leman, menekan telapak tangannya pada denyut yang masih berdetak di sana — denyut yang masih berbicara — dan ia berkata:
+Dan di kampung itu, di tengah semua orang yang telah mendengar kebenaran, Ayu berlutut di samping simpul akar yang dulunya Pak Leman, yang berakar di Titik di samping lubang itu, menekan telapak tangannya pada denyut yang masih berdetak di sana — denyut yang masih berbicara — dan ia berkata:
 
-"Kau dengar itu, Pak? Mereka sudah pulang."
+"Kau dengar itu, Pak? Ia sedang pulang. Tahan kampung ini sebentar lagi."

@@ -25,7 +25,7 @@ Dina sedang duduk dengan punggung menempel pada dinding anyaman, dengan lengan k
 
 Dina menunduk. Untuk waktu yang lama ia tidak berbicara, dan ketika ia berbicara, suaranya kecil.
 
-"Aku mengikuti mereka ke Titik, tiga malam yang lalu. Aku tahu mereka akan menggali — aku mendengar ibuku berbicara dengan Juru Potong di beranda, dan aku mendengar kata yang sama yang kau ucapkan di tunggul jembatan itu: akar kedua." Dina mengangkat wajahnya. "Aku tidak bisa diam saja, Ayu. Aku tahu apa yang kau cari. Aku tahu kau pergi untuk membuktikan sesuatu yang dikubur ibuku. Dan ketika mereka mulai mengukur Titik, aku berdiri di depannya dan berkata: kalian tidak akan menggali di sini."
+"Aku mengikuti mereka ke Titik, kemarin malam. Juru Potong tiba tiga hari lalu dan mulai mengukur Titik, menunggu tanda dari Sarang sebelum menggali. Aku mendengar ibuku — yang baru pulang dari Sarang kemarin — berbicara dengannya di beranda, dan aku mendengar kata yang sama yang kau ucapkan di tunggul jembatan itu: akar kedua." Dina mengangkat wajahnya. "Aku tidak bisa diam saja, Ayu. Aku tahu apa yang kau cari. Aku tahu kau pergi untuk membuktikan sesuatu yang dikubur ibuku. Dan ketika mereka mulai mengukur Titik, aku berdiri di depannya dan berkata: kalian tidak akan menggali di sini."
 
 Ayu merasakan dadanya sesak. "Dina."
 
@@ -39,7 +39,7 @@ Ayu merasakan dadanya sesak. "Dina."
 
 "Aku tahu aku tidak seharusnya." Dina menatapnya dengan mata yang tiba-tiba keras. "Tapi aku juga tahu bahwa kau tidak seharusnya pergi sendirian. Kau tidak seharusnya membawa suara-suara itu sendirian. Kau tidak seharusnya menyimpan kebenaran itu sendirian. Dan kalau aku bisa, aku tidak akan membiarkanmu melakukannya."
 
-Ayu tidak bisa menjawab. Di dadanya, sesuatu yang telah ia tahan selama berminggu-minggu — sejak bab pertama, sejak suara Rangga masuk tanpa diminta — mulai retak. Ia telah menyimak terlalu dalam, ia telah berlari terlalu jauh, ia telah kehilangan terlalu banyak. Dan sekarang, anak ini — anak dari perempuan yang mengubur kebenaran — terluka karena membela kebenaran yang sama.
+Ayu tidak bisa menjawab. Di dadanya, sesuatu yang telah ia tahan sejak suara Rangga masuk tanpa diminta di Jembatan Utara — mulai retak. Ia telah menyimak terlalu dalam, ia telah berlari terlalu jauh, ia telah kehilangan terlalu banyak. Dan sekarang, anak ini — anak dari perempuan yang mengubur kebenaran — terluka karena membela kebenaran yang sama.
 
 "Aku hampir menyerah," bisik Ayu. "Di Sarang, ketika Widura mengambil tabung itu, aku hampir menyerah. Dan ketika aku melihatmu terluka seperti ini — aku tidak tahu apakah yang kulakukan ini benar, Dina. Aku tidak tahu apakah kebenaran ini layak membuat anak-anak terluka."
 
@@ -69,20 +69,20 @@ Untuk pertama kalinya sejak ia masuk, sesuatu bergerak di wajah Pak Leman — bu
 
 "Kalau begitu," kata Pak Leman pelan, "kau sudah tidak sendirian lagi, Ayu."
 
-Mereka menyusun rencana di balik dapur umum itu, dengan suara yang hampir tidak terdengar. Pak Leman akan memegang Titik — ia telah melakukannya selama berhari-hari, dan ia bisa bertahan satu malam lagi. Dina akan berada di antara orang-orang, siap membawa kabar kalau ada yang bergerak. Dan Ayu akan turun ke bawah Titik malam ini, sebelum fajar, dan membuka kuburan itu dengan tangannya sendiri — supaya ketika Pemangkas menggali besok pagi, mereka menemukan pintu yang sudah terbuka, dan kebenaran yang sudah tidak bisa ditutup.
+Mereka menyusun rencana di balik dapur umum itu, dengan suara yang hampir tidak terdengar. Pak Leman akan memegang Titik — ia telah melakukannya selama berhari-hari, dan ia bisa bertahan satu malam lagi. Dina akan berada di antara orang-orang, siap membawa kabar kalau ada yang bergerak. Jaya, kata Dina, sudah tiba kemarin dan bersembunyi di Jalur Tua di bawah kampung: ia tidak bisa menggali sendirian tanpa memicu pemangkasan sebelum ada yang melihat, jadi ia menunggu di bawah, siap merebut akar kedua begitu lubang itu terbuka. Dan Ayu akan turun ke bawah Titik malam ini juga, sebelum fajar, dan membuka kuburan itu dengan tangannya sendiri — supaya ketika Pemangkas menggali pagi nanti, mereka menemukan pintu yang sudah terbuka, dan kebenaran yang sudah tidak bisa ditutup.
 
 Ketika Dina pergi ke dapur umum untuk mengambil serap, Ayu duduk di samping Pak Leman dan menatap akar-akar di lehernya — akar yang kini menutupi separuh wajahnya, seperti topeng yang sedang tumbuh. "Pak," katanya pelan, "kau tahu apa yang akan terjadi padamu kalau kau terus memegang Titik?"
 
 Pak Leman tersenyum — senyum yang hampir tidak terlihat di balik akar-akar itu. "Aku tahu apa yang sudah terjadi padaku, Ayu. Pertanyaannya bukan kapan aku menjadi Pohon Manusia. Pertanyaannya adalah apakah aku sempat selesai melakukan sesuatu sebelum itu. Dan sekarang aku tahu jawabannya." Ia menatap Ayu dengan satu mata yang masih terlihat. "Ya — kalau kau berhasil."
 
-Dina kembali dengan serap untuk luka Ayu, dan ketika ia membalut luka di lengan Ayu — lengan yang sama yang akarnya kini menjalar melewati bahu — ia berkata pelan: "Kalau besok mereka menggali, dan kau berdiri di depan mereka, aku akan berdiri di sampingmu."
+Dina kembali dengan serap untuk luka Ayu, dan ketika ia membalut luka di lengan Ayu — lengan yang sama yang akarnya kini menebal sampai tulang selangkanya — ia berkata pelan: "Kalau fajar nanti mereka menggali, dan kau berdiri di depan mereka, aku akan berdiri di sampingmu."
 
 Ayu menatap anak itu. "Dina, kau belum terjalin. Kau tidak bisa—"
 
 "Aku tidak perlu terjalin untuk berdiri," potong Dina. "Aku hanya perlu tahu ke mana aku berdiri. Dan aku sudah tahu."
 
-Dina mengangkat tangannya yang terluka dan menggenggam tangan Ayu. Di kejauhan, di dekat Titik, terdengar suara pisau yang dipertajam — suara pemangkas yang menyiapkan pekerjaan mereka untuk pagi. Suara itu menusuk seperti jarum. Ayu menatap ke arah Titik — tempat ia menyimak untuk pertama kalinya, tempat Mak Inah mengumumkan pemangkasan, tempat ia berjanji pada Jalinan bahwa ia akan membuatnya mengingat. Semua jalan di hidupnya bermuara ke tempat itu. Dan besok, tempat itu akan terbuka.
+Dina mengangkat tangannya yang terluka dan menggenggam tangan Ayu. Di kejauhan, di dekat Titik, terdengar suara pisau yang dipertajam — suara pemangkas yang menyiapkan pekerjaan mereka untuk pagi. Suara itu menusuk seperti jarum. Ayu menatap ke arah Titik — tempat ia menyimak untuk pertama kalinya, tempat Mak Inah mengumumkan pemangkasan, tempat ia berjanji pada Jalinan bahwa ia akan membuatnya mengingat. Semua jalan di hidupnya bermuara ke tempat itu. Dan malam ini juga, dari bawah, tempat itu akan mulai terbuka.
 
 Ayu menatap Dina, lalu menatap Pak Leman, dan untuk pertama kalinya sejak ia meninggalkan kampung ini, ia merasa bahwa ia tidak akan kembali sendirian.
 
-"Besok," katanya, "sebelum mereka menggali, aku yang akan membuka kuburan itu."
+"Malam ini," katanya, "sebelum mereka menggali, aku yang akan membuka kuburan itu dari bawah."

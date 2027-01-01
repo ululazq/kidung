@@ -5,7 +5,7 @@ chapter: 12
 
 Mereka memotong kampung itu sebelum fajar.
 
-Ayu tidak melihatnya terjadi. Ia mendengarnya — atau lebih tepatnya, ia merasakannya: denyut Jalinan di bawah kampungnya, yang selama ini mengalir seperti sungai, berhenti di satu titik, seperti napas yang tertahan. Ia sedang bersiap di belakang dapur umum, dengan pisau penyulam di tangan dan tabung Rangga di pinggang, ketika denyut itu berhenti. Dan kemudian, dari arah Titik, suara yang tidak bisa disalahartikan oleh siapa pun yang pernah mendengarnya: suara akar yang dipotong — bukan suara pisau, tetapi suara sesuatu yang besar yang melepaskan cengkeramannya.
+Ayu tidak melihatnya terjadi. Ia mendengarnya — atau lebih tepatnya, ia merasakannya: denyut Jalinan di bawah kampungnya, yang selama ini mengalir seperti sungai, berhenti di satu titik, seperti napas yang tertahan. Ia sudah turun ke bawah Titik sejak tengah malam dan mulai membuka tanah kuburan itu dari bawah, dengan pisau penyulam di tangan dan tabung Rangga di pinggang, ketika denyut itu berhenti — dan tanah di atasnya bergoyang. Ia terpaksa naik kembali sebelum lubang itu terbuka. Dan kemudian, dari arah Titik, suara yang tidak bisa disalahartikan oleh siapa pun yang pernah mendengarnya: suara akar yang dipotong — bukan suara pisau, tetapi suara sesuatu yang besar yang melepaskan cengkeramannya.
 
 Di gubuk-gubuk, pintu-pintu terbuka. Orang-orang keluar dengan wajah yang belum mengerti — dan kemudian mengerti, ketika tanah di bawah kaki mereka bergoyang sekali, seperti perahu yang ditabrak ombak. Teriakan pertama pecah di dekat dapur umum, lalu menyebar seperti api di serat kering: kampungnya bergerak. Kampungnya hanyut.
 
@@ -13,7 +13,7 @@ Ayu berlari.
 
 Di ujung kampung, di tempat Jembatan Utara pernah berdiri — di tunggul putih yang ia berlututi pada malam pemangkasan itu — Juru Potong berdiri di atas akar yang baru dipotong, dengan pisau melengkungnya yang masih meneteskan getah. Di belakangnya, dua Pemangkas menarik sesuatu yang panjang — akar yang mati, abu-abu, seperti tali pusar yang diputus. Dan di bawah kaki Ayu, kampungnya bergerak.
 
-Bukan banyak. Hanya sedikit — satu getaran yang halus, seperti perahu yang mulai terlepas dari tambatannya. Tetapi Ayu merasakannya, dan ia tahu: Ranting tidak lagi terikat pada Jalinan. Ranting sedang hanyut.
+Bukan banyak. Hanya sedikit — satu getaran yang halus, seperti perahu yang mulai terlepas dari tambatannya. Akar-akar sisa di bawah kampung dan Jalur Tua di bawahnya masih menyentuh jalur utama, tetapi sentuhan itu akan putus begitu kampung ini bergeser lebih jauh. Ayu merasakannya, dan ia tahu: Ranting tidak lagi terikat pada Jalinan. Ranting sedang hanyut.
 
 "Jembatan itu sudah mati sejak lama," kata Juru Potong, tanpa menoleh. "Kami hanya memotong apa yang sudah tidak bisa disulam. Kau tahu itu, Ayu. Kau menyulam jembatan itu sampai akar-akarmu tumbuh, dan ia tetap mati. Kampungmu sama. Ia sudah mati sejak Titiknya mulai mengering — kami hanya mempercepat apa yang sudah terjadi."
 
@@ -29,9 +29,9 @@ Juru Potong itu berhenti. Untuk sesaat, sesuatu bergerak di wajahnya — sesuatu
 
 "Bawa mereka keluar dari akar," katanya kepada anak buahnya. "Gali Titik itu. Kita ambil potongan itu, lalu kita selesaikan pekerjaan kita."
 
-Tidak. Ayu tidak bisa membiarkan mereka menggali — bukan sekarang, bukan sebelum ia sempat membuka kuburan itu sendiri. Tetapi di bawah kakinya, kampungnya bergerak lagi — hanyut, pelan, seperti sesuatu yang sedang ditarik oleh arus yang lebih kuat. Dan di dalam dirinya, denyut Titik itu — denyut yang ia kenal sejak ia masih tanpa-jalin, denyut yang telah menjadi bagian dari tubuhnya — mulai bergetar, seperti jantung yang kehilangan iramanya.
+Tidak. Ayu tidak bisa membiarkan mereka menggali — bukan sekarang, bukan setelah ia menghabiskan malam membuka tanah itu dari bawah dan tinggal selapis akar lagi dari kuburannya. Tetapi di bawah kakinya, kampungnya bergerak lagi — hanyut, pelan, seperti sesuatu yang sedang ditarik oleh arus yang lebih kuat. Dan di dalam dirinya, denyut Titik itu — denyut yang ia kenal sejak ia masih tanpa-jalin, denyut yang telah menjadi bagian dari tubuhnya — mulai bergetar, seperti jantung yang kehilangan iramanya.
 
-Ayu berlutut dan menekan kedua telapak tangannya ke tanah.
+Ayu berlari kembali ke tengah kampung, ke Titik — tempat Pak Leman telah memegang denyut kampung ini selama berhari-hari — dan berlutut di sana, menekan kedua telapak tangannya ke tanah di sampingnya.
 
 Ia tidak menyimak. Ia tidak berani menyimak. Tetapi akar-akar di bawah telapaknya itu sekarat — akar yang telah menjadi rumahnya, yang telah mengingat semua orang yang pernah hidup di atasnya — dan ia tidak bisa membiarkan mereka mati. Ia menekan lebih dalam, dan ia menarik. Bukan ingatan. Bukan suara. Ia menarik denyut itu — denyut Ranting yang masih tersisa — dan ia mengikatkannya pada dirinya sendiri, seperti orang yang mengikat perahu pada tubuhnya sendiri supaya tidak hanyut.
 
@@ -41,7 +41,7 @@ Tetapi ia tidak bisa berhenti. Jalinan di bawahnya bergerak — kampungnya berge
 
 "Ayu!"
 
-Simakan itu menjadi tidak terkendali. Ia tidak menyimak satu ingatan — ia menyimak semuanya sekaligus: denyut semua orang yang pernah berdiri di kampung ini, suara semua orang yang pernah berjalan di atasnya, nama semua orang yang pernah dikuburkan di akar-akarnya. Jalinan itu mengalir ke dalam dirinya seperti air yang membanjiri perahu yang bocor, dan akar-akar itu tumbuh lebih cepat — melewati bahu, menyentuh leher, memburu dadanya seperti sesuatu yang lapar yang telah menunggu selama bertahun-tahun.
+Simakan itu menjadi tidak terkendali. Ia tidak menyimak satu ingatan — ia menyimak semuanya sekaligus: denyut semua orang yang pernah berdiri di kampung ini, suara semua orang yang pernah berjalan di atasnya, nama semua orang yang pernah dikuburkan di akar-akarnya. Jalinan itu mengalir ke dalam dirinya seperti air yang membanjiri perahu yang bocor, dan akar-akar itu tumbuh lebih cepat — dari tulang selangkanya, untuk pertama kalinya menyentuh lehernya, memburu dadanya seperti sesuatu yang lapar yang telah menunggu selama bertahun-tahun.
 
 Ia sedang menjadi Pohon Manusia. Ia tahu itu. Dan untuk sesaat — hanya sesaat — ia hampir membiarkannya terjadi. Akar-akar itu tidak menyakitinya — itu yang paling aneh. Mereka tumbuh seperti sesuatu yang telah menunggu, seperti air yang akhirnya menemukan mangkuknya, dan untuk sesaat Ayu merasakan apa yang dirasakan akar: berat, tenang, tanpa nama. Ia ingin membiarkannya. Ia ingin berhenti menjadi Ayu — penjalin yang salah, yang mendengar terlalu banyak — dan menjadi sesuatu yang lebih sederhana: tanah tempat sesuatu tumbuh. Karena di dalam simakan itu, di antara semua denyut yang membanjiri dirinya, ia bisa merasakan kampungnya — Ranting, yang sedang hanyut — dan ia bisa menahannya. Selama ia terus menyimak, selama ia terus menarik, kampungnya tidak akan tenggelam. Ia hanya perlu membiarkan dirinya berubah menjadi akar yang menahannya.
 
@@ -69,16 +69,16 @@ Pak Leman mengangguk. Lalu akar-akar itu menutup wajahnya — pelan, tanpa terge
 
 Tidak mati. Ayu tahu itu — ia bisa merasakannya. Pak Leman tidak mati. Ia menjadi Pohon Manusia — wujud akhir, yang dihormati sebagai "bicara lewat denyut". Dan denyut itu masih berbicara.
 
-Di sekeliling mereka, orang-orang berdiri diam — tidak berani mendekat, tidak berani pergi. Mereka telah melihat banyak hal dalam dua hari ini: kampung yang dijual, kampung yang dipotong, kampung yang hanyut. Tetapi melihat penjalin tertua mereka menjadi Pohon Manusia — dengan tenang, tanpa teriakan, seperti orang yang menutup pintu di belakangnya — adalah hal yang tidak akan bisa mereka ceritakan dengan kata-kata. Ayu menekan telapak tangannya pada simpul akar itu, dan ia mendengarnya.
+Di sekeliling mereka, orang-orang berdiri diam — tidak berani mendekat, tidak berani pergi. Mereka telah melihat banyak hal dalam sepuluh hari ini: kampung yang dijual, kampung yang dipotong, kampung yang hanyut. Tetapi melihat penjalin tertua mereka menjadi Pohon Manusia — dengan tenang, tanpa teriakan, seperti orang yang menutup pintu di belakangnya — adalah hal yang tidak akan bisa mereka ceritakan dengan kata-kata. Ayu menekan telapak tangannya pada simpul akar itu, dan ia mendengarnya.
 
 Kebenaran.
 
 Pak Leman sedang berbicara — lewat denyut, seperti yang selalu ia janjikan — dan denyut itu berkata: jangan biarkan mereka menguburnya lagi.
 
-Ayu berdiri, dengan air mata yang mengalir, dan berbalik ke arah Titik. Di sana, Pemangkas telah mulai menggali. Mereka tidak melihat Pak Leman. Mereka tidak melihat apa yang baru saja terjadi. Mereka hanya melihat tanah yang akan mereka bongkar, dan di bawah tanah itu, sesuatu yang telah dikubur dua belas tahun yang lalu sedang menunggu untuk ditemukan.
+Ayu berdiri, dengan air mata yang mengalir, di samping simpul akar Pak Leman yang berakar di Titik itu. Di sekeliling lubang yang mulai ia buka dari bawah semalam, Pemangkas telah mulai menggali dari atas. Mereka tidak melihat Pak Leman. Mereka tidak melihat apa yang baru saja terjadi. Mereka hanya melihat tanah yang akan mereka bongkar, dan di bawah tanah itu, sesuatu yang telah dikubur dua belas tahun yang lalu sedang menunggu untuk ditemukan.
 
 Ayu menggenggam pisau penyulamnya dan melangkah ke arah mereka. Kampungnya sedang hanyut. Penjalin tertuanya telah menjadi akar untuk menahannya. Dan di bawah Titik itu, kebenaran sedang menunggu.
 
-Ia tidak tahu apakah besok ia akan hidup. Ia tidak tahu apakah kampungnya akan diselamatkan. Yang ia tahu: kebenaran itu akan keluar dari tanah, dan ia akan berdiri di sampingnya ketika ia keluar.
+Ia tidak tahu apakah sore nanti ia akan hidup. Ia tidak tahu apakah kampungnya akan diselamatkan. Yang ia tahu: kebenaran itu sedang keluar dari tanah pagi ini juga, dan ia akan berdiri di sampingnya ketika ia keluar.
 
-"Besok," bisik Ayu, "kebenaran itu akan keluar. Dan kalian tidak akan bisa menguburnya lagi."
+"Hari ini," bisik Ayu, "kebenaran itu keluar. Dan kalian tidak akan bisa menguburnya lagi."

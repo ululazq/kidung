@@ -31,7 +31,7 @@ Keheningan itu berubah dingin. Seseorang di belakang Ayu tertawa kecil, tawa yan
 
 Mak Inah mengangkat pisau penyulamnya, dan kerumunan mundur memberi jalan. Ayu ingin terus bicara, ingin berteriak, tetapi ada tangan yang menariknya mundur — tangan Pak Leman, yang entah sejak kapan berdiri di belakangnya. Pak Leman tidak berkata apa-apa. Ia hanya memegang lengan Ayu dengan cengkeraman yang pelan tetapi tidak bisa dilepaskan, dan menatapnya dengan mata yang berkata: jangan.
 
-"Pemangkas akan datang," kata Ayu pelan, hanya untuk Pak Leman. "Dua malam lagi. Dan jembatan ini satu-satunya bukti..."
+"Pemangkas akan kembali menagih tenggatnya besok malam," kata Ayu pelan, hanya untuk Pak Leman. "Dan jembatan ini satu-satunya bukti..."
 
 "Bukti tidak ada gunanya kalau kau mati karenanya," jawab Pak Leman. "Diamlah sekarang. Jangan biarkan dia melihat betapa dalam kau menyimak."
 
@@ -77,11 +77,11 @@ Dina duduk di sampingnya tanpa diminta, dan meletakkan ember serapnya di antara 
 
 Ayu tidak menjawab. Ia tidak perlu.
 
-Dina menarik napas panjang, lalu berbicara dengan suara yang tiba-tiba lebih kecil. "Ibuku tidak tidur, Ayu. Sudah tiga malam. Aku mendengarnya bangun tengah malam dan pergi ke arah Titik. Kemarin aku mengikuti sampai ke jalan buntu di dekat gudang serap, lalu aku takut dan kembali."
+Dina menarik napas panjang, lalu berbicara dengan suara yang tiba-tiba lebih kecil. "Ibuku tidak tidur, Ayu. Tiga malam terakhir ini aku baru berani mengikutinya. Selama ini aku hanya mendengar langkahnya tengah malam dan mengira ia pergi ke arah Titik. Kemarin aku mengikuti sampai ke jalan buntu di dekat gudang serap, lalu aku takut dan kembali."
 
 Ayu menoleh. "Kau tahu apa yang ada di gudang serap?"
 
-"Tidak. Tapi ibuku tidak pernah ke sana sebelumnya. Dan malam ini, setelah jembatan itu dipotong, ibuku tidur seperti bayi." Dina menatap tunggul yang memutih itu. "Seperti orang yang baru saja selesai mengubur sesuatu."
+"Tidak. Aku tidak pernah melihatnya masuk ke sana sebelumnya — baru tiga malam terakhir ini aku tahu ia pergi ke sana. Dan malam ini, setelah jembatan itu dipotong, ibuku tidur seperti bayi." Dina menatap tunggul yang memutih itu. "Seperti orang yang baru saja selesai mengubur sesuatu."
 
 Dina menggeser ember serapnya, lalu menatap Ayu dari samping. "Kau yakin jembatan itu bicara? Mungkin kau hanya... kau tahu, ibuku bilang jalinmu salah."
 

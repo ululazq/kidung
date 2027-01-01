@@ -27,7 +27,7 @@ Lalu suara itu berubah — lebih pelan, lebih dekat, seperti orang yang sedang b
 
 Di dalam simakan itu, ada hal-hal lain yang Ayu lihat dalam kilatan — wajah Widura yang lebih muda, ruang-ruang gelap di bawah Sarang, potongan Pangkal yang berdenyut di tangan Rangga seperti jantung yang baru lahir. Ia melihat lelaki itu lari, dan ia melihat lelaki itu tahu bahwa ia sedang lari menuju kematiannya. Rangga tidak merekam tabung ini untuk bertahan hidup. Ia merekamnya supaya kematiannya berarti.
 
-Simakan itu berakhir seperti lilin yang padam: bukan tiba-tiba, tetapi dengan kehangatan yang perlahan hilang. Ayu membuka matanya dan menemukan dirinya menangis. Air mata mengalir di wajahnya, dan ia tidak menghentikannya. Di lengannya, akar-akar menjalar lagi — melewati bahu, seperti sesuatu yang lapar yang telah menunggu terlalu lama.
+Simakan itu berakhir seperti lilin yang padam: bukan tiba-tiba, tetapi dengan kehangatan yang perlahan hilang. Ayu membuka matanya dan menemukan dirinya menangis. Air mata mengalir di wajahnya, dan ia tidak menghentikannya. Di lengannya, akar-akar yang sejak semalam mencapai bahunya menebal dan merayap ke tulang selangkanya, seperti sesuatu yang lapar yang telah menunggu terlalu lama.
 
 "Jaya," bisik Ayu pada tabung itu. "Anakmu mencarimu, Rangga. Dan aku akan membawakan suaramu padanya."
 
@@ -51,9 +51,9 @@ Jaya menegang. "Bagaimana kau tahu namanya?"
 
 "Karena ayahmu menyebutnya di dalam tabung ini." Ayu mengeluarkan tabung itu dan mengangkatnya. "Dua belas tahun yang lalu ia merekam pesan ini sebelum ia pergi ke Ranting. Ia bilang: kalau ada anaknya yang datang mencarinya, berikan suara ini padanya."
 
-Wajah Jaya berubah — ketenangan penghubungnya retak, dan untuk sesaat ia hanyalah anak lelaki yang kehilangan ayahnya. Ia melangkah maju, lalu berhenti, seperti orang yang takut menyentuh sesuatu yang terlalu berharga. "Aku sudah membawa suratnya," katanya pelan. "Pesan terakhir yang diantar penghubung tua sebelum ia mati — surat yang memberitahuku bahwa ayahku dibunuh oleh Dewan. Tapi surat tidak punya suara."
+Wajah Jaya berubah — ketenangan penghubungnya retak, dan untuk sesaat ia hanyalah anak lelaki yang kehilangan ayahnya. Ia melangkah maju, lalu berhenti, seperti orang yang takut menyentuh sesuatu yang terlalu berharga. "Aku membawa suratnya," katanya pelan. "Pesan terakhir ayahku, yang dititipkan lewat penghubung tua — surat yang memberitahuku bahwa ayahku dibunuh oleh Dewan. Tapi surat tidak punya suara."
 
-"Penghubung tua itu bernama Pak Wiryo," lanjut Jaya. "Ia mengantarnya ke asramaku — dan tiga hari kemudian ia ditemukan mati di Pondok Sela, dengan surat itu masih tersembunyi di bawah papannya. Orang yang membunuhnya tidak pernah menemukannya. Ayahku mengirim pesan itu dari jalur Kampung Ranting, dan Pak Wiryo membawanya keluar supaya tidak ikut terkubur."
+"Penghubung tua itu bernama Pak Wiryo," lanjut Jaya. "Ia datang ke asramaku dan memberitahuku isinya, lalu pergi menyembunyikan surat aslinya di Pondok Sela. Tiga hari kemudian ia ditemukan mati di sana — surat itu masih tersembunyi di bawah papannya, dan orang yang membunuhnya tidak pernah menemukannya. Aku yang mengambilnya dari bawah papan itu, dan sejak itu surat itu kubawa sendiri. Ayahku mengirim pesan itu dari jalur Kampung Ranting, dan Pak Wiryo membawanya keluar supaya tidak ikut terkubur."
 
 "Tabung ini punya," kata Ayu. "Duduklah. Dengarkan. Lalu kita bicara tentang apa yang harus dilakukan."
 
@@ -67,7 +67,7 @@ Mereka duduk di tepi jalur, di bawah akar yang menjulang, dan Ayu menekan tabung
 
 "Juru Potong sudah ada di sana," kata Ayu. "Ia menggali lebih dulu darimu."
 
-"Kalau begitu aku akan datang lebih cepat." Jaya tersenyum — senyum pertama yang Ayu lihat dari wajahnya, dan senyum itu seperti cahaya di antara kabut. "Aku penghubung, Ayu. Aku tidak pernah terlambat."
+"Kalau begitu aku akan datang lebih cepat." Jaya tersenyum — senyum pertama yang Ayu lihat dari wajahnya, dan senyum itu seperti cahaya di antara kabut. "Tiga hari lewat jalur utama, dua hari kalau aku memutar lewat akar-akar tua. Aku penghubung, Ayu. Aku tidak pernah terlambat."
 
 Mereka berpisah di cabang jalur: Jaya ke selatan, menuju Ranting; Ayu ke utara, menuju Sarang. Sebelum pergi, Jaya menoleh.
 
