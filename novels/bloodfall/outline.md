@@ -1,6 +1,6 @@
 # Outline — Bloodfall (16 bab)
 
-Book 2 universe **Skyroot**. Target ±1.800 kata/bab. Semua bab di Heartland. Satu POV: Sorin. Sambungan langsung dari akhir *The Unbound* (bab 16: di the Seam, melihat cahaya Heartland).
+Book 2 universe **Skyroot**. Target ±1.500 kata/bab (realisasi 1.502–1.616 kata/bab termasuk frontmatter). Bab 1–15 di Heartland; bab 16 turun ke Fane of Embers (sisi Underreach). Satu POV: Sorin. Sambungan langsung dari akhir *The Unbound* (bab 16: di the Seam, melihat cahaya Heartland).
 
 ---
 
@@ -8,15 +8,15 @@ Book 2 universe **Skyroot**. Target ±1.800 kata/bab. Semua bab di Heartland. Sa
 
 ### Bab 1: Sunrest
 **Status**: selesai
-Turunan Sunpillar selesai. Sorin keluar dari poros ke **Sunrest**, kota perlintasan di ujung selatan Sunpillar — dan menginjak **tanah** pertama kali: tanah yang tidak bergoyang, tidak menggantung, tidak jatuh. Dunia baru: langit di atas, bukan di bawah; sungai; pohon yang tumbuh dari tanah. Resonance Bloodline terasa oleh semua orang (mereka kuat di sini); Sorin tidak merasakan apa-apa — aneh. The Compass menunjuk ke barat laut: Hearthhold. Seorang pengelana tua (tak bernama, misterius — bukan Oren; di bab 8 ditegaskan berbeda) memberinya roti dan peringatan: "Di Heartland, orang tanpa Mark adalah mustahil. Jangan biarkan mereka melihatmu lama-lama."
+Turunan Sunpillar selesai. Sorin keluar dari poros ke **Sunrest**, kota perlintasan di ujung selatan Sunpillar — dan menginjak **tanah** pertama kali: tanah yang tidak bergoyang, tidak menggantung, tidak jatuh. Dunia baru: langit di atas, bukan di bawah; sungai; pohon yang tumbuh dari tanah. Resonance Bloodline terasa oleh semua orang (mereka kuat di sini); Sorin merasakannya tapi tidak ada Mark yang menjawab di tubuhnya — aneh. The Compass menunjuk ke barat laut dan ke bawah, ke arah segel; Hearthhold berdiri di jalur itu dan ditafsirkan sebagai tujuan. Seorang pengelana tua (tak bernama, misterius — bukan Oren; di bab 8 ditegaskan berbeda) memberinya roti dan peringatan: "Di Heartland, orang tanpa Mark adalah mustahil. Jangan biarkan mereka melihatmu lama-lama."
 
 ### Bab 2: The Land
 **Status**: selesai
-Perjalanan: hutan, ladang, jalan setapak. Sorin belajar Heartland dari bawah: tanah basah, bau rumput, burung. Pertemuan dengan petani yang membicarakan politik: Ashvale vs Thornmarch, "darah menentukan segalanya". Sorin menyadari: di Skyreach ia "kosong" — di sini ia "mustahil". Perbatasan trah: penjaga memeriksa Clanmark; Sorin lolos dengan menyamar sebagai kuli pengangkut (keterampilan Lightermen).
+Perjalanan: hutan, ladang, jalan setapak. Sorin belajar Heartland dari bawah: tanah basah, bau rumput, burung. Pertemuan dengan petani yang membicarakan politik: Ashvale vs Thornmarch, "darah menentukan segalanya". Sorin menyadari: di Skyreach ia "kosong" — di sini ia "mustahil". Perbatasan Ashvale sore hari ketiga perjalanan: penjaga memeriksa Clanmark; Sorin lolos dengan menyamar sebagai kuli pengangkut (keterampilan Lightermen). Malam itu di penginapan kuli, garis samar the Sealmark pertama muncul di dadanya.
 
 ### Bab 3: The Mark That Sleeps
 **Status**: selesai
-Malam; Sorin nyaris tertangkap penjaga Thornmarch (mencari "pengelana tanpa Mark"). Saat bahaya, **the Sealmark berkedip** di dadanya — tiga garis merah samar, muncul dan hilang. Ia tidak tahu apa itu. Menyelamatkan seorang wanita tua (Maren) dari perampok; Maren melihat kedipan itu di dadanya — dan wajahnya berubah: "Kau... dari trah itu."
+Malam yang sama; Sorin nyaris tertangkap pemburu bayaran yang mencari "pengelana tanpa Mark" (Thornmarch dan Ashvale sama-sama membayar informasi). Saat bahaya, **the Sealmark pertama menyala** di dadanya — tiga garis merah tua-amber, lalu padam. Ia tidak tahu apa itu. Pagi berikutnya menyelamatkan seorang wanita tua (Maren) dari perampok; Maren melihat garis samar itu di dadanya — dan wajahnya berubah: "Kau... dari trah itu."
 
 ### Bab 4: House Veyr
 **Status**: selesai
@@ -24,7 +24,7 @@ Maren menceritakan House Veyr dari dalam: dulu penjaga perdamaian, bukan penguas
 
 ### Bab 5: The Road to Hearthhold
 **Status**: selesai
-Jalan ke Hearthhold; patroli Ashvale di mana-mana — rumor "yang tak berdarah" menyebar. Maren memutuskan ikut ("Aku sudah menunggu dua ratus tahun untuk melihat wajah trahku lagi"). Tiba di lembah Bloodpillar: **Hearthhold** di kaki poros — kota trah, bendera, Clanmark di mana-mana. Bab berakhir: di gerbang, penjaga menatap Sorin — "Tidak ada Mark."
+Jalan tiga hari ke Hearthhold; patroli Ashvale di mana-mana — rumor "yang tak berdarah" menyebar. Maren memutuskan ikut ("Aku sudah menunggu dua ratus tahun untuk melihat wajah trahku lagi"). Tiba di lembah Bloodpillar: **Hearthhold** di kaki poros — kota trah, bendera, Clanmark di mana-mana. Bab berakhir: di gerbang, penjaga menatap Sorin — "Tidak ada Mark."
 
 ---
 
@@ -36,7 +36,7 @@ Kota trah: Clanmark dipajang seperti bendera; darah adalah kelas sosial. Sorin d
 
 ### Bab 7: The Blood Trial
 **Status**: selesai
-Theron mengadakan **Blood Trial** — ritual membaca darah di hadapan trah — untuk "membuktikan" siapa Sorin. Darah Sorin dibaca... dan **the Sealmark bangkit** di dadanya, penuh, di depan seluruh pengadilan: tiga garis menyatu ke satu titik, garis horizontal di bawahnya. Keheningan. Theron tahu apa yang ia pegang. Seren menatapnya dengan mata yang berubah. "Veyr," bisik seseorang. "Veyr hidup."
+Theron mengadakan **Blood Trial** — ritual membaca darah di hadapan trah — untuk "membuktikan" siapa Sorin. Darah Sorin dibaca (sayatan di telapak kanan; the Compass di kiri tidak disentuh)... dan **the Sealmark bangkit terang** di dadanya, di depan seluruh pengadilan: tiga garis menyatu ke satu titik, garis horizontal di bawahnya. Keheningan. Theron tahu apa yang ia pegang. Seren menatapnya dengan mata yang berubah. "Veyr," bisik seseorang. "Veyr hidup."
 
 ### Bab 8: The Key
 **Status**: selesai
@@ -44,7 +44,7 @@ Theron menawarkan perjanjian: Sorin menikahi Seren, menjadi Ashvale, "kunci itu 
 
 ### Bab 9: The Sealmark
 **Status**: selesai
-Sorin mempelajari the Sealmark dari catatan rahasia House Veyr di perpustakaan bawah tanah (dibawa Maren): kunci yang bisa mengunci DAN membuka; bangkit saat krisis; tidak memberi kekuatan — memberi koneksi ke segel; tidak bisa dicuri, hanya diwariskan. Thornmarch mengirim utusan: serahkan anak itu, atau perang — ultimatum dibacakan di alun-alun, dan pasukan Ravin sudah bergerak sebelum ultimatum selesai. Keputusan Sorin: turun ke segel — menjadi penjaga, bukan mahkota, bukan senjata.
+Sorin mempelajari the Sealmark dari catatan tentang House Veyr (ditulis orang luar; Veyr bersumpah tidak menuliskan namanya) di perpustakaan bawah tanah, dibawa Maren dengan izin Theron: kunci yang bisa mengunci DAN membuka; bangkit saat krisis; tidak memberi kekuatan — memberi koneksi ke segel; tidak bisa dicuri, hanya diwariskan. Thornmarch mengirim utusan: serahkan anak itu, atau perang — ultimatum dibacakan di alun-alun, dan pasukan Ravin sudah bergerak sebelum ultimatum selesai. Keputusan Sorin: turun ke segel — menjadi penjaga, bukan mahkota, bukan senjata.
 
 ### Bab 10: Bloodfall
 **Status**: selesai
@@ -60,11 +60,11 @@ Pengepungan berhari-hari. Sorin di menara, mendengar perang dari dalam: teriakan
 
 ### Bab 12: The Breaking
 **Status**: selesai
-Thornmarch menembus benteng; tentara masuk menara. Sorin dikepung — dan **the Sealmark bangkit penuh** (manifestasi kedua): garis-garis menyala di dadanya, dan para penyerang mundur — bukan karena takut padanya, tapi karena mark itu... melukai mereka. Koneksi ke segel: di dekat Sorin, Clanmark musuh "terurai" sementara. Sorin lolos dengan Maren melalui lorong bawah tanah.
+Thornmarch menembus tembok samping malam itu juga; Sorin lolos lewat atap menara dan dikepung di atap keempat — dan **the Sealmark bangkit penuh untuk pertama kali**: garis-garis menyala di dadanya, dan para penyerang mundur karena Clanmark mereka berkedip dan terurai sementara di dekatnya (efek pasif koneksi ke segel, bukan luka dan bukan senjata). Sorin turun ke gudang bawah istana; Maren menunggunya di lorong pelarian Veyr. Sorin lolos lewat lorong itu ke reruntuhan barat tembok; Maren tetap di atas.
 
 ### Bab 13: The Choice of Blood
 **Status**: selesai
-Di reruntuhan kota, Sorin bertemu **Seren** — ia melarikan diri dari ayahnya, tidak ingin perang. Dialog: apa yang sebenarnya dijaga segel? Seren curiga ayahnya salah. Sorin: "Di bawah sana ada sesuatu yang tidak boleh dibuka. Dan aku satu-satunya yang bisa memastikannya tidak terbuka." Keputusan: turun. Ke segel. Untuk menghentikan perang di akarnya.
+Di reruntuhan barat kota, dua jam setelah keluar lorong, Sorin bertemu **Seren** — ia pergi dari ayahnya, tidak ingin perang. Seren mendengar kata-kata Sorin dari ayahnya. Dialog: apa yang sebenarnya dijaga segel? Sorin menyebut namanya: the Stillness. Keputusan: turun lewat Deeppillar di barat. Ke segel. Untuk menghentikan perang di akarnya. Sumpah Ashvale diucapkan di sini.
 
 ### Bab 14: The Pale Whisper
 **Status**: selesai
@@ -72,8 +72,8 @@ Di tanah perang, seorang pengkhotbah the Pale Vow — jubah pucat, mata tenang �
 
 ### Bab 15: The Descent
 **Status**: selesai
-Perpisahan dengan Maren di perbatasan barat (ia tetap, tidak bisa turun — terikat Bloodline; sumpah dengan Seren sudah terjadi di bab 13). Sorin pergi ke barat, menuju **Deepmarch** — kota "penjaga ambang" di kepala Deeppillar (sisi Heartland). Penjaga gerbang mengenali kuncinya; Sorin mengenakan cincin segel Veyr dan melangkah ke dalam pintu. Perang masih berkobar di belakangnya.
+Perpisahan terakhir dengan Maren di perbatasan barat, malam sebelum Deepmarch (Maren menyusul lewat jalan belakang Veyr sejak malam pelarian; ia tetap di Heartland, tidak bisa turun — terikat Bloodline; sumpah dengan Seren sudah terjadi di bab 13). Sorin tiba di **Deepmarch** sore berikutnya — kota "penjaga ambang" di kepala Deeppillar (sisi Heartland). Penjaga gerbang mengenali cahaya the Sealmark dan membukakan jalan; barulah Sorin mengenakan cincin segel Veyr di ambang pintu dan melangkah masuk. Perang masih berkobar di belakangnya.
 
 ### Bab 16: The Deeppillar
 **Status**: selesai
-Turunan Deeppillar: waktu bergerak aneh (seperti di the Seam), ukiran Vowmark di dinding, resonance Vow merembes dari bawah. Tiba di dasar: **Fane of Embers** — kota sekte di kepala Deeppillar (sisi Underreach), kuil dengan api yang tidak pernah padam; penduduknya tidak menoleh, seolah kedatangannya sudah diharapkan. the Sealmark menyala di dadanya, the Compass menunjuk lurus ke bawah — ke the Long Stair, ke the First Seal. Book 2 selesai: anak langit turun ke akar dunia, di ambang pintu yang ia lahir untuk jaga.
+Turunan Deeppillar: waktu bergerak aneh (seperti di the Seam), ukiran Vowmark di dinding, resonance Vow merembes dari bawah. Tiba di dasar: **Fane of Embers** — kota sekte di kepala Deeppillar (sisi Underreach), kuil dengan api yang tidak pernah padam; penduduknya tidak menoleh, seolah kedatangannya sudah diharapkan. the Sealmark menyala hangat di dadanya (bukan manifestasi penuh kedua), the Compass menunjuk lurus ke bawah — ke the Long Stair, ke the First Seal. Anak langit turun ke akar dunia, di ambang pintu yang ia lahir untuk jaga. Batu the First Reach masih tersimpan di balik jubahnya, belum dipakai.

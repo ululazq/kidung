@@ -29,7 +29,7 @@ Sorin menatapnya lama. Tidak ada yang pernah berbicara kepadanya seperti itu —
 
 Sorin menatapnya. "Kau tahu apa yang sebenarnya aku pegang?"
 
-"Aku tahu apa yang dikatakan ayahku." Seren menatapnya. "Ia bilang segel itu mengunci harta — kekuatan kuno, warisan the First-Marked. Ia bilang dengan kunci itu, Ashvale bisa membuka pintu dan mengambil apa yang selama dua ratus tahun tidak bisa diambil siapa pun." Ia menatap Sorin. "Tapi kau bilang sesuatu kepadanya, di kamarmu. Kau bilang ia tidak tahu apa yang ia minta untuk dibuka. Apa maksudmu?"
+"Aku tahu apa yang dikatakan ayahku." Seren menatapnya. "Ia bilang segel itu mengunci harta — kekuatan kuno, warisan the First-Marked. Ia bilang dengan kunci itu, Ashvale bisa membuka pintu dan mengambil apa yang selama dua ratus tahun tidak bisa diambil siapa pun." Ia menatap Sorin. "Tapi ayahku mengulang kata-katamu kepadaku, dengan marah: kau bilang ia tidak tahu apa yang ia minta untuk dibuka. Apa maksudmu?"
 
 Sorin diam lama. Di dalam dirinya, ia berperang: memberi tahu Seren kebenaran — kebenaran yang dijaga the Silent Choir, kebenaran yang membuat House Veyr dihancurkan — atau tetap diam, membiarkan dia percaya pada kebohongan ayahnya.
 
@@ -37,11 +37,11 @@ Sorin diam lama. Di dalam dirinya, ia berperang: memberi tahu Seren kebenaran �
 
 Seren menatapnya. "Ya."
 
-Sorin menarik napas. "Segel itu tidak mengunci harta. Segel itu mengunci sesuatu yang lebih tua dari dunia — sesuatu yang membuat Marks terurai, yang mengubah tulisan menjadi tidak tertulis. The First-Marked menemukannya di bawah gunung, dan untuk menahannya, mereka merobek dunia menjadi tiga lapis dan menulis segel di dasar terdalam." Ia menatap Seren. "Itu yang kau jaga, kalau kau memegang kuncinya. Bukan harta. Bukan kekuatan. Sesuatu yang akan mengurai dunia ini seperti mengurai benang."
+Sorin menarik napas. "Segel itu tidak mengunci harta. Segel itu mengunci the Stillness — sesuatu yang lebih tua dari dunia, yang membuat Marks terurai, yang mengubah tulisan menjadi tidak tertulis. The First-Marked menemukannya di bawah gunung, dan untuk menahannya, mereka merobek dunia menjadi tiga lapis dan menulis segel di dasar terdalam." Ia menatap Seren. "Itu yang kau jaga, kalau kau memegang kuncinya. Bukan harta. Bukan kekuatan. Sesuatu yang akan mengurai dunia ini seperti mengurai benang."
 
-Seren menatapnya lama. Wajahnya berubah — bukan takut, tapi sesuatu yang lebih dalam: pemahaman. Seperti orang yang baru saja melihat puzzle yang selama ini ia pikir sudah selesai, dan menyadari bahwa gambar yang sebenarnya jauh lebih gelap.
+Seren menatapnya lama. Wajahnya berubah — bukan takut, tapi sesuatu yang lebih dalam: pemahaman. Seperti orang yang baru saja melihat teka-teki yang selama ini ia pikir sudah selesai, dan menyadari bahwa gambar yang sebenarnya jauh lebih gelap.
 
-Ia duduk di tepi sumur itu lama, tidak berbicara, dan Sorin membiarkannya. Ia tahu bagaimana rasanya menerima kebenaran seperti itu — ia mengalaminya di sel Aerie, ketika Idrith membuka rahasia the Sundering dan dunia di bawah kakinya berubah bentuk. "Ayahku menghabiskan hidupnya untuk mencari pintu itu," kata Seren akhirnya, suaranya pelan. "Ia membangun aliansi. Ia mengobarkan perang. Ia menghancurkan trah yang menjaga pintu itu — dan ia tidak pernah tahu apa yang ia cari." Ia menatap Sorin. "Bagaimana bisa aku membenci orang yang tidak tahu apa yang ia lakukan?"
+Ia duduk di tepi sumur itu lama, tidak berbicara, dan Sorin membiarkannya. Ia tahu bagaimana rasanya menerima kebenaran seperti itu — ia mengalaminya di sel Aerie, ketika Idrith membuka rahasia the Sundering dan dunia di bawah kakinya berubah bentuk. "Ayahku menghabiskan hidupnya untuk mencari pintu itu," kata Seren akhirnya, suaranya pelan. "Ia membangun aliansi. Ia mengobarkan perang. Trah kami ikut menghancurkan trah yang menjaga pintu itu dua ratus tahun lalu — dan ia tidak pernah tahu apa yang ia cari." Ia menatap Sorin. "Bagaimana bisa aku membenci orang yang tidak tahu apa yang ia lakukan?"
 
 "Ayahku tidak tahu," bisiknya. "Ia tidak tahu apa yang ia minta untuk kubuka."
 
@@ -49,7 +49,7 @@ Ia duduk di tepi sumur itu lama, tidak berbicara, dan Sorin membiarkannya. Ia ta
 
 Kata-kata itu keluar lebih tegas dari yang ia rencanakan — dan untuk sesaat, Sorin menyadari bahwa ia baru saja mengucapkan sumpah pertamanya. Bukan sumpah di depan altar, bukan sumpah di depan trah. Sumpah yang diucapkan kepada seorang pewaris di reruntuhan kota, di bawah asap dan abu — dan entah bagaimana, sumpah itu terasa lebih nyata daripada apa pun yang pernah ia ucapkan.
 
-Di dadanya, tiga garis itu berdenyut pelan — sekali, dua kali — seperti sesuatu yang mendengarkan dan mengangguk. Sorin tidak tahu apakah mark itu menyetujui sumpahnya atau hanya mencatatnya. Tapi untuk sesaat, ia merasa tidak sendirian dalam keputusan ini — seolah-olah seluruh trahnya, yang sudah dua ratus tahun mati, sedang berdiri di belakangnya, menyaksikan.
+Di dadanya, tiga garis itu berdenyut pelan — sekali, dua kali — seperti sesuatu yang mendengarkan dan mengangguk. Sorin tidak tahu apakah Mark itu menyetujui sumpahnya atau hanya mencatatnya. Tapi untuk sesaat, ia merasa tidak sendirian dalam keputusan ini — seolah-olah seluruh trahnya, yang sudah dua ratus tahun mati, sedang berdiri di belakangnya, menyaksikan.
 
 "Jadi apa yang akan kau lakukan?" tanya Seren. "Kau tidak bisa lari selamanya. Thornmarch mencarimu. Ayahku mencarimu. Semua orang mencarimu."
 
@@ -75,7 +75,7 @@ Ia menggenggamnya. Tangan Seren dingin — ia sudah berjam-jam di reruntuhan, ta
 
 "Kalau kau benar-benar akan melakukan itu," kata Sorin, "maka kau harus tahu satu hal: kau tidak bisa ikut denganku ke bawah. Kau terikat. Lapis ini milikmu — di bawah, resonance-mu akan mati."
 
-"Aku tahu." Seren menatap lengannya sendiri — ranting-ranting abu yang redup di lehernya. "Aku sudah merasakannya. Di gerbang kota, ketika aku melarikan diri, mark-ku berkedip seperti lampu yang kehabisan minyak. Aku pikir itu karena aku lelah. Sekarang aku tahu: itu karena aku terlalu dekat dengan tempat di mana mark-ku tidak berarti." Ia menarik napas. "Aku lahir dengan mark ini. Aku tidak pernah membayangkan hidup tanpa ia. Tapi kau — kau lahir tanpa apa pun, dan kau tetap bertahan. Mungkin itu sebabnya kau bisa turun ke tempat yang tidak bisa kami ikuti."
+"Aku tahu." Seren menyentuh lehernya sendiri — ranting-ranting abu yang redup di sana. "Mark-ku berkedip seperti lampu yang kehabisan minyak sejak semalam. Mungkin karena aku lelah. Mungkin karena aku berdiri terlalu dekat denganmu ketika Mark-mu bangkit penuh." Ia menarik napas. "Aku lahir dengan Mark ini. Aku tidak pernah membayangkan hidup tanpa ia. Tapi kau — kau lahir tanpa apa pun, dan kau tetap bertahan. Mungkin itu sebabnya kau bisa turun ke tempat yang tidak bisa kami ikuti."
 
 "Aku tahu," kata Seren. "Aku tidak akan ikut ke bawah. Aku akan tetap di sini — dan aku akan menghentikan perang ini. Dengan kebenaran, kalau bisa. Dengan darah, kalau harus." Ia menatap Sorin. "Kau turun ke segel. Aku naik ke atas — ke trah-trah, ke meja-meja tempat perang ini diputuskan. Kita berdua menjaga pintu itu, dari dua arah."
 
@@ -83,7 +83,7 @@ Sorin menatapnya lama. Dan untuk pertama kalinya sejak ia turun dari langit, ia 
 
 "Baik," katanya. "Kita berdua menjaga pintu itu."
 
-Mereka berdiri di reruntuhan kota, anak dari langit dan pewaris dari tanah, dan di atas mereka, Bloodpillar menjulang — poros tengah, jantung kekuatan trah, jalan menuju segel.
+Mereka berdiri di reruntuhan kota, anak dari langit dan pewaris dari tanah, dan di belakang mereka Bloodpillar menjulang — poros tengah, jantung kekuatan trah. Jalan menuju segel ada di barat, bukan di bawah poros itu.
 
 Di telapak Sorin, the Compass menyala pelan, menunjuk ke barat. Ke Deeppillar. Ke bawah.
 

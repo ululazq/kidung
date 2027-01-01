@@ -16,7 +16,7 @@ language: "Indonesian"
 
 # Bloodfall
 
-> **Status: Complete** — 16 bab · ±24.400 kata
+> **Status: Complete** — 16 bab · ±24.600 kata
 
 ## Sinopsis
 
@@ -28,7 +28,7 @@ Tapi Sorin punya ikatan yang tidak mereka tahu: darah **House Veyr**, trah penja
 
 **House Ashvale** — trah dominan pemegang Hearthhold dan Bloodpillar — ingin menggunakannya untuk menyatukan semua trah di bawah satu mahkota. **House Thornmarch** — trah militer — ingin membunuhnya agar segel tidak pernah tersentuh. Dan di antara dua kekuatan itu, dengan **Maren**, pengasuh tua yang mengenali darah Veyr, dan **Seren Ashvale**, pewaris yang tidak menginginkan perang, Sorin harus menemukan jawaban atas pertanyaan yang dibawa kompasnya ke bawah: apa yang sebenarnya dijaga segel itu — dan kenapa hanya darahnya yang bisa menutupnya.
 
-**Bloodfall** adalah novel kedua universe Skyroot: kisah tentang tanah yang dibangun di atas darah, kunci yang disalahpahami sebagai mahkota, dan anak yang harus belajar bahwa menjadi penjaga bukan berarti menjadi penguasa. Berakhir di ambang **Deeppillar** — gerbang menuju Underreach, menuju the First Seal, menuju Book 3 (*The Deep Vow*).
+**Bloodfall** adalah novel kedua universe Skyroot: kisah tentang tanah yang dibangun di atas darah, kunci yang disalahpahami sebagai mahkota, dan anak yang harus belajar bahwa menjadi penjaga bukan berarti menjadi penguasa. Berakhir di **Fane of Embers**, di dasar **Deeppillar** (sisi Underreach) — di ambang the Long Stair menuju the First Seal dan Book 3 (*The Deep Vow*).
 
 16 bab. High fantasy politik: perang trah, Blood Trial, the Sealmark, dan satu pertanyaan — apakah kau lahir untuk memerintah, atau lahir untuk menjaga?
 

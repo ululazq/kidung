@@ -15,11 +15,11 @@ Sorin berdiri di tepi lingkaran, dan ia bisa merasakan mata-mata di sekelilingny
 
 Sebelum mereka membawanya keluar dari kamar pagi itu, Maren sempat berbisik di telinganya: "Blood Trial tidak bisa ditolak — itu hak tertua setiap trah, dan Theron tahu itu. Tapi ingat satu hal, anak: apa pun yang ditunjukkan batu itu, jangan biarkan ia menentukan siapa kau. Batu hanya membaca darah. Darah hanya membawamu ke pintu. Kau yang memilih apa yang terjadi setelah itu." Sorin mengingat kata-kata itu sekarang, berdiri di tepi lingkaran, dan ia mencoba memegangnya seperti memegang tali di tengah badai.
 
-"Masuk," kata Theron. "Dan ulurkan tanganmu."
+"Masuk," kata Theron. "Dan ulurkan tanganmu. Yang kanan."
 
 Sorin masuk ke lingkaran itu. Batu di bawah kakinya dingin, dan untuk sesaat, ia merasakan sesuatu yang aneh: seolah-olah lingkaran itu sedang mendengarkan. Seolah-olah batu itu bukan sekadar batu.
 
-Ia mengulurkan tangannya. Theron mengambil pisau kecil dari sabuknya — pisau dengan gagang hitam dan bilah yang mengkilap — dan tanpa peringatan, ia menyayat telapak tangan Sorin.
+Ia mengulurkan tangan kanannya — tangan kirinya, dengan the Compass, tetap tersembunyi di balik jubah. Theron mengambil pisau kecil dari sabuknya — pisau dengan gagang hitam dan bilah yang mengkilap — dan tanpa peringatan, ia menyayat telapak tangan kanan Sorin.
 
 Darah. Sorin merasakan sayatan itu seperti api — tapi api itu padam dengan cepat, digantikan oleh sesuatu yang lain: keheningan. Keheningan yang dalam, yang datang dari dalam lingkaran itu, seolah-olah dunia sedang menahan napas.
 
@@ -29,7 +29,7 @@ Sorin melihatnya: darahnya mengalir ke alur-alur lingkaran itu, mengikuti ukiran
 
 Ia merasakan lingkaran itu seperti merasakan sesuatu yang hidup: bukan dingin, bukan hangat, tapi penuh perhatian — seperti tangan yang sedang membaca telapak tangannya, mencoba menemukan sesuatu yang sudah lama hilang. Di Skyreach, tidak ada yang seperti ini. Guildmark dibaca oleh alat, oleh jaring, oleh mata; di sini, darah dibaca oleh batu itu sendiri, dan batu itu tidak terburu-buru. Ia menyusuri darah Sorin seperti orang menyusuri sungai yang sudah lama kering, mencari jejak — dan Sorin merasakan, di dadanya, tiga garis itu berdenyut, seperti sedang menjawab panggilan.
 
-Aula itu hening. Semua orang menatap lingkaran itu, menunggu mark apa yang akan muncul — trah mana yang akan mengklaim anak tanpa Mark ini.
+Aula itu hening. Semua orang menatap lingkaran itu, menunggu Mark apa yang akan muncul — trah mana yang akan mengklaim anak tanpa Mark ini.
 
 Dan kemudian lingkaran itu menjawab.
 
@@ -39,7 +39,7 @@ Tiga garis. Satu titik. Satu kunci.
 
 Sorin mendengar Maren menarik napas dari sisi aula. Ia mendengar bisikan-bisikan yang mulai menyebar seperti api. Dan di dadanya, di atas tulang rusuk kirinya, tiga garis itu menyala — menyala dengan cahaya yang sama dengan lingkaran di lantai, seolah-olah sedang menjawab, seolah-olah sedang mengakui.
 
-Panasnya berbeda dari malam di sungai itu. Malam itu, mark itu menyala seperti peringatan — cepat, tajam, lalu padam. Sekarang ia menyala seperti pengakuan: dalam, mantap, seperti sesuatu yang telah menunggu lama untuk diperkenalkan dan akhirnya, di depan batu ini, di depan darah ini, di depan dunia ini — diperkenalkan. Sorin menekan jubahnya di atas dadanya, mencoba menyembunyikannya, tapi cahaya itu menembus kain, dan ia tahu bahwa semua orang di aula ini sudah melihatnya.
+Panasnya berbeda dari malam di sungai itu. Malam itu, Mark itu menyala seperti peringatan — cepat, tajam, lalu padam. Sekarang ia menyala seperti pengakuan: dalam, mantap, seperti sesuatu yang telah menunggu lama untuk diperkenalkan dan akhirnya, di depan batu ini, di depan darah ini, di depan dunia ini — diperkenalkan. Sorin menekan jubahnya di atas dadanya, mencoba menyembunyikannya, tapi cahaya itu menembus kain, dan ia tahu bahwa semua orang di aula ini sudah melihatnya.
 
 "Veyr," bisik seseorang. Suaranya nyaris tidak terdengar, tapi di aula yang hening itu, setiap kata adalah guntur. "Veyr hidup."
 
@@ -53,19 +53,19 @@ Suara-suara itu tidak lagi berbisik. Mereka berdesak-desakan, saling menimpa, se
 
 Di antara para tetua yang mendesak maju, Sorin melihat Seren — ia tidak bergerak, tidak berbicara, tidak ikut mendekat. Ia berdiri di tempatnya, di samping panggung, dengan mata yang tidak bisa dibaca. Dan untuk sesaat, Sorin yakin ia melihat sesuatu di wajah Seren: bukan kejutan. Bukan ketakutan. Sesuatu yang lebih dekat dengan kepastian — seperti orang yang sudah tahu jawabannya sejak awal, dan baru sekarang melihatnya dikonfirmasi oleh dunia.
 
-Theron berdiri di tepi lingkaran, dan untuk pertama kalinya, wajah hangatnya hilang. Yang tersisa adalah sesuatu yang lain — sesuatu yang dingin, yang menghitung, yang telah menunggu dua ratus tahun untuk melihat ini.
+Theron berdiri di tepi lingkaran, dan untuk pertama kalinya, wajah hangatnya hilang. Yang tersisa adalah sesuatu yang lain — sesuatu yang dingin, yang menghitung, yang trahnya telah menunggu dua ratus tahun untuk melihat ini.
 
 "Veyr," katanya pelan. Dan ia tersenyum — senyum yang tidak sampai ke matanya. "Jadi kau benar-benar salah satu dari mereka."
 
 Theron tidak bertanya apa yang ia jaga. Theron tidak bertanya kenapa trahnya dihancurkan. Yang pertama keluar dari mulutnya adalah kepemilikan: "salah satu dari mereka" — seolah-olah Sorin adalah barang yang ditemukan, yang harus dihitung nilainya. Sorin menatapnya, dan untuk sesaat ia ingin membuka mulut, ingin berkata: aku bukan barang. Tapi kata-kata itu tidak keluar. Di depan ratusan mata, ia hanya berdiri, darahnya kering di telapaknya, dan belajar bahwa di kota ini, bahkan kemarahan pun harus disembunyikan.
 
-Sorin berdiri di dalam lingkaran, darahnya masih mengalir ke batu, tiga garis menyala di dadanya, dan ia merasakan dunia berputar. Ia tahu — ia sudah tahu, dari Maren, dari Idrith, dari surat-surat yang ia bawa — tapi mengetahui tidak sama dengan melihat. Melihat mark itu menyala di batu, di depan semua orang, membuatnya nyata dengan cara yang tidak bisa ia tolak.
+Sorin berdiri di dalam lingkaran, darahnya masih mengalir ke batu, tiga garis menyala di dadanya, dan ia merasakan dunia berputar. Ia tahu — ia sudah tahu, dari Maren dan dari Idrith — tapi mengetahui tidak sama dengan melihat. Melihat Mark itu menyala di batu, di depan semua orang, membuatnya nyata dengan cara yang tidak bisa ia tolak.
 
 Ia adalah Sorin Veyr. Keturunan terakhir dari trah penjaga segel. Dan sekarang, semua orang di aula ini tahu.
 
 ---
 
-Seren menatapnya dari sisi aula, dan di matanya, Sorin melihat sesuatu yang tidak ia duga: bukan takut, bukan marah. Sesuatu yang lebih rumit — seperti orang yang baru saja melihat puzzle yang selama ini ia pikir sudah selesai, dan menyadari bahwa ada bagian yang hilang.
+Seren menatapnya dari sisi aula, dan di matanya, Sorin melihat sesuatu yang tidak ia duga: bukan takut, bukan marah. Sesuatu yang lebih rumit — seperti orang yang baru saja melihat teka-teki yang selama ini ia pikir sudah selesai, dan menyadari bahwa ada bagian yang hilang.
 
 Sorin menatapnya dari dalam lingkaran, dan untuk sesaat mereka saling menatap di antara kerumunan — pewaris Ashvale dan Veyr terakhir. Tidak ada yang bisa mereka katakan di depan semua orang ini. Tidak ada yang perlu. Tapi di mata Seren, Sorin membaca sesuatu yang tidak ia duga: bukan takut pada apa yang ia bawa, bukan jijik pada apa yang ia adalah — tapi pertanyaan yang sama yang bergema di dadanya sendiri. Kunci untuk apa?
 
@@ -85,4 +85,4 @@ Veyr. Kunci. Dan di balik semua itu, satu pertanyaan yang tidak bisa ia singkirk
 
 Kunci untuk apa?
 
-Di telapaknya, the Compass menyala pelan, menunjuk ke bawah. Ke Bloodpillar. Ke segel. Ke sesuatu yang sudah lama menunggu — dan yang kini, untuk pertama kalinya, beresonansi dengan kuncinya yang telah tiba.
+Di telapak kirinya, the Compass menyala pelan, menunjuk ke bawah dan ke barat. Ke segel di dasar dunia — yang kini, untuk pertama kalinya, beresonansi dengan kuncinya yang telah tiba di tanah.

@@ -21,7 +21,7 @@ Sorin berjalan di antara bisikan-bisikan itu, dan ia belajar sesuatu yang baru t
 
 Di pasar, seorang wanita tua menatap lengannya yang kosong, lalu menarik napas dan membuat tanda di dada — tanda yang tidak dikenal Sorin, tapi yang ia tahu bukan tanda persahabatan. Seorang pedagang menutup kiosnya ketika Sorin lewat, pelan-pelan, tanpa suara, seperti orang yang menutup pintu di hadapan angin kencang. Dan seorang anak kecil — tidak lebih dari enam tahun — menunjuk ke arahnya dan bertanya kepada ibunya: "Bu, kenapa dia tidak punya garis?" Ibunya menarik anak itu, menjawab terlalu cepat: "Jangan tanya."
 
-Mereka membawanya ke istana — bukan istana yang megah, tapi benteng yang menempel di sisi Bloodpillar, dengan dinding batu yang tebal dan menara-menara yang menjulang. Di dalam, lorong-lorongnya gelap dan dingin, dan setiap beberapa langkah ada penjaga dengan Clanmark yang menyala di lengan mereka. Sorin tidak bisa membaca mark mereka — belum — tapi ia bisa merasakannya: resonance, kuat dan hidup, seperti denyut nadi yang sedang marah.
+Mereka membawanya ke istana — bukan istana yang megah, tapi benteng yang menempel di sisi Bloodpillar, dengan dinding batu yang tebal dan menara-menara yang menjulang. Di dalam, lorong-lorongnya gelap dan dingin, dan setiap beberapa langkah ada penjaga dengan Clanmark yang menyala di lengan mereka. Sorin tidak bisa membaca Mark mereka — belum — tapi ia bisa merasakannya: resonance, kuat dan hidup, seperti denyut nadi yang sedang marah.
 
 Di langit, guild-guild menyimpan kekuatan di alat dan jaring — sesuatu yang bisa dilihat, dihitung, ditimbang. Di sini, kekuatan ada di dalam tubuh: di Clanmark yang menyala ketika pemiliknya marah, di suara yang berubah ketika darah mereka mendidih. Sorin berjalan di antara mereka dan ia merasakan apa artinya dikelilingi orang-orang yang bisa membaca satu sama lain hanya dengan melihat — sementara ia sendiri tidak terbaca, seperti halaman kosong.
 
@@ -65,7 +65,7 @@ Sorin menatapnya. Ia tidak bisa membaca apa yang ada di balik mata hangat itu.
 
 Di aula itu, di antara para penjaga dan pengawal, ada seorang gadis yang tidak seperti yang lain.
 
-Ia berdiri di samping panggung, tidak di kursi, tidak di antara pengawal — di tempat yang aneh, seperti orang yang sedang berada di antara dua dunia. Usianya sekitar delapan belas tahun, dengan rambut hitam yang diikat rapat dan Clanmark yang menyala di lehernya — ranting-ranting abu, mark House Ashvale, tapi lebih terang dari yang Sorin lihat di penjaga-penjaga itu. Mark yang kuat. Mark pewaris.
+Ia berdiri di samping panggung, tidak di kursi, tidak di antara pengawal — di tempat yang aneh, seperti orang yang sedang berada di antara dua dunia. Usianya sekitar delapan belas tahun, dengan rambut hitam yang diikat rapat dan Clanmark yang menyala di lehernya — ranting-ranting abu, Mark House Ashvale, tapi lebih terang dari yang Sorin lihat di penjaga-penjaga itu. Mark yang kuat. Mark pewaris.
 
 Ia menatap Sorin dengan mata yang tidak bersahabat — bukan marah, tapi waspada, seperti orang yang sedang memeriksa sesuatu yang berbahaya.
 
@@ -83,16 +83,16 @@ Dan kemudian Sorin mengerti. Seren tidak membelanya — Seren sedang menyembunyi
 
 Theron tersenyum. "Seren selalu waspada. Itu yang membuatnya pewaris yang baik." Ia menepuk bahu Sorin — sentuhan yang hangat, yang membuat kulit Sorin merinding. "Istirahatlah, nak. Besok, kita akan bicara lebih banyak. Aku ingin tahu apa lagi yang kau bawa dari atas."
 
-Mereka membawanya keluar, ke kamar yang lebih seperti sel yang nyaman — dengan jendela yang menghadap ke Bloodpillar, dan pintu yang terkunci dari luar. Sorin duduk di tepi tempat tidur, menatap poros itu, dan mencoba memahami apa yang baru saja terjadi.
+Mereka membawanya keluar, naik ke kamar di menara istana yang lebih seperti sel yang nyaman — dengan jendela yang menghadap ke Bloodpillar, dan pintu yang terkunci dari luar. Sorin duduk di tepi tempat tidur, menatap poros itu, dan mencoba memahami apa yang baru saja terjadi.
 
 Theron ingin sesuatu darinya. Itu jelas. Tapi apa?
 
 Dan Seren — Seren yang berkata "ia bukan apa yang kau cari" — Seren yang memperingatkannya tanpa berkata apa-apa. Apa yang ia tahu?
 
-Sorin mengeluarkan cincin segel dari balik jubahnya — cincin yang ia simpan tanpa memakainya, seperti yang disarankan Maren. Ia menatap tiga garis di permukaannya, dan untuk sesaat ia membayangkan dirinya memakainya di depan Theron, di depan aula itu, dan melihat wajah mereka berubah. Maren bilang ia akan tahu kapan waktunya. Sorin berharap ia benar — karena di kota yang dibangun dari darah, ia butuh semua keunggulan yang bisa ia dapatkan.
+Sorin mengeluarkan cincin segel dari balik jubahnya — cincin yang ia simpan tanpa memakainya di depan siapa pun, seperti yang disarankan Maren. Ia menatap tiga garis di permukaannya, dan untuk sesaat ia membayangkan dirinya memakainya di depan Theron, di depan aula itu, dan melihat wajah mereka berubah. Maren bilang ia akan tahu kapan waktunya. Sorin berharap ia benar — karena di kota yang dibangun dari darah, ia butuh semua keunggulan yang bisa ia dapatkan.
 
 Di dadanya, tiga garis itu terasa hangat — seperti sedang mendengarkan, seperti sedang menunggu sesuatu.
 
-Di telapaknya, the Compass menyala pelan — dan jarumnya, yang tidak pernah ragu, menunjuk ke bawah.
+Di telapak kirinya, the Compass menyala pelan — dan jarumnya, yang tidak pernah ragu, menunjuk ke bawah dan ke barat.
 
-Ke Bloodpillar. Ke segel. Ke jawaban yang sudah lama tersimpan di sana.
+Melewati Bloodpillar. Ke segel. Ke jawaban yang sudah lama tersimpan di dasar dunia.

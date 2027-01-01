@@ -43,13 +43,11 @@ Sorin mengangguk. "Besok malam."
 
 ---
 
-Besok malam tidak pernah datang.
-
-Thornmarch menyerang bukan gerbang utama — mereka menyerang tembok samping, tempat yang tidak dijaga, tempat para pembela paling sedikit. Sorin terbangun oleh suara yang berbeda dari yang ia dengar selama tiga hari: suara batu yang runtuh, bukan dari kejauhan, tapi dari dekat — dari dalam istana.
+Besok malam tidak pernah datang. Malam itu juga, sebelum rencana Maren sempat berjalan, Thornmarch menyerang — bukan gerbang utama, melainkan tembok samping, tempat yang tidak dijaga, tempat para pembela paling sedikit. Sorin terbangun oleh suara yang berbeda dari yang ia dengar selama tiga hari: suara batu yang runtuh, bukan dari kejauhan, tapi dari dekat — dari dalam istana.
 
 Ia tahu suara itu bahkan sebelum ia membuka mata: suara batu yang dipaksa menyerah. Selama tiga hari ia mendengarnya dari jauh, seperti guntur di kaki langit; sekarang ia mendengarnya dari dalam, seperti jantung yang pecah. Sorin melompat dari tempat tidur, dan di luar jendela, dunia yang ia kenal selama tiga hari terakhir — dunia pengepungan yang teratur, yang naik dan turun seperti gelombang — hancur dalam satu tarikan napas. Tidak ada lagi yang teratur. Yang ada hanya suara, api, dan orang-orang yang berlari.
 
-Ia berlari ke jendela. Di bawah, di halaman istana, pasukan Thornmarch masuk — bukan lewat gerbang, tapi lewat lubang di tembok, yang mereka buka dengan mark perang yang menghancurkan batu. Bendera merah-hitam berkibar di halaman yang seharusnya aman.
+Ia berlari ke jendela. Di bawah, di halaman istana, pasukan Thornmarch masuk — bukan lewat gerbang, tapi lewat lubang di tembok, yang mereka buka dengan Mark perang yang menghancurkan batu. Bendera merah-hitam berkibar di halaman yang seharusnya aman.
 
 Dan mereka datang ke arah menaranya.
 
@@ -77,11 +75,11 @@ Mereka mengejar. Sorin berlari lebih cepat — melewati atap, melewati celah, me
 
 Tapi mereka banyak, dan mereka tahu tanah ini lebih baik darinya.
 
-Di atap keempat, mereka memotongnya — dua prajurit dengan mark duri yang menyala, naik dari dua arah, dan Sorin berhenti di tepi atap, terjebak. Tidak ada jalan ke bawah yang aman. Tidak ada jalan ke atas.
+Di atap keempat, mereka memotongnya — dua prajurit dengan Mark duri yang menyala, naik dari dua arah, dan Sorin berhenti di tepi atap, terjebak. Tidak ada jalan ke bawah yang aman. Tidak ada jalan ke atas.
 
-Ia menatap dua prajurit itu — lelaki-lelaki dengan mark duri di lengan, yang berjalan seperti orang yang sudah sering melakukan ini. Mereka tidak terburu-buru. Mereka tidak perlu terburu-buru: mereka tahu ia terjebak. "Serahkan dirimu, nak," kata salah satu. "Duke Ravin tidak akan menyakitimu. Ia hanya ingin bicara." "Bicara dengan pisau di leher?" Sorin mundur selangkah, ke ujung atap. "Itu bukan bicara. Itu panggilan."
+Ia menatap dua prajurit itu — lelaki-lelaki dengan Mark duri di lengan, yang berjalan seperti orang yang sudah sering melakukan ini. Mereka tidak terburu-buru. Mereka tidak perlu terburu-buru: mereka tahu ia terjebak. "Serahkan dirimu, nak," kata salah satu. "Duke Ravin ingin kau hidup-hidup." Sorin tahu apa artinya hidup-hidup bagi kunci yang ingin dihancurkan Ravin. "Untuk dibunuh di depan umum?" Sorin mundur selangkah, ke ujung atap. "Itu bukan bicara. Itu panggilan."
 
-Di dadanya, tiga garis itu menyala lebih terang — dan untuk sesaat, Sorin merasakan sesuatu yang aneh: seolah-olah mark itu sedang berbicara, seolah-olah ia sedang mendengarkan sesuatu di bawah, seolah-olah tanah di bawahnya sedang bernapas.
+Di dadanya, tiga garis itu menyala lebih terang — dan untuk sesaat, Sorin merasakan sesuatu yang aneh: seolah-olah Mark itu sedang berbicara, seolah-olah ia sedang mendengarkan sesuatu di bawah, seolah-olah tanah di bawahnya sedang bernapas.
 
 "Tangkap dia," kata salah satu prajurit. "Hidup-hidup. Duke Ravin ingin dia utuh."
 

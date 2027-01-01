@@ -11,7 +11,7 @@ Ia berjalan di jalan setapak yang ditinggalkan gerobak, dan ia belajar hal-hal y
 
 Pada malam pertama, ia tidur di bawah pohon di tepi ladang, dan ia belajar bahwa malam di tanah berbeda dari malam di langit: di langit, malam jatuh dari atas; di tanah, malam naik dari bumi — dingin yang merambat dari tanah ke tulang, embun yang membasahi jubahnya, suara-suara serangga yang tidak pernah ia dengar di ketinggian. Ia bangun sebelum fajar, kaku dan basah, dan untuk sesaat ia merindukan ayunan kapal di tambatan, bunyi tali yang berderit, kehangatan kamar kecilnya di Windwrights. Lalu ia mengingat bahwa di atas, tidak ada lagi yang tersisa untuknya — dan ia berdiri, mengikat jubahnya, dan berjalan lagi, ke arah yang ditunjuk kompasnya.
 
-The Compass menuntunnya. Tidak dengan terang — dengan tenang, seperti teman yang berjalan di sampingnya. Jarumnya menunjuk ke barat laut, ke arah Hearthhold, dan tidak pernah ragu. Sorin mulai mempercayainya seperti ia mempercayai tali: tidak dengan berpikir, tapi dengan merasa.
+The Compass menuntunnya. Tidak dengan terang — dengan tenang, seperti teman yang berjalan di sampingnya. Jarumnya menunjuk ke barat laut dan ke bawah — ke arah segel, melewati Hearthhold entah di mana ujungnya — dan tidak pernah ragu. Sorin mulai mempercayainya seperti ia mempercayai tali: tidak dengan berpikir, tapi dengan merasa.
 
 Pada hari kedua, ia bertemu seorang petani di tepi ladang — lelaki tua dengan Clanmark tanah liat di lengannya, yang sedang memeriksa pagar batu yang runtuh. Petani itu menatap Sorin lama, lalu berkata, tanpa basa-basi: "Kau dari atas."
 
@@ -25,7 +25,7 @@ Petani itu tertawa — tawa pendek, tanpa humor. "Di langit, 'bukan siapa-siapa'
 
 Sorin menutup tangannya, tanpa sadar. "Aku tidak menyembunyikan apa-apa."
 
-"Semua orang bilang begitu." Petani itu berbalik, kembali memeriksa pagarnya. "Jalan ke utara, dua hari lagi, kau akan sampai di perbatasan Ashvale. Penjaga di sana memeriksa Mark setiap orang yang lewat. Kalau kau tidak punya Mark..." Ia berhenti. "Kau akan tahu sendiri."
+"Semua orang bilang begitu." Petani itu berbalik, kembali memeriksa pagarnya. "Jalan ke utara, besok sore kau akan sampai di perbatasan Ashvale. Penjaga di sana memeriksa Mark setiap orang yang lewat. Kalau kau tidak punya Mark..." Ia berhenti. "Kau akan tahu sendiri."
 
 ---
 
@@ -49,11 +49,11 @@ Sorin berjalan mendekat, bergabung dengan barisan kuli seperti orang yang sudah 
 
 Ia mengangkat batu demi batu, memindahkannya dari gerobak ke gudang, dan ketika penjaga gerbang lewat, ia hanya menunduk, seperti semua kuli lain.
 
-Di telapaknya, tersembunyi di balik kain, the Compass menyala pelan — menunjuk ke barat laut, ke arah Hearthhold, ke arah bawah. Ia tidak perlu melihatnya. Ia bisa merasakannya, seperti merasakan tali yang ditegangkan.
+Di telapak kirinya, tersembunyi di balik kain, the Compass menyala pelan — menunjuk ke barat laut, ke arah bawah, melewati Hearthhold entah ke mana. Ia tidak perlu melihatnya. Ia bisa merasakannya, seperti merasakan tali yang ditegangkan.
 
 Satu gerobak lagi. Satu gudang lagi. Lalu tanah di sisi lain perbatasan — tanah Ashvale, tanah trah yang memerintah Heartland.
 
-Sorin mengangkat batu terakhir, dan untuk sesaat, ia berhenti — bukan karena batu itu berat, tapi karena sesuatu di dadanya bergetar. Bukan the Compass. Sesuatu yang lain, sesuatu yang lebih dalam, yang telah berkedip sekali di malam sebelumnya dan kemudian diam. Sesuatu yang sedang bangun.
+Sorin mengangkat batu terakhir, dan untuk sesaat, ia berhenti — bukan karena batu itu berat, tapi karena sesuatu di dadanya bergetar. Bukan the Compass. Sesuatu yang lain, sesuatu yang lebih dalam, yang telah bergetar sejak Sunrest dan kini terasa lebih dekat ke permukaan. Sesuatu yang sedang bangun.
 
 Ia tidak tahu apa itu.
 
@@ -77,6 +77,6 @@ Di langit, ia adalah anak kosong yang tidak punya tempat. Di sini, di tanah, ia 
 
 Ia menyentuh tiga garis itu sekali lagi, melalui kain jubahnya. Dingin di luar, hangat di dalam — seperti menyentuh sesuatu yang hidup yang sedang tidur. Di Skyreach, para guru mengajarinya bahwa Marks adalah alat: dipilih, dibuat, dipakai. Tidak ada yang pernah mengajarinya bahwa Marks bisa tumbuh — bahwa sesuatu bisa tertanam di dalam darah tanpa diminta, dan bangun dengan sendirinya ketika tiba waktunya. Ia tidak tahu apakah itu yang terjadi padanya. Ia hanya tahu bahwa itu nyata, dan bahwa di negeri di mana darah adalah dokumen perjalanan, dokumen yang tidak bisa ia jelaskan lebih berbahaya daripada tidak punya dokumen sama sekali.
 
-The Compass menunjuk ke Hearthhold. Ke bawah.
+The Compass menunjuk ke barat laut. Melewati Hearthhold. Ke bawah.
 
 Tapi untuk pertama kalinya, Sorin bertanya-tanya: apa yang sedang menunggunya di sana — dan apakah tiga garis di dadanya itu akan tetap diam sampai ia tiba, atau apakah mereka sudah tahu bahwa ia sedang dalam perjalanan.

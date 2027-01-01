@@ -23,7 +23,7 @@ Sorin menatapnya lama. Tawaran itu masuk akal — terlalu masuk akal. Dan di bal
 
 Theron mengerutkan dahi. "Maksudmu?"
 
-"Kunci itu." Sorin menatapnya. "Kau pikir ia mengunci sesuatu yang berharga. Harta. Kekuatan. Sesuatu yang bisa kau rebut." Ia menggeleng. "Aku tidak tahu apa yang ia kunci. Tapi aku tahu satu hal: orang-orang yang memberiku kunci ini — mereka menyebutnya segel. Dan segel tidak dibuat untuk sesuatu yang bisa kau pegang."
+"Kunci itu." Sorin menatapnya. "Kau pikir ia mengunci sesuatu yang berharga. Harta. Kekuatan. Sesuatu yang bisa kau rebut." Ia menggeleng — dan dengan sengaja tidak menyebut nama yang ia ketahui, nama yang tidak boleh sampai ke telinga Theron. "Orang-orang yang menjaga kunci ini menyebutnya segel. Dan segel tidak dibuat untuk sesuatu yang bisa kau pegang."
 
 Theron menatapnya lama. Lalu ia tersenyum — senyum yang tidak sampai ke matanya. "Kau naif, nak. Itu yang membuatmu berbahaya dan berharga sekaligus." Ia berdiri. "Pikirkan tawaranku. Kau punya waktu sampai malam."
 
@@ -43,7 +43,7 @@ Bukan pengelana tua yang memberinya roti di Sunrest — Oren lebih muda, dengan 
 
 "Oren. The Silent Choir." Ia mengeluarkan selembar kertas dari balik jubahnya. "Pesan dari Sister Idrith — dari Skyreach. Ia menyuruhku memberikannya padamu, apa pun yang terjadi."
 
-Sorin menatapnya. The Silent Choir — nama yang ia kenal dari sel Aerie, dari bibir Idrith, dari surat-surat yang disembunyikan. "Bagaimana kau tahu aku di sini?" Oren tersenyum — senyum yang tidak menjawab. "Kami mendengar hal-hal, Sorin. Choir mencatat segalanya — itu moto kami, dan itu bukan lelucon. Ketika rumor 'yang tak berdarah' menyebar dari Sunrest, kami tahu itu kau. Ketika Blood Trial diumumkan, kami tahu itu kau. Dan ketika kunci itu bangkit di lingkaran batu, kami tahu kami harus bergerak — sebelum Theron memutuskan apa yang harus dilakukan denganmu."
+Sorin menatapnya. The Silent Choir — nama yang ia kenal dari sel Aerie, dari bibir Idrith. "Bagaimana kau tahu aku di sini?" Oren tersenyum — senyum yang tidak menjawab. "Kami mendengar hal-hal, Sorin. Choir mencatat segalanya — itu moto kami, dan itu bukan lelucon. Ketika rumor 'yang tak berdarah' menyebar dari Sunrest, kami tahu itu kau. Ketika Blood Trial diumumkan, kami tahu itu kau. Dan ketika kunci itu bangkit di lingkaran batu, kami tahu kami harus bergerak — sebelum Theron memutuskan apa yang harus dilakukan denganmu."
 
 Sorin menerima kertas itu. Tangannya bergetar — bukan karena takut, tapi karena sesuatu yang lain: kabar dari atas. Kabar dari dunia yang ia tinggalkan.
 
@@ -53,7 +53,7 @@ Ia membuka kertas itu. Tulisan tangan Idrith, rapi dan tua:
 
 *Kau menyeberang the Seam. Kami tidak tahu bagaimana, tapi kami tahu kau melakukannya — kompas-kompas tua kami bergetar ke bawah, dan kami tahu apa artinya. Kau di Heartland sekarang. Kau di tempat para trah berkumpul. Hati-hati: mereka tidak tahu apa yang mereka perebutkan.*
 
-*Kabar dari Highport: Tove bebas. Council membebaskannya setelah kau pergi — tidak ada alasan untuk menahannya lagi. Ia kembali ke Windwrights, dan ia bertanya tentangmu setiap hari. Ia tidak bisa menyeberang the Seam — ia terikat, dan lapisnya bukan miliknya. Tapi ia berpesan: "Katakan padanya, jangan mati di bawah sana. Aku masih menunggumu untuk membuktikan bahwa aku lebih baik dalam mengikat simpul."*
+*Kabar dari Highport: Tove bebas. Council membebaskannya setelah kau pergi — tidak ada alasan untuk menahannya lagi. Ia kembali ke Windwrights, dan ia bertanya tentangmu setiap hari. Ia tidak bisa menyeberang the Seam — ia terikat pada Craft, dan Heartland bukan lapisnya. Tapi ia berpesan: "Katakan padanya, jangan mati di bawah sana. Aku masih menunggumu untuk membuktikan bahwa aku lebih baik dalam mengikat simpul."*
 
 *Jaga dirimu, Sorin Veyr. Choir mencatat segalanya — dan kami mencatat bahwa kau masih hidup.*
 
@@ -83,7 +83,7 @@ Sesuatu yang telah ia bawa di kepalanya sejak Aerie, sejak Idrith membuka rahasi
 
 Ia pergi, seperti bayangan, dan Sorin duduk di kamar itu sendirian, surat Idrith di balik jubahnya, dan untuk pertama kalinya ia merasakan berat dari apa yang ia bawa.
 
-Setelah Oren pergi, Sorin berdiri di dekat jendela, menatap bayangannya di kaca yang gelap. Ia melihat anak yang sama yang menuruni Sunpillar — tapi sekarang ada yang berbeda: di balik jubahnya, tiga garis itu menyala samar, dan ia tahu, untuk pertama kalinya, nama dari apa yang ia bawa. Sorin Veyr. Nama yang dua minggu lalu tidak berarti apa-apa, dan sekarang terasa seperti sesuatu yang harus ia jaga — seperti cincin besi di balik jubahnya, yang menunggu waktu yang tepat untuk dipakai.
+Setelah Oren pergi, Sorin berdiri di dekat jendela, menatap bayangannya di kaca yang gelap. Ia melihat anak yang sama yang menuruni Sunpillar — tapi sekarang ada yang berbeda: di balik jubahnya, tiga garis itu menyala samar, dan ia tahu, untuk pertama kalinya, nama dari apa yang ia bawa. Sorin Veyr. Nama yang seminggu lalu tidak berarti apa-apa, dan sekarang terasa seperti sesuatu yang harus ia jaga — seperti cincin besi di balik jubahnya, yang menunggu waktu yang tepat untuk dipakai.
 
 Kunci. Senjata. Mahkota.
 
@@ -91,14 +91,14 @@ Tiga kata yang bisa diberikan orang kepadanya — dan tidak satu pun yang ia pil
 
 Dan di balik semuanya, the Stillness — sesuatu yang mengurai Marks, yang mengubah tulisan menjadi tidak tertulis — yang tersimpan di balik pintu yang ia bawa kuncinya.
 
-Theron ingin membukanya. Ravin ingin menghancurkannya. Dan Sorin — Sorin tidak ingin melakukan keduanya.
+Theron ingin memakainya — dan, kalau perlu, membuka pintunya demi harta yang ia bayangkan. Ravin ingin menghancurkannya. Dan Sorin — Sorin tidak ingin melakukan keduanya.
 
 Ia ingin menghentikan perang. Tapi untuk itu, ia harus mengerti apa yang sebenarnya ia jaga — dan ia tidak akan mengerti itu di Hearthhold, di antara trah-trah yang memperebutkannya.
 
 Sorin menatap langit-langit kamar itu, dan ia mencoba mengingat wajah Tove — cara Tove tertawa ketika ia kalah dalam bertaruh, cara Tove mengikat tali dengan cepat dan puas. Ia tidak tahu kapan ia akan melihat wajah itu lagi. Mungkin tidak pernah. Tapi untuk sesaat, di kamar yang terkunci ini, mengingatnya terasa seperti memegang seutas tali di kegelapan — cukup untuk tahu bahwa masih ada sesuatu di ujung sana.
 
-The Compass menyala di telapaknya. Menunjuk ke bawah.
+The Compass menyala di telapak kirinya. Menunjuk ke bawah dan ke barat.
 
-Ke Bloodpillar. Ke segel. Ke tempat di mana jawabannya mungkin berada.
+Ke segel. Ke tempat di mana jawabannya mungkin berada.
 
 Dan untuk pertama kalinya, Sorin bertanya-tanya: apakah ia harus turun sebelum perang ini menelannya?

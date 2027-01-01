@@ -11,7 +11,7 @@ Tanah tidak melakukan semua itu. Tanah diam. Tanah menahan. Ketika Sorin melangk
 
 Tanah. Hangat. Keras. Diam. Di bawahnya, tidak ada awan, tidak ada ketiadaan, tidak ada jurang — hanya lebih banyak tanah, sampai ke pusat dunia yang tidak pernah ia bayangkan.
 
-Sorin menggeleng, berdiri. Tidak ada yang memanggilnya Sorin — tidak di sini. Suara itu hanya di kepalanya, gema dari kebiasaan yang tidak lagi ia miliki. Ia berdiri di tepi Sunrest, kota perlintasan di ujung selatan Sunpillar, dan untuk pertama kalinya dalam lima belas tahun, ia tidak tahu harus menggantung di mana.
+Sorin menggeleng, berdiri. Ia berdiri di tepi Sunrest, kota perlintasan di kaki Sunpillar, dan untuk pertama kalinya dalam lima belas tahun, ia tidak tahu harus menggantung di mana.
 
 Sunrest tidak seperti kota Skyreach. Tidak ada tali, tidak ada dermaga, tidak ada tepi yang jatuh ke awan. Kota ini menyebar di tanah seperti air yang tumpah: rumah-rumah batu beratap jerami, jalan-jalan yang digali dari tanah, pasar yang tidak pernah berhenti berbau — daging panggang, rempah, keringat, tanah basah. Orang-orangnya berjalan dengan kaki di tanah, tidak tergesa, seperti orang yang tidak pernah takut jatuh.
 
@@ -23,7 +23,7 @@ Sorin berdiri di tengah pasar itu dan menutup matanya, hanya sesaat. Di Skyreach
 
 Sorin menunduk, menyembunyikan tangannya di balik jubah. Di telapaknya, the Compass menyala pelan — Guildmark, Mark Craft, di lapis Bloodline. Mustahil. Itu yang akan mereka pikirkan, kalau mereka melihatnya.
 
-Di dadanya, di balik jubah, sesuatu yang lain ikut bergetar — sesuatu yang baru, yang tidak ia kenal, yang telah berkedip sekali di malam sebelumnya dan kemudian diam. Sorin tidak tahu apa itu. Ia hanya tahu bahwa ia tidak ingin ada yang melihatnya.
+Di dadanya, di balik jubah, sesuatu yang lain ikut bergetar — sesuatu yang baru, yang tidak ia kenal, yang mulai terasa sejak ia menginjak tanah Heartland. Belum ada garis, belum ada cahaya; hanya getaran asing di bawah tulang rusuknya. Sorin tidak tahu apa itu. Ia hanya tahu bahwa ia tidak ingin ada yang melihatnya.
 
 ---
 
@@ -41,9 +41,9 @@ Sorin tidak menjawab. Ia menatap koin perunggu bergambar kapal yang kembali ke t
 
 Ia mengambil roti itu dan berjalan ke tepi kota, ke tempat Sunpillar menjulang di belakangnya — poros batu raksasa yang menembus langit, yang telah ia turuni selama berhari-hari. Dari bawah, poros itu tampak berbeda: bukan jalan ke bawah, tapi tiang yang menahan sesuatu di atas. Sorin menatapnya, dan untuk sesaat ia merasakan sesuatu yang aneh: seolah-olah poros itu bukan hanya batu. Seolah-olah ia sedang menahan sesuatu yang lebih berat daripada langit.
 
-The Compass bergetar di telapaknya. Ia membuka jubahnya sedikit, melihat jarumnya: menunjuk ke barat laut. Ke arah Hearthhold — kota trah di kaki Bloodpillar, poros tengah, jantung kekuatan Heartland.
+The Compass bergetar di telapak kirinya. Ia membuka jubahnya sedikit, melihat jarumnya: menunjuk ke barat laut dan ke bawah. Ke arah segel, seperti selalu — dan, di jalur yang sama, ke Hearthhold, kota trah di kaki Bloodpillar, poros tengah, jantung kekuatan Heartland.
 
-Ke arah yang selalu ditunjuknya: ke bawah, ke arah segel, ke arah rumah yang belum pernah ia lihat.
+Sorin belum tahu apakah jarum itu menunjuk kota itu, atau hanya melewatinya. Ia hanya tahu arah yang selalu ditunjuknya: ke bawah, ke arah rumah yang belum pernah ia lihat.
 
 Sesuatu menggerakkan Sorin untuk menoleh ke poros itu sekali lagi. Selama lima hari ia menuruni Sunpillar — tangga dan jembatan gantung, kota-kota dalam poros yang menggantung di dinding batu, udara yang berubah dari tipis menjadi berat setiap kali ia turun. Di puncak, di gerbang yang menghubungkan Skyreach dengan poros, ia sempat berhenti dan menoleh ke belakang, ke arah awan-awan tempat Highport mengambang — dan untuk sesaat ia berpikir tentang Tove, tentang Windwrights, tentang atap-atap yang ia tinggalkan tanpa menoleh. Lalu ia turun. Itu lima hari yang lalu, dan sekarang, berdiri di tanah yang tidak pernah bergoyang, ia mengerti kenapa para pengelana di langit menyebut dunia bawah dengan nada yang aneh: bukan sebagai tempat, tapi sebagai jurang — sesuatu yang menelan orang tanpa jejak.
 
@@ -73,7 +73,7 @@ Ia berjalan pergi, dan sebelum Sorin sempat bertanya lagi, lelaki tua itu sudah 
 
 Sorin duduk di batu itu lama, menatap Sunpillar yang menjulang, dan untuk pertama kalinya sejak turun, ia merasakan beratnya tanah di bawahnya: bukan berat yang menahan, tapi berat yang menuntut. Tanah di sini punya pemilik. Tanah di sini punya darah. Dan ia, anak langit yang tidak punya darah, baru saja melangkah ke tengahnya.
 
-The Compass menyala pelan di telapaknya, menunjuk ke barat laut. Ke Hearthhold. Ke bawah.
+The Compass menyala pelan di telapak kirinya, menunjuk ke barat laut. Melewati Hearthhold, barangkali. Ke bawah, pasti.
 
 Sorin bangkit, mengikat jubahnya lebih kencang, dan mulai berjalan — ke arah tanah yang belum pernah ia lihat, ke arah trah yang belum pernah ia kenal, ke arah nama yang dihapus dari sejarah.
 

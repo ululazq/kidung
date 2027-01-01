@@ -15,11 +15,9 @@ Akhirnya, Maren tersenyum — senyum yang aneh, yang tidak sepenuhnya untuk Sori
 
 "Kau tahu apa itu the Sundering?" tanya Maren akhirnya.
 
-"Perang para First-Marked," kata Sorin. "Itu yang diajarkan di langit. Mereka menghancurkan gunung, dunia terbagi tiga."
+"Yang diajarkan di langit: perang para First-Marked, gunung yang hancur, dunia terbagi tiga," kata Sorin. "Tapi Idrith sudah memberitahuku setengah yang disembunyikan. The Sundering bukan perang. Itu segel. Untuk menahan sesuatu di bawah — the Stillness."
 
-"Ya. Itu yang diajarkan di mana-mana." Maren menyesap cangkirnya. "Itu bohong. Atau lebih tepatnya: setengah kebenaran yang dirancang untuk menyembunyikan setengah yang lain."
-
-Sorin menegang. Kata-kata yang sama — kata-kata yang diucapkan Idrith di sel Aerie, ketika ia membuka rahasia the Sundering. "Aku sudah mendengar ini," katanya. "The Sundering bukan perang. Itu segel. Untuk menahan sesuatu di bawah."
+Maren menyesap cangkirnya. "Bagus. Maka kau tidak perlu kubohongi dengan versi rakyat."
 
 Maren menatapnya lama. "Kau tahu," katanya pelan. "Kau benar-benar tahu. Anak dari langit, yang tidak pernah menginjak tanah, tahu rahasia yang paling dijaga di dunia." Ia meletakkan cangkirnya. "Kalau kau sudah tahu itu, maka aku tidak perlu menjelaskan segelnya. Aku perlu menjelaskan trahmu."
 
@@ -67,15 +65,13 @@ Malam itu, Sorin tidak bisa tidur.
 
 Ia duduk di dekat jendela, cincin segel di pangkuannya — Maren memberikannya, tanpa banyak bicara: "Simpan. Kau akan tahu kapan harus memakainya." — dan menatap tiga garis di dadanya. Tiga garis yang menyatu ke satu titik. Tiga jalan yang bertemu di satu tempat. Tiga Pillars yang bertemu di satu segel.
 
-The Compass bergetar di telapaknya, menunjuk ke barat laut. Ke Hearthhold. Ke Bloodpillar — poros tengah, tempat kekuatan trah berkumpul.
+The Compass bergetar di telapak kirinya, menunjuk ke barat laut dan ke bawah. Ke arah segel — dan Hearthhold, kota di kaki Bloodpillar, poros tengah tempat kekuatan trah berkumpul, berdiri tepat di jalur itu.
 
-Kenapa ke sana? Sorin bertanya-tanya. Ia mencoba mengingat apa yang dikatakan Maren tentang trah-trah itu: mereka menghancurkan keluarganya, memburu darah Veyr sampai nyaris punah, dan sekarang kompasnya menunjuk lurus ke kota mereka — ke tempat kekuatan mereka berkumpul, ke tempat di mana ia paling mungkin ditemukan, ditangkap, atau diperebutkan. Itu gila. Itu bunuh diri. Dan tetap saja jarum itu tidak bergeser, tidak ragu, seperti sesuatu yang tahu sesuatu yang tidak ia ketahui — dan tidak berniat memberitahunya.
+Kenapa jalurnya harus melewati sana? Sorin bertanya-tanya. Ia mencoba mengingat apa yang dikatakan Maren tentang trah-trah itu: mereka menghancurkan keluarganya, memburu darah Veyr sampai nyaris punah, dan sekarang jalan ke bawah yang ditunjuk kompasnya melewati kota mereka — tempat kekuatan mereka berkumpul, tempat ia paling mungkin ditemukan, ditangkap, atau diperebutkan. Itu gila. Itu bunuh diri. Dan tetap saja jarum itu tidak bergeser, tidak ragu, seperti sesuatu yang tahu sesuatu yang tidak ia ketahui — dan tidak berniat memberitahunya.
 
-Kenapa kompasnya menunjuk ke tempat para trah berkumpul — ke tempat trah yang menghancurkan keluarganya?
+Segelnya tidak di bawah Bloodpillar; Maren sudah mengatakannya — pintu itu di dasar terdalam, di ujung poros barat. Tapi untuk sampai ke barat, ia harus melewati tengah. Dan di tengah, para trah menunggu.
 
-Mungkin karena di sanalah jawabannya. Mungkin karena di sanalah segelnya — di bawah Bloodpillar, di bawah kota trah, di bawah tanah yang dibangun di atas darah.
-
-Atau mungkin karena di sanalah ia akan menemukan kebenaran yang disembunyikan para trah: apa yang sebenarnya mereka kunci, dan kenapa mereka begitu takut pada kunci itu.
+Mungkin karena di sanalah ia akan menemukan kebenaran yang disembunyikan para trah: apa yang sebenarnya mereka kunci, dan kenapa mereka begitu takut pada kunci itu.
 
 Sorin menggenggam cincin itu. Besi itu dingin, berat, dan tua — lebih tua dari guild mana pun, lebih tua dari trah mana pun yang sekarang memerintah tanah ini.
 
@@ -85,7 +81,7 @@ Sorin meletakkan cincin itu di pangkuannya, dan untuk sesaat ia menatap tiga gar
 
 "Ke bawah," bisiknya. "Selalu ke bawah."
 
-The Compass menyala pelan. Jarumnya menunjuk ke barat laut — ke Hearthhold, ke Bloodpillar, ke bawah.
+The Compass menyala pelan. Jarumnya menunjuk ke barat laut — melewati Hearthhold, ke bawah.
 
 Dan untuk pertama kalinya, Sorin tidak hanya mengikuti kompas itu.
 

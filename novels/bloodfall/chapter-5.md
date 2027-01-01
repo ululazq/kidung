@@ -3,11 +3,11 @@ title: "Bab 5: The Road to Hearthhold"
 chapter: 5
 ---
 
-Jalan menuju Hearthhold dilalui dalam lima hari, dan selama lima hari itu, Sorin belajar bahwa di Heartland, kabar berjalan lebih cepat daripada kaki.
+Sehari mereka bersembunyi di rumah tepi hutan sementara Maren menyiapkan jalan belakang dan menunggu patroli lewat. Lalu jalan menuju Hearthhold dilalui dalam tiga hari, dan selama tiga hari itu, Sorin belajar bahwa di Heartland, kabar berjalan lebih cepat daripada kaki.
 
 Mereka tidak bisa mengambil jalan utama — patroli Ashvale ada di mana-mana, dan rumor tentang "yang tak berdarah" yang lewat di Sunrest telah menyebar seperti api di rumput kering. Maren mengenal jalan-jalan belakang, jalan-jalan yang tidak punya nama, jalan-jalan yang hanya dikenal oleh orang-orang yang tidak ingin ditemukan. Mereka berjalan di malam hari, tidur di siang hari, dan Sorin belajar hal-hal baru tentang tanah: bahwa tanah di malam hari punya suara sendiri, bahwa jejak kaki bisa dibaca seperti Mark, bahwa hutan menyimpan rahasia yang tidak pernah diceritakan kepada orang yang terburu-buru.
 
-Di malam ketiga, Maren mengajarinya cara berjalan tanpa meninggalkan jejak: menapak di rumput, bukan di tanah; melangkah di atas akar, bukan di antara mereka; menjauh dari tempat-tempat di mana embun tidak pernah kering, karena jejak di tempat basah bertahan sepanjang hari. "Di Heartland," kata Maren, "kabar adalah mata uang. Dan jejak kaki adalah surat yang tidak pernah kau kirim. Jangan tulis surat yang tidak perlu." Sorin mendengarkan, dan ia belajar bahwa di tanah ini, bahkan cara berjalan adalah bahasa — dan bahwa ia baru belajar alfabetnya.
+Di malam pertama, Maren mengajarinya cara berjalan tanpa meninggalkan jejak: menapak di rumput, bukan di tanah; melangkah di atas akar, bukan di antara mereka; menjauh dari tempat-tempat di mana embun tidak pernah kering, karena jejak di tempat basah bertahan sepanjang hari. "Di Heartland," kata Maren, "kabar adalah mata uang. Dan jejak kaki adalah surat yang tidak pernah kau kirim. Jangan tulis surat yang tidak perlu." Sorin mendengarkan, dan ia belajar bahwa di tanah ini, bahkan cara berjalan adalah bahasa — dan bahwa ia baru belajar alfabetnya.
 
 "Aku tidak mengerti," kata Sorin pada malam kedua, ketika mereka beristirahat di bawah pohon besar. "Kalau Ashvale dan Thornmarch bekerja sama untuk menghancurkan Veyr, kenapa mereka sekarang saling berperang?"
 
@@ -31,7 +31,7 @@ Sorin menatap api itu. Ia sudah diburu sebelumnya — di Skyreach, oleh Guilds' 
 
 ---
 
-Pada hari keempat, mereka mendengar kabar yang mengubah segalanya.
+Pada sore hari kedua, mereka mendengar kabar yang mengubah segalanya.
 
 Seorang pengelana — lelaki muda dengan Clanmark tanah liat di lengannya — berhenti di dekat mereka di sebuah sumur kecil, dan ia berbicara tanpa ditanya, seperti orang yang sudah lama tidak punya teman bicara. "Kau dengar soal Thornmarch?" katanya. "Mereka menggerakkan pasukan ke selatan. Katanya, Ashvale menyembunyikan sesuatu di Hearthhold — 'barang berharga yang datang dari atas'. Thornmarch tidak percaya. Mereka bilang Ashvale mau merebut semuanya sendiri."
 
@@ -49,15 +49,15 @@ Mereka berjalan lebih cepat. Malam itu juga.
 
 ---
 
-Mereka tiba di lembah Bloodpillar pada pagi kelima, dan Sorin berhenti, tidak bisa bergerak.
+Mereka tiba di lembah Bloodpillar pada pagi ketiga, dan Sorin berhenti, tidak bisa bergerak.
 
-Ia sudah melihat poros dari kejauhan selama dua hari — tiang gelap yang menjulang dari tanah ke langit, seperti jari raksasa yang menahan sesuatu. Tapi dari dekat, Bloodpillar bukan sekadar poros. Ia adalah gunung yang terbalik, akar dari dunia, dan Hearthhold — kota trah — dibangun di sekelilingnya seperti cincin di jari.
+Ia sudah melihat poros dari kejauhan sejak kemarin — tiang gelap yang menjulang dari tanah ke langit, seperti jari raksasa yang menahan sesuatu. Tapi dari dekat, Bloodpillar bukan sekadar poros. Ia adalah gunung yang terbalik, akar dari dunia, dan Hearthhold — kota trah — dibangun di sekelilingnya seperti cincin di jari.
 
-Kota itu tidak seperti Sunrest. Sunrest menyebar di tanah; Hearthhold naik — teras-teras batu yang menjulang di sekeliling poros, rumah-rumah yang menempel di dinding batu, jembatan yang melintasi udara. Bendera-bendera berkibar di mana-mana: hitam-putih milik Ashvale, merah-hitam milik Thornmarch, dan warna-warna lain dari trah-trah kecil yang tidak ia kenal. Dan di atas semuanya, Bloodpillar itu sendiri: poros gelap yang menembus langit, dengan lampu-lampu yang menyala di sepanjang sisinya, naik ke atas dan — Sorin bisa merasakannya — turun ke bawah, ke dalam tanah, ke tempat yang tidak bisa ia lihat.
+Kota itu tidak seperti Sunrest. Sunrest menyebar di tanah; Hearthhold naik — teras-teras batu yang menjulang di sekeliling poros, rumah-rumah yang menempel di dinding batu, jembatan yang melintasi udara. Bendera-bendera berkibar di mana-mana: hitam-putih milik Ashvale, dan warna-warna lain dari trah-trah kecil yang tidak ia kenal — tidak ada merah-hitam Thornmarch di kota ini. Dan di atas semuanya, Bloodpillar itu sendiri: poros gelap yang menembus langit, dengan lampu-lampu yang menyala di sepanjang sisinya, naik ke atas dan — Sorin bisa merasakannya — turun ke bawah, ke dalam tanah, ke tempat yang tidak bisa ia lihat.
 
 Di langit, Sorin pernah melihat kota-kota yang dibangun untuk ketinggian — Aerie of the Sun, yang menantang awan. Tapi Hearthhold dibangun dengan cara yang berbeda: tidak untuk menghadap langit, tapi untuk menempel pada poros, seperti sesuatu yang tidak mau jatuh. Teras-terasnya naik seperti tangga raksasa, dan di antara mereka, jembatan-jembatan batu melintas seperti tali-temali yang membatu. Ada keindahan di sana, tapi ada juga sesuatu yang lain — sesuatu yang membuat Sorin merinding: kota ini dibangun seperti benteng, dan benteng selalu dibangun oleh orang yang takut.
 
-The Compass bergetar di telapaknya. Tidak seperti biasanya: bukan getaran yang tenang, tapi getaran yang dalam, seperti sedang menjawab sesuatu. Menunjuk lurus ke Hearthhold. Menunjuk ke Bloodpillar. Menunjuk ke bawah.
+The Compass bergetar di telapaknya. Tidak seperti biasanya: bukan getaran yang tenang, tapi getaran yang dalam, seperti sedang menjawab sesuatu. Menunjuk ke barat laut, melewati Hearthhold. Menunjuk ke bawah.
 
 "Di sana," bisik Sorin. "Itu yang ditunjuk kompasku."
 
@@ -73,10 +73,10 @@ Mereka turun ke lembah, dan di gerbang Hearthhold, para penjaga berhenti, menata
 
 Maren melangkah maju, berdiri di antara Sorin dan para penjaga, dan berkata dengan suara yang tenang tapi tidak bisa dibantah: "Bawa kami ke Lord Theron. Katakan padanya: ada orang yang datang dari atas, dan ia membawa sesuatu yang sudah lama dicari trah-trahmu."
 
-Para penjaga saling menatap. Salah satu dari mereka — yang paling tua, dengan garis-garis hitam-putih di lengannya — menatap Sorin lama, dan untuk sesaat, wajahnya melakukan sesuatu yang aneh: seperti sedang mencoba mengingat sesuatu yang sudah lama ia lupakan.
+Para penjaga saling menatap. Salah satu dari mereka — yang paling tua, dengan ranting-ranting abu di lengannya — menatap Sorin lama, dan untuk sesaat, wajahnya melakukan sesuatu yang aneh: seperti sedang mencoba mengingat sesuatu yang sudah lama ia lupakan.
 
 "Tunggu di sini," katanya akhirnya. "Aku akan memanggil pengawal Lord Theron."
 
 Dan Sorin berdiri di gerbang Hearthhold, di kaki Bloodpillar, dengan the Compass yang menyala di telapaknya dan tiga garis yang hangat di dadanya — dan ia tahu, dengan kepastian yang tidak bisa ia jelaskan, bahwa hidupnya akan berubah di dalam kota ini.
 
-Ia menatap Maren — wanita tua yang berdiri di sampingnya, yang telah berjalan lima hari tanpa mengeluh, yang telah menunggu dua ratus tahun untuk hari ini. "Kau yakin kita harus melakukan ini?" tanyanya. "Kita bisa berbalik. Kita bisa—" "Tidak ada tempat untuk berbalik, nak," kata Maren, tanpa menoleh. "Kompasmu menunjuk ke sini. Dan aku sudah belajar satu hal selama dua ratus tahun: ketika kompas Veyr menunjuk, ia tidak pernah salah."
+Ia menatap Maren — wanita tua yang berdiri di sampingnya, yang telah berjalan tiga hari tanpa mengeluh, yang telah menunggu dua ratus tahun untuk hari ini. "Kau yakin kita harus melakukan ini?" tanyanya. "Kita bisa berbalik. Kita bisa—" "Tidak ada tempat untuk berbalik, nak," kata Maren, tanpa menoleh. "Jarum itu menunjuk ke bawah, dan jalan ke bawah melewati kota ini. Dan aku sudah belajar satu hal selama dua ratus tahun: ketika the Compass menunjuk, ia tidak pernah salah — yang sering salah adalah tafsir kita."

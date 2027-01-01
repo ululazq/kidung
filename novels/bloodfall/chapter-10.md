@@ -11,29 +11,25 @@ Sorin belum pernah mendengar trompet perang. Di langit, guild-guild memakai lonc
 
 Sorin melompat dari tempat tidur, berlari ke jendela. Dan di luar, di kaki Bloodpillar, dunia sedang terbakar.
 
-Thornmarch datang dengan pasukan — bukan pasukan kecil, tapi pasukan yang sudah bersiap selama berminggu-minggu. Mereka datang dari selatan, dari timur, dari barat — garis-garis api yang bergerak seperti sungai, membawa bendera merah-hitam. Dan di depan mereka, di atas kuda-kuda besar dengan Clanmark yang menyala, ada para panglima dengan mark perang — mark yang tidak seperti mark biasa, mark yang lahir dari perang itu sendiri.
+Thornmarch datang dengan pasukan — bukan pasukan kecil, tapi pasukan yang sudah bersiap selama berminggu-minggu. Mereka datang dari selatan, dari timur, dari barat — garis-garis api yang bergerak seperti sungai, membawa bendera merah-hitam. Dan di depan mereka, di atas kuda-kuda besar dengan Clanmark yang menyala, ada para panglima dengan Mark perang — Mark yang tidak seperti Mark biasa, Mark yang lahir dari perang itu sendiri.
 
-Sorin belum pernah melihat mark perang. Di Skyreach, guild punya stormlock dan jaring; di sini, trah punya mark yang dibentuk oleh generasi pertempuran — garis-garis tebal di lengan, di leher, di wajah, yang menyala ketika pemiliknya berkelahi. Mark perang tidak bisa dipilih atau dibeli. Mark perang diwariskan — diturunkan dari orang tua yang bertarung ke anak yang akan bertarung, diperkuat setiap kali darah jatuh. Sorin menatap para panglima itu, dan untuk sesaat ia membayangkan apa rasanya membawa warisan seperti itu: bukan garis di dada yang menyala ketika bahaya datang, tapi garis di wajah yang menyala ketika kau siap membunuh. Ia menggigil — dan ia tidak yakin itu karena dingin.
+Sorin belum pernah melihat Mark perang. Di Skyreach, guild punya stormlock dan jaring; di sini, trah punya Mark yang dibentuk oleh generasi pertempuran — garis-garis tebal di lengan, di leher, di wajah, yang menyala ketika pemiliknya berkelahi. Mark perang tidak bisa dipilih atau dibeli. Mark perang diwariskan — diturunkan dari orang tua yang bertarung ke anak yang akan bertarung, diperkuat setiap kali darah jatuh. Sorin menatap para panglima itu, dan untuk sesaat ia membayangkan apa rasanya membawa warisan seperti itu: bukan garis di dada yang menyala ketika bahaya datang, tapi garis di wajah yang menyala ketika kau siap membunuh. Ia menggigil — dan ia tidak yakin itu karena dingin.
 
 Ia melihat para panglima itu dari jendelanya, dan ia bisa merasakannya: resonance, marah, hidup.
 
 Dan kemudian perang itu mulai.
 
-Tidak seperti badai, tidak seperti kejar-kejaran di langit. Perang itu lebih seperti sesuatu yang mekanis: garis-garis yang bergerak, yang bertabrakan, yang saling menghancurkan. Sorin melihat dari jendelanya — para prajurit Ashvale dengan mark ranting abu, para prajurit Thornmarch dengan mark duri — dan ia melihat cara mereka bertarung: bukan dengan senjata saja, tapi dengan mark. Mark yang menyala, yang memperkuat, yang melukai. Di lapis Bloodline, darah adalah senjata.
+Tidak seperti badai, tidak seperti kejar-kejaran di langit. Perang itu lebih seperti sesuatu yang mekanis: garis-garis yang bergerak, yang bertabrakan, yang saling menghancurkan. Sorin melihat dari jendelanya — para prajurit Ashvale dengan Mark ranting abu, para prajurit Thornmarch dengan Mark duri — dan ia melihat cara mereka bertarung: bukan dengan senjata saja, tapi dengan Mark. Mark yang menyala, yang memperkuat, yang melukai. Di lapis Bloodline, darah adalah senjata.
 
-Di Skyreach, pertarungan adalah soal posisi dan alat: siapa yang mengikat jaring lebih dulu, siapa yang membaca angin lebih cepat. Di sini, pertarungan adalah soal darah itu sendiri — mark yang menyala di lengan, di leher, di wajah, mengubah tubuh menjadi senjata yang lebih tajam dari baja. Sorin melihat seorang prajurit muda mengangkat tangannya dan ranting-ranting abu menyala di kulitnya, dan dinding batu di depannya retak. Ia melihat prajurit lain dengan mark duri di dadanya, dan duri-duri itu tumbuh dari lengannya seperti pisau. Setiap orang di medan itu membawa senjata yang lahir bersama mereka — dan setiap senjata itu bisa mati bersama pemiliknya.
+Di Skyreach, pertarungan adalah soal posisi dan alat: siapa yang mengikat jaring lebih dulu, siapa yang membaca angin lebih cepat. Di sini, pertarungan adalah soal darah itu sendiri — Mark yang menyala di lengan, di leher, di wajah, mengubah tubuh menjadi senjata yang lebih tajam dari baja. Sorin melihat seorang prajurit muda mengangkat tangannya dan ranting-ranting abu menyala di kulitnya, dan dinding batu di depannya retak. Ia melihat prajurit lain dengan Mark duri di dadanya, dan duri-duri itu tumbuh dari lengannya seperti pisau. Setiap orang di medan itu membawa senjata yang lahir bersama mereka — dan setiap senjata itu bisa mati bersama pemiliknya.
 
 Dan darah itu jatuh. Ke tanah. Ke batu. Ke kaki Bloodpillar.
 
 *Bloodfall.* Nama itu muncul di kepalanya tanpa ia panggil. Darah yang jatuh. Darah yang menjadi hujan di kaki poros tengah.
 
-Pintu kamarnya terbuka. Dua penjaga masuk — pengawal Ashvale dengan mark yang menyala — dan salah satunya berkata, tanpa basa-basi: "Lord Theron memerintahkan kau tetap di sini. Untuk perlindunganmu."
+Pintu kamarnya terbuka. Dua penjaga masuk — pengawal Ashvale dengan Mark yang menyala — dan salah satunya berkata, tanpa basa-basi: "Lord Theron memerintahkan kau tetap di menara ini. Untuk perlindunganmu."
 
-Sorin menatap penjaga itu — lelaki dengan ranting-ranting abu di lengannya, yang berdiri seperti orang yang sudah disumpah. "Perlindungan dari apa?" tanya Sorin. "Dari Thornmarch," jawab penjaga itu. "Atau dari kebenaran?" Penjaga itu tidak menjawab — tapi matanya bergerak, sekilas, ke arah jendela tempat api-api berkobar di kejauhan. Lalu ia menutup pintu, kunci berputar di baliknya, dan Sorin duduk di tepi tempat tidur, merasakan untuk pertama kalinya bahwa di kota ini, "perlindungan" dan "penjara" memakai kunci yang sama.
-
-Sorin menatap mereka. "Perlindungan?"
-
-"Kau berharga, nak. Dan Lord Theron tidak akan kehilangan apa yang berharga." Penjaga itu menutup pintu, dan Sorin mendengar kunci berputar. Terkunci. Dari luar.
+Sorin menatap penjaga itu — lelaki dengan ranting-ranting abu di lengannya, yang berdiri seperti orang yang sudah disumpah. "Perlindungan dari apa?" tanya Sorin. "Dari Thornmarch," jawab penjaga itu. "Atau dari kebenaran?" Penjaga itu tidak menjawab — tapi matanya bergerak, sekilas, ke arah jendela tempat api-api berkobar di kejauhan. "Kau berharga, nak. Dan Lord Theron tidak akan kehilangan apa yang berharga." Lalu ia menutup pintu, dan Sorin mendengar kunci berputar. Terkunci. Dari luar. Di kota ini, "perlindungan" dan "penjara" memakai kunci yang sama.
 
 Ia berdiri di dekat jendela, menatap kota yang terbakar, dan untuk pertama kalinya dalam hidupnya, ia merasa seperti barang.
 
@@ -47,7 +43,7 @@ Hari itu berlangsung seperti mimpi buruk yang tidak bisa ia bangunkan.
 
 Dari jendelanya, Sorin menyaksikan perang trah dari kejauhan — dan ia belajar hal-hal yang tidak pernah diajarkan siapa pun kepadanya: bahwa perang bukan tentang keberanian, tapi tentang posisi; bahwa tanah yang diperebutkan tidak peduli siapa yang menang; bahwa darah yang jatuh di pagi hari menjadi tanah yang dilewati orang di sore hari.
 
-Ia melihat para prajurit muda — tidak lebih tua darinya — jatuh di kaki Bloodpillar. Ia melihat para panglima dengan mark perang yang menyala, saling berhadapan di jembatan, dan ia melihat cara mereka bertarung dengan sesuatu yang lebih tua dari teknik: dengan kebencian yang diwariskan, seperti mark, dari generasi ke generasi.
+Ia melihat para prajurit muda — tidak lebih tua darinya — jatuh di kaki Bloodpillar. Ia melihat para panglima dengan Mark perang yang menyala, saling berhadapan di jembatan, dan ia melihat cara mereka bertarung dengan sesuatu yang lebih tua dari teknik: dengan kebencian yang diwariskan, seperti Mark, dari generasi ke generasi.
 
 Maren datang ke kamarnya di sore hari — penjaga mengizinkannya, karena ia "pengasuh" yang tidak berbahaya. Ia membawa roti dan air, dan ia duduk di kursi, menatap Sorin dengan mata yang tua dan lelah.
 
@@ -63,13 +59,13 @@ Sorin menatapnya. "Kalau begitu kenapa aku di sini?"
 
 "Karena kau bisa menghentikannya." Maren menatapnya. "Bukan dengan menjadi mahkota. Bukan dengan menjadi senjata. Tapi dengan menjadi apa yang kau lahir untuk menjadi — penjaga. Kau bisa turun ke segel. Kau bisa memastikan tidak ada yang membukanya. Dan ketika tidak ada yang bisa dibuka, tidak ada yang bisa diperebutkan."
 
-Sorin menatap Bloodpillar dari jendela. Di bawah kota, di bawah perang, di bawah segalanya — segel itu ada. Dan ia memegang kuncinya.
+Sorin menatap Bloodpillar dari jendela, lalu ke barat, ke arah yang ditunjuk jarum di telapak kirinya. Jauh di bawah poros barat, di bawah perang dan di bawah segalanya, segel itu ada. Dan ia memegang kuncinya.
 
 "Bagaimana caranya aku turun?" tanyanya. "Kota ini terkunci. Gerbang dijaga. Perang di mana-mana."
 
-Maren tersenyum — senyum yang tua, yang penuh rahasia. "House Veyr tidak hanya menjaga segel, nak. Kami juga menjaga jalan ke sana." Ia menatap Sorin. "Ada lorong di bawah istana ini — lorong yang tidak diketahui siapa pun, yang dibangun oleh trahmu dua ratus tahun lalu, untuk berjaga-jaga. Kalau kau mau turun, lorong itu akan membawamu ke Bloodpillar."
+Maren tersenyum — senyum yang tua, yang penuh rahasia. "House Veyr tidak hanya menjaga segel, nak. Kami juga menjaga jalan keluar bagi penjaganya." Ia menatap Sorin. "Ada lorong di bawah istana ini — lorong yang tidak diketahui siapa pun, yang dibangun oleh trahmu dua ratus tahun lalu, untuk berjaga-jaga. Ia tidak turun ke segel; segel ada di ujung poros barat, bukan di bawah Bloodpillar. Lorong itu menembus bawah kota dan keluar di reruntuhan sebelah barat tembok. Dari sana, jalan ke Deeppillar terbuka."
 
-Sorin menatapnya, dan untuk sesaat ia membayangkan lorong itu: gelap, sempit, diukir di batu oleh tangan-tangan yang sudah dua abad mati. "Kenapa trahku membangun lorong?" tanyanya. "Untuk melarikan diri?" Maren menggeleng. "Untuk menjaga. Lorong itu tidak dibangun untuk keluar — ia dibangun untuk turun. Agar penjaga selalu punya jalan menuju segel, apa pun yang terjadi di atas. Agar pintu tidak pernah dibiarkan tanpa penjaga." Ia menatap Sorin. "Trahmu tidak membangun benteng. Mereka membangun jalan."
+Sorin menatapnya, dan untuk sesaat ia membayangkan lorong itu: gelap, sempit, diukir di batu oleh tangan-tangan yang sudah dua abad mati. "Kenapa trahku membangun lorong?" tanyanya. "Untuk melarikan diri?" Maren menggeleng. "Untuk menjaga. Lorong itu dibangun agar penjaga tidak pernah terperangkap di kota trah — agar ia selalu punya jalan menuju poros barat, apa pun yang terjadi di atas. Agar pintu tidak pernah dibiarkan tanpa penjaga." Ia menatap Sorin. "Trahmu tidak membangun benteng. Mereka membangun jalan."
 
 Sorin menatapnya. "Dan kau tahu di mana lorong itu?"
 

@@ -5,7 +5,7 @@ chapter: 15
 
 Maren menemuinya di perbatasan barat, pada malam sebelum ia mencapai Deepmarch.
 
-Sorin tidak tahu bagaimana ia sampai di sana — wanita tua itu tidak bisa berjalan secepat itu, dan jalan dari Hearthhold ke perbatasan barat berbahaya, penuh patroli dan perampok. Tapi Maren berdiri di tepi jalan, di bawah pohon yang sama dengan tempat mereka pertama kali beristirahat, seperti orang yang sudah menunggu.
+Ia berangkat dari Hearthhold pada malam Sorin melarikan diri, lewat jalan belakang Veyr yang hanya ia yang tahu, sementara Sorin tertahan oleh reruntuhan, Seren, dan desa-desa perang. Jadi ketika Sorin tiba di tepi jalan barat itu, Maren sudah berdiri di bawah pohon tua di sana, seperti orang yang sudah menunggu.
 
 "Kau tahu," kata Sorin, mendekat, "aku pikir kau tetap di Hearthhold."
 
@@ -17,7 +17,7 @@ Angin membawa bau asap dari timur — tipis, tapi ada, seperti ingatan yang tida
 
 "Maren," kata Sorin akhirnya. "Aku tidak tahu apa yang menungguku di bawah."
 
-"Aku juga tidak tahu, nak." Maren menatapnya. "Tapi aku tahu satu hal: kau bukan anak yang sama yang turun dari Sunpillar dua minggu lalu. Kau tahu siapa dirimu sekarang. Kau tahu apa yang kau bawa. Dan kau tahu apa yang harus kau lakukan." Ia berhenti. "Itu lebih dari yang bisa dikatakan kebanyakan orang seumur hidup mereka."
+"Aku juga tidak tahu, nak." Maren menatapnya. "Tapi aku tahu satu hal: kau bukan anak yang sama yang turun dari Sunpillar tiga minggu lalu. Kau tahu siapa dirimu sekarang. Kau tahu apa yang kau bawa. Dan kau tahu apa yang harus kau lakukan." Ia berhenti. "Itu lebih dari yang bisa dikatakan kebanyakan orang seumur hidup mereka."
 
 "Dan kalau aku tidak kembali?"
 
@@ -25,7 +25,7 @@ Maren diam lama. "Maka aku akan menceritakan kisahmu," katanya akhirnya. "Kisah 
 
 Sorin menatapnya. "Kau yakin kau tidak mau ikut?"
 
-"Aku tidak bisa, nak. Kau tahu itu." Maren mengangkat tangannya — tangan dengan Clanmark tanah liat di lengannya, mark yang redup di bawah resonance yang semakin tipis. "Aku terikat. Lapis ini milikku. Di bawah, di tempat resonance mati, aku akan mati seperti lilin yang kehabisan minyak." Ia tersenyum. "Dan aku sudah hidup cukup lama. Aku lebih suka mati di tanah yang kukenal daripada di tempat yang tidak bisa kulihat."
+"Aku tidak bisa, nak. Kau tahu itu." Maren mengangkat tangannya yang tua — Clanmark-nya redup di bawah resonance yang semakin tipis di perbatasan barat ini. "Aku terikat. Lapis ini milikku. Di bawah, di tempat resonance mati, aku akan mati seperti lilin yang kehabisan minyak." Ia tersenyum. "Dan aku sudah hidup cukup lama. Aku lebih suka mati di tanah yang kukenal daripada di tempat yang tidak bisa kulihat."
 
 Sorin merasakan sesuatu di dadanya — bukan the Sealmark, tapi sesuatu yang lain: kesedihan yang tenang, seperti melihat kapal berlayar pergi. Ia sudah merasakan ini sekali — di gerbang Aerie, ketika Tove berbalik dan naik ke kapal.
 
@@ -33,7 +33,7 @@ Sorin merasakan sesuatu di dadanya — bukan the Sealmark, tapi sesuatu yang lai
 
 Maren menatapnya lama. Lalu ia meraih tangan Sorin — tangan dengan the Compass — dan menggenggamnya. "Kau membawa nama itu di dalam darahmu, nak. Aku hanya mengingatkannya." Ia melepaskan tangan Sorin. "Pergilah, Sorin Veyr. Pergilah ke bawah. Dan jaga apa yang kau jaga."
 
-Sorin ingin berkata banyak hal — tentang lorong di bawah istana, tentang mark yang terurai di atap, tentang Seren, tentang surat dari langit yang masih ia bawa. Tapi di depan perpisahan, kata-kata terasa seperti barang bawaan yang terlalu berat untuk dibawa. "Aku akan menjaga pintu itu," katanya. "Aku tahu," kata Maren. "Itu sebabnya aku bisa melepaskanmu pergi."
+Sorin ingin berkata banyak hal — tentang lorong di bawah istana, tentang Mark yang terurai di atap, tentang Seren, tentang surat dari langit yang masih ia bawa. Tapi di depan perpisahan, kata-kata terasa seperti barang bawaan yang terlalu berat untuk dibawa. "Aku akan menjaga pintu itu," katanya. "Aku tahu," kata Maren. "Itu sebabnya aku bisa melepaskanmu pergi."
 
 Sorin berdiri. Ia menatap Maren — wanita tua yang telah menunggu dua ratus tahun untuk melihat wajah trahnya — dan ia tahu bahwa ia tidak akan melihatnya lagi.
 
@@ -77,13 +77,13 @@ Penjaga itu menatapnya lama — lebih lama dari sebelumnya. Lalu, perlahan, ia b
 
 "Kalau begitu," kata penjaga itu, "jalanmu terbuka, nak. Gerbang ini tidak pernah ditutup untuk orang yang membawa kunci."
 
-Sorin menatap penjaga itu — orang asing yang tidak pernah ia temui, yang tidak pernah mendengar namanya, yang menunduk di hadapan cincin besi yang ia kenakan. "Kau tidak bertanya siapa aku," kata Sorin. Penjaga itu tersenyum — senyum yang tua. "Orang yang membawa kunci tidak perlu nama, nak. Yang perlu ia tahu: pintu apa yang ia jaga, dan pintu apa yang harus ia biarkan terkunci. Sisanya hanya hiasan." Sorin menatapnya, lalu menunduk — penghormatan yang sama yang baru saja ia terima. "Kalau begitu," katanya, "terima kasih sudah membuka jalan." Penjaga itu mengangguk, duduk kembali di kursi batunya, seperti orang yang sudah melakukan hal yang sama seribu kali — dan akan melakukannya seribu kali lagi.
+Sorin menatap penjaga itu — orang asing yang tidak pernah ia temui, yang tidak pernah mendengar namanya, yang menunduk di hadapan cahaya samar tiga garis yang menembus jubahnya. "Kau tidak bertanya siapa aku," kata Sorin. Penjaga itu tersenyum — senyum yang tua. "Orang yang membawa kunci tidak perlu nama, nak. Yang perlu ia tahu: pintu apa yang ia jaga, dan pintu apa yang harus ia biarkan terkunci. Sisanya hanya hiasan." Sorin menatapnya, lalu menunduk — penghormatan yang sama yang baru saja ia terima. "Kalau begitu," katanya, "terima kasih sudah membuka jalan." Penjaga itu mengangguk, duduk kembali di kursi batunya, seperti orang yang sudah melakukan hal yang sama seribu kali — dan akan melakukannya seribu kali lagi.
 
 Sorin berdiri di depan pintu batu itu, dan untuk sesaat ia menoleh ke belakang — ke arah Heartland, ke arah Bloodpillar, ke arah Maren yang tertinggal, ke arah Seren yang melawan, ke arah perang yang masih berkobar. Lalu ia menatap ke depan — ke pintu yang terbuka, ke kegelapan yang menurun, ke bawah.
 
 Ia mengeluarkan cincin segel Veyr dari balik jubahnya — cincin besi dengan tiga garis yang menyatu — dan mengenakannya di jarinya. Besi itu dingin, lalu hangat, seperti sedang mengingat tangan yang pernah memakainya.
 
-Sorin menatap cincin itu di jarinya — cincin yang telah menunggu dua ratus tahun, yang diwariskan dari ayah ke anak, yang telah ia simpan tanpa berani memakainya. Sekarang, di ambang pintu ini, ia tidak ragu lagi. Besi itu terasa seperti sesuatu yang seharusnya selalu ada di sana, seperti bagian dari tubuhnya yang baru saja kembali.
+Sorin menatap cincin itu di jarinya — cincin yang telah menunggu dua ratus tahun, yang diwariskan dari ayah ke anak, yang selama ini ia simpan di balik jubah, belum pernah ia kenakan di depan siapa pun. Sekarang, di ambang pintu ini, ia tidak ragu lagi. Besi itu terasa seperti sesuatu yang seharusnya selalu ada di sana, seperti bagian dari tubuhnya yang baru saja kembali.
 
 Di dalam dadanya, tiga garis itu menyala lebih hangat — sekali, dua kali — seperti menyambut cincin itu, seperti dua bagian dari hal yang sama yang akhirnya bersatu kembali. Sorin mengepalkan tangan, merasakan besi itu di jarinya, dan untuk sesaat ia membayangkan tangan-tangan yang memakainya sebelumnya: kepala-kepala trah yang namanya sudah dihapus, ayah dan kakeknya, orang-orang yang tidak pernah ia kenal dan yang darahnya mengalir di dalam dirinya. Cincin itu berat — bukan karena besinya, tapi karena semua itu.
 

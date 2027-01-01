@@ -3,9 +3,9 @@ title: "Bab 3: The Mark That Sleeps"
 chapter: 3
 ---
 
-Malam ketiga di tanah Ashvale, Sorin nyaris mati.
+Malam itu juga — malam pertamanya di tanah Ashvale — Sorin nyaris mati.
 
-Ia sedang berjalan di jalan setapak yang sepi, jauh dari penginapan kuli, ketika the Compass bergetar — tidak seperti biasanya. Getaran yang cepat, gelisah, seperti tali yang sedang ditegangkan oleh sesuatu. Sorin berhenti, menutup matanya, dan mendengarkan dengan telapaknya: tiga orang. Di depan, di belokan jalan. Bergerak pelan, seperti orang yang sedang mencari sesuatu.
+Ia meninggalkan penginapan kuli sebelum tengah malam, berjalan di jalan setapak yang sepi, ketika the Compass bergetar — tidak seperti biasanya. Getaran yang cepat, gelisah, seperti tali yang sedang ditegangkan oleh sesuatu. Sorin berhenti, menutup matanya, dan mendengarkan dengan telapaknya: tiga orang. Di depan, di belokan jalan. Bergerak pelan, seperti orang yang sedang mencari sesuatu.
 
 Penjaga. Atau lebih buruk.
 
@@ -17,7 +17,7 @@ Sorin tidak menunggu untuk melihat. Ia meninggalkan jalan, masuk ke semak-semak 
 
 "Kata pedagang di Sunrest. Anak muda, jubah pengelana. Tidak punya Mark sama sekali."
 
-"Kalau itu benar, dia menyembunyikan sesuatu. Thornmarch membayar mahal untuk informasi seperti itu."
+"Kalau itu benar, dia menyembunyikan sesuatu. Thornmarch membayar mahal untuk informasi seperti itu. Ashvale juga."
 
 Sorin merangkak lebih cepat. Sungai itu dekat — ia bisa mendengarnya, gemericik air di antara batu-batu. Ia merangkak ke tepi, dan ketika ia akan turun ke air, kakinya menyentuh batu yang longgar.
 
@@ -53,7 +53,7 @@ Sorin menyentuhnya. Kulitnya panas — tidak membakar, tapi hangat, seperti meny
 
 Lalu garis-garis itu padam, sama cepatnya dengan muncul. Dan Sorin duduk di tepi kolam, basah dan gemetar, tidak tahu apa yang baru saja terjadi.
 
-Ia duduk di tepi kolam itu lama, membiarkan air menetes dari jubahnya, dan mencoba memikirkan apa yang harus dilakukan. Tiga garis itu tidak bisa ia jelaskan. The Compass — itu ia bisa: Mark navigator yang menetap di tangannya ketika Nahmi wafat, sesuatu yang ia terima dan pelajari. Tapi tiga garis ini berbeda. Ia tidak pernah memilihnya, tidak pernah membuatnya, tidak pernah tahu bahwa ia memilikinya sampai malam sebelumnya — dan malam ini, ia menyala dengan sendirinya, seperti sesuatu yang menanggapi bahaya. Untuk sesaat Sorin ingin mencabutnya — mencakar kulitnya, membuang apa pun yang tertanam di dalamnya — tapi ia tahu, dengan kepastian yang dingin, bahwa itu bukan sesuatu yang bisa dibuang. Itu sudah menjadi bagian dari dirinya, seperti darah, seperti napas. Ia menarik napas, mengeringkan dirinya dengan kain yang setengah basah, dan berjalan kembali ke arah jalan — dengan satu pertanyaan baru yang berjalan di sampingnya: apa lagi yang sedang tidur di dalam darahnya?
+Ia duduk di tepi kolam itu lama, membiarkan air menetes dari jubahnya, dan mencoba memikirkan apa yang harus dilakukan. Tiga garis itu tidak bisa ia jelaskan. The Compass — itu ia bisa: Mark navigator yang menetap di tangannya ketika Nahmi wafat, sesuatu yang ia terima dan pelajari. Tapi tiga garis ini berbeda. Ia tidak pernah memilihnya, tidak pernah membuatnya, tidak pernah tahu bahwa ia memilikinya sampai garis samar itu muncul di penginapan kuli — dan malam ini, untuk pertama kalinya, ia menyala dengan sendirinya, seperti sesuatu yang menanggapi bahaya. Untuk sesaat Sorin ingin mencabutnya — mencakar kulitnya, membuang apa pun yang tertanam di dalamnya — tapi ia tahu, dengan kepastian yang dingin, bahwa itu bukan sesuatu yang bisa dibuang. Itu sudah menjadi bagian dari dirinya, seperti darah, seperti napas. Ia menarik napas, mengeringkan dirinya dengan kain yang setengah basah, dan berjalan kembali ke arah jalan — dengan satu pertanyaan baru yang berjalan di sampingnya: apa lagi yang sedang tidur di dalam darahnya?
 
 ---
 

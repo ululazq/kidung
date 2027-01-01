@@ -3,15 +3,15 @@ title: "Bab 9: The Sealmark"
 chapter: 9
 ---
 
-Maren membawanya ke perpustakaan bawah tanah Hearthhold — bukan perpustakaan resmi, tapi gudang tua di bawah istana, tempat buku-buku yang tidak boleh dibaca disimpan. "Setiap trah punya rahasia," kata Maren, menyalakan lilin. "Dan rahasia paling dalam tidak pernah disimpan di tempat yang terlihat."
+Maren membawanya ke perpustakaan bawah tanah Hearthhold — dengan izin Theron, yang mengira pengasuh tua itu akan melunakkan Sorin, dan dengan pengawal yang menunggu di tangga. Bukan perpustakaan resmi, tapi gudang tua di bawah istana, tempat buku-buku yang tidak boleh dibaca disimpan. "Setiap trah punya rahasia," kata Maren, menyalakan lilin. "Dan rahasia paling dalam tidak pernah disimpan di tempat yang terlihat."
 
 Sorin berjalan di antara rak-rak yang berdebu, dan ia melihat buku-buku yang tidak bisa ia baca — sebagian besar ditulis dalam bahasa yang sudah mati, dengan huruf-huruf yang tidak ia kenal. Rak-rak itu menyimpan hal-hal yang tidak pernah ia bayangkan: gulungan-gulungan kulit yang mengering seperti daun, buku-buku yang jilidannya diikat dengan tali dan lilin, papan-papan tanah liat dengan huruf-huruf yang dicungkil. Beberapa buku tidak punya judul — hanya simbol: tiga garis, lingkaran, gelombang. "Perpustakaan ini," kata Maren, "adalah tempat penyimpanan hal-hal yang tidak boleh dibakar. Setiap trah membakar apa yang mereka takuti — dan menyimpan apa yang mereka tidak mengerti. Semua yang tidak mereka mengerti ada di sini."
 
 Tapi ada satu buku yang Maren keluarkan dengan hati-hati, seperti orang yang sedang mengeluarkan sesuatu yang berbahaya.
 
-"Ini," kata Maren, meletakkannya di meja, "adalah catatan House Veyr. Salinan dari catatan asli — yang asli dihancurkan, tapi ada salinan yang disembunyikan oleh orang-orang yang tidak ingin sejarah mati." Ia membukanya. "Bacalah. Ini tentang mark yang kau bawa."
+"Ini," kata Maren, meletakkannya di meja, "adalah catatan tentang House Veyr — ditulis orang-orang di luar trah itu, karena Veyr sendiri bersumpah tidak menuliskan namanya. Salinan dari catatan asli; yang asli dihancurkan, tapi ada salinan yang disembunyikan oleh orang-orang yang tidak ingin sejarah mati." Ia membukanya. "Bacalah. Ini tentang Mark yang kau bawa."
 
-Sorin duduk, dan ia membaca. Ia membaca catatan itu dua kali, dan di balik setiap kalimat, ia mendengar suara Maren di rumah tepi hutan, suara Idrith di sel Aerie, suara ukiran-ukiran di dinding lorong bawah istana — semua suara yang selama ini berbisik kepadanya tentang hal yang sama, dan yang baru sekarang mulai menyatu menjadi satu cerita.
+Sorin duduk, dan ia membaca. Ia membaca catatan itu dua kali, dan di balik setiap kalimat, ia mendengar suara Maren di rumah tepi hutan dan suara Idrith di sel Aerie — semua suara yang selama ini berbisik kepadanya tentang hal yang sama, dan yang baru sekarang mulai menyatu menjadi satu cerita.
 
 Catatan itu tidak panjang — beberapa halaman, ditulis dengan tangan yang rapi dan tua. Tapi setiap kalimat terasa seperti beban.
 
@@ -21,7 +21,7 @@ Catatan itu tidak panjang — beberapa halaman, ditulis dengan tangan yang rapi 
 
 *Ia bangkit saat bahaya. Saat pemegangnya terancam, saat segelnya melemah, saat krisis memanggil. Pemegangnya tidak bisa memanggilnya sesuka hati — ia datang sendiri, seperti penjaga yang bangun ketika ada yang mengetuk pintu.*
 
-Sorin menghentikan bacaan di kalimat itu. *Ia datang sendiri.* Seperti penjaga yang bangun ketika ada yang mengetuk pintu. Ia teringat malam di sungai, ketika tiga garis itu menyala tanpa ia minta — dan ia teringat lingkaran batu, ketika mark itu menjawab darahnya di depan semua orang. Dua kali ia bangkit tanpa dipanggil. Dua kali, pikir Sorin — dan ia belum pernah memanggilnya sekali pun.
+Sorin menghentikan bacaan di kalimat itu. *Ia datang sendiri.* Seperti penjaga yang bangun ketika ada yang mengetuk pintu. Ia teringat malam di sungai, ketika tiga garis itu menyala tanpa ia minta — dan ia teringat lingkaran batu, ketika Mark itu menjawab darahnya di depan semua orang. Dua kali ia bangkit tanpa dipanggil. Dua kali, pikir Sorin — dan ia belum pernah memanggilnya sekali pun.
 
 *The Sealmark tidak bisa dicuri. Ia tidak bisa dipindahkan. Ia hanya bisa diwariskan — dan hanya kepada darah Veyr.*
 
@@ -39,7 +39,7 @@ Maren diam lama. "Maka segel itu akan tetap terkunci — selamanya. Tidak ada ya
 
 Sorin menatap catatan itu. Jadi itu dia. Ia adalah kunci — dan ia adalah pengunci. Selama ia hidup, pintu bisa dibuka. Jika ia mati, pintu terkunci selamanya.
 
-Dan Theron ingin membukanya. Ravin ingin membunuhnya.
+Dan Theron ingin memakainya, membuka pintunya kalau itu yang perlu. Ravin ingin membunuhnya.
 
 Keduanya sama-sama berbahaya.
 
@@ -51,7 +51,7 @@ Sorin menyentuh cincin segel di balik jubahnya — besi tua yang dingin, yang te
 
 Utusan Thornmarch datang sore itu, dan mereka tidak datang untuk berbicara.
 
-Sorin mendengarnya dari kamarnya — suara trompet di gerbang, kuda-kuda yang meringkik, dan suara yang membacakan sesuatu dengan lantang di alun-alun. Lalu suara itu membacakan lagi, dan kali ini Sorin mendengar namanya: "...dan anak yang disebut Sorin, yang mengaku membawa kunci terlarang, harus diserahkan kepada Duke Ravin Thornmarch sebelum matahari terbenam..." Sorin berdiri di dekat jendela, mendengarkan, dan merasakan sesuatu yang aneh: namanya, disebut di depan umum, di kota yang dua minggu lalu tidak pernah mendengarnya. Di Skyreach, namanya tidak berarti apa-apa. Di sini, namanya adalah alasan untuk berperang — dan Sorin merasakan, untuk pertama kalinya, bahwa sebuah nama bisa menjadi beban yang tidak bisa ia lepaskan.
+Sorin mendengarnya dari kamarnya — suara trompet di gerbang, kuda-kuda yang meringkik, dan suara yang membacakan sesuatu dengan lantang di alun-alun. Lalu suara itu membacakan lagi, dan kali ini Sorin mendengar namanya: "...dan anak yang disebut Sorin, yang mengaku membawa kunci terlarang, harus diserahkan kepada Duke Ravin Thornmarch sebelum matahari terbenam..." Sorin berdiri di dekat jendela, mendengarkan, dan merasakan sesuatu yang aneh: namanya, disebut di depan umum, di kota yang beberapa hari lalu tidak pernah mendengarnya. Di Skyreach, namanya tidak berarti apa-apa. Di sini, namanya adalah alasan untuk berperang — dan Sorin merasakan, untuk pertama kalinya, bahwa sebuah nama bisa menjadi beban yang tidak bisa ia lepaskan.
 
 Maren masuk dengan wajah pucat.
 
@@ -79,9 +79,9 @@ Di balik api-api itu, Sorin membayangkan Duke Ravin — orang yang telah ia deng
 
 Di dadanya, tiga garis itu terasa hangat — seperti sedang mendengarkan, seperti sedang menunggu.
 
-Di telapaknya, the Compass menyala pelan — menunjuk ke bawah, seperti selalu.
+Di telapak kirinya, the Compass menyala pelan — menunjuk ke bawah dan ke barat, seperti selalu.
 
-Ke Bloodpillar. Ke segel. Ke tempat di mana jawabannya mungkin berada — di bawah kota trah, di bawah perang, di bawah segalanya.
+Ke segel. Ke tempat di mana jawabannya mungkin berada — jauh di bawah dan di barat kota trah ini, di bawah perang, di bawah segalanya.
 
 Sorin menutup matanya. Dan untuk pertama kalinya, ia merasakan sesuatu yang tidak bisa ia beri nama: bukan takut, bukan marah. Semacam keheningan yang dalam, yang tahu bahwa ia telah memilih.
 
