@@ -97,7 +97,7 @@ Bagas menatap orang tua itu, lalu menatap langit. Ia merasa ingin muntah.
 
 Untuk pertama kalinya, wajah Ki Umar berubah. Pipa di tangannya berhenti, dan sesuatu — ketakutan, atau hormat, atau keduanya — melintas di mata tua itu.
 
-"Wiro dari Lembah Angin," katanya pelan. "Jadi itu sebabnya lembah itu dibakar. Sepuluh tahun aku bertanya-tanya mengapa Kekaisaran tiba-tiba memburu seluruh langit Nusakara. Sekarang aku tahu: mereka menemukan Garuda."
+"Wiro dari Lembah Angin," katanya pelan. "Jadi itu sebabnya lembah itu dibakar. Sepuluh tahun aku bertanya-tanya mengapa Kekaisaran tiba-tiba memburu seluruh langit Nusakara sejak Sari ditangkap. Sekarang aku tahu: mereka menemukan Garuda."
 
 "Kau kenal kakekku?"
 
@@ -113,7 +113,7 @@ Kota Batu tidak seperti yang Bagas bayangkan. Ia membayangkan kota seperti Lemba
 
 Ki Umar berhenti di ambang pintu. Ia menatap Bagas dengan mata yang tiba-tiba tampak sangat lelah.
 
-"Karena tiga puluh tahun lalu, aku membuat jerat untuk Kekaisaran," katanya. "Jerat pertama yang bisa menangkap penerbang tanpa membunuh mereka. Aku kira aku sedang membuat sesuatu yang manusiawi — alat yang menangkap, bukan membunuh. Ternyata aku hanya membuatkan mereka kandang. Semua penerbang yang kau lihat di poster-poster itu... mereka dirantai di Kota Besi, dan darah mereka dipakai untuk membangunkan sesuatu di Gunung Candramuka." Ia menghela napas panjang. "Aku sudah tua, Bagas. Aku tidak bisa memperbaiki apa yang kulakukan. Tapi paling tidak, aku bisa menjaga satu Garuda tetap bebas."
+"Karena tiga puluh tahun lalu, aku membuat jerat untuk Kekaisaran," katanya. "Jerat pertama yang bisa menangkap penerbang tanpa membunuh mereka. Aku kira aku sedang membuat sesuatu yang manusiawi — alat yang menangkap, bukan membunuh. Ternyata aku hanya membuatkan mereka kandang. Semua penerbang yang kau lihat di poster-poster itu... mereka dirantai di Kota Besi, dan darah mereka dialirkan ke Gunung Candramuka — katanya untuk menidurkan sesuatu yang seharusnya tidak pernah bangun, sampai Bayangkara menemukan cara membangunkannya." Ia menghela napas panjang. "Aku sudah tua, Bagas. Aku tidak bisa memperbaiki apa yang kulakukan. Tapi paling tidak, aku bisa menjaga satu Garuda tetap bebas."
 
 Bagas tidak tahu harus menjawab apa. Ki Umar tidak menunggu jawaban. Ia menutup pintu, dan Bagas ditinggalkan sendirian di bengkel yang berbau besi panas, dengan keris Wimba di pangkuannya dan sehelai uban di pelipisnya.
 

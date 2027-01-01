@@ -13,7 +13,7 @@ Ia berusia sembilan belas tahun. Tetapi tubuhnya tidak.
 
 Ia menoleh.
 
-Di ambang pintu, berdiri Sari — ibunya. Kurus, pucat, dengan rambut putih yang sama, tetapi hidup, berdiri, dengan dua belenggu yang sudah tidak ada di pergelangan tangannya dan luka di pelipisnya yang sudah mengering.
+Di ambang pintu, berdiri Sari — ibunya. Kurus, pucat, dengan rambut putih yang sama, tetapi hidup, berdiri, dengan dua belenggu yang sudah tidak ada di pergelangan tangannya .
 
 "Ibu," bisik Bagas. Dan kata itu keluar seperti air mata.
 
@@ -55,7 +55,7 @@ Bagas tidak ikut membangun. Ia duduk di tepi lembah, di bawah pohon jambu tua ya
 
 Bagas menunduk. "Aku tidak tahu apa yang harus kulakukan, Bu. Aku tidak bisa terbang lagi. Roh Garuda sudah pergi. Aku hanya... orang tua yang berusia sembilan belas tahun, tanpa kekuatan apa pun."
 
-Sari menatap anaknya lama. Lalu ia berkata: "Kau pikir Garuda memberimu kekuatan? Garuda hanya memberi sayap. Kekuatanmu — kekuatan yang membuat Naga tidur selamanya, kekuatan yang membuat ribuan orang datang membangun lembah ini — itu selalu milikmu. Garuda hanya menumpang."
+Sari menatap anaknya lama. Lalu ia berkata: "Kau pikir Garuda memberimu kekuatan? Garuda hanya memberi sayap. Kekuatanmu — kekuatan yang membuat jantung roh Naga berhenti selamanya, kekuatan yang membuat ribuan orang datang membangun lembah ini — itu selalu milikmu. Garuda hanya menumpang."
 
 Bagas menatap ibunya. Kata-kata itu terasa seperti air di tanah yang kering.
 
@@ -79,7 +79,7 @@ Bagas menunduk. Di matanya, sesuatu yang hangat.
 
 ---
 
-Malam itu, setelah para pekerja tidur, Bagas berjalan ke tempat gerbang desa dulu berdiri — tempat Kakek Wiro menahan gerbang, tempat Bu Lastri membawa selai jambu, tempat semua orang yang ia kenal pernah lewat.
+Malam itu, setelah para pekerja tidur, Bagas berjalan ke tempat gerbang desa dulu berdiri — tempat Kakek Wiro berdiri menghadang pasukan, tempat Bu Lastri membawa selai jambu, tempat semua orang yang ia kenal pernah lewat.
 
 Ia membawa satu bibit pohon. Pohon jambu — pohon yang sama dengan pohon tempat ia jatuh pada usia enam tahun.
 
@@ -159,7 +159,7 @@ Keduanya terguling ke rumput, terengah-engah, dan anak itu menangis di pelukanny
 
 "Kau baik-baik saja," katanya, mengulang kata-kata yang pernah ia ucapkan di atap menara jam Kota Batu, bertahun-tahun — rasanya — yang lalu. "Kau baik-baik saja. Aku di sini."
 
-Di kejauhan, dari arah puncak bukit, dua sayap perak melesat di antara awan — elang Rara, terbang bebas untuk pertama kalinya dalam sepuluh tahun. Di bawahnya, di lembah, orang-orang bekerja, anak-anak bermain, dan sebuah pohon jambu tumbuh di tempat gerbang dulu berdiri.
+Di kejauhan, dari arah puncak bukit, dua sayap perak melesat di antara awan — elang Rara, terbang bebas di siang terang untuk pertama kalinya tanpa rasa takut. Di bawahnya, di lembah, orang-orang bekerja, anak-anak bermain, dan sebuah pohon jambu tumbuh di tempat gerbang dulu berdiri.
 
 Bagas duduk di bawah pohon itu, menatap langit, dan tidak merasa kehilangan apa pun.
 

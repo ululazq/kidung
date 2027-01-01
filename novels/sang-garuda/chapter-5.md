@@ -27,7 +27,7 @@ Bagas tidak bertanya lebih lanjut. Ada batas-batas yang tidak boleh ia lewati, d
 
 Patroli jerat pertama muncul di hari kedelapan, di lembah di antara dua bukit.
 
-Bagas melihatnya dari udara — tiga prajurit Kekaisaran berjalan di jalan setapak, tombak di tangan, dan di pinggang masing-masing tergulung jerat dua cincin. Jerat yang sama dengan yang membunuh kakeknya. Jerat yang sama dengan yang dipakai Rara malam itu di atap Kota Batu.
+Bagas melihatnya dari udara — tiga prajurit Kekaisaran berjalan di jalan setapak, tombak di tangan, dan di pinggang masing-masing tergulung jerat dua cincin. Jerat yang sama dengan yang dipakai memburu kakeknya. Jerat yang sama dengan yang dipakai Rara malam itu di atap Kota Batu.
 
 "Mereka berpatroli di sini," Bagas melaporkan, mendarat di samping Rara tanpa suara. "Jauh dari desa. Mereka pasti mencari sesuatu."
 
@@ -117,7 +117,7 @@ Mereka hampir sampai di kaki pegunungan ketika suara itu datang — sayap besi, 
 
 "Bagas! Turun!" teriak Rara.
 
-Mereka menukik ke bawah, ke arah sungai yang berkelok di antara bebatuan, dan Bagas melepas Rara di tepi air sebelum sayapnya berputar untuk menghadapi pengejar. Ia tidak bisa bertarung sambil membawa Rara — dan Rara tidak bisa terbang tanpa kehilangan setahun lagi.
+Mereka menukik ke bawah, ke arah sungai yang berkelok di antara bebatuan, dan Bagas melepas Rara di tepi air sebelum sayapnya berputar untuk menghadapi pengejar. Ia tidak bisa bertarung sambil membawa Rara — dan Rara tidak bisa memanggil elangnya lagi tanpa membayar harga terbang penuh.
 
 "Kalau kau ditangkap, aku tidak kenal kau," kata Rara, mengulang kata-katanya sendiri dari beberapa hari lalu, sambil menyelipkan diri di balik batu besar.
 
@@ -127,9 +127,9 @@ Bagas berdiri menghadapi enam prajurit bersayap besi yang mendarat di sekeliling
 
 Bagas mengepalkan tangan. Sayap emasnya menyala.
 
-"Di mana ayahku?" tanyanya.
+"Di mana ibuku?" tanyanya.
 
-Panglima patroli itu tertawa. "Ayahmu? Kau bahkan tidak tahu nama ayahmu, bocah. Jangan membuat lelucon."
+Panglima patroli itu tertawa. "Ibumu? Ia di Menara Air Mata, bocah — dan kau tidak akan pernah sampai ke sana."
 
 Bagas menyerang.
 

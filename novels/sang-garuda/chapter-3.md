@@ -85,7 +85,7 @@ Bagas menggeretakkan gigi. "Kau memakai jerat. Penerbang yang melawan penerbang 
 
 "Jerat," kata Rara pelan. "Besi yang memutus ikatan. Ki Umar pasti sudah mengajarimu — atau kau terlalu sibuk menatap langit untuk mendengarkan?"
 
-Bagas menatap jerat yang melingkar di pergelangan kakinya. Rantai besi kecil, dua cincin yang saling mengunci. Jerat yang sama — bentuk yang sama — dengan jerat yang membunuh kakeknya.
+Bagas menatap jerat yang melingkar di pergelangan kakinya. Rantai besi kecil, dua cincin yang saling mengunci. Jerat yang sama — bentuk yang sama — dengan jerat yang dipakai memburu kakeknya malam pembakaran.
 
 "Jerat dua cincin," ia menggumam.
 
@@ -93,11 +93,11 @@ Rara berhenti. Ujung pedangnya berhenti menekan leher Bagas.
 
 "Apa kau bilang?"
 
-"Kakekku mati karena jerat ini." Bagas menatap Rara. "Bukan jeratmu — jerat yang sama. Yang dibuat oleh pandai besi Kekaisaran, tiga puluh tahun lalu. Ia mati menahan gerbang supaya aku bisa lari. Dan kau memakai jerat yang sama untuk menjualku."
+"Kakekku mati malam jerat seperti ini dipakai memburunya." Bagas menatap Rara. "Bukan jeratmu — jerat yang sama. Yang dibuat oleh pandai besi Kekaisaran, tiga puluh tahun lalu. Ia menyerahkan rohnya padaku lalu menjadi abu supaya aku bisa lari. Dan kau memakai jerat yang sama untuk menjualku."
 
-Untuk sesaat, Rara tidak bergerak. Lalu, pelan-pelan, ia menurunkan pedangnya. Ia menatap luka di punggung Bagas — bekas luka tua di antara tulang belikatnya, tepat di tempat sayap tumbuh.
+Untuk sesaat, Rara tidak bergerak. Lalu, pelan-pelan, ia menurunkan pedangnya. Ia menatap luka di punggung Bagas — luka bakar yang masih baru di antara tulang belikatnya, tepat di tempat sayap tumbuh.
 
-"Kau anak Lembah Angin," katanya, suaranya berubah. "Lembah yang dibakar sepuluh tahun lalu. Kami dengar di selatan: seluruh desa terbakar, satu anak yang selamat, pembawa Garuda. Aku kira itu dongeng."
+"Kau anak Lembah Angin," katanya, suaranya berubah. "Kami dengar di selatan sepuluh tahun lalu lembah itu musnah terbakar dan tidak ada yang selamat. Ternyata kabar itu dusta Kekaisaran — lembahmu baru dibakar sungguhan beberapa minggu lalu, dan kau pembawa Garuda. Aku kira itu dongeng."
 
 "Bukan dongeng."
 
@@ -111,7 +111,7 @@ Dunia berhenti berputar bagi Bagas.
 
 "Kekaisaran menahannya di Kota Besi, di menara yang disebut Menara Air Mata. Ia masih hidup, sepuluh tahun ini." Rara menatap Bagas dengan mata yang tidak bisa dibaca. "Aku mendapat informasi itu dari mata-mataku, seminggu lalu, ketika aku mencari hadiah untuk menjualmu. Ternyata berita yang lebih berharga dari hadiahmu."
 
-Bagas menatap Rara. Ibunya. Sepuluh tahun ia mengira ibunya tewas dalam api Lembah Angin — satu-satunya yang ia tangisi bersama kakeknya, dalam kesunyian yang tidak pernah mereka bicarakan. Sekarang perempuan ini berkata ibunya hidup.
+Bagas menatap Rara. Ibunya. Sepuluh tahun ia mengira ibunya tewas dalam kebakaran yang kata orang memusnahkan Lembah Angin — satu-satunya yang ia tangisi bersama kakeknya, dalam kesunyian yang tidak pernah mereka bicarakan. Sekarang perempuan ini berkata ibunya hidup.
 
 "Kau bohong," bisik Bagas.
 

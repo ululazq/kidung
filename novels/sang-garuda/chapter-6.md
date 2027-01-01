@@ -173,17 +173,17 @@ Bagas berhenti. Sayap emasnya berkedip. Di belakangnya, Rara menahan napas.
 
 Tandang menarik napas panjang — napas orang yang menyimpan rahasia selama sepuluh tahun dan tidak pernah menyangka akan mengucapkannya.
 
-"Malam itu, sepuluh tahun lalu, Kekaisaran menangkap ibumu lebih dulu. Sebelum mereka datang ke Lembah Angin. Mereka tahu apa adanya ia — Sang Kembang Naga — dan mereka ingin memakainya untuk membangunkan Naga. Mereka memberi pilihan pada ibumu: menyerahkan Garuda, atau mati." Tandang menatap Bagas. "Ibumu memilih mati. Jadi aku membuat pilihan yang lain."
+"Malam itu, sepuluh tahun lalu, Kekaisaran menangkap ibumu lebih dulu. Sebelum mereka datang ke Lembah Angin. Mereka tahu apa adanya ia — Sang Kembang Naga — dan darahnya menidurkan Naga yang ingin mereka bangunkan dengan cara mereka sendiri. Mereka memberi pilihan pada ibumu: serahkan keberadaan Garuda dan Wiro, atau mati." Tandang menatap Bagas. "Ibumu memilih mati. Jadi aku membuat pilihan yang lain."
 
 "Pilihan apa?"
 
-"Aku memilih untuk membiarkan mereka mengira aku berpihak pada mereka." Suara Tandang menjadi rendah, hampir tidak terdengar. "Aku membakar desa kita sendiri supaya mereka percaya padaku. Supaya mereka membiarkanku masuk ke dalam Kekaisaran. Supaya aku bisa berada di dekat ibumu — di dekat Menara Air Mata — dan menjaganya tetap hidup."
+"Aku memilih untuk membiarkan mereka mengira aku berpihak pada mereka." Suara Tandang menjadi rendah, hampir tidak terdengar. "Aku membakar rumah kita sendiri dan menyebarkan kabar Lembah Angin musnah supaya mereka percaya padaku — dan supaya tidak ada yang mencari kau dan Wiro. Supaya mereka membiarkanku masuk ke dalam Kekaisaran, berada di dekat ibumu di Menara Air Mata, dan menjaganya tetap hidup."
 
 Bagas menatap ayahnya. Wajah itu, wajah yang selama sepuluh tahun ia benci, tiba-tiba menjadi wajah yang tidak ia kenal sama sekali.
 
-"Kau membakar desa kita," ulangnya, pelan. "Untuk menyelamatkan ibu. Dan kakek — kakek mati —"
+"Kau membakar rumah kita dan membiarkan aku mengira ibu mati," ulangnya, pelan. "Untuk menyelamatkan ibu. Dan kakek — kakek menyembunyikanku sepuluh tahun —"
 
-"Kakekmu tahu." Tandang menatap Bagas. "Wiro tahu semuanya. Ia tahu rencanaku. Ia yang memintaku membakar desa itu — supaya Kekaisaran tidak menemukanmu, supaya kau bisa hidup sebagai anak biasa, supaya Garuda bisa tetap hidup di dalam dirimu tanpa mereka tahu. Ia memilih mati supaya kau bisa hidup. Dan aku — aku memilih hidup di dalam kebohongan supaya ibumu bisa hidup."
+"Kakekmu tahu." Tandang menatap Bagas. "Wiro tahu semuanya. Ia yang memintaku membuat sandiwara kebakaran itu — supaya Kekaisaran mengira kau yatim dan Garuda hilang, supaya kau bisa hidup sebagai anak biasa sementara roh itu tetap bersembunyi di dalam dirinya. Ia membesarkanmu diam-diam selama sepuluh tahun, dan malam lembah ini dibakar sungguhan, ia menyerahkan Garuda padamu lalu menjadi abu. Dan aku — aku memilih hidup di dalam kebohongan supaya ibumu bisa hidup."
 
 "Tapi kau mencari pewaris," kata Bagas, menahan suaranya agar tidak pecah. "Di Lembah Angin itu. Kau berteriak mencariku. Kau tidak tahu bahwa itu aku."
 
@@ -199,7 +199,7 @@ Bagas berdiri di atap menara, di tengah malam, di antara dua lusin prajurit, dan
 
 Tandang tidak menjawab. Ia melangkah ke samping — satu langkah — cukup untuk membuka jalan ke tepi atap menara.
 
-"Kalau Bayangkara menangkapmu," katanya pelan, "ia akan memakai darahmu untuk membangunkan Naga. Dan kalau itu terjadi, semua yang telah aku dan ibumu bayar — semua itu sia-sia." Ia menatap Bagas dengan mata yang penuh sesuatu yang tidak bisa ia ucapkan. "Terbang, Bagas. Jangan pernah mendarat di tempat yang sama dua kali."
+"Kalau Bayangkara menangkapmu," katanya pelan, "ia akan memakai darahmu menggantikan ibumu — dan membangunkannya dengan cara lain. Dan kalau itu terjadi, semua yang telah aku dan ibumu bayar — semua itu sia-sia." Ia menatap Bagas dengan mata yang penuh sesuatu yang tidak bisa ia ucapkan. "Terbang, Bagas. Jangan pernah mendarat di tempat yang sama dua kali."
 
 Kata-kata kakeknya. Kata-kata yang sama, dari mulut ayahnya.
 

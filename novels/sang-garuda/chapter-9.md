@@ -33,7 +33,7 @@ Bagas tidak langsung menjawab. Ia menatap Keris Wimba di pinggangnya — keris y
 
 Rencana itu gila. Rara mengatakan itu tiga kali sebelum mereka mulai.
 
-Bagas akan terbang di depan Naga — memancingnya, memicu amarahnya, sampai Naga itu membuka mulutnya untuk menelannya. Di dalam perut Naga, di tempat yang paling dekat dengan jantung rohnya, Bagas akan menebas dengan Keris Wimba — Sabetan Perdana, jurus yang hanya bisa diingat — dan terbang penuh, membakar semua sisa hidupnya, untuk memberi tebasan itu kekuatan yang cukup untuk menidurkan roh Naga selamanya.
+Bagas akan terbang di depan Naga — memancingnya, memicu amarahnya, sampai Naga itu membuka mulutnya untuk menelannya. Di dalam perut Naga, di tempat yang paling dekat dengan jantung rohnya, Bagas akan menebas dengan Keris Wimba — Sabetan Perdana, jurus yang hanya bisa diingat — dan terbang penuh, membakar semua sisa hidupnya, untuk memberi tebasan itu kekuatan yang cukup untuk menghentikan jantung roh Naga selamanya.
 
 "Dan kalau kau tidak keluar?" tanya Rara.
 
@@ -63,7 +63,7 @@ Bukan api emas. Api itu hitam — hitam seperti lubang, hitam seperti kedalaman 
 
 Perisai itu tidak retak. Tulang burung purba itu menahan api langit — bahkan api Naga — dan Bagas tersungkur ke udara, terpental mundur, tetapi hidup.
 
-Di punggungnya, api emas sayapnya berkedip — dan Bagas menyadari bahwa api hitam itu telah memakan sesuatu dari dirinya: ia merasakan setahun lagi mengalir keluar, seperti pasir dari jam. Tetapi ia masih hidup. Perisai Surya telah membayar harga itu untuknya.
+Di punggungnya, api emas sayapnya berkedip — dan Bagas menyadari bahwa api hitam itu telah memakan sesuatu dari dirinya: tetapi tidak ada tahun yang mengalir keluar. Ia masih hidup — Perisai Surya telah menahan api itu untuknya, tanpa harga tahun hidup.
 
 "Terima kasih, Pak Umar," bisiknya, menyimpan perisai itu kembali.
 
@@ -129,7 +129,7 @@ Dan di dalam perut Naga Bumi, Sabetan Perdana itu menebas jantung roh Naga — m
 
 Naga Bumi menjerit.
 
-Jeritan itu bukan suara — jeritan itu getaran, dan getaran itu merobek gunung, merobek laut, merobek langit. Di dalam perut Naga, Bagas merasakan daging-daging yang runtuh di sekelilingnya, dan ia jatuh — jatuh ke dalam kegelapan yang bergetar, dengan Keris Wimba masih di tangannya, dengan tubuh yang sudah tidak lagi miliknya.
+Jeritan itu bukan suara — jeritan itu getaran, dan getaran itu merobek gunung, merobek laut, merobek langit. Di dalam perut Naga, Bagas merasakan daging-daging yang runtuh di sekelilingnya, dan ia jatuh — jatuh ke dalam kegelapan yang bergetar, dengan Keris Wimba dan Kembar Kilat tertinggal di kegelapan perut Naga, dengan tubuh yang sudah tidak lagi miliknya.
 
 *Bagas.*
 
@@ -171,7 +171,7 @@ Anak di pelukannya tidak lagi terlihat sembilan belas tahun. Rambutnya putih, ku
 
 "Kau sudah selesai," kata Tandang. "Aku yang akan menyelesaikannya."
 
-Bagas menatap ayahnya. Tandang melepaskan zirahnya — zirah hitam dengan lambang cakar, zirah yang ia pakai sepuluh tahun, zirah yang membuatnya menjadi panglima Kekaisaran — dan membiarkannya jatuh ke pasir. Di bawahnya, di punggungnya, terlihat lubang di zirah bagian dalam: bekas panah, tua, yang menembus bertahun-tahun lalu.
+Bagas menatap ayahnya. Tandang melepaskan zirahnya — zirah hitam dengan lambang cakar, zirah yang ia pakai sepuluh tahun, zirah yang membuatnya menjadi panglima Kekaisaran — dan membiarkannya jatuh ke pasir. Di bawahnya, di punggungnya, terlihat bekas luka panah yang tua, yang menembus bertahun-tahun lalu.
 
 "Ayah, kenapa—"
 
@@ -195,7 +195,7 @@ Tandang sudah berlari ke arah Naga itu — dan di punggungnya, sayap abu-abu yan
 
 "NAGA!" teriaknya, suaranya menggema di seluruh pantai. "AKU DI SINI! MAKAN AKU!"
 
-Naga itu menoleh. Dan Bagas — yang tergeletak di pasir, yang tidak bisa bergerak, yang hanya bisa menatap — melihat ayahnya terbang ke dalam mulut Naga Bumi, dan melihat Naga itu menutup mulutnya, dan melihat api emas menyala sekali lagi di dalam tenggorokan Naga itu — dan kemudian, pelan-pelan, seperti raksasa yang baru saja menelan racun, Naga Bumi itu tumbang.
+Naga itu menoleh. Dan Bagas — yang tergeletak di pasir, yang tidak bisa bergerak, yang hanya bisa menatap — melihat ayahnya terbang ke dalam mulut Naga Bumi, dan melihat Naga itu menutup mulutnya, dan melihat api perak Rajawali menyala sekali lagi di dalam tenggorokan Naga itu — dan kemudian, pelan-pelan, seperti raksasa yang baru saja menelan racun, Naga Bumi itu tumbang.
 
 ---
 

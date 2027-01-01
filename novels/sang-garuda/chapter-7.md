@@ -55,7 +55,7 @@ Menjelang tengah malam, mereka nyaris tertangkap. Seorang prajurit bersayap besi
 
 "Apa usulmu?"
 
-Rara menatap ke arah barat, ke arah pegunungan yang menjulang. "Tembok Bayang itu panjang, Bagas. Di ujung baratnya, ada jembatan gantung yang tidak dijaga — jembatan yang dipakai para penambang untuk menyeberang ke lembah di seberang. Kalau kita bisa melewati jembatan itu dan menghancurkannya di belakang kita, mereka tidak akan bisa mengikuti."
+Rara menatap ke arah barat, ke arah pegunungan yang menjulang. "Tembok Bayang itu panjang, Bagas. Di ujung baratnya, ada jembatan gantung yang tidak dijaga — jembatan yang dipakai para penambang untuk menyeberang ke lembah di seberang. Kalau kita bisa melewati jembatan itu dan menghancurkannya di belakang kita, pasukan darat mereka tidak akan bisa mengikuti, dan kabut jurang akan menghapus jejak kita dari pengejar bersayap."
 
 "Bagaimana kau tahu tentang jembatan itu?"
 

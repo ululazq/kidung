@@ -19,7 +19,7 @@ language: "Indonesian"
 
 ## Sinopsis
 
-Di Nusakara, ada manusia yang terikat roh leluhur hewan — para **penerbang**. Mereka bisa terbang, memanggil api langit, dan bernyanyi dengan suara burung. Selama seratus tahun mereka hidup tersembunyi di lembah-lembah rahasia. Lalu Kekaisaran Tanah Hitam datang memburu mereka, karena darah penerbang adalah satu-satunya bahan bakar untuk membangunkan **Naga Bumi** — ular raksasa yang tertidur di bawah Gunung Candramuka.
+Di Nusakara, ada manusia yang terikat roh leluhur hewan — para **penerbang**. Mereka bisa terbang, memanggil api langit, dan bernyanyi dengan suara burung. Selama seratus tahun mereka hidup tersembunyi di lembah-lembah rahasia. Lalu Kekaisaran Tanah Hitam datang memburu mereka, karena darah penerbang — terutama darah Sang Kembang Naga — adalah penenang yang menjaga **Naga Bumi** tetap tertidur, dan Bayangkara ingin menguasai kunci itu sebelum membangunkannya dengan caranya sendiri — ular raksasa yang tertidur di bawah Gunung Candramuka.
 
 Bagas (19), anak penjaga warung di Lembah Angin, tidak pernah tahu ia penerbang. Sampai malam desanya dibakar, ketika kakeknya menyerahkan roh **Garuda** — raja langit, satu-satunya roh yang konon bisa melawan Naga — ke dalam tubuhnya. Kini Bagas harus belajar menjadi penerbang paling berbahaya di Nusakara sambil membayar harga yang tidak ia pilih: setiap kali ia terbang penuh, setahun hidupnya hangus. Dan ketika ia akhirnya menemukan bahwa panglima yang membakar desanya adalah ayahnya sendiri, dan bahwa ibunya masih hidup di dalam kota musuh, Bagas harus memilih: melawan Naga dengan membakar seluruh sisa hidupnya — atau membiarkan semuanya tenggelam.
 

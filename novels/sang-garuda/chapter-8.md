@@ -143,7 +143,7 @@ Kakek Wiro tidak menjawab. Ia menatap danau hitam itu, dan di matanya, untuk ses
 
 ---
 
-Ketika Bagas dan Rara keluar dari mulut gunung, dunia telah berubah.
+Ketika Bagas dan Rara keluar dari mulut gunung, dunia telah berubah. Danau hitam di belakang mereka telah kosong — selama pelajaran terakhir Wiro, Naga telah pergi dari tempat tidurnya; di kejauhan, aliran darah dari Menara Air Mata pasti telah diputus Bayangkara, dan Naga yang tidak lagi ditenangkan darah Sari akhirnya bangun.
 
 Langit di timur berwarna merah — bukan merah fajar, tetapi merah yang salah, merah yang berdenyut. Dan di bawah Bagas, jauh di bawah, ia bisa melihat garis-garis api di dataran: desa-desa yang terbakar, kota-kota yang menyala, dan di antara semuanya, sebuah bayangan besar yang bergerak — perlahan, seperti raksasa yang baru saja bangun dari tidur ribuan tahun.
 

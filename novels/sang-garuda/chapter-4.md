@@ -45,7 +45,7 @@ Rara menatap api. "Kau tidak akan melihatnya."
 
 "Kenapa?"
 
-"Karena aku memilih untuk tidak pernah memanggilnya lagi." Rara mengaduk api dengan ranting. "Rohku elang, Bagas. Elang perak. Ia datang padaku saat aku berusia dua belas tahun, ketika desa asalku dibakar dan aku ditemukan oleh desa di selatan yang menawanku. Mereka mengira aku anak biasa. Mereka tidak tahu bahwa malam-malam, ketika aku menangis diam-diam, sesuatu di punggungku mencoba tumbuh."
+"Karena aku memilih untuk tidak pernah memanggilnya lagi." Rara mengaduk api dengan ranting. "Rohku elang, Bagas. Elang perak. Ia datang padaku saat aku berusia dua belas tahun, ketika desa asalku dibakar dan aku ditemukan oleh desa di selatan yang mengadopsiku. Mereka mengira aku anak biasa. Mereka tidak tahu bahwa malam-malam, ketika aku menangis diam-diam, sesuatu di punggungku mencoba tumbuh."
 
 "Kenapa kau tidak memanggilnya?"
 
@@ -145,7 +145,7 @@ Lelaki tua itu menatap Bagas. "Seekor Garuda. Aku tidak pernah menyangka akan hi
 
 Rara mengangkat Kembar Kilatnya dan memotong rantai yang menggantung lelaki tua itu. Tangan kurus itu meraih bahu Bagas, dan untuk sesaat, Bagas merasakan getaran di tulang belikatnya — seolah roh Garuda di dalam dirinya mengenali sesuatu yang sudah lama mati.
 
-"Kota Besi," bisik lelaki tua itu di telinganya. "Di Menara Air Mata ada perempuan yang tidak pernah mati. Mereka memotong tangannya setiap bulan, dan darahnya mengalir ke saluran menuju Gunung Candramuka. Ia menjaga gunung tetap tertidur, kata mereka — selama darahnya masih mengalir, Naga tidak akan bangun. Kau tahu siapa dia?"
+"Kota Besi," bisik lelaki tua itu di telinganya. "Di Menara Air Mata ada perempuan yang tidak pernah mati. Mereka melukai tangannya dan mengalirkan darahnya ke saluran menuju Gunung Candramuka. Ia menjaga gunung tetap tertidur, kata mereka — selama darahnya masih mengalir, Naga tidak akan bangun. Kau tahu siapa dia?"
 
 Bagas menggeleng, tetapi jantungnya berdebar.
 
@@ -161,7 +161,7 @@ Lelaki tua itu menatapnya untuk terakhir kali — dan tersenyum. "Terbang, Garud
 
 Jerat besi itu menariknya ke tengah desa, ke arah sangkar kosong yang menunggu.
 
-Dan di samping Bagas, Rara mengangkat kepalanya. Untuk pertama kalinya dalam sepuluh tahun, ia melepaskan Kembar Kilat dari punggungnya dan menancapkannya ke tanah.
+Dan di samping Bagas, Rara mengangkat kepalanya. Untuk pertama kalinya dalam sepuluh tahun, ia melepaskan Kembar Kilat dari punggungnya dan menggenggamnya di kedua tangan.
 
 "Kalau aku melakukan ini," katanya, "kau harus membawa aku keluar dari sini. Karena setelah ini, aku tidak akan bisa terbang lagi."
 

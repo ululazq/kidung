@@ -35,7 +35,7 @@ Lalu ia melihat kakeknya berjalan ke tengah jalan, menatap panglima yang berteri
 
 Dua sayap cahaya keemasan membentang dari tulang belikat kakeknya, berkobar seperti obor yang menunggu seratus tahun untuk dinyalakan. Angin berputar di sekelilingnya, menerbangkan debu dan daun, dan suaranya berubah menjadi dua suara yang berbicara bersamaan.
 
-"Aku tahu kau, Tandang," kata Kakek Wiro. "Aku tahu kau datang untukku. Lempah anak buahmu itu pulang. Lembah Angin tidak punya apa-apa yang kau mau."
+"Aku tahu kau, Tandang," kata Kakek Wiro. "Aku tahu kau datang untukku. Perintahkan anak buahmu pulang. Lembah Angin tidak punya apa-apa yang kau mau."
 
 Panglima itu — Tandang, zirah hitam dengan lambang cakar di dada — mengangkat tangannya. Pasukannya berhenti. Di bawah topengnya, mata yang dingin menatap Kakek Wiro.
 
@@ -101,7 +101,7 @@ Kakek Wiro mengangkat tangannya dan memperagakan satu gerakan — satu tebasan y
 
 Kakek Wiro tersenyum — senyum terakhir yang akan dilihat Bagas dari wajah itu.
 
-"Karena Garuda tidak bisa diserahkan," katanya. "Ia harus dipanggil. Dan ia hanya datang untuk orang yang sedang sekarat, atau untuk orang yang sedang sekarat."
+"Karena Garuda tidak bisa diserahkan," katanya. "Ia harus dipanggil. Dan ia hanya datang untuk orang yang sedang sekarat, atau untuk orang yang rela mati."
 
 Ia menekan telapak tangannya ke dada Bagas. Dan di dasar sumur yang kering itu, dengan api membakar dunia di atas mereka, sesuatu yang panas dan hidup merayap keluar dari dada kakeknya masuk ke dada Bagas — seperti burung yang terbang dari satu sangkar ke sangkar lain.
 
