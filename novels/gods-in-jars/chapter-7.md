@@ -25,8 +25,6 @@ Nadia menyentuh huruf-huruf itu dengan ujung jarinya. Kertasnya kasar, seperti k
 
 ---
 
-**Scene 1: Luka di Tengah Buku**
-
 Halaman itu berbeda dari halaman-halaman lain.
 
 Di halaman lain, tulisan nenek rapi dan teratur, seperti orang yang menulis dengan kesabaran seorang pustakawan. Di halaman ini, tulisan nenek tergesa-gesa — miring ke kanan lebih curam, huruf-hurufnya saling menabrak seperti orang yang sedang lari. Dan di tengah halaman itu, satu nama dicoret dengan tinta merah.
@@ -47,11 +45,11 @@ Nadia berhenti membaca. Tangannya gemetar sedikit — bukan karena takut, tapi k
 
 Ia membalik ke halaman-halaman sebelumnya — halaman yang ia lewati selama ini, halaman yang mencatat tiga dewa yang mati. Dan untuk pertama kalinya, Nadia membaca kisah mereka sepenuhnya.
 
-> *Dewa Telepon Koin. Domestiknya: telepon umum di seluruh negeri. Di puncaknya, tahun 1990-an, ia makan dari jutaan koin yang jatuh ke lubang telepon setiap hari — setiap *klik* koin, setiap dering, setiap "Halo?" yang diucapkan seseorang ke gagang yang dingin. Ia bilang padaku, orang-orang tidak berdoa ke telepon. Tapi mereka berharap. Mereka berharap orang yang mereka telepon akan mengangkat. Dan harapan — harapan itu rasa yang sama dengan doa.*
+> *Dewa Telepon Koin. Domainnya: telepon umum di seluruh negeri. Di puncaknya, tahun 1990-an, ia makan dari jutaan koin yang jatuh ke lubang telepon setiap hari — setiap *klik* koin, setiap dering, setiap "Halo?" yang diucapkan seseorang ke gagang yang dingin. Ia bilang padaku, orang-orang tidak berdoa ke telepon. Tapi mereka berharap. Mereka berharap orang yang mereka telepon akan mengangkat. Dan harapan — harapan itu rasa yang sama dengan doa.*
 >
-> *Dewa Koran Pagi. Domestiknya: koran yang terlipat di pagi hari, bau tinta yang menempel di jari, suara kertas yang dibalik di meja sarapan. Ia lahir dari ritual yang paling setia di dunia: orang yang bangun sebelum matahari untuk membaca berita dengan secangkir kopi. Setiap halaman yang dibalik adalah satu doa. Setiap headline yang dibaca keras-keras adalah satu liturgi.*
+> *Dewa Koran Pagi. Domainnya: koran yang terlipat di pagi hari, bau tinta yang menempel di jari, suara kertas yang dibalik di meja sarapan. Ia lahir dari ritual yang paling setia di dunia: orang yang bangun sebelum matahari untuk membaca berita dengan secangkir kopi. Setiap halaman yang dibalik adalah satu doa. Setiap headline yang dibaca keras-keras adalah satu liturgi.*
 >
-> *Dewa Lampu Jalan. Domestiknya: lampu-lampu di jalan-jalan sepi, yang menyala setiap malam tanpa gagal, yang membuat orang merasa tidak sendirian ketika pulang larut. Ia tidak pernah kuat — lampu jalan adalah doa yang tidak disadari, doa yang diucapkan dengan kaki yang melangkah cepat dan jantung yang berdebar. Tapi ia ada. Ia selalu ada, selama masih ada jalan yang gelap dan orang yang takut melewatinya.*
+> *Dewa Lampu Jalan. Domainnya: lampu-lampu di jalan-jalan sepi, yang menyala setiap malam tanpa gagal, yang membuat orang merasa tidak sendirian ketika pulang larut. Ia tidak pernah kuat — lampu jalan adalah doa yang tidak disadari, doa yang diucapkan dengan kaki yang melangkah cepat dan jantung yang berdebar. Tapi ia ada. Ia selalu ada, selama masih ada jalan yang gelap dan orang yang takut melewatinya.*
 
 Nadia membaca tiga entri itu pelan-pelan, satu kata demi satu kata, seperti orang yang mengunjungi makam. Tiga dewa. Tiga domain yang dulu terasa biasa — telepon umum, koran pagi, lampu jalan — sampai-sampai tidak ada yang menyadari betapa ajaibnya hal-hal itu ada. Tiga dewa yang sekarang Gone. Dan domain mereka — mati bersamanya.
 
@@ -138,8 +136,6 @@ Halaman terakhir itu kosong. Tidak. Bukan kosong. Ada satu kalimat di tengah hal
 Tanggal di bawahnya: tiga hari sebelum nenek meninggal.
 
 ---
-
-**Scene 2: Rumah Mbok Darmi**
 
 Mbok Darmi tinggal di ujung Gang Kembang, di rumah tua berlantai kayu yang berderit di setiap langkah. Nadia tiba keesokan paginya dengan kantong plastik berisi pisang goreng — oleh-oleh yang ia pelajari dari nenek: Mbok Darmi tidak bisa menolak pisang goreng. Dan Mbok Darmi, yang sedang menyiram tanaman di teras dengan gayung biru yang sudah pudar, menatap Nadia dengan mata yang tahu segalanya sebelum Nadia membuka mulut.
 
@@ -259,15 +255,13 @@ Nadia menatap Kecil lama. Lalu ia mengangguk, mengambil pisang goreng dari kanto
 
 ---
 
-**Scene 3: Keputusan di Tengah Malam**
-
 Malam itu, Nadia duduk di lantai toko lagi — posisi yang mulai terasa seperti takhta — dengan Catatan Altar terbuka di pangkuannya dan guci tanpa label di depannya. Kecil tidur di rak ketiga, baris kedua dari bawah, di dalam gucinya yang sekarang tutupnya terbuka — bocah itu lebih suka tidur di dalam guci daripada di kasur, katanya, karena "di dalam guci tidak ada yang melihat aku tidak bisa tidur".
 
 Nadia menatap daftar yang ia tulis sendiri di selembar kertas — daftar yang tidak pernah ia tunjukkan kepada siapa pun:
 
 > *Yang sudah hilang:*
-> *1. Nama SMA-ku. Ch2. Ritual pertama. Aku tidak ingat nama sekolah yang aku hadiri selama tiga tahun. Aku ingat koridornya, aku ingat bau kantinnya, tapi namanya — kosong.*
-> *2. Wajah ibuku. Ch6. Ritual penyelamatan pasar malam. Aku tidak ingat seperti apa ibuku. Aku tidak ingat warna matanya. Aku tidak ingat apakah dia tersenyum seperti aku.*
+> *1. Nama SMA-ku. Ritual pertama. Aku tidak ingat nama sekolah yang aku hadiri selama tiga tahun. Aku ingat koridornya, aku ingat bau kantinnya, tapi namanya — kosong.*
+> *2. Wajah ibuku. Ritual penyelamatan pasar malam. Aku tidak ingat seperti apa ibuku. Aku tidak ingat warna matanya. Aku tidak ingat apakah dia tersenyum seperti aku.*
 >
 > *Yang mungkin hilang berikutnya:*
 > *3. Nama Kecil?*
@@ -319,8 +313,6 @@ Dan di kejauhan — di menara kaca 40 lantai tanpa satu pun foto di dindingnya �
 "Rumahku masih ada."
 
 ---
-
-**Scene 4: Dua Pilihan**
 
 Sebelum tidur, Nadia membuka aplikasi lama di ponselnya — aplikasi yang ia bangun sendiri, bertahun-tahun lalu, dari kamar kos pertamanya yang pengap: Reminder. Aplikasi pengingat. Aplikasi yang ia rancang untuk orang-orang yang takut lupa: lupa jadwal, lupa ulang tahun, lupa membeli susu, lupa bahwa mereka punya janji dengan hidup mereka sendiri.
 

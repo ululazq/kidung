@@ -105,8 +105,6 @@ Nadia tidak menjawab. Di dalam dadanya, pertanyaan itu menggantung — pertanyaa
 
 ---
 
-**Scene 2: Catatan yang Berbicara Kembali**
-
 Setelah Dewa Kaus Kaki selesai bercerita, Nadia tidak bisa tidur.
 
 Ia duduk di meja toko dengan Catatan Altar terbuka di pangkuannya, dan lampu bohlam tunggal di langit-langit berdengung pelan — dengung yang sama seperti dengungan guci-guci di rak, seperti paduan suara yang tidak pernah benar-benar berhenti. Bau kertas tua dan minyak tanah naik dari halaman-halaman yang menguning, dan Nadia membaliknya dengan hati-hati, seperti orang yang mengunjungi makam.
@@ -142,8 +140,6 @@ Ia menoleh ke arah rak paling bawah, tempat guci besar tanpa label itu berdiri d
 Guci itu tidak menjawab. Tapi Nadia merasa, daripada mendengar, bahwa sesuatu di dalamnya bernapas lebih dalam dari biasanya.
 
 ---
-
-**Scene 3: Diskusi di Lantai Toko**
 
 Genta datang keesokan malamnya, basah kuyup, dengan buku catatan yang ia lindungi dari hujan dengan jaketnya.
 
@@ -260,8 +256,6 @@ Kecil mengerutkan kening. "Aku tidak mengerti."
 "Kita harus." Nadia menatapnya. "Aku tidak tahu kapan. Aku tidak tahu bagaimana. Tapi sebelum semua ini selesai, aku harus melihat matanya. Aku harus bertanya langsung: apa yang sebenarnya kau inginkan, Tuan Lupa? Menjadi dewa terakhir — atau membebaskan manusia dari semua dewa? Karena jawabannya mengubah segalanya. Jawabannya menentukan apakah kita melawan monster atau melawan orang yang salah dengan cara yang benar."
 
 ---
-
-**Scene 4: Halaman yang Dicoret**
 
 Genta pulang menjelang tengah malam. Kecil kembali ke gucinya — bocah itu tidur lebih awal akhir-akhir ini, katanya, karena "mimpi adalah satu-satunya tempat di mana payung tidak pernah rusak." Dan Nadia, yang tidak bisa tidur, melakukan hal yang biasa ia lakukan ketika tidak bisa tidur: membersihkan toko.
 

@@ -244,8 +244,6 @@ Ia menyentuh permukaan pintu itu — dan pintu itu terbuka tanpa suara, seperti 
 
 ---
 
-**Ruang Arsip Ingatan**
-
 Udara di balik pintu itu berbeda.
 
 Nadia merasakannya sebelum ia melihat apa pun: udara yang dingin, kering, steril — seperti udara di dalam lemari es yang tidak pernah dibuka. Tapi di bawah dingin itu, ada sesuatu yang lain: bau samar, seperti kertas tua dan bunga yang dikeringkan. Bau yang membuat Nadia teringat pada sesuatu — sesuatu yang tidak bisa ia sebutkan namanya, karena namanya sudah lama hilang dari kepalanya.
@@ -316,8 +314,6 @@ Nadia tidak punya jawaban.
 
 ---
 
-**Percakapan tentang Genta**
-
 Mereka berjalan kembali ke ruang Panen, melewati mesin-mesin yang berdenyut, dan di tengah perjalanan — tanpa diduga — Tuan Lupa berkata:
 
 "Temanmu. Genta."
@@ -355,8 +351,6 @@ Nadia berdiri di ruang Panen itu dan merasakan dingin merayap di punggungnya. Bu
 Dan bagian yang paling menakutkan: Nadia tidak bisa membuktikan bahwa ia salah.
 
 ---
-
-**Godaan di Menara**
 
 Di ujung ruang Panen, di balik mesin terakhir, Nadia melihat satu botol yang berbeda dari yang lain.
 

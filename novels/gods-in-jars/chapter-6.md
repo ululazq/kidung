@@ -23,8 +23,6 @@ Ia juga akan belajar sesuatu yang lain: bahwa dewa tidak pernah mati dengan teri
 
 ---
 
-**Scene 1: Stan yang Menghilang**
-
 Nadia pertama kali melihatnya pukul sembilan malam. Ia sedang berjalan dari toko guci menuju sebuah warung kopi di ujung Jalan Pintu Besar — jarak dua ratus meter yang biasanya ia tempuh dalam tiga menit, tapi malam ini ia berjalan lambat, memperhatikan.
 
 Pasar malam itu mulai dari ujung timur Jalan Pintu Besar, di mana seorang tua menjual keripik dengan gerobak kayu yang sudah berusia lebih dari Nadia. Keripik itu digoreng di atas kompor portable, minyaknya berbusa, bau gurihnya memenuhi udara seperti selimut yang tidak bisa dilihat. Di ujung barat, dekat perempatan dengan Jalan Kali Besar, ada stan es teh — gerobak putih dengan payung merah, dan di bawah payung itu, seorang pemuda melayani gelas-gelas dengan es batu yang bertaburan gula merah.
@@ -83,8 +81,6 @@ Dan Dewa Pasar Malam — yang tadinya Radiant, yang dulu bisa membuat seluruh pa
 
 ---
 
-**Scene 2: Ritual di Tengah Pasar**
-
 Keputusan Nadia untuk melakukan ritual bukanlah keputusan yang diambil dengan tenang. Ia tidak duduk-duduk, mempertimbangkan pro dan kontra, menimbang biaya dan manfaat. Ia berlari ke toko guci, mengambil dua bungkus dupa dari rak, menghitung uang receh di dompetnya, dan kembali ke pasar malam dalam waktu lima belas menit.
 
 Tapi ketika ia sampai, pasar malam itu sudah separuh kosong.
@@ -135,7 +131,7 @@ Ia tahu ibunya ada. Ia tahu ibunya meninggal ketika ia masih kecil — tapi keci
 
 Wajahnya kosong.
 
-Bukan lupa seperti lupa nama — nama SMA-nya hilang di chapter 2, dan ia masih bisa membayangkan ruang kelas, bisa merasakan ketidaknyamanan seragam putih abu-abu. Tidak. Ini berbeda. Ini seperti mencoba mengingat warna yang pernah ia lihat tapi kini sudah tidak ada lagi di spektrum apa pun yang ia kenal.
+Bukan lupa seperti lupa nama — nama SMA-nya hilang malam itu, dan ia masih bisa membayangkan ruang kelas, bisa merasakan ketidaknyamanan seragam putih abu-abu. Tidak. Ini berbeda. Ini seperti mencoba mengingat warna yang pernah ia lihat tapi kini sudah tidak ada lagi di spektrum apa pun yang ia kenal.
 
 Ibunya tidak punya wajah.
 
@@ -154,8 +150,6 @@ Nadia menurunkan dupa. Api kecil itu masih menyala, tapi asapnya kini tipis, ham
 Kecil tidak menjawab. Ia tidak perlu menjawab. Jawabannya ada di wajah Nadia — yang tidak bisa ia lihat sendiri, tapi yang ia rasakan: ada yang hilang, dan hilangnya itu tidak bisa dikembalikan dengan dupa atau cerita.
 
 ---
-
-**Scene 3: Bayangan yang Terasa**
 
 Malam itu Nadia tidak pulang ke toko guci. Ia duduk di pinggir pasar malam — di bangku beton yang dingin, di bawah payung yang sudah tidak ada pemiliknya — dan menatap jalanan yang mulai sepi.
 
@@ -326,8 +320,6 @@ Nadia menatap guci itu. Di dalamnya, ia merasakan sesuatu yang ia tidak kenal �
 Guci itu bergetar lebih kuat. Dan di dalamnya, sesuatu bernapas.
 
 ---
-
-**Scene 4: Pulang dengan Guci**
 
 Nadia membawa guci itu pulang. Ia tidak ingat kapan ia memutuskan untuk membawanya — ia hanya ingat bahwa ketika pasar malam mulai dibongkar, ketika para pedagang melipat stan dan orang-orang pulang dengan kantong plastik penuh, guci kecil itu masih ada di saku jasnya, hangat seperti telur yang baru saja menetas.
 

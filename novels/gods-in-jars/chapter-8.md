@@ -42,8 +42,6 @@ Nadia menatapnya. Lalu, tanpa berpikir, ia mengulurkan tangan dan mengacak rambu
 
 ---
 
-**Scene 1: Kota yang Melupakan**
-
 Genta datang ke toko pukul setengah delapan, dengan kameranya di leher dan wajah yang lebih tegang dari biasanya. Ia tidak mengetuk — ia langsung membuka pintu, melangkah masuk, dan berhenti di tengah toko, menatap Nadia dengan mata yang serius.
 
 "Kau sudah lihat spanduknya?"
@@ -98,8 +96,6 @@ Kecil, yang sedang duduk di ambang pintu toko dengan payung rusak di pangkuannya
 
 ---
 
-**Scene 2: Alun-Alun yang Putih**
-
 Alun-alun Kota Tua tidak pernah terlihat seperti ini.
 
 Biasanya, alun-alun ini berbau gorengan dan asap knalpot, penuh pedagang asongan yang berteriak, penuh anak-anak yang berlari mengejar balon, penuh suara yang tidak pernah berhenti. Tapi pagi ini — pukul sembilan empat puluh lima, lima belas menit sebelum sesi pertama dimulai — alun-alun itu telah berubah menjadi sesuatu yang lain.
@@ -145,8 +141,6 @@ Dan di antara arus itu, Nadia mendengar — tidak dengan telinga, tapi dengan se
 Bukan di alun-alun ini. Di tempat lain. Di seluruh kota.
 
 ---
-
-**Scene 3: Dewa-Dewa yang Gone di Gang Sempit**
 
 Mereka tidak bisa masuk ke sesi terapi — antreannya terlalu panjang, dan petugas Lupa Corp terlalu waspada. Jadi Nadia, Genta, dan Kecil menyusuri tepi alun-alun, mengikuti arus energi pemudaran yang tidak terlihat itu, dan sampai di tempat yang tidak pernah mereka rencanakan: sebuah gang sempit di belakang pasar, di antara dua bangunan tua.
 
@@ -205,8 +199,6 @@ Dan Nadia menyadari sesuatu yang lebih kejam: setiap kali ia menyelamatkan satu 
 Nadia menatap Genta. Di kejauhan, di alun-alun, kerumunan bertepuk tangan lagi — tepuk tangan yang sopan, teratur, seperti tepuk tangan yang sudah dilatih — dan sesi berikutnya dimulai.
 
 ---
-
-**Scene 4: Kursi Putih Jebakan dan Genta Menghentikan Nadia**
 
 Mereka masuk melalui celah di pagar belakang — celah yang Genta temukan ketika ia menyusup ke klinik cabang, dan yang ternyata juga ada di festival, karena Lupa Corp ternyata konsisten dalam hal kelemahan keamanan. Nadia, Genta, dan Kecil merayap di antara tenda-tenda belakang, di antara kotak-kotak peralatan dan kabel-kabel yang menjalar seperti ular putih, dan sampai di tepi area terapi.
 
@@ -292,7 +284,7 @@ Nadia berdiri di antara tenda-tenda putih itu, dengan air mata yang masih mengal
 
 "Kita harus pergi," kata Genta. Suaranya tidak keras, tapi pasti. "Sekarang juga."
 
-Mereka berlari — bukan lari keras, tapi lari yang cukup cepat untuk keluar dari area terapi sebelum petugas Lupa Corp mengejar. Di belakang mereka, tenda-tenda putih berdiri seperti pasukan yang sedang bersiap, dan di panggung, sesi berikutnya mulai — ribuan orang yang masuk ke tenda, memakai helm-logi itu, tersenyum dengan senyum yang sama seperti manekin yang diberi baterai.
+Mereka berlari — bukan lari keras, tapi lari yang cukup cepat untuk keluar dari area terapi sebelum petugas Lupa Corp mengejar. Di belakang mereka, tenda-tenda putih berdiri seperti pasukan yang sedang bersiap, dan di panggung, sesi berikutnya mulai — ribuan orang yang masuk ke tenda, memakai helm logam itu, tersenyum dengan senyum yang sama seperti manekin yang diberi baterai.
 
 Kecil berlari di sebelah Nadia, payung rusaknya bergema di sampingnya. "Mereka akan kembali," bisiknya. "Mereka akan bangun di pagi hari, dan mereka tidak akan tahu apa-apa yang terjadi."
 
