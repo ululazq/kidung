@@ -9,7 +9,7 @@ Verak tidak lagi menatap Vox dengan kecurigaan — tetapi ia juga tidak berhenti
 
 Dan ia benar.
 
-Pada hari kesembilan, pintu itu bergetar untuk pertama kalinya — bukan seperti sebelumnya, bukan getaran yang pelan, tetapi getaran yang dalam, getaran yang membuat tanah bergetar dan angka-angka di atas kepala orang-orang berkedip. Di Rimbor, orang-orang berhenti di tengah jalan dan menatap langit tanpa tahu mengapa. Di Hearthhome, para penjaga-pendengar berlutut di tanah, merasakan sesuatu yang belum pernah mereka rasakan: tekanan. Tekanan dari sisi luar. Tekanan yang lebih kuat dari apa pun yang pernah mereka dengar.
+Pada hari kedelapan, pintu itu bergetar lebih keras dari malam sebelumnya — bukan getaran yang pelan, tetapi getaran yang dalam, getaran yang membuat tanah bergetar dan angka-angka di atas kepala orang-orang berkedip. Di Rimbor, orang-orang berhenti di tengah jalan dan menatap langit tanpa tahu mengapa. Di Hearthhome, para penjaga-pendengar berlutut di tanah, merasakan sesuatu yang belum pernah mereka rasakan: tekanan. Tekanan dari sisi luar. Tekanan yang lebih kuat dari apa pun yang pernah mereka dengar.
 
 Di Heart Garrison, Iris berdiri di gerbang, menatap pintu yang tidak terlihat itu, dan merasakan sesuatu yang tidak bisa ia jelaskan: pintu itu tidak hanya bergetar. Ia sedang terbuka.
 
@@ -23,15 +23,15 @@ Sedikit demi sedikit. Perlahan. Seperti sesuatu yang sedang mendorongnya dari si
 
 ---
 
-Perjalanan ke Durvahl memakan waktu dua hari.
+Perjalanan ke Durvahl memakan waktu sehari penuh, dari fajar sampai jauh malam.
 
-Iris tidak pernah bepergian sejauh itu sebelumnya. Ia tidak pernah meninggalkan Rimbor — ia tidak pernah meninggalkan toko buku Toma, tidak pernah meninggalkan kamarnya yang kecil dengan angka yang tidak stabil di atas kepalanya. Tetapi sekarang, ia berjalan di jalan-jalan yang tidak pernah ia lalui, melewati desa-desa yang tidak pernah ia lihat, dengan Vox di sampingnya dan kepingan perunggu di sakunya.
+Iris tidak pernah bepergian sejauh itu sebelumnya. Sebelum minggu ini ia hampir tidak pernah meninggalkan Rimbor — tidak pernah meninggalkan toko buku Toma untuk perjalanan sejauh ini, tidak pernah meninggalkan kamarnya yang kecil dengan angka yang tidak stabil di atas kepalanya. Tetapi sekarang, ia berjalan di jalan-jalan yang tidak pernah ia lalui, melewati desa-desa yang tidak pernah ia lihat, dengan Vox di sampingnya dan kepingan perunggu di sakunya.
 
 Dan di sepanjang jalan, Iris memperhatikan sesuatu yang aneh.
 
 Setiap kali mereka berhenti di desa — setiap kali mereka duduk di pinggir jalan dan beristirahat — orang-orang menatap mereka dengan cara yang aneh. Bukan dengan kecurigaan. Bukan dengan ketakutan. Tetapi dengan sesuatu yang menyerupai pengakuan, seperti mereka melihat sesuatu yang sudah lama mereka kenal tetapi tidak bisa mereka ingat.
 
-"Kau memperhatikan itu juga, kan?" kata Iris, pada malam kedua, ketika mereka berkemah di tepi jalan menuju Durvahl. "Orang-orang. Mereka menatap kita."
+"Kau memperhatikan itu juga, kan?" kata Iris, ketika mereka berhenti beristirahat di tepi jalan menuju Durvahl. "Orang-orang. Mereka menatap kita."
 
 Vox tidak bisa menjawab. Tetapi ia bisa melakukan sesuatu yang lain — sesuatu yang telah ia pelajari dalam sembilan hari ini. Ia menunjuk ke arah dirinya sendiri, lalu ke arah Iris, lalu ke arah langit.
 
@@ -49,7 +49,7 @@ Mereka melewati desa-desa yang tidak pernah Iris lihat — desa-desa kecil denga
 
 Iris tidak tahu harus menjawab apa. Ia hanya menggenggam tangan perempuan tua itu, dan untuk sesaat, ia merasakan sesuatu yang tidak bisa ia jelaskan: seperti perempuan tua itu bisa melihat Vox. Bukan dengan matanya. Tetapi dengan sesuatu yang lebih dalam, lebih tua, seperti akar pohon yang merasakan air di kejauhan.
 
-"Kau membawa sesuatu yang lain juga," kata perempuan tua itu, dan matanya berkilau. "Sesuatu yang tidak bernyanyi. Dan kau mencintainya."
+"Kau membawa sesuatu yang lain juga," kata perempuan tua itu, dan matanya berkilau. Ia tidak menatap Vox — ia tidak bisa melihatnya — tetapi tangannya berhenti di udara, tepat di arah Vox berdiri, seperti merasakan panas dari api yang tidak terlihat. "Sesuatu yang tidak bernyanyi. Dan kau mencintainya."
 
 Iris tidak bisa menjawab. Di sampingnya, Vox berdiri diam, dan untuk pertama kalinya, Iris melihat sesuatu yang aneh di wajah yang ia pinjam itu: keterkejutan.
 
@@ -59,9 +59,11 @@ Iris tidak bisa menjawab. Di sampingnya, Vox berdiri diam, dan untuk pertama kal
 
 Mereka menemukan Gren di Forge — bengkel besar di jantung Durvahl, tempat mesin-mesin sistem berdetak pelan seperti jantung raksasa.
 
-Gren adalah seorang Durn — besar, bertangan kasar, dengan janggut yang abu-abu karena asap dan mata yang pelan seperti batu. Ia menatap Iris dan Vox lama ketika mereka masuk, dengan mesin kecil di pangkuannya — mesin yang sama yang pernah berhenti mencatat seorang pemuda bernama Kiran, bertahun-tahun yang lalu.
+Gren adalah seorang Durn — besar, bertangan kasar, dengan janggut yang abu-abu karena asap dan mata yang pelan seperti batu. Ia menatap Iris lama ketika mereka masuk, dengan mesin kecil di pangkuannya — mesin yang sama yang pernah berhenti mencatat seorang pemuda bernama Kiran, bertahun-tahun yang lalu. Matanya kemudian bergeser ke ruang kosong di samping Iris, dan berhenti di sana.
 
-"Aku tahu siapa kau," kata Gren, menatap Iris. "Kau anak yang lahir dari celah itu. Angkamu tidak stabil. Sistem tidak bisa menguncimu." Ia menoleh ke arah Vox, dan untuk sesaat, ada sesuatu yang aneh di matanya — sesuatu yang menyerupai rasa hormat. "Dan kau... kau tidak tercatat sama sekali. Seperti Kiran. Tetapi berbeda."
+"Aku tahu siapa kau," kata Gren, menatap Iris. "Kau anak yang lahir dari celah itu. Angkamu tidak stabil. Sistem tidak bisa menguncimu." Ia menoleh ke arah ruang kosong itu, dan untuk sesaat, ada sesuatu yang aneh di matanya — sesuatu yang menyerupai rasa hormat. "Dan yang di sampingmu itu... mesin ini merasakan sesuatu yang tidak tercatat sama sekali. Seperti Kiran. Tetapi berbeda."
+
+"Namanya Vox," kata Iris. "Aku yang memberinya nama itu."
 
 "Bagaimana kau tahu?" tanya Iris.
 
@@ -99,11 +101,9 @@ Gren menatap mesin itu lama — lama sekali — lalu ia menoleh ke arah Iris dan
 
 Malam itu, di Durvahl, Iris duduk di atap Forge dengan Vox di sampingnya, menatap bintang-bintang.
 
-"Kau tahu," katanya pelan, "ketika aku masih kecil, aku selalu bertanya-tanya mengapa aku dilahirkan. Mengapa aku lahir dari celah itu. Mengapa aku tidak bisa menjadi orang normal seperti yang lain. Aku selalu berpikir bahwa ada sesuatu yang salah dengan diriku."
+"Kau tahu," katanya pelan, "dulu aku mengira celah itu kesalahan. Sekarang aku mulai berpikir celah itu pintu — dan seseorang harus berdiri di sana agar pintu itu tidak tertutup lagi."
 
 Vox menatapnya. Ia tidak bisa berbicara. Tetapi ia bisa mendengarkan.
-
-"Tetapi sekarang," kata Iris, "aku mulai berpikir bahwa mungkin tidak ada yang salah. Mungkin aku dilahirkan dari celah itu karena ada sesuatu yang membutuhkanku di celah itu. Mungkin aku dilahirkan untuk menjadi jembatan. Mungkin aku dilahirkan untuk bisa melihatmu."
 
 Vox mengulurkan tangannya — tangan yang terbuat dari ruang kosong — dan Iris mengambilnya.
 

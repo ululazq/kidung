@@ -1,40 +1,39 @@
 # Laporan Kontinuitas: The Unheard
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–16 (novel selesai) terhadap `bible.md`, `outline.md`, dan `novels/auren/bible.md`.
+Tanggal audit: 2027-01-02
+Cakupan: bab 1–16 penuh terhadap `bible.md`, `outline.md`, dan `README.md`.
 
 ## Ringkasan
 
-Enam belas bab diperiksa: nama kanon, ledger level, rantai timeline, sistem kekuatan, rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol kalimat kembar; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; hook bab 16 (Vael mendengar lagu yang selesai dari sisi luar — mulai kembali) menyambung The Scribes. **Dual POV pertama di universe** (bab ganjil = Iris, bab genap = Vox) konsisten dari bab 1–16. Perbaikan besar diterapkan dalam audit sebelumnya (angka "rusak" Iris jadi kombinasi valid, tier Wren cameo) — semuanya kini konsisten.
+Audit sebelumnya mengklaim nol masalah; klaim itu tidak bertahan terhadap teks. Audit ini menemukan dan memperbaiki inkonsistensi besar pada linimasa (lagu selesai "tiga bulan lalu" vs Iris 19 tahun), usia tokoh, asal nama Vox, kemampuan berbicara/bernyanyi Vox, keterlihatan Vox, asal kepingan perunggu, twist Verak yang bocor lebih awal, perjalanan antar-lokasi, dan pengulangan pidato Iris. Alur besar tidak diubah. Setelah perbaikan, keenam belas bab konsisten dengan kanon di bawah ini.
 
-## Konsistensi terkonfirmasi
+## Kanon yang dikunci audit ini
 
-- **Nama kanon**: Iris, Vox, Verak, The Dissonance, Sani, Osha, Kiran (cameo), Wren (cameo), Gren (cameo), Sang Penyanyi, Rimbor, Heart Garrison, Hearthhome, Ruins of the Vael, sisi luar lagu, Liminal, Unheard, Dissonance, nada sumbang, nada keheningan, kunci yang hidup. Nol drift.
-- **Iris — the Liminal** (class, bab 15): lahir tepat saat lagu selesai → "anak dari celah"; level tidak pernah stabil (kadang Bronze 12, kadang Silver 30, kadang tak terlihat); sistem tidak bisa menguncinya. **Angka "rusak" tetap valid** (audit 2026-08): semua kombinasi tier+level yang muncul sebagai fluktuasi kini kombinasi kanon (Bronze 12, Silver 30, dst.) — fluktuasi itu sendiri temanya, bukan slip.
-- **Vox — the Unheard**: nada sumbang yang dibuang; tidak bernyanyi, tidak punya Hearth/level; kehadirannya membuat angka orang bergetar (bukan mencuri — "tidak cocok"); mengambil bentuk dari yang pertama ia lihat (Iris, bab 4); belajar bernyanyi (bab 14). Konsisten dari bab 2–16.
-- **Twist midpoint (bab 8)**: Vox bukan satu-satunya — **The Unheard**, kolektif ribuan nada yang tidak cocok, menekan pintu selama seribu tahun (itulah alarm The Knock); The Dissonance (paling tua) bangun dan marah. Konsisten dengan The Knock (alarm) dan The Remembering (nada sumbang dibuang Thael).
-- **Twist kedua (bab 13)**: Verak dulu ikut membuang; ia menulis aturan yang tidak bisa memuat mereka; ditinggalkan menjaga pintu; hidup dengan rasa bersalah seribu tahun. Bukan jahat — penjaga yang takut melepaskan. Konsisten dengan The Knock/The Scribes.
-- **Klimaks (bab 14)**: Iris dan Vox **menyanyikan kembali** The Dissonance (nada kesebelas — sumbang); lagu lengkap: sembilan + keheningan + sumbang; yang dibuang dikembalikan, bukan dikalahkan. Konsisten dengan The Unwritten (Kiran menyanyikan keheningan) dan The Scribes (Vael = The Unheard pertama).
-- **Sani** (bab 3 → 12 → 15): pergi ke sisi luar 50 tahun lalu (30 tahun di kanon The Knock + 20 tahun sebelum novel ini); satu-satunya manusia yang berbicara dengan yang dibuang; kepingan perunggu = bagian nada sumbang; pulang bersama The Unheard (bab 15), bertemu Wren pertama kali. Aritmetika 30+20 = 50 ✓.
-- **Sistem kekuatan**: tanpa level untuk Vox by design; Iris fluktuatif (Liminal); Gren cameo (mesin mencatat pola identik Iris & Vox — dua bagian hal yang sama, bab 9). Nol pelanggaran; pengecualian keterbacaan (Liminal) konsisten aturan 3a.
-- **Rantai setup→payoff utama — semua tuntas**: Iris lahir saat lagu selesai (bab 1 → bab 14); level tidak stabil (bab 1 → bab 15 class Liminal); Vox mengambil bentuk Iris (bab 4 → bab 14 melepaskan bentuk itu); alarm seribu tahun = yang dibuang menekan pintu (bab 2 → bab 8); Vox yang tersenyum di hook The Unwritten (bab 2 → bab 16 pulang); Sani (bab 3 → bab 12 → bab 15); kepingan perunggu = nada sumbang (bab 6 → bab 14); Verak ikut membuang (bab 5 → bab 13); pola identik mesin (bab 9 → bab 14); Vox tidak bernyanyi (bab 2 → bab 14 belajar bernyanyi); lagu butuh keheningan *dan* sumbang (bab 10 → bab 14); Kiran menyanyikan keheningan (bab 10 → bab 14 giliran yang lain); The Dissonance (bab 8 → bab 14 dikembalikan); Verak memilih membuka pintu dua sisi (bab 5 → bab 15).
-- **Siapa tahu apa**: Iris tahu levelnya tidak stabil (bab 1), melihat Vox (bab 4), tahu ia lahir dari celah (bab 7), tahu yang dibuang bisa dikembalikan (bab 12); Vox tahu ia dibuang (bab 2), tahu bukan satu-satunya (bab 8), tahu bisa bernyanyi (bab 13); Verak tahu The Dissonance bangun (bab 9); Sani tahu sisi luar (bab 12); Wren tahu kegelapan telah masuk (bab 3). Konsisten.
-- **Timeline besar**: Rimbor, 3 bulan setelah lagu selesai (bab 1) → Vox masuk (bab 2) → Wren mengarahkan (bab 3) → bentuk Vox (bab 4) → Verak muncul (bab 5) → Osha/kisah Sani (bab 6) → romance awal (bab 7) → midpoint The Unheard (bab 8) → dikejar dua arah (bab 9) → Kiran (bab 10) → perpisahan paksa (bab 11) → sisi luar + Sani (bab 12) → Verak twist (bab 13) → klimaks lagu lengkap (bab 14) → The Unheard pulang + Sani (bab 15) → epilog Vox bernyanyi (bab 16).
-- **Panjang bab**: 16/16 dalam band (rata-rata ±1.540 kata). Nol H1 di body. Nol duplikasi.
+- **Linimasa besar**: Kiran menyanyikan keheningan **19 tahun lalu** pada usia 18 (kini 37). Iris lahir malam itu, kini 19. Pintu ke sisi luar **retak** saat itu; Vox tersenyum dari ambangnya (hook The Unwritten) tetapi belum bisa menyeberang. Celah melebar seiring Iris tumbuh; Vox — termuda, paling ringan — baru masuk pada malam bab 1.
+- **Linimasa hari**: hari 1 pasar malam → pagi hari 5 Verak → hari 6 Osha di Hearthhome → malam 7 mimpi + nada pertama → hari 8 perjalanan sehari ke Durvahl/Gren → hari 10 Kiran → malam 11 pintu ditutup → hari 12 Iris mencoba, Vox di sisi luar → hari 13 Verak membuka pintu → hari 14 klimaks Ruins of the Vael → hari 15 Sani pulang terakhir + Liminal → seminggu kemudian penulisan ulang di Forge → bab 16 musim semi berikutnya.
+- **Usia**: Iris 19, Kiran 37, Wren 45 (Diamond 71, tampak lebih muda; mendengar ketukan sejak kecil, bukan seribu tahun secara pribadi), Osha 85, Sani 80 (pergi 50 tahun lalu pada usia 30; sisi luar menahan penuaannya).
+- **Nama Vox** diberikan Iris di bab 4. Sebelum itu tidak ada tokoh yang memakainya.
+- **Suara Vox**: bab 1–2 hanya kesan tanpa suara; belum bisa berbicara sampai kata-kata pertama di bab 14. Nada ragu pertama bab 8, nada bertahan bab 10, bernyanyi untuk yang lain bab 12, menyanyi bersama Iris bab 14, berbicara terbata + bernyanyi khusus untuk Iris bab 16.
+- **Keterlihatan**: sebelum berbentuk hanya Iris yang melihat Vox; setelah bab 4 orang peka (Wren, Osha, anak tidak tercatat) melihat bentuk samar / merasakan kehadirannya, Gren lewat mesin; setelah lagu lengkap Vox terlihat normal.
+- **Bentuk/wajah**: wajah cermin Iris sejak bab 4, bergeser menjadi wajah Vox sendiri di bab 14 (Chekhov yang sebelumnya tidak ditembakkan).
+- **Kepingan perunggu**: ditemukan Sani di ambang pintu sebelum ia pergi, dititipkan ke Osha (30 tahun), lalu Wren (20 tahun), lalu Iris. Bukan dibawa keluar dari sisi luar. Fungsinya jembatan komunikasi lintas pintu (bab 12) dan pecahan nada sumbang yang dikembalikan (bab 14).
+- **Verak**: peran penulis aturan yang membuang yang tidak cocok baru diakui di bab 13; bab 5 dan 11 tidak lagi membocorkannya. Frasa "orang yang kucintai" yang tanpa dasar dihapus.
+- **The Dissonance**: motifnya belum diketahui sampai bab 12 — ternyata ingin pulang, bukan menghancurkan. Iris/Verak di bab 8 hanya takut, tidak tahu.
+- **Penyeberangan**: pintu dibuka bab 13 hanya cukup untuk Vox kembali; The Unheard menunggu di ambang dan baru menyeberang saat dinyanyikan di bab 14. Sani pulang terakhir hari 15.
+- **Hitungan nada**: sembilan nada + keheningan (kesepuluh, sejak Kiran) + sumbang (kesebelas). Tidak ada hitungan ganda sepuluh→sebelas dari kepingan.
+- **Liminal**: label class berupa kata di atas kepala Iris (bab 15), bukan angka di telapak tangan.
+- **POV**: bab ganjil Iris, genap Vox, third person terbatas; vignette tokoh lain kini lewat laporan/kunjungan POV. Hook Vael hanya di bab 16 (duplikat bab 15 dihapus).
 
-## Perbaikan yang diterapkan (audit 2026-08)
+## Terkonfirmasi konsisten
 
-1. **Angka Iris** — bab 1/3/4/5/7/9 + bible + outline: fluktuasi diubah ke kombinasi kanon (Iron 12 → Bronze 12; Amethyst 71 → Diamond 71 untuk Wren cameo; gema NPC Bronze 8/9 → Iron 8/9) — angka "rusak" tetap menyampaikan tema tanpa melanggar tabel tier.
-2. **Wren cameo** — tier dikoreksi ke Diamond 71 (dalam cap Wraithborn... catatan: Wren di novel ini hanya disebut; level tidak bertabrakan dengan The Knock).
-3. **Aritmetika Sani** — 30 (The Knock) + 20 = 50 tahun ✓ konsisten di bible dan bab 12.
+- Tier+level yang muncul semuanya kombinasi valid pola desil (Iron 3/8/9, Bronze 12, Silver 30, Emerald 43/44, Diamond 71).
+- Dual POV ganjil/genap konsisten 16/16 bab; frontmatter tiga baris; nol H1 di body.
+- Panjang bab setelah perbaikan dalam band bible 1.500–2.200 kata.
+- Seluruh Chekhov bible (14 butir) kini ditembakkan, termasuk pelepasan wajah pinjaman.
+- Romance, tema ketertiban vs kebebasan, dan klimaks "dinyanyikan kembali, bukan dikalahkan" tidak berubah.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Sisa untuk penulis (bukan vonis)
 
-1. **The Dissonance** — "marah" lalu "ingin pulang" (bab 8 → 12) bisa terbaca mengubah motivasi; dijelaskan dalam teks (bukan marah — ingin pulang) — keputusan desain, didokumentasikan.
-2. **Vox tanpa bentuk sendiri** — mekanik bentuk dari yang pertama dilihat (bab 4) dilepas di bab 14; konsisten, tetapi tidak ada deskripsi bentuk final Vox yang stabil — biarkan atau perjelas di revisi.
-
-## Catatan lintas novel
-
-- **Posisi**: novel kedelapan (order 8) — lanjutan hook The Unwritten (yang tersenyum di balik lagu). Hook bab 16 (Vael mendengar lagu selesai — mulai kembali) disambung The Scribes bab 1.
-- **Cameo konsisten**: Kiran (keheningan & sumbang dua sisi), Wren (mendengar senyuman), Gren (mesin pola identik), Verak (dari The Knock — kunci yang hidup), Sani & Osha (dari The Knock); Iris & Vox di The Duet (Iris melihat ketukan, Vox merasa saudara). Nol tabrakan.
-- **Nol baris verbatim lintas novel**; istilah sistem memakai ejaan universe persis; "nada sumbang" & "nada keheningan" = istilah lokal.
+1. Mekanik celah yang melebar mengikuti pertumbuhan Iris adalah jembatan kanon audit ini untuk mendamaikan usia Iris dengan masuknya Vox yang baru terjadi; bila universe bible Auren menetapkan lain soal The Unwritten/The Knock (usia Kiran/Wren, kapan pintu dikunci), angka usia di sini perlu diselaraskan lintas novel.
+2. Jarak Rimbor–Hearthhome–Heart Garrison–Durvahl–Ruins of the Vael ditetapkan seperlunya (Durvahl sehari perjalanan); peta universe bisa membantahnya.
+3. Bentuk final The Unheard selain Vox dan The Dissonance tetap samar dengan sengaja.

@@ -5,7 +5,7 @@ chapter: 7
 
 Untuk pertama kalinya dalam sembilan belas tahun, angka di atas kepala Iris tidak bergetar.
 
-Ia tidak menyadarinya pada awalnya. Ia terbangun di pagi hari, di kamar kecilnya di Heart Garrison, dan ia melakukan hal yang selalu ia lakukan: ia menatap langit-langit, menunggu — menunggu angka di atas kepalanya memutuskan apa yang ingin ia katakan hari ini. **Bronze 12**? **Silver 30**? Tidak ada apa-apa? Ia selalu menunggu, karena angka itu adalah bagian dari dirinya, dan ia tidak pernah tahu siapa dirinya sampai angka itu berbicara.
+Ia tidak menyadarinya pada awalnya. Ia terbangun di pagi hari, di kamar tamu rumah Wren di Hearthhome, dan ia melakukan hal yang selalu ia lakukan: ia menatap langit-langit, menunggu — menunggu angka di atas kepalanya memutuskan apa yang ingin ia katakan hari ini. **Bronze 12**? **Silver 30**? Tidak ada apa-apa? Ia selalu menunggu, karena angka itu adalah bagian dari dirinya, dan ia tidak pernah tahu siapa dirinya sampai angka itu berbicara.
 
 Tetapi pagi itu, angka itu tidak berbicara.
 
@@ -19,7 +19,7 @@ Dan sekarang angka itu diam.
 
 ---
 
-Ia menemukan Vox di taman di belakang rumah Wren, duduk di bangku batu dengan wajah yang ia pinjam dari Iris, menatap bunga-bunga yang ditanam oleh orang-orang yang tidak tercatat.
+Ia menemukan Vox di taman di belakang rumah Wren, duduk di bangku batu dengan wajah yang ia pinjam dari Iris, menatap bunga-bunga yang ditanam Wren di pekarangan itu.
 
 "Angkaku berhenti bergetar," kata Iris, duduk di sampingnya. "Pagi ini. Pertama kalinya dalam hidupku."
 
@@ -75,7 +75,7 @@ Iris tidak tahu bagaimana ia bisa mendengar itu. Ia tidak tahu bagaimana ia bisa
 
 Vox menatapnya lama — lama sekali — dan di dalam keheningan itu, sesuatu terjadi.
 
-Untuk pertama kalinya sejak ia masuk ke dalam lagu itu, Vox tersenyum.
+Untuk pertama kalinya sejak ia masuk ke dalam lagu itu, Vox tersenyum tanpa menirunya dari siapa pun — senyumnya sendiri, bukan gema senyum di ambang celah sembilan belas tahun lalu.
 
 Bukan senyum yang dipinjam. Bukan senyum yang ia tiru dari orang-orang yang ia lihat di pasar. Tetapi senyum yang nyata, senyum yang tumbuh dari dalam ruang kosong yang menjadi dirinya, senyum yang terbuat dari sesuatu yang tidak pernah ia miliki selama seribu tahun.
 
@@ -85,11 +85,11 @@ Ia merasa seperti orang yang sedang dicintai.
 
 ---
 
-Keesokan harinya, Iris pergi ke sekolah di tepi Heart Garrison — sekolah untuk orang-orang yang tidak tercatat, yang didirikan oleh seorang pemuda bernama Kiran.
+Keesokan harinya, Iris dan Vox pergi ke Heart Garrison, ke sekolah di tepinya — sekolah untuk orang-orang yang tidak tercatat, yang didirikan Kiran bertahun-tahun lalu, ketika ia masih pemuda.
 
 Ia tidak tahu mengapa ia pergi ke sana. Ia tidak pernah merasa menjadi bagian dari sekolah itu — ia tercatat, setidaknya kadang-kadang, dengan angka yang tidak stabil di atas kepalanya. Tetapi ketika ia mendengar bahwa Kiran mengajar di sana, ia merasa seperti harus datang. Seperti ada sesuatu di dalam dirinya yang ingin bertemu dengan orang yang pernah menyanyikan keheningan.
 
-Kiran sedang mengajar ketika Iris tiba — seorang pemuda kurus dengan mata yang tenang dan tidak ada angka di atas kepalanya sama sekali. Ia berdiri di depan sekelompok anak-anak yang tidak tercatat, dan ia berkata: "Kau bukan kegagalan. Kau tidak tercatat. Dan itu adalah kebebasan."
+Kiran sedang mengajar ketika Iris tiba — lelaki kurus berusia tiga puluh tujuh tahun, dengan mata yang tenang dan tidak ada angka di atas kepalanya sama sekali. Sembilan belas tahun lalu ia menyanyikan keheningan pada usia delapan belas; wajahnya masih menyimpan pemuda itu, tetapi lelahnya adalah lelah orang dewasa. Ia berdiri di depan sekelompok anak-anak yang tidak tercatat, dan ia berkata: "Kau bukan kegagalan. Kau tidak tercatat. Dan itu adalah kebebasan."
 
 Iris berdiri di ambang pintu, mendengarkan. Dan untuk pertama kalinya, ia memahami mengapa ia datang ke sana.
 
@@ -97,7 +97,7 @@ Ketika pelajaran selesai dan anak-anak-anak itu berlari keluar, Kiran menatapnya
 
 "Aku tidak tahu apa aku," kata Iris.
 
-"Tidak apa-apa," kata Kiran. "Aku juga tidak tahu, selama delapan belas tahun. Aku pikir aku adalah kegagalan. Aku pikir aku adalah ruang kosong. Dan kemudian aku tahu: aku bukan ruang kosong. Aku adalah ruang — ruang yang membuat lagu itu bisa ada." Ia menatap Iris. "Dan kau, Iris — kau lahir dari celah. Kau adalah ruang di antara dua sisi. Mungkin kau juga dibuat untuk menjadi ruang bagi sesuatu."
+"Tidak apa-apa," kata Kiran. "Aku juga tidak tahu, selama delapan belas tahun pertama hidupku. Aku pikir aku adalah kegagalan. Aku pikir aku adalah ruang kosong. Dan kemudian aku tahu: aku bukan ruang kosong. Aku adalah ruang — ruang yang membuat lagu itu bisa ada." Ia menatap Iris. "Dan kau, Iris — kau lahir dari celah. Kau adalah ruang di antara dua sisi. Mungkin kau juga dibuat untuk menjadi ruang bagi sesuatu."
 
 ---
 
@@ -115,7 +115,7 @@ Iris tersenyum — senyum yang kecil, hampir tidak terlihat di cahaya bintang, t
 
 "Kalau begitu," katanya, "kita berdua lahir untuk satu sama lain."
 
-Dan di langit di atas Heart Garrison, untuk pertama kalinya, dua bintang yang tidak stabil berkedip pada saat yang sama — seperti dua hal yang tidak muat di dunia yang terukur, yang akhirnya menemukan satu sama lain.
+Dan di langit di atas Hearthhome, untuk pertama kalinya, dua bintang yang tidak stabil berkedip pada saat yang sama — seperti dua hal yang tidak muat di dunia yang terukur, yang akhirnya menemukan satu sama lain.
 
 Di beranda rumah Wren, Vox menatap bintang-bintang itu — dan untuk pertama kalinya, ia tidak merasa seperti sedang menunggu. Ia merasa seperti sedang berada di rumah.
 

@@ -9,7 +9,7 @@ Vox tidak pernah bertemu Kiran sebelumnya — tetapi ia telah mendengar tentang 
 
 Vox tidak tahu apa yang ia harapkan. Mungkin seseorang yang besar. Mungkin seseorang yang kuat. Mungkin seseorang yang membawa cahaya.
 
-Kiran tidak seperti itu. Kiran adalah lelaki kurus yang telah berusia lima puluh tahun — dengan rambut yang mulai memutih di pelipis, dengan garis-garis lelah di sekitar mata yang tenang — dan tidak ada angka di atas kepalanya sama sekali. Ia duduk di bangku di depan sekolah itu, menatap langit, dan ketika Iris dan Vox mendekat, ia menoleh dan berkata: "Kau yang membawa keheningan. Dan kau yang membawa yang tidak bernyanyi. Aku sudah mendengar tentang kalian berdua."
+Kiran tidak seperti itu. Kiran adalah lelaki kurus berusia tiga puluh tujuh tahun — dengan garis-garis lelah di sekitar mata yang tenang — dan tidak ada angka di atas kepalanya sama sekali. Ia duduk di bangku di depan sekolah itu, menatap langit, dan ketika Iris dan Vox mendekat, ia menoleh dan berkata: "Kau yang membawa keheningan. Dan kau, Vox, yang membawa yang tidak bernyanyi. Wren sudah menceritakan tentang kalian berdua."
 
 "Aku belum memperkenalkan diri," kata Iris.
 
@@ -19,7 +19,7 @@ Kiran tidak seperti itu. Kiran adalah lelaki kurus yang telah berusia lima puluh
 
 Sebelum mereka duduk, seorang anak kecil berlari keluar dari sekolah itu — anak laki-laki dengan Kindling yang gagal, dengan mata yang masih merah karena air mata — dan ia berhenti di depan Vox.
 
-Ia menatap Vox lama. Lalu ia berkata, dengan suara yang kecil dan pelan: "Kau tidak bernyanyi."
+Ia menatap ruang di samping Iris lama — anak yang tidak tercatat bisa merasakan Vox lebih jelas daripada orang dewasa yang tercatat. Lalu ia berkata, dengan suara yang kecil dan pelan: "Kau tidak bernyanyi."
 
 Vox tidak bisa bergerak. Ia menatap anak itu — anak yang tidak tercatat, anak yang sistemnya tidak bisa menulis — dan untuk pertama kalinya, ia merasakan sesuatu yang tidak bisa ia jelaskan.
 
@@ -51,11 +51,7 @@ Ia berhenti, dan untuk sesaat, ada sesuatu yang aneh di matanya yang tenang itu.
 
 Vox menatap Kiran lama — lama sekali — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan di sisi dalam: pemahaman.
 
-Selama seribu tahun, ia tidak pernah tahu mengapa ia dibuang. Ia tidak pernah tahu apakah ia bersalah — apakah ia melakukan sesuatu yang salah, apakah ia adalah sesuatu yang salah. Dan sekarang, untuk pertama kalinya, ada seseorang yang memberitahunya: bukan karena ia salah. Bukan karena ia jahat. Tetapi karena ia tidak cocok dengan aturan.
-
-Ia bukan bagian yang rusak dari lagu itu.
-
-Ia adalah bagian yang membuat lagu itu hidup.
+Osha telah memberitahunya bahwa ia dibuang karena tidak cocok. Kiran menambahkan hal yang belum pernah dikatakan siapa pun: yang tidak cocok itu bukan cacat lagu. Ia adalah bagian yang membuat lagu itu hidup.
 
 "Vael takut pada dua hal," kata Kiran, dan suaranya pelan dan tenang seperti air. "Mereka takut pada akhir — jadi mereka menyembunyikan keheningan. Dan mereka takut pada yang tidak bisa dikendalikan — jadi mereka membuang sumbang. Mereka ingin sistem yang sempurna. Mereka ingin lagu yang bisa diukur, yang bisa diprediksi, yang bisa dikendalikan. Tetapi lagu yang sempurna bukanlah lagu yang hidup."
 
@@ -87,7 +83,7 @@ Sumbang.
 
 ---
 
-"Kau tahu," kata Iris, ketika mereka berjalan pulang dari sekolah itu, "ketika aku masih kecil, aku selalu bertanya-tanya mengapa aku dilahirkan. Mengapa aku lahir dari celah itu. Mengapa aku tidak bisa menjadi orang normal seperti yang lain."
+"Kau tahu," kata Iris, ketika mereka berjalan pulang dari sekolah itu, "Kiran membuatku berpikir tentang celah itu dengan cara yang berbeda."
 
 Vox menoleh. Ia tidak bisa berbicara — tetapi ia bisa mendengarkan, dan ia telah belajar bahwa ketika Iris berbicara, ia harus mendengarkan dengan seluruh dirinya.
 
@@ -105,7 +101,7 @@ Iris tersenyum — senyum yang kecil, hampir tidak terlihat di cahaya sore, teta
 
 ---
 
-Malam itu, di kamarnya di Heart Garrison, Vox berdiri di depan cermin dan menatap bentuk yang ia pinjam — wajah Iris, bentuk yang terbuat dari ruang kosong.
+Malam itu, di kamar tamu rumah Wren di Hearthhome, Vox berdiri di depan cermin dan menatap bentuk yang ia pinjam — wajah Iris, bentuk yang terbuat dari ruang kosong.
 
 Ia tidak perlu menjadi sesuatu yang lain, pikirnya. Ia tidak perlu belajar bernyanyi seperti yang lain. Ia hanya perlu membiarkan dirinya menjadi apa yang ia adalah.
 
@@ -115,9 +111,9 @@ Dan untuk pertama kalinya, ia tidak mencoba meniru suara orang lain. Ia tidak me
 
 Dan sesuatu keluar.
 
-Bukan suara. Bukan kata-kata. Tetapi nada — nada yang sumbang, nada yang tidak cocok, nada yang tidak pernah dinyanyikan. Nada yang, untuk pertama kalinya dalam seribu tahun, bernyanyi.
+Bukan suara. Bukan kata-kata. Tetapi nada — nada yang sumbang, nada yang tidak cocok, nada yang tidak pernah dinyanyikan. Lebih kuat dari getaran ragu di malam ketujuh; kali ini nada itu bertahan.
 
-Di dalam kamarnya, kepingan perunggu di saku Iris bergetar — dan di dalam getaran itu, Vox mendengar sesuatu yang belum pernah ia dengar sebelumnya: jawaban.
+Di kamar sebelah, kepingan perunggu di saku Iris bergetar — dan melalui getaran yang merambat di dinding rumah Wren itu, Vox mendengar sesuatu yang belum pernah ia dengar sebelumnya: jawaban.
 
 *Kami mendengarmu,* kata getaran itu, tanpa kata-kata. *Dan kami menunggumu.*
 

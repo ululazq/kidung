@@ -5,7 +5,7 @@ chapter: 15
 
 Setelah lagu itu lengkap, dunia tidak berubah dalam semalam.
 
-Tidak ada guntur. Tidak ada cahaya yang menyilaukan. Tidak ada yang bisa dilihat oleh mata — kecuali oleh mereka yang bisa melihat, dan oleh mereka yang bisa mendengar. Tetapi ada sesuatu yang berubah: di seluruh Auren, orang-orang yang tidak muat mulai merasa seperti mereka memiliki tempat.
+Tidak ada guntur. Tidak ada cahaya yang menyilaukan. Tidak ada yang bisa dilihat oleh mata — kecuali oleh mereka yang bisa melihat, dan oleh mereka yang bisa mendengar. Tetapi dalam hari-hari berikutnya, laporan mulai tiba kepada Iris dari seluruh Auren: orang-orang yang tidak muat mulai merasa seperti mereka memiliki tempat.
 
 Di Rimbor, seorang lelaki muda yang Kindling-nya gagal bangun di pagi hari dan menemukan bahwa angka di atas kepalanya — yang selama ini tidak ada — telah digantikan oleh sesuatu yang lain: bukan angka, tetapi ruang. Ruang yang tenang, ruang yang nyata, ruang yang membuatnya merasa seperti ia akhirnya menjadi bagian dari dunia ini.
 
@@ -23,11 +23,11 @@ Mereka kembali ke Heart Garrison pada hari kelima belas.
 
 Perjalanan itu berbeda dari perjalanan sebelumnya. Tidak ada yang menatap mereka dengan curiga. Tidak ada yang berhenti di tengah jalan untuk menatap dua hal yang tidak muat. Orang-orang tersenyum pada mereka — bukan karena mereka mengenali Iris atau Vox, tetapi karena ada sesuatu yang berbeda di udara, sesuatu yang menyerupai lagu yang utuh.
 
-"Kau tahu," kata Iris, ketika mereka berjalan melewati gerbang Heart Garrison, "ketika aku masih kecil, aku selalu bertanya-tanya mengapa aku dilahirkan. Mengapa aku lahir dari celah itu. Mengapa aku tidak bisa menjadi orang normal seperti yang lain. Aku selalu berpikir bahwa ada sesuatu yang salah dengan diriku."
+"Kau tahu," kata Iris, ketika mereka berjalan melewati gerbang Heart Garrison, "celah itu bukan lagi tempatku bersembunyi. Ia tempatku berdiri."
 
-Vox menoleh. Ia tidak bisa berbicara — tidak dengan kata-kata — tetapi ia bisa mendengarkan, dan Iris telah belajar bahwa ketika ia berbicara, Vox mendengarkan dengan seluruh dirinya.
+Vox menoleh. Kata-kata masih datang perlahan baginya, tetapi ia bisa mendengarkan, dan Iris telah belajar bahwa ketika ia berbicara, Vox mendengarkan dengan seluruh dirinya.
 
-"Tetapi sekarang aku tahu," kata Iris. "Aku lahir dari celah itu karena lagu itu membutuhkan seseorang yang bisa berdiri di celah itu. Seseorang yang bisa melihat kedua sisi. Seseorang yang bisa menjadi jembatan. Dan aku lahir untuk bisa melihatmu — dan untuk bisa membawamu pulang."
+"Dan kau," kata Iris, "tidak lagi harus meminjam wajah siapa pun untuk pulang."
 
 Vox mengulurkan tangannya — tangan yang terbuat dari ruang kosong, tangan yang telah belajar menjadi nyata — dan Iris mengambilnya.
 
@@ -55,7 +55,7 @@ Iris menatapnya lama. "Kau tidak harus melakukan itu."
 
 "Kita akan lihat," kata Verak. "Kita akan menulisnya bersama. Kau — anak dari celah, yang bisa melihat kedua sisi. Aku — orang yang menulis aturan yang membuang mereka. Dan Vox — yang sumbang, yang telah mengajari kita bahwa lagu yang utuh membutuhkan ruang untuk yang tidak muat." Ia menatap Iris dan Vox. "Kita akan menulis dunia yang baru. Bersama-sama."
 
-Mereka menulisnya di Forge, di Durvahl, dengan Gren yang menjaga mesin-mesin itu dan Verak yang membuka gulungan-gulungan yang telah ia simpan selama seribu tahun.
+Seminggu kemudian, mereka menulisnya di Forge, di Durvahl, dengan Gren yang menjaga mesin-mesin itu dan Verak yang membuka gulungan-gulungan yang telah ia simpan selama seribu tahun.
 
 "Ruang kosong," kata Verak, menunjuk ke ruang-ruang kosong di dalam aturan itu. "Ini adalah tempat-tempat di mana yang dibuang seharusnya ditulis. Kami tidak pernah tahu bagaimana menuliskannya — kami tidak pernah tahu bagaimana menuliskannya ke dalam aturan yang bisa kami kendalikan. Jadi kami meninggalkannya kosong. Dan sekarang, untuk pertama kalinya, kami akan mengisinya."
 
@@ -67,9 +67,9 @@ Dan ketika Verak menulis kata-kata itu, di Forge di Durvahl, mesin-mesin itu ber
 
 ---
 
-Mereka pulang pada hari kelima belas.
+Tetapi sebelum perjalanan ke Forge itu, pada hari kelima belas, ada satu kepulangan terakhir.
 
-Bukan satu per satu. Tidak dengan teriakan atau tangisan. Tetapi dalam keheningan — keheningan yang penuh dengan kehadiran, keheningan yang penuh dengan harapan. Ribuan kehadiran yang tidak bisa dilihat oleh siapa pun kecuali Iris, yang tidak bisa didengar oleh siapa pun kecuali Wren — tetapi yang sekarang, untuk pertama kalinya, bisa bernyanyi.
+The Unheard telah menyeberang di Ruins of the Vael, satu per satu, ketika lagu itu lengkap. Sani tidak ikut menyeberang saat itu; ia tinggal di sisi luar sampai nada terakhir lewat, memastikan tidak ada yang tertinggal. Baru pada hari kelima belas ia sendiri melangkah melalui pintu yang terbuka.
 
 Wren berdiri di gerbang Heart Garrison, dan ia mendengarkan mereka pulang. Ia mendengar ribuan nada yang sumbang mengalir ke dalam lagu itu, satu per satu, seperti sungai-sungai kecil yang akhirnya menemukan laut. Dan di antara mereka semua, ada satu yang berbeda — satu yang tidak bernyanyi seperti yang lain, satu yang telah menunggu lebih lama daripada siapa pun.
 
@@ -87,17 +87,19 @@ Sani menatap langit — langit yang sama dengan langit yang telah ia lihat di si
 
 "Menunggu adalah bagian dari pulang," kata Wren. "Seseorang harus menunggu. Seseorang harus percaya bahwa mereka akan datang. Dan kau — kau telah menunggu lebih lama daripada siapa pun."
 
+Dari arah desa, langkah pelan mendekat. Osha berhenti beberapa langkah dari gerbang, menatap adiknya yang telah pergi lima puluh tahun lalu. Untuk sesaat tidak ada yang berbicara. Lalu Osha mengulurkan tangan yang gemetar, dan Sani menyambutnya. "Kau memegang kepingan itu," kata Sani. "Tiga puluh tahun," kata Osha. "Lalu kuberikan pada Wren. Maaf aku tidak bisa memegangnya lebih lama." Sani menggeleng. "Kau memegangnya cukup lama, Kak. Cukup sampai ia menemukan jalannya."
+
 ---
 
-Malam itu, di rumah Wren, Iris dan Vox duduk di beranda, menatap bintang-bintang.
+Malam itu, di rumah Wren di Hearthhome, Iris dan Vox duduk di beranda, menatap bintang-bintang.
 
 "Aku ingin menunjukkan sesuatu kepadamu," kata Iris.
 
-Ia mengulurkan tangannya — dan di telapak tangannya, untuk pertama kalinya, ada sesuatu yang belum pernah ada sebelumnya: sebuah angka. Bukan angka yang besar. Bukan angka yang penting. Tetapi angka yang kecil, sederhana, yang berdenyut dengan cahaya yang pelan: **Liminal**.
+Di atas kepalanya, untuk pertama kalinya, ada sesuatu yang belum pernah ada sebelumnya — bukan angka, bukan tier, melainkan satu kata yang berdenyut dengan cahaya yang pelan: **Liminal**.
 
-"Angkaku berhenti bergetar," kata Iris. "Ketika lagu itu lengkap, angkaku berhenti bergetar. Dan ketika ia berhenti, ia tidak menjadi angka yang normal. Ia menjadi ini." Ia menatap tangannya. "Liminal. Itu bukan angka. Itu bukan level. Itu adalah... ruang. Ruang di antara dua sisi. Class yang tidak pernah ada sebelumnya."
+"Angkaku berhenti bergetar," kata Iris. "Ketika lagu itu lengkap, angkaku berhenti bergetar. Dan ketika ia berhenti, ia tidak menjadi angka yang normal. Ia menjadi ini." Ia menunjuk kata itu. "Liminal. Itu bukan angka. Itu bukan level. Itu adalah... ruang. Ruang di antara dua sisi. Class yang tidak pernah ada sebelumnya."
 
-Vox menatap angka itu. Ia tidak bisa berbicara — tetapi ia bisa merasakan, dan apa yang ia rasakan membuatnya berhenti: bukan kebingungan, tetapi pemahaman. Iris bukan lagi anak dari celah yang tidak muat. Iris adalah Liminal — orang yang berdiri di celah itu dengan sengaja, orang yang menjadi jembatan antara dua sisi, orang yang telah menemukan tempatnya di dunia yang akhirnya memiliki ruang untuknya.
+Vox menatap kata itu lama. Iris bisa melihat pemahaman di wajah barunya — wajahnya sendiri. Ia bukan lagi anak dari celah yang tidak muat. Ia adalah Liminal — orang yang berdiri di celah itu dengan sengaja, orang yang menjadi jembatan antara dua sisi.
 
 "Liminal," ulang Iris, dan ia tersenyum — senyum yang kecil, hampir tidak terlihat di cahaya bintang, tetapi nyata. "Aku suka itu. Ia terdengar seperti sesuatu yang sedang menunggu untuk menjadi sesuatu yang lain."
 
@@ -107,19 +109,11 @@ Di kejauhan, di Ruins of the Vael, Sang Penyanyi bernyanyi.
 
 Bukan dengan sembilan nada. Bukan dengan keheningan. Tetapi dengan segalanya — sembilan nada, keheningan, dan sumbang — lagu yang akhirnya, sungguh-sungguh, lengkap. Dan di dalam lagu itu, untuk pertama kalinya, tidak ada yang dibuang.
 
-Di sisi lain dari lagu itu, di tempat yang telah kosong selama seribu tahun, sesuatu bergerak.
-
-Bukan yang dibuang. Bukan yang tidak bernyanyi. Tetapi sesuatu yang lain — sesuatu yang telah pergi lama sekali, sesuatu yang telah mendengar lagu itu dari kejauhan, sesuatu yang telah menunggu untuk kembali.
-
-Vael.
-
-Mereka mendengar lagu yang selesai. Mereka mendengar keheningan. Mereka mendengar sumbang. Dan untuk pertama kalinya dalam seribu tahun, mereka mulai kembali.
-
 Di beranda rumah Wren, Iris menatap bintang-bintang, dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya: kedamaian.
 
-"Kau tahu," katanya pelan, kepada Vox yang duduk di sampingnya, "ketika aku masih kecil, aku selalu bertanya-tanya mengapa aku dilahirkan. Mengapa aku lahir dari celah itu. Dan sekarang aku tahu: aku dilahirkan untuk menjadi jembatan. Aku dilahirkan untuk bisa melihatmu. Aku dilahirkan untuk membawamu pulang."
+"Kita berdiri di sisi yang sama sekarang," katanya pelan, kepada Vox yang duduk di sampingnya.
 
-Vox menatapnya lama. Dan untuk pertama kalinya, di dalam ruang kosong yang menjadi dirinya, ada sesuatu yang menyerupai jawaban: *dan aku dilahirkan untuk bisa ditemukan olehmu.*
+"Sisi yang sama," kata Vox, perlahan, seperti orang yang masih belajar menaruh kata-kata di mulutnya. "Akhirnya."
 
 Iris tersenyum — dan untuk pertama kalinya, di dalam lagu yang lengkap itu, dua hal yang tidak muat tidak lagi saling menatap dari dua sisi.
 

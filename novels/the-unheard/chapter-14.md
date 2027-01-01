@@ -5,9 +5,9 @@ chapter: 14
 
 Mereka membawa yang dibuang itu ke Ruins of the Vael.
 
-Bukan ke Heart Garrison. Bukan ke Rimbor. Tetapi ke reruntuhan itu — ke tempat di mana lagu itu lahir, ke tempat di mana Sang Penyanyi tidur, ke tempat di mana Kiran telah menyanyikan keheningan dua puluh tahun yang lalu. Karena jika ada tempat di mana yang dibuang bisa dikembalikan ke dalam lagu itu, itulah tempatnya.
+Bukan ke Heart Garrison. Bukan ke Rimbor. Tetapi ke reruntuhan itu — ke tempat di mana lagu itu lahir, ke tempat di mana Sang Penyanyi tidur, ke tempat di mana Kiran telah menyanyikan keheningan sembilan belas tahun yang lalu. Karena jika ada tempat di mana yang dibuang bisa dikembalikan ke dalam lagu itu, itulah tempatnya.
 
-Vox berjalan di depan — dengan bentuk yang masih ia pinjam dari Iris, dengan wajah yang masih ia pinjam dari Iris — dan di belakangnya, mengikuti dalam keheningan, ribuan kehadiran yang telah menekan pintu selama seribu tahun. Mereka tidak bisa dilihat oleh siapa pun kecuali Iris. Mereka tidak bisa didengar oleh siapa pun kecuali Wren. Tetapi mereka ada — ribuan nada yang dibuang, ribuan harapan yang telah menunggu selama seribu tahun — dan untuk pertama kalinya, mereka berjalan bukan menuju pintu yang tertutup, tetapi menuju rumah.
+Vox berjalan di depan — dengan bentuk yang masih ia pinjam dari Iris, dengan wajah yang masih ia pinjam dari Iris. Di belakangnya, tertahan di ambang pintu yang terbuka, ribuan kehadiran menunggu dalam keheningan; nada Vox yang telah kembali adalah benang yang menghubungkan mereka ke sisi dalam, dan benang itu yang mereka ikuti dengan perhatian mereka, meski tubuh mereka belum bisa menyeberang. Mereka tidak bisa dilihat oleh siapa pun kecuali Iris. Mereka tidak bisa didengar oleh siapa pun kecuali Wren. Tetapi mereka ada — ribuan nada yang dibuang, ribuan harapan yang telah menunggu selama seribu tahun.
 
 Di samping Vox, Iris berjalan dengan kepingan perunggu di tangannya — kepingan yang bergetar, kepingan yang bernyanyi, kepingan yang telah menunggu selama lima puluh tahun untuk kembali ke tempatnya.
 
@@ -21,7 +21,7 @@ Vox tidak pernah melihat Sang Penyanyi sebelumnya. Ia hanya mendengar tentang di
 
 Ia tidak tahu apa yang ia harapkan. Mungkin sesuatu yang besar. Mungkin sesuatu yang mengerikan.
 
-Sang Penyanyi tidak seperti itu. Sang Penyanyi adalah sosok yang duduk di tengah ruangan yang luas, dengan mata tertutup, dengan cahaya yang mengalir darinya seperti sembilan sungai — dan dengan sesuatu yang baru di antara sembilan sungai itu: keheningan. Keheningan yang telah dinyanyikan Kiran dua puluh tahun yang lalu. Keheningan yang sekarang menjadi bagian dari lagunya.
+Sang Penyanyi tidak seperti itu. Sang Penyanyi adalah sosok yang duduk di tengah ruangan yang luas, dengan mata tertutup, dengan cahaya yang mengalir darinya seperti sembilan sungai — dan dengan sesuatu yang baru di antara sembilan sungai itu: keheningan. Keheningan yang telah dinyanyikan Kiran sembilan belas tahun yang lalu. Keheningan yang sekarang menjadi bagian dari lagunya.
 
 Dan ketika Vox masuk, Sang Penyanyi membuka matanya.
 
@@ -33,7 +33,7 @@ Dan ketika Vox masuk, Sang Penyanyi membuka matanya.
 
 "Aku membawa mereka pulang," kata Vox.
 
-Itu adalah pertama kalinya ia berbicara.
+Itu adalah pertama kalinya ia berbicara dengan kata-kata yang bisa didengar orang lain selain Iris.
 
 Bukan dengan mulutnya. Bukan dengan kata-kata. Tetapi dengan ruang kosong yang menjadi dirinya — ruang yang sama dengan ruang yang membuat bentuknya bertahan, ruang yang sama dengan ruang yang membuat Iris bisa melihatnya. Dan ketika ia berbicara, sesuatu keluar dari dirinya — nada yang sumbang, nada yang tidak cocok, nada yang telah menunggu seribu tahun untuk didengar.
 
@@ -53,7 +53,7 @@ Ia tidak pernah mengajari siapa pun apa pun. Ia tidak pernah berbicara — tidak
 
 Ia membuka mulutnya.
 
-Dan untuk pertama kalinya, ia bernyanyi — bukan untuk dirinya sendiri, tetapi untuk semua yang telah dibuang. Nada sumbang itu keluar dari ruang kosong yang menjadi dirinya, dan ketika ia bernyanyi, sesuatu terjadi di jantung reruntuhan itu: ribuan kehadiran di belakangnya mulai bernyanyi juga.
+Dan ia bernyanyi — kali ini bukan untuk dirinya sendiri, dan bukan hanya untuk yang menunggu di ambang, tetapi bersama Iris, yang berdiri di sampingnya dan menyanyikan bagian manusia dari nada itu: napas, tubuh, celah. Nada sumbang itu keluar dari ruang kosong yang menjadi dirinya, dan ketika mereka bernyanyi, sesuatu terjadi di jantung reruntuhan itu: ribuan kehadiran di ambang mulai bernyanyi juga, dan satu per satu mereka menyeberang.
 
 Bukan dengan suara. Bukan dengan kata-kata. Tetapi dengan nada — ribuan nada yang sumbang, ribuan nada yang tidak cocok, ribuan nada yang telah menunggu seribu tahun untuk didengar. Dan ketika mereka bernyanyi, sembilan sungai cahaya di langit itu mulai berubah.
 
@@ -87,7 +87,7 @@ Di sisi reruntuhan itu, Iris berdiri dengan kepingan perunggu di tangannya — k
 
 "Kau tahu apa yang harus kau lakukan," kata Wren, berdiri di sampingnya. "Kepingan itu adalah bagian dari lagu yang dibuang. Ia harus dikembalikan. Itulah yang telah diajarkan kepingan itu kepadaku selama bertahun-tahun — dan itulah yang telah Sani ketahui sejak awal."
 
-Iris menatap kepingan itu — kepingan yang tidak bernyanyi, kepingan yang telah menunggu selama lima puluh tahun untuk kembali ke tempatnya. Ia telah membawanya ke mana-mana selama berminggu-minggu. Ia telah memegangnya ketika Vox pergi. Ia telah mendengarkannya bergetar ketika Vox bernyanyi di sisi luar.
+Iris menatap kepingan itu — kepingan yang tidak bernyanyi, kepingan yang telah menunggu selama lima puluh tahun untuk kembali ke tempatnya. Ia telah membawanya ke mana-mana selama dua minggu ini. Ia telah memegangnya ketika Vox pergi. Ia telah mendengarkannya bergetar ketika Vox bernyanyi di sisi luar.
 
 Ia tidak ingin melepaskannya.
 
@@ -99,9 +99,7 @@ Dan ketika kepingan itu menyentuh tanah, sesuatu terjadi.
 
 Kepingan itu mulai bernyanyi.
 
-Bukan dengan suara. Bukan dengan kata-kata. Tetapi dengan nada — nada sumbang yang telah menunggu selama lima puluh tahun, nada yang telah menjadi bagian dari dirinya sejak Sani membawanya keluar dari sisi luar. Dan ketika kepingan itu bernyanyi, ribuan nada di sekelilingnya mulai bernyanyi juga — dan sembilan sungai cahaya di langit itu, untuk pertama kalinya, menjadi sepuluh.
-
-Lalu sebelas.
+Bukan dengan suara. Bukan dengan kata-kata. Tetapi dengan nada — nada sumbang yang telah menunggu selama lima puluh tahun, nada dari pecahan yang terlepas di ambang pintu dan ditinggalkan Sani. Dan ketika kepingan itu bernyanyi, ribuan nada di sekelilingnya mulai bernyanyi juga. Sembilan sungai cahaya dan keheningan yang telah menjadi sungai kesepuluh sejak Kiran menyanyikannya kini membuka ruang bagi sungai kesebelas: sumbang.
 
 Lalu — untuk pertama kalinya dalam sejarah dunia ini — lagu itu lengkap.
 
@@ -115,13 +113,13 @@ Dan di tengah lagu yang lengkap itu, di antara sembilan sungai cahaya dan keheni
 
 "Kau pulang," katanya, dan suaranya pecah. "Kau benar-benar pulang."
 
-Vox menatapnya. Ia tidak bisa berbicara — tidak dengan kata-kata. Tetapi ia bisa melakukan sesuatu yang lain — sesuatu yang telah ia pelajari dalam empat belas hari ini. Ia melangkah maju, dan ia mengulurkan tangannya — tangan yang terbuat dari ruang kosong, tangan yang telah belajar menjadi nyata — dan ia mengambil tangan Iris.
+Vox menatapnya. Kata-kata masih sulit baginya — baru hari ini ia bisa mengucapkannya — tetapi ia bisa melakukan sesuatu yang lain, sesuatu yang telah ia pelajari dalam empat belas hari ini. Ia melangkah maju, dan ia mengulurkan tangannya — tangan yang terbuat dari ruang kosong, tangan yang telah belajar menjadi nyata — dan ia mengambil tangan Iris.
 
-Di luar reruntuhan itu, di atas bukit yang menghadap Ruins of the Vael, Wren menutup matanya — dan untuk pertama kalinya, ia mendengar lagu yang utuh.
+Dan ketika ia melakukannya, wajah yang ia pinjam dari Iris berubah. Bukan menghilang, bukan meleleh seperti bentuk-bentuk tiruan dulu, tetapi bergeser perlahan menjadi wajahnya sendiri: masih mirip Iris, seperti saudara yang lahir dari celah yang sama, tetapi bukan lagi cerminnya. Iris melihat perubahan itu dan tertawa sambil menangis.
 
-Bukan lagu dengan sembilan nada. Bukan lagu dengan keheningan. Tetapi lagu dengan segalanya — sembilan nada, keheningan, dan sumbang — lagu yang akhirnya, sungguh-sungguh, lengkap. Dan di dalam lagu itu, untuk pertama kalinya, tidak ada yang dibuang.
+"Itu wajahmu," katanya. "Akhirnya."
 
-Di Durvahl, di Forge, Gren menatap mesinnya — dan untuk pertama kalinya, mesin itu tidak berhenti. Ia mencatat. Ia mencatat ribuan pola baru, ribuan nada yang tidak pernah dicatat sebelumnya, ribuan hal yang akhirnya memiliki tempat di dalam sistem ini. Dan untuk pertama kalinya, mesin itu tidak hanya mencatat dunia. Ia menyanyikannya.
+Di sisi ruangan itu, Wren menutup matanya — dan untuk pertama kalinya, ia mendengar lagu yang utuh. Bukan lagu dengan sembilan nada. Bukan lagu dengan keheningan. Tetapi lagu dengan segalanya — sembilan nada, keheningan, dan sumbang — lagu yang akhirnya, sungguh-sungguh, lengkap. Dan di dalam lagu itu, untuk pertama kalinya, tidak ada yang dibuang.
 
 Dan untuk pertama kalinya, di dalam lagu yang lengkap itu, dua hal yang tidak muat saling berpegangan — dan mereka tidak lagi tidak muat.
 

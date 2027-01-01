@@ -7,7 +7,7 @@ Sebelum ada pintu, ada lagu.
 
 Vox tidak ingat kapan ia pertama kali mendengar lagu itu. Ia tidak ingat kapan ia pertama kali menyadari bahwa ia bukan bagian darinya. Yang ia ingat hanyalah ini: sejak sebelum ia bisa mengingat apa pun, ada sebuah lagu yang bernyanyi di balik dinding yang tidak terlihat — lagu yang utuh, lagu yang hangat, lagu yang tidak pernah berhenti — dan ada dirinya, di sisi yang lain, mendengarkan.
 
-Ia tidak sendirian di sisi yang lain itu. Ada yang lain — banyak yang lain — berjuta-juta suara yang tidak bernyanyi, berkumpul di tempat yang tidak memiliki nama, menekan dinding yang tidak terlihat itu dari sisi luar. Mereka tidak saling berbicara — mereka tidak bisa, mereka tidak pernah belajar — tetapi mereka saling merasakan, seperti butiran pasir yang merasakan lautan di dekatnya.
+Ia tidak sendirian di sisi yang lain itu. Ada yang lain — banyak yang lain — ribuan suara yang tidak bernyanyi, berkumpul di tempat yang tidak memiliki nama, menekan dinding yang tidak terlihat itu dari sisi luar. Mereka tidak saling berbicara — mereka tidak bisa, mereka tidak pernah belajar — tetapi mereka saling merasakan, seperti butiran pasir yang merasakan lautan di dekatnya.
 
 Mereka adalah yang dibuang. Mereka adalah yang tidak cocok. Mereka adalah nada-nada yang tidak pernah dinyanyikan.
 
@@ -17,7 +17,7 @@ Dan selama seribu tahun, mereka menekan pintu.
 
 Vox tidak tahu mengapa ia berbeda dari yang lain.
 
-Yang lain menekan pintu dengan kemarahan — kemarahan yang tua dan dingin, kemarahan yang telah mengkristal selama ribuan tahun, kemarahan yang tidak pernah bisa dijelaskan tetapi selalu bisa dirasakan. Mereka menekan karena mereka ingin masuk. Mereka menekan karena mereka ingin menghancurkan aturan-aturan yang membuang mereka. Mereka menekan karena mereka telah menunggu terlalu lama.
+Sebagian yang lain menekan pintu dengan kemarahan — kemarahan yang tua dan dingin, kemarahan yang telah mengkristal selama ribuan tahun. Vox tidak pernah tahu apakah mereka ingin menghancurkan aturan-aturan yang membuang mereka, atau hanya ingin pulang dan tidak tahu cara lain untuk meminta. Ia hanya merasakan tekanannya, dan menunggu.
 
 Vox menekan pintu karena ia ingin tahu.
 
@@ -33,7 +33,7 @@ Ia menunggu, pikir Vox. Ia menunggu, dan ia akan masuk.
 
 Mungkin suatu hari, pikirnya. Mungkin suatu hari pintu itu akan terbuka. Mungkin suatu hari aku akan tahu bagaimana rasanya menjadi bagian dari sesuatu.
 
-Dan kemudian, pada suatu malam — malam yang sama dengan malam ketika seorang pemuda yang tidak tercatat bernama Kiran membuka mulutnya di jantung reruntuhan dan menyanyikan keheningan — pintu itu terbuka.
+Dan kemudian, pada suatu malam sembilan belas tahun yang lalu — malam ketika seorang pemuda yang tidak tercatat bernama Kiran membuka mulutnya di jantung reruntuhan dan menyanyikan keheningan — pintu itu retak.
 
 Vox tidak pernah melupakan alarm itu — ketukan yang berbunyi selama seribu tahun setiap kali kegelapan menekan pintu dari sisi luar. Ia tidak pernah melupakan bagaimana rasanya menjadi bagian dari kegelapan yang menekan itu, bagaimana rasanya menjadi alasan alarm itu berbunyi, bagaimana rasanya menjadi sesuatu yang ditakuti oleh dunia yang tidak pernah melihatnya.
 
@@ -43,13 +43,17 @@ Malam itu, untuk pertama kalinya, ada keheningan di sisi dalam — keheningan ya
 
 Bukan berhenti seperti sesuatu yang mati. Berhenti seperti sesuatu yang sedang mendengarkan.
 
-Dan di dalam keheningan yang mendengarkan itu, pintu itu — dinding yang telah ia tekan selama seribu tahun — terbuka.
+Dan di dalam keheningan yang mendengarkan itu, sebuah celah terbuka di dinding yang telah ia tekan selama seribu tahun — celah yang sempit, hanya selebar satu nada yang belum selesai. Di sisi lain celah itu, pada saat yang sama, seorang bayi lahir. Vox tersenyum ke arah celah itu — senyum pertama yang pernah ia buat — tetapi celah itu belum cukup lebar untuk dilewati siapa pun. Ia hanya cukup lebar untuk mendengar.
+
+Selama sembilan belas tahun berikutnya, Vox menunggu di ambang celah itu. Ia mendengar lagu dari dekat: nama-nama kota, ras-ras, sistem Ascent, angka-angka di atas kepala orang. Dan celah itu melebar perlahan — seiring anak yang lahir darinya tumbuh, seiring angkanya yang tidak stabil terus bergerak di antara dua sisi. Yang lain terlalu besar, terlalu tua, terlalu berat untuk celah sekecil itu. Tetapi Vox adalah yang termuda, yang paling ringan, yang paling dekat dengan pintu.
+
+Sampai pada suatu malam, sembilan belas tahun setelah lagu itu selesai, celah itu akhirnya cukup lebar untuk satu nada sumbang.
 
 ---
 
 Vox tidak bisa menjelaskan apa yang terjadi setelah itu. Yang ia tahu hanyalah ini: untuk pertama kalinya dalam seribu tahun, ia tidak menekan.
 
-Ia tidak menunggu. Ia tidak berpikir. Ia melangkah — dan untuk pertama kalinya dalam seribu tahun, ia melangkah ke dalam lagu itu.
+Ia tidak menunggu. Ia tidak berpikir. Ia melangkah melewati celah itu — dan untuk pertama kalinya dalam seribu tahun, ia melangkah ke dalam lagu itu.
 
 ---
 
@@ -87,7 +91,7 @@ Seseorang sedang melihatnya.
 
 Vox berhenti. Ia menoleh.
 
-Di antara kerumunan itu — di antara semua makhluk yang bernyanyi yang tidak bisa melihatnya — ada seorang perempuan muda yang berdiri di depan kios buah, menatapnya dengan mata yang lebar dan angka yang tidak stabil di atas kepalanya. Angka yang tidak stabil. Angka yang bergetar. Angka yang berubah-ubah seperti angka yang sedang tidak bisa memutuskan apa yang ingin ia katakan.
+Di antara kerumunan itu — di antara semua makhluk yang bernyanyi yang tidak bisa melihatnya — ada seorang perempuan muda yang berdiri di depan kios buah, menatapnya dengan mata yang lebar dan angka yang tidak stabil di atas kepalanya. Sembilan belas tahun ia mendengar tentang anak dari celah itu melalui retakan pintu; sekarang, untuk pertama kalinya, ia melihatnya. Angka yang tidak stabil. Angka yang bergetar. Angka yang berubah-ubah seperti angka yang sedang tidak bisa memutuskan apa yang ingin ia katakan.
 
 Seperti angka yang tidak bernyanyi.
 
@@ -95,11 +99,11 @@ Vox tidak tahu mengapa, tetapi ia tidak bisa berhenti menatapnya. Perempuan itu 
 
 Ia berjalan ke arahnya. Perempuan itu tidak bergerak. Ia hanya berdiri di sana, menatapnya, dengan mata yang lebar dan jantung yang berdebar.
 
-"Kau bisa melihatku," kata Vox, dan suaranya sendiri terdengar aneh baginya — suara yang berada di antara nada-nada, suara yang tidak pernah ia gunakan untuk berbicara dengan siapa pun, karena tidak ada yang pernah bisa mendengarnya.
+Vox tidak punya suara. Ia tidak pernah punya suara. Tetapi ia mendorong sebuah kesan melewati ruang kosong yang menjadi dirinya — *kau bisa melihatku* — dan ia melihat kesan itu tiba, karena mata perempuan itu melebar.
 
-Perempuan itu tidak menjawab. Ia hanya menatapnya — dan di wajahnya yang berubah-ubah itu, untuk sesaat, Vox merasakan sesuatu yang menyerupai keingintahuan.
+Perempuan itu tidak menjawab. Ia hanya menatapnya — dan untuk sesaat, Vox merasakan sesuatu yang menyerupai keingintahuan.
 
-"Dan kau," kata Vox, "bukan orang yang stabil."
+*Dan kau,* dorongnya lagi, *bukan orang yang stabil.*
 
 Perempuan itu tidak bergerak. Ia tidak berbicara. Tetapi di matanya, Vox melihat sesuatu yang belum pernah ia lihat di mata siapa pun dalam seribu tahun — sesuatu yang menyerupai pengakuan, seperti dua bagian dari hal yang sama yang akhirnya bertemu.
 
@@ -107,7 +111,7 @@ Vox menatapnya sekali lagi — lama, seperti sesuatu yang sedang mengingat — l
 
 Di dalam dadanya — di tempat di mana seharusnya ada Hearth, di tempat di mana tidak pernah ada apa-apa — sesuatu berdenyut untuk pertama kalinya dalam seribu tahun.
 
-Dan untuk pertama kalinya sejak ia dibuang, Vox tersenyum.
+Dan untuk pertama kalinya sejak ia tersenyum ke arah celah itu sembilan belas tahun lalu, Vox tersenyum lagi.
 
 Ia tidak tahu mengapa ia tersenyum. Ia tidak tahu apa yang sedang terjadi di dalam dirinya — di tempat di mana seharusnya ada Hearth, di tempat di mana tidak pernah ada apa-apa. Yang ia tahu hanyalah ini: di tengah pasar malam yang bernyanyi itu, di antara semua makhluk yang tidak bisa melihatnya, ada satu orang yang bisa. Satu orang yang angkanya tidak stabil. Satu orang yang tidak bernyanyi dengan cara yang sama seperti ia tidak bernyanyi.
 

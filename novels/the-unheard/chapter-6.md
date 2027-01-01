@@ -9,7 +9,7 @@ Ia tidak pernah berani. Kepingan perunggu itu — kepingan yang dibawa Iris ke m
 
 "Kau bisa merasakannya, kan?" kata Iris, ketika mereka duduk di tepi kota pada sore hari. "Kepingan itu. Kau bisa merasakannya."
 
-Vox mengangguk. Ia tidak bisa berbicara — ia belum bisa berbicara — tetapi ia telah belajar banyak hal dalam beberapa hari ini. Ia telah belajar bahwa mengangguk berarti ya. Ia telah belajar bahwa menggeleng berarti tidak. Ia telah belajar bahwa ada hal-hal yang bisa dikatakan tanpa kata-kata, dan bahwa Iris — anak dari celah, satu-satunya orang yang bisa melihatnya — selalu mengerti.
+Vox mengangguk. Ia tidak bisa berbicara — ia belum bisa berbicara — tetapi ia telah belajar banyak hal dalam beberapa hari ini. Ia telah belajar bahwa mengangguk berarti ya. Ia telah belajar bahwa menggeleng berarti tidak. Ia telah belajar bahwa ada hal-hal yang bisa dikatakan tanpa kata-kata, dan bahwa Iris — anak dari celah, satu-satunya orang yang bisa melihatnya dengan jelas — selalu mengerti.
 
 "Ia milik Sani," kata Iris, memegang kepingan itu. "Hearthkin yang pergi ke luar sistem lima puluh tahun lalu. Wren memberikannya kepadaku. Ia berkata kepingan ini mungkin bisa menjelaskan siapa dirimu."
 
@@ -17,9 +17,9 @@ Vox menatap kepingan itu. Ia tidak tahu siapa Sani. Ia tidak tahu mengapa keping
 
 ---
 
-Mereka menemukan Osha di Hearthhome.
+Keesokan harinya mereka pergi ke Hearthhome.
 
-Bukan di Rimbor. Bukan di Heart Garrison. Tetapi di Hearthhome — desa Hearthkin yang tenang di antara bukit-bukit hijau, tempat para penjaga-pendengar telah tinggal selama ribuan tahun. Wren yang membawa mereka ke sana, dengan alasan yang tidak pernah ia jelaskan. "Ada seseorang yang harus kau temui," katanya saja. "Seseorang yang telah menunggu untuk bertemu denganmu, Vox."
+Bukan Rimbor. Bukan Heart Garrison. Tetapi Hearthhome — desa Hearthkin yang tenang di antara bukit-bukit hijau, tidak jauh dari Heart Garrison, tempat para penjaga-pendengar telah tinggal selama ribuan tahun. Wren yang membawa mereka ke sana, dengan alasan yang tidak pernah ia jelaskan. "Ada seseorang yang harus kau temui," katanya saja. "Seseorang yang telah menunggu untuk bertemu denganmu, Vox."
 
 Vox tidak tahu apa artinya itu. Ia tidak pernah dikenal oleh siapa pun. Ia adalah nada yang dibuang — ia tidak pernah menjadi bagian dari apa pun.
 
@@ -29,9 +29,9 @@ Mereka menemukan Osha di sebuah rumah kayu di tepi desa, di antara ladang-ladang
 
 Vox tidak bisa bergerak. Ia menatap perempuan tua itu — dan untuk pertama kalinya, ia merasakan sesuatu yang tidak bisa ia jelaskan.
 
-"Siapa dia?" tanya Iris.
+"Siapa dia?" tanya Iris. "Namanya Vox. Aku yang memberinya nama itu kemarin." Osha tidak bisa melihat Vox sejelas Iris — hanya bentuk samar di sampingnya — tetapi matanya berhenti tepat di tempat Vox berdiri.
 
-"Dia adalah yang terakhir," kata Osha, dan akhirnya ia menoleh — dan ketika matanya bertemu dengan Vox, ada sesuatu yang aneh di dalamnya: bukan ketakutan. Bukan kecurigaan. Tetapi sesuatu yang menyerupai pengakuan. "Dia adalah yang terakhir yang dibuang. Yang termuda. Yang paling ingin tahu. Dan yang paling tidak marah."
+"Dia adalah yang terakhir," kata Osha, dan akhirnya ia menoleh — dan ketika matanya bertemu dengan bentuk samar itu, ada sesuatu yang aneh di dalamnya: bukan ketakutan. Bukan kecurigaan. Tetapi sesuatu yang menyerupai pengakuan. "Dia adalah yang terakhir yang dibuang. Yang termuda. Yang paling ingin tahu. Dan yang paling tidak marah."
 
 "Kau mengenalnya?" tanya Iris.
 
@@ -39,11 +39,11 @@ Vox tidak bisa bergerak. Ia menatap perempuan tua itu — dan untuk pertama kali
 
 ---
 
-"Sani pergi ke luar lima puluh tahun yang lalu," kata Osha, dan suaranya pelan dan tua seperti batu. "Ia adalah adikku. Kami tumbuh bersama di desa ini, mendengarkan ketukan itu bersama-sama — ketukan yang telah berbunyi selama seribu tahun, setiap kali kegelapan menekan pintu dari sisi luar. Dan Sani tidak pernah bisa berhenti bertanya: apa yang menekan pintu itu? Apa yang ingin masuk? Apakah itu monster? Apakah itu kegelapan? Apakah itu sesuatu yang harus ditakuti?"
+"Sani pergi ke luar lima puluh tahun yang lalu," kata Osha, dan suaranya pelan dan tua seperti batu. "Ia adalah adikku — lima tahun lebih muda dariku. Aku delapan puluh lima sekarang; ia tiga puluh ketika ia pergi, jadi kalau ia masih hidup, ia delapan puluh. Kami tumbuh bersama di desa ini, mendengarkan ketukan itu bersama-sama — ketukan yang telah berbunyi selama seribu tahun, setiap kali kegelapan menekan pintu dari sisi luar. Dan Sani tidak pernah bisa berhenti bertanya: apa yang menekan pintu itu? Apa yang ingin masuk? Apakah itu monster? Apakah itu kegelapan? Apakah itu sesuatu yang harus ditakuti?"
 
 "Dan ia pergi untuk mencari tahu," kata Iris.
 
-"Ia pergi untuk mencari tahu," kata Osha. "Ia adalah penjaga-pendengar terbaik yang pernah kami miliki. Ia bisa mendengar hal-hal yang tidak bisa didengar siapa pun. Dan ia memutuskan bahwa mendengarkan dari sisi dalam tidak cukup. Ia harus mendengarkan dari sisi luar." Ia menatap langit lama. "Sebelum ia pergi, ia meninggalkan kepingan itu kepadaku. 'Pegang ini,' katanya. 'Ini adalah bagian dari sesuatu yang lebih besar. Dan suatu hari — suatu hari, ketika lagu itu selesai — kepingan ini akan menunjukkan jalannya.'"
+"Ia pergi untuk mencari tahu," kata Osha. "Ia adalah penjaga-pendengar terbaik yang pernah kami miliki. Ia bisa mendengar hal-hal yang tidak bisa didengar siapa pun. Dan ia memutuskan bahwa mendengarkan dari sisi dalam tidak cukup. Ia harus mendengarkan dari sisi luar." Ia menatap langit lama. "Sebelum ia pergi, ia menemukan kepingan itu di ambang pintu — pecahan yang terlepas dari sisi luar, yang tidak bernyanyi seperti benda lain. Ia meninggalkannya kepadaku. 'Pegang ini,' katanya. 'Ini adalah bagian dari sesuatu yang lebih besar. Dan suatu hari — suatu hari, ketika celah itu cukup lebar — kepingan ini akan menunjukkan jalannya.'"
 
 "Dan kau telah memegangnya selama lima puluh tahun," kata Iris.
 
@@ -73,7 +73,7 @@ Ia bukan bagian yang rusak dari lagu itu.
 
 Ia adalah bagian yang tidak muat.
 
-"Aku tidak tahu mengapa Sani membawa kepingan itu keluar dari sisi luar," kata Osha, menatap kepingan di tangan Iris. "Aku tidak tahu mengapa ia berkata kepingan itu akan menunjukkan jalannya pulang. Tetapi aku tahu satu hal: kepingan ini adalah bagian dari sesuatu yang lebih besar. Dan sesuatu yang lebih besar itu — sesuatu yang telah dibuang — sedang menunggu untuk dikembalikan."
+"Aku tidak tahu mengapa kepingan itu terlepas di ambang pintu," kata Osha, menatap kepingan di tangan Iris. "Aku tidak tahu mengapa Sani berkata kepingan itu akan menunjukkan jalannya pulang. Tetapi aku tahu satu hal: kepingan ini adalah bagian dari sesuatu yang lebih besar. Dan sesuatu yang lebih besar itu — sesuatu yang telah dibuang — sedang menunggu untuk dikembalikan."
 
 "Kembali ke mana?" tanya Iris.
 

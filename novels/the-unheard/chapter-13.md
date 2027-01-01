@@ -83,7 +83,7 @@ Malam itu, Iris dan Verak berdiri di gerbang Heart Garrison, di depan pintu yang
 
 "Dan sekarang?" tanya Iris.
 
-"Dan sekarang," kata Verak, "aku tidak tahu apa yang kupikirkan. Aku hanya tahu satu hal: aku tidak bisa hidup dengan ketakutan ini lagi. Aku tidak bisa menjaga pintu ini selama seribu tahun lagi. Aku tidak bisa membuang orang yang kucintai untuk kedua kalinya."
+"Aku tidak bisa hidup dengan ketakutan ini lagi. Aku tidak bisa menjaga pintu ini selama seribu tahun lagi. Aku tidak bisa membuangnya untuk kedua kalinya — nada termuda itu, yang hanya bertanya mengapa."
 
 Ia mengangkat tangannya — tangan yang telah menulis aturan yang membuang mereka, tangan yang telah menutup pintu di wajah mereka, tangan yang telah menjadi kunci selama seribu tahun — dan untuk pertama kalinya, ia mengulurkannya, bukan untuk menutup, tetapi untuk membuka.
 
@@ -103,13 +103,13 @@ Dan di dalam angin itu, ada suara.
 
 *"Vox. Aku di sini."*
 
-Vox melangkah maju. Dan di belakangnya, satu per satu, yang lain mengikuti — ribuan kehadiran, ribuan nada yang dibuang, bergerak menuju pintu yang terbuka itu dengan keheningan yang penuh dengan harapan.
+Vox melangkah maju, melewati ambang itu. Di belakangnya, ribuan kehadiran bergerak menuju pintu yang terbuka — lalu berhenti. Celah yang dibuka Verak cukup lebar untuk satu nada yang telah belajar berbentuk, dan untuk suara yang lain, tetapi belum ada ruang bagi mereka di dalam lagu. Mereka menunggu di ambang, terlihat oleh Iris sebagai keheningan yang penuh dengan kehadiran, terdengar oleh Wren sebagai nada-nada yang tertahan.
 
-Di sisi lain dari pintu itu, Iris berdiri dengan kepingan perunggu di tangannya — kepingan yang bergetar, kepingan yang bernyanyi — dan ia menatap pintu yang terbuka itu, menunggu.
+Di sisi lain dari pintu itu, Iris berdiri dengan kepingan perunggu di tangannya — kepingan yang bergetar, kepingan yang bernyanyi — dan ia menatap Vox yang kembali, dan yang lain yang menunggu di ambangnya.
 
-"Pulanglah," bisiknya. "Pulanglah, Vox. Dan bawalah mereka semua bersamamu."
+"Pulanglah," bisiknya. "Pulanglah, Vox. Dan besok, di Ruins of the Vael, kita akan menyanyikan mereka semua masuk — satu per satu, sampai ada ruang untuk semuanya."
 
-Dan pintu itu terbuka penuh — dan untuk pertama kalinya dalam seribu tahun, yang dibuang bisa melihat rumah.
+Pintu itu terbuka — dan untuk pertama kalinya dalam seribu tahun, yang dibuang bisa melihat rumah, meski belum bisa memasukinya.
 
 Verak berdiri di samping Iris, dengan tangan yang masih terulur, dengan gulungan-gulungan yang masih ia pegang — dan untuk pertama kalinya, ia tidak merasa seperti kunci yang hidup. Ia merasa seperti orang yang akhirnya bisa bernapas.
 

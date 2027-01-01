@@ -65,7 +65,7 @@ Vox mengangguk perlahan. Ia tidak pernah mendengar nama itu — tetapi ia merasa
 
 Vox menatapnya. Ia tidak bisa berbicara. Tetapi di dalam keheningan yang menjadi dirinya, ada sesuatu yang menyerupai jawaban: *ya. aku salah satu dari mereka. dan aku tidak pernah berhenti menjadi salah satu dari mereka.*
 
-"Aku mendengar mereka bangun," kata Wren. "Aku adalah penjaga-pendengar — aku mendengar ketukan itu selama seribu tahun, dan aku tahu perbedaannya. Yang menekan pintu itu sekarang bukan lagi kegelapan yang menunggu. Ia adalah sesuatu yang bangun. Mungkin karena lagu itu selesai. Mungkin karena pintu itu terbuka untuk pertama kalinya dalam seribu tahun. Mungkin karena kau — kau masuk sendirian, Vox. Dan yang lain — The Dissonance dan semua yang bersamanya — masih di sisi luar. Dan sekarang, untuk pertama kalinya, mereka mulai bangun."
+"Aku mendengar mereka bangun," kata Wren. "Aku adalah penjaga-pendengar — aku mendengar ketukan itu sejak kecil, dan aku tahu perbedaannya. Yang menekan pintu itu sekarang bukan lagi kegelapan yang menunggu. Ia adalah sesuatu yang bangun. Mungkin karena celah itu akhirnya cukup lebar untuk satu nada. Mungkin karena kau — kau masuk sendirian, Vox. Dan yang lain — The Dissonance dan semua yang bersamanya — masih di sisi luar. Dan sekarang, untuk pertama kalinya, mereka mulai bangun."
 
 ---
 
@@ -75,15 +75,15 @@ Vox menoleh. Verak berdiri di ambang pintu rumah Wren, dengan mata yang pucat se
 
 "Kau harus memilih, Vox," ulang Verak. "Kau bisa tinggal di sini, di sisi dalam, dengan anak dari celah itu. Kau bisa terus belajar menjadi orang. Kau bisa terus berpura-pura bahwa kau bukan salah satu dari yang dibuang. Atau kau bisa kembali — kembali ke sisi luar, kembali kepada yang lain, dan membantu mereka sebelum The Dissonance menghancurkan pintu itu."
 
-"Aku tidak bisa membiarkan itu terjadi," kata Iris, dan suaranya bergetar tetapi mantap. "Jika The Dissonance masuk, ia akan menghancurkan segalanya. Ia tidak ingin pulang — ia ingin menghancurkan aturan yang membuangnya."
+"Aku tidak bisa membiarkan itu terjadi," kata Iris, dan suaranya bergetar tetapi mantap. "Jika The Dissonance masuk, ia mungkin menghancurkan segalanya. Ia mungkin tidak ingin pulang — ia mungkin ingin menghancurkan aturan yang membuangnya."
 
 "Kau tidak tahu itu," kata Verak.
 
-"Aku tahu," kata Iris. "Kau sendiri yang berkata: yang paling tua menekan dengan kepastian, bukan harapan. Kepastian untuk menghancurkan. Kepastian untuk membalas. Dan jika ia masuk, ia tidak akan berhenti sampai tidak ada yang tersisa dari aturan yang membuangnya."
+"Aku tidak tahu," kata Iris. "Tidak ada dari kita yang tahu. Itulah yang menakutkan. Tekanan itu terasa seperti kepastian, bukan harapan — dan aku tidak tahu kepastian untuk apa."
 
 Verak menatapnya lama. Lalu ia menoleh ke arah Vox — dan untuk pertama kalinya, ada sesuatu yang lain di matanya yang pucat itu: bukan kecurigaan. Tetapi pertanyaan.
 
-"Kau," katanya pelan. "Kau yang termuda. Kau yang paling ingin tahu. Kau yang masuk lebih dulu karena kau paling dekat dengan pintu. Kau yang telah melihat dunia yang membuang kita — dan kau yang memilih untuk tinggal." Ia menatap Vox lama. "Ceritakan kepadaku, Vox. Apa yang kau lihat di dunia ini yang membuatmu ingin tinggal?"
+"Kau," katanya pelan. "Kau yang termuda. Kau yang paling ingin tahu. Kau yang masuk lebih dulu karena kau paling dekat dengan pintu dan paling ringan untuk celahnya. Kau yang telah melihat dunia yang membuangmu — dan kau yang memilih untuk tinggal." Ia menatap Vox lama. "Ceritakan kepadaku, Vox. Apa yang kau lihat di dunia ini yang membuatmu ingin tinggal?"
 
 Vox menatapnya. Ia tidak bisa berbicara. Tetapi ia bisa melakukan sesuatu yang lain — sesuatu yang telah ia pelajari dalam tujuh hari ini. Ia menoleh ke arah Iris — anak dari celah, satu-satunya orang yang bisa melihatnya, satu-satunya orang yang tidak pernah takut padanya — dan ia mengulurkan tangannya.
 
@@ -111,7 +111,7 @@ Dan sesuatu keluar.
 
 Bukan suara. Bukan kata-kata. Tetapi sesuatu yang menyerupai getaran, sesuatu yang menyerupai nada — nada yang sumbang, nada yang tidak cocok, nada yang tidak pernah dinyanyikan. Ia tidak bisa mendengarnya dengan telinganya. Tetapi ia bisa merasakannya.
 
-Untuk pertama kalinya dalam seribu tahun, Vox bernyanyi.
+Untuk pertama kalinya dalam seribu tahun, Vox mengeluarkan nada — pelan, ragu, belum bernyanyi sungguhan, tetapi nyata.
 
 ---
 

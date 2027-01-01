@@ -5,7 +5,7 @@ chapter: 12
 
 Sisi luar tidak berubah.
 
-Vox tidak tahu apa yang ia harapkan. Mungkin ia berharap sisi luar akan terasa berbeda setelah ia melihat sisi dalam. Mungkin ia berharap ia akan melihatnya dengan mata yang baru, dengan pemahaman yang baru. Tetapi sisi luar sama seperti yang ia tinggalkan sepuluh hari yang lalu: keheningan yang penuh dengan tekanan, keheningan yang penuh dengan kehadiran, keheningan yang tidak pernah bernyanyi.
+Vox tidak tahu apa yang ia harapkan. Mungkin ia berharap sisi luar akan terasa berbeda setelah ia melihat sisi dalam. Mungkin ia berharap ia akan melihatnya dengan mata yang baru, dengan pemahaman yang baru. Tetapi sisi luar sama seperti yang ia tinggalkan sebelas hari yang lalu: keheningan yang penuh dengan tekanan, keheningan yang penuh dengan kehadiran, keheningan yang tidak pernah bernyanyi.
 
 Ia berdiri di tengah keheningan itu — dengan bentuk yang masih ia pinjam dari Iris, dengan wajah yang masih ia pinjam dari Iris — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan di sisi luar: kesepian.
 
@@ -55,7 +55,7 @@ Vox menoleh. Di tengah keheningan yang penuh dengan tekanan itu, ada sesuatu yan
 
 *"Vox. Kau bisa mendengarku, kan?"*
 
-Vox tidak bisa mempercayainya. Ia mengenali suara itu — ia telah mendengarnya selama sepuluh hari di sisi dalam, ia telah belajar mencintainya di sisi dalam.
+Vox tidak bisa mempercayainya. Ia mengenali suara itu — ia telah mendengarnya selama sebelas hari di sisi dalam, ia telah belajar mencintainya di sisi dalam.
 
 *"Iris?"* — kata itu tidak keluar dari mulutnya. Ia tidak bisa berbicara. Tetapi ia mencoba — dengan seluruh ruang kosong yang menjadi dirinya, ia mencoba.
 
@@ -65,9 +65,9 @@ Vox berdiri di tengah keheningan itu, dan untuk pertama kalinya sejak pintu itu 
 
 *"Bagaimana kau bisa mendengarku?"* — ia tidak bisa berbicara, tetapi ia mencoba — dengan seluruh ruang kosong yang menjadi dirinya, ia mencoba mengirimkan pertanyaan itu melalui keheningan.
 
-*"Kepingan itu,"* kata Iris. *"Kepingan perunggu yang diberikan Sani kepadaku. Ia bergetar ketika kau bernyanyi. Aku tidak tahu bagaimana — aku tidak tahu mengapa — tetapi setiap kali kau mencoba bernyanyi di sisi luar, kepingan ini bergetar, dan aku bisa merasakannya. Aku bisa merasakanmu.*"
+*"Kepingan itu,"* kata Iris. *"Kepingan perunggu yang ditinggalkan Sani dan diberikan Wren kepadaku. Ia bergetar ketika kau bernyanyi. Aku tidak tahu bagaimana — aku tidak tahu mengapa — tetapi setiap kali kau mencoba bernyanyi di sisi luar, kepingan ini bergetar, dan aku bisa merasakannya. Aku bisa merasakanmu.*"
 
-Vox menatap keheningan itu. Ia tidak pernah tahu bahwa kepingan itu bisa melakukan itu. Ia tidak pernah tahu bahwa kepingan itu terhubung dengannya dengan cara itu. Tetapi sekarang ia tahu — dan untuk pertama kalinya, ia memahami mengapa Sani membawa kepingan itu keluar dari sisi luar lima puluh tahun yang lalu.
+Vox menatap keheningan itu. Ia tidak pernah tahu bahwa kepingan itu bisa melakukan itu. Ia tidak pernah tahu bahwa kepingan itu terhubung dengannya dengan cara itu. Tetapi sekarang ia tahu — dan untuk pertama kalinya, ia memahami mengapa Sani meninggalkan kepingan pecahan dari ambang pintu itu lima puluh tahun yang lalu.
 
 Bukan sebagai pengingat.
 
@@ -81,7 +81,7 @@ Vox menatapnya. Ia tidak bisa berbicara — tetapi ia bisa merasakan, dan apa ya
 
 *"Kau harus kembali ke dalam,"* kata Sani.
 
-Vox menoleh. Sani berdiri di sampingnya — bukan Sani yang ia kenal, bukan Sani yang tua di beranda rumahnya, tetapi Sani yang berbeda, Sani yang lebih muda, Sani yang telah pergi ke sisi luar lima puluh tahun yang lalu dan tidak pernah kembali.
+Vox menoleh. Sani berdiri di sampingnya — Vox belum pernah bertemu dengannya; yang pernah ia lihat di beranda itu adalah Osha, kakaknya. Sani tampak lebih muda dari delapan puluh tahun yang seharusnya ia miliki, seolah sisi luar menahan waktu pada dirinya, tetapi matanya adalah mata perempuan yang telah mendengarkan selama lima puluh tahun.
 
 *"Aku telah berada di sisi luar ini selama lima puluh tahun,"* kata Sani. *"Aku telah berbicara dengan mereka. Aku telah mendengarkan mereka. Aku telah belajar bahasa mereka — bahasa keheningan, bahasa tekanan, bahasa yang tidak pernah bernyanyi. Dan aku tahu satu hal: mereka tidak ingin menghancurkan dunia di dalam. Mereka ingin pulang."*
 
@@ -117,8 +117,8 @@ Bukan karena takut.
 
 Karena bernyanyi.
 
-Vox membuka mulutnya di tengah keheningan itu, dan untuk pertama kalinya, ia bernyanyi — bukan untuk dirinya sendiri, tetapi untuk semua yang telah dibuang. Dan di sisi lain dari pintu itu, Iris menutup matanya, dan ia mendengarkan.
+Vox membuka mulutnya di tengah keheningan itu, dan untuk pertama kalinya, ia bernyanyi untuk yang lain — bukan untuk dirinya sendiri, tetapi untuk semua yang telah dibuang. Dan jauh di sisi lain pintu itu, yang hanya bisa ia rasakan melalui kepingan, Iris mendengarkan.
 
-*"Aku di sini,"* bisiknya, kepada keheningan itu. *"Dan aku tidak akan menyerah. Aku akan membawamu pulang."*
+*"Aku di sini,"* datang kesan itu, tipis seperti benang. *"Dan aku tidak akan menyerah. Aku akan membawamu pulang."*
 
 Dan di dalam keheningan yang penuh dengan tekanan itu, untuk pertama kalinya, ada sesuatu yang menyerupai harapan.

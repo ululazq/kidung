@@ -5,11 +5,11 @@ chapter: 11
 
 Verak menutup pintu itu pada malam kesebelas — dan tidak ada yang bisa menghentikannya.
 
-Ia menunggu sampai malam, ketika Heart Garrison sepi dan hanya bintang-bintang yang tersisa. Ia menunggu sampai Iris dan Vox tertidur — sampai kepingan perunggu di saku Iris berhenti bergetar, sampai tidak ada yang tersadar. Dan kemudian, di gerbang Heart Garrison, di tempat di mana pintu yang tidak terlihat itu bergetar pelan di bawah tekanan The Dissonance, Verak berdiri dan mengangkat tangannya.
+Ia menunggu sampai malam, ketika Heart Garrison sepi dan hanya bintang-bintang yang tersisa. Ia menunggu sampai Iris dan Vox tertidur di rumah Wren di Hearthhome, tidak jauh dari gerbang itu — sampai kepingan perunggu di saku Iris berhenti bergetar, sampai tidak ada yang tersadar. Dan kemudian, di gerbang Heart Garrison, di tempat di mana pintu yang tidak terlihat itu bergetar pelan di bawah tekanan The Dissonance, Verak berdiri dan mengangkat tangannya.
 
 Ia tidak menggunakan kekuatan. Ia tidak menggunakan sihir. Ia menggunakan sesuatu yang lebih tua, lebih dalam, lebih berat: ia menggunakan aturan.
 
-"Aturan yang kutulis," bisiknya, kepada pintu yang tidak terlihat itu. "Aturan yang membuang kalian. Aturan yang kujaga selama seribu tahun. Aturan yang akan kututup selamanya."
+"Aturan yang kujaga," bisiknya, kepada pintu yang tidak terlihat itu. "Aturan yang membuang kalian. Aturan yang kujaga selama seribu tahun. Aturan yang akan kututup selamanya."
 
 Dan pintu itu mulai menutup.
 
@@ -51,7 +51,7 @@ Verak menoleh. "Aku tidak membuangnya."
 
 Verak menatapnya lama — lama sekali — dan untuk pertama kalinya, ada sesuatu yang patah di wajahnya yang pucat seperti bulan itu.
 
-"Kau pikir aku tidak tahu itu?" katanya, dan suaranya bergetar. "Kau pikir aku tidak tahu bahwa aku melakukan hal yang sama persis dengan yang kulakukan seribu tahun yang lalu? Aku tahu, Iris. Aku tahu. Aku adalah orang yang menulis aturan yang membuang mereka. Aku adalah orang yang berdiri di depan mereka dan menutup pintu itu di wajah mereka. Aku adalah orang yang telah hidup selama seribu tahun dengan pengetahuan itu."
+"Kau pikir aku tidak tahu itu?" katanya, dan suaranya bergetar. "Kau pikir aku tidak tahu bahwa aku melakukan hal yang sama persis dengan yang terjadi seribu tahun yang lalu? Aku tahu, Iris. Aku tahu. Aku berdiri di depan mereka ketika pintu itu ditutup di wajah mereka. Aku adalah orang yang telah hidup selama seribu tahun dengan pengetahuan itu." Apa perannya persis ketika itu, ia masih tidak mengatakannya.
 
 "Lalu mengapa kau melakukannya lagi?" tanya Iris.
 
@@ -61,7 +61,7 @@ Iris menatapnya lama. "Kau bisa belajar hal yang lain," katanya. "Kau bisa belaj
 
 "Dan jika aku salah?" tanya Verak. "Jika aku membuka pintu itu dan The Dissonance masuk dan menghancurkan segalanya?"
 
-"Maka setidaknya kau akan tahu," kata Iris. "Setidaknya kau tidak akan hidup seribu tahun lagi dengan pertanyaan itu. Setidaknya kau tidak akan membuang orang yang kau cintai untuk kedua kalinya."
+"Maka setidaknya kau akan tahu," kata Iris. "Setidaknya kau tidak akan hidup seribu tahun lagi dengan pertanyaan itu. Setidaknya kau tidak akan membuangnya untuk kedua kalinya."
 
 ---
 
@@ -97,7 +97,7 @@ Iris menatap kepingan itu — kepingan yang tidak bernyanyi, kepingan yang telah
 
 ---
 
-Pada hari kedua, Iris mencoba membuka pintu itu.
+Keesokan harinya — hari kedua belas sejak Vox masuk — Iris mencoba membuka pintu itu.
 
 Ia berdiri di gerbang Heart Garrison, di tempat di mana pintu yang tidak terlihat itu telah menutup, dan ia menutup matanya. Ia mencoba merasakan celah itu — celah yang sama dengan celah yang menjadi tempat ia dilahirkan, celah yang sama dengan celah yang membuatnya bisa melihat Vox. Ia mencoba merasakan Vox di sisi lain. Ia mencoba merasakan pintu itu.
 
@@ -109,7 +109,7 @@ Ia mencoba lagi. Dan lagi. Dan lagi. Setiap kali, hasilnya sama: pintu itu tertu
 
 "Lalu bagaimana?" tanya Iris, dan suaranya lelah. "Bagaimana aku membukanya?"
 
-Wren menatapnya lama. "Ketika Sani pergi ke sisi luar, lima puluh tahun yang lalu," katanya, "ia tidak membuka pintu itu. Ia tidak memaksanya. Ia berjalan ke dalamnya — karena ia adalah penjaga-pendengar, dan pendengar tidak memaksa. Pendengar mendengarkan. Dan pintu itu — pintu itu terbuka untuk orang yang mendengarkan. Itulah yang ia ajarkan kepada kami, sebelum ia pergi. Itulah yang ia tinggalkan di kepingan itu."
+Wren menatapnya lama. "Ketika Sani pergi ke sisi luar, lima puluh tahun yang lalu," katanya, "ia tidak membuka pintu itu. Ia tidak memaksanya. Ia berjalan ke dalamnya — karena ia adalah penjaga-pendengar, dan pendengar tidak memaksa. Pendengar mendengarkan. Dan pintu itu — pintu itu terbuka untuk orang yang mendengarkan. Itulah yang Osha ceritakan turun-temurun kepada kami, dari apa yang Sani katakan sebelum ia pergi."
 
 "Jadi aku harus mendengarkan?" tanya Iris.
 

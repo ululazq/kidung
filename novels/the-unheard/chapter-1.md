@@ -5,7 +5,7 @@ chapter: 1
 
 Iris lahir pada malam lagu itu selesai — dan seluruh hidupnya, ia tidak pernah tahu apakah itu berkah atau kutukan.
 
-Ibunya suka bercerita tentang malam itu. Dua puluh tahun lalu, di Heart Garrison, ketika seorang pemuda yang tidak tercatat bernama Kiran membuka mulutnya dan menyanyikan keheningan — dan dunia, untuk pertama kalinya dalam ribuan tahun, bernyanyi kembali. Ibu Iris ada di sana, di alun-alun itu, dengan perut yang membuncit dan tangan yang gemetar. Ketika lagu itu selesai, kata ibunya, ia merasakan sesuatu yang aneh: seperti ada celah di dalam dirinya yang terbuka — dan kemudian tertutup, membawa sesuatu yang baru ke dalamnya.
+Ibunya suka bercerita tentang malam itu. Sembilan belas tahun lalu, di Heart Garrison, ketika seorang pemuda yang tidak tercatat bernama Kiran membuka mulutnya dan menyanyikan keheningan — dan dunia, untuk pertama kalinya dalam ribuan tahun, bernyanyi kembali. Ibu Iris ada di sana, di alun-alun itu, dengan perut yang membuncit dan tangan yang gemetar. Ketika lagu itu selesai, kata ibunya, ia merasakan sesuatu yang aneh: seperti ada celah di dalam dirinya yang terbuka — dan kemudian tertutup, membawa sesuatu yang baru ke dalamnya.
 
 "Kau lahir tepat pada saat itu," kata ibunya selalu, dengan mata yang berbinar. "Kau lahir dari celah itu, Iris. Kau adalah anak pertama dari lagu yang utuh."
 
@@ -19,7 +19,7 @@ Ibunya menatapnya lama, lalu berkata: "Mungkin karena hanya satu orang yang bisa
 
 ---
 
-Di Rimbor, semua orang diukur oleh satu hal: angka di atas kepala mereka. Level. Tier. Class. Sejak Kindling, angka itu tidak pernah berubah — ia adalah bagian dari tubuh, seperti warna mata atau bentuk tangan.
+Di Rimbor, semua orang diukur oleh satu hal: angka di atas kepala mereka. Level. Tier. Class. Sejak Kindling pada usia dua belas tahun, angka itu hanya berubah perlahan, mengikuti deeds yang jujur — ia menjadi bagian dari tubuh, seperti warna mata atau bentuk tangan. Angka Iris sudah muncul jauh sebelum Kindling-nya, dan tidak pernah mau menetap.
 
 Angka Iris berubah setiap hari.
 
@@ -55,8 +55,6 @@ Iris hampir tidak memperhatikan sosok itu. Hampir.
 
 Tetapi ada sesuatu yang menarik perhatiannya — bukan bentuknya, bukan gerakannya, tetapi sesuatu yang lebih dalam, lebih tua, seperti getaran yang ia rasakan di dalam tulangnya. Ia menoleh, dan di tengah pasar itu, di antara kios-kios dan lampu-lampu minyak dan angka-angka yang stabil, berdiri sebuah sosok yang tidak bernyanyi.
 
-Di tengah pasar, di antara kios-kios dan orang-orang, ada sebuah sosok yang tidak bernyanyi.
-
 Iris tidak bisa menjelaskan apa artinya "tidak bernyanyi" — tidak kepada siapa pun, tidak bahkan kepada dirinya sendiri. Tetapi ia merasakannya dengan cara yang sama seperti ia merasakan angka yang hilang di atas kepalanya sendiri: sesuatu yang tidak berada di tempat yang seharusnya. Sosok itu berdiri di tengah keramaian, dan orang-orang berjalan melewatinya tanpa melihat, tanpa berhenti, tanpa menyadari — seperti air yang mengalir di sekitar sebuah batu yang tidak terlihat.
 
 Sosok itu tinggi dan kurus, dengan jubah yang gelap dan wajah yang... berubah. Setiap kali Iris menatapnya, wajah itu tampak berbeda — kadang seperti lelaki tua, kadang seperti anak kecil, kadang seperti tidak memiliki wajah sama sekali.
@@ -75,9 +73,9 @@ Iris tidak bisa menggerakkan tubuhnya. Di dalam dadanya, sesuatu yang tidak pern
 
 Di sekeliling mereka, angka-angka pasar malam itu bergetar — ribuan angka, ribuan level, semuanya bergetar pada saat yang sama, seperti lagu yang tiba-tiba kehilangan satu nadanya.
 
-Sosok itu menatapnya lama. Lalu ia berkata, dengan suara yang aneh — suara yang tidak seperti suara apa pun yang pernah didengar Iris, suara yang berada di antara nada-nada:
+Sosok itu menatapnya lama. Lalu, tanpa suara — tanpa mulut yang bergerak — sebuah kesan terbentuk di dalam kepala Iris, sejelas kata-kata yang diucapkan di telinganya:
 
-"Kau bisa melihatku."
+*Kau bisa melihatku.*
 
 Iris tidak bisa menjawab. Ia hanya bisa berdiri di sana, di tengah pasar malam Rimbor, menatap sosok yang tidak bernyanyi itu — dan untuk pertama kalinya dalam hidupnya, ia tidak merasa seperti orang yang rusak.
 
@@ -87,7 +85,7 @@ Ia merasa seperti orang yang sedang dilihat.
 
 Sosok itu tidak menjawab. Ia hanya menatapnya — dan di wajahnya yang berubah-ubah itu, untuk sesaat, ada sesuatu yang menyerupai keingintahuan.
 
-"Dan kau," kata sosok itu akhirnya, dengan suara yang berada di antara nada-nada, "bukan orang yang stabil."
+Dan kemudian, kesan kedua, sama sunyinya: *dan kau bukan orang yang stabil.*
 
 Di sekeliling mereka, pasar malam itu terus berjalan — orang-orang menawar, lampu-lampu menyala, angka-angka berkilau — tanpa ada yang melihat dua orang yang berdiri di tengahnya, tanpa ada yang menyadari bahwa ribuan angka telah bergetar pada saat yang sama, seperti lagu yang tiba-tiba kehilangan satu nadanya.
 

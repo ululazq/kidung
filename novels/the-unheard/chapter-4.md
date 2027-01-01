@@ -95,9 +95,11 @@ Dan untuk pertama kalinya dalam seribu tahun, ia tidak merasa seperti nada yang 
 
 ---
 
-"Ia tidak punya nama," kata Iris, duduk di tepi air mancur di tengah kota, dengan Vox di sampingnya. "Ia tidak pernah punya nama. Ia tidak pernah punya bentuk. Ia tidak pernah punya apa-apa."
+"Ia tidak punya nama," kata Iris, duduk di tepi air mancur di tengah kota, dengan sosok itu di sampingnya. "Ia tidak pernah punya nama. Ia tidak pernah punya bentuk. Ia tidak pernah punya apa-apa. Jadi aku memberinya nama, barusan, di gang itu: Vox. Suara. Karena ia adalah suara yang tidak pernah didengar siapa pun."
 
-"Dan sekarang ia punya wajahmu," kata Wren, yang duduk di hadapan mereka dengan mata yang tajam dan angka **Diamond 71** yang stabil di atas kepalanya. "Itu... tidak biasa."
+Vox — nama itu terasa aneh dan benar sekaligus di mulutnya.
+
+"Dan sekarang ia punya wajahmu," kata Wren, yang duduk di hadapan mereka dengan mata yang tajam dan angka **Diamond 71** yang stabil di atas kepalanya. Ia tidak bisa melihat Vox sejelas Iris; yang ia lihat adalah bentuk samar di samping Iris, seperti bayangan yang tertinggal setelah seseorang pergi. Tetapi bentuk samar itu cukup untuk membuat matanya menyipit. "Itu... tidak biasa."
 
 "Aku tahu," kata Iris. "Tetapi ia tidak jahat, Wren. Aku sudah bilang itu. Ia hanya tidak tahu bagaimana menjadi orang."
 

@@ -3,19 +3,19 @@ title: "Bab 3: The Listener's Warning"
 chapter: 3
 ---
 
-Iris tidak bisa tidur malam itu.
+Iris tidak bisa tidur malam itu. Pasar malam sudah lama bubar, lampu-lampu minyak sudah padam, tetapi kesan kata-kata tanpa suara itu masih berputar di kepalanya seperti nada yang tidak mau selesai.
 
 Ia berbaring di kamarnya yang kecil, menatap langit-langit, dan mengulang-ulang kalimat yang diucapkan sosok itu: *Kau bisa melihatku.* Tiga kata. Tiga kata yang tidak berarti apa-apa bagi siapa pun — tetapi bagi Iris, tiga kata itu mengubah segalanya. Selama sembilan belas tahun, ia telah hidup sebagai orang yang tidak stabil, orang yang tidak bisa dikunci, orang yang tidak muat di mana pun. Dan sekarang, untuk pertama kalinya, ada seseorang — ada *sesuatu* — yang bisa melihatnya.
 
 Di atas kepalanya, angkanya bergetar: **Bronze 12**, lalu **Silver 30**, lalu tidak ada apa-apa, lalu kembali lagi. Seperti biasa. Seperti selalu.
 
-Tetapi untuk pertama kalinya, Iris tidak merasa takut pada angka itu. Ia merasa seperti angka itu — dan sosok itu — dan sesuatu yang lebih besar dari keduanya — sedang menunggu untuk ditemukan.
+Tetapi untuk pertama kalinya, Iris tidak merasa takut pada angka itu. Angka itu terasa seperti petunjuk, bukan vonis.
 
 ---
 
 Keesokan paginya, seorang Hearthkin datang ke toko buku Toma.
 
-Iris melihatnya dari balik tumpukan buku — seorang perempuan muda, tidak lebih tua dari dirinya, dengan mata yang tajam dan langkah yang pelan. Ia tidak membawa angka di atas kepalanya — tidak, semua orang punya angka — tetapi angkanya berbeda dari angka orang lain: **Diamond 71**, angka yang tinggi dan tenang, seperti angka orang yang telah lama belajar mendengarkan.
+Iris melihatnya dari balik tumpukan buku — seorang perempuan Hearthkin yang tampak jauh lebih muda dari usianya, dengan mata yang tajam dan langkah yang pelan. Belakangan Iris tahu usianya empat puluh lima tahun; penjaga-pendengar menua dengan lambat, atau mungkin mendengarkan membuat mereka awet. Ia tidak membawa angka di atas kepalanya — tidak, semua orang punya angka — tetapi angkanya berbeda dari angka orang lain: **Diamond 71**, angka yang tinggi dan tenang, seperti angka orang yang telah lama belajar mendengarkan.
 
 Perempuan itu berhenti di depan toko, menatapnya lama, lalu masuk.
 
@@ -31,7 +31,7 @@ Iris mengenali nama itu. Semua orang di Auren mengenali nama itu — Wren, Heart
 
 "Apa?"
 
-"Senyuman," kata Wren, dan untuk pertama kalinya, ada sesuatu yang lain di matanya yang tajam itu — sesuatu yang menyerupai kekhawatiran. "Aku tidak bisa menjelaskannya dengan cara lain. Selama seribu tahun, aku — dan semua penjaga-pendengar sebelumku — mendengar ketukan. Alarm. Kegelapan yang menekan pintu dari sisi luar. Itu adalah satu-satunya hal yang pernah kudengar dari sisi luar. Tetapi tadi malam, aku mendengar sesuatu yang lain. Sesuatu yang tidak pernah kudengar sebelumnya."
+"Senyuman," kata Wren, dan untuk pertama kalinya, ada sesuatu yang lain di matanya yang tajam itu — sesuatu yang menyerupai kekhawatiran. "Aku tidak bisa menjelaskannya dengan cara lain. Selama seribu tahun, para penjaga-pendengar sebelumku mendengar ketukan. Alarm. Kegelapan yang menekan pintu dari sisi luar. Aku sendiri mendengarnya sejak kecil, sampai pintu itu dipilih untuk dikunci dan ketukan itu mereda menjadi gema. Tetapi tadi malam, aku mendengar sesuatu yang lain. Sesuatu yang tidak pernah kudengar sebelumnya."
 
 "Apa yang kau dengar?" tanya Iris.
 
@@ -105,12 +105,10 @@ Seperti sosok itu. Seperti dirinya sendiri.
 
 Iris memegang kepingan itu erat-erat, dan untuk pertama kalinya sejak malam di pasar itu, ia merasa seperti sedang memegang sesuatu yang memahami dirinya.
 
-Sebelum tidur, ia membuka buku catatan yang selalu ia bawa — buku yang sama yang pernah ia tulis tentang sosok yang bisa melihatnya — dan di halaman yang baru, ia menulis dua nama: *Sani*. *Vox*.
+Sebelum tidur, ia membuka buku catatan yang selalu ia bawa — buku yang sama yang pernah ia tulis tentang sosok yang bisa melihatnya — dan di halaman yang baru, ia menulis satu nama, lalu tanda tanya besar di sebelahnya: *Sani. Dan dia — siapa?*
 
-Ia tidak tahu mengapa ia menulis nama yang kedua. Ia tidak pernah mendengar nama itu. Tetapi ketika ia menuliskannya, kepingan perunggu di tangannya terasa sedikit lebih hangat — seperti sesuatu yang sedang mengingat, dan menunggu untuk disebut.
+Ketika ia menulisnya, kepingan perunggu di tangannya terasa sedikit lebih hangat — seperti sesuatu yang sedang mengingat, dan menunggu untuk disebut.
 
 "Baiklah, Sani," bisiknya pelan, kepada kepingan yang tidak bernyanyi itu. "Aku akan mencari tahu siapa dirimu. Dan siapa dia."
 
-Di luar jendela, di antara bayang-bayang pasar malam, sesuatu yang tidak bernyanyi menatap ke arah kamarnya — dan untuk pertama kalinya, ia tidak merasa seperti sedang menunggu.
-
-Ia merasa seperti sedang berada di tempat yang tepat, di sisi yang tepat, di dekat satu-satunya orang yang bisa melihatnya — dan untuk pertama kalinya dalam seribu tahun, ia tidak ingin pergi, tidak ingin menekan, tidak ingin menjadi bagian dari kegelapan yang menunggu di sisi luar.
+Di luar jendela, di antara bayang-bayang pasar malam, Iris merasa — tanpa bisa membuktikannya — bahwa sesuatu yang tidak bernyanyi sedang menatap ke arah kamarnya. Ia tidak merasa takut. Untuk pertama kalinya, ia merasa seperti sedang berada di tempat yang tepat.

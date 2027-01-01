@@ -11,7 +11,7 @@ Ini adalah Vael.
 
 "Kau," kata lelaki itu, dan suaranya pelan dan tua seperti batu. "Kau adalah anak yang lahir dari celah itu."
 
-Iris tidak bisa menjawab. Di belakang lelaki itu, di jalan yang sepi, angka-angka orang-orang bergetar — dan Iris tahu, tanpa perlu melihat, bahwa sesuatu yang tidak bernyanyi sedang berdiri di sana, menunggu.
+Iris tidak bisa menjawab. Di belakang lelaki itu, di jalan yang sepi, angka-angka orang-orang bergetar — dan Iris tahu, tanpa perlu melihat, bahwa Vox sedang berdiri di sana, menunggu. Verak tidak menoleh ke arahnya; entah ia tidak bisa melihat bentuk samar itu, atau ia memilih untuk tidak melihatnya.
 
 "Aku Verak," kata lelaki itu. "Kau mungkin tidak pernah mendengar namaku. Tidak banyak yang pernah. Aku adalah kunci yang hidup — penjaga pintu yang telah menjaga batas antara dua sisi selama seribu tahun. Dan aku datang ke sini karena ada sesuatu yang telah masuk."
 
@@ -33,9 +33,9 @@ Verak menatapnya lebih lama lagi, dan untuk sesaat, ada sesuatu yang aneh di mat
 
 Verak menoleh. Iris berdiri di belakang kursi Toma, dengan tangan yang gemetar tetapi suara yang mantap.
 
-"Kau salah," ulang Iris. "Aku telah berbicara dengannya. Ia tidak ingin menghancurkan apa pun. Ia hanya ingin tahu."
+"Kau salah," ulang Iris. "Aku telah berkomunikasi dengannya, meski tanpa kata-kata. Ia tidak ingin menghancurkan apa pun. Ia hanya ingin tahu."
 
-"Kau telah berbicara dengannya?" Verak mengangkat alis. "Ia tidak bisa berbicara. Ia tidak pernah bisa. Ia adalah nada yang dibuang — ia tidak bernyanyi, ia tidak berbicara, ia tidak memiliki apa pun yang bisa digunakan untuk berkomunikasi."
+"Berkomunikasi?" Verak mengangkat alis. "Ia tidak bisa berbicara. Ia tidak pernah bisa. Ia adalah nada yang dibuang — ia tidak bernyanyi, ia tidak berbicara, ia tidak memiliki apa pun yang bisa digunakan untuk berkomunikasi."
 
 "Ia tidak bisa berbicara," kata Iris. "Tetapi ia bisa mendengar. Dan aku bisa melihatnya. Dan aku tahu bahwa ia tidak jahat."
 
@@ -57,7 +57,7 @@ Verak menatapnya lama. Lalu, pelan, ia mulai berbicara — dan suaranya terdenga
 
 "Dan kau?" tanya Iris. "Kau yang menjaga pintu itu?"
 
-"Aku yang menulis aturan yang membuang mereka," kata Verak, dan suaranya lebih pelan dari sebelumnya. "Dan ketika Vael pergi ke sisi luar — ketika mereka memutuskan untuk meninggalkan dunia yang telah mereka tulis — aku memilih untuk tetap tinggal. Aku memilih untuk menjaga pintu. Aku memilih untuk memastikan bahwa yang dibuang tidak akan pernah kembali."
+"Ketika Vael pergi ke sisi luar — ketika mereka memutuskan untuk meninggalkan dunia yang telah mereka tulis — aku memilih untuk tetap tinggal," kata Verak, dan suaranya lebih pelan dari sebelumnya. "Aku memilih untuk menjaga pintu. Aku memilih untuk memastikan bahwa yang dibuang tidak akan pernah kembali." Ia tidak mengatakan apa perannya ketika aturan itu ditulis, dan Iris, yang baru mengenalnya, tidak tahu harus bertanya apa.
 
 ---
 
@@ -93,7 +93,7 @@ Di kejauhan, di atap sebuah rumah di tepi kota, Verak menatap dua sosok itu — 
 
 Ia menatap mereka lama — lama sekali — dan untuk sesaat, di matanya yang pucat seperti bulan itu, ada sesuatu yang menyerupai kenangan. Kenangan tentang seribu tahun yang lalu. Kenangan tentang tangan yang menulis aturan. Kenangan tentang nada-nada yang dibuang — dan tentang satu nada yang menatapnya sebelum ia dibuang, dengan mata yang tidak bisa ia lupakan.
 
-"Aku tidak bisa membiarkan ini terjadi," bisiknya, kepada angin yang tidak mendengarkan. "Aku tidak bisa membiarkan yang dibuang itu tetap di sini. Aku sudah melihat apa yang terjadi ketika yang dibuang masuk. Seribu tahun yang lalu. Aku tidak bisa membiarkannya terjadi lagi."
+"Aku tidak bisa membiarkan ini terjadi," bisiknya, kepada angin yang tidak mendengarkan. "Aku tidak bisa membiarkan yang dibuang itu tetap di sini. Aku sudah melihat apa yang terjadi ketika pintu itu ditutup di wajah mereka. Seribu tahun yang lalu. Aku tidak bisa membiarkannya terjadi lagi — dan aku tidak bisa membiarkan pintu itu terbuka tanpa tahu apa yang akan masuk."
 
 Ia menatap kepingan perunggu yang digenggam Iris di sakunya — kepingan yang tidak bernyanyi, kepingan yang telah menunggu selama lima puluh tahun — dan untuk pertama kalinya dalam seribu tahun, Verak merasakan sesuatu yang tidak bisa ia jelaskan.
 
@@ -109,7 +109,7 @@ Verak berbalik. Wren berdiri di atap itu, dengan mata yang tajam dan angka **Dia
 
 "Lalu mengapa kau di sini?"
 
-"Aku di sini untuk mendengarkan," kata Wren. "Aku telah mendengar ketukan selama seribu tahun, Verak. Aku telah mendengar kegelapan yang menekan pintu dari sisi luar. Dan sekarang, untuk pertama kalinya, aku mendengar sesuatu yang lain: sesuatu yang tidak bernyanyi — tetapi sesuatu yang tidak ingin menyakiti." Ia menatap Verak lama. "Mungkin kau yang perlu mendengarkan. Untuk pertama kalinya."
+"Aku di sini untuk mendengarkan," kata Wren. "Para penjaga-pendengar telah mendengar ketukan selama seribu tahun, Verak, dan aku mendengarnya sejak kecil. Aku telah mendengar kegelapan yang menekan pintu dari sisi luar. Dan sekarang, untuk pertama kalinya, aku mendengar sesuatu yang lain: sesuatu yang tidak bernyanyi — tetapi sesuatu yang tidak ingin menyakiti." Ia menatap Verak lama. "Mungkin kau yang perlu mendengarkan. Untuk pertama kalinya."
 
 Verak menatapnya lama — lalu menoleh, kembali ke arah dua sosok di bawah langit yang gelap itu.
 

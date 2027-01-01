@@ -6,11 +6,11 @@ Dual POV: bab ganjil = Iris (di dalam sistem), bab genap = Vox (dari luar sistem
 
 **Bab 1 — The Child of the Gap (Iris)**
 **Status**: selesai
-- Rimbor, tiga bulan setelah lagu selesai. Iris, ~19, lahir tepat saat Kiran menyanyikan nada keheningan. Levelnya tidak stabil — kadang Bronze 12, kadang Silver 30, kadang tidak terlihat sama sekali. Sistem tidak bisa menguncinya. Ia hidup dengan rasa "rusak" — sampai suatu malam, di pasar Rimbor, ia melihat sesuatu yang tidak bisa dilihat orang lain: sebuah sosok yang tidak bernyanyi.
+- Rimbor, sembilan belas tahun setelah lagu selesai. Iris, 19, lahir tepat saat Kiran menyanyikan nada keheningan (Kiran saat itu 18, kini 37). Levelnya tidak stabil — kadang Bronze 12, kadang Silver 30, kadang tidak terlihat sama sekali. Sistem tidak bisa menguncinya. Ia hidup dengan rasa "rusak" — sampai suatu malam, di pasar Rimbor, ia melihat sesuatu yang tidak bisa dilihat orang lain: sebuah sosok yang tidak bernyanyi.
 
 **Bab 2 — The Smile (Vox)**
 **Status**: selesai
-- Sisi luar lagu. Vox — yang dibuang Vael ketika mereka menulis aturan — menekan pintu selama seribu tahun bersama yang lain. Alarm berbunyi (The Knock). Lalu lagu selesai (The Unwritten), pintu terbuka, dan Vox masuk. Ia adalah yang tersenyum di hook The Unwritten. Di dalam sistem, semuanya bernyanyi — kecuali ia.
+- Sisi luar lagu. Vox — yang dibuang Vael ketika mereka menulis aturan — menekan pintu selama seribu tahun bersama yang lain. Alarm berbunyi (The Knock). Sembilan belas tahun lalu lagu selesai (The Unwritten) dan pintu retak; Vox tersenyum dari ambangnya tetapi belum bisa menyeberang. Selama 19 tahun celah melebar seiring Iris tumbuh, sampai kini cukup lebar untuk satu nada termuda: Vox masuk. Di dalam sistem, semuanya bernyanyi — kecuali ia. Ia belum bisa berbicara; Iris hanya merasakan kesan kata-katanya.
 
 **Bab 3 — The Listener's Warning (Iris)**
 **Status**: selesai
@@ -18,17 +18,17 @@ Dual POV: bab ganjil = Iris (di dalam sistem), bab genap = Vox (dari luar sistem
 
 **Bab 4 — The Form (Vox)**
 **Status**: selesai
-- Vox tidak punya bentuk — ia mengambil bentuk dari yang pertama ia lihat di dalam sistem: Iris. Ia mengikutinya, dan angka orang bergetar di dekatnya. Akhir Babak I: Iris dan Vox bertemu — satu-satunya orang yang bisa melihatnya, dan satu-satunya yang tidak membuatnya bergetar.
+- Vox tidak punya bentuk — setelah tiga hari mengikuti Iris, ia membentuk dirinya dari ruang kosong dan wajahnya menjadi cermin wajah Iris. Sejak berbentuk, orang yang peka (Wren, Osha) hanya melihat bentuk samar; Iris tetap satu-satunya yang melihatnya jelas. Iris memberinya nama: Vox. Akhir Babak I: mereka bertemu dan berpegangan tangan.
 
 ## Babak II — The Returned (bab 5–8)
 
 **Bab 5 — The Living Key (Iris)**
 **Status**: selesai
-- Verak muncul — Vael "kunci yang hidup", penjaga pintu selama seribu tahun. Ia tahu apa yang masuk dan ingin menutup pintu lagi. Iris di antara Verak (yang ingin mengusir) dan Vox (yang baru pulang). Verak tahu nama Vox — dan tidak mau mengatakannya.
+- Verak muncul pada pagi hari kelima — Vael "kunci yang hidup", penjaga pintu selama seribu tahun. Ia tahu apa yang masuk dan ingin menutup pintu lagi. Iris di antara Verak (yang ingin mengusir) dan Vox (yang baru pulang). Verak belum mengakui perannya sendiri dalam pembuangan itu (twist bab 13).
 
 **Bab 6 — The One Who Went Out (Vox)**
 **Status**: selesai
-- Sani — Hearthkin yang pergi ke luar sistem 50 tahun lalu (30 tahun di kanon The Knock + 20 tahun). Satu-satunya manusia yang pernah berbicara dengan yang dibuang. Kepingan perunggu yang ia bawa = bagian dari nada sumbang. Ia tahu lebih banyak daripada yang ia ceritakan — dan ia tidak takut pada Vox.
+- Osha (85) di Hearthhome — kakak Sani. Sani pergi ke luar sistem 50 tahun lalu pada usia 30 (kini 80 bila hidup), satu-satunya manusia yang pernah berbicara dengan yang dibuang. Sebelum pergi ia menemukan kepingan perunggu di ambang pintu dan menitipkannya pada Osha (30 tahun dipegang Osha, lalu 20 tahun oleh Wren). Kepingan itu = pecahan nada sumbang. Osha tidak takut pada Vox.
 
 **Bab 7 — The Stillness (Iris)**
 **Status**: selesai
@@ -36,13 +36,13 @@ Dual POV: bab ganjil = Iris (di dalam sistem), bab genap = Vox (dari luar sistem
 
 **Bab 8 — The Unheard (Vox) — midpoint twist**
 **Status**: selesai
-- Vox bukan satu-satunya yang dibuang. Selama seribu tahun, yang menekan pintu adalah kolektif — The Unheard, ribuan nada yang tidak cocok. Vox adalah yang termuda dan paling tidak marah — ia masuk lebih dulu karena ia paling dekat dengan pintu. Yang paling tua — The Dissonance — mulai bangun, dan ia marah. Vox harus memilih: pulang ke sisinya atau tinggal.
+- Vox bukan satu-satunya yang dibuang. Selama seribu tahun, yang menekan pintu adalah kolektif — The Unheard, ribuan nada yang tidak cocok. Vox adalah yang termuda dan paling tidak marah — ia masuk lebih dulu karena paling dekat dan paling ringan untuk celahnya. Yang paling tua — The Dissonance — mulai bangun; belum diketahui apakah ia ingin menghancurkan atau pulang. Malam ketujuh Vox pertama kali mengeluarkan nada sumbang yang ragu. Vox harus memilih: pulang ke sisinya atau tinggal.
 
 ## Babak III — The Two Sides (bab 9–12)
 
 **Bab 9 — The Machine's Pattern (Iris)**
 **Status**: selesai
-- Dikejar dua arah: Verak ingin menutup pintu sebelum The Dissonance masuk; The Dissonance ingin masuk untuk menghancurkan aturan yang membuangnya. Gren — mesin mencatat Iris dan Vox dengan pola identik: angka yang tidak stabil. Bukti: mereka dua bagian dari hal yang sama.
+- Hari kedelapan pintu bergetar lebih keras. Perjalanan sehari ke Durvahl. Gren — mesin mencatat Iris dan Vox dengan pola identik: angka yang tidak stabil. Bukti: mereka dua bagian dari hal yang sama.
 
 **Bab 10 — The Silence and the Discord (Vox)**
 **Status**: selesai
@@ -50,26 +50,26 @@ Dual POV: bab ganjil = Iris (di dalam sistem), bab genap = Vox (dari luar sistem
 
 **Bab 11 — The Closing (Iris)**
 **Status**: selesai
-- Perpisahan paksa. Verak menutup pintu dengan kekuatan yang ia simpan selama seribu tahun. Vox terpaksa kembali ke sisi luar. Iris berjanji menunggu — dan mencari cara membuka pintu dari dalam.
+- Perpisahan paksa pada malam kesebelas. Verak menutup pintu dengan aturan yang ia jaga. Vox terpaksa kembali ke sisi luar. Iris berjanji menunggu — dan mencari cara membuka pintu dari dalam.
 
 **Bab 12 — The Dissonance (Vox)**
 **Status**: selesai
-- Sisi luar. Vox berbicara dengan The Dissonance — yang paling tua, yang paling marah, yang telah menunggu seribu tahun untuk kembali. Sani (di sisi luar) membantu Vox memahami: yang dibuang tidak ingin menghancurkan — mereka ingin pulang. Keputusan: menyanyikan yang dibuang kembali ke dalam lagu.
+- Sisi luar. Vox berhadapan dengan The Dissonance — yang paling tua, yang ternyata bukan marah melainkan sedih: ia ingin pulang. Sani (di sisi luar sejak 50 tahun lalu) mengajari Vox bahasa keheningan; Iris berkomunikasi lintas pintu lewat kepingan. Keputusan: menyanyikan yang dibuang kembali ke dalam lagu.
 
 ## Babak IV — The Last Note (bab 13–16)
 
 **Bab 13 — The Writer's Fear (Iris) — twist kedua**
 **Status**: selesai
-- Verak dulu ikut membuang yang tidak cocok — ia menulis aturan yang tidak bisa memuat mereka. Ketakutan pada yang tidak bisa diatur = ketakutan yang sama yang membuat Vael menyembunyikan keheningan. Konfrontasi — Iris memilih mendengarkan, bukan melawan. Verak mulai membuka pintu.
+- Hari ketiga belas. Twist: Verak dulu ikut membuang yang tidak cocok — ia sendiri yang menulis aturan yang tidak bisa memuat mereka, dan menutup pintu di wajah nada termuda yang bertanya "mengapa?". Ketakutan pada yang tidak bisa diatur = ketakutan yang sama yang membuat Vael menyembunyikan keheningan. Iris memilih mendengarkan, bukan melawan. Verak membuka pintu: Vox kembali, yang lain menunggu di ambang karena belum ada ruang bagi mereka di lagu.
 
 **Bab 14 — The Discord Sung (Vox) — klimaks**
 **Status**: selesai
-- Di hadapan Sang Penyanyi, di jantung Ruins of the Vael. Iris dan Vox menyanyikan nada sumbang; kepingan Sani dikembalikan ke lagu; The Dissonance dikembalikan, bukan dikalahkan. Lagu lengkap: sembilan nada + keheningan + sumbang. Yang dibuang tidak masuk sebagai kegelapan — ia dikembalikan sebagai bagian dari lagu.
+- Hari keempat belas, di hadapan Sang Penyanyi, di jantung Ruins of the Vael. Iris dan Vox bersama menyanyikan nada sumbang; Vox pertama kali berbicara dengan kata-kata; kepingan yang ditinggalkan Sani dikembalikan ke lagu; The Dissonance dan ribuan yang lain menyeberang dan dikembalikan, bukan dikalahkan. Wajah pinjaman Vox bergeser menjadi wajahnya sendiri. Lagu lengkap: sembilan nada + keheningan (kesepuluh) + sumbang (kesebelas).
 
 **Bab 15 — The Open Door (Iris)**
 **Status**: selesai
-- Setelahnya. Verak dipahami — ia memilih membuka pintu dari kedua sisi, tinggal di antara keduanya bukan sebagai kunci tetapi sebagai jembatan. Iris dan Vox — romance yang selesai: dua hal yang tidak stabil yang saling menstabilkan. Class Iris: Liminal.
+- Hari kelima belas: kembali ke Heart Garrison; Sani pulang terakhir setelah memastikan semua nada menyeberang, bertemu Wren pertama kali; class Iris terungkap: Liminal. Seminggu kemudian Verak menulis ulang aturan di Forge Durvahl dengan ruang untuk yang tidak muat — bukan lagi kunci, melainkan jembatan.
 
 **Bab 16 — The Returning (Vox) — epilog**
 **Status**: selesai
-- Vox belajar bernyanyi. The Unheard punya tempat di dalam lagu. Wren mendengar lagu baru — utuh, dengan ruang untuk segalanya. Hook universe: dari sisi luar, Vael mendengar lagu yang selesai — dan mulai kembali.
+- Musim semi berikutnya. Vox, yang kini bisa berbicara terbata dan bernyanyi, mengajar anak-anak tidak tercatat dan bernyanyi hanya untuk Iris. The Unheard punya tempat di dalam lagu. Hook universe: dari sisi luar, Vael mendengar lagu yang selesai — dan mulai kembali.
