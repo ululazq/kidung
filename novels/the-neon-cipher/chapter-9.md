@@ -49,7 +49,7 @@ Director Vane berdiri di ambang kegelapan — setengah wajah manusia yang lelah,
 
 "Aku mengharapkannya." Vane melangkah mendekat. "Ibumu meninggalkan sesuatu di sini. Hanya pemakai modul yang bisa membukanya — dan kau sudah tahu itu."
 
-"Kenzo tidak memberitahuku banyak hal," kata Ren. "Seperti mengapa kau membiarkanku jatuh dari menara itu. Seperti mengapa kau mengirim drive itu. Seperti mengapa kau tidak membunuhku ketika kau bisa."
+"Kenzo tidak memberitahuku banyak hal," kata Ren. "Seperti mengapa kau membiarkanku jatuh dari menara itu. Seperti siapa yang mengirim drive itu. Seperti mengapa kau tidak membunuhku ketika kau bisa."
 
 Vane berhenti. Untuk sesaat, wajah manusianya berubah — bukan marah, bukan sedih, tetapi sesuatu yang lebih rumit, sesuatu yang telah lama ia simpan dan tidak pernah ia keluarkan.
 

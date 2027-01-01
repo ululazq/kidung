@@ -85,8 +85,6 @@ Pasukan itu tidak menjawab. Mereka saling memandang — empat helm gelap yang ti
 
 Ren menunggu sampai suara exoskeleton mereka hilang dalam hujan. Lalu ia jatuh berlutut, merasakan rasa sakit di tulang rusuknya dan sesuatu yang lain — sesuatu yang lebih pelan, lebih dalam, seperti sebuah ruangan di dalam kepalanya yang baru saja menjadi kosong.
 
-Ia tidak ingat mengapa ia sedang menangis.
-
 Tidak — ia tidak ingat *apa yang ia lupa*. Itu yang lebih aneh. Ia tahu bahwa ada sesuatu yang hilang, tetapi ia tidak tahu apa — seperti kehilangan sebuah kata yang ada di ujung lidah, tetapi untuk sesuatu yang jauh lebih besar daripada kata.
 
 Ia menatap modul di lengannya. Garis-garis tembaga itu masih menyala, pelan, seperti pernapasan.

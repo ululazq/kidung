@@ -75,7 +75,7 @@ Kira menatap modul itu, lalu menatap layar di pergelangan tangannya — layar ya
 
 Di kejauhan, di dasar menara, sebuah server yang lebih tua dari seluruh gedung mulai berputar — pelan, berat, seperti raksasa yang bergeser dalam tidurnya. Ren merasakannya melalui lantai, melalui kakinya yang sakit, melalui modul di lengannya yang berdenyut mengikuti ritme yang sama. Ia menatap Kira, dan Kira menatapnya, dan tanpa berkata apa-apa, mereka berdua memahami bahwa sesuatu di menara ini telah bangun.
 
-"Ambil apa yang kita butuhkan," kata Kira. "Kita pergi."
+Kira menyalin direktori dan label modul itu ke drive-nya dengan tangan yang tidak berhenti bergerak. "Ambil apa yang kita butuhkan," kata Kira. "Kita pergi."
 
 ---
 

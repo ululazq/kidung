@@ -77,7 +77,7 @@ Ren berpikir tentang malam itu — tentang proyektil yang jatuh seperti boneka k
 
 Kira tidak menjawab. Ia berlari lebih cepat, menyeberangi atap yang lebih luas, dan ketika mereka mencapai ujung blok, ia berhenti dan menatap Ren dengan ekspresi yang sulit dibaca.
 
-"Modul itu disebut Astra Cipher," kata Kira. "Ia diciptakan oleh Sangha Network — ordo penempa yang bubar seratus tahun sebelum kota ini berdiri. Dan ia bukan satu-satunya yang tersisa. Aku tahu itu, karena dua tahun lalu, aku bekerja untuk Apex Corporation, dan aku melihat file yang tidak seharusnya kulihat."
+"Modul itu disebut Astra Cipher," kata Kira. "Ia diciptakan oleh Sangha Network — ordo penempa tua yang bubar jauh sebelum kota ini berdiri dalam bentuknya yang sekarang. Dan ia bukan satu-satunya yang tersisa. Aku tahu itu, karena dua tahun lalu, aku bekerja untuk Apex Corporation, dan aku melihat file yang tidak seharusnya kulihat."
 
 "File apa?"
 
@@ -91,7 +91,7 @@ Kira tidak menjawab. Ia menoleh ke arah suara yang semakin dekat — suara drone
 
 "Di mana?"
 
-"Toko komponen elektronik di Sektor 3." Kira mulai berlari lagi. "Milik Master Kenzo. Orang yang menulis program yang kucuri dari Apex — sebelum aku menyalinnya dan keluar."
+"Toko komponen elektronik di Sektor 3." Kira mulai berlari lagi. "Milik Master Kenzo. Orang yang tahu cara membaca program pelacak yang kusalin dari Apex sebelum aku keluar."
 
 Ren mengikuti, dengan pertanyaan-pertanyaan yang menumpuk di kepalanya seperti hujan di atap — tentang modul, tentang file, tentang orang-orang yang tidak pernah muncul lagi — dan di belakangnya, suara exoskeleton Syndicate semakin dekat, dan di depannya, lampu-lampu kota Atas menyala seperti garis emas yang tidak terjangkau, dan Ren Kaelen berlari menembus hujan menuju jawaban yang belum ia pahami.
 

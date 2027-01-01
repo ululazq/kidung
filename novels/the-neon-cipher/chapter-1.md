@@ -7,7 +7,7 @@ Hujan asam di Shinjuku tidak pernah benar-benar berhenti; ia cuma berganti inten
 
 Di atap sebuah bangunan rendah di Sektor 4, Ren Kaelen sedang bekerja.
 
-Ia duduk di tepi atap dengan kaki menggantung, helm taktisnya terbuka di pangkuannya, dan menatap lorong di bawahnya — bukan untuk mencari sesuatu, tetapi karena ia selalu duduk di tempat yang bisa melihat lorong. Kebiasaan tiga tahun. Kebiasaan yang tidak pernah ia jelaskan kepada siapa pun, karena menjelaskan berarti mengakui bahwa ia sedang menunggu sesuatu, dan Ren tidak suka mengakui hal-hal seperti itu.
+Ia duduk di tepi atap dengan kaki menggantung, helm taktisnya terbuka di pangkuannya, dan menatap lorong di bawahnya — bukan untuk mencari sesuatu, tetapi karena ia selalu duduk di tempat yang bisa melihat lorong. Penyangga elastis di pergelangan kaki kanannya — peninggalan robekan ligamen tiga tahun lalu — terasa ketat setiap kali ia mengayunkan kaki. Kebiasaan tiga tahun. Kebiasaan yang tidak pernah ia jelaskan kepada siapa pun, karena menjelaskan berarti mengakui bahwa ia sedang menunggu sesuatu, dan Ren tidak suka mengakui hal-hal seperti itu.
 
 Menjadi kurir di Shinjuku Bawah adalah pekerjaan yang tidak pernah diminta orang menjelaskannya. Ada aplikasi — Cipher Run, namanya, tanpa logo, tanpa kantor — yang mengirim koordinat ambil dan antar ke helmnya, dan ada peraturan tidak tertulis yang tidak pernah ditulis siapa pun: jangan buka paket, jangan tanya isi, jangan tanya nama, jangan pernah menyerahkan paket ke tangan selain pemiliknya. Ren sudah menjalankan aturan itu selama tiga tahun, dalam ribuan paket, dan ia sudah belajar bahwa di kota ini, tidak ada yang lebih berharga daripada kurir yang tidak tahu apa-apa — dan tidak ada yang lebih berbahaya daripada kurir yang mulai bertanya.
 

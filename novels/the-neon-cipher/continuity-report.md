@@ -1,34 +1,95 @@
 # Laporan Kontinuitas: The Neon Cipher
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–10 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Tanggal audit ulang: 2027-01-02
+Cakupan: bab 1–10 dibaca penuh terhadap `bible.md`, `outline.md`, README.
+Status README terverifikasi: **Complete** (frontmatter lama tidak memuat
+jumlah bab; kini `chapters: 10`).
 
-## Ringkasan
+Laporan lama (2026-08-10) mengklaim "nol drift, nol pelanggaran" dan hanya
+mengoreksi header bible. Klaim itu keliru: dokumen lama justru
+bertentangan dengan bab pada twist utama. Laporan ini menggantikannya.
 
-Sepuluh bab diperiksa: nama kanon, rantai timeline Kamis→Senin, sistem Cipher (erosi sinapsis), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; twist "drive dikirim siapa" (bab 6–8) dan resolusi Melepas di Puncak (bab 9) konsisten. Satu koreksi diterapkan: header `bible.md` disinkronkan ke bab 10 (TUNTAS).
+## Temuan utama dan perbaikan yang diterapkan
 
-## Konsistensi terkonfirmasi
+1. **Pengirim drive: dokumen lama mengarang jawaban.** Outline/bible lama
+   menyatakan "drive dikirim Vane" dan Ren "wadah yang dimatangkan untuk
+   dipanen". Bab secara konsisten sebaliknya: Kenzo menyangkal mengirim
+   (bab 7–8), Vane tidak pernah mengaku dan menyatakan tidak akan
+   memanen Ren (bab 6, 9). Keputusan kanon: pengirim tetap misteri
+   terbuka; Vane hanya memantau. README, outline, bible, tabel
+   siapa-tahu-apa diselaraskan.
+2. **Vane membunuh Hana vs menolak eksekusi.** Bab 5–6/9: "aku
+   membunuhnya"; bab 6 juga: ia menolak perintah eksekusi lalu diubah
+   jadi setengah logam — tanpa menjelaskan siapa akhirnya mengeksekusi.
+   Bab 6 kini menegaskan: penolakan pertama → diubah → perintah kedua
+   dilaksanakan olehnya. Kenzo bab 7 "ibumu tidak mati karena Apex
+   membunuhnya" diperjelas menjadi soal malam penangkapan, bukan
+   eksekusi; selaras bab 8/10 bahwa Kenzo menyaksikan penangkapan.
+3. **Asal modul bertabrakan.** Vane lama: Hana membuat modul baru sebelum
+   dieksekusi (setelah 3 tahun ditahan). Kenzo bab 7: Hana menyerahkan
+   modul kepadanya sebelum ditangkap. Kanon: Astra Cipher lama disegel
+   ulang Hana dengan ukiran mawar dan dititipkan ke Kenzo sebelum
+   penangkapan; dialog Vane bab 6 diperbaiki.
+4. **Sistem harga tidak konsisten.** Bible lama: ingatan hilang
+   "permanen, terhapus" dan diambil "dari yang paling lama". Bab 8–9:
+   yang diambil yang paling penting/inti, dan ingatan hanya dipindahkan
+   sehingga bisa kembali. Bible/README diselaraskan ke versi bab.
+   Pertarungan bab 6 yang penuh Spark tanpa harga kini ditegaskan
+   denyut kecil, bukan Spark penuh (selaras diagnosis Kenzo bab 7).
+   Nama jalan bab 7 hilang lewat erosi sentuhan modul emas, bukan Spark.
+5. **Jatuh dari lantai 50 tanpa penjelasan selamat.** Bab 7 kini
+   menjelaskan Vane melempar Ren ke poros servis timur yang melambatkan
+   jatuh dan Kira menangkapnya di dasar poros.
+6. **Timeline.** Bab 1 membentang dua malam ("malam berikutnya") tetapi
+   bible lama menaruh bab 1–2 dalam satu Kamis malam, dan rencana bab 4
+   "malam ini kita naik" melompat ke Sabtu malam bab 5 tanpa jeda.
+   Kanon: bab 1 Rabu→Kamis malam, bab 2–4 Kamis malam–Jumat fajar,
+   Jumat pemulihan/persiapan, infiltrasi Sabtu malam. Dialog bab 4
+   diperbaiki; tabel timeline bible ditulis ulang.
+7. **Istilah bible yang tidak ada di bab.** "Daichi Vane", Aetheric
+   Godframe sebagai zirah Vane, Signal Cut, Iron Reflection, helipad —
+   tidak satu pun muncul di bab 1–10. Dihapus/ditandai jangan pakai.
+   Hana Kaelen, Sumber, Foundry-memori, Sektor 3/4 ditambahkan ke
+   kanon nama (sebelumnya hilang dari tabel).
+8. **Chekhov lama salah petak.** Serelium = penanda terungkap bab 1
+   (bukan bab 5→6); motif mawar terungkap bab 5–7 (bukan 7→8);
+   Melepas di Puncak diungkap bab 4 (bukan rahasia bab 8); file Kira
+   dibuka bab 4, unduhan Cloud bab 5 kini eksplisit sebelum bab 7
+   memakainya. Penyangga pergelangan kaki tidak pernah ditanam sebelum
+   payoff bab 10 — kini disebut bab 1, dan bab 10 diperbaiki dari
+   "tidak ingat penyangga" menjadi tetap terpasang, tidak sembuh.
+9. **Angka dan umur.** Daftar 27 kurir "semuanya hilang" padahal termasuk
+   Ren (26 hilang + Ren) — diperbaiki bab 4. Kenzo 67 tahun "enam puluh
+   tahun menjaga buku" (sejak umur 7) → puluhan tahun. Sangha "bubar
+   seratus tahun sebelum kota berdiri" bertabrakan dengan Kenzo/Hana
+   20 tahun lalu — dilunakkan. Kira bab 3 "Kenzo menulis program yang
+   kucuri" bertabrakan dengan Kira penulis program pelacak — diperbaiki.
+   "Drive tiga hari lalu / hilang tiga hari lalu lalu tiga hari kemudian
+   tiba" yang mustahil → beberapa hari.
+10. **Duplikat dan sisa.** Paragraf penutup bab 6 terduplikasi verbatim —
+    satu dihapus. Baris gantungan kucing bab 10 terduplikasi — satu
+    dihapus. "Kamu" tunggal bab 4 → "kau". Bab 10: rekaman "lantai 50
+    malam ini" (Vane di dasar menara), telepon dari lorong yang tidak
+    pernah terjadi, dan penyebaran cerita yang bertabrakan dengan
+    pilihan yang belum diambil — ketiganya diperbaiki. Urutan sore/malam
+    pemasangan Regulator bab 8 diluruskan. Kira "mencuri file tiga hari
+    lalu" → menyalin semalam, buron dua tahun.
 
-- **Nama kanon**: Ren Kaelen, Kira, Master Kenzo, Director Vane (= Daichi Vane), Hana Kaelen (ibu Ren), Apex Corporation, Syndicate Vane, Sangha Network, Neo-Tokyo, Shinjuku Bawah, Menara Apex, Sektor 9, Toko Kenzo, Cloud Memori, Sumber, Astra Cipher, Astra Regulator, Aetheric Godframe, Serelium, Memori Matang, Prinsip Matang. Nol drift.
-- **Sistem Cipher**: Spark/Signal Cut/Iron Reflection; harga = satu ingatan per Spark penuh, dimulai dari yang paling lama; erosi permanen (bukan terlupakan — terhapus); tidak bisa dilepas selama hidup; Regulator menyerap ±70%; **Melepas di Puncak** (bab 8, saat modul paling lapar) → bab 9 Ren melepas alih-alih membiarkan modul mengambil. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: penyangga pergelangan kaki (bab 1 → bab 10, berhenti berjalan dengan cara yang sama); helm HUD sisi mati (bab 1 → bab 5 menyelamatkan dari deteksi); buku kecil daftar ingatan (bab 2 → bab 9 kunci Cloud Memori — "yang tertulis bisa diambil kembali"); file curian Kira (bab 3 → bab 6 daftar kurir); "memori yang tidak boleh mati" (bab 4 → bab 9 memori ibu Kenzo); iklan Serelium (bab 5 → bab 6 penanda pemanenan); motif mawar (bab 7 → bab 8 tanda tangan ibu Ren); gantungan kucing (bab 8 → bab 9–10, ingatan kucing kembali); "modul mengambil hal paling penting" (bab 8 → bab 9, buku kecil = senjata).
-- **Siapa tahu apa**: Ren kurir yang dipilih (Vane bab 6, Kenzo bab 8); drive dikirim Vane (bab 6) — lalu misteri "siapa pengirim drive mawar" (bab 7–8) dijawab konsisten: bukan Kenzo, modul hilang dari persembunyian 3 hari sebelum drive tiba — disisakan sebagai ketegangan, bukan kontradiksi; modul = wadah dipanen (bab 6); cara melepas (Kenzo bab 8).
-- **Timeline**: Kamis malam (bab 1–2) → Jumat dini hari (bab 3) → Jumat (bab 4) → Sabtu malam (bab 5–6) → Sabtu–Minggu (bab 7) → Minggu (bab 8–9) → Senin dini hari–malam (bab 10). Rantai tidak putus.
-- **Panjang bab**: 10/10 dalam band (min 1.820, maks 2.208). Nol duplikasi.
+## Yang terverifikasi konsisten
 
-## Perbaikan yang diterapkan
+- Register "aku/kau" setelah perbaikan satu "kamu".
+- Rantai setup→payoff inti: buku kecil, ukiran/gantungan kucing,
+  direktori HANA, Regulator darurat→penuh, Melepas di Puncak.
+- Alur besar tidak diubah; semua perbaikan bersifat penegasan kanon.
 
-1. **Header bible** — `Terakhir diperbarui: bab 7` → `bab 10 (TUNTAS)` (isi bible sudah memuat demonstrasi sampai bab 10; hanya header yang tertinggal). Tidak ada perubahan bab.
-2. **Nama gema** dicatat (Ren Kaelen vs Ren Vael) — lihat Catatan lintas novel.
+## Sisa / benang terbuka yang disengaja
 
-## Potensi masalah (untuk penulis, bukan vonis)
-
-1. **Misteri pengirim drive** — tidak pernah dijawab eksplisit; dipegang sebagai benang terbuka (bisa sekuel). Bila ditutup, satu kalimat di bab 10 cukup.
-2. **Vane bertahan hidup** — bab 10 jendela lantai bawah menara menyala (satu yang tidak padam). Hook sekuel yang disengaja.
-3. **26 pemakai modul yang hilang** — misi baru Ren (bab 10) tidak dieksekusi dalam novel; benang lanjutan yang sah.
-
-## Catatan lintas novel
-
-- **Sister novel the-clockwork-astra**: struktur kembar dengan mekanik berbeda (erosi ingatan vs pembekuan). Nama "Sangha Network", "Prinsip Matang", "Melepas di Puncak", "Astra Regulator" dipakai identik — konsisten kanon.
-- **Nama gema**: Ren **Kaelen** (novel ini) vs Ren **Vael** (sang-penyimpan-bilah) — dua protagonis Kidungverse bernama Ren; dicatat sebagai gema, tidak disatukan. Vane (Director) vs Mira Veyn (sang-pembawa-angin) — gema tambahan.
-- **Serelium/Lupa Corp**: "tiket antrean" Lupa Corp dipinjam gods-in-jars → kidung-tanah-karam; konsisten (Kaidah compendium #7 — pinjaman faksi lintas novel hanya dengan alasan kanon).
+- Pengirim drive dan catatan Serelium tidak dijawab teks. Ini kini
+  tercatat sebagai misteri terbuka, bukan konsistensi yang sudah tuntas.
+- Nasib Vane (jendela lantai bawah menyala bab 10) dan misi 26 pemakai
+  hilang tetap hook lanjutan.
+- Paket-paket awal bab 1 (Ueno, tukang servis AC, perempuan tua dengan
+  jam tangan) tidak sepenuhnya rapi pemetaannya; dibiarkan sebagai
+  tekstur kurir, tidak memengaruhi alur.
+- Klaim lama soal band kata dan verbatim lintas novel tidak ditegaskan
+  ulang dalam audit ini.

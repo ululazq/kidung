@@ -19,7 +19,7 @@ Ia menyentuhnya. Kucing. Ia bisa merasakan bulunya sekarang — samar, seperti b
 
 Kira menunggunya di pintu toko Kenzo, dengan laptop di pangkuan dan dua gelas teh yang sudah dingin.
 
-"Aku menulis semuanya," katanya, tanpa basa-basi. "Nama ibumu. Modul itu. Dua puluh enam orang yang hilang. Semua yang kau katakan kepadaku ketika kau menelepon dari lorong itu." Ia menatap Ren. "Kau tidak bercanda ketika kau bilang kau akan menceritakan semuanya."
+"Aku menulis semuanya," katanya, tanpa basa-basi. "Nama ibumu. Modul itu. Dua puluh enam orang yang hilang. Semua yang kau ceritakan kepadaku barusan, sebelum teh ini dingin." Ia menatap Ren. "Kau tidak bercanda ketika kau bilang kau akan menceritakan semuanya."
 
 "Kau juga tidak bercanda ketika kau bilang kau akan menulis semuanya."
 
@@ -31,7 +31,7 @@ Kira menatapnya lama. "Aku tahu."
 
 "Mereka tidak akan membiarkannya keluar."
 
-"Mereka tidak akan bisa menyembunyikannya juga." Kira menatap laptopnya. "Aku punya rekaman dari pintu servis — kau keluar, dan dia tidak. Aku punya rekaman dari lantai lima puluh, dari tiga hari lalu, ketika ia membiarkanmu jatuh. Aku punya rekaman dari lantai lima puluh, malam ini, ketika ia berdiri di antara kau dan pasukan Apex." Ia menatap Ren. "Kalau kau mau, besok pagi, seluruh kota akan tahu bahwa Director Vane mengkhianati Apex untuk menyelamatkan anak dari wanita yang ia bunuh."
+"Mereka tidak akan bisa menyembunyikannya juga." Kira menatap laptopnya. "Aku punya rekaman dari pintu servis — kau keluar, dan dia tidak. Aku punya rekaman dari lantai lima puluh, dari semalam, ketika ia membiarkanmu jatuh. Aku punya rekaman dari pintu servis malam ini, dan suara langkah pasukan Apex yang ia hadapi sendirian di dasar menara." Ia menatap Ren. "Kalau kau mau, besok pagi, seluruh kota akan tahu bahwa Director Vane mengkhianati Apex untuk menyelamatkan anak dari wanita yang ia bunuh."
 
 Ren menatapnya. "Dan kalau aku tidak mau?"
 
@@ -51,7 +51,7 @@ Kenzo keluar dari balik tirai server tua itu menjelang tengah hari, dengan sepot
 
 "Aku mendengar semuanya," katanya. "Dari lantai atas, dari jalan, dari kota. Menara disegel. Direktur hilang. Dan sebuah cerita mulai menyebar — tentang modul yang bisa diambil kembali, tentang ingatan yang tidak pernah benar-benar hilang."
 
-Ren mengangguk. "Kira yang menyebarkannya. Perlahan."
+Ren mengangguk. "Kira yang mulai menyebarkannya. Perlahan, tanpa nama kami."
 
 Kenzo menatapnya. "Dan kau? Kau sudah memutuskan apa yang akan kau lakukan?"
 
@@ -111,7 +111,7 @@ Ren menatapnya. Dan untuk sesaat, ia tidak bisa berbicara.
 
 Ren menatap buku kecilnya. Lalu ia menatap gantungan kunci kucing di saku, dan untuk sesaat, ia merasakan sesuatu yang tidak bisa ia jelaskan: bukan kebahagiaan, bukan kesedihan, tetapi sesuatu yang lebih pelan, sesuatu yang telah lama hilang dan baru saja kembali.
 
-Ia berdiri. Untuk pertama kalinya dalam tiga tahun, ia tidak ingat penyangga di pergelangan kakinya — bukan karena ia sembuh, tetapi karena ia berhenti berjalan dengan cara yang sama. Ia tidak lagi berjalan untuk melarikan diri dari masa lalu. Ia berjalan untuk menemuinya.
+Ia berdiri. Untuk pertama kalinya dalam tiga tahun, ia tidak lagi memikirkan penyangga di pergelangan kaki kanannya setiap kali melangkah — bukan karena ia sembuh, penyangga itu tetap terpasang, tetapi karena ia berhenti berjalan dengan cara yang sama. Ia tidak lagi berjalan untuk melarikan diri dari masa lalu. Ia berjalan untuk menemuinya.
 
 "Kalau begitu," kata Ren, "kita mulai besok pagi."
 
@@ -125,9 +125,7 @@ Di seberang jalan, papan neon iklan Serelium berkedip-kedip — *Lupakan. Rasaka
 
 "Aku tidak tahu apakah itu pertanda baik," kata Kira dari dalam toko, tanpa menoleh dari laptopnya. "Tapi itu pertanda."
 
-Ren mengangguk. Di saku jaketnya, gantungan kunci kucing itu berdentang pelan.
-
-Di saku Ren, gantungan kunci kucing itu berdentang pelan ketika ia bergerak. Ia menyentuhnya, dan untuk sesaat, di dalam kepalanya, ia bisa merasakan — samar, seperti sesuatu yang baru saja kembali dari perjalanan yang sangat jauh — hangatnya bulu, beratnya tubuh kecil yang meringkuk di pangkuannya, suara dengkuran yang pelan dan stabil, seperti detak jantung yang tenang.
+Ren mengangguk. Di saku Ren, gantungan kunci kucing itu berdentang pelan ketika ia bergerak. Ia menyentuhnya, dan untuk sesaat, di dalam kepalanya, ia bisa merasakan — samar, seperti sesuatu yang baru saja kembali dari perjalanan yang sangat jauh — hangatnya bulu, beratnya tubuh kecil yang meringkuk di pangkuannya, suara dengkuran yang pelan dan stabil, seperti detak jantung yang tenang.
 
 "Kucing," katanya, kepada langit, kepada kota, kepada seseorang yang telah menunggu dua puluh tahun untuk mendengar ia mengucapkannya. "Namanya Kucing."
 

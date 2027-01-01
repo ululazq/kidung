@@ -65,7 +65,7 @@ Ia menutup matanya. Di balik kelopaknya, untuk sesaat, ia melihat mawar — diga
 
 ---
 
-Malam itu, Kenzo memasang Regulator penuh di bahu Ren.
+Sore itu, Kenzo memasang Regulator penuh di bahu Ren.
 
 Modul itu lebih besar dari yang darurat — tiga pin tembaga yang lebih panjang, sebuah lingkaran kuarsa yang lebih tebal, dan sebuah kabel yang menghubungkannya ke tulang belikat. Kenzo bekerja dengan tangan yang tenang — tangan yang, ketika menyentuh logam dan kuarsa, tidak pernah gemetar — dan ketika selesai, ia duduk kembali di kursi rodanya, dan menatap Ren dengan mata yang tua dan lelah.
 
@@ -95,7 +95,7 @@ Ren menatapnya. Dan untuk sesaat, di dalam kepalanya, dua potong roda gigi yang 
 
 "Apa?"
 
-"Ia melindungi anak ibumu." Kenzo menatap Ren. "Pikirkan itu, Ren. Dan pikirkan mengapa drive itu datang kepadamu tiga hari lalu — dengan mawar ibumu, dengan catatan yang ia tulis, dengan peringatan tentang Serelium. Aku tidak mengirimnya. Lalu siapa?"
+"Ia melindungi anak ibumu." Kenzo menatap Ren. "Pikirkan itu, Ren. Dan pikirkan mengapa drive itu datang kepadamu beberapa hari lalu — dengan mawar ibumu, dengan catatan yang ia tulis, dengan peringatan tentang Serelium. Aku tidak mengirimnya. Lalu siapa?"
 
 Ren menatap ukiran mawar di pangkuannya. Dan untuk pertama kalinya, ia tidak bisa menjawab.
 
@@ -115,7 +115,7 @@ Ren menunduk. "Aku tidak tahu apa yang akan diambil modul itu dariku."
 
 "Kau bisa dihukum karena itu," kata Ren. "Membantu seseorang yang diburu Apex."
 
-Kira tersenyum — senyum yang tidak sampai ke matanya. "Ren. Aku mencuri file dari Cloud Memori tiga hari lalu. Menurutmu, ancaman itu masih berfungsi?"
+Kira tersenyum — senyum yang tidak sampai ke matanya. "Ren. Aku menyalin file dari Cloud Memori semalam, dan aku sudah buron sejak dua tahun lalu. Menurutmu, ancaman itu masih berfungsi?"
 
 Ren menatapnya lama. Dan di antara ketakutan dan tekad di dalam dadanya, ada sesuatu yang lain yang tidak bisa ia tempatkan: rasa terima kasih yang tidak bisa ia ucapkan.
 

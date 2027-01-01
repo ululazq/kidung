@@ -3,7 +3,7 @@ title: "Bab 7: Nama Jalan"
 chapter: 7
 ---
 
-Ren terbangun di tempat tidur yang bukan tempat tidurnya.
+Ren terbangun di tempat tidur yang bukan tempat tidurnya. Kira kemudian bercerita: Vane melemparkannya bukan ke kehampaan, melainkan ke poros servis timur yang sempit — jalur yang melambatkan jatuhnya dari panel ke panel — dan di dasar poros itu Kira, yang sudah menunggu dengan gerobak pemeliharaan, menangkapnya sebelum ia menghantam beton. Ren tidak mengingat satu pun dari itu.
 
 Ia tidak ingat jatuh. Ia ingat angin, dan hujan, dan lampu-lampu kota yang berputar di sekelilingnya, dan suara yang berteriak namanya dari jauh — suara Kira? — dan kemudian tidak ada apa-apa, sampai sekarang, di atas kasur yang berbau sabun murah, dengan langit-langit yang tidak ia kenali dan cahaya yang terlalu terang.
 
@@ -25,7 +25,7 @@ Ren duduk tegak, dan dunia berputar. Di lengannya, modul itu berdenyut pelan; di
 
 Kenzo mendorong kursi rodanya masuk, dengan semangkuk sup di pangkuannya dan sebuah alat di tangannya — alat lingkaran berlapis kuarsa, yang sama dengan yang ia pakai malam pertama. Ia menaruh sup itu di meja samping tempat tidur, dan menatap Ren dengan mata yang tua dan tenang.
 
-"Modul mengambil satu ingatan per Spark," kata Kenzo. "Kau tidak memakai Spark di menara itu — aku memeriksa modulmu. Ia menyala dua kali, dan keduanya bukan Spark penuh. Yang mengambil jalanmu bukan modul. Yang mengambil jalanmu adalah jatuh itu — atau sesuatu yang lain, sesuatu yang terjadi di menara itu, di tempat yang tidak seharusnya kau sentuh."
+"Modul mengambil satu ingatan per Spark penuh," kata Kenzo. "Kau tidak melepaskan Spark penuh di menara itu — aku memeriksa modulmu. Ia menyala dua kali, dan keduanya bukan Spark penuh. Yang mengambil jalanmu bukan Spark. Yang mengambil jalanmu adalah sentuhanmu pada modul emas itu — erosi yang berjalan lewat pintu yang kau buka sendiri, bukan lewat serangan."
 
 Ren menatapnya. "Aku menyentuh modul emas di Cloud Memori. Modul yang — " ia berhenti, " — modul yang rasanya seperti ibuku."
 
@@ -59,7 +59,7 @@ Ren menatap ukiran itu. "Ini — ini tentang aku. Ibuku — ia tahu aku akan dat
 
 Kenzo menaruh ukiran itu di pangkuan Ren, dan menarik napas panjang, dan berkata, dengan suara yang sangat pelan:
 
-"Ibumu tidak mati karena Apex membunuhnya, Ren. Aku tahu itu karena aku di sana, malam itu. Aku melihat semuanya."
+"Ibumu tidak mati pada malam Apex menangkapnya, Ren. Aku tahu itu karena aku di sana, malam itu. Aku melihat penangkapannya — bukan eksekusinya, yang terjadi bertahun-tahun kemudian."
 
 Ren menatapnya. "Kau — kau di sana?"
 
@@ -67,7 +67,7 @@ Ren menatapnya. "Kau — kau di sana?"
 
 "Jadi kau yang mengirim drive itu," kata Ren. "Bukan Vane."
 
-Kenzo menatapnya lama. "Aku tidak mengirim drive itu," katanya akhirnya. "Dan aku tidak tahu siapa yang mengirimnya. Drive yang datang kepadamu tiga hari lalu — dengan mawar di permukaannya, dengan catatan tentang Serelium — bukan aku yang mengirimnya. Aku sudah menyimpan modul itu selama dua puluh tahun, di tempat yang tidak bisa ditemukan siapa pun. Dan kemudian, tiga hari lalu, ia menghilang dari tempat persembunyiannya — dan tiga hari setelah itu, drive itu datang kepadamu."
+Kenzo menatapnya lama. "Aku tidak mengirim drive itu," katanya akhirnya. "Dan aku tidak tahu siapa yang mengirimnya. Drive yang datang kepadamu beberapa hari lalu — dengan mawar di permukaannya, dengan catatan tentang Serelium — bukan aku yang mengirimnya. Aku sudah menyimpan modul itu selama dua puluh tahun, di tempat yang tidak bisa ditemukan siapa pun. Dan kemudian, beberapa hari sebelum drive itu tiba di tanganmu, ia menghilang dari tempat persembunyiannya."
 
 Ren berdiri di tengah toko itu, memegang ukiran mawar yang dibuat ibunya, dan merasakan dunia terasa lebih kecil lagi — seperti seluruh kota ini sedang berputar di sekelilingnya, dan setiap orang yang ia temui adalah bagian dari roda gigi yang sama, yang telah berputar selama dua puluh tahun, menunggu ia siap.
 

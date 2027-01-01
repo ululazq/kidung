@@ -41,21 +41,21 @@ Ia menatap modul di lengan Ren, dan untuk sesaat, matanya — mata manusia yang 
 
 Ren berdiri diam, merasakan dunia berputar pelan di sekelilingnya. Ia telah menghabiskan tiga tahun tidak mengetahui siapa dirinya. Sekarang, dalam lima menit, ia belajar bahwa ia adalah anak seorang penempa Sangha — bahwa modul di lengannya adalah warisan, bukan kecelakaan — dan bahwa orang yang membunuh ibunya berdiri di hadapannya, menatapnya dengan mata yang telah lama mengenalnya.
 
-"Untuk membuatmu bekerja sama," lanjut Director Vane, "Apex menahan ibumu. Aku — " ia berhenti, dan untuk pertama kalinya, suaranya bergetar, " — aku yang menahannya. Aku yang menjaganya selama tiga tahun. Dan selama tiga tahun itu, aku mengenalnya — bukan sebagai tawanan, tetapi sebagai seseorang. Ia tidak pernah membenciku. Itu yang paling sulit. Ia mengajariku cara membaca mawar, cara menjaga sesuatu yang hidup, cara — " ia berhenti lagi, " — cara menjadi manusia."
+"Untuk membuatmu bekerja sama," lanjut Director Vane, "Apex menahan ibumu. Aku — " ia berhenti, dan untuk pertama kalinya, suaranya bergetar, " — aku yang menjaganya selama tiga tahun penahanan itu. Dan selama tiga tahun itu, aku mengenalnya — bukan sebagai tawanan, tetapi sebagai seseorang. Ia tidak pernah membenciku. Itu yang paling sulit. Ia mengajariku cara membaca mawar, cara menjaga sesuatu yang hidup, cara — " ia berhenti lagi, " — cara menjadi manusia."
 
 "Lalu kau membunuhnya," kata Ren.
 
-"Lalu Apex memutuskan bahwa ia tidak lagi berguna," kata Director Vane. "Mereka telah mendapatkan apa yang mereka butuhkan darinya — rencana modul, metode penempaan — dan mereka memerintahkanku untuk mengeksekusinya. Aku menolak. Dan untuk pertama kalinya dalam hidupku, aku melihat apa yang terjadi pada orang yang menolak Apex."
+"Lalu Apex memutuskan bahwa ia tidak lagi berguna," kata Director Vane. "Mereka telah mendapatkan apa yang mereka butuhkan darinya — rencana modul, metode penempaan — dan mereka memerintahkanku untuk mengeksekusinya. Aku menolak. Dan untuk pertama kalinya dalam hidupku, aku melihat apa yang terjadi pada orang yang menolak Apex. Mereka mengubahku, lalu mengulangi perintah itu — dan kali kedua, dengan tubuh yang bukan lagi sepenuhnya milikku, aku tidak menolak. Itulah yang kumaksud ketika kukatakan aku membunuhnya."
 
 Ia mengangkat tangan logamnya. "Mereka mengubahku menjadi ini. Setengah logam, setengah mesin — kerangka yang tidak bisa aku lepaskan, yang berdetak dengan ritme yang tidak pernah berhenti. Dan ketika mereka selesai mengubahku, mereka memberiku pilihan yang sama dengan yang mereka berikan kepada ibumu: bekerja untuk mereka, atau mati. Aku memilih bekerja. Aku memilih bertahan — karena aku tahu, suatu hari, kau akan datang."
 
 "Datang untuk apa?" tanya Ren.
 
-"Untuk menyelesaikan apa yang ibumu mulai." Director Vane menatapnya. "Ibumu tidak mati sia-sia, Ren. Sebelum ia dieksekusi, ia melakukan satu hal terakhir: ia membuat sebuah modul baru — modul yang tidak bisa dilacak Apex, yang tidak bisa dipanen sampai waktunya tiba. Ia mengukir mawar di drive-nya — tanda tangannya — dan ia meninggalkannya di tempat yang hanya bisa kau temukan, ketika kau sudah cukup umur untuk mencarinya."
+"Untuk menyelesaikan apa yang ibumu mulai." Director Vane menatapnya. "Ibumu tidak mati sia-sia, Ren. Sebelum Apex menangkapnya, ia melakukan satu hal terakhir: ia menyegel ulang Astra Cipher lama dengan ukiran mawarnya — segel yang membuat modul itu tidak bisa dilacak Apex dan tidak bisa dipanen sampai waktunya tiba — lalu menitipkannya kepada Kenzo, untuk diberikan kepadamu ketika kau sudah siap."
 
 Ren menatap modul di lengannya. "Modul ini."
 
-"Modul ini," kata Director Vane. "Ibumu membuatnya untukmu. Ia tahu kau akan memakainya, suatu hari — dan ia tahu bahwa ketika kau memakainya, kau akan membawa semua yang ia simpan untukmu: ingatannya, rahasianya, dan satu hal yang tidak bisa ia berikan kepada siapa pun kecuali kau."
+"Modul ini," kata Director Vane. "Ibumu menyegelnya untukmu. Ia tahu kau akan memakainya, suatu hari — dan ia tahu bahwa ketika kau memakainya, kau akan membawa semua yang ia simpan untukmu: ingatannya, rahasianya, dan satu hal yang tidak bisa ia berikan kepada siapa pun kecuali kau."
 
 "Satu hal apa?"
 
@@ -115,10 +115,9 @@ Kira berbalik dan lari. Dan di dalam Cloud Memori, dengan pintu yang mulai menut
 
 Lalu ia menyerang — bukan untuk membunuh, tetapi untuk mengalahkan, dengan kabel-kabel yang baru tumbuh, dengan kekuatan yang telah ia simpan selama dua puluh tahun — dan Ren, yang telah memotong satu kabel yang paling penting, mulai menghitung berapa banyak Spark yang tersisa sebelum modul di lengannya memakan sesuatu yang tidak bisa ia ganti.
 
-Mereka bertarung di antara modul-modul yang berdenyut merah — Ren dengan modul yang memotong, Vane dengan kabel-kabel yang menyalurkan, dan setiap kali mereka bertabrakan, Cloud Memori bergetar seperti jantung yang sedang dipukul. Ren lebih kecil, lebih cepat, lebih terluka; Vane lebih besar, lebih kuat, lebih tua. Dan di antara semua itu, Ren mendengar — bukan dengan telinga, tetapi dengan sesuatu yang lebih dalam — suara ibunya, dari modul emas yang ia sentuh: *jangan lupa. aku tidak akan lupa.*
+Mereka bertarung di antara modul-modul yang berdenyut merah — Ren dengan modul yang memotong dalam denyut-denyut kecil yang tidak pernah menjadi Spark penuh, Vane dengan kabel-kabel yang menyalurkan, dan setiap kali mereka bertabrakan, Cloud Memori bergetar seperti jantung yang sedang dipukul. Ren lebih kecil, lebih cepat, lebih terluka; Vane lebih besar, lebih kuat, lebih tua. Dan di antara semua itu, Ren mendengar — bukan dengan telinga, tetapi dengan sesuatu yang lebih dalam — suara ibunya, dari modul emas yang ia sentuh: *jangan lupa. aku tidak akan lupa.*
 
 Ia tidak lupa. Dan ketika Vane menangkapnya untuk terakhir kalinya — ketika kabel-kabel itu melilitnya dan mengangkatnya dari lantai dan melemparkannya melewati panel kaca di sisi timur Cloud Memori, ke dalam angin malam yang dingin di atas kota — Ren ingat satu hal: nama ibunya. Hana Kaelen. Nama yang tidak bisa dihapus oleh modul apa pun, karena ia baru saja mengetahuinya, dan ia tidak akan pernah melupakannya.
 
 Ren jatuh dari lantai lima puluh Menara Apex, menembus hujan, menembus angin, menembus tiga tahun amnesia — dan di suatu tempat di dasar gedung, di dalam Foundry yang tidak pernah disinari siapa pun, sebuah server yang lebih tua dari seluruh gedung mulai menyala penuh — dan di seluruh Neo-Tokyo, satu per satu, orang-orang yang sedang meminum pil Serelium mereka merasa sedikit lebih tenang, sedikit lebih kosong, dan tidak ada satu pun dari mereka yang bertanya mengapa.
 
-Di dasar menara, di dalam Foundry yang tidak pernah disinari siapa pun, sebuah server yang lebih tua dari seluruh gedung mulai menyala penuh — dan di seluruh Neo-Tokyo, satu per satu, orang-orang yang sedang meminum pil Serelium mereka merasa sedikit lebih tenang, sedikit lebih kosong, dan tidak ada satu pun dari mereka yang bertanya mengapa.

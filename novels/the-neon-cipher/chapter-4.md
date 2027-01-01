@@ -15,7 +15,7 @@ Kenzo bekerja di meja kerjanya di belakang toko — meja yang dipenuhi komponen,
 
 Ia mengambil selembar kertas dari mesin cetak di sampingnya — kertas yang masih hangat, berbau tinta — dan meletakkannya di atas meja. Di atasnya, digambar dengan tangan yang tua tetapi tepat, sebuah diagram: lengan manusia, dari pergelangan sampai bahu, dengan garis-garis yang menandai tahapan erosi.
 
-"Spark pertamamu tadi malam, satu kali, dan kamu kehilangan satu ingatan." Kenzo menunjuk titik pertama. "Bukan kebetulan. Astra Cipher mengikis sinapsis secara teratur — satu ingatan per Spark penuh, tidak peduli seberapa besar atau kecil serangannya. Satu Spark, satu gigitan. Tidak ada diskon untuk ingatan yang kau pikir tidak penting."
+"Spark pertamamu tadi malam, satu kali, dan kau kehilangan satu ingatan." Kenzo menunjuk titik pertama. "Bukan kebetulan. Astra Cipher mengikis sinapsis secara teratur — satu ingatan per Spark penuh, tidak peduli seberapa besar atau kecil serangannya. Satu Spark, satu gigitan. Tidak ada diskon untuk ingatan yang kau pikir tidak penting."
 
 "Berapa banyak yang tersisa?" tanya Ren.
 
@@ -47,7 +47,7 @@ Kira menutup laptopnya pada pukul tiga pagi, dan menaruh sebuah file di atas mej
 
 "Apa isinya?" tanya Ren.
 
-"Sebuah daftar." Kira menatapnya. "Daftar kurir. Kurir-kurir Cipher Run — termasuk kau. Ada dua puluh tujuh nama di dalamnya. Semuanya memakai modul yang sama — modul-modul lain yang tersisa dari Sangha Network. Dan semuanya — " ia berhenti, " — semuanya hilang."
+"Sebuah daftar." Kira menatapnya. "Daftar kurir. Kurir-kurir Cipher Run — termasuk kau. Ada dua puluh tujuh nama di dalamnya. Semuanya memakai modul yang sama — modul-modul lain yang tersisa dari Sangha Network. Dan semuanya, kecuali satu — " ia berhenti, " — semuanya hilang."
 
 "Hilang?" tanya Ren. "Hilang bagaimana?"
 
@@ -59,7 +59,7 @@ Kira menutup laptopnya pada pukul tiga pagi, dan menaruh sebuah file di atas mej
 
 Kenzo diam lama. Ia menatap file itu, lalu menatap modul di lengan Ren, lalu menatap tangannya sendiri — tangan yang tua, yang gemetar — dan berkata, dengan suara yang sangat pelan:
 
-"Aku sudah enam puluh tahun menjaga buku ini," katanya. "Aku sudah melihat dua puluh tujuh pemakai modul — kau hitung, Kira, dan kau benar, dua puluh tujuh. Dua puluh enam dari mereka tidak pernah tahu apa yang sedang terjadi pada mereka. Mereka mati — atau lebih buruk, mereka dilupakan — tanpa pernah tahu bahwa mereka sedang dipanen. Dan aku tidak pernah bisa menolong satu pun dari mereka, karena aku tidak pernah menemukan mereka sebelum waktunya habis."
+"Aku sudah puluhan tahun menjaga buku ini," katanya. "Aku sudah melihat dua puluh tujuh pemakai modul — kau hitung, Kira, dan kau benar, dua puluh tujuh, termasuk Ren. Dua puluh enam yang lain tidak pernah tahu apa yang sedang terjadi pada mereka. Mereka mati — atau lebih buruk, mereka dilupakan — tanpa pernah tahu bahwa mereka sedang dipanen. Dan aku tidak pernah bisa menolong satu pun dari mereka, karena aku tidak pernah menemukan mereka sebelum waktunya habis."
 
 Ia menatap Ren, dan untuk pertama kalinya, ada sesuatu di mata tua itu yang tidak pernah Ren lihat sebelumnya: bukan kelelahan. Harapan — harapan yang rapuh, seperti lampu yang telah lama hampir padam.
 
@@ -69,7 +69,7 @@ Ia menatap Ren, dan untuk pertama kalinya, ada sesuatu di mata tua itu yang tida
 
 Ren dan Kira menunggu. Kenzo tidak langsung bicara. Ia mendorong kursi rodanya ke rak paling belakang, di balik tirai yang berdengung — rak tempat server tua itu berada — dan mengeluarkan sebuah kotak kayu kecil. Ia membawanya kembali ke meja, membukanya, dan mengeluarkan isinya: sebuah buku, tua, dengan sampul kulit yang telah memudar, dan di dalamnya, halaman-halaman yang ditulis tangan, dengan tinta yang berbau tembaga.
 
-"Ini adalah catatan guru-guruku," kata Kenzo. "Penempa-penempa terakhir Sangha Network. Aku menyimpannya selama enam puluh tahun, karena buku ini berisi satu-satunya hal yang tidak boleh mati: cara membuat modul — dan cara melepasnya."
+"Ini adalah catatan guru-guruku," kata Kenzo. "Penempa-penempa terakhir Sangha Network. Aku menyimpannya sejak aku masih muda, karena buku ini berisi satu-satunya hal yang tidak boleh mati: cara membuat modul — dan cara melepasnya."
 
 "Melepasnya?" tanya Ren. "Aku pikir modul tidak bisa dilepas selama pemakainya hidup."
 
@@ -123,6 +123,6 @@ Saat fajar, mereka menyusun rencana. Kira membuka peta Menara Apex di laptopnya 
 
 Ren menatap peta itu, lalu menatap modul di lengannya, lalu menatap buku kecilnya — buku yang di dalamnya tertulis: *1. Kucing. Oranye. Telinga robek. Namanya — tidak ingat.*
 
-"Kalau begitu," katanya, "malam ini, kita naik."
+"Kalau begitu," katanya, "Sabtu malam, kita naik. Jumat ini kita pakai untuk memulihkan kaki dan menyusun rute — masuk sekali, tanpa kesempatan kedua."
 
 Di luar, hujan terus turun. Dan di dalam toko yang hangat di Sektor 3, tiga orang yang masing-masing tahu terlalu banyak duduk mengelilingi sebuah modul yang berdenyut seperti jantung, dan mulai membicarakan cara masuk ke tempat yang paling mereka takuti.
