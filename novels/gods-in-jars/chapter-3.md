@@ -5,15 +5,15 @@ chapter: 3
 
 Kota Tua tidak pernah benar-benar sepi. Ia hanya berpura-pura tidur di pagi hari, ketika cahaya matahari masuk lewat celah-celah etalase dan membuat debu berenang seperti plankton di dalam toples. Nadia berdiri di depan etalase Toko Guci Malam, dengan gelas kopi yang sudah dingin di tangan, dan menonton orang-orang lewat di trotoar basah.
 
-Toko tertutup. Pintu kayu lapuk dengan ukiran yang tak lagi terbaca. Di kaca, debu bertumpuk setebal jari. Tapi di balik kaca itu, guci-guci tua berjajar rapat, dan di antara barisan itu, satu terdengar seperti berdetak.
+Toko tertutup. Pintu kayu lapuk dengan ukiran yang tak lagi terbaca. Di kaca, debu bertumpuk setebal jari. Tapi di balik kaca itu, guci-guci tua berjajar rapat, dan di antara barisan itu, satu terdengar berdetak.
 
 Tuk. Tuk. Tuk.
 
 Bukan detak jam yang normal. Detak itu tidak memiliki interval yang tetap. Kadang dua kali cepat, kadang satu kali lambat, kadang tiga kali berturut-turut dengan jeda yang terlalu panjang — seperti jantung yang lupa ritmenya.
 
-Nadia tahu ritme itu. Ia sudah dengar sepanjang pagi, sejak ia bangun di lantai toko dengan leher pegal dan kemeja yang bau tanah. Tiga kali semalam — jadi tiga kali pagi juga, kalau matematika dewa bekerja seperti matematika manusia. Atau, dengan melihat tangan kanan Kecil yang kini hanya asap tipis, mungkin sudah empat kali.
+Nadia tahu ritme itu. Ia sudah dengar sepanjang pagi, sejak ia bangun di lantai toko dengan leher pegal dan kemeja yang bau tanah. Tiga kali semalam — jadi tiga kali pagi juga, kalau matematika dewa bekerja dengan aturan manusia. Atau, dengan melihat tangan kanan Kecil yang kini hanya asap tipis, mungkin sudah empat kali.
 
-Kecil berdiri di belakangnya, dekat rak. Kakinya yang telanjang tidak menyentuh lantai — mengambang sekitar satu sentimeter, seperti orang yang menolak menapak dengan alasan yang tidak mau diujar. Ia menatap jarum jam dinding toko — yang tidak pernah berdetak dalam tiga puluh tahun, kecuali dua kali tadi malam dan sekarang.
+Kecil berdiri di belakangnya, dekat rak. Kakinya yang telanjang tidak menyentuh lantai — mengambang sekitar satu sentimeter, tidak menapak. Ia menatap jarum jam dinding toko — yang tidak pernah berdetak dalam tiga puluh tahun, kecuali dua kali tadi malam dan sekarang.
 
 "Itu dia," kata Kecil. "Dewa Jam Tangan Mati. Dia sudah tidak kuat lagi."
 
@@ -21,7 +21,7 @@ Kecil berdiri di belakangnya, dekat rak. Kakinya yang telanjang tidak menyentuh 
 
 "Bukan begitu," kata Kecil. Matanya — yang biru dan yang abu-abu — menatap Nadia dengan kesedihan yang terlalu dewasa untuk wajah delapan tahun. "Bukan tidak bisa. Hanya tidak sempat."
 
-Kecil menjelaskan, dengan suara yang perlahan menjadi lebih pelan seperti dengungan AC tua, bahwa Dewa Jam Tangan Mati dulu dewa yang cukup kuat. Domainnya: jam yang berhenti di hari yang salah. Setiap orang yang pernah menangis melihat jam tangannya mati di hari pernikahannya, atau di hari ujian, atau di hari pemakaman — mereka pernah berbisik, "Tuhan, jangan hari ini." Dan salah satu dari mereka, kadang, benar-benar ditujukan ke Dewa Jam Tangan Mati. Bisikan itu memberinya makan.
+Kecil menjelaskan, dengan suara yang perlahan menjadi lebih pelan, bahwa Dewa Jam Tangan Mati dulu dewa yang cukup kuat. Domainnya: jam yang berhenti di hari yang salah. Setiap orang yang pernah menangis melihat jam tangannya mati di hari pernikahannya, atau di hari ujian, atau di hari pemakaman — mereka pernah berbisik, "Tuhan, jangan hari ini." Dan salah satu dari mereka, kadang, benar-benar ditujukan ke Dewa Jam Tangan Mati. Bisikan itu memberinya makan.
 
 "Tapi sekarang," kata Kecil, "tidak ada yang berbisik ke jam tangan. Mereka menatap ponsel. Mereka tanya asisten suara. Mereka tidak pernah menyentuh jam dengan cara yang memungkinkan mereka berbisik padanya."
 
@@ -47,17 +47,17 @@ Toko arloji itu di ujung gang. Papan namanya sudah hampir habis dimakan karat: "
 
 Nadia masuk. Kecil tidak bisa ikut sepenuhnya — di siang hari, di bawah cahaya matahari langsung, transparansinya terlalu besar untuk melangkah ke tempat yang terang. Ia menunggu di ambang pintu, hanya cukup terlihat sebagai riak tipis di udara, seperti panas yang naik dari aspal.
 
-Pemilik toko — laki-laki tua dengan kacamata tebal dan tangan yang selalu bergerak, seperti orang yang tidak pernah berhenti merakit sesuatu — menatap Nadia.
+Pemilik toko — laki-laki tua dengan kacamata tebal dan tangan yang selalu bergerak, tidak pernah berhenti merakit sesuatu — menatap Nadia.
 
-"Belum ada yang bisa kuperbaiki sejak tadi malam," katanya sebelum Nadia bicara. "Saya sudah buka sejak 1965. Saya tidak pernah melihat jam berhenti seperti itu. Semua sekaligus. Termasuk jam dinding saya." Ia menunjuk jam dinding besar di belakangnya. "Bahkan jam dinding ini."
+"Belum ada yang bisa kuperbaiki sejak tadi malam," katanya sebelum Nadia bicara. "Saya sudah buka sejak 1965. Saya tidak pernah melihat jam berhenti begini. Semua sekaligus. Termasuk jam dinding saya." Ia menunjuk jam dinding besar di belakangnya. "Bahkan jam dinding ini."
 
 "Apakah ada yang aneh di sini?" tanya Nadia.
 
-Pemilik toko menatapnya. "Aneh seperti apa?"
+Pemilik toko menatapnya. "Aneh bagaimana?"
 
-Nadia menelan. "Seperti… sesuatu yang tidak bisa dilihat orang lain."
+Nadia menelan. "Sesuatu yang tidak bisa dilihat orang lain."
 
-Pemilik toko terdiam lama. Lalu, dengan suara yang lebih pelan: "Ada suara. Tadi malam, setelah jam berhenti, saya mendengar suara. Seperti mengeluh. Seperti jam dinding yang sedang mengeluh. Saya pikir saya sudah gila. Saya bahkan tidak yakin saya benar-benar mendengar, atau hanya membayangkan."
+Pemilik toko terdiam lama. Lalu, dengan suara yang lebih pelan: "Ada suara. Tadi malam, setelah jam berhenti, saya mendengar suara mengeluh. Jam dinding ini mengeluh. Saya pikir saya sudah gila. Saya bahkan tidak yakin saya benar-benar mendengar, atau hanya membayangkan."
 
 Nadia menatap jam dinding besar itu. Tidak ada apa pun. Hanya jarum yang macet, dan roda-roda yang diam.
 
@@ -87,17 +87,17 @@ Nadia menatap jam dinding besar di balik etalase. "Jadi, kalau aku bawa dupa ke 
 
 Kecil tidak menjawab. Dan Nadia, perlahan, menyadari jawabannya.
 
-Mereka berdiri di Gang Lonceng selama tiga jam. Nadia tidak yakin apa yang ia tunggu. Kecil semakin transparan seiring waktu — makin susah dilihat, seperti asap yang menipis. Kadang Nadia melihat garis wajahnya, kadang tidak. Tiga jam kemudian, ketika bayangan toko mulai miring ke arah barat, Nadia merasakan sesuatu: udara berubah. Seperti tekanan yang tiba-tiba datang sebelum hujan.
+Mereka berdiri di Gang Lonceng selama tiga jam. Nadia tidak yakin apa yang ia tunggu. Kecil semakin transparan seiring waktu — makin susah dilihat, seperti asap yang menipis. Kadang Nadia melihat garis wajahnya, kadang tidak. Tiga jam kemudian, ketika bayangan toko mulai miring ke arah barat, Nadia merasakan sesuatu: udara berubah. Tekanan datang tiba-tiba, mendahului hujan.
 
 Kecil menegang. "Sekarang."
 
 Nadia tidak tahu persis apa yang harus dilakukan. Ia hanya berdiri di depan etalase, menatap jam dinding besar, dan — dengan cara yang sama ketika ia membakar dupa untuk Kecil — mulai bercerita.
 
-Ia menceritakan tentang jam tangan pertama yang ia berikan kepada ayahnya, waktu SMP — jam tangan plastik murah, yang ayahnya pakai walaupun jelas-jelas tidak sesuai dengan gaya berpakaiannya. Ia menceritakan tentang jam dinding di rumah neneknya, yang selalu salah waktu dan tidak pernah dibetulkan, karena neneknya bilang, "Jam yang salah lebih menarik daripada jam yang benar." Ia menceritakan tentang hari ayahnya meninggal, dan jam di dinding ruang tamu yang, untuk beberapa saat, berhenti berdetak, lalu berdetak lagi, seperti lupa bahwa waktunya sudah habis.
+Ia menceritakan tentang jam tangan pertama yang ia berikan kepada ayahnya, waktu SMP — jam tangan plastik murah, yang ayahnya pakai walaupun jelas-jelas tidak sesuai dengan gaya berpakaiannya. Ia menceritakan tentang jam dinding di rumah neneknya, yang selalu salah waktu dan tidak pernah dibetulkan, karena neneknya bilang, "Jam yang salah lebih menarik daripada jam yang benar." Ia menceritakan tentang hari ayahnya meninggal, dan jam di dinding ruang tamu yang, untuk beberapa saat, berhenti berdetak, lalu berdetak lagi, seolah waktunya belum habis.
 
 Kecil mengepul. Tubuhnya menggumpal, menebal, meski tidak sepenuhnya nyata. Ia mulai bercerita juga — tentang waktu yang dilihatnya dari dalam guci, tentang bagaimana tiga puluh tahun berlalu seperti daun yang jatuh perlahan.
 
-Mereka berdua bercerita, dan asap di Gang Lonceng, meski tidak ada dupa, terasa seperti dupa. Bau hujan, bau aspal, bau solar dari truk tetangga — semuanya bercampur menjadi satu aromanya, satu napasnya, satu ceritanya.
+Mereka berdua bercerita, dan asap di Gang Lonceng, meski tidak ada dupa, berbau dupa. Bau hujan, bau aspal, bau solar dari truk tetangga — semuanya bercampur menjadi satu aromanya, satu napasnya, satu ceritanya.
 
 Jam dinding besar di dalam toko berdetak satu kali.
 
@@ -111,9 +111,9 @@ Lalu berhenti.
 
 Di belakangnya, di dalam toko, pemilik toko berteriak: "Wah! Jamnya!"
 
-Nadia menoleh. Jam dinding besar mulai bergerak. Jarum yang tadi macet berputar, lambat, seperti digerakkan oleh tangan yang tidak terlihat. Detaknya mengisi Gang Lonceng, lemah, tidak stabil, tapi ada.
+Nadia menoleh. Jam dinding besar mulai bergerak. Jarum yang tadi macet berputar lambat. Detaknya mengisi Gang Lonceng, lemah, tidak stabil, tapi ada.
 
-"Dia hidup," bisik Kecil.
+"Itu detak terakhirnya," bisik Kecil. "Gema, Nadia. Bukan hidup lagi."
 
 Nadia tidak sempat menjawab. Karena saat itulah, seluruh kota mulai menyadari.
 
@@ -123,13 +123,13 @@ Pukul 14:47. Enam menit.
 
 Ponsel di tangan orang-orang menunjukkan pukul 14:47. Lalu berhenti. Lalu melompat ke 14:53. Tidak ada proses. Tidak ada jeda animasi. Layar berubah, dan enam menit lenyap.
 
-Tapi Nadia, berdiri di mulut Gang Lonceng dengan Kecil yang menempel di bahunya seperti syal yang terlalu tipis, melihat sesuatu yang tidak dilihat orang lain: kota yang bingung. Bukan panik — panik itu keras, berisik, penuh gerakan. Ini berbeda. Ini keheningan yang aneh. Di kafe, orang menyesap kopinya dan tidak mengeluh. Di halte, orang menunggu bus dan tidak menggerutu. Di pasar, pedagang menurunkan harga dan tidak tawar. Tidak ada yang tahu kenapa, tapi semua orang merasakan sesuatu yang hilang. Sesuatu yang tidak bisa dinamai. Seperti hari yang selalu terasa lebih pendek, tapi tidak ada yang pernah mengukur.
+Tapi Nadia, berdiri di mulut Gang Lonceng dengan Kecil yang menempel di bahunya seperti syal yang terlalu tipis, melihat sesuatu yang tidak dilihat orang lain: kota yang bingung. Bukan panik — panik itu keras, berisik, penuh gerakan. Ini berbeda. Ini keheningan yang aneh. Di kafe, orang menyesap kopinya dan tidak mengeluh. Di halte, orang menunggu bus dan tidak menggerutu. Di pasar, pedagang menurunkan harga dan tidak tawar. Tidak ada yang tahu kenapa, tapi semua orang merasakan sesuatu yang hilang. Sesuatu yang tidak bisa dinamai.
 
 "Ini dia," bisik Kecil. "Domainnya mati."
 
 "Apa yang mati?"
 
-"Waktu," kata Kecil. "Bukan waktu yang sebenarnya. Tapi keyakinan bahwa waktu punya arti. Sekarang, orang-orang akan merasa enam menit itu tidak pernah ada. Dan mereka akan menerimanya. Seperti menerima bahwa dompetnya terjatuh, atau bahwa anak mereka tidak menelepon. Sesuatu yang seharusnya mengganggu, tapi tidak."
+"Waktu," kata Kecil. "Bukan waktu yang sebenarnya. Tapi keyakinan bahwa waktu punya arti. Sekarang, orang-orang akan merasa enam menit itu tidak pernah ada. Dan mereka akan menerimanya. Dompet terjatuh, anak tidak menelepon — hal-hal yang seharusnya mengganggu, tapi tidak lagi."
 
 Nadia merasakan berat di dadanya yang tidak ada hubungannya dengan udara. Ia yang berdiri di sini, dengan buku catatan yang seharusnya ia baca semalam, dengan dupa yang seharusnya ia bakar pagi ini, dengan cerita yang seharusnya ia cari sebelum jam itu memutuskan untuk menyerah. Nadia yang memilih membaca buku catatan sampai subuh, lalu tertidur di lantai, lalu bangun terlalu siang.
 
@@ -143,19 +143,11 @@ Nadia merasakan berat di dadanya yang tidak ada hubungannya dengan udara. Ia yan
 
 "Pelajaran apa?"
 
-"Bahwa Faint tidak menunggu. Dim tidak menunggu. Ghost tidak menunggu. Hanya Gone yang punya waktu tak terbatas — karena tidak ada yang tersisa untuk menunggu."
+"Bahwa Faint tidak menunggu. Dim tidak menunggu. Ghost tidak menunggu. Dan Gone tidak bisa dibalik. Sekali Gone, domainnya mati. Final. Ritual apa pun tidak menghidupkannya lagi; yang tersisa hanya gema, sisa energi domain yang sudah mati. Gema bukan dewa hidup, Nadia. Jangan kejar gema."
 
-Nadia menelan ludah. "Berapa sering dia akan melakukan ini?"
+Nadia menelan ludah. "Jadi enam menit tadi—"
 
-Kecil terdiam. "Tergantung berapa lama dia bertahan. Kalau aku tidak salah… seminggu sekali. Atau lebih sering."
-
-"Sampai kapan?"
-
-"Sampai dia Gone."
-
-Nadia menelan ludah lagi. "Berapa lama?"
-
-Kecil menatapnya. "Hitungan hari."
+"Sekali. Terakhir." Kecil menatap jam-jam yang berjalan lagi. "Dia sudah Gone."
 
 ---
 
@@ -189,9 +181,9 @@ Pak Karno berdiri di tengah tokonya, dikelilingi empat puluh tujuh jam yang berd
 
 Ia duduk di kursi kerjanya. Memandang jam yang ia bongkar tadi. Dan untuk pertama kalinya sejak 1965, tangan Pak Karno — tangan yang tidak pernah gemetar saat membongkar jam paling rumit — bergetar.
 
-Ia menaruh jam tangan itu di meja dengan sangat hati-hati, seperti menaruh sesuatu yang baru saja kehilangan keluarganya. Lalu ia berjalan ke lemari kaca, membukanya, dan mulai mengeluarkan semua jam yang sedang menunggu perbaikan. Satu per satu. Ia memeriksa baterainya, memeriksa roda giginya, memeriksa jarumnya. Semuanya normal. Semuanya berdetak. Tapi semuanya — semua jam yang pernah lewat di tangannya selama enam puluh tahun — terasa berbeda.
+Ia menaruh jam tangan itu di meja dengan sangat hati-hati. Lalu ia berjalan ke lemari kaca, membukanya, dan mulai mengeluarkan semua jam yang sedang menunggu perbaikan. Satu per satu. Ia memeriksa baterainya, memeriksa roda giginya, memeriksa jarumnya. Semuanya normal. Semuanya berdetak. Tapi semuanya — semua jam yang pernah lewat di tangannya selama enam puluh tahun — terasa berbeda.
 
-Seperti jam yang kehilangan sesuatu yang tidak bisa diperbaiki dengan pinset.
+Jam-jam itu kehilangan sesuatu yang tidak bisa diperbaiki dengan pinset.
 
 "Pak Karno, makannya dingin," panggil istrinya dari dapur.
 
@@ -203,9 +195,9 @@ Seperti jam yang kehilangan sesuatu yang tidak bisa diperbaiki dengan pinset.
 
 Istrinya menatapnya lama. "Kau perlu istirahat, Pak."
 
-"Ya. Mungkin." Pak Karno duduk kembali ke kursi kerjanya. Tapi ia tidak makan siang. Ia duduk di sana, dengan kacamata pembesar di pangkuannya, menatap empat puluh tujuh jam yang berdetak — dan untuk pertama kalinya dalam hidupnya, ia merasa jam-jam itu berdetak bukan karena mesinnya, tapi karena kebiasaan. Seperti orang yang terus berjalan padahal sudah tidak tahu mau ke mana.
+"Ya. Mungkin." Pak Karno duduk kembali ke kursi kerjanya. Tapi ia tidak makan siang. Ia duduk di sana, dengan kacamata pembesar di pangkuannya, menatap empat puluh tujuh jam yang berdetak — dan untuk pertama kalinya dalam hidupnya, ia merasa jam-jam itu berdetak bukan karena mesinnya, tapi karena kebiasaan. Orang terus berjalan padahal sudah tidak tahu mau ke mana.
 
-Ia tidak tahu kenapa. Ia hanya tahu: sesuatu yang menjaga jam-jam di dunia ini baru saja mati. Dan ia, yang tidak pernah percaya pada hal-hal seperti itu, merasa seperti kehilangan seorang teman lama yang tidak pernah ia sadari keberadaannya.
+Ia tidak tahu kenapa. Ia hanya tahu: sesuatu yang menjaga jam-jam di dunia ini baru saja mati. dan ia, yang tidak pernah percaya pada hal-hal begitu, merasa kehilangan seorang teman lama yang tidak pernah ia sadari keberadaannya.
 
 ---
 
@@ -219,7 +211,7 @@ Sekarang, jam itu berhenti. 14:47. Tepat di tengah ujian.
 
 Laras menepuk jamnya. Tidak bergerak. Ia memiringkannya ke telinga. Tidak ada detak. Ia menatapnya — karet hitam, muka putih, angka yang mulai pudar di bagian bawah — dan untuk beberapa detik, ia tidak mengerjakan ujian. Ia hanya menatap jam yang berhenti itu, dan merasakan sesuatu yang tidak bisa ia jelaskan.
 
-Bukan panik. Bukan marah. Sesuatu yang lebih pelan, lebih dalam, seperti pintu yang tertutup di ujung lorong yang panjang. Seperti seseorang yang berhenti mengingatnya.
+Bukan panik. Bukan marah. Sesuatu yang lebih pelan, lebih dalam. Seperti pintu yang tertutup di ujung lorong yang panjang. Seperti seseorang yang berhenti mengingatnya.
 
 "Laras, tiga menit lagi," kata pengawas ujian.
 
@@ -249,7 +241,7 @@ Dina mengangkat ponselnya. "Ponselku juga."
 
 Mereka diam. Di halte, orang-orang mulai saling memandang — yang satu menepuk ponselnya, yang lain memeriksa jam di dasbor motor yang lewat. Tidak ada yang berteriak. Tidak ada yang panik. Tapi ada sesuatu di udara — sesuatu yang membuat orang-orang menurunkan suaranya, seperti di pemakaman.
 
-Raka menatap Dina. Di bawah cahaya sore yang mulai kekuningan, rambut Dina yang diikat ekor kuda terlihat seperti memantulkan cahaya. Ia ingat pertama kali mereka bertemu di halte ini: Dina membaca buku yang sampulnya terlipat, Raka tersenyum canggung, Dina menjawab dengan senyum yang lebih canggung. Satu halte. Satu jam. Satu percakapan tentang buku yang ternyata sama-sama mereka baca.
+Raka menatap Dina. Di bawah cahaya sore yang mulai kekuningan, rambut Dina yang diikat ekor kuda memantulkan cahaya. Ia ingat pertama kali mereka bertemu di halte ini: Dina membaca buku yang sampulnya terlipat, Raka tersenyum canggung, Dina menjawab dengan senyum yang lebih canggung. Satu halte. Satu jam. Satu percakapan tentang buku yang ternyata sama-sama mereka baca.
 
 "Jadi," kata Raka, memecah keheningan, "kalau waktunya berhenti, berarti kita tidak telat, kan?"
 
@@ -267,7 +259,7 @@ Dina menatapnya lama. Di kejauhan, bus jurusan Pasar Baru mulai terlihat, dengan
 
 "Iya," kata Dina. "Makan malam."
 
-Bus itu berhenti di depan mereka. Mereka naik — Dina duluan, Raka di belakangnya — dan di dalam bus, di antara bau keringat penumpang dan suara radio yang diputar pelan, Raka menyimpan enam menit itu di dalam ingatannya, tanpa tahu bahwa di suatu tempat, seorang dewa yang menjaga momen-momen seperti ini baru saja memudar menjadi tidak ada.
+Bus itu berhenti di depan mereka. Mereka naik — Dina duluan, Raka di belakangnya — dan di dalam bus, di antara bau keringat penumpang dan suara radio yang diputar pelan, Raka menyimpan enam menit itu di dalam ingatannya, tanpa tahu bahwa di suatu tempat, seorang dewa yang menjaga momen-momen begini baru saja memudar menjadi tidak ada.
 
 ---
 
@@ -285,7 +277,7 @@ Kecil berjalan di sampingnya — atau lebih tepatnya, mengambang setinggi satu s
 
 "Yang kedua?"
 
-"Dewa Kaca Jendela yang Retak." Kecil menelan ludah. "Itu yang paling aneh. Karena setelah dia Gone, tidak ada yang berubah. Kaca jendela tetap retak. Tidak ada yang lebih buruk. Tidak ada yang lebih baik. Hanya... tidak ada yang menyimpan retakan itu lagi. Seperti retakan yang tidak pernah terjadi."
+"Dewa Kaca Jendela yang Retak." Kecil menelan ludah. "Itu yang paling aneh. Karena setelah dia Gone, tidak ada yang berubah. Kaca jendela tetap retak. Tidak ada yang lebih buruk. Tidak ada yang lebih baik. Hanya... tidak ada yang menyimpan retakan itu lagi. Retakannya tetap ada, penjaganya yang tidak."
 
 "Dan orang-orang?"
 
@@ -305,7 +297,7 @@ Ia memilih membawanya.
 
 Pukul 15:30. Toko Guci Malam.
 
-Nadia menulis di buku catatan Rukmini, dengan tulisan yang ia coba buat serapi mungkin. Tangannya bergetar, tapi ia memaksa. Ia menulis tentang jam yang berhenti, jam yang berdetak, jam yang mati. Ia menulis tentang Gang Lonceng, dan tentang Jam Tangan Mati yang mencoba hidup kembali, dan gagal. Ia menulis tentang Pak Karno yang tidak pernah percaya pada hal-hal seperti dewa tapi merasakan sesuatu yang tidak bisa ia jelaskan. Ia menulis tentang Laras yang menulis di tepi kertas ujiannya. Ia menulis tentang Raka dan Dina di halte.
+Nadia menulis di buku catatan Rukmini, dengan tulisan yang ia coba buat serapi mungkin. Tangannya bergetar, tapi ia memaksa. Ia menulis tentang jam yang berhenti, jam yang berdetak, jam yang mati. Ia menulis tentang Gang Lonceng, dan tentang Jam Tangan Mati yang mencoba hidup kembali, dan gagal. Ia menulis tentang Pak Karno yang tidak pernah percaya pada hal-hal gaib tapi merasakan sesuatu yang tidak bisa ia jelaskan. Ia menulis tentang Laras yang menulis di tepi kertas ujiannya. Ia menulis tentang Raka dan Dina di halte.
 
 Ia menulis semuanya, karena kalau tidak ditulis, semuanya akan menjadi memori yang tidak ada pemiliknya.
 
@@ -331,7 +323,7 @@ Nadia menelan. "Tiga. Empat. Aku ingat banyak."
 
 Nadia terdiam.
 
-"Setiap ritual," kata Kecil pelan, "memakan bagian dari dirimu. Bukan buku catatan. Bukan lantai. Kau. Ingatanmu. Namamu. Wajah orang-orang yang kau cintai."
+"Setiap ritual," kata Kecil pelan, "memindahkan ingatan domain mereka ke kepalamu. Ingatanmu sendiri tergeser keluar. Bukan dua harga, Nadia — satu mekanisme. Dan makin sering kau melakukannya, makin mudah orang lain melupakanmu. Namamu. Wajahmu. Kau menipis bersama kami."
 
 "Itu harga Altar-Keeper," kata Nadia.
 
@@ -359,7 +351,7 @@ Genta terkekeh. "Saya bukan pengejut. Saya hanya ingin menulis. Tentang apa yang
 
 Nadia terdiam. "Apa Anda ingin jawabannya dari saya?"
 
-"Anda terlihat seperti seseorang yang tahu," kata Genta.
+"Anda terlihat tahu sesuatu," kata Genta.
 
 "Saya tidak tahu apa pun," kata Nadia.
 
@@ -381,7 +373,7 @@ Nadia merasakan sesuatu yang dingin menjalar di punggungnya. Bukan takut. Bukan 
 
 "Bagaimana Anda tahu?" tanya Nadia. "Saya kehilangan seseorang?"
 
-Genta mengangkat alis. "Saya tidak tahu. Tapi ada cara berdiri seseorang yang sedang menanggung berat yang tidak terlihat. Cara berdiri yang berbeda dari orang yang hanya menunggu." Ia berhenti menulis, menatap Nadia dengan mata yang gelap dan lelah. "Dan cara berdiri Anda mirip dengan cara berdiri tukang jam tua yang saya lihat tadi di Gang Lonceng. Ia berdiri di depan etalase tokonya, dengan empat puluh tujuh jam yang berdetak lagi di belakangnya, dan ia terlihat seperti orang yang baru saja kehilangan bagian dari dirinya sendiri."
+Genta mengangkat alis. "Saya tidak tahu. Tapi ada cara berdiri seseorang yang sedang menanggung berat yang tidak terlihat. Cara berdiri yang berbeda dari orang yang hanya menunggu." Ia berhenti menulis, menatap Nadia dengan mata yang gelap dan lelah. "Dan cara berdiri Anda mirip dengan cara berdiri tukang jam tua yang saya lihat tadi di Gang Lonceng. Ia berdiri di depan etalase tokonya, dengan empat puluh tujuh jam yang berdetak lagi di belakangnya, dan ia terlihat baru saja kehilangan bagian dari dirinya sendiri."
 
 Nadia tidak menjawab.
 
@@ -411,7 +403,7 @@ Nadia menelan ludah. "Dan Anda pikir saya punya jawabannya?"
 
 Nadia terdiam. Lalu, perlahan, ia menggeleng. "Tidak. Menit yang berbeda. Lebih pelan."
 
-Genta menuliskan sesuatu. Ia tidak menulis kata-kata yang bisa Nadia baca, hanya gerakan pulpen yang cepat di atas kertas, seperti orang yang sudah terbiasa mencatat hal-hal yang tidak akan pernah ia ceritakan kepada siapa pun. "Terima kasih," katanya. "Saya permisi."
+Genta menuliskan sesuatu. Ia tidak menulis kata-kata yang bisa Nadia baca, hanya gerakan pulpen yang cepat di atas kertas — 14:47, enam menit, empat puluh tujuh jam, dicatat berurutan tanpa jeda. "Terima kasih," katanya. "Saya permisi."
 
 Ia pergi. Nadia menyaksikan punggungnya menghilang di trotoar, dan merasakan sesuatu yang tidak nyaman — bukan takut, bukan marah, tapi kesadaran bahwa ada orang di dunia ini yang melihat apa yang tidak bisa dilihat orang lain, dan itu tidak selalu berarti ia aman.
 
@@ -443,11 +435,11 @@ Di luar, hujan turun lagi, dan orang-orang mengangkat tangan mereka, menangkap t
 
 Malam itu, di toko yang gelap dengan satu bohlam kuning yang berdengung, Nadia duduk di meja dan membuka buku catatan Rukmini untuk kesekian kalinya. Kali ini, ia tidak membaca. Ia menghafal.
 
-Nama demi nama. Domain demi domain. Ritual demi ritual. Ia membaca dengan suara pelan, seperti orang yang sedang menghafal doa — bukan karena ia percaya, tapi karena ia tidak punya pilihan lain. Di rak-rak di sekelilingnya, dengungan-dengungan kecil itu ikut bergoyang mengikuti irama suaranya, seperti penonton yang mendengarkan latihan paduan suara.
+Nama demi nama. Domain demi domain. Ritual demi ritual. Ia membaca dengan suara pelan, menghafal. Bukan karena ia percaya, tapi karena ia tidak punya pilihan lain. Di rak-rak di sekelilingnya, dengungan-dengungan kecil itu ikut bergoyang mengikuti irama suaranya, seperti penonton yang mendengarkan latihan paduan suara.
 
 "Dewa Antrian," baca Nadia. "Ritual: cerita orang yang menunggu. Faint. Sinis tapi hidup."
 
-Dari rak keempat, terdengar dengungan yang sedikit lebih tinggi dari yang lain — seperti orang yang mengangguk setuju.
+Dari rak keempat, terdengar dengungan yang sedikit lebih tinggi dari yang lain.
 
 "Dewa Pasar Malam. Ritual: cerita stan-stan lama. Faint. Sedang turun."
 
@@ -477,9 +469,9 @@ Di sampingnya, Kecil tertidur — atau lebih tepatnya, berpura-pura tidur, denga
 
 Ia menutup buku itu. Menatap rak-rak guci yang berdengung pelan dalam kegelapan. Di rak ketiga, baris kedua dari bawah, guci Kecil berdiri dengan tutup terbuka. Di rak keempat, guci-guci besar tidur dengan sigil yang menyala redup.
 
-Dan di rak kelima, di paling belakang, guci hitam tanpa label berdiri diam — seperti penonton yang tidak pernah berkedip, menunggu sesuatu yang tidak bisa Nadia sebut namanya.
+Dan di rak kelima, di paling belakang, guci hitam tanpa label berdiri diam. Kosong. Sigil lingkaran utuhnya menyala redup; retak rambut hanya di tanah liat luarnya. Denyut sigilnya naik-turun teratur, terasa bernapas, padahal tidak ada apa-apa di dalam.
 
-Di toko itu, perlahan, dengungan guci-gucinya menjadi lebih pelan. Bukan paduan suara yang bangun. Tapi napas yang ditarik, lalu ditahan — seperti hal-hal yang bersiap untuk sesuatu yang lebih besar. Atau lebih kecil.
+Di toko itu, perlahan, dengungan guci-gucinya menjadi lebih pelan. Bukan paduan suara yang bangun. Tapi napas yang ditarik, lalu ditahan — seperti hal-hal yang bersiap untuk sesuatu yang lebih besar.
 
 Di kejauhan, di Gang Lonceng, jam dinding besar di toko arloji Pak Karno berdetak pelan, tidak stabil. Pak Karno menatapnya dari kursi kerjanya, dengan kacamata pembesar yang sudah ia lepas, dan berkata pada dirinya sendiri: "Saya sudah gila."
 

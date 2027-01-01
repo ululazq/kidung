@@ -28,7 +28,7 @@ Di bawah nama terakhir itu, ada coretan pensil — tulisan tangan yang berbeda d
 
 Nadia menutup buku itu.
 
-Di luar, Kota Tua sedang bangun dengan caranya yang khas — klakson pertama yang masih pelan, pedagang asongan yang mulai berteriak, gerobak yang berderit di atas aspal basah. Toko itu tetap gelap. Satu bohlam yang menyala semalam berdengung pelan, seperti lebah yang kelelahan. Dengungan itu, kalau Nadia diam cukup lama, berbunyi seperti sesuatu yang mencoba bernapas. Atau seperti beberapa ratus hal kecil yang mencoba bernapas sekaligus, di dalam guci-guci yang berjajar di rak dari lantai sampai langit-langit.
+Di luar, Kota Tua sedang bangun dengan caranya yang khas — klakson pertama yang masih pelan, pedagang asongan yang mulai berteriak, gerobak yang berderit di atas aspal basah. Toko itu tetap gelap. Satu bohlam yang menyala semalam berdengung pelan. Di rak-rak itu, denyut sigil guci-guci naik-turun bersamaan, teratur, sampai toko terasa bernapas.
 
 "Buku ini," kata Nadia pada dirinya sendiri, suaranya parau, "adalah bukti bahwa nenekku gila."
 
@@ -46,7 +46,7 @@ Kecil berdiri di antara dua rak — bocah itu tersenyum, senyum lebar yang rapuh
 
 Kecil lebih transparan dari tadi malam.
 
-Sekarang, dengan cahaya pagi yang masuk melalui celah etalase, Nadia bisa melihat rak di belakangnya *menembus* tubuhnya. Kaus oblong abu-abu yang kebesaran itu berkilau seperti kaca buram — kainnya bisa dihitung tulangnya yang kecil. Tangan kirinya, dari siku ke bawah, nyaris tidak ada: garis tipis yang bergetar seperti asap. Dan di mana kakinya menyentuh lantai, tidak ada bayangan.
+Sekarang, dengan cahaya pagi yang masuk melalui celah etalase, Nadia bisa melihat rak di belakangnya *menembus* tubuhnya. Kaus oblong abu-abu yang kebesaran itu tembus cahaya; tulang kecilnya terlihat. Tangan kirinya, dari siku ke bawah, nyaris tidak ada — hanya garis tipis bertitik-titik, bergetar. Dan di mana kakinya menyentuh lantai, tidak ada bayangan.
 
 "Kau... kau tambah tembus," kata Nadia.
 
@@ -54,9 +54,9 @@ Kecil menunduk, menatap tangannya sendiri. "Iya. Nenekmu membacakan cerita untuk
 
 "Empat."
 
-"Empat hari." Kecil mengangguk. "Empat hari tanpa cerita. Empat hari tanpa dupa. Tubuhku tidak suka itu." Ia tersenyum lagi. "Aku seperti ponsel yang baterainya bocor. Tanpa cas, aku mati."
+"Empat hari." Kecil mengangguk. "Empat hari tanpa cerita. Empat hari tanpa dupa. Tubuhku tidak suka itu." Ia tersenyum lagi. "Aku payung bocor yang tidak ada yang memegang, Nadia. Kainku robek terus. Tanpa cerita, aku mati."
 
-Nadia mengerutkan kening. "Kamu baru saja memakai metafora ponsel."
+Nadia mengerutkan kening. "Payung bocor. Oke."
 
 "Aku mendengar nenekmu bicara tentang ponsel. Dulu. Sebelum kau lahir, mungkin." Kecil mengangkat bahu. "Dewa mendengar semua hal. Kami tidak bisa memilih apa yang kami dengar. Kau akan heran berapa banyak doa yang kupanjatkan ke... maksudku, berapa banyak orang yang mengumpat saat payungnya rusak."
 
@@ -68,7 +68,7 @@ Nadia mengerutkan kening. "Kamu baru saja memakai metafora ponsel."
 
 "Ya, tapi aku dewa. Aku bisa mengumpat." Kecil menatapnya dengan serius. "Aku hanya tidak mau. Nenekmu bilang, dewa yang suka mengumpat cepat memudar. Keyakinan tidak tumbuh dari umpatan. Keyakinan tumbuh dari... orang yang berkata 'terima kasih' pada sesuatu yang tidak bisa mereka lihat."
 
-Nadia diam sejenak. "Terima kasih pada sesuatu yang tidak bisa mereka lihat." Itu seperti deskripsi aplikasi Reminder — aplikasi yang dulu ia bangun dan yang membuatnya di-PHK. Aplikasi yang mengingat orang tentang hal-hal yang mereka sudah lupa. Aplikasi yang katanya membuat hidup lebih mudah, sampai perusahaan memutuskan bahwa Nadia tidak lagi dibutuhkan untuk mengingatkannya. Ironi yang terlalu pahit untuk ditertawakan: ia menghabiskan lima tahun membangun mesin pengingat, lalu diberhentikan, lalu mewarisi toko berisi dewa-dewa yang mati karena tidak diingat.
+Nadia diam sejenak. "Terima kasih pada sesuatu yang tidak bisa mereka lihat." Itu deskripsi aplikasi Reminder — aplikasi yang dulu ia bangun dan yang membuatnya di-PHK. Aplikasi yang mengingat orang tentang hal-hal yang mereka sudah lupa. Aplikasi yang katanya membuat hidup lebih mudah, sampai perusahaan memutuskan bahwa Nadia tidak lagi dibutuhkan untuk mengingatkannya. Ironi yang terlalu pahit untuk ditertawakan: ia menghabiskan lima tahun membangun mesin pengingat, lalu diberhentikan, lalu mewarisi toko berisi dewa-dewa yang mati karena tidak diingat.
 
 Tapi ia tidak mengatakan itu. Tidak sekarang.
 
@@ -82,7 +82,7 @@ Alih-alih, ia membuka buku catatan itu lagi, mencari halaman tentang Dewa Payung
 
 ---
 
-Nadia menemukan dupa di laci meja — laci yang macet, harus digoyang dulu dengan cara tertentu. Di dalam: sekotak batang dupa yang dibungkus kertas cokelat yang sudah rapuh, tapi masih mengeluarkan bau yang kuat saat ia membukanya: cendana, kemenyan, sedikit kayu manis, dan sesuatu yang seperti hujan di atas tanah panas.
+Nadia menemukan dupa di laci meja — laci yang macet, harus digoyang dulu dengan cara tertentu. Di dalam: sekotak batang dupa yang dibungkus kertas cokelat yang sudah rapuh, tapi masih mengeluarkan bau yang kuat saat ia membukanya: cendana, kemenyan, sedikit kayu manis, dan bau hujan di atas tanah panas.
 
 Di sebelah kotak itu, sebuah tempat dupa dari tanah liat — kecil, bulat, dengan ukiran lingkaran di tepinya. Lingkaran utuh. Tidak putus. Di dasarnya ada tulisan kecil yang sangat tua, terukir dengan ujung jarum: "Rukmini, 19--". Angka-angka terakhir sudah aus.
 
@@ -94,7 +94,7 @@ Ia memegang sebatang dupa. Warnanya cokelat tua seperti kulit yang terbakar mata
 
 "Cerita apa yang harus kubacakan?" tanya Nadia.
 
-Kecil menggeleng pelan. "Bukan dibacakan. Diceritakan." Ia duduk di lantai, menyilangkan kaki — gerakan yang membuat tubuhnya berkedip seperti layar yang sinyalnya buruk. Nadia melihat, melalui lutut Kecil, motif karpet merah yang sudah compang-camping di belakangnya. "Nenekmu tidak pernah membaca dari buku. Dia duduk di sini, menyalakan dupa, dan bercerita. Tentang hujan. Tentang payung. Tentang orang-orang yang berjalan di tengah hujan tanpa payung, dan kemudian hujan berhenti, dan mereka tersenyum."
+Kecil menggeleng pelan. "Bukan dibacakan. Diceritakan." Ia duduk di lantai, menyilangkan kaki — gerakan yang membuat tubuhnya berkedip, bertitik-titik di lutut. Nadia melihat, melalui lutut Kecil, motif karpet merah yang sudah compang-camping di belakangnya. "Nenekmu tidak pernah membaca dari buku. Dia duduk di sini, menyalakan dupa, dan bercerita. Tentang hujan. Tentang payung. Tentang orang-orang yang berjalan di tengah hujan tanpa payung, dan kemudian hujan berhenti, dan mereka tersenyum."
 
 "Jadi aku harus... mengarang?"
 
@@ -122,13 +122,13 @@ Nadia menutup mata. Menarik napas dalam-dalam. Bau dupa masuk ke dadanya, berat 
 
 Ia bercerita tentang hujan yang turun di Kota Tua ketika ia masih kecil — hujan yang datang tiba-tiba, tanpa peringatan, dan memaksa semua orang lari ke bawah tenda pedagang. Hujan yang membuat becak berhenti dan orang-orang berdesakan di halte dengan bau keringat dan koran basah.
 
-Ia bercerita tentang neneknya yang membawa payung tua dengan tiga jari yang patah — tulang payung yang bengkok keluar seperti jari yang menunjuk ke langit. Payung itu hijau tua, kainnya penuh tambalan, gagangnya kayu yang sudah licin. Nenek tidak pernah membeli payung baru, karena payung itu — kata nenek — masih bisa dipakai untuk satu orang. "Satu payung satu orang," kata nenek, "dan kalau kau menggunakannya untuk dua orang, dia marah." Nadia kecil dulu mengira payung bisa marah. Sekarang ia tahu neneknya sedang membicarakan sesuatu yang lain.
+Ia bercerita tentang neneknya yang membawa payung tua dengan tiga jari yang patah — tulang payung yang bengkok keluar menunjuk ke langit. Payung itu hijau tua, kainnya penuh tambalan, gagangnya kayu yang sudah licin. Nenek tidak pernah membeli payung baru, karena payung itu — kata nenek — masih bisa dipakai untuk satu orang. "Satu payung satu orang," kata nenek, "dan kalau kau menggunakannya untuk dua orang, dia marah." Nadia kecil dulu mengira payung bisa marah. Sekarang ia tahu neneknya sedang membicarakan sesuatu yang lain.
 
 Ia bercerita tentang payung yang ia patahkan sendiri, di kelas lima, ketika ia memakainya sebagai tongkat untuk mengusir anjing yang mengejarnya pulang sekolah. Nadia pulang dengan payung yang rusak dan rasa bersalah yang berat. Neneknya tidak marah. Neneknya hanya tersenyum, memeriksa payung itu, dan berkata, "Kalau kau rusak, kau tidak dibuang. Kau diperbaiki. Itu bedanya."
 
-Lalu nenek membetulkan payung itu. Tidak sampai utuh — tulang yang paling bengkok tetap bengkok, dan kainnya sobek di satu sisi — tapi payung itu kembali bisa dipakai. Nadia memakainya bertahun-tahun kemudian, sampai dewasa, sampai bekerja. Sampai suatu hari ia meninggalkannya di taksi online dan tidak pernah melihatnya lagi. Nenek tidak pernah bertanya tentang payung itu. Nadia tidak pernah cerita. Tapi setiap kali hujan, ia kadang menoleh ke kiri, seperti mengharapkan sesuatu yang tidak ada.
+Lalu nenek membetulkan payung itu. Tidak sampai utuh — tulang yang paling bengkok tetap bengkok, dan kainnya sobek di satu sisi — tapi payung itu kembali bisa dipakai. Nadia memakainya bertahun-tahun kemudian, sampai dewasa, sampai bekerja. Sampai suatu hari ia meninggalkannya di taksi online dan tidak pernah melihatnya lagi. Nenek tidak pernah bertanya tentang payung itu. Nadia tidak pernah cerita. Tapi setiap kali hujan, ia kadang menoleh ke kiri, mengharapkan sesuatu yang tidak ada.
 
-Tenggorokan Nadia terasa aneh. Seperti ada sesuatu yang tersangkut, tapi bukan sesuatu yang seharusnya dibatukkan.
+Tenggorokan Nadia terasa aneh. Ada sesuatu yang tersangkut, tapi bukan sesuatu yang seharusnya dibatukkan.
 
 "Payung yang rusak," katanya pelan, "tidak dibuang. Kau diperbaiki. Atau kau dipegang apa adanya, kalau hujannya tidak terlalu deras."
 
@@ -136,9 +136,9 @@ Di lantai, Kecil tidak bergerak.
 
 Tapi Nadia bisa melihatnya — benar-benar melihatnya — berubah.
 
-Transparansi di dada bocah itu mulai mengisi, seperti air yang naik perlahan di dalam gelas yang sangat bening. Kaus oblong abu-abunya menguat dari kabut menjadi kain. Tangan kirinya menggumpal menjadi jari-jari yang nyata, kecil, dengan kuku yang kotor dan buku-buku jari yang menonjol. Mata birunya bersinar sebentar, seperti langit yang baru saja dilepaskan dari awan.
+Transparansi di dada bocah itu mulai mengisi, seperti air yang naik perlahan di dalam gelas yang sangat bening. Kaus oblong abu-abunya menguat dari kabut menjadi kain. Tangan kirinya menggumpal menjadi jari-jari yang nyata, kecil, dengan kuku yang kotor dan buku-buku jari yang menonjol. Mata birunya bersinar sebentar.
 
-Lalu semua perubahan itu berhenti. Kecil masih tembus di siku dan lutut — tapi tidak lagi seperti kaca. Sekarang ia seperti foto yang dicetak di atas kertas tipis. Nyaris nyata. Hampir.
+Lalu semua perubahan itu berhenti. Kecil masih tembus di siku dan lutut, bertitik-titik cahaya di ujung jarinya. Nyaris nyata. Hampir.
 
 Kecil membuka mata. Dua garis basah mengalir di pipinya.
 
@@ -147,6 +147,8 @@ Kecil membuka mata. Dua garis basah mengalir di pipinya.
 "Aku ingat," kata Nadia. "Aku ingat kamu. Aku ingat payung-payung yang rusak. Aku ingat hujan. Aku ingat nenek yang selalu bilang, 'Cukup satu orang, satu payung.'"
 
 Kecil tertawa — tawa yang basah, setengah tangis — dan untuk pertama kalinya sejak tiga puluh tahun, ia berdiri tanpa tubuhnya berkedip. Kedua kakinya menyentuh lantai. Lengannya punya berat.
+
+Di kepala Nadia, ingatan yang bukan miliknya masih berputar: bunyi tulang payung patah di halte yang belum pernah ia datangi, bau hujan di atas aspal tahun yang belum ia jalani. Ingatan domain Kecil masuk dan menetap. Ia belum tahu apa yang tergeser keluar untuk memberi tempat.
 
 Nadia tersenyum, meskipun dadanya masih sesak. Lalu ia berdiri, berjalan ke meja, dan mengambil buku catatan itu untuk menulis laporan — ketika ia menyadari sesuatu.
 
@@ -160,7 +162,7 @@ Tapi nama sekolahnya — nama yang tercetak di papan besar di gerbang depan, yan
 
 Bukan terlupakan dalam arti "lupa sementara". Bukan nama yang tersembunyi di balik nama lain. Hilang. Utuh. Seperti halaman yang disobek dari buku. Seperti baris yang terhapus dari daftar.
 
-Nadia merasakan sesuatu di ulu hatinya — bukan sakit, tapi dingin. Dingin yang aneh, seperti ada sesuatu yang diambil dari dalam dirinya tanpa izin.
+Nadia merasakan sesuatu di ulu hatinya — bukan sakit, tapi dingin. Dingin yang aneh. Sesuatu diambil dari dalam dirinya tanpa izin.
 
 "Aku tidak ingat nama SMA-ku," kata Nadia. Suaranya lebih pelan dari yang ia inginkan.
 
@@ -174,9 +176,9 @@ Kecil menatapnya. Mulutnya terbuka, lalu tertutup, lalu terbuka lagi. Untuk pert
 
 "Makan apa?"
 
-"Memori." Kecil meremas ujung kausnya yang basah. "Nenekmu. Rukmini. Dia pernah bilang... Altar-Keeper membayar dengan caranya sendiri. Setiap kali dia mengingatkan kami, dia melupakan sesuatu. Sedikit. Seperti dupa yang terbakar. Dia bilang, 'Setiap cerita yang kuberi padamu, satu ceritaku yang hilang.'"
+"Memori." Kecil meremas ujung kausnya yang basah. "Ritual itu memindahkan ingatan domain kami ke kepalamu, Nadia. Payung retak, hujan, orang yang kehujanan — semua masuk. Lalu ingatanmu sendiri tergeser keluar. Satu mekanisme, dua sisi. Dan orang-orang jadi makin mudah melupakanmu, karena kau ikut menipis bersama kami. Nenekmu bilang, 'Setiap cerita yang kuberi padamu, satu ceritaku yang hilang.'"
 
-Nadia duduk di lantai toko. Perlahan. Seperti orang yang baru saja dipukul di ulu hati.
+Nadia duduk di lantai toko. Perlahan. Ulu hatinya kosong.
 
 "Jadi setiap kali aku melakukan ritual," katanya, "aku kehilangan sebagian ingatanku?"
 
@@ -202,11 +204,11 @@ Kecil tidak menjawab. Ia tidak perlu. Di halaman terakhir buku catatan itu, Rukm
 
 Nadia berdiri lagi. Kakinya terasa berat. Ia berjalan ke rak, menyentuh guci-gucinya — yang dingin, yang basah, yang mengeluarkan bau tanah liat yang berat — dan mencoba merasakan apakah ada yang lain yang hilang. Nama ibunya? Masih ada. Nama ayahnya? Masih ada. Teman-teman SD? Masih ada. Tapi nama SMA — entah kenapa, itu yang diambil.
 
-Nadia menelan ludah. "Kenapa SMA? Bukan SD, bukan kuliah, bukan kantor. Mungkin karena SMA adalah bagian hidupnya yang paling tidak ia ceritakan. Mungkin ritual itu mengambil dari tempat yang paling tidak dijaga, seperti pencuri yang memilih jendela yang paling jarang dikunci. Seperti aplikasi Reminder memilih notifikasi mana yang penting dan mana yang bisa dihapus. Algoritma menentukan. Bukan dia.
+Nadia menelan ludah. "Kenapa SMA? Bukan SD, bukan kuliah, bukan kantor. Mungkin karena SMA adalah bagian hidupnya yang paling tidak ia ceritakan. Mungkin ritual itu mengambil dari tempat yang paling tidak dijaga, seperti pencuri yang memilih jendela yang paling jarang dikunci. Aplikasi Reminder dulu juga begitu: algoritma memilih notifikasi mana yang penting dan mana yang bisa dihapus. Bukan dia yang memilih.
 
-Nadia menelan ludah. "Aneh rasanya," katanya pada Kecil. "Rasanya seperti ada yang masuk ke rumahku dan mencuri satu laci, dan lacinya yang paling rapi."
+Nadia menelan ludah. "Aneh rasanya," katanya pada Kecil. "Rasanya ada yang masuk ke rumahku dan mencuri satu laci. Lacinya yang paling rapi, pula."
 
-"Seperti itulah rasanya," kata Kecil pelan. "Aku pernah dengar nenekmu mengeluh. Dia bilang, 'Kecil, aku lupa nama kucingku.' Dan kucingnya sudah mati lima belas tahun. Dia juga lupa nama sekolahnya."
+"Begitulah rasanya," kata Kecil pelan. "Aku pernah dengar nenekmu mengeluh. Dia bilang, 'Kecil, aku lupa nama kucingku.' Dan kucingnya sudah mati lima belas tahun. Dia juga lupa nama sekolahnya."
 
 Mereka saling menatap.
 
@@ -218,19 +220,19 @@ Kecil menunjukkan padanya toko. Lewat tangan Kecil yang menunjuk, lewat bau yang
 
 Rak pertama, paling atas, berisi guci-guci kecil yang muat di telapak tangan. "Dewa Hujan yang Tidak Jadi Turun," kata Kecil. "Sangat Dim. Hampir Ghost. Kalau dia Gone, mendung akan lewat tanpa pernah turun."
 
-Rak kedua: guci-guci sedang. "Dewa Kaus Kaki Hilang," kata Kecil, menunjuk guci yang permukaannya penuh ukiran kecil seperti jaring-jaring. "Domainnya satu kaus kaki dari sepasang. Setiap kaus kaki yang hilang tanpa pernah dicari lagi — itu bagian dari domainnya yang mati sedikit. Sekarang dia Dim."
+Rak kedua: guci-guci sedang. "Dewa Kaus Kaki Hilang," kata Kecil, menunjuk guci yang permukaannya penuh ukiran kecil. "Domainnya satu kaus kaki dari sepasang. Setiap kaus kaki yang hilang tanpa pernah dicari lagi — itu bagian dari domainnya yang mati sedikit. Sekarang dia Dim."
 
 Rak ketiga: guci Kecil sendiri. "Ini kamu," kata Nadia.
 
 Rak keempat: guci-guci besar. "Dewa Pasar Malam," kata Kecil. "Faint, tapi menurun. Dulu dia masih Radiant. Sekarang dia bilang, 'Stan tahu, stan lupa.'"
 
-Rak kelima, di paling belakang, dekat tirai beludru merah: guci tanpa label. Guci hitam besar, lebih besar dari yang lain, dengan permukaan yang halus dan dingin, seperti batu yang sudah disentuh ribuan tangan. Nadia menyentuhnya dan merasakan sesuatu yang aneh — bukan getaran, bukan dengungan. Kekosongan. Seperti guci yang sudah lama kosong, tapi masih menyimpan bentuk sesuatu yang pernah ada.
+Rak kelima, di paling belakang, dekat tirai beludru merah: guci tanpa label. Guci hitam besar, lebih besar dari yang lain, permukaannya halus dan dingin. Nadia menyentuhnya. Kosong. Sigil lingkaran utuhnya menyala redup tanpa putus; retak rambut hanya di tanah liat luarnya. Denyut sigil itu naik-turun di bawah jarinya, teratur, terasa bernapas — padahal tidak ada isi, tidak ada suara dari dalam.
 
 "Siapa ini?" tanya Nadia.
 
 Kecil diam lama. "Aku tidak tahu," katanya akhirnya. "Nenekmu tidak pernah membukanya di depanku. Dia hanya membukanya sekali — di malam yang aku tidak boleh ingat." Suaranya lebih pelan. "Tapi aku ingat satu hal: bau tinta merah. Banyak."
 
-Nadia menatap guci itu. Hitam. Besar. Kosong. Di permukaannya ada bekas goresan — seperti seseorang pernah menggaruk dengan keras, lalu berhenti.
+Nadia menatap guci itu. Hitam. Besar. Kosong. Di tanah liat luarnya ada bekas goresan keras yang berhenti di tengah.
 
 Ia memutuskan untuk tidak bertanya lagi sekarang. Ada cukup banyak misteri untuk satu hari.
 
@@ -276,11 +278,11 @@ Nadia duduk. Ayam gorengnya — hangat, gurih, dengan kulit yang renyah dan dagi
 
 "Apa yang dia bicarakan dengan guci?"
 
-Mbok Darmi diam sebentar. Lalu: "Cerita. Tentang hujan, tentang pasar malam, tentang jam tangan yang berhenti, tentang kaus kaki yang hilang. Dia bercerita seperti orang yang sedang mengingat, bukan orang yang sedang mengarang."
+Mbok Darmi diam sebentar. Lalu: "Cerita. Tentang hujan, tentang pasar malam, tentang jam tangan yang berhenti, tentang kaus kaki yang hilang. Dia bercerita sambil mengingat, bukan sambil mengarang."
 
 "Dewa-dewa itu sebenarnya pernah terlihat?"
 
-"Dulu, ya. Sekarang sudah sangat sulit. Memudar, seperti yang kau lihat." Mbok Darmi menunjuk Kecil. "Dulu, dewa-dewa ini terlihat di pasar, di halte, di gang-gang. Orang-orang biasa melihat mereka. Mereka menyebutnya 'mbah', 'eyang', 'penjaga'. Sekarang, kalau aku bilang ada dewa di guci ini, orang-orang akan tertawa."
+"Dulu, ya. Sekarang sudah sangat sulit. "Memudar, Nduk. Kau lihat sendiri." Mbok Darmi menunjuk Kecil. "Dulu, dewa-dewa ini terlihat di pasar, di halte, di gang-gang. Orang-orang biasa melihat mereka. Mereka menyebutnya 'mbah', 'eyang', 'penjaga'. Sekarang, kalau aku bilang ada dewa di guci ini, orang-orang akan tertawa."
 
 "Dan nenek Rukmini, mulai kapan?"
 
@@ -306,7 +308,7 @@ Mbok Darmi menatap Nadia dengan mata yang basah. "Itu sebabnya aku datang tujuh 
 
 "Enam puluh tahun." Mbok Darmi menatap guci-guci itu. "Kami tumbuh di gang yang sama. Aku melihatnya berubah. Dari gadis yang suka tertawa, menjadi perempuan yang jarang tertawa. Bukan karena dia tidak bahagia — tapi karena setiap kali dia tertawa, dia takut lupa sesuatu yang lebih penting."
 
-"Seperti apa dia dulu?"
+"Dulu dia bagaimana, Mbok?"
 
 "Dia suka melukis," kata Mbok Darmi. "Bunga. Dinding kamarnya penuh lukisan bunga. Dan dia suka kucing — tiga kucing sekaligus, semua bernama sama: Manis. Karena katanya, kalau dipanggil satu, yang lain juga datang." Mbok Darmi tersenyum — senyum pertama yang bukan datar. "Dia juga pemarah kalau sedang menulis. Katanya, menulis itu seperti menyimpan ikan dalam baskom — kalau tidak cepat, ikan akan lompat keluar dan hilang."
 
@@ -316,7 +318,7 @@ Nadia menelan. "Aku tidak pernah tahu."
 
 Hening lama.
 
-"Itulah harga Altar-Keeper, Nduk," kata Mbok Darmi. "Kita lupa manusia. Kita ingat yang di luar manusia. Dan di akhir, kita hanya punya guci-gucinya."
+"Itulah harga Altar-Keeper, Nduk," kata Mbok Darmi. "Ingatan domain mereka masuk ke kepalamu; ingatanmu sendiri yang tergeser keluar. Sumur diisi air hujan terus-menerus, air sumurnya sendiri yang meluap. Kita lupa manusia. Kita ingat yang di luar manusia. Dan orang-orang pun makin mudah melupakan kita — Rukmini di akhir-akhirnya dilewati tetangga tanpa disapa, Nduk, bukan karena mereka jahat. Wajahnya saja yang tidak menempel lagi di ingatan mereka. Di akhir, kita hanya punya guci-gucinya."
 
 "Apakah nenek Rukmini menulis sesuatu untukku?" tanya Nadia.
 
@@ -344,13 +346,17 @@ Nadia membaca. Membaca lagi. Lalu ia menutup buku itu.
 
 "Menunggu apa?"
 
-"Menunggu ceritanya diceritakan. Seperti guci-guci ini." Mbok Darmi mengangguk ke arah rak. "Rukmini bilang, 'Darmi, kalau suatu hari jam itu berdetak, itu artinya ada yang mencoba mengingat. Dan kalau ada yang mencoba mengingat, aku harus mendengarkan.'"
+"Menunggu ceritanya diceritakan. Sama dengan guci-guci ini." Mbok Darmi mengangguk ke arah rak. "Rukmini bilang, 'Darmi, kalau suatu hari jam itu berdetak, itu artinya ada yang mencoba mengingat. Dan kalau ada yang mencoba mengingat, aku harus mendengarkan.'"
 
-Nadia menatap jam itu. Masih diam. Masih mati. Tapi sekarang, ia merasa jam itu seperti mata yang setengah tertutup, menunggu sesuatu.
+Nadia menatap jam itu. Masih diam. Masih mati. Tapi sekarang, ia merasa jam itu menunggu sesuatu.
 
 "Mbok," kata Nadia, "kalau Dewa Jam Tangan Mati benar-benar Gone... apa yang terjadi dengan jam-jam lain?"
 
 Mbok Darmi diam lama. Lalu: "Rukmini pernah bilang, kalau domain Dewa Jam mati, maka semua jam yang berhenti akan berhenti bersama-sama. Semua sekali. Tidak ada yang tahu kenapa. Dan sesuatu yang kecil akan mati di dalam diri manusia — kepercayaan bahwa waktu selalu punya waktu." Ia menghela napas. "Dia masih Ghost. Terakhir aku dengar, dia masih bergumam di toko arloji tua di Gang Lonceng. Rukmini tidak sanggup menolongnya — dia lupa cerita jam yang berhenti. Dan tanpa cerita, tidak ada ritual."
+
+"Kalau sudah Gone, bisa dibangunkan lagi?"
+
+"Tidak, Nduk. Gone itu final. Domainnya mati, tidak bisa dibalik, tidak bisa dihidupkan lagi. Yang tersisa paling-paling gema — sisa energi domain yang sudah mati. Gema bukan dewa hidup. Jangan tertukar."
 
 "Berapa lama lagi?"
 
@@ -364,7 +370,7 @@ Nadia berdiri di ambang pintu, memandanginya pergi, dengan hujan yang memercik k
 
 "Satu benda," gumamnya. "Cuma satu benda nyata yang tersisa."
 
-Ia menutup pintu, berdiri di dalam toko, di antara guci-guci yang bernapas.
+Ia menutup pintu, berdiri di dalam toko, di antara denyut sigil guci-guci itu.
 
 Malam itu, Nadia tidak bisa tidur.
 
@@ -428,9 +434,9 @@ Bukan detak yang normal. Detak itu tidak teratur — dua cepat, satu lambat, sat
 
 Nadia berdiri di depan etalase itu selama setengah jam, di tengah hujan yang semakin deras, mendengarkan jam yang berdetak tidak beraturan di balik kaca. Senter ponselnya mati di menit kelima belas — baterai dua belas persen akhirnya menyerah — dan Nadia berdiri dalam gelap, dengan hanya suara hujan dan detak jam yang tersendat-sendat.
 
-Kadang detaknya membaik. Kadang ia berdetak stabil selama beberapa menit, seperti jantung yang baru saja lari. Lalu ia tersendat lagi. Satu detak yang terlalu panjang. Jeda yang terlalu dalam. Dan Nadia, yang tidak bisa melihat apa pun, merasakan dengan cara lain: di dadanya, ada sesuatu yang ikut berdetak — seperti ada tali yang diikatkan antara jantungnya dan jam itu.
+Kadang detaknya membaik. Kadang ia berdetak stabil selama beberapa menit, seperti jantung yang baru saja lari. Lalu ia tersendat lagi. Satu detak yang terlalu panjang. Jeda yang terlalu dalam. Dan Nadia, yang tidak bisa melihat apa pun, merasakan dengan cara lain: di dadanya, ada sesuatu yang ikut berdetak mengikuti jam itu.
 
-"Dia hampir pergi," kata Kecil pelan. "Aku bisa merasakannya. Dia seperti orang yang sedang mengemasi barang-barangnya untuk pindah."
+"Dia hampir pergi," kata Kecil pelan. "Aku bisa merasakannya. "Dia sedang mengemasi barang-barangnya untuk pindah, Nadia. Payungnya sudah dilipat."
 
 "Ke mana?"
 
@@ -442,7 +448,7 @@ Nadia menatap etalase itu dalam gelap. "Besok," katanya. "Besok aku bawa dupa. A
 
 Nadia diam. Lalu: "Aku bisa membuat cerita baru."
 
-"Ritual harus dari ingatan," kata Kecil pelan. "Bukan karangan. Dewa makan keyakinan, bukan imajinasi. Kalau kau mengarang cerita, dia akan tahu. Dia akan merasa seperti orang yang diberi makanan palsu."
+"Ritual harus dari ingatan," kata Kecil pelan. "Bukan karangan. Dewa makan keyakinan, bukan imajinasi. Kalau kau mengarang cerita, dia akan tahu. "Dia akan tahu itu makanan palsu. Retaknya beda."
 
 "Maka aku akan mengingat," kata Nadia. "Aku akan mengingat jam-jam yang pernah berhenti dalam hidupku. Semua. Aku akan menceritakannya satu per satu sampai ada yang cocok."
 
@@ -450,4 +456,4 @@ Kecil menatapnya. "Itu berbahaya," katanya. "Setiap cerita yang kau ceritakan pa
 
 "Aku tidak peduli." Nadia menatap etalase itu. "Aku tidak mau duduk diam sambil mendengar jam itu berhenti."
 
-Mereka berdiri di gang itu sebentar lagi — Nadia dengan jas hujan plastik yang menetes, Kecil dengan tubuh yang semakin tembus karena malam semakin larut — lalu berjalan pulang ke toko, dengan hujan yang menemani mereka sepanjang jalan, dan detak jam yang masih terdengar di belakang, semakin pelan, semakin pelan, seperti sesuatu yang sedang mengemasi barang-barangnya untuk pindah.
+Mereka berdiri di gang itu sebentar lagi — Nadia dengan jas hujan plastik yang menetes, Kecil dengan tubuh yang semakin tembus karena malam semakin larut — lalu berjalan pulang ke toko, dengan hujan yang menemani mereka sepanjang jalan, dan detak jam yang masih terdengar di belakang, semakin pelan, semakin pelan.

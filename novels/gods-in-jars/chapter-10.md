@@ -5,7 +5,7 @@ chapter: 10
 
 Tiga malam setelah Dewa Kaus Kaki Hilang membisikkan rahasia itu, Nadia masih belum bisa tidur.
 
-Rahasianya sederhana — dan justru karena sederhana, ia menyeramkan: Tuan Lupa tidak memakan dewa-dewa untuk energi. Ia memakan *domain*. Setiap domain yang mati, setiap ruang keyakinan yang ditinggalkan manusia, ia serap — seperti orang yang membeli rumah-rumah kosong di lingkungan yang sedang sekarat, satu per satu, sampai seluruh blok jadi miliknya. Bukan untuk ditinggali. Untuk memastikan tidak ada yang bisa kembali.
+Rahasianya sederhana — dan justru karena sederhana, ia menyeramkan: Tuan Lupa tidak memakan dewa-dewa. Ia memanen *sisa energi* mereka. Setiap dewa yang Gone — dan Gone itu final, tidak ada yang kembali dari sana — meninggalkan sisa energi pada kebiasaan manusia di domainnya, dan sisa itu, beserta gemanya, ia kumpulkan sebelum padam. Gema bukan dewa hidup; ia hanya bunyi terakhir. Yang ia miliki bukan dewanya, melainkan abunya selagi masih hangat.
 
 "Dia tidak ingin menjadi dewa segalanya," kata Dewa Kaus Kaki Hilang malam itu, suaranya berdesir seperti kain yang ditarik dari mesin cuci. "Dia ingin menjadi dewa terakhir. Satu-satunya ruangan yang lampunya masih menyala di gedung yang gelap."
 
@@ -13,7 +13,7 @@ Nadia duduk di lantai toko, memeluk lutut, menatap rak-rak guci yang berjajar da
 
 Sejak festival "Hari Melupakan" tiga minggu lalu, sesuatu di udara berubah. Orang-orang di Kota Tua berjalan lebih ringan, tersenyum lebih sering, dan tidak pernah bertanya tentang apa pun. Dan di dalam guci-guci itu, para dewa memudar dengan kecepatan yang belum pernah Nadia saksikan.
 
-Kecil duduk di ambang pintu belakang, memeluk lututnya, menatap halaman belakang yang gelap. Bocah itu — wujud delapan tahun dengan satu mata biru dan satu mata abu — terlihat lebih tipis dari minggu lalu. Bukan Faint. Bukan Dim. Di antara keduanya, seperti kabut yang tidak yakin mau jadi apa.
+Kecil duduk di ambang pintu belakang, memeluk lututnya, menatap halaman belakang yang gelap. Bocah itu — wujud delapan tahun dengan satu mata biru dan satu mata abu — terlihat lebih tipis dari minggu lalu. Bukan Faint. Bukan Dim. Di antara keduanya, belum jadi apa-apa.
 
 "Berapa yang sudah Dim?" tanya Nadia.
 
@@ -23,7 +23,7 @@ Kecil duduk di ambang pintu belakang, memeluk lututnya, menatap halaman belakang
 
 "Faint. Tapi Faint yang goyah. Seperti lilin di depan kipas angin."
 
-Nadia menutup mata. Sembilan dewa di ambang Ghost. Sembilan domain yang akan mati — dan setiap domain yang mati adalah ruangan lain yang jatuh ke tangan Tuan Lupa.
+Nadia menutup mata. Sembilan dewa di ambang Ghost. Sembilan dewa yang kalau Gone, final, dan sisa energinya akan dipanen Tuan Lupa.
 
 "Aku akan membangunkan mereka," kata Nadia.
 
@@ -37,9 +37,9 @@ Kecil berdiri. Bocah itu berjalan mendekat, dan di cahaya lampu yang redup, Nadi
 
 "Aku tahu."
 
-"Ritual mengingat memakan ingatanmu. Satu ritual, satu ingatan. Kau sudah kehilangan nama SMA-mu. Kau sudah kehilangan wajah ibumu. Sembilan ritual dalam satu malam berarti—"
+"Ritual mengingat itu satu perpindahan, Nadia. Ingatan domain masuk ke kepalamu, ingatan pribadimu terdorong keluar, dan orang makin gampang melupakanmu. Tiga sisi, satu mekanisme. Kau sudah kehilangan nama SMA-mu. Kau sudah kehilangan wajah ibumu. Sembilan ritual dalam satu malam berarti sembilan ingatan domain masuk sekaligus—"
 
-"Berarti aku kehilangan sembilan hal lagi. Ya. Aku bisa menghitung, Kecil. Aku mantan developer. Menghitung itu pekerjaanku."
+"Berarti sembilan hal pribadiku terdorong keluar, dan besok orang-orang mungkin tidak mengenaliku. Ya. Aku bisa menghitung, Kecil. Aku mantan developer. Menghitung itu pekerjaanku."
 
 "Tidak ada yang bisa menghitung kehilangan dirinya sendiri."
 
@@ -47,9 +47,9 @@ Nadia tidak menjawab. Ia berdiri, berjalan ke meja di sudut toko, dan membuka Ca
 
 Sembilan nama. Sembilan ritual. Sembilan cerita yang harus dibacakan dengan suara keras, di depan dupa yang menyala, supaya dewa-dewa itu ingat siapa mereka.
 
-Sembilan harga yang harus dibayar dengan ingatannya sendiri.
+Sembilan perpindahan: sembilan ingatan domain akan masuk ke kepalanya, sembilan ingatan pribadinya akan terdorong keluar, dan dunia akan jadi lebih mudah melupakannya. Satu mekanisme, dibayar sembilan kali.
 
-"Rukmini tidak pernah melakukan ini," kata Kecil pelan. "Paling banyak tiga dalam satu malam. Dan setelah itu, ia tidak keluar rumah selama seminggu. Ia duduk di kursi itu, menatap dinding, dan mengulang-ulang namanya sendiri seperti orang yang takut lupa."
+"Rukmini tidak pernah melakukan ini," kata Kecil pelan. "Paling banyak tiga dalam satu malam. Dan setelah itu, ia tidak keluar rumah selama seminggu. Ia duduk di kursi itu, menatap dinding, dan mengulang-ulang namanya sendiri, takut lupa."
 
 "Kalau aku tidak melakukan ini, sembilan dewa akan Gone sebelum akhir minggu."
 
@@ -75,9 +75,9 @@ Nadia yang sedang menyusun guci-guci di lantai — sembilan guci, melingkar, den
 
 "Duduk."
 
-Nadia duduk. Gorengan itu hangat — tahu isi, garing di luar, dengan sambal yang Mbok Darmi buat sendiri, pedasnya pas, persis seperti yang neneknya biasa buat. Nadia menggigit satu, dan untuk sesaat, bau minyak dan sambal itu menutupi bau kemenyan dan tanah liat yang sudah tiga minggu menempel di hidungnya.
+Nadia duduk. Gorengan itu hangat — tahu isi, garing di luar, dengan sambal yang Mbok Darmi buat sendiri, pedasnya pas, buatan yang sama dengan neneknya dulu. Nadia menggigit satu, dan untuk sesaat, bau minyak dan sambal itu menutupi bau kemenyan dan tanah liat yang sudah tiga minggu menempel di hidungnya.
 
-"Rukmini pernah mencoba lima," kata Mbok Darmi, menuang kopi tubruk ke cangkir. "Tahun delapan puluhan. Waktu Lupa Corp masih klinik kecil di pinggiran. Lima dewa, satu malam." Ia menyerahkan cangkir itu ke Nadia. "Seminggu setelahnya, ia tidak ingat wajah anaknya sendiri."
+"Rukmini pernah mencoba lima," kata Mbok Darmi, menuang kopi tubruk ke cangkir. "Tahun delapan puluhan. Waktu Lupa Corp masih klinik kecil di pinggiran. Lima dewa, satu malam." Ia menyerahkan cangkir itu ke Nadia. "Seminggu setelahnya, ia tidak ingat wajah anaknya sendiri, Nak. Kepalanya penuh ingatan domain orang lain. Dan tetangga-tetangganya lupa namanya selama tiga hari — lewat saja di depan toko, seolah toko ini kosong."
 
 Nadia berhenti mengunyah. "Ayahku?"
 
@@ -87,11 +87,11 @@ Nadia berhenti mengunyah. "Ayahku?"
 
 "Sembilan lebih buruk dari lima. Matematikanya sederhana."
 
-Nadia menyesap kopinya. Pahit. Kental. Persis seperti yang diminum neneknya — dan persis seperti yang tidak pernah bisa ia lupakan, meskipun ia sudah lupa begitu banyak hal lain.
+Nadia menyesap kopinya. Pahit. Kental. Kopi yang sama dengan yang diminum neneknya — dan yang tidak pernah bisa ia lupakan, meskipun ia sudah lupa begitu banyak hal lain.
 
-"Kalau aku tidak melakukannya," kata Nadia, "sembilan dewa mati. Sembilan domain mati. Sembilan ruangan kosong untuk Tuan Lupa. Dan Lupa Corp semakin kuat, dan festival berikutnya datang, dan dua puluh dewa lagi mati, dan seterusnya, sampai tidak ada yang tersisa. Kau mau itu?"
+"Kalau aku tidak melakukannya," kata Nadia, "sembilan dewa Gone. Final, Mbok. Sisa energinya dipanen Tuan Lupa. Dan Lupa Corp semakin kuat, dan festival berikutnya datang, dan dua puluh dewa lagi Gone, dan seterusnya, sampai tidak ada yang tersisa. Kau mau itu?"
 
-Mbok Darmi menatapnya lama. Lalu ia menghela napas — napas panjang, seperti orang yang sudah terlalu sering melihat hal yang sama terjadi.
+Mbok Darmi menatapnya lama. Lalu ia menghela napas — napas panjang orang yang sudah terlalu sering melihat hal yang sama terjadi.
 
 "Aku tidak mau itu," katanya. "Tapi aku juga tidak mau kehilangan kau."
 
@@ -105,13 +105,13 @@ Nadia tidak menjawab.
 
 Nadia menatap Mbok Darmi. Lalu ia berdiri, mengambil buku catatan kosong dari laci meja, dan menulis di halaman pertama:
 
-> *Aku, Nadia, melakukan sembilan ritual malam ini dengan sukarela. Aku bayar dengan ingatanku. Kalau aku lupa siapa aku, tolong ingatkan aku: aku melakukannya supaya sembilan dewa kecil tidak mati sendirian.*
+> *Aku, Nadia, melakukan sembilan ritual malam ini dengan sukarela. Setiap ritual memindahkan ingatan domain ke kepalaku, menggeser ingatan pribadiku keluar, dan membuat orang makin mudah melupakanku. Kalau aku lupa siapa aku, tolong ingatkan aku: aku melakukannya supaya sembilan dewa kecil tidak Gone sendirian.*
 
 Ia menandatanganinya, melipatnya, dan menyerahkannya ke Mbok Darmi.
 
 "Simpan ini."
 
-Mbok Darmi menerima kertas itu dengan dua tangan — seperti menerima benda suci. "Aku simpan," katanya. "Dan kalau kau tidak kembali, aku bakar ini di kuburanmu, supaya kau tahu kau tidak melakukannya dengan sia-sia."
+Mbok Darmi menerima kertas itu dengan dua tangan, hati-hati sekali. "Aku simpan," katanya. "Dan kalau kau tidak kembali, aku bakar ini di kuburanmu, supaya kau tahu kau tidak melakukannya dengan sia-sia."
 
 "Itu mengerikan."
 
@@ -143,13 +143,13 @@ Bisikan. Sembilan bisikan, samar seperti dengungan kulkas di kamar kosong.
 
 *"...tertinggal... bangku... angkot... pulang..."*
 
-Sembilan dewa di tahap Dim. Sembilan bisikan yang bergumam nama domainnya sendiri, berulang-ulang, seperti orang yang lupa apa pun kecuali satu hal. Ghost adalah tahap di mana mereka lupa bahkan itu. Dim adalah tahap di mana mereka masih ingat — tapi nyaris tidak bisa berkata apa-apa lagi.
+Sembilan dewa di tahap Dim. Sembilan bisikan yang bergumam nama domainnya sendiri, berulang-ulang, lupa apa pun kecuali satu hal. Ghost adalah tahap di mana mereka lupa bahkan itu. Dim adalah tahap di mana mereka masih ingat — tapi nyaris tidak bisa berkata apa-apa lagi.
 
 Nadia membuka Catatan Altar di halaman pertama ritual. Tangan neneknya. Resep untuk masing-masing.
 
-Ia menarik napas dalam. Bau kemenyan memenuhi paru-parunya — pekat, manis, seperti sesuatu yang dulu ia benci dan sekarang tidak bisa ia bayangkan hidup tanpanya.
+Ia menarik napas dalam. Bau kemenyan memenuhi paru-parunya — pekat dan manis; dulu ia membencinya, sekarang ia tidak bisa membayangkan hidup tanpanya.
 
-"Kau yakin?" Kecil berdiri di tepi lingkaran, di luar jangkauan asap, seperti anak kecil yang takut mendekati api.
+"Kau yakin?" Kecil berdiri di tepi lingkaran, di luar jangkauan asap, takut mendekati api.
 
 "Aku tidak yakin," kata Nadia. "Tapi aku akan tetap melakukannya. Itu bedanya dengan orang yang tidak yakin: mereka berhenti. Aku tidak."
 
@@ -161,15 +161,15 @@ Ritual pertama: Dewa Pasar Malam.
 
 Nadia membaca dari Catatan Altar, suaranya serak di keheningan toko: cerita tentang pasar malam di Kota Tua — lampu-lampu yang digantung berjajar, bau sate dan jagung bakar, suara tawaran pedagang yang saling menimpa, anak-anak yang berlari di antara stan, orang-orang yang pulang dengan tangan penuh dan kantong tipis.
 
-"Malam minggu, jalan ditutup. Stan-stan berdiri seperti jamur setelah hujan. Lampu bohlam lima watt menerangi wajah-wajah yang berbelanja. Dan di ujung gang, seorang pedagang menyanyikan harga dagangannya seperti lagu..."
+"Malam minggu, jalan ditutup. Stan-stan berdiri seperti jamur setelah hujan. Lampu bohlam lima watt menerangi wajah-wajah yang berbelanja. Dan di ujung gang, seorang pedagang menyanyikan harga dagangannya..."
 
 Di dalam guci, bisikan itu mulai berubah. Dari gumaman, menjadi kata-kata. Dari kata-kata, menjadi kalimat.
 
 "*...obral... obral... semua obral...*"
 
-Nadia merasakan sesuatu terlepas dari dalam dirinya. Seperti benang yang ditarik pelan dari gulungan — tidak sakit, hanya... hilang. Ia berhenti sejenak, mencoba mengingat apa yang baru saja hilang, dan menemukan kekosongan di tempat lagu favoritnya dulu berada.
+Ingatan pasar malam masuk lebih dulu — lampu bohlam, bau sate, tangan-tangan menawar, semuanya seolah pengalamannya sendiri — dan sesuatu pribadinya terlepas untuk memberi tempat. Ia berhenti sejenak, mencoba mengingat apa yang baru saja hilang, dan menemukan kekosongan di tempat lagu favoritnya dulu berada.
 
-Lagu itu. Lagu yang ia hafal sejak SMP, yang ia nyanyikan di kamar mandi, yang membuatnya menangis di masa-masa sulit. Hilang. Tidak ada jejaknya. Seperti tidak pernah ada.
+Lagu itu. Lagu yang ia hafal sejak SMP, yang ia nyanyikan di kamar mandi, yang membuatnya menangis di masa-masa sulit. Hilang. Tidak ada jejaknya.
 
 Nadia menelan ludah, dan melanjutkan membaca.
 
@@ -177,13 +177,13 @@ Nadia menelan ludah, dan melanjutkan membaca.
 
 Ritual kedua: Dewa Kaus Kaki Hilang.
 
-Cerita tentang kaus kaki yang hilang di mesin cuci, tentang pasangan yang tidak pernah lengkap, tentang orang-orang yang memakai dua kaus kaki berbeda dan berpura-pura itu gaya. Nadia membacakan dengan suara yang mulai gemetar — ia baru saja kehilangan alamat kos pertamanya. Kos di lantai tiga, dengan jendela yang macet dan bau masakan tetangga yang selalu merembes ke kamarnya. Hilang. Tinggal perasaan samar bahwa ia pernah tinggal di suatu tempat.
+Cerita tentang kaus kaki yang hilang di mesin cuci, tentang pasangan yang tidak pernah lengkap, tentang orang-orang yang memakai dua kaus kaki berbeda dan berpura-pura itu gaya. Ingatan domain itu masuk — air sabun berputar, satu kaus kaki selalu tertinggal — dan Nadia membacakan dengan suara yang mulai gemetar: ia baru saja kehilangan alamat kos pertamanya. Kos di lantai tiga, dengan jendela yang macet dan bau masakan tetangga yang selalu merembes ke kamarnya. Hilang. Tinggal perasaan samar bahwa ia pernah tinggal di suatu tempat.
 
 "*...yang sebelah... selalu yang sebelah...*" Guci itu bergetar pelan. Sigilnya menyala.
 
 Ritual ketiga: Dewa Hujan yang Tidak Jadi Turun.
 
-Cerita tentang awan yang menggantung, tentang orang-orang yang membawa payung seharian dan tidak jadi hujan, tentang janji air yang dibatalkan di menit terakhir. Nadia membacakan — dan kehilangan rasa kopi favoritnya. Rasa itu. Hangat, pahit, dengan sedikit gula aren. Ia ingat ia pernah menyukai kopi. Ia tidak ingat lagi rasanya.
+Cerita tentang awan yang menggantung, tentang orang-orang yang membawa payung seharian dan tidak jadi hujan, tentang janji air yang dibatalkan di menit terakhir. Ingatan menahan hujan itu masuk ke kepalanya, dan Nadia membacakan sambil kehilangan rasa kopi favoritnya. Rasa itu. Hangat, pahit, dengan sedikit gula aren. Ia ingat ia pernah menyukai kopi. Ia tidak ingat lagi rasanya.
 
 Ritual keempat: Dewa Kunci yang Macet.
 
@@ -191,7 +191,7 @@ Cerita tentang kunci yang tidak mau berputar, tentang orang-orang yang menggoyan
 
 Ritual kelima: Dewa Sinyal yang Hilang.
 
-Cerita tentang tiga garis sinyal yang tiba-tiba hilang di tengah panggilan penting, tentang pesan yang terkirim "nanti", tentang orang-orang yang mengangkat ponsel ke langit seperti memohon pada sesuatu. Nadia membacakan — dan kehilangan suara telepon rumah neneknya. Deriknya. Derik panjang yang dulu selalu ia dengar setiap kali menelepon ke toko ini. Hilang.
+Cerita tentang tiga garis sinyal yang tiba-tiba hilang di tengah panggilan penting, tentang pesan yang terkirim "nanti", tentang orang-orang yang mengangkat ponsel ke langit, memohon pada sesuatu. Nadia membacakan — dan kehilangan suara telepon rumah neneknya. Deriknya. Derik panjang yang dulu selalu ia dengar setiap kali menelepon ke toko ini. Hilang.
 
 Ritual keenam: Dewa Sedotan Minuman.
 
@@ -211,7 +211,7 @@ Cerita tentang payung yang tertinggal di bangku kosong, tentang perjalanan pulan
 
 Dan ketika kata terakhir selesai — *"...pulang..."* — Nadia duduk di lantai, bersandar di rak, dan mencoba mengingat.
 
-Sembilan hal hilang. Ia tidak bisa menyebutkan satu pun dari sembilan hal itu — itu artinya mereka memang hilang. Tapi ada satu hal lagi yang ia rasakan hilang, sesuatu yang lebih berat dari semua yang lain, sesuatu yang membuat dadanya sesak tanpa ia tahu kenapa.
+Sembilan ingatan domain kini tinggal di kepalanya, dan sembilan hal pribadinya hilang. Ia tidak bisa menyebutkan satu pun dari sembilan hal itu — itu artinya mereka memang hilang. Dan di luar toko, dunia sudah mulai lebih mudah melewatkannya; ia belum tahu seberapa mudah. Tapi ada satu hal lagi yang ia rasakan hilang, sesuatu yang lebih berat dari semua yang lain, sesuatu yang membuat dadanya sesak tanpa ia tahu kenapa.
 
 Panggilan. Panggilan dari suara laki-laki. Suara yang hangat, yang memanggil namanya dengan cara yang tidak dilakukan orang lain. Nadia... bukan. Bukan Nadia. Panggilan sayang. Julukan. Sesuatu yang hanya dipakai satu orang di dunia ini, dan orang itu...
 
@@ -225,11 +225,11 @@ Sembilan guci menyala.
 
 Di lantai toko, sembilan lingkaran cahaya berdenyut pelan — redup, tapi stabil — seperti sembilan jantung yang baru saja dihidupkan kembali. Dari Dim ke Faint. Dari bisikan menjadi suara. Dari nyaris tidak ada, menjadi ada.
 
-Dewa Pasar Malam tertawa kecil dari dalam gucinya — tawa tua yang berdebu, seperti orang yang baru bangun dari tidur panjang. "*Stan-stan masih ada?*"
+Dewa Pasar Malam tertawa kecil dari dalam gucinya — tawa tua yang berdebu, baru bangun dari tidur panjang. "*Stan-stan masih ada?*"
 
 "Masih," jawab Nadia. Suaranya serak. "Kau akan lihat sendiri."
 
-"*Bagus. Bagus.*" Guci itu bergetar pelan, seperti mengangguk. "*Kalau kau butuh obral, bilang saja. Aku jago obral.*"
+"*Bagus. Bagus.*" Guci itu bergetar pelan, mengangguk. "*Kalau kau butuh obral, bilang saja. Aku jago obral.*"
 
 Dewa Kaus Kaki Hilang — suaranya seperti kain yang dijemur angin — berkata: "*Aku masih belum menemukan pasanganku.*"
 
@@ -243,7 +243,7 @@ Dewa Hujan yang Tidak Jadi Turun bergumam pelan: "*Aku menahan hujan selama ini.
 
 "*...oh.*" Sejenak hening. Lalu, pelan: "*Itu... itu benar juga.*"
 
-Sembilan dewa bicara. Sembilan suara yang semalam hanya bisikan. Dan di tengah lingkaran itu, duduk Kecil — dengan kedua tangan memeluk lutut, mata biru dan abunya terbelalak, seperti anak kecil yang baru saja menyaksikan sesuatu yang besar.
+Sembilan dewa bicara. Sembilan suara yang semalam hanya bisikan. Dan di tengah lingkaran itu, duduk Kecil — dengan kedua tangan memeluk lutut, mata biru dan abunya terbelalak menyaksikan sesuatu yang besar.
 
 "Nadia," katanya pelan. "Kau... kau baik-baik saja?"
 
@@ -253,7 +253,7 @@ Sembilan dewa bicara. Sembilan suara yang semalam hanya bisikan. Dan di tengah l
 
 "Aku juga tidak."
 
-Nadia mencoba berdiri — dan jatuh kembali. Kakinya tidak kuat. Tubuhnya terasa ringan, terlalu ringan, seperti kapas yang siap diterbangkan angin. Ia menatap tangannya sendiri di cahaya lampu, dan untuk sesaat, ia merasa tangannya... tipis. Seperti ia bisa melihat garis rak di belakangnya menembus kulitnya.
+Nadia mencoba berdiri — dan jatuh kembali. Kakinya tidak kuat. Tubuhnya terasa ringan, terlalu ringan, siap diterbangkan angin. Ia menatap tangannya sendiri di cahaya lampu, dan untuk sesaat, ia merasa tangannya... tipis. Ia merasa bisa melihat garis rak di belakangnya menembus kulitnya.
 
 Ia mengedip. Tangannya normal kembali.
 
@@ -269,11 +269,11 @@ Ia duduk, mengucek mata, dan mencoba menangkapnya — pikiran itu, bayangan itu,
 
 Ia tidak tahu apa yang harus ia ingat.
 
-Bukan karena ia lupa apa yang hilang. Tapi karena ia sudah lupa bahwa ada yang hilang. Sembilan lubang di kepalanya tidak terasa seperti lubang — mereka terasa seperti dinding. Dinding yang mulus, yang tidak menunjukkan bekas bahwa dulu ada sesuatu di sana.
+Bukan karena ia lupa apa yang hilang. Tapi karena ia sudah lupa bahwa ada yang hilang. Sembilan lubang di kepalanya tidak terasa berlubang — mereka terasa seperti dinding. Dinding yang mulus, yang tidak menunjukkan bekas bahwa dulu ada sesuatu di sana.
 
 Nadia berdiri, berjalan ke cermin kecil di sudut toko, dan menatap refleksinya. Masih samar. Masih tipis. Tapi ia masih di sana — itu yang penting. Ia menyentuh pipinya sendiri, merasakan hangatnya kulit, dan berkata pada cermin itu: "Aku Nadia. Aku pemilik Toko Guci Malam. Aku menjaga dewa-dewa yang dilupakan. Aku..." Ia berhenti. Mencoba mengingat apa pun yang lain. "...aku lupa sisanya. Tapi aku masih di sini. Dan selama aku masih di sini, aku belum selesai."
 
-Cermin itu tidak menjawab. Tapi untuk sesaat, refleksinya terlihat sedikit lebih tebal — seperti cermin itu akhirnya setuju untuk menampilkannya.
+Cermin itu tidak menjawab. Tapi untuk sesaat, refleksinya terlihat sedikit lebih tebal, akhirnya ditampilkan cermin itu.
 
 Kecil menemukannya di sana, berdiri di depan cermin, dan tidak bertanya apa-apa. Bocah itu hanya duduk di ambang pintu, memeluk lututnya, dan menunggu. Karena itulah yang dilakukan keluarga: menunggu, tanpa bertanya, sampai yang menunggu siap bicara.
 
@@ -293,7 +293,7 @@ Tiga hari setelah ritual itu, Kota Tua mulai melupakan Nadia.
 
 Pagi pertama, ia pergi ke warung kopi langganannya di ujung jalan — warung dengan bau kopi tubruk dan gorengan, tempat ia biasa duduk di kursi pojok sambil membaca Catatan Altar. Ia berdiri di depan konter selama lima menit. Pemilik warung — Bapak tua dengan celemek yang selalu berlumuran saus — menyajikan tiga pelanggan lain, menguap, membersihkan meja, dan tidak pernah menoleh ke arahnya.
 
-"Pak," panggil Nadia. "Kopi tubruk satu, Pak. Seperti biasa."
+"Pak," panggil Nadia. "Kopi tubruk satu, Pak. Yang biasa."
 
 Bapak itu menoleh — menatap ke arah Nadia, tepat ke arahnya — dan... menembusnya. Matanya berhenti di rak rokok di belakangnya. Ia mengambil lap, mengelap konter, dan kembali ke dapur.
 
@@ -325,7 +325,7 @@ Dan Nadia menyadari sesuatu yang membuat dadanya sesak.
 
 Kecil... berwarna.
 
-Selama berminggu-minggu, bocah itu selalu terlihat seperti cuplikan dari film hitam-putih: kaus abu-abu yang kebesaran, celana pendek yang sobek, kulit yang pucat seperti kabut. Tapi sore ini, di bawah matahari yang condong, Kecil terlihat... nyata. Kausnya biru pudar — biru yang sebenarnya, bukan abu-abu. Kulitnya hangat. Rambutnya hitam pekat, dan matanya — mata biru dan mata abu itu — bersinar seperti dua kelereng yang baru dicuci.
+Selama berminggu-minggu, bocah itu selalu terlihat seperti cuplikan dari film hitam-putih: kaus abu-abu yang kebesaran, celana pendek yang sobek, kulit yang pucat. Tapi sore ini, di bawah matahari yang condong, Kecil terlihat... nyata. Kausnya biru pudar — biru yang sebenarnya, bukan abu-abu. Kulitnya hangat. Rambutnya hitam pekat, dan matanya — mata biru dan mata abu itu — bersinar seperti dua kelereng yang baru dicuci.
 
 "Kecil," kata Nadia pelan. "Kau... kau lihat dirimu?"
 
@@ -333,7 +333,7 @@ Kecil menunduk, menatap tangannya sendiri, dan matanya membelalak. "Aku... aku p
 
 "Kau Radiant, Kecil. Kau tahu itu?"
 
-"Aku..." Kecil mengangkat kedua tangannya, memutar-mutarnya di bawah cahaya, seperti anak kecil yang baru pertama kali melihat bayangannya sendiri. "Aku tidak pernah sekuat ini. Bahkan sebelum nenekmu... bahkan sebelum semuanya mulai memudar... aku tidak pernah sekuat ini."
+"Aku..." Kecil mengangkat kedua tangannya, memutar-mutarnya di bawah cahaya, baru pertama kali melihat bayangannya sendiri. "Aku tidak pernah sekuat ini. Bahkan sebelum nenekmu... bahkan sebelum semuanya mulai memudar... aku tidak pernah sekuat ini."
 
 Nadia tersenyum — dan di dalam senyum itu, ada sesuatu yang pahit, yang tajam, yang menusuk dari dalam.
 
@@ -341,41 +341,35 @@ Nadia tersenyum — dan di dalam senyum itu, ada sesuatu yang pahit, yang tajam,
 
 Tapi di dalam kepalanya, ia mengerti.
 
-Sembilan ritual. Sembilan gelombang keyakinan — keyakinan yang ia paksa keluar dari dirinya sendiri, keyakinan yang ia bakar seperti dupa, keyakinan yang seharusnya pergi ke sembilan dewa itu. Dan Kecil, yang duduk di tengah lingkaran, di jantung asap itu, menyerap sisanya. Remah-remah. Sisa-sisa. Keyakinan yang tidak sengaja jatuh ke arahnya.
+Sembilan ritual. Sembilan perpindahan ingatan domain yang melewati Nadia menuju sembilan dewa itu — dan Kecil duduk di tengah lingkaran, tepat di jalur perpindahannya. Sebagian ingatan domain yang berpindah itu singgah padanya: pasar malam, kaus kaki yang tertinggal, hujan yang ditahan, kunci yang macet. Bukan harga tambahan. Bukan mekanisme kedua. Perpindahan yang sama, yang kebetulan melewati dewa kecil yang paling dekat dengannya, dan meninggalkannya Radiant.
 
-Ia tidak sengaja. Tapi ia memakannya.
+Ia tidak sengaja. Tapi ia menerimanya, dan sekarang ia solid: berwarna, bersuara jelas, tidak berkedip di tepinya.
 
-Dan setiap kali Nadia percaya lebih keras — setiap kali ia membacakan cerita dengan keyakinan penuh bahwa cerita itu benar, bahwa dewa-dewa itu nyata, bahwa mereka layak diselamatkan — Kecil, yang paling dekat, yang paling ia sayangi, ikut makan.
+Ironi yang pahit. Yang paling ia cintai, tumbuh dari kehancurannya — dan untuk pertama kalinya, tumbuh utuh.
 
-Ironi yang pahit. Yang paling ia cintai, tumbuh dari kehancurannya.
+"Kecil," kata Nadia. "Mulai sekarang, jangan duduk di tengah lingkaran saat aku melakukan ritual."
 
-"Kecil," kata Nadia. "Mulai sekarang, jangan duduk dekat-dekat saat aku melakukan ritual."
+Kecil menatapnya. Suaranya jelas dan fasih, tidak lagi desis Faint. "Kenapa? Aku baik-baik saja. Aku lebih dari baik-baik saja."
 
-Kecil menatapnya. "Kenapa?"
-
-"Karena aku tidak mau kau makan dari aku lagi."
-
-"Aku tidak makan dari—"
-
-"Kau makan, Kecil. Kau tidak sadar, tapi kau makan. Dan setiap kali kau makan, aku kehilangan sedikit lagi." Nadia menatapnya — dan berusaha tersenyum, sungguh-sungguh berusaha. "Bukan salahmu. Aku yang menaruhmu di sana. Aku yang tidak berpikir. Tapi mulai sekarang, kau jaga jarak. Oke?"
+"Karena perpindahan ingatan domain itu melewatimu. Malam ini hasilnya kau Radiant. Lain kali hasilnya belum tentu sebaik itu — untukmu, atau untuk dewa yang seharusnya menerimanya utuh." Nadia menatapnya — dan berusaha tersenyum, sungguh-sungguh berusaha. "Bukan salahmu. Aku yang menaruhmu di sana. Aku yang tidak berpikir. Tapi mulai sekarang, kau jaga jarak dari lingkarannya. Oke?"
 
 Kecil menatapnya lama. Lalu — untuk pertama kalinya sejak Nadia mengenalnya — bocah itu menangis.
 
 Bukan tangisan yang dramatis. Bukan tangisan yang keras. Hanya air mata yang mengalir di pipi yang baru saja punya warna, dan suara yang bergetar:
 
-"Aku tidak mau kuat kalau harus makan darimu."
+"Aku tidak mau kuat kalau harus mengambil dari perpindahanmu."
 
-"Kau tidak punya pilihan, Kecil. Keyakinan tidak bisa kau tolak. Itu seperti hujan — kau bisa berlindung, tapi kau tidak bisa menghentikannya."
+"Kau tidak bisa menolak ingatan domain yang singgah padamu, Kecil. Itu hujan — kau bisa berlindung, tapi kau tidak bisa menghentikannya."
 
-"Kalau begitu aku akan berlindung. Selamanya. Aku tidak akan pernah dekat-dekat lagi."
+"Kalau begitu aku akan berlindung. Selamanya. Aku tidak akan pernah duduk di tengah lagi."
 
-"Kau akan tetap makan. Dari jauh pun, kau akan tetap makan. Selama kau percaya padaku, dan aku percaya padamu, kita saling makan tanpa sadar." Nadia tertawa — tawa yang basah. "Itu namanya keluarga, Kecil. Keluarga saling makan tanpa sadar."
+"Jangan berlindung selamanya. Cukup jangan di jalur perpindahannya." Nadia tertawa — tawa yang basah. "Kau Radiant sekarang. Solid. Fasih. Itu bukan pinjaman yang harus kau kembalikan malam ini juga. Itu namanya keluarga, Kecil. Keluarga saling menampung tanpa sadar."
 
 ---
 
 Malam itu, Genta datang.
 
-Nadia mendengar langkahnya dari jauh — langkah cepat, tidak sabaran, seperti orang yang selalu mengejar tenggat. Ia membuka pintu sebelum Genta sempat mengetuk.
+Nadia mendengar langkahnya dari jauh — langkah cepat dan tidak sabaran, selalu mengejar tenggat. Ia membuka pintu sebelum Genta sempat mengetuk.
 
 Genta berhenti di ambang pintu. Menatapnya.
 
@@ -387,7 +381,7 @@ Kebingungan.
 
 "Aku pemiliknya," kata Nadia. Suaranya pelan. "Aku Nadia."
 
-"Nadia." Genta mengulang nama itu seperti mencicipi makanan asing. "Nadia. Kedengarannya... aku pernah mendengar nama itu. Aku yakin aku pernah mendengar nama itu. Tapi aku tidak bisa..." Ia mengerutkan kening, mencengkeram rambutnya sendiri, seperti mencoba memaksa ingatannya bekerja. "Aku tidak bisa mengingat wajahmu. Aku bisa mengingat wajah setiap orang yang pernah kulihat — setiap orang, Nadia, setiap wajah di kota ini — tapi wajahmu... wajahmu seperti... seperti kaca yang buram. Seperti sesuatu yang sedang dihapus."
+"Nadia." Genta mengulang nama itu seperti mencicipi makanan asing. "Nadia. Kedengarannya... aku pernah mendengar nama itu. Aku yakin aku pernah mendengar nama itu. Tapi aku tidak bisa..." Ia mengerutkan kening, mencengkeram rambutnya sendiri, memaksa ingatannya bekerja. "Aku tidak bisa mengingat wajahmu. Aku bisa mengingat wajah setiap orang yang pernah kulihat — setiap orang, Nadia, setiap wajah di kota ini — tapi wajahmu... seperti kaca yang buram. Sedang dihapus."
 
 Nadia berdiri di ambang pintu tokonya sendiri, dan merasakan dunia berputar pelan.
 
@@ -395,7 +389,7 @@ Bahkan Genta. Bahkan pria yang tidak bisa melupakan apa pun di dunia ini. Bahkan
 
 "Genta," kata Nadia. "Dengar. Kau menulis buku catatan tentang aku. Tiga belas halaman. Kau menulisnya supaya kalau aku lupa, aku bisa membaca dan ingat lagi. Kau ingat itu?"
 
-Genta menatapnya — dan perlahan, seperti lampu yang mulai menyala di ruangan gelap, sesuatu muncul di matanya.
+Genta menatapnya — dan perlahan sesuatu muncul di matanya, lampu yang mulai menyala di ruangan gelap.
 
 "Tiga belas halaman," gumamnya. "Toko Guci Malam. Dewa-dewa dalam guci. Kecil. Lupa Corp. Festival... Hari Melupakan..." Ia menggenggam tasnya, membukanya dengan tangan gemetar, dan mengeluarkan buku catatan yang sudah lusuh. "Aku menulis ini. Aku... aku menulis ini tentang kau?"
 
@@ -407,13 +401,21 @@ Genta membuka buku itu. Membacanya. Dan ketika ia mengangkat kepalanya, matanya 
 
 "Aku tahu."
 
-"Kau harus berhenti. Ritual-ritual itu — apa pun yang kau lakukan — kau harus berhenti. Kau akan hilang. Kau akan menjadi seperti... seperti mereka." Ia menunjuk ke guci-guci. "Seperti dewa-dewa yang memudar. Kau akan menjadi Ghost dari dirimu sendiri."
+"Kau harus berhenti. Ritual-ritual itu — apa pun yang kau lakukan — kau harus berhenti. Kau akan hilang. Kau akan menjadi seperti mereka." Ia menunjuk ke guci-guci. "Seperti dewa-dewa yang memudar. Kau akan menjadi Ghost dari dirimu sendiri."
 
-Nadia tidak menjawab. Ia berjalan ke meja, duduk, dan menatap cermin kecil di sudut toko — cermin yang biasa dipakai neneknya.
+"Dengar dulu, karena selama ini aku tidak pernah menjelaskannya padamu," kata Nadia. "Ritual itu satu perpindahan. Ingatan domain dewa yang kuselamatkan masuk ke kepalaku. Ingatan pribadiku terdorong keluar untuk memberi tempat. Dan karena sebagian diriku sekarang ditempati ingatan mereka, orang jadi makin mudah melupakanku. Bukan kutukan terpisah, Genta. Satu mekanisme, tiga sisi. Sembilan ritual semalam, sembilan perpindahan."
+
+Genta diam lama. Pensilnya tidak bergerak; untuk sekali ini ia tidak mencatat angka. "Jadi waktu di pasar malam... waktu di festival... kau sudah membayar itu, dan aku tidak tahu."
+
+"Kau tidak tahu karena aku tidak bilang."
+
+"Sekarang aku tahu." Ia menutup buku catatannya. "Sekarang aku paham kenapa orang-orang melewatkanmu. Dan kenapa aku nyaris ikut melewatkanmu."
+
+Nadia berjalan ke meja, duduk, dan menatap cermin kecil di sudut toko — cermin yang biasa dipakai neneknya.
 
 Refleksinya samar.
 
-Bukan kabur. Bukan buram. Tapi... tipis. Seperti cermin itu ragu-ragu apakah akan menampilkannya. Nadia bisa melihat garis meja di belakangnya menembus bahunya. Ia mengangkat tangan — refleksinya mengangkat tangan, setengah detik terlambat, seperti gema yang kelelahan.
+Bukan kabur. Bukan buram. Tapi... tipis. Cermin itu ragu-ragu apakah akan menampilkannya. Nadia bisa melihat garis meja di belakangnya menembus bahunya. Ia mengangkat tangan — refleksinya mengangkat tangan, setengah detik terlambat, gema yang kelelahan.
 
 "Nadia," bisiknya pada cermin. "Nadia. Nadia. Nadia."
 
@@ -423,7 +425,7 @@ Ia mengulang namanya sendiri seperti mantra. Seperti dewa Ghost yang bergumam na
 
 Suara itu datang dari belakang — keras, jelas, penuh keyakinan. Nadia menoleh.
 
-Kecil berdiri di ambang pintu. Bocah itu — sekarang Radiant, sekarang berwarna, sekarang nyata — berteriak dengan seluruh kekuatan dewa yang baru saja bangkit:
+Kecil berdiri di ambang pintu. Bocah itu — sekarang Radiant, berwarna, solid, suaranya fasih dan utuh — berteriak dengan seluruh kekuatan dewa yang baru saja bangkit:
 
 "NADIA!"
 
@@ -437,29 +439,29 @@ Nadia menatap bocah itu — dewa payung rusak yang sekarang bersinar — dan di 
 
 "Kalau kau ingat," katanya pelan, "maka aku belum Gone. Selama ada satu orang yang ingat, aku belum Gone."
 
-Genta berdiri di samping Kecil — tidak bisa melihat bocah itu, tapi bisa merasakan sesuatu di udara — dan berkata: "Aku juga akan ingat. Aku akan menulis. Aku akan membuat seluruh kota membaca. Supaya ada ribuan orang yang ingat."
+Genta berdiri di samping Kecil — kali ini ia bisa mendengar suara bocah itu dengan jelas, Radiant dan fasih, tidak lagi desis samar — dan berkata: "Aku juga akan ingat. Aku akan menulis. Aku akan membuat seluruh kota membaca. Supaya ada ribuan orang yang ingat."
 
 Nadia menatap mereka berdua — manusia yang tidak bisa melupakan, dan dewa yang tidak mau melupakan — dan untuk sesaat, ia merasa hampir utuh.
 
 Tapi ada satu hal yang belum ia ceritakan. Satu hal yang ia simpan sejak ritual itu, sejak ia duduk di antara sembilan guci yang menyala, sejak asap dupa terakhir membubung ke langit-langit toko.
 
-Di dalam guci tanpa label.
+Guci tanpa label itu.
 
-Semalam, ketika Mbok Darmi sudah pulang dan Kecil sudah tidur, Nadia membersihkan rak paling bawah — dan menemukan guci itu. Guci besar, tanpa label, dengan sigil lingkaran yang utuh — bukan putus, seperti sigil-sigil lain yang ia kenal, tapi utuh, bulat, tanpa celah. Guci itu kosong. Ia sudah memeriksanya — tutupnya terbuka, bagian dalamnya gelap, tidak ada dengungan, tidak ada bisikan, tidak ada apa pun.
+Semalam, ketika Mbok Darmi sudah pulang dan Kecil sudah tidur, Nadia membersihkan rak paling bawah — dan memeriksa guci itu sekali lagi. Guci besar, tanpa label, dengan sigil lingkaran yang utuh, bulat, tanpa celah. Guci itu kosong. Tutupnya terbuka, bagian dalamnya gelap, dinding dalamnya utuh; retakan hanya ada di tanah liat luarnya. Tidak ada dengungan, tidak ada bisikan, tidak ada apa pun di dalamnya.
 
 Tapi sigilnya menyala.
 
-Dan ketika Nadia menyentuhnya, guci itu terasa hangat — hangat seperti sesuatu yang baru saja ditinggalkan pemiliknya, seperti kursi yang baru saja diduduki seseorang, seperti gelas yang baru saja diminum.
+Dan ketika Nadia menyentuhnya, permukaan di sekitar sigil terasa hangat oleh denyutnya sendiri — denyut sigil, bukan napas penghuni, karena tidak ada penghuni. Bukan sinyal. Bukan jawaban.
 
-Ia bertanya pada Kecil: "Guci ini punya siapa?"
+Ia bertanya pada Kecil: "Guci kosong ini dulu punya siapa, dan kenapa sigilnya masih menyala?"
 
-Kecil menjawab: "Aku tidak tahu. Nenekmu selalu menyimpannya di rak paling bawah, paling jauh dari yang lain. Ia tidak pernah membukanya. Ia tidak pernah bicara padanya. Ia hanya... membersihkannya. Setiap minggu. Dengan kain basah. Seperti menjaga sesuatu yang tidak boleh lupa dirawat."
+Kecil menjawab, fasih dan jelas: "Dulu tempat Tuan Lupa. Sekarang tidak punya siapa-siapa. Nenekmu selalu menyimpannya di rak paling bawah, paling jauh dari yang lain. Ia tidak pernah bicara padanya — tidak ada yang bisa diajak bicara di dalam guci kosong. Ia hanya... membersihkannya. Setiap minggu. Dengan kain basah. Menjaga sesuatu yang tidak boleh lupa dirawat."
 
 Nadia menatap guci itu malam itu, lama. Dan di dalam kepalanya, sebuah pertanyaan terbentuk — pertanyaan yang tidak bisa ia jawab, tapi juga tidak bisa ia buang:
 
 *Guci kosong dengan sigil yang menyala. Untuk siapa nenek menyimpannya?*
 
-Ia tidak tahu jawabannya. Tapi ia tahu — dengan cara yang tidak bisa ia jelaskan, dengan cara yang sama seperti ia tahu bahwa hujan akan turun sebelum hujan turun — bahwa jawabannya sedang menunggu di suatu tempat. Menunggu di antara kaca-kaca menara yang tidak ingin mengingat apa pun.
+Ia tidak tahu jawabannya. Tapi ia tahu — dengan cara yang tidak bisa ia jelaskan, dengan cara ia tahu hujan akan turun sebelum hujan turun — bahwa jawabannya sedang menunggu di suatu tempat. Menunggu di antara kaca-kaca menara yang tidak ingin mengingat apa pun.
 
 Nadia menutup mata. Dan ketika ia membukanya, ada keputusan di dalamnya.
 
@@ -473,12 +475,10 @@ Genta menatapnya. "Kau mau... menyerang mereka?"
 
 "Dengan Tuan Lupa." Nadia menatap guci-guci yang menyala di lantai toko — sembilan dewa yang ia beli dengan sembilan potong dirinya. "Sebelum aku lupa caranya ke sana. Sebelum aku lupa kenapa aku harus ke sana. Sebelum aku lupa siapa yang harus kutemui."
 
-Di luar, hujan mulai turun — hujan yang tidak jadi-jadi, yang turun sebentar lalu berhenti, seperti ragu-ragu. Dan di dalam toko, sembilan guci berdenyut pelan, seperti sembilan jantung yang ikut menunggu.
+Di luar, hujan mulai turun — hujan yang tidak jadi-jadi, yang turun sebentar lalu berhenti, ragu-ragu. Dan di dalam toko, sembilan guci berdenyut pelan, seperti sembilan jantung yang ikut menunggu.
 
-Nadia berdiri, berjalan ke rak, dan mengambil guci tanpa label — guci besar, kosong, dengan sigil lingkaran yang masih menyala redup di permukaannya.
+Nadia berdiri, berjalan ke rak, dan mengambil guci tanpa label — guci besar, kosong, retakan tanah liat luarnya tipis, sigil lingkaran utuhnya masih menyala redup dan berdenyut pelan di permukaannya.
 
-Guci itu hangat.
+Di sampingnya, Kecil berdiri solid dan berwarna, tidak berkedip, tidak memudar. Radiant, dan tetap Radiant.
 
-Nadia tidak ingat kapan terakhir kali ia menyentuh guci yang hangat.
-
-"Besok," bisiknya pada guci itu. "Besok kita lihat siapa yang lebih dulu dilupakan: aku, atau dia."
+"Besok," kata Nadia, kepada Genta dan Kecil — bukan kepada guci kosong itu. "Besok kita lihat siapa yang lebih dulu dilupakan: aku, atau dia."

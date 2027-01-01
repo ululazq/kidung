@@ -13,9 +13,15 @@ Sudah diungkap ke pembaca sampai: bab 15
 | Nadia | protagonis, Altar-Keeper | 28 th, mantan developer aplikasi "Reminder", di-PHK. Cucu Rukmini |
 | Genta | jurnalis investigasi | 26 th, memori fotografis, tidak bisa lupa. Kebal Forgetting Therapy |
 | Kecil | Dewa Payung Rusak | wujud bocah 8 th, satu mata biru satu mata abu. Jantung emosional cerita |
-| Tuan Lupa | antagonis, CEO Lupa Corp | mantan Dewa Melupakan, bereinkarnasi jadi manusia dengan memakan dewa lain |
+| Tuan Lupa (Wasesa) | antagonis, CEO Lupa Corp | nama asli Wasesa, ditanam sebagai petunjuk bab 11, diungkap bab 14. Mantan Dewa Melupakan, bereinkarnasi jadi manusia dengan memakan dewa lain |
 | Rukmini | Altar-Keeper sebelumnya | nenek Nadia, sudah meninggal saat cerita mulai. Meninggalkan "Catatan Altar" |
 | Mbok Darmi | penjaga catatan lisan | sahabat Rukmini, tahu semua cerita dewa |
+| Nadia Wulandari | nama lengkap Nadia | dipakai dokumen/formal saja |
+| Genta Prasetyo | nama lengkap Genta | dipakai dokumen/formal saja |
+| Rukmini Wulandari | nama lengkap Rukmini | dipakai dokumen/formal saja |
+| Bima Ardiansyah | tokoh pendukung bab 4 | kanon |
+| Dr. Annisa | dokter/terapis Lupa Corp | kanon |
+| Sari, Budi | pelanggan/pengunjung toko bab 15 | kanon, orang biasa hanya melihat dewa Radiant secara samar |
 
 Ejaan wajib: **Nadia**, **Genta**, **Kecil**, **Tuan Lupa** (selalu dengan "Tuan"), **Rukmini**, **Mbok Darmi** (selalu dengan "Mbok").
 
@@ -54,6 +60,8 @@ Ejaan wajib: **Nadia**, **Genta**, **Kecil**, **Tuan Lupa** (selalu dengan "Tuan
 | Dewa Koran Pagi | koran pagi | — |
 | Dewa Surat | surat kertas | — |
 | Dewa Sapu | menyapu | — |
+| Dewa Ketel, Dewa Mendung, Dewa Janji, Dewa Sinyal | domain rumah tangga/cuaca/janji/sinyal | dewa latar kanon |
+| Dewa Uang Kembalian, Dewa Tetes Air, Dewa Tali Sepatu, Dewa Sedotan Minuman, Dewa Rasa Malu, Dewa Lantai Rumah, Dewa Lampu Kuning, Dewa Kereta Terakhir, Dewa Kaca Jendela, Dewa Gosip Tetangga, Dewa Embun Pagi, Dewa Bau Hujan Pertama Musim | domain kecil sehari-hari | dewa latar kanon; sebutan pendek Dewa Kaus Kaki/Dewa Jam/Dewa Payung hanya dalam dialog akrab |
 
 Dewa berbicara memakai kosakata domainnya. Dewa Antrian bicara soal urutan; Kecil bicara soal retak dan patah.
 
@@ -62,7 +70,7 @@ Dewa berbicara memakai kosakata domainnya. Dewa Antrian bicara soal urutan; Keci
 |---|---|
 | Altar-Keeper | penjaga toko guci; satu per generasi |
 | Catatan Altar | buku Rukmini, daftar semua dewa + ritual masing-masing. Nama "Lupa" dicoret tinta merah |
-| guci tanpa label | guci Rukmini untuk Tuan Lupa. Kosong, tapi sigilnya masih menyala |
+| guci tanpa label | guci Rukmini untuk Tuan Lupa. **Kosong**, sigil lingkaran utuh masih menyala. Retak hanya di tanah liat luar; rasa "bernapas" adalah denyut sigil, bukan isi |
 | Forgetting Therapy | produk Lupa Corp, penghapusan memori menyakitkan |
 | Hari Melupakan | festival global Lupa Corp, bab 8 |
 | ritual mengingat | menyalakan dupa + membacakan cerita domain dewa |
@@ -106,16 +114,16 @@ Dewa berbicara memakai kosakata domainnya. Dewa Antrian bicara soal urutan; Keci
 ## Sistem Kekuatan: Keyakinan & Pemudaran
 
 - **Bisa**: dewa hidup dari keyakinan — ritual, cerita, kebiasaan. Satu ritual kecil sehari cukup untuk dewa kecil. Altar-Keeper bisa melihat dewa di semua tahap dan mengangkat dewa dari Dim kembali ke Faint.
-- **Harga**: setiap ritual mengingat membuat Nadia lebih mudah dilupakan orang. **Akumulatif dan permanen sampai dibalik ritual kolektif.**
+- **Harga (keputusan 1 Jan 2027)**: dua sisi satu mekanisme. Ritual memindahkan ingatan domain dewa ke Nadia; ingatan itu menggeser ingatan pribadi Nadia keluar (nama, wajah, rasa) dan sekaligus membuatnya lebih mudah dilupakan orang. **Akumulatif, dan hanya dibalik ritual kolektif bab 14** saat orang/dewa mengingat Nadia bersama.
 - **Siapa yang bisa memakai**: satu Altar-Keeper per generasi. Orang biasa hanya melihat dewa Radiant, itu pun samar.
 - **Tidak bisa**:
-  - mengembalikan dewa yang sudah **Gone**
+  - mengembalikan dewa yang sudah **Gone** — final. Yang bisa dipanen Divisi Panen hanya sisa energi domain mati; gema di guci Gone bukan dewa hidup, dan domain penerus bukan kebangkitan yang Gone
   - menghidupkan domain yang sudah mati
   - memaksa orang percaya
   - menyimpan dewa dalam guci tanpa persetujuan dewa itu — inilah sebabnya bab 14 harus sukarela
 - **Tahap pemudaran**: Radiant → Faint → Dim → Ghost → Gone. Ghost = kehilangan kesadaran diri, menggumamkan nama domainnya berulang. Gone = domain mati; realitas berubah, orang tidak sadar, hanya merasa ada yang hilang.
 - **Guci**: memperlambat pemudaran ke hampir nol; dewa tidur di dalamnya. Pecah = dewa keluar, pemudaran jalan normal. Satu guci satu dewa.
-- **Sudah didemonstrasikan**: bab 2 (ritual pertama), bab 3 (Gone + domain mati), bab 10 (9 ritual sekaligus), bab 14 (ritual kolektif membalik harga).
+- **Sudah didemonstrasikan**: bab 2 (ritual pertama), bab 3 (Gone + domain mati), bab 10 (9 ritual sekaligus), bab 14 (ritual kolektif membalik harga). Kecil Radiant sejak bab 10 tetap fasih dan solid; transparan/bertitik hanya tahap Faint ke bawah atau sebab eksplisit. Kecil pernah disita/dibawa ke menara, bukan tinggal di sana. Altar-Keeper aktif satu per generasi; yang lain adalah pendahulu/catatan.
 
 ## Timeline
 
@@ -167,7 +175,7 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 
 ## Aturan gaya novel ini
 
-- POV: orang ketiga terbatas, **selalu Nadia**. Tidak pernah berpindah.
+- POV: orang ketiga terbatas, **Nadia sebagai jangkar**. Interlude terbatas saksi domain/Tuan Lupa boleh, ditandai `---`, tidak membuka fakta yang merusak urutan siapa-tahu-apa.
 - Judul bab dalam bahasa Inggris; prosa bahasa Indonesia. Konsisten di 15 bab — pertahankan.
 - Istilah skill dibiarkan Inggris: *jar*, *fading*, *Altar-Keeper*, *domain*, Radiant/Faint/Dim/Ghost/Gone.
 - Humor kering di adegan santai; kalimat memendek tajam saat tegang.
@@ -182,3 +190,13 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 | Guci tanpa label | pertama muncul bab 13 | sudah disebut sejak bab 2, dipakai bab 14 | bab |
 
 Penemuan guci tanpa label terjadi lebih awal daripada rencana; bab 13 dipakai untuk infiltrasi gudang. Alurnya tetap utuh — jangan disamakan paksa dengan README.
+
+## Keputusan kanon 1 Januari 2027
+
+Delapan sisa audit diputuskan Alfia atas penyerahan plain: harga ritual dua
+sisi satu mekanisme; guci tanpa label kosong bersigil lingkaran utuh
+(guci kecil dua cincin bab 12–13 satu-satunya pengecualian, percobaan gagal
+Rukmini); POV Nadia jangkar dengan interlude terbatas; siapa-tahu-apa
+mengikuti tabel di atas; Gone final; Wasesa dan nama/dewa latar dicatat
+sebagai kanon; Kecil Radiant fasih/solid; simile diturunkan lewat putaran
+pengurangan dan suara tokoh dibedakan.

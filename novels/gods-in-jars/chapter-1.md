@@ -9,7 +9,7 @@ Sayangnya, Nadia tidak tahu itu. Belum.
 
 ---
 
-Mobilnya — sebuah Avanza abu-abu yang sudah berusia dua belas tahun dan bergetar seperti akan copot setiap kali melewati polisi tidur — berhenti di depan toko yang tujuannya. Nadia mematikan mesin, dan untuk beberapa detik ia hanya duduk di sana, menatap bangunan di depannya.
+Mobilnya — sebuah Avanza abu-abu yang sudah berusia dua belas tahun dan bergetar keras setiap kali melewati polisi tidur — berhenti di depan toko yang tujuannya. Nadia mematikan mesin, dan untuk beberapa detik ia hanya duduk di sana, menatap bangunan di depannya.
 
 Toko Guci Malam.
 
@@ -19,7 +19,7 @@ Papan namanya miring, kayunya lapuk, huruf-huruf yang dulu dicat emas sekarang h
 
 Ia tidak pernah menyukai toko ini. Sebagai anak-anak, ia ingat neneknya memaksanya duduk di lantai toko sementara nenek berbicara dengan guci-guci itu — benar-benar berbicara, seperti guci itu bisa mendengar. Nadia kecil mengira neneknya gila. Nadia remaja mengira neneknya menderita demensia dini. Nadia dewasa — yang baru saja di-PHK dari perusahaan aplikasi dan kembali ke Kota Tua dengan dua koper dan satu ponsel yang tinggal 12% baterai — tidak tahu lagi harus mengira apa.
 
-Yang ia tahu: neneknya, Rukmini, sudah meninggal tiga hari lalu. Dan surat wasiatnya — yang dibacakan oleh seorang notaris dengan wajah seperti orang yang baru saja mencium bau busuk — menyerahkan seluruh isi toko ini kepada Nadia.
+Yang ia tahu: neneknya, Rukmini, sudah meninggal tiga hari lalu. Dan surat wasiatnya — yang dibacakan oleh seorang notaris berwajah masam — menyerahkan seluruh isi toko ini kepada Nadia.
 
 "Satu-satunya cucu," kata notaris itu, "dan satu-satunya yang bisa melihat."
 
@@ -33,7 +33,7 @@ Sebelum Nadia memasukkannya ke lubang kunci, ia berhenti. Menatap papan nama yan
 
 *Nenek. Aku di sini lagi.*
 
-Kilas balik itu datang tanpa izin. Bukan mimpi, bukan halusinasi — lebih seperti memori yang terlalu jelas, seperti foto yang dicetak terlalu tajam hingga sudut-sudutnya terasa nyata. Nadia kecil — tujuh tahun, dengan dua kuncir kuda yang tidak rapi dan kaus merah yang berlubang di siku — duduk di lantai toko dengan kaki disilangkan. Gambarnya di buku bekas waktu itu: rumah dengan atap segitiga, dan di atap itu, dua titik besar yang diwarnai biru.
+Kilas balik itu datang tanpa izin. Bukan mimpi, bukan halusinasi. Ingatan itu terlalu jelas; sudut-sudutnya terasa nyata. Nadia kecil — tujuh tahun, dengan dua kuncir kuda yang tidak rapi dan kaus merah yang berlubang di siku — duduk di lantai toko dengan kaki disilangkan. Gambarnya di buku bekas waktu itu: rumah dengan atap segitiga, dan di atap itu, dua titik besar yang diwarnai biru.
 
 "Nenek, ini gambar apa?" tanya Nadia kecil, menunjuk dua titik biru itu.
 
@@ -45,7 +45,7 @@ Kilas balik itu datang tanpa izin. Bukan mimpi, bukan halusinasi — lebih seper
 
 Nadia kecil mengerjap. "Nenek ngomong apa?"
 
-Neneknya tersenyum — senyum yang sama yang Nadia lihat di foto-foto lama, senyum yang selalu terlihat seperti menyimpan rahasia. "Ngomong tentang hujan, Nak. Hujan dan hal-hal kecil yang terjadi setelah hujan berhenti."
+Neneknya tersenyum — senyum yang sama yang Nadia lihat di foto-foto lama, senyum yang menyimpan rahasia. "Ngomong tentang hujan, Nak. Hujan dan hal-hal kecil yang terjadi setelah hujan berhenti."
 
 "Apa yang terjadi setelah hujan berhenti?"
 
@@ -75,7 +75,7 @@ Nadia menutup hidungnya dengan kerah kemejanya, melangkah masuk, dan menyalakan 
 
 Lampu itu — satu bohlam tunggal di tengah langit-langit yang tinggi — menyala dengan suara *krak* yang basah, lalu memancarkan cahaya kuning yang nyaris tidak cukup untuk menerangi separuh ruangan. Di cahaya itu, Nadia melihat toko untuk pertama kalinya sebagai orang dewasa.
 
-Rak-rak kayu jati yang hitam karena usia, penuh guci. Tidak ada label harga. Tidak ada katalog. Hanya guci-guci itu, berjajar rapat, seperti pasukan yang menunggu komando. Di sudut, sebuah meja kecil dengan buku catatan yang sudah menguning dan sebuah cangkir yang isinya sudah mengering menjadi sesuatu yang tidak bisa diidentifikasi. Di belakang meja, tirai kain beludru merah yang sudah lusuh, menutupi pintu ke ruang belakang.
+Rak-rak kayu jati yang hitam karena usia, penuh guci. Tidak ada label harga. Tidak ada katalog. Hanya guci-guci itu, berjajar rapat. Di sudut, sebuah meja kecil dengan buku catatan yang sudah menguning dan sebuah cangkir yang isinya sudah mengering menjadi sesuatu yang tidak bisa diidentifikasi. Di belakang meja, tirai kain beludru merah yang sudah lusuh, menutupi pintu ke ruang belakang.
 
 Nadia berjalan ke meja itu, menyentuh buku catatannya. Sampulnya kulit, tidak ada judul. Ia membukanya — halaman pertama penuh dengan tulisan tangan neneknya, rapi dan miring ke kanan, dengan tinta biru yang sudah memudar.
 
@@ -113,7 +113,7 @@ Nadia menatap guci itu. Guci itu menatapnya kembali — maksudnya, guci itu tida
 
 Guci itu bergeser lagi. Dua sentimeter kali ini. Dan dari dalamnya, terdengar suara.
 
-Bukan suara dari mulut manusia. Lebih seperti dengungan — rendah, panjang, seperti kulkas yang menyala di kamar kosong. Tapi dengungan itu punya irama. Naik. Turun. Naik. Turun.
+Bukan suara dari mulut manusia. Dengungan. Rendah, panjang. Tapi dengungan itu punya irama. Naik. Turun. Naik. Turun.
 
 Seperti napas.
 
@@ -121,7 +121,7 @@ Nadia mengambil langkah mundur. Tumitnya menyentuh ambang pintu. "Oke," katanya,
 
 Dengungan itu berhenti.
 
-Dan dari dalam guci, sebuah suara — kecil, serak, seperti anak kecil yang baru bangun dari mimpi buruk — berkata:
+Dan dari dalam guci, sebuah suara kecil dan serak berkata:
 
 "Kau bisa mendengarku?"
 
@@ -135,7 +135,7 @@ Nadia menelan ludah. "G-guci itu... ngomong?"
 
 "Jangan keluar," kata Nadia cepat. "Tetaplah di dalam. Aku akan... aku akan pergi. Aku akan lupa semua ini. Ini cuma mimpi buruk karena aku terlalu lelah. Aku akan—"
 
-"Kalau kau pergi," kata suara itu, dengan nada yang tidak mengancam, hanya sedih, "aku akan terus di sini. Sendirian. Seperti tiga puluh tahun terakhir. Tidak ada yang mendengarku. Tidak ada yang melihatku. Hanya nenekmu yang sesekali datang, membacakan cerita untukku, menyalakan dupa..."
+"Kalau kau pergi," kata suara itu, dengan nada yang tidak mengancam, hanya sedih, "aku akan terus di sini. Sendirian. Begitu terus, tiga puluh tahun terakhir. Tidak ada yang mendengarku. Tidak ada yang melihatku. Hanya nenekmu yang sesekali datang, membacakan cerita untukku, menyalakan dupa..."
 
 Nadia berhenti.
 
@@ -207,7 +207,7 @@ Nadia mengerjap. "Dewa?"
 
 Nadia menggeleng pelan. "Ini terlalu banyak. Aku baru saja di-PHK. Aku baru saja kehilangan nenekku. Aku tidak sanggup... aku tidak sanggup menghadapi ini sekarang."
 
-"Kau tidak harus menghadapi apa pun sekarang," kata Kecil. "Kau bisa pergi. Aku tidak akan menghentikanmu. Tapi kalau kau pergi..." Ia menatap tangannya sendiri — tangan kecil yang hampir transparan di ujung-ujungnya, seperti kabut yang mulai memudar. "Kalau kau pergi, aku akan terus memudar. Seperti tiga puluh tahun terakhir. Sampai suatu hari, tidak ada yang tersisa."
+"Kau tidak harus menghadapi apa pun sekarang," kata Kecil. "Kau bisa pergi. Aku tidak akan menghentikanmu. Tapi kalau kau pergi..." Ia menatap tangannya sendiri — tangan kecil yang hampir transparan di ujung-ujungnya, bertitik-titik cahaya pudar. "Kalau kau pergi, aku akan terus memudar. Sama dengan tiga puluh tahun terakhir. Sampai suatu hari, tidak ada yang tersisa."
 
 Nadia menatap ujung jari Kecil yang tembus pandang itu. "Memudar?"
 
@@ -233,7 +233,7 @@ Halaman-halaman berikutnya berisi daftar. Bukan daftar harga. Daftar nama.
 > *Dewa Kaus Kaki Hilang — Dim. Ritual: cerita mesin cuci. Terakhir dibangunkan: 17 November.*
 > *Dewa Antrian — Faint. Ritual: cerita orang yang menunggu. Terakhir dibangunkan: 9 Oktober.*
 
-Dan seterusnya. Puluhan entri. Puluhan dewa, masing-masing dengan ritualnya sendiri, masing-masing dengan tanggal terakhir kali ia dibangunkan. Di margin halaman terakhir, tulisan neneknya berubah — lebih cepat, lebih tergesa-gesa, seperti ditulis dalam keadaan buru-buru:
+Dan seterusnya. Puluhan entri. Puluhan dewa, masing-masing dengan ritualnya sendiri, masing-masing dengan tanggal terakhir kali ia dibangunkan. Di margin halaman terakhir, tulisan neneknya berubah — lebih cepat, tergesa-gesa:
 
 > *Mereka mulai padam. Satu per satu. Aku tidak bisa menyelamatkan mereka semua. Tapi ada satu yang harus kau waspadai, penerusku — bukan dewa-dewa ini. Sesuatu yang lebih tua. Sesuatu yang pernah kusimpan dan kabur. Namanya...*
 
@@ -271,7 +271,7 @@ Kecil menatapnya lama. Lalu ia berdiri — dan untuk pertama kalinya Nadia melih
 
 Nadia mengikuti Kecil ke rak pertama — paling atas, paling dekat langit-langit. Di sana, guci-guci kecil yang muat di telapak tangan berjajar, masing-masing dengan sigil lingkaran yang terukir di tubuhnya. Sigilnya utuh — tidak ada yang retak, tidak ada yang pudar, kecuali warnanya yang sudah tua.
 
-"Ini rak para dewa yang paling tua," kata Kecil, menunjuk guci setinggi jari kelingking dengan permukaan yang halus seperti batu yang disentuh ribuan tangan. "Dewa Embun Pagi. Dia Radiant — dulu, setiap pagi di Kota Tua ada embun yang jatuh di jemuran dan membuat orang bangun lebih awal untuk mengangkat jemuran. Sekarang orang pakai mesin pengering. Dia masih hidup, tapi kurus."
+"Ini rak para dewa yang paling tua," kata Kecil, menunjuk guci setinggi jari kelingking dengan permukaan yang halus. "Dewa Embun Pagi. Dia Radiant — dulu, setiap pagi di Kota Tua ada embun yang jatuh di jemuran dan membuat orang bangun lebih awal untuk mengangkat jemuran. Sekarang orang pakai mesin pengering. Dia masih hidup, tapi kurus."
 
 Nadia menyentuh guci itu. Di bawah jarinya, ada getaran — sangat pelan, seperti denyut nadi yang hampir tidak ada.
 
@@ -281,25 +281,25 @@ Nadia menyentuh guci itu. Di bawah jarinya, ada getaran — sangat pelan, sepert
 
 Nadia melangkah ke guci berikutnya. Setiap guci berbeda — ada yang dingin, ada yang hangat, ada yang bergetar, ada yang diam. Dan setiap guci, kata Kecil, menyimpan satu dewa yang mengurus satu hal kecil di dunia: ember yang bocor, jalan yang licin saat habis hujan, suara decitan pintu yang sudah lama tidak diminyaki, nyamuk yang berdengung di telinga tepat saat orang mau tidur.
 
-Rak kedua: guci yang lebih besar, dengan ukiran yang lebih rumit. "Dewa-dewa sehari-hari," kata Kecil. "Ini dewa suara ibu yang memanggil dari jauh. Ini dewa bau pesisir yang kadang tercium di tengah kota. Ini dewa rasa lapar jam sepuluh malam." Ia berhenti di depan guci yang permukaannya penuh ukiran seperti jaring laba-laba. "Ini Dewa Kaus Kaki Hilang. Dia Dim. Dia bicara tentang mesin cuci yang sudah tidak pernah dijalankan orang."
+Rak kedua: guci yang lebih besar, dengan ukiran yang lebih rumit. "Dewa-dewa sehari-hari," kata Kecil. "Ini dewa suara ibu yang memanggil dari jauh. Ini dewa bau pesisir yang kadang tercium di tengah kota. Ini dewa rasa lapar jam sepuluh malam." Ia berhenti di depan guci yang permukaannya penuh ukiran rapat. "Ini Dewa Kaus Kaki Hilang. Dia Dim. Dia bicara tentang mesin cuci yang sudah tidak pernah dijalankan orang."
 
 Nadia menyentuh guci itu. Dingin. Tapi ada getaran di bawah jarinya — lebih lemah dari yang di rak pertama.
 
 Rak ketiga: guci Kecil sendiri, yang sudah terbuka. Di lantai di depannya, bekas kaki kecil yang basah — jejak yang perlahan menguap ke udara.
 
-Rak keempat: guci-guci besar, dengan sigil yang lebih dalam dan tanah liat yang lebih gelap. "Dewa-dewa domain besar," kata Kecil. "Dewa Pasar Malam. Dewa Antrian. Dewa Hujan yang Tidak Jadi Turun." Ia menunjuk guci yang paling besar di rak itu, yang permukaannya bergaris-garis seperti peta. "Dewa Pasar Malam Faint. Dia bilang, 'Stan tahu, stan lupa.' Dia menghilang sedikit demi sedikit setiap kali satu stan tutup."
+Rak keempat: guci-guci besar, dengan sigil yang lebih dalam dan tanah liat yang lebih gelap. "Dewa-dewa domain besar," kata Kecil. "Dewa Pasar Malam. Dewa Antrian. Dewa Hujan yang Tidak Jadi Turun." Ia menunjuk guci yang paling besar di rak itu, yang permukaannya bergaris-garis. "Dewa Pasar Malam Faint. Dia bilang, 'Stan tahu, stan lupa.' Dia menghilang sedikit demi sedikit setiap kali satu stan tutup."
 
 Nadia menghitung. Satu. Dua. Tiga. Empat. Lima. Enam. Tujuh. Di rak keempat saja ada tujuh dewa. Di setiap rak, setidaknya ada sembilan. Empat puluh tujuh — Kecil tidak berbohong.
 
-Rak kelima, di paling belakang, dekat tirai beludru merah. Di sini, guci-guci lebih gelap, lebih besar, lebih berat. Bau tanah liatnya lebih tebal — seperti tanah yang baru dibalik setelah hujan. "Dewa-dewa yang hampir Gone," kata Kecil, suaranya lebih pelan. "Dewa Tetes Air dari Keran yang Bocor. Dewa Lantai Rumah yang Berdecit. Dewa Bau Hujan Pertama Musim." Ia menunjuk guci hitam besar, lebih besar dari yang lain, dengan permukaan yang halus dan dingin, seperti batu yang sudah disentuh ribuan tangan. "Dan yang ini... aku tidak tahu siapa."
+Rak kelima, di paling belakang, dekat tirai beludru merah. Di sini, guci-guci lebih gelap, lebih besar, lebih berat. Bau tanah liatnya lebih tebal. "Dewa-dewa yang hampir Gone," kata Kecil, suaranya lebih pelan. "Dewa Tetes Air dari Keran yang Bocor. Dewa Lantai Rumah yang Berdecit. Dewa Bau Hujan Pertama Musim." Ia menunjuk guci hitam besar, lebih besar dari yang lain, permukaannya halus dan dingin. "Dan yang ini... aku tidak tahu siapa."
 
-Nadia menyentuh guci itu. Bukan getaran. Bukan dengungan. Kekosongan. Seperti guci yang sudah lama kosong, tapi masih menyimpan bentuk sesuatu yang pernah ada di dalamnya.
+Nadia menyentuh guci itu. Guci tanpa label itu kosong — benar-benar kosong. Di tubuhnya, sigil lingkaran utuh menyala redup, tidak putus di satu titik pun. Retak rambut hanya merambat di tanah liat luarnya; sigilnya tetap utuh. Di bawah telapak Nadia ada denyut pelan dari sigil itu, naik-turun teratur sampai terasa bernapas. Bukan isi. Bukan suara. Hanya denyut sigil pada guci yang kosong.
 
 "Siapa ini?" tanya Nadia.
 
 Kecil diam lama. "Aku tidak tahu," katanya akhirnya. "Nenekmu tidak pernah membukanya di depanku. Dia hanya membukanya sekali — di malam yang aku tidak boleh ingat." Suaranya lebih pelan. "Tapi aku ingat satu hal: bau tinta merah. Banyak."
 
-Nadia menatap guci itu. Hitam. Besar. Kosong. Di permukaannya ada bekas goresan — seperti seseorang pernah menggaruk dengan keras, lalu berhenti.
+Nadia menatap guci itu. Hitam. Besar. Kosong. Di tanah liat luarnya ada bekas goresan keras yang berhenti di tengah, jauh dari sigilnya.
 
 Ia memutuskan untuk tidak bertanya lagi sekarang. Ada cukup banyak misteri untuk satu hari.
 
@@ -318,11 +318,11 @@ Kecil membawanya kembali ke meja. Di sana, buku catatan Rukmini menunggu, dengan
 
 Di bawah daftar itu, satu catatan yang lebih kecil:
 
-> *Harga: setiap ritual mengingat, satu ingatan. Akumulatif. Jangan lupa menulis apa yang hilang.*
+> *Harga: ritual memindahkan ingatan domain dewa ke kepalamu, dan ingatan pribadimu tergeser keluar untuk memberi tempat. Satu ritual, satu ingatan hilang. Makin sering, makin mudah pula orang lain melupakanmu. Akumulatif. Jangan lupa menulis apa yang hilang.*
 
-Nadia membaca dua kali. Tiga kali. Lalu ia melihat bahwa di bawah halaman ini, ada halaman lain yang lebih tipis, yang diselipkan longgar — bukan bagian dari buku catatan, tapi seperti amplop yang dilipat.
+Nadia membaca dua kali. Tiga kali. Lalu ia melihat bahwa di bawah halaman ini, ada halaman lain yang lebih tipis, yang diselipkan longgar, bukan bagian dari buku catatan.
 
-Nadia membukanya. Di dalamnya: selembar kertas tua, dengan tulisan tangan Rukmini yang lebih pelan dari biasanya, seperti ditulis dalam keadaan miring:
+Nadia membukanya. Di dalamnya: selembar kertas tua, dengan tulisan tangan Rukmini yang lebih pelan dari biasanya:
 
 > *Untuk Nadia.*
 >
@@ -330,7 +330,7 @@ Nadia membukanya. Di dalamnya: selembar kertas tua, dengan tulisan tangan Rukmin
 >
 > *Aku tidak akan minta maaf. Karena ini bukan salah siapa-siapa. Ini cuma tugas yang harus diteruskan.*
 >
-> *Tapi ada satu hal yang aku ingin kau tahu: tugas ini berat. Lebih berat dari pekerjaan mana pun yang pernah kau lakukan. Setiap kali kau menyelamatkan satu dewa, kau kehilangan satu ingatan. Dan tidak ada yang bisa memberitahumu ingatan apa yang akan diambil. Bisa nama. Bisa wajah. Bisa suara. Bisa sesuatu yang lebih kecil — bau kopi, rasa kue, warna langit pagi.*
+> *Tapi ada satu hal yang aku ingin kau tahu: tugas ini berat. Lebih berat dari pekerjaan mana pun yang pernah kau lakukan. Setiap kali kau menyelamatkan satu dewa, ingatan domainnya masuk ke kepalamu — dan satu ingatan pribadimu tergeser keluar. Bukan dua harga. Satu mekanisme yang sama. Sisi lainnya: orang-orang akan makin mudah melupakanmu, seolah kau ikut memudar bersama mereka. Dan tidak ada yang bisa memberitahumu ingatan apa yang akan diambil. Bisa nama. Bisa wajah. Bisa suara. Bisa sesuatu yang lebih kecil — bau kopi, rasa kue, warna langit pagi.*
 >
 > *Jangan berhenti menulis. Tulis apa yang hilang setiap kali kau melakukan ritual. Supaya kalau kau lupa, ada catatannya.*
 >
@@ -364,7 +364,7 @@ Nadia menatap buku catatan di tangan. Empat puluh tujuh dewa. Empat puluh tujuh 
 
 "Aku bisa langsung besok pagi dipecat," kata Nadia pada dirinya sendiri. "Atau aku bisa langsung besok pagi gila. Pilih satu."
 
-Tapi di dalam dadanya, ada sesuatu yang lebih kuat dari pilihan itu. Sesuatu yang seperti memori: bau dupa waktu kecil, suara nenek membacakan cerita tentang hujan, tangan keriput yang mengelus kepalanya. Sesuatu yang tidak bisa dihapus oleh pekerjaan yang hilang atau kewarasan yang goyah.
+Tapi di dalam dadanya, ada sesuatu yang lebih kuat dari pilihan itu. Sesuatu yang nyata: bau dupa waktu kecil, suara nenek membacakan cerita tentang hujan, tangan keriput yang mengelus kepalanya. Sesuatu yang tidak bisa dihapus oleh pekerjaan yang hilang atau kewarasan yang goyah.
 
 "Kalau aku tinggal malam ini," kata Nadia, "aku butuh selimut. Dan aku butuh kamarmu yang mana?"
 
@@ -378,7 +378,7 @@ Nadia menatap bocah itu. Bocah yang terlalu tua untuk usianya, terlalu rapuh unt
 
 "Aku akan tinggal."
 
-Kecil tidak langsung menjawab. Ia menatap Nadia dengan mata biru dan mata abu-abunya — yang satu langit setelah hujan, yang satu awan yang tidak jadi turun. Lalu ia mengangguk pelan, seperti menerima sesuatu yang sudah lama ditunggu.
+Kecil tidak langsung menjawab. Ia menatap Nadia dengan mata biru dan mata abu-abunya — yang satu langit setelah hujan, yang satu awan yang tidak jadi turun. Lalu ia mengangguk pelan.
 
 "Besok pagi," kata Kecil, "aku akan membangunkanmu sebelum matahari terbit. Kita harus buka toko sebelum Kota Tua bangun. Nenekmu selalu bilang: 'Dewa yang tidak bangun pagi, sudah telat satu keyakinan.'"
 
@@ -392,7 +392,7 @@ Malam itu, Nadia tidak pergi.
 
 Ia berjalan ke ruang belakang, ke kamar neneknya yang masih berbau minyak kayu putih dan dupa. Kasur single di sudut, dengan sprei bunga-bunga yang sudah pudar. Selimut wol yang dilipat rapi di kursi. Di dinding, foto Rukmini waktu muda — hitam-putih, dengan senyum yang sama dengan yang Nadia ingat, dan di samping foto itu, foto Nadia kecil dengan dua kuncir kuda yang tidak rapi.
 
-Nadia berbaring di kasur itu. Di sebelahnya, di lantai, Kecil duduk — bukan di kasur, di lantai, seperti kebiasaan dewa yang tidak pernah merasa benar-benar punya rumah. Tubuhnya berkedip lagi, tapi lebih pelan.
+Nadia berbaring di kasur itu. Di sebelahnya, di lantai, Kecil duduk di lantai, bukan di kasur. Dewa tidak pernah merasa benar-benar punya rumah. Tubuhnya berkedip lagi, tapi lebih pelan.
 
 "Kecil," kata Nadia, sebelum matanya terpejam.
 
@@ -400,17 +400,17 @@ Nadia berbaring di kasur itu. Di sebelahnya, di lantai, Kecil duduk — bukan di
 
 "Apa itu 'memudar' terasa sakit?"
 
-Kecil terdiam. Lama. Lalu: "Tidak. Yang terasa sakit adalah yang tersisa setelah memudar. Seperti... seperti ketika hujan berhenti, dan semua orang masuk ke dalam rumah, dan jalan jadi sepi, dan tidak ada lagi yang tersenyum. Aku tidak sakit karena memudar. Aku sakit karena tidak ada yang tersenyum lagi."
+Kecil terdiam. Lama. Lalu: "Tidak. Yang sakit itu sisanya, sesudah memudar. Hujan berhenti, semua orang masuk rumah, jalan sepi, tidak ada yang tersenyum lagi. Payungnya ditutup, Nadia. Ditinggal di pojok, masih basah. Aku tidak sakit karena memudar. Aku sakit karena tidak ada yang tersenyum lagi."
 
 Nadia menatap langit-langit yang retak. "Aku tidak akan membuatmu berhenti memudar malam ini. Aku belum belajar. Tapi besok..."
 
-"Besok kita belajar," kata Kecil. "Pelan-pelan. Seperti nenekmu dulu."
+"Besok kita belajar," kata Kecil. "Pelan-pelan. Nenekmu juga mulai dari retak yang paling kecil."
 
 "Dia pernah bilang apa padamu? Tentang apa yang akan terjadi padaku?"
 
 Kecil tersenyum. "Dia bilang: 'Kecil, kalau aku sudah pergi, Nadia akan datang. Dia akan marah. Dia akan bingung. Dia akan mencoba lari. Tapi dia akan kembali. Karena dia anak cucuku, dan anak cucuku selalu kembali.'"
 
-Nadia merasakan sesuatu di matanya. Panas. Seperti sesuatu yang mencoba keluar tapi belum boleh.
+Nadia merasakan sesuatu di matanya. Panas.
 
 "Dan kalau dia tidak kembali?"
 

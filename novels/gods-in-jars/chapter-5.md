@@ -37,19 +37,19 @@ Lobi klinik itu dingin.
 
 Bukan dingin secara harfiah — pendingin ruangannya menyala, AC sentral berdesis pelan — tapi dingin secara... perasaan. Semua permukaan putih, semua kursi metalik, semua resepsionis dengan senyum yang sempurna. Tidak ada warna. Tidak ada foto. Tidak ada satu pun benda yang bisa diingat.
 
-Nadia menatap sekeliling. Tidak seperti toko neneknya — yang penuh dengungan guci, bau dupa, dan debu yang berputar di udara — ruangan ini bersih sampai ke sudut-sudutnya. Bau pembersih lantai yang steril menempel di hidung, tipis dan menusuk. Di dinding, tidak ada lukisan, tidak ada pigura, tidak ada kalender. Seperti sebuah ruangan yang dengan sengaja menolak untuk menyimpan apa pun.
+Nadia menatap sekeliling. Berbeda dengan toko neneknya yang penuh dengungan guci, bau dupa, dan debu, ruangan ini bersih sampai ke sudut-sudutnya. Bau pembersih lantai yang steril menempel di hidung, tipis dan menusuk. Di dinding, tidak ada lukisan, tidak ada pigura, tidak ada kalender. Ruangan itu menolak menyimpan apa pun.
 
-Lantai marmernya memantulkan langkah mereka seperti cermin yang tidak pernah kusam. Di belakang resepsionis, ada jam dinding — satu-satunya benda di ruangan itu yang bergerak. Jarumnya bergerak dengan sempurna, presisi, tanpa suara. Nadia menatapnya beberapa saat. Di toko neneknya, jam dinding itu berdetak tidak teratur, seperti jantung yang sakit. Jam ini berbeda. Jam ini berdetak seperti... tidak punya perasaan sama sekali.
+Lantai marmernya memantulkan langkah mereka seperti cermin yang tidak pernah kusam. Di belakang resepsionis, ada jam dinding — satu-satunya benda di ruangan itu yang bergerak. Jarumnya bergerak dengan sempurna, presisi, tanpa suara. Nadia menatapnya beberapa saat. Di toko neneknya, jam dinding itu berdetak tidak teratur, seperti jantung yang sakit. Jam ini berbeda. Jam ini berdetak presisi. Tanpa perasaan sama sekali.
 
 "Itu bukan desain," bisik Genta, seolah membaca pikirannya. "Itu kebijakan. Aku pernah mewawancarai mantan karyawan Lupa Corp. Katanya, semua benda yang bisa mengingatkan orang pada sesuatu — foto, hadiah, bahkan piala — dilarang di area pasien. 'Klinik ini bukan untuk mengingat,' kata aturannya. 'Klinik ini untuk melepaskan.'"
 
 "Melepaskan," ulang Nadia pelan. Kata itu terasa tidak enak di lidahnya. Di toko neneknya, melepaskan berarti membiarkan dewa mati.
 
-Di ruang tunggu, ada tiga orang yang duduk menunggu. Seorang perempuan muda dengan mata sembab, menggenggam tas tangannya erat-erat seperti memegang sesuatu yang terakhir kali ia pegang. Seorang pria tua yang menatap lantai tanpa berkedip. Seorang anak perempuan — mungkin delapan belas tahun — yang menatap ponselnya, tapi tidak benar-benar melihatnya. Tidak ada yang berbicara. Tidak ada yang saling menatap. Mereka duduk di kursi metalik itu seperti tiga pulau yang saling menjauh.
+Di ruang tunggu, ada tiga orang yang duduk menunggu. Seorang perempuan muda dengan mata sembab, menggenggam tas tangannya erat-erat. Seorang pria tua yang menatap lantai tanpa berkedip. Seorang anak perempuan — mungkin delapan belas tahun — yang menatap ponselnya, tapi tidak benar-benar melihatnya. Tidak ada yang berbicara. Tidak ada yang saling menatap. Mereka duduk di kursi metalik itu seperti tiga pulau yang saling menjauh.
 
 Nadia merasakan sesuatu yang aneh di dadanya. Di toko, dewa-dewa menunggu dengan dengungan yang lembut — menunggu sesuatu yang bisa menyelamatkan mereka. Di sini, orang-orang menunggu dengan keheningan yang tajam — menunggu sesuatu yang akan mengosongkan mereka.
 
-Dan di antara mereka, Nadia melihat seorang perempuan tua di sudut ruang tunggu. Perempuan itu mengenakan kerudung biru yang lusuh, dan di pangkuannya, ia memeluk sebuah pigura foto — pigura yang ia sembunyikan di balik tasnya, seperti orang yang menyembunyikan sesuatu yang dilarang. Nadia menatap foto itu sekilas: dua orang, tua dan muda, tersenyum di depan sebuah rumah. Perempuan tua itu mencium pigura itu pelan, lalu memasukkannya kembali ke dalam tas, dan menatap lurus ke depan dengan mata yang kosong.
+Dan di antara mereka, Nadia melihat seorang perempuan tua di sudut ruang tunggu. Perempuan itu mengenakan kerudung biru yang lusuh, dan di pangkuannya, ia memeluk sebuah pigura foto — pigura yang ia sembunyikan di balik tasnya. Nadia menatap foto itu sekilas: dua orang, tua dan muda, tersenyum di depan sebuah rumah. Perempuan tua itu mencium pigura itu pelan, lalu memasukkannya kembali ke dalam tas, dan menatap lurus ke depan dengan mata yang kosong.
 
 Nadia tidak bisa berhenti menatapnya. Perempuan tua itu datang ke sini untuk melupakan. Tapi ia membawa foto itu — satu-satunya benda yang bisa mengingatkan — seolah ia belum siap melepaskannya. Seolah ia ingin menyimpan sesuatu yang bisa ia pegang setelah semua ingatannya diambil.
 
@@ -73,7 +73,7 @@ Resepsionis menatap Nadia, lalu menatap Genta, lalu kembali ke Nadia. "Baik. Sil
 
 Genta dan Nadia bertukar pandang. Ada yang tidak beres. Tapi mereka tetap duduk di kursi metalik yang dingin itu, mengisi formulir, dan menunggu.
 
-Formulir itu sendiri aneh. Tidak seperti formulir klinik biasa — yang bertanya tentang riwayat penyakit, alergi, obat-obatan — formulir Lupa Corp hanya bertanya satu hal, diulang-ulang dengan variasi:
+Formulir itu sendiri aneh. Formulir klinik biasa bertanya tentang riwayat penyakit, alergi, obat-obatan. Formulir Lupa Corp hanya bertanya satu hal, diulang-ulang dengan variasi:
 
 *Apa yang ingin Anda lupakan?*
 *Seberapa besar luka itu?*
@@ -81,7 +81,7 @@ Formulir itu sendiri aneh. Tidak seperti formulir klinik biasa — yang bertanya
 
 Nadia menulis jawaban palsu dengan tangan yang stabil: *Pengkhianatan. 7 dari 10. Ya.* Ia tidak tahu mengapa isi formulir itu membuatnya lebih takut daripada semua ruangan putih di gedung ini.
 
-Di sebelahnya, Genta menulis: *Rasa sakit. 8 dari 10. Ya.* Tangannya tidak bergetar. Tapi Nadia melihat ia menulis jawaban itu terlalu cepat, seperti orang yang sudah memikirkan jawabannya sejak lama — seperti orang yang sudah berdiri di depan pintu ini tiga kali.
+Di sebelahnya, Genta menulis: *Rasa sakit. 8 dari 10. Ya.* Tangannya tidak bergetar. Tapi Nadia melihat ia menulis jawaban itu terlalu cepat. Jawaban itu sudah ia pikirkan sejak lama — sejak tiga kali berdiri di depan pintu ini.
 
 ---
 
@@ -93,9 +93,9 @@ Genta menghitung pintu-pintu itu. "Tiga belas." Suaranya serak. "Tiga belas ruan
 
 Nadia mengikuti pandangannya. "Bisa juga mereka tidak punya pilihan."
 
-Di belakang mereka, Dr. Annisa berjalan pelan, memegang tas di satu tangan. Langkahnya berderit di lantai vinil yang bersih dan dingin — bersih seperti rumah sakit, dingin seperti lantai ruang operasi. Di lantai pertama, Nadia pernah mencatat bau semerbak antiseptik yang menyengat hidung, tapi di sini, di lantai dua, bau itu berubah: lebih halus, lebih manis, seperti lilin parfum yang sengaja dibasahi terlalu banyak. Menyengat, tapi tidak secara langsung. Lembut. Seperti sesuatu yang ingin disamarkan.
+Di belakang mereka, Dr. Annisa berjalan pelan, memegang tas di satu tangan. Langkahnya berderit di lantai vinil yang bersih dan dingin. Di lantai pertama, Nadia pernah mencatat bau semerbak antiseptik yang menyengat hidung, tapi di sini, di lantai dua, bau itu berubah: lebih halus, lebih manis, bau lilin parfum yang terlalu banyak. Menyengat, tapi tidak secara langsung. Ada yang ingin disamarkan.
 
-"Genta," bisik Nadia, "jangan bicarakan hal itu seperti itu. Mereka orang."
+"Genta," bisik Nadia, "jangan bicarakan begitu. Mereka orang."
 
 "Ya." Genta menatap pintu-pintu itu. "Tapi ini bukan rumah sakit. Ini... ini pabrik."
 
@@ -111,7 +111,7 @@ Dr. Annisa berhenti di pintu merah — pintu di ujung koridor, yang paling jauh 
 
 "Apa observasi untuk apa?"
 
-"Untuk memastikan mereka tidak ingin kembali." Dr. Annisa memiringkan kepalanya. "Melupakan itu seperti operasi. Tubuh harus belajar hidup tanpa bagian yang dipotong."
+"Untuk memastikan mereka tidak ingin kembali." Dr. Annisa memiringkan kepalanya. "Melupakan itu seperti operasi, Bapak-Ibu. Tubuh Anda belajar hidup tanpa bagian yang dipotong, dan kami mendampingi Anda selama prosesnya."
 
 Nadia menatap pintu merah itu. Dari baliknya, tidak ada suara. Tidak ada dengungan. Tidak ada napas. Hanya keheningan yang sama dengan lobi — keheningan yang dipoles sampai mengkilat.
 
@@ -121,7 +121,7 @@ Nadia menatap pintu merah itu. Dari baliknya, tidak ada suara. Tidak ada dengung
 
 Nadia menatap Dr. Annisa. "Apa yang membuatmu berpikir kami bukan pasien biasa?"
 
-"Karena tidak ada yang datang ke klinik ini untuk melupakan rasa sakit," kata Dr. Annisa. "Mereka datang untuk melupakan diri mereka. Untuk menjadi orang baru. Dan orang-orang seperti itu tidak membawa jurnalis bersama mereka."
+"Karena tidak ada yang datang ke klinik ini untuk melupakan rasa sakit," kata Dr. Annisa. "Mereka datang untuk melupakan diri mereka. Untuk menjadi orang baru. Dan orang begitu tidak membawa jurnalis bersama mereka."
 
 Nadia terdiam. Lalu ia tersenyum — senyum yang dingin. "Baik. Kau pintar."
 
@@ -155,7 +155,7 @@ Rak-rak itu penuh dengan guci.
 
 Bukan guci tanah liat. Guci-guci itu dari stainless steel, dingin, mengkilat, dengan tutup yang dikunci rapat. Dan di setiap tutup, ada sebuah label kecil yang bertuliskan kode angka.
 
-Nadia berjalan mendekat. Di toko neneknya, guci-guci itu hangat — tanah liat yang bernapas, yang bergetar pelan seperti jantung yang tidur. Guci-guci ini tidak. Stainless steel yang dingin dan licin di bawah jarinya, seperti logam yang baru keluar dari freezer. Tidak ada dengungan. Tidak ada getaran. Tidak ada napas.
+Nadia berjalan mendekat. Di toko neneknya, guci-guci itu hangat — tanah liatnya bergetar pelan mengikuti denyut sigilnya, terasa bernapas. Guci-guci ini tidak. Stainless steel yang dingin dan licin di bawah jarinya, seperti logam yang baru keluar dari freezer. Tidak ada dengungan. Tidak ada getaran. Tidak ada napas.
 
 Hanya keheningan yang dipoles sampai mengkilat.
 
@@ -163,7 +163,7 @@ Hanya keheningan yang dipoles sampai mengkilat.
 
 "Panen?" Nadia merasakan sesuatu yang dingin merayap di punggungnya.
 
-"Ya." Dr. Annisa berjalan ke salah satu rak, mengambil satu guci, dan menaruhnya di atas meja. "Setiap pasien yang mengikuti Forgetting Therapy... melepaskan sedikit dari dirinya. Sedikit keyakinan. Sedikit perasaan. Sedikit ingatan yang tidak berguna. Dan kami menampungnya di sini."
+"Ya." Dr. Annisa berjalan ke salah satu rak, mengambil satu guci, dan menaruhnya di atas meja. "Setiap pasien yang mengikuti Forgetting Therapy melepaskan sedikit dari dirinya, dan kami menampung sisanya di sini untuk Anda. Sebagian besar guci ini hanya berisi gema — sisa energi domain yang sudah mati. Bukan dewa hidup. Yang sudah Gone tidak bisa dihidupkan lagi, oleh siapa pun."
 
 Nadia menatap guci itu. Stainless steel. Dingin. Tapi dari balik tutupnya — dari balik kunci yang mengunci rapat itu — ia bisa merasakan sesuatu.
 
@@ -195,7 +195,7 @@ Nadia dan Genta terkunci di dalam ruangan merah.
 
 ---
 
-Alarm masih berbunyi — sirene yang naik turun, merah yang berputar di langit-langit, dan di bawah semua itu, dengung listrik dari pintu baja yang terkunci. Dari balik pintu, mereka mendengar langkah kaki — banyak langkah kaki, terkoordinasi, seperti regu keamanan yang bergerak. Genta menatap Nadia.
+Alarm masih berbunyi — sirene yang naik turun, merah yang berputar di langit-langit, dan di bawah semua itu, dengung listrik dari pintu baja yang terkunci. Dari balik pintu, mereka mendengar langkah kaki — banyak, terkoordinasi. Genta menatap Nadia.
 
 "Ada rencana cadangan?"
 
@@ -207,7 +207,7 @@ Alarm masih berbunyi — sirene yang naik turun, merah yang berputar di langit-l
 
 "Yah, kita salah pikir."
 
-Nadia menatap guci-guci stainless di rak. Tujuh belas guci. Tujuh belas makhluk yang terjebak di dalam baja dingin, lemah, menunggu untuk dilupakan. Ia menarik napas — udara ruangan itu terasa seperti logam, dingin dan tajam di tenggorokan — lalu ia berjalan ke rak terdekat dan mulai menghitung dalam hati.
+Nadia menatap guci-guci stainless di rak. Tujuh belas guci. Tujuh belas makhluk yang terjebak di dalam baja dingin, lemah, menunggu untuk dilupakan. Ia menarik napas — udara ruangan itu terasa logam, dingin dan tajam di tenggorokan — lalu ia berjalan ke rak terdekat dan mulai menghitung dalam hati.
 
 "Genta," kata Nadia. "Bisakah kau membuka guci itu?"
 
@@ -231,7 +231,7 @@ Untuk beberapa detik, tidak ada yang terjadi. Hanya dengungan alarm yang terus m
 
 Dan dari dalam guci itu, sesuatu muncul.
 
-Sesuatu itu berwarna biru muda, lembut, seperti tumpukan kain wol yang tidak berbentuk. Ia bergoyang pelan, lemah, seperti bayi yang baru lahir. Ketika Genta dan Nadia mendekat, ia membuka sesuatu yang mungkin adalah matanya — dua titik hitam kecil di tengah tumpukan biru.
+Sesuatu itu berwarna biru muda, lembut, tidak berbentuk. Ia bergoyang pelan, lemah, seperti bayi yang baru lahir. Ketika Genta dan Nadia mendekat, ia membuka sesuatu yang mungkin adalah matanya — dua titik hitam kecil di tengah tumpukan biru.
 
 "Siapa... siapa kalian?" bisik sesuatu itu, dengan suara yang kecil, yang bingung, yang putus asa.
 
@@ -259,11 +259,11 @@ Nadia mengangkat tangan, menyentuh tumpukan biru itu. Sentuhan itu lemah — sep
 
 Nadia menutup mata. Tapi Genta tidak.
 
-Genta menatap tangannya yang masih menyentuh tumpukan biru itu — dan untuk pertama kalinya dalam dua puluh enam tahun hidupnya, ia merasakan sesuatu yang tidak bisa ia namakan. Bukan memori. Bukan ingatan. Dia yang bisa mengingat setiap buku yang pernah ia baca, setiap percakapan yang pernah ia dengar, setiap wajah yang pernah ia lihat — dan sekarang, di telapak tangannya, ada sesuatu yang *melawan* untuk diingat. Ia tidak punya nama. Ia tidak punya wajah. Ia hanya punya kehadiran — seperti udara di ruangan kosong, seperti suara gemerisik kertas di tengah malam.
+Genta menatap tangannya yang masih menyentuh tumpukan biru itu — dan untuk pertama kalinya dalam dua puluh enam tahun hidupnya, ia merasakan sesuatu yang tidak bisa ia namakan. Bukan memori. Bukan ingatan. Dia yang bisa mengingat setiap buku yang pernah ia baca, setiap percakapan yang pernah ia dengar, setiap wajah yang pernah ia lihat — dan sekarang, di telapak tangannya, ada sesuatu yang *melawan* untuk diingat. Ia tidak punya nama. Ia tidak punya wajah. Ia hanya punya kehadiran.
 
 Ia berpikir: *ini yang kurindukan. Bukan memori. Tapi ini — ini hal yang tidak bisa ditulis, tidak bisa difoto, tidak bisa diarsipkan. Hanya dirasakan.*
 
-Dan ia memahami, mendadak, mengapa Nadia rela membayar harga yang begitu mahal untuk hal-hal seperti ini. Karena ini — ini satu-satunya hal yang *nyata* di dunia yang penuh dengan catatan, arsip, dan bukti.
+Genta tidak paham apa yang sedang terjadi pada Nadia. Ia hanya mencatat gejalanya, berurutan, dengan jam di pojok halaman: Nadia berhenti bernapas empat detik, tangannya gemetar, wajahnya memucat tepat ketika tumpukan biru itu menguat. Sebabnya tidak ia tulis. Ia belum punya sebab.
 
 Nadia menutup mata. Di balik kelopaknya, ruangan merah itu menghilang, digantikan oleh sesuatu yang lain: mesin cuci tua di rumah neneknya. Drum yang berputar. Air sabun yang berbuih. Kaus kaki berwarna-warni yang berenang dalam pusaran, berputar, saling menyapa, saling mencari — dan kadang, satu dari mereka tidak keluar lagi. Nadia ingat bagaimana rasanya membuka mesin cuci, mencari kaus kaki yang hilang, memeriksa celah drum, membalik semua pakaian — dan menyerah. Ia ingat bagaimana rasanya memakai satu kaus kaki yang tidak punya pasangan. Ia ingat bagaimana rasanya menemukan kaus kaki yang hilang itu tiga minggu kemudian, terselip di balik sarung bantal — dan kegembiraan yang absurd untuk satu helai kain.
 
@@ -279,7 +279,7 @@ Tumpukan biru itu mulai bersinar. Lemah, redup, tapi bersinar.
 
 "Kau... kau mengingatku..."
 
-Suaranya semakin kuat. Warnanya semakin jelas. Tumpukan biru itu mulai berbentuk — seperti kaus kaki yang terlipat, tapi hidup, bergerak, memiliki wajah. Dua titik hitam itu menjadi mata yang sebenarnya — bulat, hangat, dengan kilau yang baru muncul. Di sekelilingnya, bau logam ruangan itu mulai memudar, digantikan oleh bau yang samar-samar seperti kapas bersih dan sabun.
+Suaranya semakin kuat. Warnanya semakin jelas. Tumpukan biru itu mulai berbentuk — seperti kaus kaki yang terlipat, tapi hidup, bergerak, memiliki wajah. Dua titik hitam itu menjadi mata yang sebenarnya — bulat, hangat, dengan kilau yang baru muncul. Di sekelilingnya, bau logam ruangan itu mulai memudar, digantikan oleh bau kapas bersih dan sabun.
 
 "Aku ingat," kata Dewa Kaus Kaki, dan kali ini suaranya tegas. "Aku ingat. Aku penjaga kaus kaki. Aku yang memastikan tidak ada kaus kaki yang kesepian."
 
@@ -287,13 +287,13 @@ Ia sudah tidak Faint lagi. Ia kembali ke Radiant — penuh keyakinan, nyaris sol
 
 Tapi Nadia...
 
-Nadia merasakan sesuatu terlepas dari dalam dirinya. Seperti benang yang putus lagi.
+Ingatan domain itu masuk terlalu jelas: putaran drum, bau deterjen, kaus kaki merah yang tidak kembali. Bukan ingatannya sendiri. Bersamaan dengan itu, sesuatu yang lain terlepas dari dalam dirinya. Seperti benang yang putus lagi.
 
 *Rasa makanan favorit. Teh jahe? Tidak, itu nenek. Apa itu... kue cucur? Atau kue putu?*
 
 Ia tidak ingat lagi. Satu ingatan lagi hilang, untuk menyelamatkan satu dewa lagi. Bukan nama. Bukan wajah. Tapi sesuatu yang lebih kecil, lebih halus — rasa yang dulu membuatnya tersenyum, yang dulu membuatnya memesan lebih banyak, yang dulu membuatnya merasa hangat. Sekarang, yang tersisa hanya kesadaran bahwa ada rasa yang hilang. Seperti lidah yang kehilangan satu bagian dari kemampuan merasakan, tapi tidak tahu bagian mana.
 
-Genta menatap Nadia. "Kau... kau baik-baik saja?"
+Genta menatap Nadia dan menulis lagi: pucat, berhenti di tengah kalimat, menatap tangannya sendiri. "Kau baik-baik saja?"
 
 "Aku baik-baik saja." Nadia tersenyum, tapi senyumnya kosong. "Ayo. Kita harus pergi sebelum—"
 
@@ -303,7 +303,7 @@ Dan di ambang pintu, berdiri seorang pria.
 
 ---
 
-Pria itu tidak terlihat seperti monster.
+Pria itu bukan monster.
 
 Ia mengenakan kemeja putih polos, celana gelap, dan sepatu yang dipoles mengkilat. Rambutnya disisir rapi, abu-abu di pelipis, wajahnya tenang dan ramah — seperti kepala sekolah yang disukai semua murid. Ia tersenyum ketika melihat Nadia, dan senyum itu tulus.
 
@@ -329,7 +329,7 @@ Genta merasakan bulu kuduknya berdiri. "Apa yang kau lakukan dengan ingatan-inga
 
 "Menjadi apa?"
 
-Tuan Lupa tidak menjawab. Ia berjalan ke rak stainless itu, menyentuh satu guci dengan ujung jarinya — dengan kelembutan yang aneh, seperti menyentuh pipi anak. "Kau tahu, Nadia, apa yang paling menyedihkan dari guci-guci ini? Bukan isinya. Tapi fakta bahwa isinya bisa diisi ulang. Selama masih ada manusia yang menderita, selama masih ada manusia yang ingin melupakan, guci-guci ini tidak akan pernah kosong. Dan manusia... manusia selalu ingin melupakan."
+Tuan Lupa tidak menjawab. Ia berjalan ke rak stainless itu, menyentuh satu guci dengan ujung jarinya, dengan kelembutan yang aneh. "Kau tahu, Nadia, apa yang paling menyedihkan dari guci-guci ini? Bukan isinya. Tapi fakta bahwa isinya bisa diisi ulang. Selama masih ada manusia yang menderita, selama masih ada manusia yang ingin melupakan, guci-guci ini tidak akan pernah kosong. Dan manusia... manusia selalu ingin melupakan."
 
 "Manusia juga ingin mengingat," kata Nadia. "Mereka menyimpan foto. Mereka menulis buku harian. Mereka membuat museum."
 
@@ -345,11 +345,11 @@ Nadia membeku. "Jangan bicara tentang nenekku."
 
 Nadia merasakan dunia berputar.
 
-"Itu pesan untukku," kata Tuan Lupa. "Pesan dari Rukmini, Altar-Keeper sebelumnya. Dia yang pertama kali menyimpan aku di dalam guci. Dan aku... aku yang pertama kali kabur."
+"Rukmini pernah menyimpan sesuatu yang tidak sanggup ia simpan," kata Tuan Lupa. "Saya mengenal kegagalannya, Nadia. Lebih dekat daripada yang Anda kira."
 
-"Kau..." bisik Nadia, "...dewa."
+"Kau..." bisik Nadia. "Kau apa sebenarnya?"
 
-"Ya." Tuan Lupa tersenyum. "Aku dulu dewa. Sekarang, aku lebih dari itu. Aku CEO. Aku humanis. Aku orang yang mengerti bahwa manusia butuh melupakan untuk hidup." Ia menatap guci stainless yang terbuka. "Dan aku yang mengumpulkan semua ingatan yang dilupakan manusia. Untuk satu tujuan."
+Tuan Lupa tersenyum, senyum terapi yang terlatih. "Saya CEO Lupa Corp. Saya membantu Anda melepaskan yang menyakitkan, supaya Anda bisa hidup lebih ringan. Itu yang perlu Anda tahu hari ini." Ia menatap guci stainless yang terbuka. "Dan kami mengumpulkan sisa yang dilepaskan manusia. Untuk satu tujuan."
 
 "Tujuan apa?"
 
@@ -371,11 +371,13 @@ Di trotoar, Genta berhenti. Menarik napas dalam. Menatap langit. Lalu menoleh ke
 
 "Apa?"
 
-"Tuan Lupa bukan manusia." Nadia menatap Genta. "Dia dulu dewa. Dewa Melupakan. Dan nenekku... nenekku pernah menyimpannya."
+"Dia tahu nenekku," kata Nadia. "Dia tahu guci yang gagal disimpan nenekku. Dia tahu terlalu banyak untuk sekadar CEO klinik."
 
-"Menyimpannya di guci?"
+"Dia apa, Nadia?"
 
-"Ya. Dan dia kabur." Nadia merasakan dadanya sesak. "Dan dia... dia bilang dia menyerap tiga dewa lain. Itu sebabnya Lupa Corp bisa menampung jutaan ingatan. Dia... dia makan dewa-dewa."
+"Aku tidak tahu." Dadanya sesak. "Dia tidak mengaku apa-apa. Itu yang membuatku takut."
+
+Di belakang mereka, resepsionis yang tadi menerima pendaftaran Nadia menatapnya kosong. "Maaf, Anda siapa? Anda sudah janji temu?" Nadia baru saja mengisi formulir di mejanya. Genta mencatat jamnya, mencatat kalimat itu persis, dan tidak menulis kesimpulan apa pun.
 
 Genta terdiam. Lama.
 
@@ -421,7 +423,7 @@ Genta tidak menjawab. Di antara ingatan, keinginan, keputusan, tindakan — bena
 
 Nadia menatap Genta — mata jurnalis yang tajam, tak bisa melupakan, tak bisa tidak melihat. Di antara dewa yang perlu diselamatkan, guci yang perlu dibuka, ritual yang perlu dilakukan — Genta adalah satu-satunya yang bisa melihat apa yang sebenarnya terjadi. Bukan karena bisa melihat dewa. Tapi karena tak bisa melupakan.
 
-Mereka melangkah jauh dari gedung itu, ke jalan sempit, trotoar sepi, tempat kopi Mbok Darmi menguar. Di antara suara kopi mendidih dan suara jualan, Nadia merasakan ketenangan baru: seperti guci stainless yang dikunci, terbuka — terbuka untuk pertama kalinya.
+Mereka melangkah jauh dari gedung itu, ke jalan sempit, trotoar sepi, tempat kopi Mbok Darmi menguar. Di antara suara kopi mendidih dan suara jualan, Nadia merasakan ketenangan baru. Guci yang terkunci akhirnya terbuka.
 
 "Apa itu?" tanya Genta.
 
@@ -429,13 +431,13 @@ Mereka melangkah jauh dari gedung itu, ke jalan sempit, trotoar sepi, tempat kop
 
 Di toko, Nadia meletakkan Dewa Kaus Kaki di atas meja. Makhluk kecil itu berguling-guling, menatap sekeliling dengan dua mata yang penuh rasa ingin tahu, lalu melompat ke rak kedua — rak tempat guci tanah liat kecil dengan sigil lingkaran utuh berdiri, kosong, menunggu.
 
-"Empat puluh tujuh guci," kata Nadia pelan. "Empat puluh tujuh dewa. Tapi Tuan Lupa — dia tahu betapa banyak yang kau simpan. Tapi apakah dia tahu berapa yang sudah hilang?"
+"Empat puluh tujuh guci," kata Nadia pelan. "Empat puluh tujuh dewa." Di pinggir meja, Kecil masih tembus di siku dan lutut, ujung jarinya bertitik-titik cahaya. Belum solid. Jauh dari solid. "Tapi Tuan Lupa tahu betapa banyak yang kau simpan. Apakah dia tahu berapa yang sudah hilang?"
 
 "Hapus satu guci," bisik Kecil dari pinggir meja. "Dan satu domain mati. Jalan di sana tak bisa dikembalikan. Orang yang pernah berjalan tak ingat mereka pernah ada."
 
 "Berapa banyak?" tanya Nadia.
 
-"Tiga puluh tiga," jawab Kecil. "Tiga puluh tiga guci stainless di lantai dua klinik itu. Tiga puluh tiga dewa yang sudah Gone. Dan Tuan Lupa menambah lima sistem guci baru, belum terisi. Dia mengharapkan kita semua berakhir di situ."
+"Tiga puluh tiga," jawab Kecil. "Tiga puluh tiga guci stainless di lantai dua klinik itu. Yang domainnya sudah Gone tinggal gema di dalamnya — sisa energinya saja, Nadia. Yang masih hidup, seperti Kaus Kaki tadi, nyaris padam. Dewanya sudah mati, final, tidak bisa dibangunkan lagi. Yang dipanen hanya gemanya. Dan Tuan Lupa menambah lima guci baru, belum terisi. Dia mengharapkan kita semua berakhir di situ."
 
 Nadia menatap guci hitam tanpa label di rak kelima. "Dia tidak bisa mengira kami akan menyerah."
 
@@ -443,11 +445,11 @@ Nadia menatap guci hitam tanpa label di rak kelima. "Dia tidak bisa mengira kami
 
 "Kenapa?"
 
-"Karena kau Altar-Keeper. Dan setiap kali Altar-Keeper datang, ia membuktikan: dewa-dewa yang kau simpan tak pernah benar-benar hilang. Selama ada kau — selama ada keyakinan — mereka hidup. Dan Tuan Lupa butuh tahu: apakah ia bisa menghentikanku."
+"Karena kau Altar-Keeper. Yang masih hidup bisa kau jaga. Yang sudah Gone, tidak. Tuan Lupa ingin tahu apakah kau paham bedanya."
 
-"Ia tidak bisa," kata Nadia. "Selama ada keyakinan, tidak ada yang benar-benar Gone."
+"Yang Gone tetap Gone," kata Nadia pelan. "Yang masih hidup, kita jaga. Itu saja."
 
-"Kau yakin?" Kecil menatapnya. "Siapa yang memberi kau keyakinan — kau. Atau dewa-dewa?"
+"Kau yakin sanggup?" Kecil menatapnya. "Payung yang sudah robek total tidak bisa dijahit lagi, Nadia. Yang retaknya masih kecil, itu yang kita pegang."
 
 Nadia tak jawab. Pertanyaannya menggema, bersama dengungan ratusan guci di gudang tidur mereka.
 
@@ -457,9 +459,7 @@ Nadia tak jawab. Pertanyaannya menggema, bersama dengungan ratusan guci di gudan
 
 Genta, yang baru berdiri di pintu, mengangkat sedikit bahu. "Atau," katanya, "yang tak teringat — ada. Tapi tak bisa dikenali. Dan itu..." Ia menoleh. "...justru yang paling menyakitkan."
 
-Di luar, matahari terbit. Di dalam toko, guci-guci bernapas pelan — ratusan dengungan kecil yang bersamaan, seperti paduan suara yang baru saja bangun. Dan di tengah paduan suara itu, Nadia bisa mendengar sesuatu yang baru: dengungan dari guci hitam tanpa label itu. Pelan. Dalam. Seperti sesuatu yang sedang menunggu.
-
-Seperti sesuatu yang sudah menunggu sangat lama.
+Di luar, matahari terbit. Di dalam toko, denyut sigil guci-guci naik-turun bersamaan, seperti paduan suara yang baru saja bangun. Di rak kelima, guci hitam tanpa label tetap kosong. Sigil lingkaran utuhnya menyala redup tanpa putus; retak rambut hanya di tanah liat luarnya. Denyut sigil itu pelan dan dalam, terasa bernapas — bukan isi, bukan suara, bukan sesuatu yang berbicara dari dalam.
 
 ---
 
@@ -475,11 +475,11 @@ Tuan Lupa melangkah masuk ke kegelapan itu.
 
 Pintu menutup di belakangnya. Dan di ruangan yang tersisa, hanya ada layar yang masih menyala — memperlihatkan Toko Guci Malam dari sudut kamera yang tidak pernah terlihat siapa pun.
 
-Rekaman itu memperbesar. Memperjelas. Dan di dalam toko, di rak kelima, guci hitam tanpa label berdiri diam — seperti penonton yang tidak pernah berkedip.
+Rekaman itu memperbesar. Memperjelas. Dan di dalam toko, di rak kelima, guci hitam tanpa label berdiri diam dan kosong, sigil lingkaran utuhnya menyala redup.
 
 "Akhirnya," bisik Tuan Lupa dari dalam kegelapan. "Penerus yang berani muncul juga."
 
-Di belakangnya, di atas meja putih yang kosong, sebuah guci stainless berdiri — kosong, dengan tutup yang terbuka. Tuan Lupa tidak menutupnya. Ia membiarkannya terbuka, seperti mulut yang menunggu untuk diisi.
+Di belakangnya, di atas meja putih yang kosong, sebuah guci stainless berdiri — kosong, dengan tutup yang terbuka. Tuan Lupa tidak menutupnya. Ia membiarkannya terbuka menghadap ruangan yang kosong.
 
 "Kecil," bisiknya pada dirinya sendiri, hampir tidak terdengar. "Aku ingat kamu. Aku ingat payung-payung yang rusak. Aku ingat hujan."
 

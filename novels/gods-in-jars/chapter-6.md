@@ -25,7 +25,7 @@ Ia juga akan belajar sesuatu yang lain: bahwa dewa tidak pernah mati dengan teri
 
 Nadia pertama kali melihatnya pukul sembilan malam. Ia sedang berjalan dari toko guci menuju sebuah warung kopi di ujung Jalan Pintu Besar — jarak dua ratus meter yang biasanya ia tempuh dalam tiga menit, tapi malam ini ia berjalan lambat, memperhatikan.
 
-Pasar malam itu mulai dari ujung timur Jalan Pintu Besar, di mana seorang tua menjual keripik dengan gerobak kayu yang sudah berusia lebih dari Nadia. Keripik itu digoreng di atas kompor jinjing, minyaknya berbusa, bau gurihnya memenuhi udara seperti selimut yang tidak bisa dilihat. Di ujung barat, dekat perempatan dengan Jalan Kali Besar, ada stan es teh — gerobak putih dengan payung merah, dan di bawah payung itu, seorang pemuda melayani gelas-gelas dengan es batu yang bertaburan gula merah.
+Pasar malam itu mulai dari ujung timur Jalan Pintu Besar, di mana seorang tua menjual keripik dengan gerobak kayu yang sudah berusia lebih dari Nadia. Keripik itu digoreng di atas kompor jinjing, minyaknya berbusa, bau gurihnya memenuhi udara, tebal dan asin. Di ujung barat, dekat perempatan dengan Jalan Kali Besar, ada stan es teh — gerobak putih dengan payung merah, dan di bawah payung itu, seorang pemuda melayani gelas-gelas dengan es batu yang bertaburan gula merah.
 
 Nadia berhenti di depan stan es teh itu. Pemuda itu — mahasiswa, berdasarkan kaosnya — sedang melayani pelanggan dengan senyum yang tidak tulus. Dan di belakang pemuda itu, di tempat yang semalam masih ada sebuah stan bakso, tidak ada apa-apa.
 
@@ -101,19 +101,19 @@ Dupa itu asapnya menebal. Nadia tidak berhenti.
 
 "Dewa Pasar Malam lahir dari tempat ini. Bukan dari kuil atau altar — dari suara tawa orang yang berkumpul, dari bau gorengan yang mengepul, dari klakson becak yang tidak pernah berhenti. Dia adalah dewa dari kebersamaan yang tidak direncanakan. Dari kehangatan yang tidak diminta."
 
-Ia merasakan getaran di udara. Di kejauhan, di tempat yang dulu berdiri gerobak besar dengan atap kanopi biru, sesuatu bergerak. Bukan terlihat — tapi dirasakan. Seperti angin yang berubah arah tanpa sebab.
+Ia merasakan getaran di udara. Di kejauhan, di tempat yang dulu berdiri gerobak besar dengan atap kanopi biru, sesuatu bergerak. Bukan terlihat — tapi dirasakan, menggeser udara tanpa sebab yang kelihatan.
 
 "Dia Faint," lanjut Nadia, suaranya bergetar sedikit. "Dia hampir hilang. Tapi dia tidak sendiri. Kami — aku, dan semua orang yang masih mengingat — kami bisa menopangnya. Bukan dengan doa yang rumit. Bukan dengan ritual yang mahal. Hanya dengan mengingat. Mengingat bahwa pasar malam ini ada. Mengingat bahwa ini tempat yang membuat kita merasa hidup."
 
 Ia menutup mata. Dan ia mulai menulis nama-nama orang yang ia ingat dari pasar malam ini: Pak Tjokro yang sudah meninggal, Mbak Siti yang selalu memberi nasi goreng ekstra kerupuk, anak-anak kecil yang berlari di antara stan dengan tangan penuh es krim, suara deru ojek pukul dua pagi ketika pasar sudah sepi tapi belum mati.
 
-Setiap nama yang ia sebut, ia merasakan sesuatu bergerak di udara. Seperti tarikan — seperti tali yang ditarik dari jauh. Dan di pusat tarikan itu, sesuatu yang samar mulai menguat.
+Setiap nama yang ia sebut, ia merasakan sesuatu bergerak di udara. Ada tarikan halus dari jauh. Dan di pusat tarikan itu, sesuatu yang samar mulai menguat.
 
 Ia melanjutkan. Suaranya serak, tapi tidak berhenti. Ia menceritakan tentang tahun 1972, ketika hujan deras menggenangi seluruh pasar dan para pedagang bahu-membahu memindahkan dagangan ke tempat yang lebih tinggi — dan bukannya pulang, mereka justru membuka dagangan di tempat baru, dan orang-orang tetap datang, dan pasar itu tetap hidup meskipun air setinggi mata kaki. Ia menceritakan tentang tahun 1989, ketika seorang anak hilang di antara stan selama dua jam, dan seluruh pasar — ratusan orang — ikut mencarinya, dan ketika anak itu ditemukan tertidur di balik tumpukan karung, seluruh pasar bertepuk tangan seperti satu tubuh yang bernapas lega.
 
 Ia menceritakan hal-hal yang tidak ada di Catatan Altar. Hal-hal yang hanya hidup di mulut orang-orang yang pernah ada di sana.
 
-Dan ketika ia menyebut nama terakhir — "Pak Tjokro, yang membuka pasar ini dengan satu gerobak dan satu payung robek" — Nadia merasakan sesuatu yang berbeda. Bukan tarikan. Bukan getaran. Tapi... jawaban. Seperti seseorang mengangguk dari tempat yang jauh.
+Dan ketika ia menyebut nama terakhir — "Pak Tjokro, yang membuka pasar ini dengan satu gerobak dan satu payung robek" — Nadia merasakan sesuatu yang berbeda. Bukan tarikan. Bukan getaran. Tapi... jawaban, jauh dan samar.
 
 Dewa Pasar Malam kembali ke Faint.
 
@@ -135,9 +135,9 @@ Bukan lupa seperti lupa nama — nama SMA-nya hilang malam itu, dan ia masih bis
 
 Ibunya tidak punya wajah.
 
-Nadia mencoba menggenggam lebih keras. Ia menutup mata, mencoba membayangkan: rambut ibunya — panjang atau pendek? Matanya — cokelat seperti Nadia? Senyumnya — lebar atau tipis? Tidak ada. Hanya kekosongan. Seperti foto yang terbakar, hanya menyisakan bingkai. Ia tahu bingkai itu ada — ia tahu ibunya pernah ada, pernah tertawa, pernah memeluknya — tapi gambar di dalam bingkai itu sudah menjadi abu.
+Nadia mencoba menggenggam lebih keras. Ia menutup mata, mencoba membayangkan: rambut ibunya — panjang atau pendek? Matanya — cokelat? Senyumnya — lebar atau tipis? Tidak ada. Hanya kekosongan. Seperti foto yang terbakar, hanya menyisakan bingkai. Ia tahu bingkai itu ada — ia tahu ibunya pernah ada, pernah tertawa, pernah memeluknya — tapi gambar di dalam bingkai itu sudah menjadi abu.
 
-Dan yang paling menyakitkan: Nadia tidak bisa mengingat kapan terakhir kali ia melihat wajah itu. Apakah ia sempat mengucapkan selamat tinggal? Apakah ibunya sempat tersenyum? Apakah ada satu momen terakhir yang seharusnya ia simpan baik-baik — dan sekarang, tanpa ia sadari, momen itu sudah lenyap seperti asap dupa?
+Dan yang paling menyakitkan: Nadia tidak bisa mengingat kapan terakhir kali ia melihat wajah itu. Apakah ia sempat mengucapkan selamat tinggal? Apakah ibunya sempat tersenyum? Apakah ada satu momen terakhir yang seharusnya ia simpan baik-baik — dan sekarang, tanpa ia sadari, momen itu sudah lenyap bersama asap dupa?
 
 Ia tidak tahu. Ia tidak akan pernah tahu.
 
@@ -147,7 +147,13 @@ Nadia menurunkan dupa. Api kecil itu masih menyala, tapi asapnya kini tipis, ham
 
 "Dengan harga apa?" bisik Nadia.
 
-Kecil tidak menjawab. Ia tidak perlu menjawab. Jawabannya ada di wajah Nadia — yang tidak bisa ia lihat sendiri, tapi yang ia rasakan: ada yang hilang, dan hilangnya itu tidak bisa dikembalikan dengan dupa atau cerita.
+Kecil tidak langsung menjawab. Nadia yang menjawabnya sendiri, karena kepalanya tiba-tiba penuh oleh hal-hal yang bukan miliknya: tangan Pak Tjokro yang kapalan memegang wajan pada malam pertama pasar ini buka, bau hujan tahun 1972 di atas terpal, anak yang tertidur di balik karung dan tepuk tangan ratusan orang. Ingatan domain itu masuk utuh, seolah ia yang mengalaminya. Dan di tempat ingatan itu masuk, sesuatu yang pribadinya tergeser keluar. Wajah ibunya.
+
+"Satu mekanisme, dua sisi," kata Kecil akhirnya. "Ritual memindahkan ingatan domain ke kepalamu. Ingatanmu sendiri terdorong keluar supaya ada tempat. Dan karena sebagian dirimu sekarang ditempati ingatan pasar ini, orang juga jadi lebih gampang melewatkanmu. Bukan tiga harga, Nadia. Satu perpindahan."
+
+Seolah membuktikan, Mbak Siti lewat membawa nampan, menatap Nadia sekilas, lalu mengernyit. "Neng yang tadi... siapa, ya?" Ia tertawa kecil, minta maaf, dan berjalan terus sebelum Nadia sempat menjawab. Padahal tadi siang perempuan itu menyebut namanya tiga kali.
+
+Nadia menatap punggungnya. Ada yang hilang, dan hilangnya itu tidak bisa dikembalikan dengan dupa atau cerita.
 
 ---
 
@@ -159,7 +165,7 @@ Tapi Nadia tidak bisa lagi mengingat wajah ibunya.
 
 Ia mencobanya lagi dan lagi. Menutup mata, merendam kepala dalam ingatan, mencari — dan menemukan hanya kekosongan. Seperti ruangan yang pernah ada di sebuah rumah, tapi seluruh isinya sudah dibawa pergi dan dindingnya dicat ulang sehingga tidak ada yang tahu bahwa ruangan itu pernah ada.
 
-"Kau menangis," kata Kecil. Ia duduk di sebelah Nadia — bukan di lantai seperti biasa, tapi di bangku, kaki-kaki kecilnya melayang di atas lantai. "Kau selalu menangis setelah ritual yang berat."
+"Kau menangis," kata Kecil. Ia duduk di sebelah Nadia — bukan di lantai, tapi di bangku, kaki-kaki kecilnya melayang di atas lantai. "Kau selalu menangis setelah ritual yang berat."
 
 "Bukan menangis karena berat," kata Nadia. "Aku menangis karena aku tidak bisa mengingatnya."
 
@@ -201,7 +207,7 @@ Rantai lupa yang tidak pernah berhenti.
 
 "Apanya?"
 
-"Aku benci tempat ini." Ia menatap toko guci yang dari sini terlihat seperti kotak gelap di antara bangunan tua. "Aku benci guci-guci itu. Aku benci dupa, dan buku catatan, dan ritual, dan semua dewa yang memudar. Aku ingin pulang ke apartemen kecilku, minum anggur, dan lupa semua ini ada."
+"Aku benci tempat ini." Ia menatap toko guci yang dari sini hanya kotak gelap di antara bangunan tua. "Aku benci guci-guci itu. Aku benci dupa, dan buku catatan, dan ritual, dan semua dewa yang memudar. Aku ingin pulang ke apartemen kecilku, minum anggur, dan lupa semua ini ada."
 
 Kecil menatapnya. "Tapi kau tidak bisa."
 
@@ -227,13 +233,13 @@ Kecil menoleh. "Mbok Darmi? Tentu. Perempuan tua yang selalu bawa pisang goreng.
 
 "Apa Mbok Darmi tahu soal dewa?"
 
-"Mbok Darmi tahu lebih banyak dari yang kau kira. Dia bukan Altar-Keeper — dia hanya sahabat nenekmu. Tapi Altar-Keeper yang baik seperti nenekmu tidak pernah menyimpan rahasia dari sahabatnya. Rukmini bilang padaku sekali: 'Dewa itu bukan milikku. Mereka milik semua orang yang mau mengingat.' Mbok Darmi adalah salah satu dari semua orang itu."
+"Mbok Darmi tahu lebih banyak dari yang kau kira. Dia bukan Altar-Keeper — dia hanya sahabat nenekmu. Tapi Altar-Keeper yang baik — nenekmu — tidak pernah menyimpan rahasia dari sahabatnya. Rukmini bilang padaku sekali: 'Dewa itu bukan milikku. Mereka milik semua orang yang mau mengingat.' Mbok Darmi adalah salah satu dari semua orang itu."
 
 Nadia menatap Kecil. "Kenapa kau tahu semua itu?"
 
 "Karena Mbok Darmi sering cerita pada Kecil. Ketika nenekmu masih hidup. Ketika toko ini masih penuh dengan orang-orang yang datang untuk membeli keberuntungan — atau untuk sekadar berbicara dengan seseorang yang mau mendengar. Mbok Darmi adalah pendengar terbaik di Kota Tua. Lebih baik dari terapis mana pun, lebih baik dari aplikasi mana pun."
 
-Nadia menatap jalanan kosong di depannya. Malam itu, pasar malam mulai sepi — tapi di kejauhan, ia bisa melihat satu stan yang masih bertahan: warung kopi tua, dengan gerobak kayu dan payung terpal yang sudah kusam. Dari warung itu, bau kopi tubruk memenuhi udara — bau yang kuat, pahit, hangat, seperti sesuatu yang tidak pernah benar-benar pergi.
+Nadia menatap jalanan kosong di depannya. Malam itu, pasar malam mulai sepi — tapi di kejauhan, ia bisa melihat satu stan yang masih bertahan: warung kopi tua, dengan gerobak kayu dan payung terpal yang sudah kusam. Dari warung itu, bau kopi tubruk memenuhi udara — kuat, pahit, hangat, tidak pernah benar-benar pergi.
 
 "Mbok Darmi masih buka warung kopi itu?"
 
@@ -249,7 +255,7 @@ Nadia menatap warung kopi itu. Di dalamnya, ia bisa melihat siluet seorang perem
 
 "Karena dia datang kalau dia mau. Bukan kalau kau mau." Kecil menatap Nadia — mata biru dan abu-abu yang di cahaya bulan terlihat tua, bijaksana, tidak mau dimanjakan. "Tapi malam ini, dia datang. Aku bisa merasakannya. Bau kopi tubruk yang berubah arah. Langkah kakinya yang berderit di lantai kayu. Suara sendok yang beradu dengan cangkir."
 
-Nadia mendengar semuanya itu — meskipun ia tidak bisa melihatnya. Dan kemudian, dari arah warung kopi, ia mendengar suara lain: suara langkah kaki yang berderit di trotoar, suara kantong plastik yang berisik, suara seseorang yang berjalan lambat, dengan sengaja, seperti orang yang tahu bahwa setiap langkahnya adalah pernyataan.
+Nadia mendengar semuanya itu — meskipun ia tidak bisa melihatnya. Dan kemudian, dari arah warung kopi, ia mendengar suara lain: suara langkah kaki yang berderit di trotoar, suara kantong plastik yang berisik, suara seseorang yang berjalan lambat dan sengaja; setiap langkahnya pernyataan.
 
 Mbok Darmi datang.
 
@@ -275,7 +281,7 @@ Nadia menatap perempuan tua itu. "Kenapa Mbok tidak pernah bilang apa-apa? Kenap
 
 "Rukmini tahu aku tahu. Aku tahu Rukmini tahu. Kami tidak perlu mengucapkannya." Mbok Darmi tersenyum — senyum yang hangat, yang keriput, yang tidak menyembunyikan apa pun. "Itu cara kami. Kami mengingat dengan cara kami sendiri."
 
-Mbok Darmi menepuk tangan Nadia — singkat, hangat, seperti orang yang sudah mengenal Nadia sejak kecil. "Sekarang kau, Nadia. Kau harus memilih cara mengingatmu sendiri. Bukan caraku. Bukan cara Rukmini. Caramu."
+Mbok Darmi menepuk tangan Nadia — singkat, hangat, akrab sejak lama. "Sekarang kau, Nadia. Kau harus memilih cara mengingatmu sendiri. Bukan caraku. Bukan cara Rukmini. Caramu."
 
 Ia berdiri, melipat kantong plastiknya, dan berjalan pergi — meninggalkan pisang goreng yang masih hangat di bangku beton.
 
@@ -283,7 +289,7 @@ Nadia menatap punggungnya yang menjauh, dan untuk sesaat, ia merasa seperti meli
 
 ---
 
-Dan di kejauhan, di menara Lupa Corp yang tidak bisa ia lihat dari sini tapi yang ia tahu ada di suatu tempat di kota itu, sesuatu bergerak. Energi pemudaran yang dikumpulkan dari festival-festival, dari terapi-terapi, dari semua yang dilupakan manusia — mengalir deras ke menara itu. Dan di menara itu, Tuan Lupa tersenyum.
+Dan di kejauhan, di menara Lupa Corp yang tidak bisa ia lihat dari sini tapi yang ia tahu ada di suatu tempat di kota itu, sesuatu bergerak. Sisa energi dari pemudaran — dari festival-festival, dari terapi-terapi, dari semua yang dilupakan manusia — mengalir deras ke menara itu. Bukan dewa-dewa yang sudah Gone; mereka tidak ikut mengalir ke mana-mana. Hanya sisanya. Dan di menara itu, Tuan Lupa tersenyum.
 
 Nadia tidak tahu itu. Tidak malam ini.
 
@@ -303,62 +309,40 @@ Nadia menatap Kecil. "Apa?"
 
 "Tuan Lupa," kata Kecil. "Dia sedang lapar."
 
-Dan kemudian, di kejauhan, sebuah suara terdengar — bukan suara manusia, bukan suara mesin, tapi suara yang lebih tua dan lebih dingin: suara dari dalam guci, dari dalam cerita yang belum selesai diceritakan, dari dalam ingatan yang belum dimiliki siapa pun.
+Dan kemudian, di kejauhan, hanya ada suara kota yang kembali biasa — klakson, gerobak didorong, orang tertawa terlalu keras. Tidak ada suara lain. Itu justru yang membuat Nadia merinding.
 
 Nadia berdiri. Angin malam menerbangkan rambutnya. Di belakangnya, pasar malam itu perlahan mati — bukan karena waktu, tapi karena dewa-dewa di dalamnya mulai memudar lebih cepat dari yang bisa ditopang oleh ritual yang ia lakukan tadi.
 
-Dan di saku jasnya, sebuah guci kecil — guci yang tidak ada labelnya, yang ia bawa dari toko tanpa sadar — mulai bergetar.
+Nadia pulang tanpa membawa apa-apa dari pasar itu kecuali ingatan yang bukan miliknya.
 
-Nadia menyentuhnya. Guci itu panas.
+Toko guci gelap ketika ia tiba. Lampu di teras sudah dipadamkan oleh jadwal otomatis, dan pintu kayu tua itu terkunci — kunci yang ia putar dengan tangan gemetar. Kecil duduk di ambang jendela, kakinya menjuntai.
 
-"Ini bukan guci yang kau simpan untuk dewa," kata Kecil. "Ini guci yang kau simpan untuk sesuatu yang lain."
+"Jangan langsung tidur," kata Kecil. "Lihat rak paling bawah dulu."
 
-Nadia menatap guci itu. Di dalamnya, ia merasakan sesuatu yang ia tidak kenal — bukan dewa, bukan domain, bukan keyakinan. Sesuatu yang lebih tua dari semua itu. Sesuatu yang neneknya simpan dengan sangat hati-hati, di rak paling bawah, di balik guci-guci lain, dengan label yang tidak pernah ia baca.
+"Kenapa?"
 
-"Siapa yang kau simpan di dalamnya, Nenek?" bisik Nadia.
+"Karena sejak kau masuk, sigilnya menyala."
 
-Guci itu bergetar lebih kuat. Dan di dalamnya, sesuatu bernapas.
+Nadia berlutut di depan rak paling bawah, di balik guci-guci lain. Di sana berdiri guci besar tanpa label yang selama ini tidak pernah ia perhatikan sungguh-sungguh. Tanah liatnya tua, perutnya gendut, lehernya pendek. Di permukaannya ada satu sigil lingkaran, utuh, dan lingkaran itu menyala redup. Bukan dua lingkaran. Satu. Tanpa celah.
 
----
+Ia mengangkat tutupnya. Bagian dalamnya gelap dan kosong. Tidak ada dengungan, tidak ada bisikan, tidak ada apa pun yang bergerak. Ia membalikkan guci itu perlahan di atas meja; tidak ada yang jatuh. Kosong, sungguh kosong.
 
-Nadia membawa guci itu pulang. Ia tidak ingat kapan ia memutuskan untuk membawanya — ia hanya ingat bahwa ketika pasar malam mulai dibongkar, ketika para pedagang melipat stan dan orang-orang pulang dengan kantong plastik penuh, guci kecil itu masih ada di saku jasnya, hangat seperti telur yang baru saja menetas.
+"Tapi hangat," kata Nadia. "Dan tadi... berdenyut. Seperti bernapas."
 
-Toko guci gelap ketika ia tiba. Lampu di teras sudah dipadamkan oleh jadwal otomatis, dan pintu kayu tua itu terkunci — kunci yang ia putar dengan tangan gemetar, karena jari-jarinya masih tidak bisa berhenti bergetar. Kecil duduk di ambang jendela, kakinya menjuntai, menatap guci itu seperti menatap sesuatu yang ia kenal tapi tidak ingin diakui.
+"Itu denyut sigilnya," kata Kecil. "Bukan napas. Di dalam tidak ada siapa-siapa. Guci kosong, sigilnya saja yang hidup."
 
-"Kau yakin mau menyimpannya di sini?" tanya Kecil pelan.
+Di dinding luar tanah liatnya ada retakan tipis. Nadia mengusapnya dengan ibu jari. Retakan itu berhenti sebelum menyentuh lingkaran; sigilnya tetap utuh.
 
-"Nenekku menyimpannya di sini selama bertahun-tahun."
+"Retaknya?" tanya Nadia.
 
-"Nenekmu juga menyembunyikannya di rak paling bawah, di balik guci-guci lain, dengan label yang tidak pernah ia baca." Kecil menatap Nadia. "Itu bukan cara orang menyimpan sesuatu yang ia sayangi. Itu cara orang menyimpan sesuatu yang ia takuti."
+"Tanah liat luarnya saja. Tua. Bukan karena ada yang mendorong dari dalam — tidak ada apa-apa di dalam yang bisa mendorong."
 
-Nadia berhenti di tengah langkah. Di tangannya, guci itu terasa lebih berat dari seharusnya — bukan berat fisik, tapi berat lain, berat yang datang dari dalam, seperti suara yang menggema di ruangan kosong.
-
-"Kalau begitu," kata Nadia, "kenapa dia tidak membuangnya?"
-
-Kecil tidak menjawab. Ia melompat turun dari ambang jendela, berjalan ke rak paling bawah, dan berlutut. Dengan tangan kecilnya yang setengah transparan, ia menunjuk ke sebuah titik di lantai — sebuah lingkaran tipis, nyaris tak terlihat, seperti bekas guci yang berdiri di tempat yang sama selama bertahun-tahun.
-
-"Karena membuangnya," kata Kecil, "berarti mengaku bahwa ia gagal menyimpan sesuatu yang seharusnya bisa ia simpan. Dan Rukmini tidak pernah mau mengaku gagal."
-
-Nadia menaruh guci itu di atas meja toko. Cahaya lampu yang redup memantul dari permukaan tanah liatnya yang kasar — tanah liat tua, bukan buatan pabrik, dengan bekas jari yang masih terlihat di dindingnya. Ia tidak berani membukanya. Tidak malam ini.
-
-Di kejauhan, dari arah menara Lupa Corp yang tidak bisa ia lihat dari sini, terdengar suara yang sangat pelan — seperti deru mesin besar yang sedang memanas. Kecil menoleh ke arah itu, dan matanya yang satu biru, yang satu abu-abu, menyipit.
-
-"Mereka mulai," katanya. "Festivalnya. Besok malam, mereka akan mengumumkannya ke seluruh kota."
-
-"Bagaimana kau tahu?"
-
-"Karena aku bisa mendengar persiapannya." Kecil menatap Nadia. "Dan karena aku sudah pernah mendengar suara itu sebelumnya. Tiga puluh tahun lalu, ketika Rukmini masih muda — ketika Lupa Corp pertama kali berdiri di kota ini."
-
-Nadia menatap bocah itu. "Kau tahu apa yang terjadi tiga puluh tahun lalu?"
-
-"Sebagian." Kecil menunduk. "Sebagian aku ingat. Sebagian lagi... hilang. Seperti banyak hal lain."
-
-Nadia menghela napas. Ia menatap guci di atas meja, menatap rak-rak yang penuh dengan dewa-dewa yang memudar, menatap Kecil yang setengah transparan di bawah cahaya lampu. Dan di dalam dirinya, sesuatu yang telah lama tidur mulai terbangun — bukan keyakinan, bukan ritual, tapi keputusan.
+Nadia menaruh guci itu kembali di meja. Ia tidak takut pada isinya, karena tidak ada isinya. Yang mengganggunya justru kekosongan itu: untuk apa neneknya menyimpan guci besar tanpa label, kosong, dengan sigil lingkaran utuh yang masih menyala?
 
 "Kalau mereka mulai besok," kata Nadia, "maka aku juga mulai besok."
 
 "Mulai apa?"
 
-"Mencari tahu siapa yang nenekku simpan di dalam guci ini." Nadia menaruh tangannya di atas guci itu — tanah liatnya hangat, seperti jantung yang berdetak pelan di bawah kulitnya. "Dan mencari tahu kenapa Lupa Corp begitu takut padanya."
+"Mencari tahu kenapa nenek menyimpan guci kosong ini. Dan kenapa sigilnya masih menyala padahal tidak ada yang dijaganya."
 
-Guci itu bergetar sekali lagi — pelan, seperti jawaban yang belum berani diucapkan. Dan di luar, di kejauhan, kota itu tidur dengan nyenyak, tanpa tahu bahwa di dalam tidurnya ada sesuatu yang sedang menunggu — dan bahwa sesuatu itu baru saja mulai bergerak.
+Di luar, kota tidur nyenyak. Di atas meja, sigil lingkaran itu berdenyut sekali lagi — pelan, teratur, bukan jawaban, bukan sinyal. Hanya denyut sigil pada guci yang kosong.

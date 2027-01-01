@@ -57,7 +57,7 @@ Tuan Lupa bergerak terlepas dari Nadia; yang berubah hanya seberapa jauh ia samp
 | 8. The Forgetting Festival | Nadia | Hari Melupakan; Nadia gagal menghentikannya; memori Genta menyelamatkannya | Bertahan → menyerang, setelah kalah telak | selesai |
 | 9. The God of Lost Socks | Nadia | Menyelamatkan Dewa Kaus Kaki Hilang sepenuhnya; menyadari Tuan Lupa memakan domain, bukan sekadar energi | Salah paham cara kerja musuh → paham taruhannya | selesai |
 | 10. The Price of Being Remembered | Nadia | Sembilan ritual dalam satu malam; Kecil naik ke Radiant; Genta tidak mengenali Nadia sesaat | Merawat karena utang → merawat karena memilih, dengan harga penuh | selesai |
-| 11. Lupa | Nadia | Diundang ke lantai atas menara; Tuan Lupa membuka jati dirinya dan menawari posisi | Musuh tanpa wajah → musuh yang punya alasan yang masuk akal | selesai |
+| 11. Lupa | Nadia | Diundang ke lantai atas menara; Tuan Lupa membuka jati dirinya, menawari posisi, dan nama Wasesa ditanam sebagai petunjuk | Musuh tanpa wajah → musuh yang punya alasan yang masuk akal | selesai |
 | 12. The Great Fading | Nadia | Dewa Antrian Gone di depan Nadia; Genta mulai kehilangan memori | Percaya merawat cukup → tahu merawat tidak cukup | selesai |
 | 13. The Panen Room | Nadia | Bertiga menyusup gudang bawah tanah menara berisi guci sitaan; Nadia paham pesan Rukmini bukan "kalahkan" tapi "simpan" | Berniat menghancurkan Tuan Lupa → berniat menyimpannya | selesai |
 | 14. The God of Letting Go | Nadia | Menawarkan guci tanpa label; Tuan Lupa masuk sukarela; ritual kolektif membalik harga Nadia | Diingat oleh nol orang → diingat lagi; Tuan Lupa jadi Dewa Melepas | selesai |
