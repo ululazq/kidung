@@ -5,7 +5,7 @@ chapter: 2
 
 Kota Senja tampak sama, tetapi suaranya berubah. Langit-langit lampu neon yang dipantulkan oleh genangan air tidak lagi hanya membentuk warna; mereka menjadi garis halus yang melukiskan jari-jari bayangan. Setiap kali Mila melangkah, lantai membalas dengan gema kecil yang bergetar di sela-sela kakunya.
 
-Ia masih membawa amplop merah itu di dalam tasnya. Kertasnya lembap di sisi-sisinya karena hujan semalam dan karena napasnya sendiri yang sering jatuh dalam ketika ia berhenti. Tulisan Kara berputar kembali dalam kepalanya seperti mantra. *Jalan yang benar adalah jalan yang kau tinggalkan. Aku menunggu di persimpangan antara cahaya dan bayang.*
+Ia masih membawa amplop merah itu di dalam tasnya. Kertasnya lembap di sisi-sisinya karena hujan semalam dan karena napasnya sendiri yang sering jatuh dalam ketika ia berhenti. Tulisan Kara berputar kembali dalam kepalanya seperti mantra. *Datanglah ke Midnight Parlor pada pukul dua belas. Jangan biarkan namaku hanyut sendirian.*
 
 Kalimat itu tidak ingin hilang. Bahkan di bawah panel-panel jendela berembun dan di antara bunyi rantai yang berderik dari gerobak makanan, ia terdengar seperti pintu yang menyeret diriannya sendiri. Mila terus melangkah, meskipun setiap langkah membuat keraguan kecil di dadanya. Di mana ia harus meletakkan cahaya? Di mana bayangan menunggu agar tidak tersingkap? Yang jelas, ia tidak ingin membiarkan nama menjadi udara lagi.
 
@@ -47,7 +47,7 @@ Mila mengangguk. Ia menarik napas dalam dan merasakan udara di sekitar rak berub
 
 "Jadi Stasiun 13 bukan tempat terakhir?" tanyanya.
 
-"Tidak. Itu adalah tempat pertemuan, bukan tujuan terakhir," jawab bayangan. "Ada tempat lain di bawahnya. Ada juga tempat di atas yang ingin mendengarku. Kamu harus tahu bagaimana memilih."
+"Tidak. Itu adalah tempat pertemuan, bukan tujuan terakhir," jawab bayangan. "Ada tempat lain di bawahnya. Ada juga tempat di atas yang ingin mendengarku. Kau harus tahu bagaimana memilih."
 
 Barista tua itu kembali dengan cangkir kopi hitam pekat dan sepotong roti manis. "Jangan terlena dengan kata-kata terlalu panjang, anak muda," katanya lembut. "Kadang bayangan menunggu bukan karena ia sulit dipahami, melainkan karena ia takut pada cahaya yang salah. Sebuah cahaya bisa membuka atau menutup. Ia bisa menjadi pembuka, atau hanya menyinari luka."
 
@@ -57,7 +57,7 @@ Barista itu tersenyum kecil. "Mungkin kau akan tahu. Mereka akan memberitahumu. 
 
 Mila menyimpan kopinya. Di benaknya, kata-kata dari surat merah itu masih berdengung. Ia menatap bayangan itu lagi.
 
-"Apakah kau Kara?" tanya pria itu, suaranya sekarang menyerupai tampah bambu yang digesek.
+"Apakah kau Kara?" tanya Mila.
 
 Bayangan itu melambai, dan bentuknya sedikit berubah. "Aku adalah salah satu dari banyak nama yang menunggu. Jika aku mengaku sebagai Kara, aku tidak lagi menjadi ruang. Tetapi kau bisa mengatakan bahwa aku membawa bukti dari nama itu. Aku membawa ingatan tentang suara yang pernah dikatakan: *Nama itu adalah Kara. Aku bukan udara yang lewat.*"
 
@@ -69,7 +69,7 @@ Sebelum dia pergi, bayangan itu berbisik: "Di Stasiun 13, dengar desah duduk di 
 
 Mila mengangguk. Ia meninggalkan kafe dengan tasnya yang sedikit lebih berat. Langit malam kota Senja tidak berubah, tetapi perjalanannya terasa berbeda. Ada banyak cerita yang tampak berliku di antara kabut dan lampu sorot. Di setiap sudut, kata-kata tampak berbisik. Ada seorang penjual bunga yang menutup kiosnya dengan tangan gemetar. Ada seorang anak perempuan yang menyisir kemejanya sambil melihat pilar-pilar trotoar. Ada juga laki-laki tua yang duduk di bangku, menatap ke arah yang sama, sepertinya mendengarkan sesuatu pada udara.
 
-Ketika ia berjalan menuju stasiun, langkah-langkahnya terasa berat dan ringan pada saat yang sama. Berat karena beban nama. Ringan karena dia membawa kepercayaan bahwa ia tidak sendirian. City Senja sudah familiar, tetapi ia baru benar-benar membuka matanya hari ini. Semua hal kecil tampak penuh arti. Setiap orang yang melintas mungkin membawa nama mereka sendiri, atau mungkin mereka adalah bayangan yang belum menemukan caranya untuk bernapas.
+Ketika ia berjalan menuju stasiun, langkah-langkahnya terasa berat dan ringan pada saat yang sama. Berat karena beban nama. Ringan karena dia membawa kepercayaan bahwa ia tidak sendirian. Kota Senja sudah familiar, tetapi ia baru benar-benar membuka matanya hari ini. Semua hal kecil tampak penuh arti. Setiap orang yang melintas mungkin membawa nama mereka sendiri, atau mungkin mereka adalah bayangan yang belum menemukan caranya untuk bernapas.
 
 Stasiun 13 tidak berada di pusat kota. Ia tersembunyi di antara jaringan kereta bawah tanah yang jarang digunakan. Pintu masuknya ditandai oleh lampu neon yang berkedip pelan. Tulisan *Stasiun 13* hampir terhapus, tetapi masih cukup jelas. Di depan pintu, sebuah papan kecil bertuliskan: *Di sini, nama tidak hanya melintas. Ia bertanya.*
 
@@ -81,7 +81,7 @@ Suara Nyala di pergelangan tangannya berubah lagi. Ia tidak lagi berbicara denga
 
 Ketika Mila mencapai landasan, dia melihat banyak orang. Bukan penumpang biasa. Mereka adalah bayangan yang berjalan, duduk, dan menunggu. Seorang perempuan membawa tas belanja, tetapi noda-noda di tasnya memberi kesan bahwa ia baru saja menulis sesuatu. Seorang lelaki muda membaca halaman kosong yang seolah menunggu kata-kata untuk mengisinya. Ada juga seorang musisi yang memetik gitar lama, menghasilkan nada-nada yang sepi.
 
-Di tengah platform ada pria bertopi márang itu, seperti janji yang telah datang. Aroma elektrik dan tembaga menyelinap dari bajunya. Wajahnya tidak menunjukkan kejut, hanya pengakuan.
+Di tengah platform ada pria bertopi merang itu, seperti janji yang telah datang. Aroma elektrik dan tembaga menyelinap dari bajunya. Wajahnya tidak menunjukkan kejut, hanya pengakuan.
 
 "Kau datang," katanya.
 
@@ -117,19 +117,19 @@ Bayangan itu bergeser. "Aku adalah satu dari banyak yang menunggu untuk diberi n
 
 Mila mengangguk lagi. Petunjuk itu membuat hatinya berdebar. Ia menggeser tasnya agar amplop merah masih aman. Bayangan itu tidak tampak terlalu terganggu oleh kehadirannya.
 
-"Bawa aku trotoar lagi," bisik bayangan itu. "Bawa aku pada orang yang tidak sengaja lewat ketika mereka mencari yang hilang. Namaku hanya akan menjadi kuat jika ia tidak dipaksa."
+"Bawa aku ke trotoar lagi," bisik bayangan itu. "Bawa aku pada orang yang tidak sengaja lewat ketika mereka mencari yang hilang. Namaku hanya akan menjadi kuat jika ia tidak dipaksa."
 
-Mila memejamkan mata. Ia memikirkan kata-kata barista: *Jangan biarkan aku menjadi kilau.* Ia memikirkan kertas Kara, pesan dari ruang, dan ruang dari nama. Tiba-tiba ia memahami bahwa stasiun ini bukan hanya penerima; ia juga penjaga. Jika ruangnya tidak lebar, nama akan terkurung. Jika terlalu sempit, nama akan terkikis.
+Mila memejamkan mata. Ia memikirkan kata-kata barista tentang cahaya yang bisa membuka atau menutup. Ia memikirkan kertas Kara, pesan dari ruang, dan ruang dari nama. Tiba-tiba ia memahami bahwa stasiun ini bukan hanya penerima; ia juga penjaga. Jika ruangnya tidak lebar, nama akan terkurung. Jika terlalu sempit, nama akan terkikis.
 
 Dia mengangkat kepala. Di sekelilingnya, beberapa bayangan menoleh, tetapi tidak mengejarnya. Mereka tampak seperti penonton yang mengizinkan sebuah cerita untuk terus bergerak.
 
-Pria bertopi márang menatapnya, lalu mengangguk pelan. "Pergilah ke bingkai. Jika kau meletakkan kunci di sana, kau akan tahu apakah kau berada di jalan yang benar. Dan jangan lupa: ketika kau memasuki ruang itu, jangan bawa terlalu banyak kata. Biarkan kata yang sudah ada mengisi dirinya sendiri."
+Pria bertopi merang menatapnya, lalu mengangguk pelan. "Pergilah ke bingkai. Jika kau meletakkan kunci di sana, kau akan tahu apakah kau berada di jalan yang benar. Dan jangan lupa: ketika kau memasuki ruang itu, jangan bawa terlalu banyak kata. Biarkan kata yang sudah ada mengisi dirinya sendiri."
 
 Mila bangkit. Tangannya gemetar sedikit ketika ia mengambil kunci tembaga dari dalam tas. Permukaannya terasa hangat. Bukan karena suhu, tetapi karena daya tarik ruangnya.
 
 Ia melangkah ke area di mana rel tua bertemu dinding beton. Ada bingkai terbuka di sana, setengah tertutupi grafiti. Di tengahnya, ada sebuah lubang, lebih mirip pintu kecil daripada jendela. Simbol lingkaran halus tampak di satu sisi.
 
-Mila mengangkat tangan. Di sekitarnya, bayangan-bayangan seperti menarik napas. Topi pria bertopi márang berputar sekali.
+Mila mengangkat tangan. Di sekitarnya, bayangan-bayangan seperti menarik napas. Topi pria bertopi merang berputar sekali.
 
 Ketika kunci tembaga masuk, ia merasa seperti memasukkan sebuah kata ke dalam mulut. Bunyi mekanisme tua berderit, dan dinding di sekitarnya bergetar seperti senar gitar yang dipetik.
 
@@ -151,7 +151,7 @@ Perempuan dalam cermin mencondongkan kepala. "Itu sudah merupakan awal. Selanjut
 
 Mila merasakan betapa besarnya artinya. Kata-kata itu tidak hanya menjelaskan. Mereka menantangnya.
 
-Ketika ia berjalan keluar dari ruangan kecil itu, pria bertopi márang sudah menunggu di luar. Ia tampak sedikit lebih segar, seolah ada angin baru yang masuk.
+Ketika ia berjalan keluar dari ruangan kecil itu, pria bertopi merang sudah menunggu di luar. Ia tampak sedikit lebih segar, seolah ada angin baru yang masuk.
 
 "Kau telah memasuki ruang yang tepat, tetapi bukan yang terakhir," katanya. "Namanya akan menunggu lagi. Dan jangan lupa: sebagai penjaga, kau tidak hanya memanggil nama. Kau juga membiarkan mereka menemukan dirimu."
 
@@ -161,7 +161,7 @@ Saat ia naik kembali ke permukaan, suara-suara di stasiun ikut bersamanya. Ada l
 
 Suara gelang itu lembut. "Tidak ada terlalu banyak jika kau membawa mereka dengan teliti. Ada terlalu banyak jika kau membawa mereka seperti beban."
 
-Di permukaan, kota Senja kembali. Namun aya sesuatu yang berbeda. Jalur-laluan yang tadi tampak hanya berwarna dan suara, kini tampak seperti lapisan kertas. Ada pilihan, dan setiap pilihan membawa nama.
+Di permukaan, kota Senja kembali. Namun ada sesuatu yang berbeda. Jalur-laluan yang tadi tampak hanya berwarna dan suara, kini tampak seperti lapisan kertas. Ada pilihan, dan setiap pilihan membawa nama.
 
 Ketika ia melangkah ke luar, lampu-lampu neon di persimpangan berkedip lembut. Di sepanjang jalan, sebuah poster tua menampilkan wajah seorang perempuan dengan mata tertutup. Di bawahnya tertulis: *Suara yang benar tidak selalu keras. Beberapa menunggu agar kau mendengar dengan hati.*
 

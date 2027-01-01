@@ -125,13 +125,13 @@ Lalu hening.
 
 Tukang Sutra tidak bergerak lagi.
 
-Mila menutup mata pria itu dengan lembut, lalu berdiri. Ia berjalan keluar dari gang untuk terakhir kalinya, meninggalkan benang-benang yang kini tidak lagi bergetar.
+Mila menutup mata perempuan itu dengan lembut, lalu berdiri. Ia berjalan keluar dari gang untuk terakhir kalinya, meninggalkan benang-benang yang kini tidak lagi bergetar.
 
 Dan ketika ia sampai di ujung gang, ia menoleh ke belakang—dan melihat sesuatu yang membuatnya berhenti bernapas.
 
 Benang-benang itu bersinar. Semua. Bersamaan. Cahaya perak yang terang, seperti bintang yang jatuh ke bumi.
 
-Dan di cahaya itu, Mila melihat bayangan—puluhan bayangan—berdiri di dalam ruangan. Semua nama yang pernah ditengah oleh Tukang Sutra. Semua rumah yang pernah ia bangun.
+Dan di cahaya itu, Mila melihat bayangan—puluhan bayangan—berdiri di dalam ruangan. Semua nama yang pernah ditenun oleh Tukang Sutra. Semua rumah yang pernah ia bangun.
 
 Mereka tidak berbicara. Mereka hanya berdiri, menatap Mila, lalu satu per satu... mengangguk.
 

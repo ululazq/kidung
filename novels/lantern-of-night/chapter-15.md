@@ -99,7 +99,7 @@ Bukan untuk mencari nama. Bukan untuk memberi rumah. Tapi untuk satu hal yang su
 
 Ia menuruni tangga yang familiar, melewati platform yang sepi, sampai ke ruangan kecil dengan pintu kayu dan simbol lingkaran putus.
 
-Di sepanjang perjalanan, Mila melewati gang-gang yang pernah ia susuri di malam-malam pertamanya sebagai penjaga. Gang tempat ia pertama kali melihat bayangan yang menangis. Sudut tempat ia memberi rumah pertama kepada nama asing. Lampu jalan tempat pria bertopi pernah menungguhnya dengan secangkir teh yang selalu hangat.
+Di sepanjang perjalanan, Mila melewati gang-gang yang pernah ia susuri di malam-malam pertamanya sebagai penjaga. Gang tempat ia pertama kali melihat bayangan yang menangis. Sudut tempat ia memberi rumah pertama kepada nama asing. Lampu jalan tempat pria bertopi pernah menunggunya, topi fedora dan secangkir kopi dingin selalu di sisinya.
 
 Ia berhenti sejenak di depan kafe Awan, menatap jendelanya yang hangat. Di dalam, dua bayangan duduk di meja pojok—dua nama yang pernah ia selamatkan, sekarang hidup sebagai manusia biasa, tertawa di atas kopi. Mila tidak mengenal nama mereka lagi. Tetapi ia mengenali kehangatan itu. Dan itu cukup.
 

@@ -37,13 +37,11 @@ Di bawah tanah, udara terasa lebih berat. Dinding beton yang penuh coretan menya
 
 Mila menuruni tangga yang familiar, melewati platform yang sepi. Tidak ada bayangan malam ini—hanya keheningan yang tebal, seperti stasiun tahu apa yang akan terjadi. Bahkan lampu neon yang biasanya berkedip redup tampak tenang, memancarkan cahaya yang rata, seperti dunia yang menahan napas.
 
-Di sepanjang dinding, coretan-capita lama yang pernah ia baca berkali-kali kini terasa seperti pesan yang baru: *nama yang dipecah tidak pernah benar-benar hilang—ia hanya menunggu tangga yang sama untuk turun.* Mila berhenti sejenak, menelusuri huruf-huruf itu dengan ujung jarinya. Tiga tahun lalu, tulisan itu hanya coretan. Malam ini, ia tahu siapa yang menulisnya.
+Di sepanjang dinding, coretan lama yang pernah ia baca berkali-kali kini terasa seperti pesan yang baru: *nama yang dipecah tidak pernah benar-benar hilang—ia hanya menunggu tangga yang sama untuk turun.* Mila berhenti sejenak, menelusuri huruf-huruf itu dengan ujung jarinya. Tiga tahun lalu, tulisan itu hanya coretan. Malam ini, ia tahu siapa yang menulisnya.
 
 *Sari,* bisiknya. *Kau sudah tahu sejak awal, bukan?*
 
 Tidak ada jawaban. Hanya keheningan yang semakin dalam, dan di ujung platform, ruangan kecil dengan pintu kayu dan simbol lingkaran putus. Ruangan tempat ia pertama kali melihat Kara di cermin.
-
-Di ujung platform, ruangan kecil dengan pintu kayu dan simbol lingkaran putus. Ruangan tempat ia pertama kali melihat Kara di cermin.
 
 Mila mengeluarkan kunci tembaga. Tangan gemetar, tapi ia berhasil memasukkan kunci ke lubangnya. Pintu terbuka.
 

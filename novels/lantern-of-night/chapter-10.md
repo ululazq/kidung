@@ -39,7 +39,7 @@ Wajahnya bukan lagi topeng. Bukan lagi asap. Tapi mata pria itu masih kosong—t
 
 Mila tersenyum lemah. "Tidak apa-apa. Itu pilihanku."
 
-Luruh menggeleng. "Bukan tidak apa-apa. Aku tahu rasanya kehilangan nama. Aku mengalaminya selama ratusan tahun." Ia menatap Mila. "Tapi ada sesuatu yang harus kau ketahui. Sesuatu yang tidak bisa kukatakan semalam."
+Luruh menggeleng. "Bukan tidak apa-apa. Aku tahu rasanya kehilangan nama. Aku mengalaminya selama ratusan tahun." Ia menatap Mila. "Tapi ada sesuatu yang harus kau ketahui. Sesuatu yang tidak bisa kukatakan sebelum kau tidur."
 
 "Apa?"
 
@@ -65,13 +65,13 @@ Luruh menunduk. "Mereka bebas. Tapi kebebasan tanpa rumah... mereka berkeliaran.
 
 "Di mana mereka sekarang?"
 
-"Di sini. Di Aula Kenangan. Aku membawa mereka ke sini semalam—semua benang yang kulepaskan. Tiga puluh tujuh nama. Mereka menunggu di ruang bawah, mencari rumah yang tidak lagi ada."
+"Di sini. Di Aula Kenangan. Aku membawa mereka ke sini—semua benang yang kulepaskan. Tiga puluh tujuh nama. Mereka menunggu di ruang bawah, mencari rumah yang tidak lagi ada."
 
 Mila menarik napas dalam. Tiga puluh tujuh nama. Tiga puluh tujuh rumah yang hancur ketika Kolektor menyerang.
 
 "Kenapa kau bawa mereka ke sini?"
 
-"Karena ini satu-satunya tempat yang mereka ingat. Dan karena..." Luruh menatapnya, "kau satu-satunya vessel yang tersisa yang bisa memberi mereka rumah."
+"Karena ini satu-satunya tempat yang mereka ingat. Dan karena..." Luruh menatapnya, "kau satu-satunya vessel yang masih bisa memberi mereka rumah."
 
 ---
 
@@ -174,4 +174,4 @@ Ia sedang berjalan menuju sesuatu.
 
 Di sebuah gang sempit, seorang penjual makanan malam yang menjaga gerobaknya menatapnya lewat dan mengangguk—bukan karena mengenalnya, tetapi karena di Kota Senja, semua orang yang berjalan di tengah hujan larut malam adalah orang yang sedang menuju suatu tempat. Mila mengangguk balas, dan untuk sesaat, ia merasa menjadi bagian dari kota itu dengan cara yang tidak pernah ia rasakan sebelumnya: bukan sebagai penjaga yang berdiri di luar, tetapi sebagai salah satu dari mereka yang berjalan, yang menunggu, yang mencari.
 
-Di dalam tasnya, Nyala berdenyut pelan—hangat, mantap, seperti lentera yang tahu bahwa meskipun pemiliknya kehilangan banyak hal, ia masih tahu ke mana harus pergi.
+Di pergelangan tangannya, Nyala berdenyut pelan—hangat, mantap, seperti lentera yang tahu bahwa meskipun pemiliknya kehilangan banyak hal, ia masih tahu ke mana harus pergi.

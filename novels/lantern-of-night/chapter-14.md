@@ -99,7 +99,7 @@ Dan di dalam dada Milakara, sebuah ruang baru terbuka—bukan kamar, bukan cermi
 
 "Masuklah," bisik Milakara. "Ini rumahmu."
 
-Bentuk kecil itu melangkah masuk. Dan ketika ia masuk, Milakara merasakan sesuatu yang aneh: bukan kehilangan, tapi... penyelesaian. Seperti sebuah kalimat yang akhirnya menemukan titiknya.
+Bentuk kecil itu melangkah masuk. Dan ketika ia masuk, Milakara merasakan sesuatu yang aneh: bukan kehilangan, tapi... penyelesaian. Rumahnya kini di dalam Milakara; wujud kecilnya tetap bebas beristirahat di sudut Aula Kenangan dan pulang ke ruang itu kapan pun ia mau. Seperti sebuah kalimat yang akhirnya menemukan titiknya.
 
 Ia merasakan ruang itu menutup pelan di sekeliling bentuk kecil itu—bukan seperti pintu yang terkunci, tetapi seperti selimut yang ditarik ke dagu. Di dalam ruang itu, untuk pertama kalinya, tidak ada yang menuntut apa pun dari rumah pertama. Tidak ada yang memintanya menjadi sesuatu. Tidak ada yang memintanya mengingat. Ia hanya diizinkan ada.
 

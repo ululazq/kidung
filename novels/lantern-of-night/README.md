@@ -50,7 +50,7 @@ Namun ketika nama-nama mulai hilang secara paksa, Mila menemukan bahwa di balik 
 - **Barista Tua** — penjaga kafe; memberi petunjuk, menjaga bayangan.
 - **Wanita Tua Midnight Parlor** — penengah; ruang cermin Kara.
 - **Tukang Sutra** — penenun kata rusak; mentor; namanya dicuri Kolektor (Act II).
-- **Anak Kapur** — bocah yang menggambar nama di trotoar; menulis nama Mila kembali (Act III).
+- **Anak Kapur** — bocah tanpa nama yang menggambar huruf "K" dengan kapur di trotoar (bab 2) dan menyambungkan dua lingkaran menjadi satu (bab 11).
 - **Luruh (The Collector)** — antagonis; topeng banyak wajah; nama yang tak pernah diberi rumah.
 
 ## Chapters
@@ -73,4 +73,4 @@ Namun ketika nama-nama mulai hilang secara paksa, Mila menemukan bahwa di balik 
 
 ---
 
-**Total:** ±30.600 kata | **Status:** Complete | **Bahasa:** Indonesia (istilah supernatural Indonesia; antagonis English title "The Collector")
+**Total:** ±30.700 kata | **Status:** Complete | **Bahasa:** Indonesia (istilah supernatural Indonesia; antagonis English title "The Collector")

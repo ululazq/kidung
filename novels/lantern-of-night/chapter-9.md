@@ -113,7 +113,7 @@ Luruh berjalan ke tengah aula, ke bawah cahaya lentera yang bersinar. Ia mengang
 
 Dan Luruh mengangguk. "Kau benar. Kau bukan milikku. Kalian adalah nama yang berhak memilih rumahmu sendiri."
 
-Ia mengulurkan tangan, dan satu per satu, benang-benang itu terbang ke arah tempat-tempat yang mereka inginkan: ke kafe barista tua, ke Stasiun 13, ke Aula Kenangan, ke ruang-ruang yang pernah mereka dambakan.
+Ia mengulurkan tangan, dan satu per satu, benang-benang itu berputar mengitarinya—bebas, tetapi tanpa rumah. Luruh mengumpulkan mereka perlahan, seperti menggiring cahaya yang tersesat, dan membawa mereka ke ruang bawah Aula Kenangan untuk menunggu.
 
 Mereka tidak membutuhkan pemilik. Mereka hanya membutuhkan rumah.
 
@@ -123,19 +123,13 @@ Dan ketika benang terakhir terlepas, Luruh menoleh ke Mila.
 
 Mila tersenyum. "Aku ingin mengingat namaku sendiri."
 
-Luruh mengangguk. "Aku bisa membantumu. Tapi harga... harga adalah kau harus memberiku setengah nama lainnya. Kara."
+Luruh mengangguk, lalu menggeleng pelan. "Aku bisa membantumu mengingat. Tapi aku tidak akan mengambil setengah namamu yang lain. Kara tetap milikmu."
 
-Mila membeku. "Apa artinya itu?"
+Mila membeku. "Kenapa?"
 
-"Itu berarti kau akan menjadi sangat kosong. Kau akan kehilangan semua ingatan tentang nama-nama yang telah kau selamatkan. Kau akan kehilangan... dirimu sendiri."
+"Karena mengambil adalah caraku menjadi Kolektor. Jika aku mengambil lagi—meski kau menawarkannya—aku hanya mengulang kekosongan yang sama." Luruh menatap tangannya yang kini hanya satu. "Kau memberiku rumah, Mila. Biar rumah itu cukup."
 
-Tapi Mila tidak takut. Karena ia tahu satu hal: jika ia tidak melakukannya, Luruh akan kehilangan rumahnya lagi. Dan kekosongan itu... akan kembali.
-
-"Aku akan melakukannya," bisiknya.
-
-Luruh mengulurkan tangan, menyentuh dadanya. Dan untuk pertama kalinya, Mila merasakan sesuatu yang aneh:
-
-Sesuatu di dalam dirinya mulai hilang.
+Dan untuk pertama kalinya, Mila merasakan sesuatu yang aneh: kekosongan di dadanya berhenti meluas. Yang hilang tetap hilang, tetapi tidak ada lagi yang diambil darinya malam itu.
 
 ---
 
@@ -169,7 +163,7 @@ Ia tidak sendirian.
 
 Di tangannya, amplop merah itu masih ada—surat Kara, kata-kata yang sekarang terasa seperti pesan dari separuh dirinya yang lain: *Jika kau membawa cahaya, biarkan ia menyalakan sesuatu di dalammu, bukan menenggelamkannya.* Mila menekannya ke dadanya. Cahaya tidak pernah menenggelamkannya, pikirnya. Cahaya selalu menyalakan sesuatu. Bahkan ketika yang tersisa tinggal sedikit, ia masih bisa memilih apa yang ingin ia nyalakan.
 
-Di saku mantelnya, Nyala berdenyut—tidak terang, tidak redup, tetapi mantap, seperti detak jantung yang telah menemukan ritmenya. Mila menatapnya lama. Ia tidak ingat warna senja. Ia tidak ingat nama jalan tempat ia dibesarkan. Ia bahkan tidak ingat seperti apa wajah ibunya. Tetapi ia ingat ini: bahwa ada sesuatu di dalam dirinya yang memilih, setiap hari, untuk terus menjadi rumah. Dan selama itu masih ada, ia tidak akan pernah benar-benar kosong.
+Di pergelangan tangannya, Nyala berdenyut—tidak terang, tidak redup, tetapi mantap, seperti detak jantung yang telah menemukan ritmenya. Mila menatapnya lama. Ia tidak ingat warna senja. Ia tidak ingat nama jalan tempat ia dibesarkan. Ia bahkan tidak ingat seperti apa wajah ibunya. Tetapi ia ingat ini: bahwa ada sesuatu di dalam dirinya yang memilih, setiap hari, untuk terus menjadi rumah. Dan selama itu masih ada, ia tidak akan pernah benar-benar kosong.
 
 Karena Luruh—yang dulunya Kolektor, yang dulunya vessel yang kehilangan segalanya—sekarang punya rumah. Dan ia, Mila, tidak lagi hanya vessel.
 

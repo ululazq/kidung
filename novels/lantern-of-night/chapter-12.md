@@ -15,7 +15,7 @@ Malam itu, ketika Luruh tertidur di kursinya, Milakara berjalan ke ruang bawah.
 
 Ia tidak membawa lentera. Nyala di pergelangan tangannya menyala cukup terang untuk menerangi jalan.
 
-Tangga menuju ruang bawah tidak pernah dipakai oleh siapa pun sejak ia mengenal Aula Kenangan. Debu menebal di setiap anak tangga, dan udara di sana lebih dingin daripada udara di atas—dingin yang tidak datang dari suhu, tetapi dari lamanya tempat itu tidak disentuh. Milakara menuruni tangga itu pelan-pelan, merasakan setiap langkah menggema di ruang kosong.
+Tangga menuju ruang terdalam di bawah ruang bawah itu tidak pernah dipakai oleh siapa pun sejak ia mengenal Aula Kenangan—bahkan ketika ia menampung tiga puluh tujuh nama di ruang bawah, ia tidak tahu tangga ini ada. Debu menebal di setiap anak tangga, dan udara di sana lebih dingin daripada udara di atas—dingin yang tidak datang dari suhu, tetapi dari lamanya tempat itu tidak disentuh. Milakara menuruni tangga itu pelan-pelan, merasakan setiap langkah menggema di ruang kosong.
 
 Di dinding, coretan-coretan yang sama dengan Stasiun 13: lingkaran putus, lingkaran utuh, dan di antara keduanya, sebuah garis yang tidak pernah ia pahami. Malam ini, untuk pertama kalinya, garis itu terasa seperti pintu.
 

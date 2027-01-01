@@ -59,7 +59,7 @@ Mila menelan. "Ya. Aku membawa nama Kara. Aku ingin tahu apakah kau ingin menjad
 
 Perempuan itu tertawa lembut. "Itu pertanyaan yang baik. Di sini, beberapa orang datang karena mereka ingin menjinakkan bayangan. Beberapa datang karena mereka ingin menjaga nama. Aku tidak ingin salah dikatakan. Aku ingin menjadi ruang yang bisa menerima suaramu."
 
-Mila merasakan perutnya bergetar. Ia teringat kata-kata barista di kafe: *Nama yang benar memilih bagaimana ia ingin hidup.*
+Mila merasakan perutnya bergetar. Ia teringat kata-kata barista di kafe: nama yang memilih berhenti berarti ada sesuatu yang harus didengar.
 
 "Jika kau adalah ruang, apa yang kau inginkan?" tanyanya.
 
@@ -89,11 +89,11 @@ Ketika tinta menyentuh kertas, udara di ruangan itu berderak. Cermin besar di de
 
 "Baik," berkata suara yang datang dari cermin. "Kau sudah memulai dengan benar. Sekarang, lihat ke dalam. Dan biarkan aku menatap kembali tidak sebagai sebuah nama, tetapi sebagai pilihan."
 
-Mila menatap. Di dalam cermin, perempuan hitam panjang itu berdiri. Ia berjalan ke arah cermin dan seolah-olah menyentuh permukaan dari dalam. Titik-titik kecil cahaya muncul di antara jarinya.
+Mila menatap. Di dalam cermin, perempuan berambut hitam panjang itu berdiri. Ia berjalan ke arah cermin dan seolah-olah menyentuh permukaan dari dalam. Titik-titik kecil cahaya muncul di antara jarinya.
 
 "Aku siap," katanya. "Tetapi juga ingat: aku bukan sesuatu yang harus dipaksa siap. Aku siap karena kau memberi aku ruang untuk memilihnya sendiri. Bukan karena kau ingin menutupku dalam kata yang sudah ditentukan."
 
-Mila merasakan getaran hangat di dada. Ia mengingat semua pertemuannya malam itu: kafe, bayangan di antara rak, pria bertopi márang, dan cermin sebelumnya. Semua itu menunjukkan satu hal: namanya adalah sesuatu yang hidup di antara pilihan.
+Mila merasakan getaran hangat di dada. Ia mengingat semua pertemuannya malam itu: kafe, bayangan di antara rak, pria bertopi merang, dan cermin sebelumnya. Semua itu menunjukkan satu hal: namanya adalah sesuatu yang hidup di antara pilihan.
 
 Wanita tua menepuk bahunya. "Sekarang datanglah kembali ke ruang utama. Itu belum selesai. Kita akan meminta cermin lain untuk berbicara. Dan setelah itu, aku akan menunjukkan satu hal lagi. Tidak semua ruang ingin diterangi. Beberapa ruang hanya ingin dihormati."
 
@@ -147,7 +147,7 @@ Mila menatap sekeliling. Ruang parlor kini terasa seperti bagian dari sebuah org
 
 Wanita tua itu mengangguk puas. "Bagus. Dan satu lagi: jangan lupa memberikan ruang untuk dirimu sendiri. Nama-nama bisa meminta banyak hal. Mereka juga bisa mengisi dirimu dengan keheningan. ketika kau pulang nanti, biarkan Nyala tetap hangat, tetapi jangan biarkan cahayanya menutupi suara yang baru saja kau dengar."
 
-Mila bangkit. Ia memandang ke cermin lagi. Di dalamnya, perempuan hitam panjang itu berjalan menjauh, menunjukkan ruangan taman yang kini seolah menunggu seseorang untuk duduk di bangku. Ketika ia berbalik, wajahnya dipenuhi kesabaran yang lembut.
+Mila bangkit. Ia memandang ke cermin lagi. Di dalamnya, perempuan berambut hitam panjang itu berjalan menjauh, menunjukkan ruangan taman yang kini seolah menunggu seseorang untuk duduk di bangku. Ketika ia berbalik, wajahnya dipenuhi kesabaran yang lembut.
 
 "Sampai nanti, Mila," katanya. "Ketika kau datang, bawalah cahaya yang bisa menjadi lampu meja, bukan sorot yang memaksa."
 
@@ -205,7 +205,7 @@ Di sudut parlor, seorang pria dengan topi bundar duduk sendiri memikirkan sesuat
 
 Wanita tua itu menepuk lembut meja. "Ada lagi satu hal yang harus kau ketahui. Di ruang ini, kadang nama tidak langsung menjawab. Ia menunggu agar kau menjadi orang yang bisa menunggu dengannya. Itu adalah bagian dari menjaga."
 
-Mila mengangguk. Ia merasakan ketidaknyamanan yang baik. Penantian itu bukan pasif. Itu adalah kerja. Ia menarik amplifier kecil dari tasnya, tidak hanya untuk menyalakan Nyala, tetapi untuk memastikan bahwa ia tetap hadir dalam batas yang benar.
+Mila mengangguk. Ia merasakan ketidaknyamanan yang baik. Penantian itu bukan pasif. Itu adalah kerja. Ia menyentuh gelang peraknya, memastikan Nyala tetap hangat dan ia tetap hadir dalam batas yang benar.
 
 "Kalau begitu, aku ingin menempatkan Kara di sebuah ruang yang bisa melakukan dua hal," katanya perlahan. "Ruang yang tidak hanya memberikan rumah, tetapi juga menunggu. Ruang yang bisa menjadi latihan untuk kata yang lain."
 
@@ -225,7 +225,7 @@ Wanita tua itu mengangkat cangkir dan mengangkat matanya ke arah cermin. "Kalau 
 
 Mila bergeser ke kursi yang disebut kursi bayang. Di udara, cermin bundar tampak semakin redup, seperti menunggu. Ia menempatkan amplop merah di pangkuannya. Ada perasaan berbeda sekarang: tidak lagi terburu-buru, melainkan penuh perhatian.
 
-Dalam cermin, perempuan hitam panjang itu muncul kembali. Ia tidak lagi menatap langsung. Ia berjalan pelan ke arah jendela taman. Cahaya di dalam cermin berputar perlahan, menampakkan lebih banyak sudut dan tekstur. Ruang itu tampak semakin hidup.
+Dalam cermin, perempuan berambut hitam panjang itu muncul kembali. Ia tidak lagi menatap langsung. Ia berjalan pelan ke arah jendela taman. Cahaya di dalam cermin berputar perlahan, menampakkan lebih banyak sudut dan tekstur. Ruang itu tampak semakin hidup.
 
 "Kara," bisik wanita tua, dengan suaranya hampir menyatu dengan desah lampu. "Jika kau ingin memilih rumah yang mendengarkan, aku akan memberimu kursi. Jika kau ingin memilih rumah yang menghargai keheningan, aku akan memberimu sudut."
 

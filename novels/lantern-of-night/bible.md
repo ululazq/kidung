@@ -11,16 +11,16 @@ Sudah diungkap ke pembaca sampai: bab 15
 | Nama baku | Peran | Catatan |
 |---|---|---|
 | Mila | protagonis, penjaga lentera, setengah nama | vessel hidup. Setengah dari "Milakara" |
-| Kara | nama yang dicari Mila, setengah lainnya | gadis yang menggambar ruangan. Dicuri dari dada Mila oleh Tukang Sutra. Menyatu kembali bab 11 |
+| Kara | nama yang dicari Mila, setengah lainnya | gadis yang menggambar ruangan. Dicuri Kolektor enam bulan sebelum bab 1; benangnya ditenun Tukang Sutra ke dada Mila saat kunjungan pertama Mila (bab 4, diungkap bab 7). Menyatu kembali bab 11 |
 | Milakara | nama penuh setelah reunifikasi | Mila + Kara. Menyatu bab 11 di Stasiun 13 |
 | Sari | penjaga pertama, nenek moyang Mila | menciptakan Milakara dari dua setengah nama. Surat muncul bab 15 |
 | Luruh | "Kolektor", antagonis utama | nama yang tak pernah diberi rumah; memanen nama untuk menyusun diri. Berubah bab 8-9. Nama "Luruh" ternyata pinjaman dari rumah pertama |
 | rumah pertama | antagonis bab 12-13, guci kedua | vessel tertua yang lupa namanya sendiri. Diselamatkan Milakara, diberi rumah di dalam dirinya |
-| Tukang Sutra | penenun kata rusak, mentor | namanya dicuri Luruh. Mati bab 8 |
+| Tukang Sutra | penenun kata rusak, mentor, perempuan tua | benang-benangnya dicuri Kolektor bab 7. Mati bab 8 |
 | pria bertopi | penjaga Stasiun 13 | tahu sejarah nama-nama |
 | barista tua (Awan) | penjaga kafe, vessel tua | nama asli **Awan**; vessel sebelumnya yang diberi nama ulang |
 | wanita tua Midnight Parlor | penengah | ruang cermin Kara |
-| Anak Kapur | bocah yang menggambar nama di trotoar | **TIDAK MUNCUL DI BAB**. Nama ini ada di README tapi tidak terpakai di 15 bab |
+| Anak Kapur | bocah yang menggambar nama di trotoar | muncul tanpa nama: menggambar huruf "K" (bab 2), menyambungkan dua lingkaran jadi satu (bab 11). Label "Anak Kapur" hanya dari README |
 
 Ejaan wajib: **Mila**, **Kara**, **Milakara**, **Luruh**, **Kolektor** (tanpa "the"), **Sari**, **Awan**, **Tukang Sutra** (tanpa "sang").
 
@@ -100,7 +100,7 @@ Tiga puluh tujuh nama diselamatkan Milakara, masuk ke tubuhnya setelah Luruh ber
 - **Harga**: setiap nama yang diberi rumah, penjaga kehilangan satu fragmen ingatan. **Akumulatif dan permanen.** Mila kehilangan ingatan terus-menerus di sepanjang novel.
 - **Siapa yang bisa memakai**: vessel (Mila, Awan, rumah pertama). Orang biasa tidak bisa melihat nama atau bayangan.
 - **Tidak bisa**:
-  - mengembalikan ingatan yang sudah hilang (kecuali nama itu mengingatkan kembali penjaga — tidak terjadi di novel ini)
+  - mengembalikan ingatan yang sudah hilang (pengecualian bab 6: mengingat nama lengkap Milakara memulihkan tiga ingatan inti—warna kamar, wajah Sari, suara pertama)
   - memaksa nama masuk ke rumah; harus sukarela
   - menghidupkan nama yang sudah benar-benar Gone (hancur total, tidak ada jejak)
 - **Nyala**: lentera hidup, sensor nama. Berdenyut sesuai ritme kota, memberi petunjuk arah, merasakan kehadiran nama.
@@ -137,7 +137,7 @@ Novel ini berlangsung dalam sekitar 2 minggu (bab 1-11), lalu loncat 3 hari (bab
 | 1 | kotak surat merah | ya — bab 15, surat Sari |
 | 1 | kunci tembaga | ya — dipakai terus-menerus |
 | 2 | Tukang Sutra | ya — mati bab 8, benangnya jadi plot driver |
-| 3 | "rumah pertama" disebut | ya — bab 12 muncul sebagai guci kedua |
+| 4 | frasa "rumah pertama" (kamar Kara; tubuh Mila) | ya — bab 12 entitas rumah pertama muncul sebagai guci kedua; frasa bab 4 adalah metafora, bukan penyebutan entitasnya |
 | 4 | benang Kara di dada Mila | ya — bab 7 diungkap sepenuhnya |
 | 6 | nama "Milakara" | ya — bab 11 menyatu |
 | 11 | guci kedua dengan lingkaran utuh | ya — bab 12-14 |
@@ -153,7 +153,7 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab. Nov
 | Kara ada di dalam dada Mila | Mila | 4 |
 | Milakara = nama penuh | Mila | 6 |
 | Sari menciptakan Milakara | Mila | 6 |
-| Kolektor adalah Luruh | Mila | 2 (nama disebut), 8 (identitas jelas) |
+| Kolektor memakai nama Luruh | Mila | 7 (disebut Kara), 8 (dipakai menyapa) |
 | Luruh bukan nama asli Kolektor | Milakara, Luruh | 12 |
 | Rumah pertama ada di bawah Aula Kenangan | Milakara | 11-12 |
 | Harga memberi rumah: ingatan hilang | Mila | 2 (tersirat), 8 (disadari sepenuhnya) |
@@ -171,7 +171,7 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab. Nov
 | Hal | README | Bab yang terbit | Yang berlaku |
 |---|---|---|---|
 | Jumlah kata | ~40.000 kata | ±30.600 kata | bab |
-| Karakter "Anak Kapur" | ada di daftar | **tidak muncul di 15 bab** | bab (karakter ini tidak terpakai) |
+| Karakter "Anak Kapur" | menulis nama Mila kembali (Act III) | muncul tanpa nama bab 2 & 11, tidak menulis nama Mila | bab |
 | Kolektor mengambil Kara | README: "Kolektor menginginkannya" | Bab: Tukang Sutra yang menenun benang Kara ke dada Mila; Luruh baru muncul belakangan | bab |
 | Twist guci kedua | tidak disebutkan di README | bab 11 reveal guci kedua dengan lingkaran utuh | bab |
 | Ending | tidak detail di README | bab 15: surat Sari, Milakara jadi penjaga penuh, rumah pertama masih mencari nama | bab |
@@ -181,7 +181,7 @@ Novel ini jauh lebih pendek dari klaim README, dan beberapa elemen di README (se
 ## Catatan kualitas
 
 **Defect yang sudah diperbaiki:**
-- Encoding bab 2 & 3 (`m�rang`/`márang` → `merang`) sudah diperbaiki (9 kemunculan + em-dash rusak).
+- Encoding `márang` → `merang`: klaim lama "bab 2–3 bersih" ternyata tidak tuntas—audit 2 Jan 2027 masih menemukan `márang` di bab 1, 2, dan 3; kini diganti semua (verifikasi grep nol).
 - Bab 4-15 awalnya 770-1.451 kata (di bawah band 1.500-2.500) — sudah dipad ke 1.501-1.608 kata tanpa mengubah kanon.
 - Bab 9: blok duplikat "Penjaga itu berbicara" dihapus (defect copy-paste) dan diganti beat saksi-sumpah.
 - Bab 1: blok Stasiun 13 tampak berulang tetapi memang re-take stilistik (pass 1 bersih, pass 2 beat unik) — dipertahankan.
@@ -191,3 +191,17 @@ Novel ini jauh lebih pendek dari klaim README, dan beberapa elemen di README (se
 - Bab 4-15: plot jelas, pace cepat, arc lengkap.
 - Twist guci kedua (bab 11) efektif dan tidak terungkap prematur.
 - Reunifikasi Milakara (bab 11) + penyelamatan rumah pertama (bab 13) adalah dua klimaks emosional yang berbeda dan keduanya berfungsi.
+
+## Keputusan kanon audit 2 Jan 2027
+
+Audit ulang penuh 15 bab (bukan mengandalkan laporan lama). Keputusan Alfia, alur besar tidak diubah:
+
+1. **"Luruh" adalah nama pinjaman** (bab 12 menang). Pernyataan bab 7 bahwa Luruh nama asli Kolektor diubah menjadi kabar/konon yang belum tentu miliknya. Catatan Sari bab 6 (Kolektor dulunya vessel) adalah keyakinan Sari, bukan fakta final—asal-usul final: kekosongan rumah pertama yang bocor dan meminjam nama Luruh.
+2. **Kara tidak diambil Luruh** (bab 10 menang). Akhir bab 9 yang semula Luruh meminta setengah nama Kara dan Mila menyerahkan diubah: Luruh menolak mengambil lagi. Yang diberikan Mila hanya setengah nama "Mila" sebagai anchor.
+3. **37 benang yang dilepas bab 9 dikumpulkan Luruh ke ruang bawah Aula Kenangan** (bab 10), bukan terbang ke tempat masing-masing. Angka 37 adalah benang simpanan Tukang Sutra yang dicuri bab 7; 63 nama arsip bab 5 adalah total yang pernah diberi rumah Mila dalam enam bulan—keduanya hitungan berbeda, jangan disamakan.
+4. **Entri arsip Kara 15 Januari 2026 adalah tulisan Tukang Sutra** (rumah pertama Kara), bukan tulisan Mila; diselaraskan dengan "Kara dicuri enam bulan lalu" (bab 4).
+5. **Ruang terdalam di bawah ruang bawah Aula Kenangan** (guci kedua, bab 12) berbeda dari ruang bawah tempat 37 nama menunggu (bab 10); tangga ke ruang terdalam tidak pernah dipakai Mila.
+6. **Rumah pertama berumah di dalam Milakara** (bab 14); wujud kecilnya bebas beristirahat di sudut Aula Kenangan (bab 15) dan pulang ke ruang internalnya kapan pun.
+7. **Anak Kapur muncul** tanpa nama (bab 2 dan 11); klaim lama "tidak muncul" salah.
+8. **Sari**: penjaga pertama, pencipta Milakara, penyegel rumah pertama, dan penulis surat bab 15. Garis waktu hidupnya (ratusan tahun vs bayi Milakara) tidak dijelaskan teks—dicatat sebagai lubang yang disengaja misterius, bukan diisi karangan baru.
+9. Dara (bab 1 disebut, bab 5 entri arsip "cermin stasiun — 21 Maret") adalah nama yang pernah diberi rumah Mila; kata-katanya di bab 1 adalah ingatan Mila, bukan tokoh yang hadir.

@@ -12,7 +12,7 @@ Di Kota Senja yang tak pernah tidur, Mila—penjaga lentera hidup—memberi ruma
 
 - **Kejadian pemicu** (bab 1): Mila menemukan surat Kara di kotak surat merah dan memulai pencarian.
 - **Akhir Babak I** (bab 4): Tukang Sutra mengungkap bahwa Mila adalah vessel, "Mila" hanya setengah nama, dan Kara ada di dalam dadanya — dicuri dan ditenun ke tubuhnya.
-- **Titik tengah** (bab 8): Kolektor (Luruh) membunuh Tukang Sutra; Mila memeluknya alih-alih melawan. Luruh berubah dari monster menjadi penjaga. Tiga puluh tujuh nama dilepas.
+- **Titik tengah** (bab 8–9): Tukang Sutra mati setelah benangnya dicuri; Mila memeluk Kolektor alih-alih melawan. Luruh berubah dari monster menjadi penjaga dan melepas tiga puluh tujuh benang (bab 9).
 - **Titik terendah** (bab 13): Rumah pertama keluar dari guci dan menyerbu tubuh Milakara, mengambil alih, mengeluarkan tiga puluh tujuh nama, dan hampir menghancurkan Milakara.
 - **Klimaks** (bab 13, penyelesaian): Milakara tidak melawan rumah pertama—ia menerima kekosongannya, memeluknya, dan memberinya kedamaian. Rumah pertama berhenti menyerang dan menerima rumah di dalam Milakara.
 - **Resolusi** (bab 15): Enam bulan kemudian. Milakara menjaga Aula Kenangan bersama Luruh; rumah pertama mencari namanya sendiri; tiga puluh tujuh lentera menyala; surat Sari muncul.
@@ -36,11 +36,11 @@ Titik balik: bab 13, saat Milakara tidak melawan rumah pertama yang menyerbunya,
 
 **Rumah pertama** baru muncul sebagai antagonis kedua setelah Luruh berubah.
 
-1. Bab 3 — "rumah pertama" pertama disebut sebagai konsep.
+1. Bab 4 — frasa "rumah pertama" dipakai untuk kamar Kara dan tubuh Mila (metafora, bukan entitasnya).
 2. Bab 11 — guci kedua dengan lingkaran utuh terungkap di bawah Aula Kenangan.
 3. Bab 12 — rumah pertama bangun dan berbicara; berbohong tentang niat baiknya.
 4. Bab 13 — rumah pertama keluar, menyerang, lalu diselamatkan oleh Milakara.
-5. Bab 14 — rumah pertama mengembalikan benang Kara dan diberi rumah internal.
+5. Bab 14 — rumah pertama mengembalikan benang Kara dan diberi rumah internal di dalam Milakara (wujud kecilnya tetap bisa beristirahat di Aula).
 
 ## Subplot
 
@@ -56,8 +56,8 @@ Titik balik: bab 13, saat Milakara tidak melawan rumah pertama yang menyerbunya,
 | Bab | POV | Adegan | Perubahan status | Status |
 |---|---|---|---|---|
 | 1. Ember in the Alley | Mila | Kotak surat merah; surat Kara; Stasiun 13; pria bertopi | Penjaga lentera → penjaga yang mencari nama tertentu | selesai |
-| 2. Whisper of Shadows | Mila | Kafe; barista tua; bayangan; Aula Kenangan; Tukang Sutra menenun benang | Tidak tahu sistem → tahu bayangan dan rumah; Tukang Sutra menenun benang Kara ke dada Mila | selesai |
-| 3. The Midnight Parlor | Mila | Midnight Parlor; cermin; ruang Kara; "rumah pertama" disebut | Mencari di luar → mencari di dalam | selesai |
+| 2. Whisper of Shadows | Mila | Kafe; barista tua; bayangan; Stasiun 13; Anak Kapur menggambar "K"; Aula Kenangan disebut | Tidak tahu sistem → tahu bayangan dan rumah | selesai |
+| 3. The Midnight Parlor | Mila | Midnight Parlor; cermin; ruang Kara; kursi bayang | Mencari di luar → mencari di dalam | selesai |
 | 4. The Silk Weaver | Mila | Bengkel Tukang Sutra; kebenaran: Mila vessel, "Mila" setengah nama, Kara di dalam dada | Penjaga biasa → vessel ber-nama setengah | selesai |
 | 5. The Vanishing | Mila | Kolektor menyerbu Aula Kenangan; pria bertopi mati; Nyala padam pertama kali | Menghadapi bayangan biasa → menghadapi pencuri aktif | selesai |
 | 6. Aula Kenangan | Mila | Membaca arsip Sari; kebenaran: Mila + Kara = Milakara; Sari menciptakannya dari dua setengah nama | Tidak tahu asal → tahu dirinya ciptaan Sari | selesai |

@@ -57,7 +57,7 @@ Hening. Lalu Kara melangkah lebih dekat, mengulurkan tangan, menyentuh dada Mila
 
 "Luruh?"
 
-*Itulah nama asli Kolektor,* bisik Kara. *Sebelum ia menjadi Kolektor, ia adalah penjaga bernama Luruh. Vessel ketiga. Dan ia kehilangan segalanya karena ia terlalu banyak menampung. Ia menjadi kosong. Dan kekosongan itu... menjadi monster.*
+*Itulah nama yang dipakainya,* bisik Kara. *Konon sebelum menjadi Kolektor, ia adalah penjaga bernama Luruh—vessel yang kehilangan segalanya karena terlalu banyak menampung. Ia menjadi kosong. Dan kekosongan itu... menjadi monster. Tapi tidak ada yang tahu apakah nama itu benar-benar miliknya.*
 
 Mila mundur selangkah. "Jadi Kolektor dulunya... seperti kita?"
 

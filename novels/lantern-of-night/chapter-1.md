@@ -71,7 +71,7 @@ Dia memperlambat langkahnya lagi. Apakah ini hanya permainan cahaya dan imajinas
 
 Ketika ia tiba di persimpangan menuju pintu Midnight Parlor, ia berhenti di bawah lampu yang remang. Pintu tua itu tertutup rapat, tetapi tulisan kecil di sampingnya sudah cukup jelas: *Midnight Parlor.* Ada goresan baru di atas papan kayu, seperti kata yang masih mencari cara untuk muncul. Di udara, aroma kopi pahit bercampur kemenyan terasa semakin kuat.
 
-Mila memandang jalan di belakangnya. Kota yang telah ia jalani selama bertahun-tahun berubah menjadi lapisan-lapisan. Setiap lapisan menyimpan nama: Aya dari jendela suram, Arman di bawah jembatan, dan sekarang Kara yang tersembunji dalam sebuah red mailbox. Ia teringat bahwa ia sendiri bukan hanya penjaga. Ia adalah seseorang yang membawa lebih dari lentera.
+Mila memandang jalan di belakangnya. Kota yang telah ia jalani selama bertahun-tahun berubah menjadi lapisan-lapisan. Setiap lapisan menyimpan nama: Aya dari jendela suram, Arman di bawah jembatan, dan sekarang Kara yang tersembunyi dalam sebuah kotak surat merah. Ia teringat bahwa ia sendiri bukan hanya penjaga. Ia adalah seseorang yang membawa lebih dari lentera.
 
 Ia menutup mata sejenak dan mendengar kembali bisikan Nyala.
 
@@ -93,7 +93,7 @@ Di bawah stasiun, platform panjang seakan terbagi menjadi dua dunia. Lampu neon 
 
 Ketika langkah Mila mendekat, sosok itu mengangkat kepala.
 
-"Kamu datang untuk nama?" tanyanya.
+"Kau datang untuk nama?" tanyanya.
 
 "Untuk nama sekaligus jalan," jawab Mila. "Aku membawa sebuah pesan."
 
@@ -127,9 +127,9 @@ Udara di bawah Stasiun 13 tidak sama dengan udara di atas. Ia lebih berat, seola
 
 Mila menuruni tangga dengan hati-hati. Setiap anak tangga membuat debu halus terangkat, dan mentari yang tidak pernah benar-benar muncul di bawah tanah memantulkan cahaya ke permukaan lantai yang tergores. Lantai itu sendiri terasa seperti hidup; ada retak yang seolah memantulkan bisikan-bisikan kecil ketika ia lewat.
 
-Ketika ia sampai di platform, sebuah pria bertopi márang berdiri di tengah-tengah, tidak jauh dari bangku kayu yang berdebu. Topinya menutupi sebagian wajahnya, tetapi ketika ia mengangkatnya sedikit, mata tajamnya berkilauan seperti pisau. Di belakangnya, dinding didekorasi dengan lukisan-lukisan kecil: seseorang menurunkan jendelanya, masihkah ingat namamu?, sebuah pintu yang membuka ke ruang yang tidak pernah ada dalam atlas.
+Ketika ia sampai di platform, seorang pria bertopi merang berdiri di tengah-tengah, tidak jauh dari bangku kayu yang berdebu. Topinya menutupi sebagian wajahnya, tetapi ketika ia mengangkatnya sedikit, mata tajamnya berkilauan seperti pisau. Di belakangnya, dinding didekorasi dengan lukisan-lukisan kecil: seseorang menurunkan jendelanya, masihkah ingat namamu?, sebuah pintu yang membuka ke ruang yang tidak pernah ada dalam atlas.
 
-"Kamu datang lebih cepat daripada yang kubayangkan," kata pria itu, suaranya serak tetapi tegas.
+"Kau datang lebih cepat daripada yang kubayangkan," kata pria itu, suaranya serak tetapi tegas.
 
 "Nyala membawa aku sampai sini," jawab Mila. "Dia mengatakan bahwa ada sebuah nama yang menunggu."
 
@@ -197,9 +197,9 @@ Mila memejamkan mata sejenak. Suara-suara lain bergemuruh di belakangnya, sepert
 
 Mila mengangguk dan memejamkan lagi mata. Di dalam hatinya, ada gambar pintu-pintu yang terluka oleh hujan, lorong-lorong yang sepi, dan seorang gadis yang menunggu di balik cermin. Ia tahu bahwa ia bukan hanya pembawa cahaya malam. Ia adalah penghubung antara nama dan ruang.
 
-Ketika dia keluar dari ruang kecil itu, pria bertopi márang sudah menunggu di luar pintu. Topinya sedikit miring, tetapi matanya tampak lebih hangat sekarang.
+Ketika dia keluar dari ruang kecil itu, pria bertopi merang sudah menunggu di luar pintu. Topinya sedikit miring, tetapi matanya tampak lebih hangat sekarang.
 
-"Kamu memilih dengan benar," katanya. "Stasiun ini terasa lebih ringan ketika nama menemukan pintunya. Tetapi masih ada banyak yang belum selesai. Kota ini berisi berbagai suara. Ada yang menangis karena dilewatkan, dan ada yang menunggu sampai kau mengingatnya lagi."
+"Kau memilih dengan benar," katanya. "Stasiun ini terasa lebih ringan ketika nama menemukan pintunya. Tetapi masih ada banyak yang belum selesai. Kota ini berisi berbagai suara. Ada yang menangis karena dilewatkan, dan ada yang menunggu sampai kau mengingatnya lagi."
 
 Mila mengangguk. "Aku akan kembali. Aku akan mendengarnya."
 
@@ -215,7 +215,7 @@ Mila berdiri di bawah busur neon yang berkedip sebelum melangkah turun ke dalam 
 
 Di sisi lain platform, ada sebuah pintu kecil yang tidak mencolok. Simbol lingkaran yang sama dengan kunci tembaga tampak ditorehkan pada kayu penuhnya. Ketika Mila mendekat, bayangan di sekitarnya terasa lebih gelap; bukan karena kurang cahaya, tetapi karena suasana yang menjadi lebih rapat.
 
-Sebelum ia mencapai pintu, lelaki bertopi márang itu mengangkat satu tangan.
+Sebelum ia mencapai pintu, lelaki bertopi merang itu mengangkat satu tangan.
 
 "Jangan terlalu cepat," katanya, suaranya serak seperti kertas tua. "Stasiun ini tidak hanya menjaga kata. Ia juga menimbang niat."
 
@@ -235,7 +235,7 @@ Ada keheningan sejenak, kemudian suara itu terus berbicara, seolah memantulkan d
 
 "Cahaya membantu. Tapi ia juga tahu bagaimana mengungkap rahasia. Di Stasiun 13, banyak rahasia telah terjebak. Beberapa rahasia sudah lupa untuk bernafas. Beberapa rahasia takut dikatakan menjadi nyata."
 
-Mila menatap cermin itu. Dalam pantulannya, ia tidak hanya melihat bayangannya, tetapi juga sebuah siluet yang memudar di belakangnya — Gadget yang pernah ia lihat di gang sebelumnya, seorang anak perempuan dengan mata seperti empat bulan. Siluet itu seakan mengetuk perlahan di bagian belakang otaknya.
+Mila menatap cermin itu. Dalam pantulannya, ia tidak hanya melihat bayangannya, tetapi juga sebuah siluet yang memudar di belakangnya — gadis yang pernah ia lihat di gang sebelumnya, seorang anak perempuan dengan mata seperti empat bulan. Siluet itu seakan mengetuk perlahan di bagian belakang otaknya.
 
 "Apakah kau Kara?" tanyanya.
 
@@ -249,9 +249,9 @@ Ruang kecil itu bergeser, seakan menanggapi. Cahaya di dinding berdenyut lembut.
 
 "Itu alasan yang baik," suara itu menjawab. "Jika kau berhasil menjaga kata itu sebagai sebuah ruang, maka kau akan mengerti bahwa nama-nama bukanlah tembok yang harus ditutup. Mereka adalah pintu."
 
-Di luar pintu, pria bertopi márang mengeluarkan sebatang rokok, tetapi tidak mengisapnya. Ia menatap Mila dengan intens.
+Di luar pintu, pria bertopi merang mengeluarkan sebatang rokok, tetapi tidak mengisapnya. Ia menatap Mila dengan intens.
 
-"Bayangan tidak selalu menunggu di depanmu," katanya. "Kadang ia duduk di sampingmu di sebuah kereta tua, kadang di balik suara seorang ibu yang menutup pintu, kadang di dalam nama yang tidak lagi dipanggil. Kamu harus belajar mendengarnya sebelum ia menangis keras."
+"Bayangan tidak selalu menunggu di depanmu," katanya. "Kadang ia duduk di sampingmu di sebuah kereta tua, kadang di balik suara seorang ibu yang menutup pintu, kadang di dalam nama yang tidak lagi dipanggil. Kau harus belajar mendengarnya sebelum ia menangis keras."
 
 Mila menatap kembali ke dalam ruangan. Di cermin, siluet itu bergerak sedikit. Rambutnya panjang dan berombak, berkedip seperti kipas kecil. Di tangannya, ada kertas-kertas dengan sketsa ruangan, pintu, dan jendela. Satu garis tampak seperti tulisan yang tidak selesai.
 
@@ -263,7 +263,7 @@ Ada tawa kecil di balik cermin. "Itu sudah cukup untuk sekarang. Tetapi ketika k
 
 Mila mengangguk. Di dalam cermin, seolah ada cahaya yang lebih dalam — warna kuning kehijauan yang bukan berasal dari Nyala atau lampu neon di luar. Ia tahu bahwa nama Kara tidak hanya memerlukan sebuah kunci. Ia juga memerlukan ketenangan dalam cara namanya dipanggil.
 
-Ketika dia berjalan keluar dari ruangan itu, pria bertopi márang menutup pintu perlahan lagi. Ada ketenangan baru di wajahnya.
+Ketika dia berjalan keluar dari ruangan itu, pria bertopi merang menutup pintu perlahan lagi. Ada ketenangan baru di wajahnya.
 
 "Stasiun ini akan tetap ada, tapi waktunya berubah sedikit karena sebuah nama menemukan rumahnya. Jika kau kembali, jangan datang hanya untuk nama lain. Datanglah untuk sebuah cerita yang dibutuhkan."
 

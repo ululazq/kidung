@@ -55,11 +55,11 @@ Tapi malam ini, rak-rak itu hampir kosong. Hanya sedikit buku yang tersisa. Pulu
 
 Mila membuka satu buku yang tersisa. Halaman pertama: *Kara — kamar kecil dinding kertas — Midnight Parlor — 15 Januari 2026.*
 
-Tulisan tangannya sendiri.
+Bukan tulisan tangannya. Tulisan Tukang Sutra—catatan rumah pertama Kara yang ditenunnya enam bulan lalu, sebelum Kara dicuri.
 
 Ia membalik halaman. Nama-nama lain: *Aris — lampu sudut kafe — 3 Februari. Dara — cermin stasiun — 21 Maret.*
 
-Semua ditulis tangannya. Semua nama yang ia beri rumah dalam enam bulan terakhir.
+Nama-nama berikutnya ditulis tangannya. Semua nama yang ia beri rumah dalam enam bulan terakhir.
 
 Dan di margin buku, tulisan baru—bukan tulisan tangannya—dengan tinta merah:
 
