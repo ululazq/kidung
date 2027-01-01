@@ -59,7 +59,7 @@ Yang tersisa di pangkuannya adalah butiran kelabu yang sangat halus, sehalus tep
 
 Kella tidak bergerak selama enam puluh ketukan berikutnya. Kemudian ia mengambil kain dari saku, menyapu butiran itu ke dalam kain, dan mengikat keempat sudutnya.
 
-Di Nemhara, Tally Bureau mengumpulkan sisa dengan tabung dan mencatat nomornya. Di Underlathe, orang mengikat sisa dengan kain dan menyebut namanya sekali dengan suara, karena menyebut nama dengan suara adalah satu-satunya pencatatan yang tersedia bagi orang yang tidak boleh ditulis.
+Di Nemhara, Tally Bureau mengumpulkan sisa dengan tabung dan mencatat nomornya. Di Underlathe, orang mengikat sisa dengan kain dan menyebut namanya empat kali dengan suara, karena menyebut nama dengan suara adalah satu-satunya pencatatan yang tersedia bagi orang yang tidak boleh ditulis.
 
 "Tesk," kata Kella.
 
@@ -117,7 +117,7 @@ Dossen tidak menawarkan penghiburan. Di Underlathe orang tidak menawarkan itu.
 
 Ceruk tempat Kella tidur bukan ruangan dan bukan lorong, hanya rongga di bawah bibir tangga tempat pipa lama pernah lewat. Di dalamnya ada tiga benda.
 
-Yang pertama, gulungan kain berisi sisa, yang baru saja ia lengkapi. Kella tahu urutannya tanpa perlu penanda karena ia menyusunnya sesuai urutan ia menghitung.
+Yang pertama, celah dinding tempat gulungan kain berisi sisa tersusun, yang baru saja ia lengkapi. Kella tahu urutan gulungan itu tanpa perlu penanda karena ia menyusunnya sesuai urutan ia menghitung.
 
 Yang kedua, pisau kecil untuk memotong kain.
 

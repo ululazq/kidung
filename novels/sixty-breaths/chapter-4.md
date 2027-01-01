@@ -37,7 +37,7 @@ Ruang dengar Tally Bureau berukuran sebesar lemari besar dan berbau kuningan pan
 
 Bunyi pertama yang keluar dari corong adalah bunyi poros. Itu selalu ada di setiap rekaman di Nemhara, seperti tanda air di kertas: gerinda rendah yang tidak berhenti, dan di atasnya derap kaki, pintu, potongan percakapan orang yang lewat.
 
-Ivet mendengarkan tiga gilir penuh, dan ia mendengarkannya dengan cara yang sama seperti ia memeriksa ruangan: dari yang paling jauh ke yang paling dekat, supaya keinginannya tidak menentukan temuannya. Ia mencatat setiap bunyi pintu. Ia mencatat setiap derap yang berhenti di depan blok Prel. Ia mencatat suara perempuan yang menyeret sesuatu beroda, dua kali, dengan jeda sembilan ratus napas — pengantar air.
+Ivet mendengarkan rekaman tiga gilir itu, dan ia mendengarkannya dengan cara yang sama seperti ia memeriksa ruangan: dari yang paling jauh ke yang paling dekat, supaya keinginannya tidak menentukan temuannya. Ia mencatat setiap bunyi pintu. Ia mencatat setiap derap yang berhenti di depan blok Prel. Ia mencatat suara perempuan yang menyeret sesuatu beroda, dua kali, dengan jeda sembilan ratus napas — pengantar air.
 
 Pada gilir kedelapan, seratus tiga puluh napas sebelum pergantian, corong itu mengeluarkan bunyi yang bukan bunyi poros dan bukan bunyi kaki.
 
@@ -49,7 +49,7 @@ Ia mengenali bunyi itu.
 
 Ia mengenalinya bukan sebagai bukti. Ia mengenalinya seperti orang mengenali langkah kaki ibunya di lorong, dari lantai yang salah, di kota yang salah, sebelas putaran setelah orang itu seharusnya tidak ada lagi.
 
-Kella menghitung dengan cara itu. Dua ketuk di tulang selangka, jeda satu napas, dua ketuk lagi. Ia melakukannya sejak masih anak-anak, di ranjang bawah, ketika mereka berdua diminta tidur dan ia tidak mau berhenti menghitung berapa lama lagi sampai gilir pagi.
+Kella menghitung dengan cara itu. Dua ketuk di tulang selangka, jeda satu napas, dua ketuk lagi. Ia melakukannya sejak masih anak-anak, di ranjang bawah, ketika mereka berdua diminta tidur dan ia tidak mau berhenti menghitung berapa lama lagi sampai gilir berikutnya.
 
 Ivet duduk di bangku ruang dengar dengan corong tembaga masih mengeluarkan gerinda poros, dan untuk pertama kalinya dalam sepuluh putaran bekerja, ia tidak mencatat apa pun selama lebih dari lima ratus napas.
 

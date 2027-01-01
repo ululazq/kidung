@@ -27,7 +27,7 @@ Ivet menulis pelan, karena tulisan di risalah tidak bisa diperbaiki tanpa catata
 > tiga belas, dan batch tiga belas belum dicampur pada gilir keenam.
 > Dua, lengan kanan almarhum dikeraskan dalam posisi menunjuk empat lubang paku
 > di dinding utara, dan dempul penutup lubang itu belum mengering pada gilir
-> kesepuluh, sementara daftar barang keluar sudah menyebutkannya pada gilir keempat.
+> kesepuluh, sementara daftar barang keluar sudah menyebutkannya pada gilir keenam.
 > Tiga, rekaman witness-shard kediaman ditahan untuk peninjauan oleh the Lathe
 > Order sebelum pemeriksa mengajukan permintaan pertama.
 > Pemeriksa meminta: penyerahan rekaman witness-shard kediaman ke ruang risalah.
@@ -81,9 +81,7 @@ Tangga barat, pendaratan ketiga sampai kesepuluh: shard rusak tujuh putaran sila
 Tangga tengah, pendaratan kelima ke bawah: tidak pernah dipasang.
 Tangga timur: dipasang, berfungsi. Jangan.
 
-Ivet memilih tangga barat, dan bukan karena paling aman.
-
-Ia memilihnya karena Dossen — nama yang belum ia dengar, orang yang belum ia temui — bukan pertimbangannya. Ia memilihnya karena pendaratan ketiga tangga barat adalah tempat yang paling dekat dengan sela poros tempat ia mendengar dua-jeda-dua.
+Ivet memilih tangga barat, dan bukan karena paling aman. Ia memilihnya karena pendaratan ketiga tangga barat adalah tempat yang paling dekat dengan sela poros tempat ia mendengar dua-jeda-dua.
 
 Turun terasa berbeda dari naik. Udara menebal setiap dua pendaratan, dan bau berubah dari besi kering menjadi besi lembap, lalu menjadi sesuatu yang tidak berbau besi sama sekali. Pada pendaratan keenam, Ivet berhenti dan mengangkat tallyglass ke dinding untuk memeriksa hal sederhana yang mengubah seluruh hitungannya.
 

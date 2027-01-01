@@ -115,7 +115,7 @@ Vellumhold dijaga dingin supaya kertas tidak melengkung, dan orang-orang yang be
 
 Sennet Kaul menerima tabung kuningan itu dengan sarung tangan kain, memutarnya untuk memeriksa pita, lalu meletakkannya di baki dan meluruskan baki yang sudah lurus.
 
-"Segel asli," katanya. "Nomor register 4.117. Pita kuartal ketiga."
+"Segel asli," katanya. "Nomor register empat seratus tujuh belas. Pita kuartal ketiga."
 
 "Kuartal ketiga putaran seribu delapan ratus empat puluh sembilan," kata Ivet.
 
@@ -151,7 +151,7 @@ Ivet membaca baris ketiga dua kali. Kemudian ia membaca baris keempat.
 
 Lembar kedua adalah daftar barang yang dibawa keluar dari ruang duduk almarhum. Empat baris. Tiga di antaranya benda kecil: cangkir, lilin, kunci lemari. Baris keempat berbunyi: *satu papan gantung, empat lubang paku, isi tidak dicatat.*
 
-Ivet meletakkan pensilnya. Ia baru saja melihat empat lubang paku itu, tertutup dempul, dua gilir sebelum daftar ini seharusnya ditulis.
+Ivet meletakkan pensilnya. Ia baru saja melihat empat lubang paku itu, tertutup dempul.
 
 Lembar ketiga hanya memuat satu kalimat dan satu tanda tangan, dan tanda tangan itu bukan tanda tangan Registrar mana pun.
 

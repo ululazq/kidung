@@ -31,7 +31,7 @@ Ivet meletakkan kedua telapak di tepi meja dan memandangi enam lembar pembanding
 
 "Berarti ia menandatanganinya baru-baru ini."
 
-"Berarti ia menandatanganinya paling lama enam gilir silam." Sennet menaruh lembar itu di sebelah lembar ketiga supaya kedua sudut bernomor itu berdampingan. "Berkas yang bertanggal sebelas putaran ke depan itu ditandatangani enam gilir silam. Oleh orang yang meninggal pada gilir kesembilan kuartal ini."
+"Berarti ia menandatanganinya paling lama empat gilir silam." Sennet menaruh lembar itu di sebelah lembar ketiga supaya kedua sudut bernomor itu berdampingan. "Berkas yang bertanggal sebelas putaran ke depan itu ditandatangani empat gilir silam. Oleh orang yang meninggal pada gilir kesembilan kuartal ini."
 
 Ruang tanpa jendela itu terasa lebih kecil daripada beberapa napas sebelumnya. Ivet mendengar bunyi yang selalu ada di Vellumhold dan biasanya tidak terdengar: mesin pendingin di dinding, memompa udara kering ke sela-sela rak.
 
@@ -39,7 +39,7 @@ Ruang tanpa jendela itu terasa lebih kecil daripada beberapa napas sebelumnya. I
 
 "Kita tidak bisa menulis 'ia tahu'."
 
-"Kita bisa menulis apa yang ia lakukan. Ia mengisi berkas penghentiannya sendiri, memberi tanggal sebelas putaran ke depan, mendaftarkannya ke arsip ini, dan menandatanganinya enam gilir sebelum ia terbaring di lantai rumahnya." Ivet mengeluarkan lembar pemeriksaannya. "Itu bukan korban. Itu peserta."
+"Kita bisa menulis apa yang ia lakukan. Ia mengisi berkas penghentiannya sendiri, memberi tanggal sebelas putaran ke depan, mendaftarkannya ke arsip ini, dan menandatanganinya tiga gilir sebelum ia terbaring di lantai rumahnya." Ivet mengeluarkan lembar pemeriksaannya. "Itu bukan korban. Itu peserta."
 
 Sennet tidak membantah. Ia hanya melakukan hal yang selalu ia lakukan ketika tidak bisa membantah: ia meluruskan tumpukan berkas yang sudah lurus, mengetuk sisinya dua kali ke permukaan meja, dan meletakkannya kembali di tempat yang persis sama.
 
@@ -137,7 +137,7 @@ Kemudian ia mencatat kalimat yang akan membuat berkas ini tidak bisa lagi disebu
 > Empat lubang paku di dinding utara ditutup dempul yang belum mengering.
 > Daftar barang keluar (lembar kedua, berkas 4.117) sudah menyebutkan
 > "satu papan gantung, empat lubang paku, isi tidak dicatat" — didaftarkan
-> enam gilir silam. Dempul dipasang setelah daftar dibuat, bukan sebelum.
+> empat gilir silam. Dempul dipasang setelah daftar dibuat, bukan sebelum.
 > Artinya papan itu diturunkan lebih dahulu, lalu didaftarkan, lalu
 > lubangnya ditutup. Urutan itu bukan urutan orang yang membereskan rumah.
 > Itu urutan orang yang mengosongkan berkas.

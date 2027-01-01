@@ -163,4 +163,4 @@ Ia berjalan ke pintu, lalu berhenti di ambang, di antara dua takik yang dibuat d
 
 Osric tidak bergerak dari kursinya. "Berarti mereka melihat sesuatu yang tidak boleh kita lihat."
 
-"Berarti mereka melihatnya sebelum kita tahu ada yang perlu dilihat." Ivet mengancingkan mantelnya sampai atas, dan buku kertas itu menekan tulang rusuknya seperti tangan yang sabar. "Malam ini aku akan menyalin tiga ratus dua belas nama itu ke tulisanku sendiri. Bukan supaya aman. Supaya ada dua orang yang bisa dituntut."
+"Berarti mereka melihatnya sebelum kita tahu ada yang perlu dilihat." Ivet mengancingkan mantelnya sampai atas, dan buku kertas itu menekan tulang rusuknya seperti tangan yang sabar. "Aku akan menyalin tiga ratus dua belas nama itu ke tulisanku sendiri. Bukan supaya aman. Supaya ada dua orang yang bisa dituntut."

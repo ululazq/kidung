@@ -39,7 +39,7 @@ Untuk pertama kalinya, sesuatu bergerak di wajah Iyra. Bukan kejutan. Lebih sepe
 
 "Dua belas apa?"
 
-"Grain. Dari tubuhmu, bukan dari tunjanganmu, karena tunjangan kuartal ini sudah kau habiskan tiga gilir silam untuk laki-laki yang berbaring di lantai." Iyra menyebutkan itu tanpa nada menang. "Aku tidak bertanya. Orang yang membeli di sini selalu sudah kehabisan. Itu sebabnya mereka datang ke sela poros dan bukan ke loket."
+"Grain. Dari tubuhmu, bukan dari tunjanganmu, karena tunjangan kuartal ini sudah kau habiskan pada gilir kesepuluh untuk laki-laki yang berbaring di lantai." Iyra menyebutkan itu tanpa nada menang. "Aku tidak bertanya. Orang yang membeli di sini selalu sudah kehabisan. Itu sebabnya mereka datang ke sela poros dan bukan ke loket."
 
 Ivet menghitung. Dua belas grain akan membawa garis burnread-nya melewati lipatan siku, dan setelah lipatan siku garis tidak lagi merambat naik; ia mulai melebar. Ia sudah melihat lengan Witness yang garisnya melebar. Mereka masih bekerja. Mereka hanya tidak lagi diminta menjadi saksi di ruang sidang, karena majelis tidak suka melihatnya.
 
@@ -105,7 +105,7 @@ Panas di pergelangan kirinya kali ini tidak berhenti di satu tempat. Ia bergerak
 
 Ivet tidak bergerak.
 
-"Kau memberi aku nama yang sudah aku punyai," katanya.
+"Kau memberi aku nama yang sudah kumiliki," katanya.
 
 "Aku memberimu urutan," kata Iyra. "Kau datang ke sini dengan mayat yang menandatangani kematiannya sendiri, dan sekarang kau pergi dengan mayat yang menandatangani kematiannya sendiri setelah mendengar sebuah daftar. Urutan itu lebih mahal daripada nama, dan aku menjualnya kepadamu dengan harga nama."
 

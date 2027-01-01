@@ -3,7 +3,7 @@ title: "Bab 6: Daftar yang Dibacakan Sekali"
 chapter: 6
 ---
 
-Nomor batch tinta tercetak di sudut kanan bawah setiap lembar arsip Nemhara, tiga digit, dan tidak seorang pun pernah membacanya karena angka itu ada untuk mesin, bukan untuk orang. Ivet menghabiskan seluruh gilir kedua belas membacanya.
+Nomor batch tinta tercetak di sudut kanan bawah setiap lembar arsip Nemhara, tiga digit, dan tidak seorang pun pernah membacanya karena angka itu ada untuk mesin, bukan untuk orang. Ivet menghabiskan sebagian besar gilir kedua belas membacanya.
 
 Ia meminta dua puluh berkas dari rak kuartal ketiga — berkas apa pun, urutan apa pun, selama semuanya berasal dari kuartal ini — dan Sennet Kaul menyerahkannya tanpa bertanya karena permintaan itu tidak melanggar apa pun. Membaca berkas kuartal berjalan adalah pekerjaan paling membosankan yang boleh dilakukan seorang Witness.
 
@@ -64,15 +64,15 @@ Empat lubang paku di dinding lorong. Jarak antar lubang: dua telapak.
 
 Ia mengukurnya dengan telapak sendiri, lalu mengukur lubang di rumah Prel dari ingatan, lalu berhenti karena mengukur dari ingatan tidak sah. Ia menuliskan bahwa pengukuran perlu diulang dengan tali. Kemudian ia mengangkat kepala dan membaca papan yang tergantung di sana sekarang.
 
-Papan kuartal ketiga. Daftar audit attestation perseorangan. Nama-nama yang dijadwalkan diperiksa pada dua puluh gilir mendatang, disusun berdasarkan bench, dan Ivet membaca kolom Third Bench dengan kecepatan yang sama seperti ia membaca daftar barang.
+Papan kuartal ketiga. Daftar audit attestation perseorangan. Nama-nama yang dijadwalkan diperiksa pada dua puluh gilir mendatang, disusun berdasarkan Bench, dan Ivet membaca kolom Third Bench dengan kecepatan yang sama seperti ia membaca daftar barang.
 
 Empat belas nama. Ia mengenal sembilan.
 
 Namanya sendiri tidak ada.
 
-Ivet berdiri di depan papan itu lebih lama daripada yang diperlukan, karena tidak adanya sesuatu lebih sulit dicatat daripada adanya. Audit kuartalnya jatuh empat gilir lagi. Ia mengajukan pendamping pada gilir kesepuluh, di loket, dan permintaan itu dicatat. Nama yang dijadwalkan audit harus muncul di papan ini paling lambat lima gilir sebelum pelaksanaannya.
+Ivet berdiri di depan papan itu lebih lama daripada yang diperlukan, karena tidak adanya sesuatu lebih sulit dicatat daripada adanya. Audit kuartalnya jatuh dua gilir lagi. Ia mengajukan pendamping pada gilir kesepuluh, di loket, dan permintaan itu dicatat. Nama yang dijadwalkan audit harus muncul di papan ini paling lambat lima gilir sebelum pelaksanaannya.
 
-Ia menghitung: empat gilir lagi, papan tidak memuat namanya, dan papan diganti pada gilir kelima belas.
+Ia menghitung: dua gilir lagi, papan tidak memuat namanya, dan papan diganti pada gilir kelima belas.
 
 Artinya auditnya tidak dijadwalkan. Artinya sesuatu tentang statusnya sudah berubah, dan perubahan itu tidak dilakukan lewat papan.
 
