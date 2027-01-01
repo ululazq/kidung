@@ -9,7 +9,7 @@ Di barisan kursi kehormatan sayap barat, para tetua serikat buruh tambang duduk 
 
 Di samping pintu utama, barisan pengawal kehormatan berseragam abu-abu perak berdiri tegak dengan tombak upacara berlapis kaca vithrite. Di balik kerapian seragam mereka, ketegangan militer terasa pekat. Setiap sudut koridor dijaga oleh prajurit bersenjatakan senapan pasak baja, memastikan bahwa tidak ada suara sumbang atau protes buruh yang bisa mengganggu jalannya upacara pengesahan. Para perwira pengawas hilir mudik dengan modul komunikasi portabel, memantau pintu-pintu masuk distrik lingkar luar.
 
-Di tengah aula, di atas podium marmer berbentuk segitiga prisma terbalik, berdiri Arch-Surveyor Corvus Vane. Jubah sutranya berhiaskan manset benang emas murni hari ini, dan di hadapannya terbentang lembar perkamen Perintah Operasional Spire Inti yang menunggu stempel segel lilin perak resmi. Wajahnya memancarkan kepuasan seorang arsitek kekuasaan yang merasa telah mengendalikan seluruh takdir kota dalam genggaman tangannya. Di belakang podiumnya, dua ajudan berseragam putih memegang baki perak berisi stempel kehormatan majelis dan dokumen dekrit resmi.
+Di tengah aula, di atas podium marmer berbentuk segitiga prisma terbalik, berdiri Arch-Surveyor Corvus Vane. Jubah abu-abunya berhiaskan manset perak hari ini, dan di hadapannya terbentang lembar perkamen Perintah Operasional Spire Inti yang menunggu stempel segel lilin perak resmi. Wajahnya memancarkan kepuasan seorang arsitek kekuasaan yang merasa telah mengendalikan seluruh takdir kota dalam genggaman tangannya. Di belakang podiumnya, dua ajudan berseragam putih memegang baki perak berisi stempel kehormatan majelis dan dokumen dekrit resmi.
 
 Corvus berbisik sejenak kepada kepala pengawalnya di samping panggung, memastikan bahwa seluruh gerbang lingkar bawah telah dikunci oleh barikade militer. Setelah menerima anggukan patuh dari sang perwira, Corvus melangkah mantap ke depan mikrofon akustik prisma. Tatapannya menyapu seisi aula dengan ketenangan mutlak seorang tiran yang yakin takkan ada yang mampu menentangnya.
 
@@ -17,19 +17,19 @@ Corvus berbisik sejenak kepada kepala pengawalnya di samping panggung, memastika
 
 Corvus mengangkat tangannya, menunjuk ke arah model Spire Inti mini berbahan kristal vithrite bercahaya di samping podiumnya. Model mini itu berputar lambat di atas poros magnetis, memancarkan bias cahaya kebiruan yang memukau para hadirin.
 
-"Dengan mengaktifkan kapasitas penuh Spire Inti siang ini, kita tidak hanya akan menjamin pasokan panas abadi bagi seluruh distrik lingkar atas, tetapi kita juga akan melipatgandakan produksi energi industri kita hingga sepuluh kali lipat. Kekurangan minyak pemanas dan pembatasan batubara akan menjadi cerita masa lalu yang terkubur bersama musim dingin lama. Caelum akan bersinar abadi di atas dataran beku ini sebagai mercusuar kecerdasan manusia yang tak terkalahkan oleh alam."
+"Dengan mengaktifkan kapasitas penuh Spire Inti siang ini, kita tidak hanya akan menjamin pasokan panas abadi bagi seluruh distrik lingkar atas, tetapi kita juga akan melipatgandakan produksi energi industri kita hingga sepuluh kali lipat. Kekurangan minyak pemanas dan pembatasan batu bara akan menjadi cerita masa lalu yang terkubur bersama musim dingin lama. Caelum akan bersinar abadi di atas dataran beku ini sebagai mercusuar kecerdasan manusia yang tak terkalahkan oleh alam."
 
 Tepuk tangan bergemuruh dari tribun para Hakim Lensa dan saudagar kaya lingkar dalam, memecah kesunyian aula marmer dengan gema sanjungan yang memabukkan. Mereka bersulang dengan cangkir-cangkir kristal mereka, menyambut era kelimpahan baru yang dijanjikan tanpa menyadari harga mengerikan yang harus dibayar.
 
 ---
 
-Tiga puluh depa di atas kepala para anggota dewan, tersembunyi di balik bayang-bayang rangka baja kisi-kisi kubah langit-langit, Teren Sieve dan Nesta Carrow berlutut di atas jembatan catwalk sempit pemeliharaan lampu.
+Lima belas depa di atas kepala para anggota dewan, tersembunyi di balik bayang-bayang rangka baja kisi-kisi kubah langit-langit, Teren Sieve dan Nesta Carrow berlutut di atas jembatan catwalk sempit pemeliharaan lampu.
 
 Udara di ketinggian kubah terasa sangat panas, sarat dengan uap minyak pelumas dan radiasi statis dari pemancar Menara Lensa. Di bawah kisi-kisi baja tempat mereka berpijak, sorotan lampu suar pengawal sesekali menyapu langit-langit, memaksa Teren dan Nesta menempelkan tubuh serendah mungkin ke balok penyangga perunggu. Dari tempat persembunyian mereka, Teren bisa melihat seluruh tata letak aula marmer di bawah, termasuk posisi sepuluh pengawal bersenjata yang berdiri berjaga di setiap sudut tribun dengan senapan pasak terkokang.
 
 Nesta membuka kotak penutup terminal transmisi suara utama yang tertanam di balik corong pemantau akustik tengah aula. Jemarinya yang cekatan memasang klem penjepit perak dari amplifier rakitan mereka ke kabel tembaga primer corong tersebut. Setiap gerakan dilakukan dengan kehati-hatian luar biasa agar tidak menimbulkan suara decit logam yang bisa menarik perhatian para penjaga di bawah.
 
-"Sambungan daya amplifier terkunci pada dua belas voltase statis," bisik Nesta tanpa mengalihkan pandangannya dari sambungan kawat halus. "Begitu kau menancapkan kunci laras ganda Mira ke soket utama, seluruh mikrofon di podium Corvus akan terputus dan pemancar akan menyiarkan rekaman sinyal palung secara otomatis ke seluruh penjuru kota."
+"Sambungan daya amplifier terkunci pada dua belas volt," bisik Nesta tanpa mengalihkan pandangannya dari sambungan kawat halus. "Begitu kau menancapkan kunci laras ganda Mira ke soket utama, seluruh mikrofon di podium Corvus akan terputus dan pemancar akan menyiarkan rekaman sinyal palung secara otomatis ke seluruh penjuru kota."
 
 Teren mengeluarkan modul prisma laras ganda dari saku dadanya. Kunci kuningan bergalur ganda itu berkilau dingin di bawah temaram cahaya kisi-kisi kubah. Di dalam tabung kuningannya, jarum penala intan tampak siap bergerak pada getaran pertama. Teren memeriksa kembali tuas pegas peredamnya, memastikan tidak ada kotoran silika yang mengganjal poros putar. Di sampingnya, Nesta menyiapkan sakelar pembalik fase darurat.
 
@@ -56,14 +56,6 @@ Ia menancapkan kunci laras ganda Mira ke soket utama amplifier perunggu di tanga
 Di dalam modul prisma, jarum penala intan bersentuhan dengan pelat perak berperedam ganda.
 
 Sebuah gelombang frekuensi akustik berkekuatan empat puluh empat koma dua hertz seketika meledak menembus kabel transmisi tembaga, menghantam seluruh jaringan corong suara kota Caelum dengan kekuatan yang sanggup meremukkan kebohongan sepuluh tahun dalam satu detik pertama.
-
-Di kejauhan, desau angin Sil-Vareth membentur pilar-pilar batu dengan nada yang khas. Setiap hembusan membawa partikel silika mikroskopis yang mengikis permukaan kaca sedikit demi sedikit selama puluhan tahun, menciptakan tekstur buram yang khas pada jendela-jendela tua. Bagi seorang pemeta berpengalaman, suara gesekan debu ini adalah penunjuk arah yang tak pernah keliru dalam menentukan kecepatan badai yang mendekat dari arah palung utara.
-
-Di bawah telapak tangan yang terbalut kulit, getaran lempeng moraine merayap naik seperti detak jantung purba yang tersembunyi jauh di dalam kerak bumi. Kristal vithrite memiliki sifat unik: ia tidak hanya menghantarkan gelombang suara, melainkan menyimpan memori elastis dari setiap tekanan seismik yang pernah dialaminya. Ketika tegangan melampaui batas modulus elastisitasnya, kisi-kisi kristal akan melepaskan letupan energi mikro yang memicu perubahan struktural permanen.
-
-Ingatan akan ajaran-ajaran lama para tetua ordo pemeta kembali terngiang dalam benak. Mereka selalu mengingatkan bahwa keheningan di dataran tinggi kaca bukanlah tanda ketiadaan bahaya, melainkan pertanda bahwa batuan di bawah tanah sedang mengumpulkan energi kinetik sebelum mencari celah pelepasan tercepat. Siapa pun yang mengabaikan bahasa getaran ini akan mendapati dirinya terperangkap di atas lempeng yang runtuh tanpa peringatan.
-
-Setiap inci kabel tembaga dan sekrup kuningan pada instrumen penala memegang peranan krusial dalam menjaga keseimbangan harmonik. Satu kesalahan kecil dalam sudut pemasangan jarum intan bisa memicu distorsi gelombang yang membatalkan seluruh efek peredaman getaran. Ketelitian mekanis bukan sekadar tuntutan profesi bagi para perajin lensa, melainkan batas tipis antara keselamatan dan kehancuran massal.
 
 Suara gemeretak kristal terdengar merambat dari corong kubah, memotong kata-kata penutup Corvus dan membuka babak baru di hadapan seluruh dewan kota. Seluruh aula terdiam kaku saat dengungan tajam itu melenyapkan suara pidato sang Arch-Surveyor, menggantinya dengan getaran murni yang menelanjangi kepalsuan Menara Lensa.
 

@@ -33,8 +33,8 @@ Apa yang dia capai, andaikan protagonis tidak menghalangi.
 
 | Bab | Yang dia capai |
 |---|---|
-| 3 | Menyita seluruh peta dan instrumen pemeta independen di Caelum |
-| 7 | Menyegel permanen Palung Ostrava dan memusnahkan bukti penambangan ilegal |
+| 3 | Memerintahkan penyerahan seluruh peta dan instrumen pemeta independen di Caelum |
+| 7 | Mencoba menyegel Palung Ostrava dan memusnahkan bukti penambangan ilegal (gagal: bukti lolos) |
 | 10 | Memperoleh persetujuan penuh dewan untuk memacu ekstraksi Spire Inti |
 | 13 | Menghancurkan distrik Bawah-Caelum demi menyelamatkan puncak Menara Lensa |
 

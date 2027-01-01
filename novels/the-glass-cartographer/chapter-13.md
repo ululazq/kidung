@@ -77,7 +77,7 @@ Corvus tidak menoleh lagi. Ia menarik pistol pasak pegas kecil dari balik jubahn
 
 "Mundur dari konsol."
 
-Moncong pistol mengarah ke dada Teren. Jarak mereka delapan langkah. Angin menekan mantel Teren ke tiang, lalu berbalik menariknya ke tepi platform. Ia memindahkan kotak peralatan dari tangan kanan ke tangan kiri. Bahunya yang terluka sejak runtuhnya aula berdenyut, tetapi engsel kayu pada kotak itu masih utuh.
+Moncong pistol mengarah ke dada Teren. Jarak mereka delapan langkah. Angin menekan mantel Teren ke tiang, lalu berbalik menariknya ke tepi platform. Ia memindahkan kotak peralatan dari tangan kanan ke tangan kiri. Bahunya berdenyut, tetapi engsel kayu pada kotak itu masih utuh.
 
 "Jika Anda menembak," katanya, "tidak ada yang menurunkan putaran Spire."
 
@@ -129,7 +129,7 @@ Teren membuka kotak peralatan. Pasak kedua telah menghancurkan pelat perak di da
 
 Di sakunya, kunci silinder Mira masih ada.
 
-Ia mengeluarkan instrumen kuningan itu. Dua laras penala bergetar saling berlawanan pada empat puluh empat koma dua hertz, frekuensi pembalik yang telah dikalibrasi Mira. Jika dimasukkan ke roda regulator, interferensinya akan memutus fase putaran. Instrumen itu juga akan remuk bersama roda gigi. Satu-satunya benda dari Mira yang masih dapat melakukan pekerjaan seorang pemeta tak akan tersisa.
+Ia mengeluarkan instrumen kuningan itu. Dua laras penala bergetar saling berlawanan pada empat puluh empat koma dua hertz, frekuensi pembalik yang telah dikalibrasi Mira. Jika dimasukkan ke roda regulator, interferensinya akan memutus fase putaran. Instrumen itu juga akan remuk bersama roda gigi. Satu-satunya instrumen Mira yang masih dapat menghentikan roda itu tak akan tersisa.
 
 Corvus melihatnya. "Berikan itu kepadaku. Kita masih dapat menyelamatkan catatan kalibrasinya."
 

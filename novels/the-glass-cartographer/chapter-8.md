@@ -3,7 +3,7 @@ title: "Bab 8: Abu di Lorong Bawah-Caelum"
 chapter: 8
 ---
 
-Lorong-lorong Bawah-Caelum dipenuhi oleh kepanikan yang teredam dan aroma ketakutan yang pekat. Bau jelaga dan debu batu bara yang biasanya menggantung malas di udara kini berbaur dengan aroma tajam minyak pembersih senapan dan deru roda gerobak pengangkut pasokan militer. Di setiap persimpangan gang sempit, poster-poster dekrit baru Konsorsium Vitreus tertempel di dinding pualam yang lembap, menyatakan bahwa jam malam dipercepat dan seluruh pertukaran kupon batubara dialihkan ke bawah kendali langsung para inspektur Menara Lensa. Para pedagang kecil menutup kios kayu mereka tergesa-gesa, mengunci pintu-pintu besi dengan gembok ganda seraya melirik cemas ke arah patroli pengawal berseragam abu-abu yang berbaris melintasi jalanan utama dengan senapan pasak terkokang di dada.
+Lorong-lorong Bawah-Caelum dipenuhi oleh kepanikan yang teredam dan aroma ketakutan yang pekat. Bau jelaga dan debu batu bara yang biasanya menggantung malas di udara kini berbaur dengan aroma tajam minyak pembersih senapan dan deru roda gerobak pengangkut pasokan militer. Di setiap persimpangan gang sempit, poster-poster dekrit baru Konsorsium Vitreus tertempel di dinding pualam yang lembap, menyatakan bahwa jam malam dipercepat dan seluruh pertukaran kupon batu bara dialihkan ke bawah kendali langsung para inspektur Menara Lensa. Para pedagang kecil menutup kios kayu mereka tergesa-gesa, mengunci pintu-pintu besi dengan gembok ganda seraya melirik cemas ke arah patroli pengawal berseragam abu-abu yang berbaris melintasi jalanan utama dengan senapan pasak terkokang di dada.
 
 Teren Sieve dan Sola Rive menyelinap melalui saluran drainase limbah uap tua di bawah jembatan arkade nomor tiga. Pakaian kanvas mereka berlumuran lumpur silika hitam, dan mantel Teren robek di bagian lengan kanan akibat gesekan kabel baja di Palung Ostrava. Di kejauhan atas kepala mereka, suara dengungan Spire Inti terdengar berputar semakin cepat, mengirimkan getaran nada rendah yang membuat air di genangan jalan beriak membentuk pola konsentris yang tak berkesudahan. Setiap denyutan turbin terasa bagai ketukan palu tak kasat mata yang menghantam saraf tulang belakang Teren, memicu dengung halus di liang telinganya.
 
@@ -35,7 +35,7 @@ Nesta mengenakan kacamata pembesar rangkap tiganya, memeriksa bilah-bilah penala
 
 "Ini adalah mahakarya mekanik akustik paling murni yang pernah kulihat," bisik Nesta, suaranya bergetar halus oleh ketakjuban teknis. "Mira tidak hanya mencatat frekuensi getaran palung; dia merancang resonator ini untuk membalikkan fase gelombang seismik secara harmonik. Jika modul ini dihubungkan dengan penguat daya yang tepat, gelombangnya mampu menetralkan getaran turbin Spire Inti langsung pada sumbernya."
 
-"Berapa lama waktu yang kau butuhkan untuk merakit amplifier penguatnya?" tanya Teren, menatap tumpukan suku cadang, pelat tembaga, dan kumparan kawat perak di rak bengkel.
+"Berapa lama waktu yang kamu butuhkan untuk merakit amplifier-nya?" tanya Teren, menatap tumpukan suku cadang, pelat tembaga, dan kumparan kawat perak di rak bengkel.
 
 "Dua jam, jika aku menggunakan pelat perak berperedam ganda milik ayahku sebagai resonator pengali frekuensi," jawab Nesta tanpa ragu seraya mulai memilah gulungan kawat perak murni. "Tetapi masalah terbesarmu bukan merakit instrumen ini, Teren. Masalahmu adalah bagaimana cara menyambungkannya ke jaringan transmisi kota tanpa terbunuh oleh pengawal aula."
 

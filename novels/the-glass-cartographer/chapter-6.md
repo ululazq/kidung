@@ -23,7 +23,7 @@ Teren menunjuk ke sebuah lingkaran bertinta merah tebal di pusat diagram moraine
 
 ---
 
-Teren membalik halaman berikutnya, menyingkapkan salinan dokumen internal Konsorsium yang diselipkan Mira di antara jilidan kulit buku log. Dokumen itu memuat cap stempel lilin perak resmi dan tanda tangan rapi berbinta ungu tua: *Arch-Surveyor Corvus Vane*.
+Teren membalik halaman berikutnya, menyingkapkan salinan dokumen internal Konsorsium yang diselipkan Mira di antara jilidan kulit buku log. Dokumen itu memuat cap stempel lilin perak resmi dan tanda tangan rapi bertinta ungu tua: *Arch-Surveyor Corvus Vane*.
 
 Isi dokumen tersebut adalah surat penolakan resmi dari Mira terhadap proposal pemanenan paksa urat Ostrava, disertai catatan balasan dari Corvus yang dingin tanpa ampun: *'Stabilitas kota menuntut kemajuan teknologi tanpa hambatan sentimentalitas dari pemeta lapangan. Proyek Spire akan tetap dilanjutkan sesuai jadwal Majelis, dan setiap gangguan terhadap kerahasiaan proyek akan diperlakukan sebagai pengkhianatan terhadap negara.'*
 

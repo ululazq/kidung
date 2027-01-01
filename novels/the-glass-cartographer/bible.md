@@ -28,6 +28,10 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Pos Luar Tujuh | stasiun survei terbengkalai di tubir Palung Ostrava |
 | Arkade Kaca | jembatan bertingkat penghubung distrik atas dan bawah |
 | Spire Inti | struktur pemancar resonansi raksasa di puncak Caelum |
+| Hakim Lensa | majelis penguasa Konsorsium Vitreus di Menara Lensa | disebut juga Majelis Lensa |
+| Aula Agung | aula sidang Majelis Lensa | lokasi bab 10–11 |
+| Stasiun Pengawas Enam | stasiun riset rahasia Konsorsium di Palung Ostrava | ditemukan bab 5 |
+| Jembatan Kaca Renggang | lintasan terlarang menuju Palung Ostrava | dilintasi bab 4 |
 
 ### Faksi
 | Nama baku | Tujuan | Cara mengenali |
@@ -90,7 +94,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Harga**: Radiasi akustik menyebabkan *tinnitus kristalin* akut; serpihan mikro silika mengendap di kutikula jari (*vitrifikasi kutikula*) menimbulkan rasa ngilu membakar.
 - **Siapa yang bisa memakai**: Hanya mereka yang memiliki kepekaan pendengaran terlatih (Pemeta Retak bersertifikat atau penambang veteran).
 - **Tidak bisa**: Tidak bisa menyatukan kembali kristal yang telah retak hancur; tidak bisa bekerja pada Vithrite Hitam karena menyerap seluruh gelombang bunyi.
-- **Sudah didemonstrasikan di bab**: Bab 1, 4, 7, 9, 11, 14.
+- **Sudah didemonstrasikan di bab**: Bab 1, 2, 4, 7, 9, 11, 14.
 
 ## Timeline
 
@@ -118,10 +122,11 @@ Jarak tempuh antar lokasi: Caelum ke Palung Ostrava butuh 1 hari perjalanan kaki
 
 | Ditanam di bab | Apa | Sudah ditembakkan? |
 |---|---|---|
-| Bab 1 | Tuning quill kuningan milik Mira dengan ukiran kode desimal | Ya (Bab 14) |
-| Bab 2 | Pelat perak berperedam ganda rancangan Nesta | Ya (Bab 8 & 11) |
+| Bab 1 | Tabung perunggu Mira berukiran 09-M-SIEVE | Ya (Bab 2, 5) |
+| Bab 1 | Tuning quill pemberian Mira | Ya (Bab 14) |
+| Bab 2 | Pelat perak berperedam ganda warisan ayah Nesta | Ya (Bab 8 & 11) |
 | Bab 4 | Pasak penahan patahan dari tulang paus silika milik Sola | Ya (Bab 4 & 7) |
-| Bab 6 | Kunci silinder frekuensi berlaras ganda dari saku jurnal Mira | Ya (Bab 10 & 13) |
+| Bab 5 | Kunci silinder frekuensi berlaras ganda dari rongga tabung Mira | Ya (Bab 10 & 13) |
 
 ## Siapa tahu apa
 
@@ -129,8 +134,8 @@ Jarak tempuh antar lokasi: Caelum ke Palung Ostrava butuh 1 hari perjalanan kaki
 |---|---|---|
 | Bencana 10 tahun lalu disebabkan pemanenan paksa inti vithrite | Corvus | Bab 1 |
 | Koordinat instrumen Mira masih memancarkan resonansi mikro | Teren | Bab 1 |
-| Konsorsium menyembunyikan keruntuhan moraine bawah | Teren & Nesta | Bab 6 |
-| Struktur Arkade Kaca tidak akan bertahan jika Spire Inti diaktifkan penuh | Teren, Corvus, Nesta | Bab 9 |
+| Konsorsium menyembunyikan keruntuhan moraine bawah | Teren & Nesta | Bab 2 |
+| Struktur Arkade Kaca tidak akan bertahan jika Spire Inti diaktifkan penuh | Teren & Nesta (Corvus mengetahui risikonya dan mengabaikannya) | Bab 9 |
 
 ## Suara & Gaya Novel
 

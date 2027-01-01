@@ -123,11 +123,11 @@ Pengungsi paling depan merunduk melewati celah. Kaelen menahan gerbang dengan pu
 
 Balok Arkade jatuh.
 
-Tanah mengangkat Teren dari kakinya. Debu menghantam mulut terowongan seperti gelombang, membuat siang padam seketika. Ia mendarat pada siku, kehilangan napas, lalu mendengar Sola memaki dan Nesta batuk di dekatnya. Gerbang tetap tertahan. Dari dalam terowongan, lentera terus bergerak menuju punggung lereng.
+Tanah mengangkat Teren dari kakinya. Debu menghantam mulut terowongan seperti gelombang, membuat cahaya petang padam seketika. Ia mendarat pada siku, kehilangan napas, lalu mendengar Sola memaki dan Nesta batuk di dekatnya. Gerbang tetap tertahan. Dari dalam terowongan, lentera terus bergerak menuju punggung lereng.
 
 Teren bangkit dengan telinga berdenging. Di atas kabut, puncak Menara Lensa condong ke arah Palung Ostrava. Cahaya biru Spire Inti berdenyut liar, dan tiap denyut disusul tarikan panjang pada batu di bawah sepatu mereka. Turbin masih berputar. Lebih cepat daripada sebelumnya.
 
-Pada platform tertinggi, siluet Corvus berdiri di samping konsol uap dan kapsul evakuasi lapis baja. Tangannya bergerak di sekitar tabung inti vithrite yang menyala. Ia tidak berusaha mematikan Spire. Ia sedang menyelamatkan intinya.
+Pada platform tertinggi, siluet Corvus berdiri di samping konsol uap dan kapsul evakuasi berlapis timah. Tangannya bergerak di sekitar tabung inti vithrite yang menyala. Ia tidak berusaha mematikan Spire. Ia sedang menyelamatkan intinya.
 
 Nesta mengikuti pandangan Teren. "Empat puluh delapan hertz, mungkin lebih. Kalau mencapai lima puluh, retakan sekunder akan mengejar jalur ini."
 

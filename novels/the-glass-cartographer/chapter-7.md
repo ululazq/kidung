@@ -21,7 +21,7 @@ Tepat saat Teren menarik kedua kakinya masuk ke dalam lubang terowongan, sebuah 
 
 ---
 
-Terowongan ventilasi moraine itu menanjak tajam melintasi urat-urat silika beku Sil-Vareth. Di beberapa titik, dinding terowongan begitu tipis sehingga Teren bisa melihat bias cahaya suar para pengawal menembus lapisan es kristal di samping wajahnya. Setiap tarikan napas Teren terasa seperti menelan pecahan kaca halus, namun ia terus merayap mengikuti derak pasak besi Sola yang berketukan teratur di atas bebatuan dingin.
+Terowongan ventilasi moraine itu menanjak tajam melintasi urat-urat silika beku Sil-Vareth. Di beberapa titik, dinding terowongan begitu tipis sehingga Teren bisa melihat bias cahaya suar para pengawal menembus lapisan es kristal di samping wajahnya. Setiap tarikan napas Teren terasa seperti menelan pecahan kaca halus, namun ia terus merayap mengikuti derak pasak tulang silika Sola yang berketukan teratur di atas bebatuan dingin.
 
 Udara di dalam cerobong ventilasi dipenuhi jelaga belerang sisa pembuangan uap lama. Sesekali, batuan kristal di langit-langit terowongan pecah terkena getaran langkah kaki mereka, menjatuhkan butiran-butiran tajam yang menggores pipi dan punggung tangan Teren. Rasa sakit itu ia abaikan sepenuhnya; fokus pikirannya hanya tertuju pada menjaga agar kotak instrumen dan buku log di dadanya tidak terbentur dinding batu.
 
@@ -33,9 +33,9 @@ Teren bergerak merayap ke samping tubuh Sola di ruang yang sempit itu. Dengan pe
 
 "Bagus," desis Sola seraya kembali merayap maju dengan kecepatan berlipat ganda. "Dua puluh depa lagi menuju pintu keluar darurat."
 
-Setelah merangkak sejauh dua ratus depa menembus kegelapan lorong sempit, terowongan tersebut berakhir di sebuah celah jurang terbuka—sebuah patahan gantung yang memisahkan tebing Ostrava dengan jalur lintasan lori tambang tua yang menuju ke Bawah-Caelum.
+Setelah merangkak sejauh dua puluh depa menembus kegelapan lorong sempit, terowongan tersebut berakhir di sebuah celah jurang terbuka—sebuah patahan gantung yang memisahkan tebing Ostrava dengan jalur lintasan lori tambang tua yang menuju ke Bawah-Caelum.
 
-Di hadapan mereka, hanya ada seutas kabel baja pengangkut batubara berkarat yang terbentang melintasi jurang selebar lima belas depa. Di bawah kabel tersebut, jurang hampa menganga tanpa dasar, diselimuti pusaran kabut *silt-drift* yang berputar ganas seperti pusaran air raksasa. Angin dataran tinggi melolong kencang, mengguncang kabel baja hingga berdecit ngilu pada jangkarnya.
+Di hadapan mereka, hanya ada seutas kabel baja pengangkut batu bara berkarat yang terbentang melintasi jurang selebar lima belas depa. Di bawah kabel tersebut, jurang hampa menganga tanpa dasar, diselimuti pusaran kabut *silt-drift* yang berputar ganas seperti pusaran air raksasa. Angin dataran tinggi melolong kencang, mengguncang kabel baja hingga berdecit ngilu pada jangkarnya.
 
 Di belakang mereka, di mulut terowongan ventilasi yang baru mereka lalui, suara derap langkah dan sorotan lentera para pengawal mulai terlihat mendekat dengan cepat.
 

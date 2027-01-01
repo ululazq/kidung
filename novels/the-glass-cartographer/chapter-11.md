@@ -3,7 +3,7 @@ title: "Bab 11: Suara yang Mengguncang Kaca"
 chapter: 11
 ---
 
-Pidato Corvus Vane terpotong di tengah kata. Derau statis menyambar seluruh corong akustik Aula Agung, begitu tajam hingga Teren terpaksa menekan bahu ke telinga kanannya tanpa melepaskan tangan dari modul laras ganda. Kisi catwalk berdengung di bawah lututnya. Baut-baut kuningan pada kotak terminal bergetar dalam lingkaran kecil, lalu nada yang mereka kirim turun satu oktaf dan menetap.
+Pidato Corvus Vane terpotong di tengah kata. Derau statis menyambar seluruh corong akustik Aula Agung, begitu tajam hingga Teren terpaksa menekan bahu ke telinga kanannya tanpa melepaskan tangan dari modul laras ganda. Kisi catwalk berdengung di bawah lututnya. Baut-baut kuningan pada kotak terminal bergetar dalam lingkaran kecil, lalu nada yang mereka kirim menetap.
 
 Empat puluh empat koma dua hertz.
 

@@ -3,7 +3,7 @@ title: "Bab 4: Jalur Patahan Ostrava"
 chapter: 4
 ---
 
-Kedai Moraine Rendah bersembunyi di bawah lengkungan pilar penyangga nomor empat belas, tepat di batas terluar di mana jalanan batu Caelum berakhir dan jurang kaca Sil-Vareth dimulai. Ruangan bawah tanah itu pengap oleh asap pipa lumut kering dan uap sup umbi beku yang mendidih di atas tungku batubara murah. Di meja-meja kayu kasar yang berminyak, para buruh tambang dan pemotong serpihan kristal duduk berkelompok dengan pakaian kerja berlapis terpal kotor. Mereka menghitung kupon tembaga harian mereka dalam bisikan-bisikan cemas, mengusap mata yang merah meradang akibat debu silika, sambil membicarakan getaran-getaran aneh yang mulai mengguncang barak-barak tidur mereka setiap tengah malam.
+Kedai Moraine Rendah bersembunyi di bawah lengkungan pilar penyangga nomor empat belas, tepat di batas terluar di mana jalanan batu Caelum berakhir dan jurang kaca Sil-Vareth dimulai. Ruangan bawah tanah itu pengap oleh asap pipa lumut kering dan uap sup umbi beku yang mendidih di atas tungku batu bara murah. Di meja-meja kayu kasar yang berminyak, para buruh tambang dan pemotong serpihan kristal duduk berkelompok dengan pakaian kerja berlapis terpal kotor. Mereka menghitung kupon tembaga harian mereka dalam bisikan-bisikan cemas, mengusap mata yang merah meradang akibat debu silika, sambil membicarakan getaran-getaran aneh yang mulai mengguncang barak-barak tidur mereka setiap tengah malam.
 
 Teren Sieve mendorong tirai pintu gantung berbahan terpal goni tebal, melangkah masuk ke sudut paling gelap di dekat dinding karang moraine yang basah oleh rembesan air beku.
 

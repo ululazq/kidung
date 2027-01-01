@@ -3,7 +3,7 @@ title: "Bab 2: Gema Jarum Kuningan"
 chapter: 2
 ---
 
-Distrik Bawah-Caelum berdenyut di bawah beban ratusan ribu ton batu pualam dan lempeng kaca kota atas. Di kedalaman moraine ini, cahaya matahari troposferik hanya mampu menyusup sebagai garis-garis tipis kehijauan yang tersaring melalui celah lempeng arkade raksasa, menciptakan bayang-bayang panjang yang membelah lorong-lorong sempit berlantai batu basal basah. Udara di distrik terbawah ini selalu terasa tebal, lembap, dan asin, dipenuhi oleh kepulan asap jelaga batubara kualitas rendah, uap minyak lori tambang, serta desis konstan dari pipa-pipa uap bertekanan tinggi yang menempel seperti akar pohon raksasa di sepanjang dinding tebing moraine.
+Distrik Bawah-Caelum berdenyut di bawah beban ratusan ribu ton batu pualam dan lempeng kaca kota atas. Di kedalaman moraine ini, cahaya matahari troposferik hanya mampu menyusup sebagai garis-garis tipis kehijauan yang tersaring melalui celah lempeng arkade raksasa, menciptakan bayang-bayang panjang yang membelah lorong-lorong sempit berlantai batu basal basah. Udara di distrik terbawah ini selalu terasa tebal, lembap, dan asin, dipenuhi oleh kepulan asap jelaga batu bara kualitas rendah, uap minyak lori tambang, serta desis konstan dari pipa-pipa uap bertekanan tinggi yang menempel seperti akar pohon raksasa di sepanjang dinding tebing moraine.
 
 Teren Sieve melangkah cepat menembus kerumunan buruh tambang yang baru saja menyelesaikan giliran kerja fajar di Moraine Rendah. Mantel kanvas tebalnya yang basah oleh kabut es memercikkan air dingin setiap kali ia mengelak dari gerobak-gerobak dorong bermuatan bongkahan *vithrite* mentah. Para buruh berjalan membungkuk dengan celemek terpal kasar yang robek-robek, masker kain mereka kotor oleh endapan debu silika kelabu. Dari balik celah pintu-pintu kedai murah, aroma sup umbi beku yang mendidih dan arak fermentasi lumut menguar pekat, berbaur dengan denging mesin kerek kargo yang mengangkut peti-peti perbekalan menuju Menara Lensa di atas sana.
 
@@ -15,7 +15,7 @@ Teren berhenti sejenak, melirik ke ujung gang untuk memastikan tidak ada pengawa
 
 Mekanisme kait di balik pintu berdenting pelan. Daun pintu kayu terbuka selebar tiga inci, memperlihatkan sepasang mata cokelat gelap yang tajam di balik kacamata pembesar mekanis berlensa rangkap tiga.
 
-"Kau terlambat dua jam, Sieve," sambut sebuah suara wanita yang cepat, serak, dan penuh kewaspadaan. "Dan jika kau membawa instrumen lumpur yang pegasnya tersumbat kerak garam lagi, biayanya naik menjadi tiga kupon batubara murni."
+"Kau terlambat dua jam, Sieve," sambut sebuah suara wanita yang cepat, serak, dan penuh kewaspadaan. "Dan jika kau membawa instrumen lumpur yang pegasnya tersumbat kerak garam lagi, biayanya naik menjadi tiga kupon batu bara murni."
 
 "Buka pintunya, Nesta," bisik Teren tanpa mengubah nada suaranya yang tenang, matanya tetap mengawasi celah bayangan di belakang punggungnya. "Aku tidak membawa instrumen lumpur."
 
@@ -47,7 +47,7 @@ Napas Nesta tercekat di tenggorokan. Seluruh rona merah di pipinya mendadak suru
 
 "Pos Luar Tujuh," jawab Teren, suaranya rendah dan mantap. "Tertanam empat depa di dalam celah rekahan lempeng terluar, terkunci dengan pasak jangkar frekuensi dan disegel dengan damar tahan beku."
 
-"Itu mustahil secara geografis," potong Nesta cepat, matanya menatap silinder itu dan wajah Teren bergantian. "Ekspedisi sepuluh tahun lalu dilaporkan musnah di dasar Palung Ostrava—empat puluh mil di sebelah barat daya pos itu. Laporan resmi Konsorsium menyatakan seluruh peralatan tim hancur berkeping-keping menjadi debu silika, dan kelalaian perhitungan Mira yang memicu longsoran palung. Bagaimana mungkin tabung instrumen pribadinya bisa berada di lempeng terluar pos batas tanpa ada yang menyadarinya selama satu dekade?"
+"Itu mustahil secara geografis," potong Nesta cepat, matanya menatap silinder itu dan wajah Teren bergantian. "Ekspedisi sepuluh tahun lalu dilaporkan musnah di dasar Palung Ostrava—empat puluh pal di sebelah barat daya pos itu. Laporan resmi Konsorsium menyatakan seluruh peralatan tim hancur berkeping-keping menjadi debu silika, dan kelalaian perhitungan Mira yang memicu longsoran palung. Bagaimana mungkin tabung instrumen pribadinya bisa berada di lempeng terluar pos batas tanpa ada yang menyadarinya selama satu dekade?"
 
 "Tabung ini tidak jatuh atau tertimbun secara kebetulan, Nesta," ujar Teren, mencondongkan tubuhnya ke depan meja. "Mira menaruhnya di sana dengan sengaja sebelum ekspedisinya turun ke dasar jurang. Dia tahu ekspedisi itu tidak akan pernah diizinkan kembali ke kota atas. Tabung ini adalah kapsul waktu yang dirancang untuk membuka jalurnya saat moraine mulai retak pada frekuensi tertentu."
 
@@ -61,7 +61,7 @@ Namun, Nesta tidak melangkah mundur. Ia berbalik menuju lemari besi kecil yang t
 
 ---
 
-"Pasang jarum penyesuai frekuensi jarum intan," instruksi Nesta seraya meletakkan kotak perunggu di tengah meja kerja.
+"Pasang jarum intan penyesuai frekuensi," instruksi Nesta seraya meletakkan kotak perunggu di tengah meja kerja.
 
 Teren mengambil jarum penala terbaiknya dari kotak kayu peralatannya, menyelipkannya ke alur pemutar pelat perak peredam. Nesta memasang klem penjepit khusus pada kepala silinder tabung Mira, lalu menyambungkan poros pegas tabung ke mekanisme roda gigi piringan perak.
 
@@ -81,7 +81,7 @@ Garis tersebut tidak menggambarkan getaran geologi mati. Garis tersebut adalah r
 
 "Mira tidak pernah melakukan kesalahan perhitungan teknis, Nesta," kata Teren perlahan, setiap suku kata terasa seperti pahatan batu di dadanya. "Dia menemukan bahwa Spire Inti Menara Lensa selama ini menyedot fondasi moraine Palung Ostrava untuk memasok energi ke distrik atas. Patahan di Pos Luar Tujuh bukan getaran alami—itu adalah gema dari saluran ekstraksi bawah tanah yang sengaja disembunyikan Konsorsium."
 
-Nesta menyandarkan punggungnya ke tepi meja kerja, matanya menatap silinder tembaga dan pelat perak itu dengan tatapan ngeri. "Jika ekstraksi itu terus dipacu pada kapasitas penuh oleh Corvus, seluruh moraine penopang Caelum akan mengalami de-vitrifikasi masif. Kota ini akan runtuh ke dalam palung bukan dalam hitungan tahun, melainkan dalam hitungan hari."
+Nesta menyandarkan punggungnya ke tepi meja kerja, matanya menatap silinder tembaga dan pelat perak itu dengan tatapan ngeri. "Jika ekstraksi itu terus dipacu pada kapasitas penuh oleh Corvus, seluruh moraine penopang Caelum akan mengalami devitrifikasi masif. Kota ini akan runtuh ke dalam palung bukan dalam hitungan tahun, melainkan dalam hitungan hari."
 
 "Aku harus pergi ke Palung Ostrava," kata Teren tegas seraya mengencangkan sarung tangannya. "Aku harus menemukan Stasiun Pengawas Enam dan mengambil buku log asli sebelum Corvus mengirim pasukannya untuk memusnahkan sisa-sisa pos itu."
 
@@ -91,4 +91,4 @@ Nesta menyandarkan punggungnya ke tepi meja kerja, matanya menatap silinder temb
 
 "Sola Rive?" Nesta mengernyitkan dahi dengan nada ragu. "Wanita itu tidak pernah menerima kontrak pemetaan lagi sejak kakinya remuk di palung. Dia menghabiskan hari-harinya meminum arak lumut di kedai buruh moraine."
 
-"Dia akan ikut," sahut Teren dingin seraya mengunci kembali silinder tembaga dan pelat perak ke dalam mantelnya. "Karena Sola adalah orang terakhir yang melihat Mira hidup-hidup sebelum surat duka cita itu dikeluarkan oleh Konsorsium."
+"Dia akan ikut," sahut Teren dingin seraya memasukkan kembali tabung perunggu dan pelat perak ke saku dalam mantelnya. "Karena Sola adalah orang terakhir yang melihat Mira hidup-hidup sebelum surat duka cita itu dikeluarkan oleh Konsorsium."

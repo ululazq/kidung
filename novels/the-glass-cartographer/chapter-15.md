@@ -31,7 +31,7 @@ Nesta mengangkat tujuh jari, lalu menunjuk matahari yang baru terbit. "Cukup lam
 
 "Lereng barat?"
 
-"Bertahan. Semua rombongan melewati taji terakhir sebelum tengah malam." Nesta memiringkan cawan agar Teren dapat minum lagi. "Retakan yang kamu belokkan berhenti di lembah utara. Tidak ada rambatan balik."
+"Bertahan. Semua rombongan melewati taji terakhir sebelum fajar." Nesta memiringkan cawan agar Teren dapat minum lagi. "Retakan yang kamu belokkan berhenti di lembah utara. Tidak ada rambatan balik."
 
 Teren memandang tangannya. Ia tak dapat mendengar gema lempeng atau memastikan jawaban dengan ketukan jemari. Tanah kini hanya memberi tekanan dan dingin.
 
@@ -77,7 +77,7 @@ Sola mencondongkan tubuh, amarahnya turun satu tingkat. "Itu keberatan yang berb
 
 Teren melirik Nesta.
 
-Nesta mengangkat tiga jari. "Tiga regu, alat berbeda, catatan terpisah. Bengkelku masih punya cukup lensa dan sekrup untuk merakit dua jarum kasar. Tidak cantik, tetapi jarum cantik tidak lebih jujur."
+Nesta mengangkat tiga jari. "Tiga regu, alat berbeda, catatan terpisah. Lensa yang sempat kubawa dari bengkel masih cukup, dengan sekrup yang ada, untuk merakit dua jarum kasar. Tidak cantik, tetapi jarum cantik tidak lebih jujur."
 
 Sola mengambil kembali batu granitnya. "Tiga regu. Setelah itu, tidak ada pemeta yang menahan pembangunan karena angka terakhirnya belum rapi."
 
@@ -87,9 +87,9 @@ Sola mengulurkan lengan. Karena tangan Teren tak dapat menggenggamnya, ia menyen
 
 ---
 
-Menjelang matahari naik sejengkal, sebuah pintu tenda di atas dua peti menjadi meja. Nesta menyusun lensa-lensa yang selamat dari bengkelnya di satu sisi; di sisi lain tergeletak perkamen, arang, tali ukur, dan catatan regu lapangan.
+Menjelang matahari naik sejengkal, sebuah pintu tenda di atas dua peti menjadi meja. Nesta menyusun lensa-lensa yang sempat ia bawa dari bengkelnya di satu sisi; di sisi lain tergeletak perkamen, arang, tali ukur, dan catatan regu lapangan.
 
-Orang-orang datang membawa hasil pengamatan. Buruh Moraine menunjukkan bekas air pada batu dari cekungan timur. Guild Pemeta Bebas membandingkan sudut lereng utara. Para perawat menandai tanah yang harus dekat mata air hangat, sedangkan juru masak meminta jalur batubara tidak memotong tempat anak-anak tidur.
+Orang-orang datang membawa hasil pengamatan. Buruh Moraine menunjukkan bekas air pada batu dari cekungan timur. Guild Pemeta Bebas membandingkan sudut lereng utara. Para perawat menandai tanah yang harus dekat mata air hangat, sedangkan juru masak meminta jalur batu bara tidak memotong tempat anak-anak tidur.
 
 Teren duduk di ujung meja. Nesta berdiri di sisi kirinya untuk menuliskan ucapan yang terlalu cepat dibaca, sedangkan Sola menjaga agar orang berbicara bergantian. Kesunyian memaksanya menatap setiap wajah. Ia tidak bisa lagi berlindung di balik denging jarum atau berpura-pura sibuk mengoreksi pecahan desimal.
 
@@ -170,6 +170,8 @@ Di sudut kanan atas, tempat lambang segel lensa segitiga biasanya dipasang, Tere
 "Peta ini bukan milikku."
 
 Nesta menambahkan cap kuas kecilnya di tepi lingkaran, lalu memberikan arang kepada Sola. Sola menggambar tiga guratan pendek, kasar dan kokoh seperti tanda lintasan di batu. Setelah itu arang berpindah mengelilingi meja. Setiap pemeriksa membubuhkan nama atau tanda masing-masing di sisi hasil ukurnya.
+
+Sebelum arang berpindah lebih jauh, Nesta meletakkan buku log hitam Mira di tepi meja, terbuka pada halaman terakhirnya. Di bawah judul yang belum ditulis, ia menuliskan nama Mira Sieve sebagai pemeriksa pertama. Bukan sebagai nama yang dibersihkan oleh dewan, melainkan sebagai nama yang kembali dipakai orang-orang yang selamat. Utang bengkelnya kepada Konsorsium ikut terkubur bersama menara yang menagihnya; yang tersisa hanya lensa yang sempat ia bawa dan meja kerja yang akan ia bangun lagi. Di seberang meja, Kaelen Cael berdiri tanpa segel perintah, mengatur antrean air bersama para pengawal yang memilih tinggal. Ia tiba bersama rombongan terakhir sebelum fajar, bekas luka di rahang kirinya tertutup debu. Sola memandang tabungan perginya yang kini berubah menjadi tali, pasak, dan kupon dapur umum, lalu mengangguk sekali. Ia tidak jadi meninggalkan Caelum. Ia tinggal untuk memandu orang-orangnya menyeberang.
 
 Baru setelah semua selesai, Teren menuliskan judul dengan tangan kaku, huruf demi huruf:
 

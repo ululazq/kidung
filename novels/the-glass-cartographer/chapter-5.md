@@ -55,7 +55,7 @@ Dengan hati-hati, Teren memutar cincin pengunci pada pangkal silinder tersebut. 
 
 Teren memasukkan kunci tersebut ke dalam lubang brankas, lalu memutarnya ke arah kanan dengan tekanan pelan.
 
-Mekanisme pegas di dalam brankas berdentang pelan sebanyak tiga kali: *klik, klik, deng*.
+Mekanisme pegas di dalam brankas berdentang pelan sebanyak tiga kali: *klik, klik, dengung*.
 
 Pintu brankas kuningan terbuka perlahan di bawah dorongan pegas internalnya.
 

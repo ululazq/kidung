@@ -49,7 +49,7 @@ Corvus tidak menoleh ke arah Kaelen. Pandangannya tetap tertuju pada Teren selam
 
 "Dunia sedang berubah di Sil-Vareth, Teren," kata Corvus seraya membuka sebuah map perkamen tebal bertutup segel lilin perak resmi. "Mulai tengah malam nanti, Konsorsium Vitreus memberlakukan Dekrit Penataan Frekuensi Terpadu di seluruh distrik kota. Seluruh izin pemetaan mandiri di lingkar luar dibekukan untuk batas waktu yang tidak ditentukan."
 
-Teren menahan napasnya, merasakan dingin yang merayap di dadanya. "Dibekukan? Tuan, jika pemeta mandiri ditarik dari moraine luar, siapa yang akan memantau rekahan mikro harian yang mengancam jalur lori batubara dan pemukiman buruh di Bawah-Caelum?"
+Teren menahan napasnya, merasakan dingin yang merayap di dadanya. "Dibekukan? Tuan, jika pemeta mandiri ditarik dari moraine luar, siapa yang akan memantau rekahan mikro harian yang mengancam jalur lori batu bara dan pemukiman buruh di Bawah-Caelum?"
 
 "Konsorsium sedang memasang jaringan resonator uap otomatis di sepanjang lingkar luar," potong Corvus dengan nada dingin yang tidak menerima bantahan apa pun. "Pengukuran manual oleh pemeta manusia terlalu lambat, terlalu rentan terhadap kesalahan... dan terlalu rentan terhadap interpretasi liar yang bisa memicu kepanikan warga yang tidak perlu."
 

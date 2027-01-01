@@ -5,10 +5,10 @@ genre: "Fantasi / Misteri"
 tone: "Muram, Penuh Teka-teki, Sastrawi"
 language: "Indonesian"
 protagonist: "Teren Sieve"
-description: "Teren Sieve memetakan retakan di gletser silika Sil-Vareth, namun penemuan koordinat yang membelah ingatan masa lalu memaksanya memilih antara menjaga stabilitas kristal atau mengungkap kebohongan para Hakim Kaca."
-status: "In Progress"
+description: "Teren Sieve memetakan retakan di gletser silika Sil-Vareth, namun penemuan koordinat yang membelah ingatan masa lalu memaksanya memilih antara menjaga stabilitas kristal atau mengungkap kebohongan para Hakim Lensa."
+status: "Complete"
 started: "2026-08-31"
-completed: ""
+completed: "2026-08-31"
 ---
 
 # The Glass Cartographer
@@ -17,15 +17,15 @@ completed: ""
 
 ## Sinopsis
 
-Di dataran tinggi Sil-Vareth, tanah tidak tersusun dari tanah gembur atau batuan granit, melainkan dari bentangan gletser silika beku—*vithrite*—yang terus bergeser dan bernapas dalam frekuensi getaran mikro. Kota Caelum menggantung di atas punggung moraine kristal tersebut, bergantung pada para Pemeta Retak (*Vane-Cartographers*) yang mempertaruhkan pendengaran dan jari jemari mereka untuk meramal rekahan mematikan dengan jarum resonator kuningan. Teren Sieve hidup di tepi kepunahan profesi itu, memegang teguh keyakinan bahwa angka dan getaran akustik adalah satu-satunya benteng dari kerapuhan dunia.
+Di dataran tinggi Sil-Vareth, tanah tidak tersusun dari tanah gembur atau batuan granit, melainkan dari bentangan gletser silika beku—*vithrite*—yang terus bergeser dan bernapas dalam frekuensi getaran mikro. Kota Caelum menggantung di atas punggung moraine kristal tersebut, bergantung pada para Pemeta Retak  yang mempertaruhkan pendengaran dan jari jemari mereka untuk meramal rekahan mematikan dengan jarum resonator kuningan. Teren Sieve hidup di tepi kepunahan profesi itu, memegang teguh keyakinan bahwa angka dan getaran akustik adalah satu-satunya benteng dari kerapuhan dunia.
 
 Ketika sebuah retakan abnormal membuka kembali koordinat instrumen milik kakaknya, Mira Sieve, yang hilang sepuluh tahun silam di Palung Ostrava, Teren menemukan bahwa bencana masa lalu bukanlah kegagalan lempeng alami. Jejak frekuensi yang terkunci di dalam prisma beku membuktikan bahwa ordo penguasa—Konsorsium Vitreus yang dipimpin oleh Arch-Surveyor Corvus Vane—secara sengaja memanen inti kristal berdaya tinggi dan membiarkan distrik-distrik pinggiran menanggung risiko runtuh ke dalam jurang hampa.
 
-Dikejar oleh para pengawal menara dan dihantui oleh silikosis kristalin yang merayap di kutikula tangannya, Teren harus melintasi rekahan terlarang bersama pemandu jurang Sola Rive dan pengrajin instrumen Nesta Carrow. Ia harus memilih antara menjaga keutuhan struktur kota yang dibangun di atas ilusi, atau membunyikan nada kehancuran yang akan meremukkan kaca kepalsuan demi membebaskan mereka yang hidup di bawah bayang-bayangnya.
+Dikejar oleh para pengawal menara dan dihantui oleh vitrifikasi kutikula yang merayap di kutikula tangannya, Teren harus melintasi rekahan terlarang bersama pemandu jurang Sola Rive dan pengrajin instrumen Nesta Carrow. Ia harus memilih antara menjaga keutuhan struktur kota yang dibangun di atas ilusi, atau membunyikan nada kehancuran yang akan meremukkan kaca kepalsuan demi membebaskan mereka yang hidup di bawah bayang-bayangnya.
 
 ## Karakter
 
-- **Teren Sieve (27)**: Pemeta retak mandiri di Pos Luar Caelum; teliti, tertutup, mengandalkan resonator jarum untuk mengukur ketegangan lempeng.
+- **Teren Sieve (27)**: Pemeta retak mandiri di Pos Luar Tujuh; teliti, tertutup, mengandalkan resonator jarum untuk mengukur ketegangan lempeng.
 - **Nesta Carrow (31)**: Pengrajin instrumen optik dan akustik di lorong Bawah-Caelum; cekatan, tajam bicara, setia kawan.
 - **Sola Rive (44)**: Pemandu jurang patahan Palung Ostrava; mantan buruh tambang kaca yang kehilangan kaki kanannya akibat rekahan lempeng liar.
 - **Arch-Surveyor Corvus Vane (52)**: Pengawas Tertinggi Konsorsium Vitreus; dingin, pragmatis, membenarkan pengorbanan distrik bawah demi kelangsungan Menara Inti Caelum.

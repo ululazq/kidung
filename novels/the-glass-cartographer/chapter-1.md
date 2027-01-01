@@ -3,11 +3,11 @@ title: "Bab 1: Peta di Bawah Es Silika"
 chapter: 1
 ---
 
-Jarum resonator kuningan itu bergetar halus di antara bantalan jemari Teren Sieve, mengirimkan getaran frekuensi mikro yang membuat deretan gigi gerahamnya terasa ngilu. Di bawah sol bot tebal berlapis getah pohon moraine, bentang gletser silika Sil-Vareth terhampar membisu sejauh mata memandang. Permukaan tanah di tempat ini bukanlah batu cadas atau tanah lempung basah, melainkan samudra kaca kristal bening yang membeku dan memadat di bawah tekanan ribuan tahun. Angin dingin dari dataran tinggi utara berembus kencang, membawa kabut halus *silt-drift*—butiran debu kaca tajam yang berkerisik di mantel kanvas tebalnya dan meninggalkan goresan-goresan rambut pada kacamata pelindung berfilter amber yang ia kenakan.
+Jarum resonator kuningan itu bergetar halus di antara bantalan jemari Teren Sieve, mengirimkan getaran frekuensi mikro yang membuat deretan gigi gerahamnya terasa ngilu. Di bawah sol bot tebal berlapis getah resin moraine, bentang gletser silika Sil-Vareth terhampar membisu sejauh mata memandang. Permukaan tanah di tempat ini bukanlah batu cadas atau tanah lempung basah, melainkan samudra kaca kristal bening yang membeku dan memadat di bawah tekanan ribuan tahun. Angin dingin dari dataran tinggi utara berembus kencang, membawa kabut halus *silt-drift*—butiran debu kaca tajam yang berdesir di mantel kanvas tebalnya dan meninggalkan goresan-goresan rambut pada kacamata pelindung berfilter amber yang ia kenakan.
 
 Teren berlutut di bibir patahan Pos Luar Tujuh. Tiga puluh depa di bawah kakinya, dinding rekahan *vithrite* membiaskan cahaya pucat langit troposferik menjadi spektrum prisma kehijauan yang berpendar dingin. Di kedalaman jurang itulah denyut lempeng kota berpusat. Teren menyeka permukaan pelat perak di pangkal instrumennya dengan kain wol kering, memastikan tidak ada butiran garam atau kristal es yang menyumbat jalur gores pena seismograf mini miliknya.
 
-Setiap embusan napasnya keluar sebagai uap putih pekat yang langsung membeku di bulu-bulu kerah mantel. Telinganya berdengung tanpa henti—sebuah nada tinggi konstan yang menyerupai gesekan dua bilah pisau tipis. *Tinnitus kristalin*. Itu adalah harga biologis yang dibayar lunas oleh setiap pemeta retakan yang menghabiskan masa mudanya mendengarkan regangan kristal di batas terluar pemukiman.
+Setiap embusan napasnya keluar sebagai uap putih pekat yang langsung membeku di bulu-bulu kerah mantel. Telinganya berdengung tanpa henti—sebuah nada tinggi konstan yang menyerupai gesekan dua bilah pisau tipis. *Tinnitus kristalin*. Itu adalah harga biologis yang terus dibayar oleh setiap pemeta retakan yang menghabiskan masa mudanya mendengarkan regangan kristal di batas terluar pemukiman.
 
 Ia menancapkan ujung jarum resonator sedalam dua inci ke celah moraine yang merekah. Logam kuningan khusus itu memekik tertahan saat beradu dengan urat silika padat. Pegas di dalam tabung berputar dengan desis teratur, memutar pelat perak berdiameter empat inci di bawah jarum gores yang dilapisi jelaga karbon halus.
 
@@ -47,7 +47,7 @@ Dari arah pos jaga kayu berdinding pelat timah, seorang pria berbadan kekar mela
 
 Pria itu adalah Kaelen Cael, komandan regu pengawal pos perbatasan yang telah bertugas di sektor ini selama lima tahun terakhir.
 
-Teren merapikan tali kulit tas instrumennya, memastikan penutup kanvasnya menutupi tabung resonator kuningan yang masih hangat di pinggangnya. "Lempeng terluar menunjukkan peningkatan tegangan geser sebesar nol koma delapan skala fajar, Kaelen. Aku butuh sepuluh menit tambahan untuk memastikan titik simpul rekahan tidak merembet ke jalur lintasan lori batubara."
+Teren merapikan tali kulit tas instrumennya, memastikan penutup kanvasnya menutupi tabung resonator kuningan yang masih hangat di pinggangnya. "Lempeng terluar menunjukkan peningkatan tegangan geser sebesar nol koma delapan skala fajar, Kaelen. Aku butuh sepuluh menit tambahan untuk memastikan titik simpul rekahan tidak merembet ke jalur lintasan lori batu bara."
 
 Kaelen mendengus kasar, embusan napasnya membentuk kabut tebal yang langsung membeku di tepi bingkai kacamatanya. Ia berhenti tiga langkah dari Teren, memandang ke arah celah patahan yang menganga di lantai moraine dengan tatapan skeptis.
 
