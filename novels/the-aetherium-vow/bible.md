@@ -137,3 +137,10 @@ Penomoran hari mengikuti **Audit timeline harian (2026-08-09)**: rentang Malam 1
 | 15 | Reza menyerahkan kendali jaringan ke dewan Sangha (menolak jadi "Varek baru") | Ya — bab 15 | Need tuntas: kepercayaan & berbagi beban |
 | 15 | Stasiun Penempa Perisai + murid pertama (anak yang melempar baut) | Ya — bab 15 | Siklus guru-murid: Kaelen → Reza → generasi baru |
 | 15 | Ketukan 2-1 (anak mengetuk pipa di gerbang) | Ya — bab 15 | Motif ditutup: "bukan panggilan, melainkan jawaban" |
+
+## Keputusan kanon (audit ulang 2027-01-02)
+
+- **Lempengan Sangha terbelah dua**: Reza mematahkannya di bab 8; separuh jatuh ke tangan Varek, separuh tetap di saku Reza dan ditunjukkan di bab 14. Bukan satu lempengan utuh yang berpindah-pindah.
+- **Kakak Reza tewas di galangan permukaan Neo-Batavia** (bab 1), bukan di Galangan Dermaga Empat; Dermaga Empat adalah tempat Reza bekerja lima tahun dan tempat Kaelen gugur.
+- **Simpul jaringan**: simpul 1 (sektor barat) padam bab 10; simpul 2 Gang Tembaga, simpul 3, dan simpul 4 dipadamkan Varek di bab 14 sebelum Reza membuka inti jaringan dengan Lance.
+- **Luka Kaelen** berasal dari serpihan bola baja ketiga (bolanya sendiri ditahan perisai Reza), bukan bola yang ia tahan dengan tubuhnya.

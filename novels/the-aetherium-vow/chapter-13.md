@@ -11,7 +11,7 @@ Arisya masuk tanpa mengetuk. Ia membawa dua cangkir teh panas, meletakkan satu d
 
 "Kau juga tidak."
 
-"Aku menjaga bengkel ini selama empat hari," kata Arisya. "Aku tahu setiap bunyinya. Malam ini terlalu sunyi."
+"Aku menjaga bengkel ini bersamamu empat hari ini," kata Arisya. "Aku tahu setiap bunyinya. Malam ini terlalu sunyi."
 
 Reza menatap cangkirnya. "Empat tahun lalu, setelah kakakku tewas, aku duduk di galangan itu dengan cara yang sama. Aku tidak bisa tidur. Aku tidak bisa berpikir. Aku hanya bisa mengulang satu hal di kepalaku: kalau aku memutar katup itu satu detik lebih awal, ia masih hidup."
 
@@ -19,7 +19,7 @@ Reza menatap cangkirnya. "Empat tahun lalu, setelah kakakku tewas, aku duduk di 
 
 "Setiap malam." Reza menarik napas. "Dan sekarang aku mengulanginya lagi — tetapi bukan untuk katup itu. Untuk Kaelen. Kalau aku menahan Varek lebih lama di gang itu, kalau aku melihat bola baja itu datang, kalau aku—"
 
-"Kalau kau apa?" Arisya menatapnya. "Kalau kau menghentikan waktu? Kalau kau berada di dua tempat sekaligus? Reza, kau melindungi Gang Tembaga selama empat jam. Kaelen terluka sebelum kau kembali — dan ia memilih untuk tetap ikut ke galangan. Ia tahu apa yang ia lakukan."
+"Kalau kau apa?" Arisya menatapnya. "Kalau kau menghentikan waktu? Kalau kau berada di dua tempat sekaligus? Reza, kau melindungi Gang Tembaga dari fajar sampai matahari di puncak. Kaelen terluka di tengah pertempuran itu — dan ia memilih untuk tetap ikut ke galangan. Ia tahu apa yang ia lakukan."
 
 "Kau tidak tahu itu."
 
@@ -67,7 +67,7 @@ Ia membuka amplop itu. Di dalamnya, selembar kertas yang dilipat — dan di atas
 
 Reza membaca surat itu tiga kali. Pada yang ketiga, ia tidak lagi membaca — ia mendengarkan, dan di dalam dadanya, untuk pertama kalinya sejak Kaelen gugur, denyut lengan itu berdetak bukan dengan keheningan, tetapi dengan sesuatu yang lain: harmoni.
 
-Di dasar amplop itu, ada satu benda lagi: sebuah kunci pas perunggu — tua, usang, dengan gagang yang sudah dihaluskan oleh tangan-tangan yang tidak terhitung jumlahnya. Kunci pas yang sama yang ia lihat di tangan Kaelen ketika ia menahan tiga zirah di pintu bengkel. Reza menggenggamnya, dan untuk sesaat ia merasa bukan sedang memegang besi — ia sedang memegang dua puluh tahun penjagaan yang tidak pernah meminta imbalan.
+Di dasar amplop itu, ada satu benda lagi: sebuah kunci pas perunggu — tua, usang, dengan gagang yang sudah dihaluskan oleh tangan-tangan yang tidak terhitung jumlahnya. Kunci pas yang selama dua puluh tahun menemani Kaelen menjaga bengkel ini. Reza menggenggamnya, dan untuk sesaat ia merasa bukan sedang memegang besi — ia sedang memegang dua puluh tahun penjagaan yang tidak pernah meminta imbalan.
 
 Ia memasukkan kunci pas itu ke sakunya, di samping kunci pasnya sendiri — yang lama, dari galangan, yang telah menemaninya selama empat tahun. Dua kunci pas, dua masa lalu, satu tujuan.
 

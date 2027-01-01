@@ -9,7 +9,7 @@ Tingkat pertama penuh dengan kotak-kotak besi dan dokumen-dokumen yang menguning
 
 Ia berhenti. Menempelkan telapak tangannya ke lantai, mendengarkan: getaran itu naik lewat besi, pelan dan berat, seperti detak jantung yang menahan napas. Bukan mesin. Zirah. Dua, mungkin tiga, di tingkat yang sama dengannya — penjaga yang ditempatkan Varek untuk menjaga laboratorium yang tidak boleh dijaga.
 
-Reza mematikan tabletnya. Kegelapan itu pekat, dan di dalamnya, ia berjalan seperti yang ia pelajari di galangan: membaca getaran lantai, menghitung langkah, berhenti setiap kali dengung itu berubah. Ia melewati zirah pertama dalam jarak tiga langkah — cukup dekat untuk mencium bau belerang dari katupnya — dan menuruni tangga ke tingkat ketiga tanpa satu suara pun.
+Reza menahan napas. Kegelapan itu pekat, dan di dalamnya, ia berjalan seperti yang ia pelajari di galangan: membaca getaran lantai, menghitung langkah, berhenti setiap kali dengung itu berubah. Ia melewati zirah pertama dalam jarak tiga langkah — cukup dekat untuk mencium bau belerang dari katupnya — dan menuruni tangga ke tingkat ketiga tanpa satu suara pun.
 
 Ruang mesin itu persis seperti yang ia gambarkan: dua jendela di dinding barat, dan di antara keduanya, deretan rak besi yang berdebu. Rak ketiga dari jendela. Reza berlutut, menyapu debu dari lantai di bawahnya, dan menemukannya: sebuah lempengan lantai yang tidak sejajar dengan yang lain, dipasang oleh orang yang terburu-buru — atau orang yang ingin ia ditemukan.
 
@@ -51,7 +51,7 @@ Reza membuka kotak itu — dan di dalamnya, di bawah cahaya fajar, lempengan per
 
 "Dua puluh tahun," katanya pelan. "Aku menyimpan rahasia ini sendirian. Aku tidak bisa memberitahunya kepada siapa pun — bahkan kepada Sangha — karena selama tidak ada yang tahu, tidak ada yang bisa mengkhianatinya. Setiap malam aku duduk di bengkel ini dan bertanya: apakah aku melakukan hal yang benar, menyembunyikan senjata yang bisa menyelamatkan kota ini? Dan setiap malam aku menjawab sendiri: Lance bukan senjata. Ia adalah keputusan. Dan keputusan tidak bisa dibuat oleh orang yang menyimpannya di bawah lantai."
 
-Reza membuka kotak itu. Di dalamnya, lempengan perunggu murni itu menyala redup di bawah cahaya fajar — dan di lengan Reza, garis-garis kuningan menyala bersamaan, seperti dua bagian yang saling mengenali setelah lama berpisah.
+Di lengan Reza, garis-garis kuningan menyala bersamaan dengan lempengan itu, seperti dua bagian yang saling mengenali setelah lama berpisah.
 
 "Rongga ketiga," kata Kaelen. "Aetherium Lance. Modul yang dibuat untuk menembus — satu-satunya bagian relik yang bisa menembus perisai lain, termasuk Steam-Colossus Varek. Empu Aether memisahkannya dari perisai karena ia tahu pemegang yang memegang keduanya akan tergoda untuk menyerang lebih dulu. Tapi ia juga meninggalkannya untuk satu alasan: ada tembok yang tidak bisa ditahan — hanya bisa ditembus. Dan Varek adalah tembok itu."
 

@@ -51,9 +51,9 @@ Lalu sebuah linggis besi lewat di samping kepalanya dan menghantam laras pelonta
 
 "Bangun, Nak," kata Pak Usman. "Kami menahan mereka. Kau menahan peluru."
 
-"Ke gerobak!" teriak Arisya. "Mati, semuanya! Jangan ada yang berdiri!"
+"Ke gerobak!" teriak Arisya. "Merunduk, semuanya! Jangan ada yang berdiri!"
 
-Reza menahan tembakan keempat, kelima, keenam — dan merasakan biayanya naik seperti air pasang. Cincin itu menyeimbangkan beban, tetapi tidak menghapusnya. Setiap tembakan yang ia pantulkan menarik sesuatu dari dalam dadanya, dan di antara satu tembakan dan tembakan berikutnya, ia bisa mendengar Kaelen: *kau melepas terlalu cepat*.
+Reza menahan tembakan-tembakan berikutnya — dan merasakan biayanya naik seperti air pasang. Cincin itu menyeimbangkan beban, tetapi tidak menghapusnya. Setiap tembakan yang ia pantulkan menarik sesuatu dari dalam dadanya, dan di antara satu tembakan dan tembakan berikutnya, ia bisa mendengar Kaelen: *kau melepas terlalu cepat*.
 
 "Aku tidak bisa menahan mereka selamanya!" teriaknya ke arah Arisya.
 
@@ -61,7 +61,7 @@ Reza menahan tembakan keempat, kelima, keenam — dan merasakan biayanya naik se
 
 Reza menutup matanya. Di dalam kepalanya, dua hari latihan itu berputar: perisai bukan tembok, ia tangan. Ia menahan cukup lama untuk memantulkan, lalu melepas sebelum ia menelanmu. Dan di balik itu, satu kalimat Kaelen yang lain: *seorang penyerang memberitahumu segalanya sebelum ia menyerang — kau hanya perlu belajar membaca.*
 
-Ia membuka mata. Lampu sorot di depan, sepuluh zirah di belakangnya. Ia melihat bahu zirah pertama bergeser sebelum tembakan itu keluar — dan untuk pertama kalinya malam itu, Reza tidak menahan.
+Ia membuka mata. Lampu sorot di depan, sepuluh zirah di belakangnya. Ia melihat bahu zirah pertama bergeser sebelum tembakan itu keluar — dan untuk pertama kalinya pagi itu, Reza tidak menahan.
 
 Ia melangkah.
 

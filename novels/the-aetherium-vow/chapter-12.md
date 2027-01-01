@@ -5,7 +5,7 @@ chapter: 12
 
 Mereka datang ke Galangan Dermaga Empat saat fajar — dan Reza mengerti sebelum Varek mengucapkan sepatah kata pun.
 
-Ia tahu tempat ini. Ia menghabiskan lima tahun di sini, berlutut di lantai pelat baja, mendengarkan kompresor-kompresor yang hendak meledak. Di sini kakaknya tewas, empat tahun lalu, di antara pecahan katup dan uap yang membara. Dan sekarang, di tengah galangan itu, di antara kerangka-kerangka kapal yang setengah jadi, Varek berdiri dengan Steam-Colossus penuh — bukan pasukan, hanya ia sendiri, seperti yang ia janjikan — dan di belakangnya, galangan itu terbakar.
+Ia tahu tempat ini. Ia menghabiskan lima tahun di sini, berlutut di lantai pelat baja, mendengarkan kompresor-kompresor yang hendak meledak. Di galangan permukaan Neo-Batavia, empat tahun lalu, kakaknya tewas di antara pecahan katup dan uap yang membara — dan galangan ini adalah tempat ia belajar menanggungnya. Dan sekarang, di tengah galangan itu, di antara kerangka-kerangka kapal yang setengah jadi, Varek berdiri dengan Steam-Colossus penuh — bukan pasukan, hanya ia sendiri, seperti yang ia janjikan — dan di belakangnya, galangan itu terbakar.
 
 "Kau memilih tempat ini," kata Reza, dan suaranya lebih tenang daripada yang ia rasakan.
 
@@ -63,7 +63,7 @@ Reza melompat. Perisainya terbuka penuh, dan ia mendorong — memantulkan tebasa
 
 Lalu Reza berlari ke arah Kaelen.
 
-Kaelen terbaring di lantai pelat baja, pipa besi yang patah di sampingnya, dan di dadanya, di tempat luka dari bola baja kemarin, darah menyebar seperti peta yang sedang digambar. Reza berlutut di sampingnya, menekan tangannya ke luka itu, tetapi ia tahu — ia sudah cukup lama mendengarkan mesin untuk tahu kapan sesuatu tidak bisa diperbaiki lagi.
+Kaelen terbaring di lantai pelat baja, pipa besi yang patah di sampingnya, dan di dadanya, di tempat luka serpihan bola baja kemarin, darah menyebar seperti peta yang sedang digambar. Reza berlutut di sampingnya, menekan tangannya ke luka itu, tetapi ia tahu — ia sudah cukup lama mendengarkan mesin untuk tahu kapan sesuatu tidak bisa diperbaiki lagi.
 
 "Kaelen," bisiknya. "Kaelen, tahan. Kita—"
 
@@ -107,7 +107,7 @@ Di kejauhan, dari antara kerangka kapal, terdengar suara Varek — bangun, berge
 
 Ia berdiri, menatap Varek — dan untuk pertama kalinya, ia tidak merasa seperti sedang menatap musuh. Ia merasa seperti sedang menatap seseorang yang tidak akan pernah mengerti apa yang baru saja hilang darinya.
 
-"Besok," kata Reza, "aku akan datang ke Bentengmu. Aku akan membawa relik ini, seperti yang kau minta. Dan kau akan tahu apa artinya meminta seseorang datang ke rumahmu setelah kau mengambil gurunya."
+"Aku akan datang ke Bentengmu, Aku akan membawa relik ini, seperti yang kau minta. Dan kau akan tahu apa artinya meminta seseorang datang ke rumahmu setelah kau mengambil gurunya."
 
 Varek menatapnya lama. Lalu ia mengangguk — pelan, seperti orang yang telah mendapatkan apa yang ia inginkan dan tidak yakin ia menyukainya — dan melangkah mundur ke dalam kegelapan galangan, meninggalkan asap, dan puing, dan satu tubuh yang terbaring di lantai pelat baja.
 
@@ -115,4 +115,4 @@ Mereka membawa Kaelen pulang ke Gang Tembaga dalam diam — Reza di depan, Arisy
 
 Di dalam bengkel, di atas meja kerja yang sama tempat Kaelen menyelaraskan Lance, mereka membaringkannya. Reza berdiri di sampingnya untuk waktu yang lama, dan di dalam dadanya, denyut lengan itu berdetak pelan — dan untuk pertama kalinya malam itu, ia tidak mendengar Lance berteriak. Ia mendengar sesuatu yang lain: keheningan, di tempat yang dulu diisi oleh suara yang mengajar.
 
-"Besok," bisiknya ke dalam keheningan itu. "Besok aku akan membawamu pulang — dan aku akan menyelesaikan ini."
+"Kita sudah pulang," bisiknya ke dalam keheningan itu. "Dan aku akan menyelesaikan ini."

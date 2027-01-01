@@ -5,7 +5,7 @@ chapter: 15
 
 Minggu-minggu setelah Benteng jatuh, Bawah-Batavia belajar bernapas lagi.
 
-Lampu-lampu menyala lebih terang dari sebelumnya — jaringan perisai kota, yang selama dua abad terkunci, kini aktif penuh. Sektor-sektor yang padam menyala kembali satu per satu. Kanal-kanal yang kering terisi lagi. Dan di Galangan Dermaga Empat, tempat kakak Reza tewas dan tempat Kaelen gugur, para pekerja membangun kembali — bukan sebagai galangan yang sama, tetapi sebagai galangan yang tahu apa artinya dijaga.
+Lampu-lampu menyala lebih terang dari sebelumnya — jaringan perisai kota, yang selama dua abad terkunci, kini aktif penuh. Sektor-sektor yang padam menyala kembali satu per satu. Kanal-kanal yang kering terisi lagi. Dan di Galangan Dermaga Empat, tempat Kaelen gugur, para pekerja membangun kembali — bukan sebagai galangan yang sama, tetapi sebagai galangan yang tahu apa artinya dijaga.
 
 Keputusan pertama yang diambil Reza setelah Benteng jatuh adalah keputusan yang paling sulit: ia menyerahkan kendali jaringan perisai kepada dewan Sangha — bukan memegangnya sendiri.
 
@@ -19,7 +19,7 @@ Keputusan pertama yang diambil Reza setelah Benteng jatuh adalah keputusan yang 
 
 Arisya menatapnya lama. "Kaelen akan menyukai ini," katanya akhirnya. "Ia menghabiskan dua puluh tahun menjaga bengkel itu sendirian. Ia tidak akan pernah ingin kau melakukan hal yang sama."
 
-Persidangan Varek berlangsung di hadapan dewan kota selama tiga hari. Reza hadir pada hari pertama — cukup lama untuk mendengar vonisnya: Komandan Varek dijatuhi hukuman membangun kembali setiap sektor yang ia padamkan, tanpa mesin, dengan tangannya sendiri. Pekerjaan yang tidak akan selesai seumur hidupnya.
+Persidangan Varek berlangsung di hadapan dewan kota selama tiga hari. Reza hadir sampai hari terakhir — cukup lama untuk mendengar vonisnya: Komandan Varek dijatuhi hukuman membangun kembali setiap sektor yang ia padamkan, tanpa mesin, dengan tangannya sendiri. Pekerjaan yang tidak akan selesai seumur hidupnya.
 
 "Mengembalikan apa?" tanya seorang warga dari barisan belakang.
 
@@ -88,8 +88,6 @@ Reza menatap anak itu, yang masih mencoba — dan gagal, dan mencoba lagi. "Atur
 Ia berjalan kembali ke halaman belakang, duduk di samping anak itu, dan mengambil pipa tembaga itu dari tangannya.
 
 "Bukan seperti itu," katanya pelan. "Kau menahan terlalu banyak. Perisai bukan tembok, Nak. Ia adalah tangan. Coba lagi — dan kali ini, dengarkan aku."
-
-Di atas mereka, di balik atap-atap galangan, matahari sore menyinari Bawah-Batavia — kota yang telah lama dikunci, yang sekarang terbuka, yang belajar bahwa ia tidak pernah benar-benar gelap. Dan di dalam stasiun penempa baru itu, di antara besi tua dan roda gigi, suara Kaelen hidup kembali — bukan sebagai hantu, tetapi sebagai ajaran: *menahan cukup lama untuk memantulkan, lalu melepas sebelum ia menelanmu.*
 
 Di ambang pintu, anak itu mencoba lagi — dan kali ini, ketika ia melepas, Reza melihat sesuatu di tangannya yang belum pernah ia lihat sebelumnya: bukan perisai, tetapi permulaan dari satu.
 

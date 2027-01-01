@@ -3,7 +3,7 @@ title: "Bab 14: Meterai Terbuka"
 chapter: 14
 ---
 
-Saluran pembuangan Benteng Kunci berbau seperti saluran pembuangan mana pun di Bawah-Batavia: air kotor, karat, dan sesuatu yang lebih tua yang tidak bisa diidentifikasi. Reza merangkak di dalamnya dengan tablet Arisya yang menyala redup di genggamannya, dan di belakangnya, Arisya mengikuti, dan di belakangnya, Pak Usman dan delapan pengemudinya — diam, teratur, seperti orang-orang yang telah menunggu sepanjang hidup mereka untuk malam ini.
+Saluran pembuangan Benteng Kunci berbau seperti saluran pembuangan mana pun di Bawah-Batavia: air kotor, karat, dan sesuatu yang lebih tua yang tidak bisa diidentifikasi. Reza merangkak di dalamnya, dan di belakangnya Arisya mengikuti dengan tabletnya yang menyala redup, dan di belakangnya, Pak Usman dan delapan pengemudinya — diam, teratur, seperti orang-orang yang telah menunggu sepanjang hidup mereka untuk malam ini.
 
 "Tiga puluh meter lagi," bisik Arisya, membaca peta dari ingatan. "Lalu ruang mesin tingkat bawah. Dari sana, tangga ke ruang kendali."
 
@@ -13,7 +13,7 @@ Saluran pembuangan Benteng Kunci berbau seperti saluran pembuangan mana pun di B
 
 "Dan kalau kau tidak sampai ke ruang kendali?"
 
-"Maka kau buka gerbang itu dengan cara lain." Reza mengeluarkan lempengan perunggu dari sakunya — lempengan Sangha yang diberikan Kaelen, yang ia patahkan di Gang Tembaga, dan yang ia simpan sebagai pengingat. "Sangha bukan satu orang yang memegang relik. Ia adalah semua orang yang memilih untuk berdiri di belakangnya. Kalau aku jatuh, kalian yang membuka pintunya."
+"Maka kau buka gerbang itu dengan cara lain." Reza mengeluarkan separuh lempengan perunggu dari sakunya — separuh lempengan Sangha yang diberikan Kaelen, yang ia patahkan di Gang Tembaga dan separuhnya lagi kini di tangan Varek, yang ia simpan sebagai pengingat. "Sangha bukan satu orang yang memegang relik. Ia adalah semua orang yang memilih untuk berdiri di belakangnya. Kalau aku jatuh, kalian yang membuka pintunya."
 
 Pak Usman menatap lempengan itu, lalu menatap Reza. "Kau belajar itu dari orang tua itu, Nak. Dan kau mengatakannya seperti ia masih di sini."
 
@@ -41,13 +41,13 @@ Mereka naik — Reza di depan, Arisya di belakangnya, dan di balik mereka, jauh 
 
 Ruang kendali Benteng Kunci terbentang di lantai paling atas: jendela-jendela besar yang menghadap ke seluruh Bawah-Batavia, panel-panel besi yang berkedip di sepanjang dinding, dan di tengahnya, sebuah kursi besi besar — dan di atasnya, Komandan Varek, dengan Steam-Colossus penuh, menunggu.
 
-"Reza Kirana," kata Varek, dan suaranya menggema di ruangan itu. "Kau datang, seperti yang kujanjikan. Dan kau membawa relik itu — lengkap, dengan Lance. Aku melihatnya menyala di lengannya."
+"Reza Kirana," kata Varek, dan suaranya menggema di ruangan itu. "Kau datang, seperti yang kujanjikan. Dan kau membawa relik itu — lengkap, dengan Lance. Aku melihatnya menyala di lenganmu."
 
 "Aku datang untuk mengakhiri ini," kata Reza. "Bukan dengan menembusmu — tetapi dengan membuka tembok yang kau bangun di sekeliling kota ini."
 
 "Tembok?" Varek tertawa. "Kau pikir jaringan perisai ini adalah tembok? Ia adalah gerbang, Reza. Gerbang yang sudah dua abad terkunci — dan kau adalah kuncinya. Selama dua abad, tidak ada yang bisa membukanya. Dan sekarang, kau datang ke sini, membawa kunci itu, tepat ketika aku siap untuk memegang kota ini."
 
-Ia mengangkat tangannya — dan di panel-panel di sepanjang dinding, lampu-lampu berubah merah. Di kejauhan, di bawah jendela, sektor-sektor Bawah-Batavia mulai padam satu per satu: simpul pertama, simpul kedua, simpul ketiga — dan di ujung gang yang paling ia kenal, Gang Tembaga ikut gelap.
+Ia mengangkat tangannya — dan di panel-panel di sepanjang dinding, lampu-lampu berubah merah. Di kejauhan, di bawah jendela, sektor-sektor Bawah-Batavia mulai padam satu per satu: simpul ketiga, simpul keempat — dan di ujung gang yang paling ia kenal, Gang Tembaga, simpul kedua, ikut gelap.
 
 "Simpul kedua," kata Reza pelan. "Kau memadamkannya."
 

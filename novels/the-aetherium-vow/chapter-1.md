@@ -9,7 +9,7 @@ Reza Kirana berlutut di atas lantai pelat baja, mencengkeram kunci pas perunggu 
 
 "Tekanan kompresor ini sudah menembus dua ratus delapan puluh psi, Reza!" seru salah satu teknisi muda seraya menunjuk manometer tembaga yang bergetar hebat. "Jika katup pengaman ini tidak terkunci sekarang, seluruh kompresor ini akan meledak dan menghancurkan pelataran galangan!"
 
-"Tetap di posisimu dan pegang tuas penyeimbang itu!" perintah Reza tenang, suaranya jernih dan mantap meski dalam tekanan. "Jangan lepaskan cengkeramanmu sampai saya menyelesaikan penguncian sirkuit ganda."
+"Tetap di posisimu dan pegang tuas penyeimbang itu!" perintah Reza tenang, suaranya jernih dan mantap meski dalam tekanan. "Jangan lepaskan cengkeramanmu sampai aku menyelesaikan penguncian sirkuit ganda."
 
 Kebiasaan lama Reza saat memikirkan kerumitan mekanis kembali muncul: jari-jarinya memutar kunci pas perunggu dengan ritme yang stabil. Empat tahun lalu, kegagalannya meretas katup pengaman serupa telah merenggut nyawa kakaknya di galangan kapal permukaan Neo-Batavia. Rasa bersalah itu mengendap menjadi dorongan kuat di dalam jiwanya—ia tidak akan pernah membiarkan kecelakaan mekanis serupa merusak rumah para pekerja Bawah-Batavia lagi.
 
@@ -53,7 +53,7 @@ Tanpa berpikir panjang, Reza melompat melintasi meja kerja, menarik Arisya ke ba
 
 *KLANG-BOOOOOOOM!*
 
-Hantaman peluru kinetik meretakkan pengunci peti perunggu Kuno itu! Peti tersebut terbelah hancur, melepaskan gulungan cahaya keemasan hampa yang membual hebat memenuhi seluruh ruangan!
+Hantaman peluru kinetik meretakkan pengunci peti perunggu Kuno itu! Peti tersebut terbelah hancur, melepaskan gulungan cahaya keemasan hampa yang membuncah hebat memenuhi seluruh ruangan!
 
 Dari dalam inti ledakan cahaya tersebut, melayang keluar sebuah lempengan perunggu tebal berukir simbol-simbol sirkuit kuno—*Aetherium Vow*!
 
@@ -99,7 +99,7 @@ Reza menyandarkan badannya sejenak di dinding batu terowongan, mengamati sarung 
 
 "Bagaimana rasanya, Reza?" tanya Arisya seraya menyerahkan tabung pemadam kejut listrik dari tasnya. "Sirkuit relik itu menyatu dengan medan magnetik tubuhmu secara utuh."
 
-Reza menatap tangan kanannya yang masih gemetar. "Terasa sangat berat dan panas, Arisya. Seperti ada kompresor uap bertekanan lima ratus psi yang berdetak tepat di dalam aliran darahku. Tapi di saat yang sama... saya bisa merasakan kepekaan terhadap getaran kinetik di sekitar kita."
+Reza menatap tangan kanannya yang masih gemetar. "Terasa sangat berat dan panas, Arisya. Seperti ada kompresor uap bertekanan lima ratus psi yang berdetak tepat di dalam aliran darahku. Tapi di saat yang sama... aku bisa merasakan kepekaan terhadap getaran kinetik di sekitar kita."
 
 Arisya menyesuaikan kacamata pemindainya, mengamati grafik amplitudo energi di layar tablet Kuno-nya. "Itu adalah indikator *Aetherium Core*. Empu Aether merancang relik ini untuk merespons dorongan emosi dan kehendak murni pemakainya. Kamu telah menyerap modul perisai pertama, *Aetherium Shield*."
 

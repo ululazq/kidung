@@ -41,7 +41,7 @@ Bola pertama menghantam barikade di sebelah kiri Reza dan menghancurkannya. Bola
 
 Ia menutup matanya. Di dalam kegelapan itu, ia mendengar kata-kata Empu Aether: *apakah kau bisa berhenti.* Dan di balik itu, kata-kata Kaelen, dari halaman latihan: *perisai bukan tembok. Ia adalah tangan.* Dan di balik semuanya, suara Lance di dalam dadanya, yang tidak lagi berbisik tetapi berteriak: *satu tembakan. Satu garis cahaya. Semua ini bisa berakhir sekarang.*
 
-Reza membuka matanya. Bola ketujuh datang — dan Reza tidak menahannya. Ia bergeser setengah langkah, seperti yang ia pelajari dari Kaelen, dan bola itu lewat di samping bahunya, menghantam mesin pelontar raksasa di belakangnya, yang meledak dalam kobaran uap dan baja.
+Reza membuka matanya. Bola ketujuh datang — dan Reza tidak menahannya sebagai tembok. Ia bergeser setengah langkah, seperti yang ia pelajari dari Kaelen, dan membuka perisai itu miring seperti tangan yang menepis: bola baja itu terpantul kembali ke arah asalnya, menghantam mesin pelontar raksasa itu, yang meledak dalam kobaran uap dan baja.
 
 Dan Lance, di dalam dadanya, terdiam. Bukan karena ia kalah — tetapi karena untuk pertama kalinya, ia mendengar pemegangnya berkata tidak.
 
@@ -65,7 +65,7 @@ Reza berjalan kembali ke bengkel dengan langkah yang berat, dan di ambang pintu,
 
 "Kaelen." Reza berlari ke arahnya. "Kau terluka."
 
-"Sedikit." Kaelen tersenyum, tetapi senyum itu tidak sampai ke matanya. "Bola ketiga. Aku menahannya untukmu — kau tidak melihatnya, kau sibuk dengan gelombang kelima." Ia menarik napas, dan untuk sesaat wajahnya mengeras oleh rasa sakit. "Jangan khawatirkan aku. Aku sudah bertahan lebih lama dari yang seharusnya."
+"Sedikit." Kaelen tersenyum, tetapi senyum itu tidak sampai ke matanya. "Serpihan bola ketiga. Perisaimu menahan bolanya — serpihannya yang mencariku. Kau sibuk dengan gelombang kelima, kau tidak melihatnya." Ia menarik napas, dan untuk sesaat wajahnya mengeras oleh rasa sakit. "Jangan khawatirkan aku. Aku sudah bertahan lebih lama dari yang seharusnya."
 
 "Kau akan sembuh," kata Reza. "Kita akan—"
 

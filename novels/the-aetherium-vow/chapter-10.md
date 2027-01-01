@@ -33,7 +33,7 @@ Kaelen mengangguk. "Dengarkan dia, Reza. Sangha bukan satu orang yang memegang r
 
 Mereka masuk lewat kanal selatan, di bawah air yang dingin dan berminyak, dan muncul di mulut lorong pipa pembuangan tepat di bawah dinding ruang arsip. Di luar, di muara kanal, Pak Usman dan truk batu baranya berdiri seperti bayangan — menunggu sinyal, menunggu untuk membuat asap.
 
-Arisya memimpin — membaca dinding dengan tangannya, menghitung pintu, berhenti di setiap persimpangan untuk mendengarkan. Reza mengikuti, dan di belakangnya, tablet Arisya menyala redup — satu-satunya cahaya yang berani mereka pakai. Di dalam kegelapan itu, lorong pipa pembuangan itu terasa seperti lorong servis di bawah galangan — sempit, basah, dan penuh dengan suara air yang menetes dari langit-langit — dan untuk sesaat Reza bisa membayangkan dirinya kembali di Dermaga Empat, empat tahun lalu, merangkak di bawah lantai untuk mengganti katup yang tidak bisa ia jangkau dari atas.
+Arisya memimpin — membaca dinding dengan tangannya, menghitung pintu, berhenti di setiap persimpangan untuk mendengarkan. Reza mengikuti, dan di tangannya, tabletnya menyala redup — satu-satunya cahaya yang berani mereka pakai. Di dalam kegelapan itu, lorong pipa pembuangan itu terasa seperti lorong servis di bawah galangan — sempit, basah, dan penuh dengan suara air yang menetes dari langit-langit — dan untuk sesaat Reza bisa membayangkan dirinya kembali di Dermaga Empat, empat tahun lalu, merangkak di bawah lantai untuk mengganti katup yang tidak bisa ia jangkau dari atas.
 
 Dulu ia merangkak sendirian. Sekarang, di belakangnya, ada langkah kaki Arisya — dan di luar, di muara kanal, ada delapan pengemudi yang menunggu. Ia tidak lagi merangkak sendirian.
 
@@ -111,4 +111,4 @@ Reza menatapnya. "Bagaimana?"
 
 "Maka kita yang menjemputnya." Kaelen berdiri, mengambil sebatang pipa besi dari dinding — yang sama yang ia pakai menahan tiga zirah di pintu bengkel. "Simpul kedua adalah jantung Gang Tembaga. Selama jantung itu berdetak, kau punya alasan untuk berdiri di sini. Dan selama kau berdiri di sini, Varek punya alasan untuk datang. Malam ini kita perbaiki barikade, kita pasang perangkap, dan kita tunggu." Ia menatap Reza. "Besok, kau akan belajar apa artinya menahan ketika seluruh pasukan datang untukmu — bukan untuk kota."
 
-Reza menurunkan pipa itu. "Aku siap," katanya — dan untuk pertama kalinya, ia tidak perlu meyakinkan dirinya sendiri.
+Reza mengangguk. "Aku siap," katanya — dan untuk pertama kalinya, ia tidak perlu meyakinkan dirinya sendiri.

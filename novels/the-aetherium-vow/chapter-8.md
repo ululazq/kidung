@@ -37,7 +37,7 @@ Steam-Colossus ganda itu muncul dari balik asap. Dua lapis zirah — satu lapis 
 
 "Aku tidak memintamu menyerahkannya." Varek tertawa — pelan, seperti logam yang bergesek. "Aku memintamu memahaminya. Karena aku tidak butuh kau menyerahkan relik itu. Aku butuh kau membawanya ke tempat yang kuinginkan. Dan kau sudah melakukannya."
 
-Ia mengangkat tangannya — dan di antara jari-jari besi zirah itu, sebuah lempengan perunggu kecil, tidak lebih besar dari telapak tangan: lempengan Sangha yang diberikan Kaelen kepada Reza, yang ia patahkan ketika pertempuran dimulai.
+Ia mengangkat tangannya — dan di antara jari-jari besi zirah itu, separuh lempengan perunggu kecil: lempengan Sangha yang diberikan Kaelen kepada Reza, yang ia patahkan ketika pertempuran dimulai — separuhnya lagi masih di saku Reza.
 
 "Lempengan ini," kata Varek. "Kau patahkan untuk memanggil bantuan. Ia bekerja — ia memanggil semua orang yang kau cintai ke dalam satu gang, supaya aku bisa menangkap mereka semua sekaligus."
 
