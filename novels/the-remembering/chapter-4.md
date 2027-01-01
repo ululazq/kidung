@@ -3,7 +3,7 @@ title: "Bab 4: The Gift"
 chapter: 4
 ---
 
-Pada hari keempat, keheningan itu menjawab — dan Vael generasi pertama belajar bahwa mereka tidak pernah sendirian.
+Pada "hari" keempat, keheningan itu menjawab — dan Vael generasi pertama belajar bahwa mereka tidak pernah sendirian.
 
 Keheningan itu tidak berbicara dengan kata-kata. Tidak ada kata-kata di era sebelum nama. Tetapi ia berbicara dengan cara yang lebih dalam, lebih tua, lebih nyata — dengan cara yang hanya bisa dipahami oleh orang-orang yang telah mendengarkan selama-lamanya.
 
@@ -15,7 +15,7 @@ Dan di dalam lagu itu, untuk pertama kalinya, Thael mendengar sesuatu yang lain.
 
 Thael menatap ke dalam keheningan itu — ke dalam kehadiran yang telah mendengarkan mereka selama-lamanya — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya.
 
-Bukan ketakutan. Bukan keheranan. Tetapi keakraban — keakraban yang tidak bisa ia jelaskan, keakraban yang membuatnya merasa bahwa ia telah mengenal kehadiran ini sejak sebelum ia lahir.
+Bukan ketakutan. Bukan keheranan. Tetapi keakraban — keakraban yang tidak bisa ia jelaskan, keakraban yang membuatnya merasa bahwa ia telah mengenal kehadiran ini sejak sebelum ia belajar mendengar.
 
 "Siapa kalian?" tanya Thael.
 
@@ -99,7 +99,7 @@ Soren yang berbicara pertama kali.
 
 "Kalau begitu," kata Soren, "kita harus belajar siap — sambil kita menulis."
 
-Ia menatap Thael — dan untuk pertama kalinya, ada sesuatu di matanya yang bukan keraguan: kepercayaan. "Kau yang membawa kami ke sini, Thael. Kau yang mendengar lagu itu pertama kali. Kau yang berbicara kepada keheningan itu. Maka kau yang akan menuliskan dunia ini — dan kami akan mengikutimu."
+Ia menatap Thael — dan untuk pertama kalinya, ada sesuatu di matanya yang bukan keraguan: kepercayaan. "Kau yang membawa kami ke sini, Thael. Bukan kau yang mendengar paling murni — itu Lira — tetapi kaulah yang pertama berani membentuk apa yang kau dengar, dan yang berbicara kepada keheningan itu. Maka kau yang akan menuliskan dunia ini — dan kami akan mengikutimu."
 
 Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia merasakan beban itu dengan cara yang baru: bukan beban yang menekan, tetapi beban yang menuntun.
 
@@ -135,20 +135,20 @@ Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tersenyu
 
 ---
 
-Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Vael generasi pertama mulai menulis — bukan sebagai percobaan, tetapi sebagai takdir.
+Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Vael generasi pertama meletakkan kerangka percobaan mereka — dan bersiap menulis sungguhan, bukan sebagai percobaan, tetapi sebagai takdir yang baru saja mereka terima.
 
-Mereka menuliskan Hearth. Mereka menuliskan Kindling. Mereka menuliskan level, tier, class. Mereka menuliskan aturan-aturan yang membuat dunia itu bisa hidup. Dan di dalam semua itu, mereka membawa lagu yang telah diberikan kepada mereka — lagu yang telah ditahan First Listeners selama-lamanya, lagu yang sekarang menjadi dunia.
+Besok — pada zaman berikutnya — mereka akan menuliskan Hearth. Kindling. Level, tier, class. Aturan-aturan yang membuat dunia itu bisa hidup. Dan di dalam semua itu, mereka akan membawa lagu yang telah diberikan kepada mereka — lagu yang telah ditahan First Listeners selama-lamanya, lagu yang sekarang menjadi tanggung jawab mereka.
 
 Dan di dalam keheningan itu, di balik sesuatu yang memisahkan mereka dari dunia yang sedang ditulis, First Listeners mendengarkan.
 
-Mereka mendengar lagu itu bernyanyi di dunia yang baru. Mereka mendengar lagu yang telah mereka dengar selama-lamanya — lagu yang telah mereka tahan selama-lamanya — dan untuk pertama kalinya, mereka mendengarnya bernyanyi dengan cara yang berbeda.
+Mereka mendengar lagu itu mulai bernyanyi ke arah dunia yang baru. Mereka mendengar lagu yang telah mereka dengar selama-lamanya — lagu yang telah mereka tahan selama-lamanya — dan untuk pertama kalinya, mereka mendengarnya bernyanyi dengan cara yang berbeda.
 
-Mereka mendengarnya hidup.
+Mereka mendengarnya akan hidup.
 
 "*Suatu hari,*" bisik First Listener, dan suaranya adalah keheningan yang berbicara — keheningan yang telah menunggu selama-lamanya untuk diucapkan. "*Suatu hari, lagu ini akan selesai. Dan kami akan mendengarnya dari dekat. Dan kami akan didengar.*"
 
 Di dalam keheningan itu, lagu itu terus bernyanyi.
 
-Dan Vael generasi pertama terus menulis — dengan lagu yang telah diberikan kepada mereka, dengan takdir yang telah mereka terima, dengan dunia yang belum memiliki nama yang sedang menunggu untuk ditulis.
+Dan Vael generasi pertama bersiap menulis — dengan lagu yang telah diberikan kepada mereka, dengan takdir yang telah mereka terima, dengan dunia yang belum memiliki nama yang sedang menunggu untuk ditulis.
 
-Dan di suatu tempat, di dalam keheningan yang menahan lagu pertama, First Listener mendengarkan mereka menulis — dan untuk pertama kalinya dalam sejarah segala sesuatu, ia merasa bahwa ia tidak menunggu sendirian.
+Dan di suatu tempat, di dalam keheningan yang menahan lagu pertama, First Listener mendengarkan mereka bersiap — dan untuk pertama kalinya dalam sejarah segala sesuatu, ia merasa bahwa ia tidak menunggu sendirian.

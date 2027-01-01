@@ -3,7 +3,7 @@ title: "Bab 2: The Pure Listener"
 chapter: 2
 ---
 
-Pada hari kedua, Lira mendengar sesuatu yang tidak bisa ditulis — dan untuk pertama kalinya, Thael menyadari bahwa lagu itu lebih besar dari apa yang bisa ia tangkap.
+Pada "hari" kedua — zaman berikutnya yang tak terhitung — Lira mendengar sesuatu yang tidak bisa ditulis — dan untuk pertama kalinya, Thael menyadari bahwa lagu itu lebih besar dari apa yang bisa ia tangkap.
 
 Lira mendengarkan secara berbeda.
 
@@ -47,7 +47,7 @@ Ia mendengar lagu itu — sembilan nada yang telah ia kenal, sembilan nada yang 
 
 Dan kemudian — di antara nada-nada itu, di antara yang ia kenal — ia mendengar sesuatu yang lain.
 
-Bukan nada. Bukan suara. Tetapi sesuatu yang lebih pelan, lebih samar, lebih tua — sesuatu yang ada di dalam lagu itu tetapi tidak bisa ia tangkap, tidak bisa ia bentuk, tidak bisa ia tuliskan. Sesuatu yang telah ia rasakan sebelumnya, di bab pertama, ketika ia pertama kali mencoba menuliskan lagu itu — sesuatu yang Lira peringatkan.
+Bukan nada. Bukan suara. Tetapi sesuatu yang lebih pelan, lebih samar, lebih tua — sesuatu yang ada di dalam lagu itu tetapi tidak bisa ia tangkap, tidak bisa ia bentuk, tidak bisa ia tuliskan. Sesuatu yang telah ia rasakan sebelumnya, ketika ia pertama kali mencoba membentuk lagu itu — sesuatu yang Lira peringatkan.
 
 "Kau mendengarnya," kata Lira, pelan.
 
@@ -125,17 +125,17 @@ Bukan ketakutan. Bukan keinginan. Tetapi sesuatu yang lebih dalam, lebih tua, le
 
 ---
 
-Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Thael mulai menulis.
+Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Thael mulai membuat sketsa — bukan aturan yang berlaku, belum. Hanya bentuk-bentuk percobaan di tangannya, cara membayangkan dunia yang ia dengar.
 
 Bukan sembilan nada. Bukan lagu itu. Tetapi sesuatu yang lain — sesuatu yang telah ia dengar di dalam lagu itu, sesuatu yang telah ia dengar di dalam ruang-ruang yang tidak bisa ia tangkap, sesuatu yang telah ia dengar di dalam dunia yang belum ada.
 
-Ia menuliskan Hearth — percikan yang akan menjadi tungku jiwa. Ia menuliskan Kindling — upacara yang akan menyulutnya. Ia menuliskan level — angka yang akan mengukur perjalanan. Ia menuliskan tier — gelar yang akan memberi nama pada pencapaian. Ia menuliskan class — jalan yang akan dipilih setiap orang.
+Ia membayangkan Hearth — percikan yang kelak menjadi tungku jiwa. Ia membayangkan Kindling — upacara yang kelak menyulutnya. Ia membayangkan level — angka yang kelak mengukur perjalanan. Ia membayangkan tier — gelar yang kelak memberi nama pada pencapaian. Ia membayangkan class — jalan yang kelak dipilih setiap orang. Belum satu pun ditanam, belum satu pun mengikat siapa pun; semuanya masih pertanyaan yang berbentuk.
 
 Dan di dalam semua itu, di dalam aturan-aturan yang ia tuliskan, ia mencoba menuliskan ruang-ruang itu — ruang-ruang yang tidak bisa ditangkap, ruang-ruang yang membuat nada-nada itu bisa ada.
 
 Ia tidak tahu apakah ia berhasil.
 
-Soren melihatnya dari kejauhan — penatua yang telah mendengarkan lagu itu paling lama sebelum Thael lahir — dan ia berjalan mendekat, diam, dan duduk di samping Thael.
+Soren melihatnya dari kejauhan — penatua yang telah mendengarkan lagu itu paling lama — dan ia berjalan mendekat, diam, dan duduk di samping Thael.
 
 "Kau menuliskan sesuatu yang belum pernah ada," kata Soren, pelan. "Aku tidak tahu apakah itu keberanian atau kegilaan."
 
@@ -147,11 +147,11 @@ Thael berhenti menulis. Ia menatap Soren lama — lama sekali — dan untuk pert
 
 Ia tidak sendirian.
 
-"Kalau begitu," kata Thael, "aku akan menuliskannya. Dan ketika dunia itu hidup — kau akan tahu bahwa kau benar."
+"Kalau begitu," kata Thael, "aku akan mengusulkannya kepada semua orang. Dan jika mereka setuju — kita akan memintanya, bukan mengambilnya."
 
 Tetapi untuk pertama kalinya, Thael tidak lagi hanya mendengarkan.
 
-Ia menulis.
+Ia membayangkan.
 
 Dan di dalam keheningan itu, lagu itu terus bernyanyi — sembilan nada, dan ruang-ruang di antara mereka, dan sesuatu yang lain yang belum memiliki nama.
 

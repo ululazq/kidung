@@ -3,9 +3,9 @@ title: "Bab 11: The Key"
 chapter: 11
 ---
 
-Pada hari kesebelas, mereka menuliskan cap ras — dan di dalam cap itu, tanpa sepengetahuan siapa pun, Thael menyembunyikan sebuah kunci.
+Pada "hari" kesebelas, Thael akhirnya mengukir cap ras yang dulu hanya ia catat bunyinya — dan di dalam cap itu, tanpa sepengetahuan siapa pun selain Lira yang mendengarnya, ia menyembunyikan sebuah kunci.
 
-Dunia itu tumbuh. Itulah yang mereka lakukan — mereka menulis aturan, dan dunia itu tumbuh di dalam aturan-aturan itu, dan setiap hari ia menjadi lebih dari yang mereka buat. Ras-ras baru lahir dari aturan-aturan itu. Makhluk-makhluk baru bernyanyi dengan Hearth-nya sendiri. Kindling berkembang biak, dan dari Kindling lahir ras-ras, dan dari ras-ras lahir dunia.
+Dunia itu tumbuh. Itulah yang mereka lakukan — mereka menulis aturan, dan dunia itu tumbuh di dalam aturan-aturan itu, dan setiap hari ia menjadi lebih dari yang mereka buat. Ras-ras baru lahir dari aturan-aturan itu. Makhluk-makhluk baru bernyanyi dengan Hearth-nya sendiri. Generasi Kindling berganti generasi, ras-ras bangkit dari benihnya, dan dari ras-ras itu lahir dunia yang berpenghuni.
 
 Tetapi ada sesuatu yang salah.
 
@@ -25,7 +25,7 @@ Karena ia — arsitek aturan, penulis dunia, pencinta lagu yang paling dalam —
 
 "Kita harus menuliskan cap ras," kata Thael, di lingkaran itu.
 
-Mereka berkumpul — semua Vael generasi pertama — dan Thael membuka apa yang ia bawa: sembilan nada yang telah mereka tuliskan, sembilan aturan yang telah menjadi benda, sembilan cap yang akan menentukan siapa yang bisa bernyanyi dan seberapa tinggi.
+Mereka berkumpul — semua Vael generasi pertama — dan Thael membuka apa yang ia bawa: catatan bunyi cap yang ia dengar ketika Nine Scepters ditempa — lima batas untuk lima ras, yang akan menentukan seberapa tinggi masing-masing bisa bernyanyi.
 
 "Cap ras," ulang Soren, pelan. "Kita akan membatasi ras-ras itu?"
 
@@ -51,11 +51,15 @@ Lira menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak bis
 
 Mereka menuliskan cap ras itu satu per satu.
 
-Ras pertama — yang akan disebut **Humans** — diberi cap yang paling tinggi. Mereka akan bernyanyi paling tinggi. Mereka akan tumbuh paling jauh. Mereka akan menjadi — yang pertama.
+**Humans** diukir cap 80 — bukan yang tertinggi, tetapi yang paling beragam jalannya; mereka akan tumbuh ke segala arah.
 
-Ras kedua — **Sil'vael** — diberi cap yang tinggi, tetapi tidak setinggi yang pertama. Mereka akan bernyanyi dengan keheningan di antara nada-nada itu. Mereka akan mendengar apa yang tidak bisa didengar orang lain.
+**Sil'vael** diukir cap 90 — lambat, panjang umur, bernyanyi dengan keheningan di antara nada-nada itu.
 
-Ras ketiga — **Durn** — diberi cap yang aneh.
+**Hearthkin**, yang baru diberi bentuk, diukir cap 60 — kecil, ceria, beruntung, telinganya menghadap ke luar.
+
+**Wraithborn** — ras yang belum ada, yang kelak lahir dari luka — tetap ia ukir cap 100, sebagai janji kepada yang belum lahir: luka tidak akan menutup jalan menuju Ascent.
+
+Dan **Durn** — diberi cap yang aneh.
 
 Thael menuliskan cap Durn dengan hati-hati. Ia menuliskan angka 70 — cap yang lebih rendah daripada yang lain, cap yang membatasi mereka pada tingkat yang lebih rendah daripada ras-ras lain. Dan ketika ia menuliskannya, Verak menoleh.
 
@@ -63,7 +67,7 @@ Thael menuliskan cap Durn dengan hati-hati. Ia menuliskan angka 70 — cap yang 
 
 Thael menatapnya. "Apa maksudmu?"
 
-"Ras-ras lain diberi cap yang lebih tinggi," kata Verak. "Humans — 100. Sil'vael — 90. Tetapi Durn — 70. Mengapa?"
+"Ras-ras lain diberi cap yang lebih tinggi," kata Verak. "Humans — 80. Sil'vael — 90. Bahkan Hearthkin yang kecil — 60, tetapi tugas mereka bukan naik. Durn — 70, dan Durn yang paling kuat. Mengapa?"
 
 Thael menatapnya lama.
 
@@ -115,7 +119,7 @@ Keheningan yang panjang jatuh di antara mereka.
 
 Dunia itu tumbuh indah.
 
-Itulah bagian yang paling menyakitkan. Dunia itu tumbuh indah — lebih indah daripada apa pun yang pernah mereka bayangkan. Ras-ras itu bernyanyi. Makhluk-makhluk itu hidup. Kindling berkembang biak, dan dari Kindling lahir desa-desa, dan dari desa-desa lahir kota-kota, dan dari kota-kota lahir dunia.
+Itulah bagian yang paling menyakitkan. Dunia itu tumbuh indah — lebih indah daripada apa pun yang pernah mereka bayangkan. Ras-ras itu bernyanyi. Makhluk-makhluk itu hidup. Generasi berganti generasi, dan dari permukiman lahir desa-desa, dan dari desa-desa lahir kota-kota, dan dari kota-kota lahir peradaban.
 
 Thael berdiri di tepi dunia itu, dan ia menontonnya.
 
@@ -141,7 +145,7 @@ Nada ke-10.
 
 Dan di dalam keheningan yang lebih dalam — di balik pintu yang ia tuliskan, di balik kunci yang ia sembunyikan — Thael mendengar sesuatu yang lain.
 
-Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari luar.
+Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari celah-celah lagu — belum dibuang, belum di luar, tetapi sudah tidak muat di dalam.
 
 ---
 
@@ -149,7 +153,7 @@ Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari
 
 Mereka berkumpul — semua Vael generasi pertama — dan Lira menceritakan apa yang ia dengar.
 
-"Ada sesuatu di balik pintu itu," katanya. "Sesuatu yang sumbang. Sesuatu yang tidak kita tuliskan. Sesuatu yang telah tumbuh di dalam lagu ini — dan sekarang ia menekan pintu itu dari luar."
+"Ada sesuatu di balik pintu itu," katanya. "Sesuatu yang sumbang. Sesuatu yang tidak kita tuliskan. Sesuatu yang telah tumbuh di dalam lagu ini — dan sekarang ia menekan pintu itu dari celah-celahnya, mencari jalan keluar atau jalan masuk, aku belum tahu yang mana."
 
 "Menekan pintu?" tanya Soren. "Pintu apa?"
 
@@ -183,7 +187,7 @@ Ia mendengarkan nada ke-10 itu, yang ia sembunyikan. Ia mendengarkan pintu itu, 
 
 Dan di balik pintu itu, ia mendengar sesuatu yang lain.
 
-Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari luar — pelan, tetapi pasti, seperti gelombang yang menghantam dinding, seperti sesuatu yang menunggu untuk masuk.
+Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari dalam celah — pelan, tetapi pasti, seperti gelombang yang menghantam dinding, seperti sesuatu yang menunggu untuk didengar.
 
 "Berapa lama kunci ini bisa menahannya?" bisiknya, ke dalam malam. "Berapa lama pintu ini bisa bertahan?"
 
@@ -191,7 +195,7 @@ Keheningan itu tidak menjawab. Keheningan itu tidak pernah menjawab — kecuali 
 
 Dan malam itu, keheningan itu memilih untuk berbicara.
 
-"*Kau takut pada akhir,*" kata suara itu — suara yang telah ia dengar di bab keempat, suara First Listener, suara keheningan yang telah menyerahkan lagu itu kepada mereka. "*Kau takut pada apa yang akan terjadi setelah lagu ini selesai. Dan karena itu, kau mengunci pintu itu. Kau mengunci sesuatu yang telah menunggu selama-lamanya.*"
+"*Kau takut pada akhir,*" kata suara itu — suara yang telah ia dengar ketika hadiah itu diberikan, suara First Listener, suara keheningan yang telah menyerahkan lagu itu kepada mereka. "*Kau takut pada apa yang akan terjadi setelah lagu ini selesai. Dan karena itu, kau mengunci pintu itu. Kau mengunci sesuatu yang telah menunggu selama-lamanya.*"
 
 Thael menatap ke dalam keheningan itu.
 
@@ -223,6 +227,6 @@ Ia mengunci sesuatu yang seharusnya didengarkan.
 
 "Dunia ini indah," bisiknya, ke dalam malam, dan suaranya pecah. "Dunia ini lebih indah daripada apa pun yang pernah kuimpikan — dan aku telah menguncinya."
 
-Di kejauhan, dunia itu terus bernyanyi — bernyanyi dengan sembilan nada, bernyanyi dengan pintu yang terkunci, bernyanyi dengan sesuatu yang menekan dari luar.
+Di kejauhan, dunia itu terus bernyanyi — bernyanyi dengan sembilan nada, bernyanyi dengan pintu yang terkunci, bernyanyi dengan sesuatu yang menekan dari celah-celahnya.
 
 Dan di dalam lagu itu, di ruang yang tidak pernah mereka sentuh, sesuatu yang sumbang terus mendekat — menunggu untuk masuk.

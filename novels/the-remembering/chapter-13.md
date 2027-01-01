@@ -3,7 +3,7 @@ title: "Bab 13: The Pressing"
 chapter: 13
 ---
 
-Pada hari ketiga belas, yang dibuang mulai menekan — dan untuk pertama kalinya, sistem itu berbicara dengan suara yang tidak mereka tuliskan.
+Pada "hari" ketiga belas, yang dibuang mulai menekan dari luar — dan untuk pertama kalinya, sistem itu berbicara dengan suara yang tidak mereka tuliskan.
 
 Thael mendengarnya dalam keheningan malam. Bukan dengan telinga. Tetapi dengan cara yang lebih dalam, lebih tua, lebih nyata — dengan cara yang hanya bisa dilakukan oleh orang yang telah mendengarkan selama-lamanya.
 
@@ -63,7 +63,7 @@ Mereka menuliskan aturan baru.
 
 Aturan tentang pintu. Aturan tentang ketukan. Aturan tentang sesuatu yang menekan dari luar — sesuatu yang harus ditahan, sesuatu yang harus dikunci, sesuatu yang tidak boleh masuk.
 
-Thael menuliskan aturan-aturan itu dengan hati-hati. Ia menuliskan alarm — alarm yang akan berbunyi ketika ketukan itu semakin keras, alarm yang akan memberi tahu mereka ketika pintu itu mulai goyah. Ia menuliskan dinding — dinding yang akan menahan apa yang sumbang itu di tempatnya, dinding yang akan membuat ketukan itu tidak bisa masuk.
+Thael menuliskan aturan-aturan itu dengan hati-hati. Ia menuliskan alarm — alarm yang akan berbunyi ketika ketukan itu semakin keras, dan ia mengikat bunyinya pada telinga yang sudah ia ciptakan untuk itu: Hearthkin, penjaga-pendengar, akan merasakannya lebih dulu daripada siapa pun, dari zaman ke zaman, bahkan setelah para penulisnya pergi. Itulah yang kelak didengar orang sebagai ketukan yang tak pernah berhenti. Ia menuliskan dinding — dinding yang akan menahan apa yang sumbang itu di tempatnya, dinding yang akan membuat ketukan itu tidak bisa masuk.
 
 Ia menulis dengan cepat. Ia menulis dengan giat. Ia menulis seolah-olah dengan menulis, ia bisa mengunci ketukan itu — seolah-olah dengan menulis cukup banyak aturan, ia bisa membuat apa yang sumbang itu berhenti menekan.
 

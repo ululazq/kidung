@@ -3,9 +3,9 @@ title: "Bab 6: The Golden Rule"
 chapter: 6
 ---
 
-Pada hari keenam, Thael menuliskan aturan emas — dan untuk pertama kalinya, Soren meragukan keputusan mereka.
+Pada "hari" keenam, Thael mengukir aturan emas di baris keenam yang Verak kosongkan — dan Soren, yang sejak awal ragu, akhirnya mengucapkan keraguannya dengan terang.
 
-Aturan itu sederhana. Ia telah ada di dalam pikiran Thael sejak bab pertama, sejak ia pertama kali mendengar lagu itu — sejak ia pertama kali menyadari bahwa lagu itu tidak pernah memaksa, tidak pernah mengulang, tidak pernah berbohong. Ia bernyanyi, dan setiap orang bebas mendengarkan atau tidak. Itulah aturan yang paling penting, aturan yang menjadi hati dari dunia yang mereka tuliskan.
+Aturan itu sederhana. Ia telah ada di dalam pikiran Thael sejak awal, sejak ia pertama kali mendengar lagu itu — sejak ia pertama kali menyadari bahwa lagu itu tidak pernah memaksa, tidak pernah mengulang, tidak pernah berbohong. Ia bernyanyi, dan setiap orang bebas mendengarkan atau tidak. Itulah aturan yang paling penting, aturan yang menjadi hati dari dunia yang mereka tuliskan.
 
 *Level naik hanya dari deeds yang jujur.*
 
@@ -57,7 +57,7 @@ Kata-kata Soren menggantung di udara.
 
 "Aku tidak tahu," kata Thael akhirnya. "Aku tidak tahu apakah ada perbedaan di antara keduanya."
 
-"Ada," kata Soren. "Aku telah mendengarkan lagu itu lebih lama dari siapa pun, Thael. Aku telah mendengarkannya sejak sebelum kau lahir. Dan aku tahu bahwa lagu itu tidak selalu bernyanyi dengan cara yang kita inginkan. Kadang-kadang, ia bernyanyi dengan cara yang mengejutkan. Kadang-kadang, ia bernyanyi dengan cara yang menyakitkan. Dan ketika itu terjadi — ketika lagu itu bernyanyi dengan cara yang tidak kita inginkan — aku ingin tahu: apakah kau akan menuliskannya? Atau apakah kau akan menuliskan apa yang kau ingin ia menjadi?"
+"Ada," kata Soren. "Aku telah mendengarkan lagu itu lebih lama dari siapa pun, Thael. Aku telah mendengarkannya sejak sebelum kau belajar mendengar. Dan aku tahu bahwa lagu itu tidak selalu bernyanyi dengan cara yang kita inginkan. Kadang-kadang, ia bernyanyi dengan cara yang mengejutkan. Kadang-kadang, ia bernyanyi dengan cara yang menyakitkan. Dan ketika itu terjadi — ketika lagu itu bernyanyi dengan cara yang tidak kita inginkan — aku ingin tahu: apakah kau akan menuliskannya? Atau apakah kau akan menuliskan apa yang kau ingin ia menjadi?"
 
 Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak bisa menjawab.
 
@@ -101,15 +101,15 @@ Bukan kekhawatiran. Bukan ketakutan. Tetapi sesuatu yang lebih dalam, lebih tua,
 
 Mereka terus menulis.
 
-Mereka menuliskan tier — gelar yang akan memberi nama pada pencapaian, dari Iron sampai Ascent. "Mengapa sepuluh?" tanya Verak, ketika Thael menuliskan tier yang terakhir.
+Mereka merinci tier yang telah disebut dalam aturan keempat — sepuluh gelar, masing-masing sepuluh level: Iron, Bronze, Silver, Gold, Emerald, Sapphire, Amethyst, Diamond, Starfall, Ascent. "Mengapa sepuluh?" tanya Verak, ketika Thael menuliskan tier yang terakhir.
 
-"Karena lagu itu memiliki sepuluh cara untuk bernyanyi," kata Thael. "Sepuluh tahap. Sepuluh perjalanan. Dari Iron — yang baru mulai, yang baru mendengar lagu itu — sampai Ascent — yang telah bernyanyi dengan penuh, yang telah menjadi bagian dari lagu itu sendiri."
+"Bukan karena lagunya sepuluh nada — lagunya sembilan," kata Thael. "Sepuluh adalah cara kita membagi perjalanan manusia: sepuluh tahap, sepuluh perjalanan. Dari Iron — yang baru mulai, yang baru mendengar lagu itu — sampai Ascent — yang telah bernyanyi dengan penuh, yang telah menjadi bagian dari lagu itu sendiri."
 
 "Dan apa yang ada di atas Ascent?" tanya Verak.
 
 Thael menatapnya lama. "Tidak ada," katanya. "Ascent adalah puncaknya. Setelah itu, yang tersisa hanyalah lagu itu sendiri."
 
-Mereka menuliskan class — jalan yang akan dipilih setiap orang, dari Swordarm sampai Prism. "Mengapa Prism langka?" tanya Verak. "Mengapa hanya satu per generasi?"
+Mereka merinci class — delapan jalan biasa, dari Swordarm, Stormcaller, Shadowstep, Hearthwarden, Windrunner, Stonesinger, dan Duskblade sampai Warden, ditambah satu yang langka: Prism. "Mengapa Prism langka?" tanya Verak. "Mengapa hanya satu per generasi?"
 
 Thael berhenti menulis. Ia mendengarkan lagu itu — dan untuk pertama kalinya, ia mendengar sesuatu yang belum pernah ia dengar sebelumnya: gema. Gema dari sesuatu yang akan datang, gema dari sesuatu yang belum ada.
 

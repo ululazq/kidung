@@ -3,7 +3,7 @@ title: "Bab 3: The Decision"
 chapter: 3
 ---
 
-Pada hari ketiga, Thael mengumpulkan semua Vael generasi pertama — dan untuk pertama kalinya, mereka membuat keputusan bersama.
+Pada "hari" ketiga, Thael mengumpulkan semua Vael generasi pertama — dan untuk pertama kalinya, mereka membuat keputusan bersama.
 
 Mereka berkumpul di dalam keheningan itu — ras pertama, orang-orang yang belum memiliki nama untuk diri mereka sendiri, yang telah mendengarkan lagu itu selama waktu yang tidak bisa dihitung. Thael berdiri di tengah mereka, dengan bentuk-bentuk di tangannya — bentuk-bentuk yang telah ia buat, aturan-aturan yang telah ia tuliskan, dunia yang belum selesai.
 
@@ -11,7 +11,7 @@ Mereka berkumpul di dalam keheningan itu — ras pertama, orang-orang yang belum
 
 Para pendengar itu terdiam.
 
-"Aku telah menuliskan Hearth," lanjut Thael. "Aku telah menuliskan Kindling. Aku telah menuliskan level, tier, class. Aku telah menuliskan aturan-aturan — aturan-aturan yang membuat lagu itu bisa menjadi sesuatu yang lain. Sesuatu yang bisa hidup."
+"Aku telah membuat sketsanya," lanjut Thael. "Hearth. Kindling. Level, tier, class. Bentuk-bentuk percobaan — belum aturan, belum mengikat siapa pun. Tetapi bentuk yang mungkin membuat lagu itu menjadi sesuatu yang lain. Sesuatu yang bisa hidup."
 
 "Aku tidak mengerti," kata salah satu Vael — yang kelak bernama Soren, penatua yang paling tua. "Lagu itu sudah hidup. Ia bernyanyi. Ia tidak perlu dituliskan."
 
@@ -63,7 +63,7 @@ Dan ketika mereka mulai menulis, satu per satu, Vael generasi pertama bergabung.
 
 Tidak semua orang bisa menulis. Tidak semua orang bisa mendengar lagu itu dengan cukup jelas untuk menirukannya. Tetapi setiap orang bisa membantu — setiap orang bisa mendengarkan, setiap orang bisa menjaga, setiap orang bisa menjadi bagian dari dunia yang sedang ditulis.
 
-Thael menuliskan aturan-aturan utama. Verak — Vael muda yang kelak menulis sembilan aturan pertama dengan tangannya sendiri — menuliskan aturan-aturan yang paling sederhana, aturan-aturan yang paling dasar. Soren — penatua yang paling tua — mendengarkan, dan mengingatkan mereka ketika mereka melupakan sesuatu, ketika mereka menuliskan sesuatu yang tidak mereka dengar.
+Thael menuliskan aturan-aturan utama. Verak — Vael muda yang kelak menulis sembilan aturan pertama dengan tangannya sendiri — menyusun sketsa yang paling sederhana, yang paling dasar. Soren — penatua yang paling tua — mendengarkan, dan mengingatkan mereka ketika mereka melupakan sesuatu, ketika mereka menuliskan sesuatu yang tidak mereka dengar.
 
 Dan Lira — Lira mendengarkan. Ia mendengarkan lagu itu dengan cara yang tidak bisa dilakukan orang lain, dan ketika Thael menuliskan sesuatu yang tidak sesuai dengan lagu itu, Lira menghentikannya.
 
@@ -71,15 +71,15 @@ Dan Lira — Lira mendengarkan. Ia mendengarkan lagu itu dengan cara yang tidak 
 
 Thael menatap aturan yang ia tuliskan. "Aku pikir aku mendengarnya."
 
-"Kau mendengar apa yang kau ingin ia menjadi," kata Lira. "Bukan apa yang ia dengar."
+"Kau mendengar apa yang kau ingin ia menjadi," kata Lira. "Bukan apa yang ia nyanyikan. Kau menulis lagu itu, Thael, tetapi kau belum tentu mendengarkannya."
 
 Thael menatapnya lama — lama sekali — dan kemudian ia menghapus aturan itu, dan menuliskannya kembali, dengan cara yang berbeda, dengan cara yang bernyanyi.
 
 ---
 
-Mereka menulis selama waktu yang tidak bisa dihitung.
+Mereka menyusun kerangka selama waktu yang tidak bisa dihitung — kerangka, bukan hukum. Belum ada Hearth yang ditanam, belum ada makhluk yang terikat.
 
-Mereka menuliskan Hearth — percikan yang akan menjadi tungku jiwa setiap makhluk. Mereka menuliskan Kindling — upacara yang akan menyulutnya di usia 12. Mereka menuliskan level — angka yang akan mengukur perjalanan, angka yang akan naik hanya dari deeds yang jujur. Mereka menuliskan tier — gelar yang akan memberi nama pada pencapaian, dari Iron sampai Ascent. Mereka menuliskan class — jalan yang akan dipilih setiap orang, dari Swordarm sampai Prism.
+Mereka membayangkan Hearth — percikan yang akan menjadi tungku jiwa setiap makhluk. Mereka membayangkan Kindling — upacara yang akan menyulutnya di usia 12. Mereka membayangkan level — angka yang akan mengukur perjalanan. Mereka membayangkan tier — gelar yang akan memberi nama pada pencapaian, dari Iron sampai Ascent. Mereka membayangkan class — jalan yang akan dipilih setiap orang, dari Swordarm sampai Prism.
 
 "Mengapa level harus naik dari deeds?" tanya Soren, ketika Thael menuliskan aturan itu.
 
@@ -89,15 +89,17 @@ Mereka menuliskan Hearth — percikan yang akan menjadi tungku jiwa setiap makhl
 
 Thael menatapnya lama. "Maka itu bukan deeds," katanya. "Itu pengulangan. Dan pengulangan —" Ia berhenti, mendengarkan lagu itu. "— tidak bernyanyi. Lagu itu tidak pernah mengulang dirinya sendiri. Ia selalu menemukan cara baru untuk bernyanyi."
 
-Dan Thael menuliskan aturan itu dengan cara yang berbeda — aturan bahwa level naik hanya dari deeds yang jujur, aturan bahwa sistem tidak bisa dibohongi, aturan bahwa tidak ada pengulangan yang akan dihitung.
+Thael menatap sketsa itu lama. Gagasan itu terasa benar, tetapi ia belum berani mengukirnya menjadi hukum; lagu itu belum diberikan kepada mereka, dan ia tidak mau mengambil apa yang belum diserahkan.
 
-"Itu aturan yang indah," kata Lira, ketika ia membacanya.
+"Simpan dulu," katanya akhirnya. "Jika lagu ini memang untuk dibawa ke dunia, aturan emas itu akan kutulis dengan tanganku sendiri — dan kupertanggungjawabkan."
 
-"Itu aturan yang jujur," kata Thael.
+"Itu janji yang berat," kata Lira.
 
-Mereka menuliskan aturan-aturan itu satu per satu — dan setiap aturan yang mereka tuliskan membuat dunia itu semakin nyata, semakin hidup, semakin dekat dengan lagu yang mereka dengar.
+"Itu janji yang jujur," kata Thael.
 
-Dan ketika mereka hampir selesai — ketika dunia itu hampir menjadi sesuatu yang bisa bernyanyi — Thael berhenti.
+Mereka menyusun kerangka itu satu per satu — dan setiap bentuk membuat dunia yang dibayangkan semakin nyata, semakin dekat dengan lagu yang mereka dengar. Tetapi kerangka bukanlah dunia.
+
+Dan ketika kerangka itu tampak utuh — ketika mereka hampir percaya bahwa membayangkan sama dengan memiliki — Thael berhenti.
 
 "Kita lupa sesuatu," katanya, pelan.
 
@@ -115,13 +117,13 @@ Thael menatap aturan-aturan yang mereka tuliskan — Hearth, Kindling, level, ti
 
 Thael menatapnya lama. "Aku tidak tahu," katanya. "Tetapi aku tahu bahwa kita harus mencoba."
 
-Dan kemudian, di dalam keheningan itu, Thael mendengar sesuatu — sesuatu yang telah ia dengar sejak bab pertama tetapi tidak pernah ia pahami.
+Dan kemudian, di dalam keheningan itu, Thael mendengar sesuatu — sesuatu yang telah ia dengar sejak awal tetapi tidak pernah ia pahami.
 
 "Aku mendengar sesuatu," katanya, pelan.
 
 Lira menoleh. "Apa?"
 
-Thael menutup matanya. Ia mendengarkan — mendengarkan lagu itu, mendengarkan dunia yang sedang mereka tulis, mendengarkan sesuatu yang telah ia dengar sejak bab pertama tetapi tidak pernah ia pahami.
+Thael menutup matanya. Ia mendengarkan — mendengarkan lagu itu, mendengarkan dunia yang sedang mereka tulis, mendengarkan sesuatu yang telah ia dengar sejak awal tetapi tidak pernah ia pahami.
 
 "Ada sesuatu di dalam lagu itu," katanya, "yang belum kita tuliskan. Sesuatu yang telah ada sejak sebelum kita mulai. Sesuatu yang —" Ia berhenti, mencari kata-kata. "— sesuatu yang lebih tua dari lagu ini."
 
@@ -141,7 +143,7 @@ Bukan ketakutan. Bukan keheranan. Tetapi sesuatu yang lebih dalam, lebih tua, le
 
 ---
 
-Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, semua Vael generasi pertama berhenti menulis.
+Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, semua Vael generasi pertama berhenti menyusun kerangka itu.
 
 Mereka mendengarkan — benar-benar mendengarkan, dengan cara yang belum pernah mereka lakukan sebelumnya — dan untuk pertama kalinya, mereka mendengar apa yang telah didengar Thael dan Lira.
 

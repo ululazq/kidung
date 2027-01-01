@@ -3,7 +3,9 @@ title: "Bab 1: The Silence"
 chapter: 1
 ---
 
-Pada hari pertama, Thael mendengar lagu itu — dan dunia belum memiliki nama.
+Pada "hari" pertama — bukan hari matahari, sebab matahari pun belum ditulis; sebutan itu hanya penanda zaman yang tak bisa dihitung — Thael mendengar lagu itu, dan dunia belum memiliki nama.
+
+Nama-nama dalam kisah ini pun dipakai dari masa kemudian. Pada awalnya tidak ada yang bernama Thael, Lira, atau Soren; nama-nama itu lahir perlahan ketika mereka belajar membedakan satu suara dari suara lain. Pencerita memakainya lebih dulu agar mereka tidak hilang di dalam keheningan.
 
 Ia tidak ingat bagaimana ia sampai di sana. Tidak ada yang ingat bagaimana mereka sampai di sana. Vael generasi pertama — ras pertama, orang-orang yang belum memiliki nama untuk diri mereka sendiri — selalu ada di keheningan itu, atau setidaknya itulah yang mereka rasakan. Keheningan itu bukan tempat. Ia adalah segala sesuatu. Ia adalah sebelum.
 
@@ -73,7 +75,7 @@ Mereka berkumpul — semua Vael generasi pertama — dan Thael menunjukkan kepad
 
 Sebagian besar dari mereka tidak bisa melihat apa yang ia lihat. Mereka mendengar lagu itu — semua orang mendengarnya — tetapi mereka tidak bisa membentuknya seperti Thael. Mereka tidak bisa menangkapnya. Mereka hanya bisa mendengarkannya, dan itu sudah cukup bagi mereka, karena mendengarkan adalah semua yang pernah mereka ketahui.
 
-"Aku tidak mengerti apa yang kau lakukan," kata salah satu dari mereka — yang kelak bernama Soren, penatua yang paling tua, yang telah mendengarkan lagu itu paling lama sebelum Thael lahir. "Kau membuat sesuatu yang meniru lagu itu. Tetapi mengapa? Lagu itu sudah ada. Ia bernyanyi. Ia tidak perlu ditiru."
+"Aku tidak mengerti apa yang kau lakukan," kata salah satu dari mereka — yang kelak bernama Soren, penatua yang paling tua, yang telah mendengarkan lagu itu paling lama sebelum Thael belajar mendengarkan. "Kau membuat sesuatu yang meniru lagu itu. Tetapi mengapa? Lagu itu sudah ada. Ia bernyanyi. Ia tidak perlu ditiru."
 
 Thael menatapnya lama.
 
@@ -137,7 +139,7 @@ Lagu itu tidak ingin ditulis.
 
 Lagu itu ingin didengar.
 
-Tetapi Thael — yang kelak menuliskan aturan-aturan dunia, yang kelak menyembunyikan nada keheningan karena takut pada akhir — belum tahu cara membedakan keduanya. Ia masih muda. Ia masih percaya bahwa menulis adalah cara untuk menyimpan sesuatu yang ia cintai.
+Tetapi Thael — yang kelak menuliskan aturan-aturan dunia — belum tahu cara membedakan keduanya. Ia masih muda. Ia masih percaya bahwa menulis adalah cara untuk menyimpan sesuatu yang ia cintai.
 
 Ia belum tahu bahwa kadang-kadang, cara terbaik untuk mencintai sesuatu adalah dengan melepaskannya.
 

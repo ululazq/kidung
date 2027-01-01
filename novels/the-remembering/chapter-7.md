@@ -3,7 +3,7 @@ title: "Bab 7: The Nine Scepters"
 chapter: 7
 ---
 
-Pada hari ketujuh, Vael generasi pertama menempa Nine Scepters — dan untuk pertama kalinya, dunia itu memiliki penjaga.
+Pada "hari" ketujuh, Vael generasi pertama menempa Nine Scepters — dan untuk pertama kalinya, dunia itu memiliki penjaga.
 
 Sembilan nada lagu itu. Sembilan nada yang telah mereka dengar selama-lamanya, sembilan nada yang telah mereka tuliskan menjadi aturan, sembilan nada yang sekarang akan mereka ubah menjadi sesuatu yang bisa dipegang — sesuatu yang bisa menjaga dunia.
 
@@ -13,7 +13,7 @@ Sembilan nada lagu itu. Sembilan nada yang telah mereka dengar selama-lamanya, s
 
 Thael menatapnya lama — dan di dalam keheningan itu, ia mendengarkan lagu dunia itu, mendengarkan cara sembilan nada itu bernyanyi di dalam dirinya.
 
-"Ras-ras besar," katanya. "Sembilan ras, sembilan Scepter. Setiap ras akan memegang satu Scepter — dan setiap Scepter akan menjaga ras itu, dan ras itu akan menjaga Scepter itu."
+"Bukan ras," katanya. "Ras besar hanya segelintir, dan Scepter ada sembilan. Kelak — ketika kota-kota bangkit — sembilan kota akan memegangnya, satu Scepter untuk satu kota, dipakai menstabilkan Kindling. Kota itu akan menjaga Scepter-nya, dan Scepter itu akan menjaga kota itu."
 
 "Tetapi tidak semua ras sama kuatnya," kata Soren, pelan. "Tidak semua ras bisa dipercaya untuk menjaga sesuatu yang sepenting ini."
 
@@ -53,11 +53,9 @@ Mereka menempa sembilan Scepter.
 
 Satu per satu, mereka mengambil sembilan nada lagu itu dan mengubahnya menjadi benda. Satu per satu, lagu dunia itu kehilangan sebagian dari dirinya — dan menjadi lebih kuat, karena sekarang ia memiliki penjaga.
 
-Scepter of the Dawn — yang pertama, yang paling terang, yang akan menjaga ras-ras yang bangun dengan matahari.
+Scepter of the Dawn — yang pertama, yang paling terang, yang kelak menjaga kota yang bangun dengan matahari.
 
-Scepter of the Deep — yang paling dalam, yang akan menjaga sesuatu yang tersembunyi di kedalaman.
-
-Tujuh Scepter lainnya — tujuh nada, tujuh penjaga, tujuh bagian dari dunia yang akan dijaga.
+Delapan Scepter lainnya belum bernama; nama-nama mereka akan lahir dari kota dan penjaga yang kelak memegangnya, bukan dari tangan Vael. Delapan nada, delapan penjaga, delapan bagian dari dunia yang akan dijaga.
 
 Dan ketika Scepter terakhir selesai — ketika nada kesembilan itu menjadi benda — Thael berhenti.
 
@@ -65,7 +63,7 @@ Ia mendengarkan. Ia mendengarkan lagu dunia itu — lagu yang telah kehilangan s
 
 Keheningan di dalam lagu itu.
 
-Bukan keheningan yang menakutkan. Bukan keheningan yang kosong. Tetapi keheningan yang penuh — keheningan yang telah ada di sana sejak sebelum segala sesuatu, keheningan yang telah mereka dengar di dalam lagu itu sejak bab pertama, keheningan yang tidak pernah mereka tuliskan.
+Bukan keheningan yang menakutkan. Bukan keheningan yang kosong. Tetapi keheningan yang penuh — keheningan yang telah ada di sana sejak sebelum segala sesuatu, keheningan yang telah mereka dengar di dalam lagu itu sejak awal, keheningan yang tidak pernah mereka tuliskan.
 
 "Lagu itu tidak selesai," kata Thael, pelan. "Sembilan nada tidak cukup. Ada sesuatu yang lain — sesuatu yang belum kita tuliskan."
 
@@ -87,11 +85,11 @@ Lira menatapnya lama — dan di dalam matanya, Thael melihat sesuatu yang belum 
 
 ---
 
-Mereka menuliskan cap per ras.
+Mereka mendengar cap per ras — belum mengukirnya.
 
-Itu adalah bagian dari aturan-aturan — aturan-aturan yang menentukan seberapa jauh setiap ras bisa tumbuh, seberapa tinggi setiap ras bisa naik. Humans 80. Sil'vael 90. Durn 70. Hearthkin 60. Wraithborn 100.
+Di dalam lagu itu, batas-batas itu sudah berbunyi: seberapa jauh setiap ras bisa tumbuh, seberapa tinggi setiap ras bisa naik. Humans 80. Sil'vael 90. Durn 70. Hearthkin 60. Wraithborn 100. Thael mencatat bunyinya di pinggir kerangka, tetapi belum menjadikannya hukum; mengukir batas pada makhluk yang belum bangkit terasa — bahkan baginya — seperti mengurung benih.
 
-"Wraithborn 100?" tanya Soren, ketika Thael menuliskan cap itu. "Mengapa Wraithborn bisa mencapai Ascent — ketika ras-ras lain tidak bisa?"
+"Wraithborn 100?" tanya Soren, ketika Thael mencatat bunyi cap itu. "Mengapa Wraithborn bisa mencapai Ascent — ketika ras-ras lain tidak bisa?"
 
 Thael menatapnya lama — dan untuk pertama kalinya, ia tidak menjawab dengan keyakinan, tetapi dengan kelembutan.
 
@@ -105,21 +103,21 @@ Mereka semua terdiam.
 
 "Dan Durn 70?" tanya Verak. "Mengapa Durn tidak bisa naik lebih tinggi?"
 
-Thael berhenti menulis. Ia mendengarkan lagu itu — dan untuk pertama kalinya, ia mendengar sesuatu yang belum pernah ia dengar sebelumnya: sesuatu yang berat, sesuatu yang bergetar, sesuatu yang akan ia kenali kelak sebagai tangan yang gemetar.
+Thael berhenti mencatat. Ia mendengarkan lagu itu — dan untuk pertama kalinya, ia mendengar sesuatu yang belum pernah ia dengar sebelumnya: sesuatu yang berat, sesuatu yang bergetar, sesuatu yang akan ia kenali kelak sebagai tangan yang gemetar.
 
 "Cap 70 Durn bukan penjara," katanya, pelan. "Ia kunci. Durn adalah ras yang paling kuat, ras yang paling tahan banting. Dan cap mereka — cap 70 — adalah kunci yang menahan sesuatu. Sesuatu yang tidak boleh dibuka."
 
 "Apa yang ia kunci?"
 
-Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak menjawab dengan kata-kata. Ia hanya menuliskan aturan itu — dengan tangan yang bergetar, dengan hati yang berat, dengan pengetahuan bahwa ia sedang menuliskan sesuatu yang akan menjaga dunia — dan sesuatu yang akan mengunci sesuatu yang tidak boleh dibuka.
+Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak menjawab dengan kata-kata. Ia hanya menandai bunyi itu — dengan tangan yang bergetar, dengan hati yang berat, dengan pengetahuan bahwa suatu hari ia mungkin mengukirnya menjadi sesuatu yang menjaga dunia — dan mengunci sesuatu yang tidak boleh dibuka.
 
 ---
 
-Mereka menuliskan Hearthkin sebagai penjaga-pendengar.
+Mereka membayangkan Hearthkin sebagai penjaga-pendengar — belum menciptakannya.
 
-Itu adalah aturan yang paling aneh — aturan yang tidak seperti aturan lainnya. Humans bisa mendengar lagu itu. Sil'vael bisa mendengarnya dengan cara yang dalam. Durn bisa mendengarnya dengan tangan mereka. Tetapi Hearthkin — Hearthkin adalah ras yang paling kecil, ras yang paling ceria, ras yang paling "beruntung" — dan mereka diciptakan untuk satu tujuan.
+Itu adalah gagasan yang paling aneh — tidak seperti gagasan lainnya. Humans bisa mendengar lagu itu. Sil'vael bisa mendengarnya dengan cara yang dalam. Durn bisa mendengarnya dengan tangan mereka. Tetapi Hearthkin — ras kecil yang paling ceria, paling "beruntung" — belum ada; benihnya masih kosong, menunggu bentuk yang belum berani mereka berikan.
 
-"Mereka akan menjadi telinga," kata Thael, ketika mereka menuliskan aturan itu. "Mereka akan menjadi penjaga-pendengar. Mereka akan merasakan sesuatu yang datang dari luar — sesuatu yang datang dari sisi lain dari segala sesuatu."
+"Mereka akan menjadi telinga," kata Thael, ketika mereka membicarakan benih kosong itu. "Mereka akan menjadi penjaga-pendengar. Mereka akan merasakan sesuatu yang datang dari luar — sesuatu yang datang dari sisi lain dari segala sesuatu."
 
 "Sisi lain dari segala sesuatu?" tanya Soren.
 

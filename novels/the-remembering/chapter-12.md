@@ -3,7 +3,7 @@ title: "Bab 12: The Caged Song"
 chapter: 12
 ---
 
-Pada hari kedua belas, Thael memahami apa yang telah ia lakukan — dan ia melakukan hal yang lebih buruk.
+Pada "hari" kedua belas, Thael memahami apa yang telah ia lakukan — dan ia melakukan hal yang lebih buruk.
 
 Ia mendengarnya dalam keheningan malam. Bukan dengan telinga. Tetapi dengan cara yang lebih dalam, lebih tua, lebih nyata — dengan cara yang hanya bisa dilakukan oleh orang yang telah mendengarkan selama-lamanya.
 
@@ -37,7 +37,7 @@ Keheningan yang panjang jatuh di lingkaran itu.
 
 Semua mata menoleh ke arah Thael.
 
-"Kau mendengarnya juga," kata Lira, dan suaranya pelan. "Aku tahu kau mendengarnya. Kau mendengarnya sejak bab kelima — sejak pertama kali kita menulis aturan dan kau merasakan ada yang hilang. Dan kau mendengarnya sekarang — lagu itu menjadi lebih kecil, setiap kali kita menulis."
+"Kau mendengarnya juga," kata Lira, dan suaranya pelan. "Aku tahu kau mendengarnya. "Kau merasakannya sejak aturan pertama ditulis — sejak pertama kali kita menulis aturan dan kau merasakan ada yang hilang. Dan kau mendengarnya sekarang — lagu itu menjadi lebih kecil, setiap kali kita menulis."
 
 Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak bisa menyangkalnya.
 
@@ -61,7 +61,7 @@ Ia mendengarkan nada ke-10 itu, yang ia sembunyikan. Ia mendengarkan pintu itu, 
 
 Dan ia mendengarkan sesuatu yang lain.
 
-Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari luar — lebih keras daripada sebelumnya, seperti sesuatu yang tidak bisa lagi menunggu.
+Sesuatu yang sumbang. Sesuatu yang mendekat. Sesuatu yang menekan pintu itu dari celah-celah lagu — lebih keras daripada sebelumnya, seperti sesuatu yang tidak bisa lagi menunggu.
 
 Dan di dalam dirinya, Thael membuat keputusan.
 
@@ -69,7 +69,9 @@ Bukan keputusan yang baik. Bukan keputusan yang benar. Tetapi keputusan yang ia 
 
 Ia akan membuangnya.
 
-Ia akan membuang apa yang sumbang itu. Ia akan menyingkirkannya dari lagu ini. Ia akan membuat lagu ini murni — murni dari segala sesuatu yang tidak bisa ia tuliskan, murni dari segala sesuatu yang tidak muat, murni dari segala sesuatu yang mengancam kesempurnaannya.
+Baru malam itu ia berani memberinya nama yang tepat: **nada sumbang** — nada ke-11 lagu itu. Bukan ruang, bukan nada keheningan yang berarti akhir. Nada yang hidup, yang tidak bisa diukur, diprediksi, atau dikendalikan — dan karena itu tidak muat dalam aturan mana pun yang ia tulis.
+
+Ia akan membuang nada sumbang itu. Ia akan menyingkirkannya dari lagu ini. Ia akan membuat lagu ini murni — murni dari segala sesuatu yang tidak bisa ia tuliskan, murni dari segala sesuatu yang tidak muat, murni dari segala sesuatu yang mengancam kesempurnaannya.
 
 Ia akan membuangnya — dan ia akan menyebutnya perlindungan.
 
@@ -205,7 +207,7 @@ Ia berhenti.
 
 Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Thael berdiri sendirian.
 
-Ia telah menyembunyikan nada ke-10 itu. Ia telah mengunci pintu itu. Ia telah membuang apa yang sumbang itu — The Unheard, yang sekarang menunggu di tempat yang tidak bisa dijangkau oleh nada-nada yang mereka tulis.
+Ia telah menyembunyikan nada ke-10 itu. Ia telah mengunci pintu itu. Ia telah membuang nada sumbang, nada ke-11 — dan yang dibuang itu, berkumpul di sisi luar lagu, kelak disebut orang **The Unheard**: yang tidak didengar, menunggu di tempat yang tidak bisa dijangkau oleh nada-nada yang mereka tulis.
 
 Dan untuk pertama kalinya, Thael memahami apa yang telah ia lakukan.
 

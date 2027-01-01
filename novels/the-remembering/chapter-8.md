@@ -3,13 +3,13 @@ title: "Bab 8: The Hidden Note"
 chapter: 8
 ---
 
-Pada hari kedelapan, Thael mendengar nada ke-10 — dan ia menyembunyikannya.
+Pada "hari" kedelapan, Thael mendengar nada ke-10 — nada keheningan — dan ia menyembunyikannya.
 
 Mereka sedang menulis. Itulah yang mereka lakukan selama waktu yang tidak bisa dihitung — menuliskan dunia itu, aturan demi aturan, nada demi nada. Sembilan Scepter telah ditempa. Sembilan nada telah menjadi benda. Dunia itu telah bernyanyi dengan sembilan nada — dan Thael, untuk pertama kalinya, merasa bahwa ia hampir selesai.
 
 Dan kemudian ia mendengarnya.
 
-Bukan nada yang ia kenal. Bukan ruang yang Lira dengar. Tetapi sesuatu yang lain — sesuatu yang telah ada di dalam lagu itu sejak sebelum segala sesuatu, sesuatu yang telah ia dengar sejak bab pertama tetapi tidak pernah ia pahami, sesuatu yang sekarang, untuk pertama kalinya, ia dengar dengan jelas.
+Bukan nada yang ia kenal. Bukan ruang yang Lira dengar. Tetapi sesuatu yang lain — sesuatu yang telah ada di dalam lagu itu sejak sebelum segala sesuatu, sesuatu yang telah ia dengar sejak awal tetapi tidak pernah ia pahami, sesuatu yang sekarang, untuk pertama kalinya, ia dengar dengan jelas.
 
 Nada ke-10.
 
@@ -25,45 +25,45 @@ Lira menoleh. "Apa?"
 
 "Berarti apa?" tanya Lira, pelan.
 
-Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia mengucapkan kata yang telah ia takuti sejak bab pertama:
+Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia mengucapkan kata yang telah ia takuti sejak awal:
 
 "Akhir."
 
 ---
 
-Mereka berkumpul — semua Vael generasi pertama — dan Thael menceritakan apa yang ia dengar.
+Ia tidak memanggil siapa pun. Hanya Lira yang berdiri di sana — Lira, yang mendengar paling murni, yang mungkin telah mendengar nada itu jauh sebelum Thael berani mengakuinya.
 
-"Lagu itu tidak selesai pada sembilan nada," katanya. "Ada nada ke-10. Nada yang berarti akhir. Nada yang —" Ia berhenti, mencari kata-kata. "— nada yang membuat lagu itu bisa selesai."
+"Lagu itu tidak selesai pada sembilan nada," katanya. "Ada nada ke-10. Nada keheningan. Nada yang berarti akhir. Nada yang —" Ia berhenti, mencari kata-kata. "— nada yang membuat lagu itu bisa selesai."
 
 Keheningan.
 
-"Lagu yang selesai?" tanya Soren, pelan. "Lagu yang selesai berarti lagu yang — berakhir."
+"Lagu yang selesai," kata Lira, pelan. "Berarti lagu yang — berakhir. Aku tahu. Aku telah mendengarnya di ruang-ruang itu, Thael, tetapi ruang bukanlah nada ini. Ruang adalah tempat nada bernapas. Ini — ini nada yang menutup lagu."
 
-"Ya," kata Thael. "Nada ke-10 adalah nada yang mengakhiri lagu itu. Tanpa nada itu, lagu ini akan bernyanyi selamanya — tetapi ia tidak akan pernah selesai. Ia akan berputar, dan berputar, dan berputar — tanpa pernah mencapai akhir."
+"Ya," kata Thael. "Tanpa nada itu, lagu ini akan bernyanyi selamanya — tetapi ia tidak akan pernah selesai. Ia akan berputar, dan berputar, dan berputar — tanpa pernah mencapai akhir."
 
-"Dan dengan nada itu?" tanya Verak.
+"Dan dengan nada itu?" tanya Lira.
 
 "Dengan nada itu," kata Thael, "lagu ini akan selesai. Ia akan mencapai akhir. Ia akan — menjadi utuh."
 
 Keheningan yang panjang membentang di antara mereka — panjang seperti waktu yang tidak bisa dihitung, panjang seperti lagu yang belum selesai.
 
-"Dan apa yang terjadi setelah lagu itu selesai?" tanya Soren, pelan.
+"Dan apa yang terjadi setelah lagu itu selesai?" tanya Lira, pelan.
 
 Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak bisa menjawab.
 
 "Aku tidak tahu," katanya. "Aku tidak tahu apa yang terjadi setelah lagu itu selesai. Aku tidak tahu apakah dunia ini akan terus bernyanyi. Aku tidak tahu apakah dunia ini akan — berakhir."
 
-"Aku tidak ingin mengetahuinya," kata Soren, dan suaranya bergetar. "Aku tidak ingin dunia ini berakhir. Aku tidak ingin lagu ini selesai. Aku ingin ia bernyanyi selamanya."
+"Aku tidak takut mengetahuinya," kata Lira. "Lagu yang selesai bukan lagu yang mati, Thael. Mungkin ia hanya — pulang."
 
-"Aku juga," kata Thael, dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya: bukan ketakutan, tetapi keputusan.
+"Aku tidak ingin lagu ini berakhir," kata Thael, dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya: bukan ketakutan, tetapi keputusan.
 
-"Aku juga tidak ingin lagu ini berakhir."
+"Aku tidak akan membiarkannya berakhir."
 
 ---
 
 Thael menyembunyikan nada itu.
 
-Ia tidak menuliskannya. Ia tidak membaginya dengan siapa pun — kecuali Lira, yang telah mendengarnya sejak bab pertama, yang telah mendengarnya lebih jelas dari siapa pun.
+Ia tidak menuliskannya. Ia tidak membaginya dengan siapa pun — kecuali Lira, yang telah mendengarnya lebih jelas dari siapa pun, dan yang tidak ia minta izinnya untuk diam.
 
 "Mengapa kau menyembunyikannya?" tanya Lira, pelan, ketika Thael menunjukkan kepadanya apa yang ia lakukan — nada ke-10 yang ia bungkus dalam keheningan, nada ke-10 yang ia kubur di bawah sesuatu yang tidak bisa disentuh.
 
@@ -93,7 +93,7 @@ Lira menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tidak bis
 
 Mereka tidak menceritakan kepada siapa pun.
 
-Itulah keputusan Thael — dan Lira, yang tidak setuju tetapi tidak bisa menghentikannya, memilih untuk tetap diam. Mereka menyembunyikan nada ke-10 itu — nada yang berarti akhir — di bawah sesuatu yang tidak bisa disentuh, di bawah Ruins of the Vael, di tempat yang tidak akan pernah ditemukan siapa pun.
+Itulah keputusan Thael — dan Lira, yang tidak setuju tetapi tidak bisa menghentikannya, memilih untuk tetap diam. Mereka menyembunyikan nada ke-10 itu — nada yang berarti akhir — di bawah sesuatu yang tidak bisa disentuh, di bawah tanah yang kelak — setelah Vael pergi dan kota pertama mereka runtuh — disebut orang Ruins of the Vael. Di sana, jauh di bawah, sesuatu yang lebih tua dari lagu itu tidur dan tidak mendengar keheningan; Thael mengubur nada itu di dekat tidurnya, seolah-olah penjaga yang tuli adalah penjaga yang paling aman.
 
 "Jika suatu hari seseorang menemukannya," kata Lira, pelan, "apa yang akan terjadi?"
 
@@ -133,7 +133,7 @@ Keheningan itu tidak menjawab. Keheningan itu tidak pernah menjawab — kecuali 
 
 Dan malam itu, keheningan itu memilih untuk berbicara.
 
-"*Kau takut pada akhir,*" kata suara itu — suara yang telah ia dengar di bab keempat, suara First Listener, suara keheningan yang telah menyerahkan lagu itu kepada mereka. "*Kau takut pada apa yang akan terjadi setelah lagu ini selesai. Dan karena itu, kau menyembunyikan nada itu.*"
+"*Kau takut pada akhir,*" kata suara itu — suara yang telah ia dengar ketika hadiah itu diberikan, suara First Listener, suara keheningan yang telah menyerahkan lagu itu kepada mereka. "*Kau takut pada apa yang akan terjadi setelah lagu ini selesai. Dan karena itu, kau menyembunyikan nada itu.*"
 
 Thael menatap ke dalam keheningan itu.
 

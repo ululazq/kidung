@@ -28,7 +28,7 @@ Sebelum dunia ini memiliki nama, sebelum ada ras, sebelum ada aturan — hanya a
 ## Sistem Kekuatan (ringkas)
 
 - **Vael tidak punya Hearth/level/class** — mereka "berjalan di antara level"; mereka menulis aturan, tidak tunduk padanya.
-- Novel ini menunjukkan **penciptaan** sistem: Hearth ditanam di semua makhluk; Kindling (usia 12) ditemukan; level 1–100 + 10 tier; aturan emas "level naik hanya dari deeds jujur"; Nine Scepters ditempa dari sembilan nada; cap per ras ditulis (Humans 80, Sil'vael 90, Durn 70 = kunci, Hearthkin 60, Wraithborn 100).
+- Novel ini menunjukkan **penciptaan** sistem: Hearth ditanam di semua makhluk yang benihnya berbentuk; Kindling (usia 12) ditemukan; level 1–100 + 10 tier (Iron, Bronze, Silver, Gold, Emerald, Sapphire, Amethyst, Diamond, Starfall, Ascent); 8 class biasa + Prism langka; aturan emas "level naik hanya dari deeds jujur" (baris keenam dari sembilan aturan pertama Verak, diukir Thael bab 6); Nine Scepters ditempa dari sembilan nada (kelak dibagi ke sembilan kota, bukan sembilan ras; hanya Scepter of the Dawn yang bernama di era ini — Scepter of the Deep lahir jauh kemudian dari Hearth Eryx); cap per ras *didengar* bab 7 dan *diukir* bab 11 (Humans 80, Sil'vael 90, Durn 70 = kunci, Hearthkin 60, Wraithborn 100 — Wraithborn belum ada, cap-nya janji untuk ras yang kelak lahir dari luka). Hearthkin baru diberi bentuk bab 10. Nada sumbang = **nada ke-11**; ruang di antara nada ≠ nada keheningan (ke-10, akhir) ≠ nada sumbang (ke-11, yang tidak muat). "Hari" per bab = zaman penulisan yang tak terhitung, bukan hari matahari. Nama-nama dipakai pencerita dari masa kemudian.
 - Thael bisa "menulis" — membentuk aturan dengan kata-kata (kekuatan Vael, nanti diwarisi Aria di The Scribes).
 
 ## Karakter
@@ -44,8 +44,8 @@ Sebelum dunia ini memiliki nama, sebelum ada ras, sebelum ada aturan — hanya a
 ## Siapa Tahu Apa (per bab)
 
 - **Thael** tahu ia menyembunyikan nada keheningan (bab 8); tahu ia membuang nada sumbang (bab 12); tahu alasan mereka pergi (bab 14); mulai lupa (bab 16).
-- **Lira** tahu lagu itu tidak bisa dikurung (bab 12); tahu alasan pergi (bab 14).
-- **Verak** tahu sembilan aturan pertama (bab 5); tahu Thael menyembunyikan nada keheningan (bab 9); menyimpan catatan (bab 15).
+- **Lira** tahu nada keheningan (bab 8, satu-satunya selain Thael); tahu lagu itu tidak bisa dikurung (bab 12); tahu alasan pergi (bab 14).
+- **Verak** tahu sembilan aturan pertama (bab 5); *curiga* Thael menyembunyikan sesuatu (bab 9 — ia tidak diberi tahu; hanya Lira yang tahu nada keheningan sejak bab 8); menyimpan catatan (bab 15).
 - **First Listener** tahu harga penyerahan lagu (bab 4); tahu Vael akan kembali (bab 16).
 
 ## Chekhov (tanam → tembak)
@@ -54,8 +54,8 @@ Sebelum dunia ini memiliki nama, sebelum ada ras, sebelum ada aturan — hanya a
 2. Thael takut pada akhir (bab 3 → bab 8 — ia menyembunyikan nada keheningan)
 3. First Listener: "suatu hari kau akan kembali" (bab 4 → bab 16 — Vael mendengar lagu selesai dan mulai kembali, The Unheard hook)
 4. Verak menulis sembilan aturan pertama (bab 5 → bab 15 — catatan generasi pertama yang ia simpan)
-5. Soren meragukan Thael (bab 6 → bab 14 — ia benar: menulis = mengurung)
-6. Aturan emas "deeds jujur" ditulis Thael (bab 7 → bab 16 — ia lupa, tetapi aturan itu tetap hidup di dunia)
+5. Soren meragukan Thael (bab 3/6 → bab 14 — ia benar sebagian, dan memilih ikut pergi)
+6. Aturan emas "deeds jujur" diukir Thael (bab 6 → bab 16 — ia lupa, tetapi aturan itu tetap hidup di dunia)
 7. Nada keheningan disembunyikan (bab 8 → The Unwritten — Kiran menyanyikannya)
 8. Nada sumbang dibuang (bab 12 → The Unheard — Vox dan kolektifnya)
 9. Hearthkin diciptakan sebagai pendengar (bab 10 → The Knock — penjaga-pendengar)
@@ -67,26 +67,26 @@ Sebelum dunia ini memiliki nama, sebelum ada ras, sebelum ada aturan — hanya a
 ## Demonstrasi per bab (final)
 
 - Bab 1 (POV Thael): keheningan. Vael generasi pertama mendengar lagu pertama dari keheningan — Thael yang pertama mendengar dengan jelas. "Dunia belum memiliki nama."
-- Bab 2: Lira — yang mendengar paling murni — mendengar sesuatu di dalam lagu yang tidak bisa ditulis. Thael mulai membayangkan menuliskan lagu itu menjadi aturan.
-- Bab 3: Keputusan. Thael mengusulkan: tuliskan lagu itu. Sebagian Vael ragu (Soren); Lira mendukung dengan syarat: jangan pernah menuliskan apa yang tidak bisa didengar.
+- Bab 2: Lira — yang mendengar paling murni — mendengar ruang di antara nada yang tidak bisa ditulis. Thael membuat *sketsa* aturan (belum berlaku, belum ditanam).
+- Bab 3: Keputusan. Thael mengusulkan: tuliskan lagu itu. Sebagian Vael ragu (Soren); Lira mendukung dengan syarat: jangan pernah menuliskan apa yang tidak bisa didengar. Kerangka disusun, aturan emas dijanjikan Thael — belum diukir.
 - Bab 4: First Listener. Keheningan berbicara: "Bawalah lagu ini ke dunia. Tulislah ia." Harga: First Listeners tertinggal di luar — tak terdengar sampai lagu selesai dan seseorang menjawab. Akhir Babak I.
-- Bab 5: Menulis aturan pertama. Hearth ditanam di semua makhluk; Verak menulis sembilan aturan pertama; Kindling ditemukan; level, tier, class lahir.
-- Bab 6: Aturan emas "deeds jujur" ditulis Thael; Soren meragukan: "Kau menulis apa yang kau dengar — atau apa yang kau ingin ia menjadi?" Lira mendengar nada yang hilang.
-- Bab 7: Nine Scepters ditempa dari sembilan nada; cap per ras ditulis (Durn 70 = kunci; Hearthkin = pendengar, The Knock foreshadow).
-- Bab 8: **Twist midpoint** — lagu tidak selesai pada sembilan nada. Nada ke-10: **nada keheningan**, nada yang berarti akhir. Thael takut — dan menyembunyikannya.
-- Bab 9: Dunia pertama lahir: makhluk-makhluk bernyanyi dengan Hearth; Kindling pertama; Verak mulai curiga ada nada yang hilang.
+- Bab 5: Menulis aturan pertama. Hearth ditanam; Verak menulis sembilan aturan pertama (baris keenam dikosongkan untuk aturan emas Thael); Kindling, level 1–100, tier, class, Sight/Seer lahir.
+- Bab 6: Aturan emas "deeds jujur" diukir Thael di baris keenam; Soren mengucapkan keraguannya dengan terang: "Kau menulis apa yang kau dengar — atau apa yang kau ingin ia menjadi?" Tier dirinci sepuluh gelar, class dirinci 8+Prism; Lira merasakan yang tidak muat mendekat.
+- Bab 7: Nine Scepters ditempa dari sembilan nada (kelak untuk sembilan kota); cap per ras *didengar/dicatat*, belum diukir; Hearthkin dibayangkan sebagai pendengar, belum diciptakan.
+- Bab 8: **Twist midpoint** — lagu tidak selesai pada sembilan nada. Nada ke-10: **nada keheningan**, nada yang berarti akhir. Thael takut — dan menyembunyikannya, hanya Lira yang tahu; dikubur di tanah yang kelak disebut Ruins of the Vael, dekat tidur Sang Penyanyi Pertama yang tuli terhadap keheningan.
+- Bab 9: Dunia pertama lahir dan dinamai **Auren**; Kindling pertama (upacara usia 12, bukan makhluk); Verak curiga ada yang hilang dan menemukan keheningan yang dikubur.
 - Bab 10: Hearthkin diciptakan sebagai penjaga-pendengar/antena — untuk merasakan sesuatu yang datang dari luar (The Knock foreshadow); Lira mendengar sumbang mendekat.
-- Bab 11: Cap Durn 70 = kunci yang menahan pintu (The Forge foreshadow); dunia tumbuh indah — tetapi Thael merasakan ada yang salah.
-- Bab 12: **Twist kedua** — menulis = mengurung. Lagu yang ditulis adalah lagu yang dikurung; cinta Thael membuatnya kecil. Lira memperingatkan; Thael membuang **nada sumbang** karena tidak muat — The Unheard lahir.
-- Bab 13: Konsekuensi. Yang dibuang menekan pintu dari luar (alarm The Knock lahir); sistem mulai menolak penulisnya; Thael merasakan dunia menjauh.
-- Bab 14: **Klimaks** — di hadapan Lira dan First Listener: penulis yang tinggal akan terus mengedit; cerita tidak akan pernah hidup. Mereka memilih pergi — untuk memberi ruang. Tidak ada yang dikorbankan: mereka pergi karena cinta.
+- Bab 11: Cap per ras diukir (Humans 80, Sil'vael 90, Hearthkin 60, Wraithborn 100, Durn 70 = kunci yang menahan pintu); yang sumbang menekan dari celah-celah lagu, belum dibuang.
+- Bab 12: **Twist kedua** — menulis = mengurung. Lira memperingatkan; Thael membuang **nada sumbang (nada ke-11)** karena tidak muat — The Unheard lahir di sisi luar.
+- Bab 13: Konsekuensi. Yang dibuang menekan pintu dari luar; alarm diikat pada telinga Hearthkin (The Knock foreshadow); sistem mulai menolak penulisnya.
+- Bab 14: **Klimaks** — di hadapan Lira dan First Listener, Soren pun memilih ikut: penulis yang tinggal akan terus mengedit; cerita tidak akan pernah hidup. Mereka memutuskan pergi — untuk memberi ruang. Belum berangkat; perpisahan di bab 15.
 - Bab 15: Perpisahan. Verak memilih tinggal — kunci yang hidup; menyimpan catatan generasi pertama (gulungan emas); Thael dan Lira pergi bersama generasi pertama.
 - Bab 16: Di sisi luar, Thael mulai lupa — bukan kutukan, tetapi luka. Yang tersisa: keinginan untuk kembali dan "memperbaiki". Hook: lagu itu menunggu — dan jauh di dalam keheningan, First Listener menunggu Vael kembali (menyambung The Unheard/The Scribes).
 
 ## Aturan penulisan
 
 - Bahasa Indonesia; istilah sistem (Hearth, Kindling, tier, class, level, deeds, Scepter, cap, First Listener, nada keheningan, nada sumbang, kunci yang hidup) persis seperti di bible universe — dalam bahasa Inggris kecuali istilah lokal.
-- POV third person terbatas — dari Thael.
+- POV third person terbatas — utama Thael, dengan sisipan terbatas Lira (bab 10) dan Verak (bab 15–16) di tempat Thael tidak hadir.
 - Panjang bab 1.500–2.200 kata.
 - Tidak ada H1 di body; frontmatter bab persis tiga baris.
 - Setiap bab minimal dua pertukaran dialog yang mengubah sesuatu.

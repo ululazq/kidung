@@ -3,7 +3,7 @@ title: "Bab 15: The Key Who Stays"
 chapter: 15
 ---
 
-Pada hari kelima belas, Verak memilih untuk tinggal — dan dunia itu, untuk pertama kalinya, bernyanyi tanpa penulisnya.
+Pada "hari" kelima belas, di ambang yang semalam mereka datangi, Verak memilih untuk tinggal — dan dunia itu, untuk pertama kalinya, bernyanyi tanpa penulisnya.
 
 Mereka bersiap untuk pergi.
 
@@ -23,7 +23,7 @@ Verak menatapnya lama.
 
 "Tetapi jika kau tinggal," kata Thael, "kau akan terus mengedit. Kau akan terus memperbaiki. Kau akan terus —"
 
-"Tidak," kata Verak. "Aku akan menjaga. Bukan mengedit. Aku akan menyimpan catatan. Aku akan menyimpan apa yang kita tuliskan — apa adanya. Aku akan —" Ia menatap Thael. "— aku akan menjadi ingatan."
+"Tidak," kata Verak. "Aku akan menjaga. Bukan mengedit. Aku akan menyimpan catatan. Aku akan menyimpan apa yang kita tuliskan — apa adanya. Aku akan —" Ia menatap Thael. "— aku akan menjadi ingatan. Kunci yang hidup, di antara dua sisi: bukan kunci yang mengunci pintu, melainkan kunci yang suatu hari bisa membukanya untuk ingatan."
 
 Keheningan yang panjang jatuh di antara mereka — dan untuk sesaat, tidak ada yang bisa berbicara.
 
@@ -149,7 +149,7 @@ Ia berhenti. Ia menutup matanya. Ia mencoba mengingat — mengingat dunia yang m
 
 Dan untuk pertama kalinya, ia menyadari bahwa ia mulai melupakan.
 
-"Aku mulai melupakan," katanya, dan suaranya aneh — campuran antara kesedihan dan keterkejutan. "Aku mulai melupakan dunia itu. Aku mulai melupakan —" Ia berhenti, mencari kata-kata yang mulai hilang. "— melupakan mengapa kita pergi."
+"Aku mulai melupakan," katanya, dan suaranya aneh — campuran antara kesedihan dan keterkejutan. "Baru tepinya. Nama-nama aturan. Urutannya. Belum alasannya — alasan itu masih kupegang."
 
 "Ya," kata Lira, pelan. "Itulah harga dari pelepasan. Kita melepaskan dunia itu — dan dunia itu mulai melepaskan kita."
 

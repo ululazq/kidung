@@ -3,7 +3,7 @@ title: "Bab 5: The First Rules"
 chapter: 5
 ---
 
-Pada hari kelima, Vael generasi pertama menuliskan aturan-aturan pertama — dan dunia itu, untuk pertama kalinya, mulai bernyanyi.
+Pada "hari" kelima, Vael generasi pertama menuliskan aturan-aturan pertama — dan dunia itu, untuk pertama kalinya, mulai bernyanyi.
 
 Mereka menulis di dalam keheningan itu, di tempat yang sama, dengan lagu yang telah diberikan kepada mereka — lagu yang telah ditahan First Listeners selama-lamanya, lagu yang sekarang menjadi tanggung jawab mereka untuk dibawa ke dunia. Dan aturan pertama yang mereka tuliskan adalah Hearth.
 
@@ -11,9 +11,9 @@ Mereka menulis di dalam keheningan itu, di tempat yang sama, dengan lagu yang te
 
 Ia mengangkat tangannya — dan di tangannya, sesuatu mulai terbentuk. Bukan bentuk yang bisa dilihat. Bukan bentuk yang bisa disentuh. Tetapi bentuk yang bisa dirasakan — bentuk yang hangat, bentuk yang bernyanyi, bentuk yang membuat semua Vael generasi pertama berhenti bernapas.
 
-"Ini Hearth," kata Thael. "Kita akan menanamkannya di semua makhluk. Kita akan membuat setiap makhluk bisa bernyanyi — dengan cara yang sama dengan lagu ini, dengan cara yang membuat dunia ini hidup."
+"Ini Hearth," kata Thael. "Kita akan menanamnya di semua makhluk. Kita akan membuat setiap makhluk bisa bernyanyi — dengan cara yang sama dengan lagu ini, dengan cara yang membuat dunia ini hidup."
 
-"Bagaimana kita menanamkannya?" tanya Verak — Vael muda yang telah belajar menulis dari Thael, yang telah belajar mendengarkan lagu itu dengan cara yang sama, yang kelak menulis sembilan aturan pertama dengan tangannya sendiri.
+"Bagaimana kita menanamnya?" tanya Verak — Vael muda yang telah belajar menulis dari Thael, yang telah belajar mendengarkan lagu itu dengan cara yang sama, yang kelak menulis sembilan aturan pertama dengan tangannya sendiri.
 
 Thael menatapnya lama — dan di dalam matanya, untuk pertama kalinya, ada sesuatu yang belum pernah Verak lihat pada siapa pun: kegembiraan.
 
@@ -35,15 +35,27 @@ Thael menatapnya lama — lama sekali — dan untuk pertama kalinya, ia merasaka
 
 Dan Verak menuliskan aturan pertama — aturan yang menjadi dasar dari segala sesuatu, aturan yang akan diwariskan dari generasi ke generasi, aturan yang akan menjadi sembilan aturan pertama dunia.
 
-Ia menuliskan: *Setiap makhluk lahir dengan Hearth.*
+Ia menuliskan sembilan aturan itu satu per satu:
 
-Ia menuliskan: *Di usia 12, upacara Kindling menyulutnya — level dan class terlihat.*
+*Pertama: setiap makhluk lahir dengan Hearth.*
 
-Ia menuliskan: *Level naik hanya dari deeds yang jujur — tidak ada grinding, sistem tidak bisa dibohongi.*
+*Kedua: di usia 12, upacara Kindling menyulutnya — Level dan Class terungkap.*
 
-Ia menuliskan: *Mencuri level berarti mengosongkan korban — dan mengosongkan diri sendiri.*
+*Ketiga: Level berjalan dari 1 sampai 100.*
 
-Ia menuliskan sembilan aturan itu satu per satu — dengan tangannya sendiri, dengan lagu yang telah ia dengar, dengan dunia yang sedang ia tuliskan.
+*Keempat: sepuluh Tier memberi gelar pada perjalanan itu, dari Iron sampai Ascent.*
+
+*Kelima: setiap orang memilih Class — jalan yang akan ia tempuh.*
+
+*Keenam:* — di sini Verak berhenti, dan menatap Thael. Baris itu milik Thael, sesuai janjinya: aturan emas yang belum ia ukir. Verak membiarkannya kosong, untuk sementara.
+
+*Ketujuh: tidak ada grinding; pengulangan palsu tidak dihitung, dan sistem tidak bisa dibohongi.*
+
+*Kedelapan: mencuri Hearth berarti mengosongkan korban — dan mengosongkan diri sendiri.*
+
+*Kesembilan: yang lahir dengan Sight, para Seer, dapat membaca Level, Tier, dan Class orang lain — sebab perjalanan yang tak terlihat siapa pun akan mudah dipalsukan.*
+
+Sembilan baris, satu di antaranya masih kosong — dengan tangannya sendiri, dengan lagu yang telah ia dengar, dengan dunia yang sedang ia tuliskan.
 
 Dan ketika ia selesai, ia menatap apa yang telah ia tuliskan — sembilan aturan pertama dunia — dan untuk pertama kalinya, Verak merasa bahwa ia telah melakukan sesuatu yang penting.
 
@@ -55,13 +67,13 @@ Thael menatapnya lama — lama sekali — dan kemudian ia tersenyum.
 
 ---
 
-Mereka menanamkan Hearth.
+Mereka menanam Hearth.
 
-Itu adalah hal pertama yang mereka lakukan — hal yang paling penting, hal yang membuat dunia itu menjadi dunia. Mereka menanamkan Hearth di semua makhluk — di makhluk-makhluk yang belum memiliki nama, di makhluk-makhluk yang belum memiliki bentuk, di makhluk-makhluk yang akan menjadi ras-ras besar dunia.
+Itu adalah hal pertama yang mereka lakukan — hal yang paling penting, hal yang membuat dunia itu menjadi dunia. Mereka menanam Hearth di semua makhluk — di makhluk-makhluk yang belum memiliki nama, di makhluk-makhluk yang belum memiliki bentuk, di makhluk-makhluk yang akan menjadi ras-ras besar dunia.
 
-Mereka menanamkan Hearth di Humans — ras yang akan menjadi paling adaptif, paling beragam, paling penuh dengan kemungkinan. Mereka menanamkan Hearth di Sil'vael — ras yang akan menjadi paling panjang umur, paling tenang, paling dalam. Mereka menanamkan Hearth di Durn — ras yang akan menjadi paling kuat, paling keras kepala, paling tahan banting. Mereka menanamkan Hearth di Hearthkin — ras yang akan menjadi paling kecil, paling ceria, paling "beruntung".
+Mereka menanam Hearth pada benih Humans — ras yang akan menjadi paling adaptif, paling beragam, paling penuh dengan kemungkinan. Mereka menanamnya pada benih Sil'vael — ras yang akan menjadi paling panjang umur, paling tenang, paling dalam. Mereka menanamnya pada benih Durn — ras yang akan menjadi paling kuat, paling keras kepala, paling tahan banting. Benih keempat mereka biarkan belum berbentuk: ras kecil penjaga-pendengar belum mereka ciptakan, dan Thael — untuk sekali ini — tidak mau mengarangnya sebelum waktunya.
 
-Dan mereka menanamkan Hearth di makhluk-makhluk lain — makhluk-makhluk yang belum memiliki nama, makhluk-makhluk yang akan menjadi bagian dari dunia ini dengan cara yang berbeda.
+Dan mereka menanam Hearth di makhluk-makhluk lain — makhluk-makhluk yang belum memiliki nama, makhluk-makhluk yang akan menjadi bagian dari dunia ini dengan cara yang berbeda.
 
 "Setiap makhluk punya Hearth," kata Lira, ketika mereka selesai. "Setiap makhluk bisa bernyanyi. Setiap makhluk bisa menjadi bagian dari lagu ini."
 
@@ -87,7 +99,7 @@ Aturan itu sederhana: di usia 12, setiap makhluk menjalani upacara Kindling — 
 
 Thael menatapnya lama — lama sekali — dan kemudian ia menuliskan aturan itu.
 
-*Di usia 12, upacara Kindling menyulut Hearth — level dan class terlihat.*
+*Di usia 12, upacara Kindling menyulut Hearth — Level dan Class terungkap.*
 
 Dan ketika aturan itu selesai, sesuatu terjadi.
 
@@ -139,11 +151,11 @@ Lira menatapnya lama — lama sekali — dan kemudian ia mengangguk.
 
 Di dalam keheningan itu, di tempat yang sama, di waktu yang tidak bisa dihitung, Vael generasi pertama terus menulis.
 
-Mereka menuliskan sembilan aturan pertama — aturan-aturan yang ditulis Verak dengan tangannya sendiri, aturan-aturan yang menjadi dasar dari segala sesuatu. Mereka menuliskan Hearth, Kindling, level, tier, class. Mereka menanamkan Hearth di semua makhluk.
+Sembilan aturan pertama kini tertulis — ditulis Verak dengan tangannya sendiri, satu barisnya masih menunggu tangan Thael. Hearth, Kindling, level, tier, class mulai berlaku. Hearth telah ditanam di semua makhluk yang benihnya sudah berbentuk.
 
 Dan di dalam semua itu, mereka membawa lagu yang telah diberikan kepada mereka — lagu yang telah ditahan First Listeners selama-lamanya, lagu yang sekarang menjadi dunia.
 
-Dunia itu belum memiliki nama. Ia belum memiliki ras. Ia belum memiliki kota. Tetapi ia bernyanyi.
+Dunia itu belum memiliki nama. Ras-rasnya masih benih, belum bangkit; kotanya belum ada. Tetapi ia bernyanyi.
 
 Dan untuk pertama kalinya, Vael generasi pertama mendengar dunia mereka bernyanyi — dan mereka tahu bahwa mereka telah melakukan sesuatu yang belum pernah dilakukan siapa pun.
 

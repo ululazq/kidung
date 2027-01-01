@@ -3,7 +3,7 @@ title: "Bab 16: The Forgetting"
 chapter: 16
 ---
 
-Pada hari keenam belas, Thael mulai melupakan — dan di dalam keheningan itu, ia menyimpan satu hal yang akan membawanya kembali.
+Pada "hari" keenam belas — zaman panjang di sisi luar, yang tak lagi bisa dihitung dengan musim — Thael melupakan hampir segalanya, dan menyimpan satu hal yang akan membawanya kembali.
 
 Sisi luar tidak memiliki nama.
 
@@ -75,7 +75,7 @@ Thael menatapnya lama — dan untuk sesaat, ia merasakan keinginan itu di dalam 
 
 "Ya," katanya, dan suaranya pelan. "Aku merasakannya. Setiap hari, semakin kuat. Aku tidak tahu apa itu. Aku tidak tahu dari mana ia berasal. Tetapi ia ada di sana — di dalam diriku — dan ia tidak akan pergi."
 
-"Itulah yang tersisa," kata Lira. "Itulah yang Lira katakan akan ada. Sesuatu yang kecil. Sesuatu yang akan membuat kita ingin kembali — dan memperbaiki."
+"Itulah yang tersisa," kata Lira. "Itulah yang kukatakan akan ada. Sesuatu yang kecil. Sesuatu yang akan membuat kita ingin kembali — dan memperbaiki."
 
 "Tetapi kita tidak bisa kembali," kata Thael. "Kita pergi untuk memberi ruang. Jika kita kembali — jika kita mencoba untuk mengedit — cerita ini tidak akan pernah bisa hidup."
 
@@ -193,7 +193,7 @@ Lira menatap ke arah tempat di mana dunia itu pernah berada.
 
 Di dalam keheningan itu, di sisi luar, di tempat yang tidak memiliki nama, Thael berdiri untuk yang terakhir kalinya sebagai penulis.
 
-Ia telah melupakan banyak hal. Ia telah melupakan aturan-aturan yang ia tulis. Ia telah melupakan dinding-dinding yang ia ciptakan. Ia telah melupakan nada ke-10 itu — nada keheningan, nada yang berarti akhir.
+Ia telah melupakan banyak hal. Ia telah melupakan aturan-aturan yang ia tulis. Ia telah melupakan dinding-dinding yang ia ciptakan. Ia telah melupakan nada ke-10 itu — nada keheningan, nada yang berarti akhir — dan nada sumbang yang ia buang, dan pintu yang ia kunci.
 
 Tetapi ada satu hal yang tidak bisa ia lupakan.
 

@@ -3,9 +3,9 @@ title: "Bab 10: The Listeners Made"
 chapter: 10
 ---
 
-Pada hari kesepuluh, mereka membuat penjaga-pendengar — dan Lira mendengar sesuatu yang tidak seharusnya ada.
+Pada "hari" kesepuluh, mereka akhirnya memberi bentuk pada benih kosong itu: penjaga-pendengar — dan Lira mendengar sesuatu yang tidak seharusnya ada.
 
-Dunia itu tumbuh. Itulah yang mereka lakukan — mereka menulis aturan, dan dunia itu tumbuh di dalam aturan-aturan itu, dan setiap hari ia menjadi lebih dari yang mereka buat. Kindling berkembang biak. Makhluk-makhluk baru lahir dari aturan-aturan itu — makhluk yang bernyanyi dengan Hearth-nya sendiri, makhluk yang tumbuh di antara nada-nada yang mereka tulis.
+Dunia itu tumbuh. Itulah yang mereka lakukan — mereka menulis aturan, dan dunia itu tumbuh di dalam aturan-aturan itu, dan setiap hari ia menjadi lebih dari yang mereka buat. Anak-anak Kindling bertambah dari zaman ke zaman. Makhluk-makhluk baru lahir di dalam aturan-aturan itu — makhluk yang bernyanyi dengan Hearth-nya sendiri, makhluk yang tumbuh di antara nada-nada yang mereka tulis.
 
 Tetapi ada sesuatu yang salah.
 
@@ -23,7 +23,7 @@ Dunia itu bernyanyi lebih pelan.
 
 Bukan dengan keras. Bukan dengan jelas. Tetapi dengan cara yang pelan, yang samar, yang semakin hilang — seperti lagu yang mulai dilupakan, seperti suara yang mulai menjauh.
 
-"Ada sesuatu yang mengambil nada-nada itu," kata Lira. "Sesuatu yang tidak kita tuliskan. Sesuatu yang —" Ia berhenti, mencari kata-kata. "— sesuatu yang memakan keheningan di antara nada-nada itu."
+"Bukan sesuatu dari luar yang mengambil nada-nada itu," kata Lira. "Sesuatu dari cara kita menulis. Setiap aturan menahan satu bunyi di tempatnya; yang tidak muat berkumpul di celah-celahnya, dan celah yang penuh tidak lagi memberi ruang bagi nada untuk bernapas."
 
 "Memakan keheningan?" tanya Soren, dan suaranya aneh. "Keheningan tidak bisa dimakan."
 
@@ -73,9 +73,9 @@ Ras penjaga-pendengar. Ras yang lahir dari aturan yang mereka tulis — aturan t
 
 Mereka lahir di tepi dunia yang baru lahir itu, di tempat di mana aturan masih tipis, dan mereka bernyanyi.
 
-Bukan dengan sembilan nada. Bukan dengan nada yang mereka tulis. Tetapi dengan satu nada — satu nada yang kecil, yang baru, yang belum pernah ada di dalam lagu itu sebelumnya. Satu nada yang tumbuh di antara aturan-aturan itu, di ruang yang tidak pernah mereka sentuh.
+Hearth mereka terbuka ke arah celah-celah lagu — bukan lebih keras dari ras lain, tetapi lebih peka: mereka merasakan tekanan di ruang-ruang yang tidak ditulis, seperti kulit merasakan perubahan angin sebelum badai terlihat.
 
-Mereka bernyanyi seperti Kindling pertama. Mereka bernyanyi seperti dunia itu sendiri.
+Mereka bernyanyi seperti anak Kindling pertama: dengan suara mereka sendiri. Tetapi telinga mereka, sejak lahir, menghadap ke luar.
 
 "Apakah kau mendengarnya?" tanya Verak, ketika Hearthkin pertama itu lahir. "Mereka bernyanyi dengan nada yang tidak kita tuliskan."
 
