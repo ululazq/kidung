@@ -59,7 +59,7 @@ Ia menarik tangannya, dan rasa itu menghilang — tapi meninggalkan sesuatu di b
 
 Sorin menarik tangannya. Dan ia terus berjalan turun — melewati ukiran-ukiran itu, melewati keheningan, melewati lilin-lilin yang menyala dan padam — menuju ke bawah, ke arah yang ditunjuk kompasnya, ke arah pintu yang telah menunggu lama.
 
-Lilinnya tinggal dua. Ia menghitungnya di sela jubahnya setiap kali ia berganti — dua, lalu satu, lalu dua lagi karena ia menyimpan satu untuk keadaan darurat — dan ia tahu bahwa ia sedang mendekati batas dari apa yang bisa ia bawa. Di bawah, pikirnya, tidak ada kios yang menjual lilin. Di bawah, ada kegelapan — dan ia harus belajar menjadi cahayanya sendiri, atau berhenti di tengah jalan.
+Ia menghitung jatahnya di sela jubah setiap kali berganti lilin: satu menyala di tangan, sisanya cadangan yang ia bagi dua — separuh untuk turun, separuh disimpan utuh untuk naik. Ia memadamkan lilinnya setiap kali berhenti lama, dan tidak pernah membakar dua sekaligus. Dengan hemat begitu, jatah ordo itu cukup — asal ia tidak boros.
 
 Ia tidak tahu berapa lama lagi. Yang ia tahu: di bawah, sesuatu menunggu. Dan untuk pertama kalinya sejak ia melangkah ke dalam tangga ini, ia tidak merasa takut.
 

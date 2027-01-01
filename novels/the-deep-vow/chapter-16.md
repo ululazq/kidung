@@ -95,8 +95,6 @@ Sorin menatapnya lama. Lalu ia mengangguk, dan ia berbalik.
 
 ---
 
-Sorin meninggalkan Fane of Embers pada hari yang tidak bisa ia hitung, dan ia membawa tiga hal: kunci di dadanya, batu dengan retakan di tangannya, dan keputusan di hatinya.
-
 Di kamarnya — kamar batu dengan lentera yang tidak pernah padam — ia menemukan surat-surat yang telah menunggunya. Surat dari atas, yang dibawa oleh jalur-jalur yang tidak bisa ia lihat: dari the Silent Choir, dari teman-teman yang tidak pernah melupakannya.
 
 Surat pertama, dari Sister Idrith:
@@ -105,7 +103,7 @@ Surat pertama, dari Sister Idrith:
 
 *Kami mendengar kau turun ke dasar dunia. Choir mencatat segalanya — dan kami mencatat bahwa kau masih hidup. Kompas-kompas tua kami bergetar ke bawah, lalu tenang — kami tidak tahu apa artinya, tapi kami berharap itu berarti kau melakukan apa yang harus dilakukan.*
 
-*Kabar dari Highport: Tove masih bertanya tentangmu setiap hari. Ia berkata: "Katakan padanya, jika ia tidak kembali, aku akan turun sendiri dan membawanya pulang." Aku tidak yakin itu ancaman atau janji. Mungkin keduanya.*
+*Kabar dari Highport: Tove masih bertanya tentangmu setiap hari. Ia berkata: "Katakan padanya, jika ia tidak kembali, aku akan turun sendiri dan membawanya pulang." Aku tidak yakin itu ancaman atau janji. Mungkin keduanya. Dari Heartland: Maren masih hidup, dan ia menjaga kisah House Veyr agar tidak hilang.*
 
 *Jaga dirimu, Sorin Veyr. Dunia ini masih membutuhkanmu.*
 
@@ -129,6 +127,8 @@ Sorin melipat kedua surat itu, menyimpannya di balik jubahnya, dekat dengan cinc
 
 Ia tidak turun sendirian. Dan ia tidak akan naik sendirian.
 
+Sorin meninggalkan Fane of Embers pada hari yang tidak bisa ia hitung, dan ia membawa tiga hal: kunci di dadanya, batu dengan retakan di tangannya, dan keputusan di hatinya. Lilin terakhir jatahnya ia simpan padam di jubah — tidak lagi dibutuhkan di cahaya kota.
+
 ---
 
 Sorin berdiri di tepi gua Fane of Embers, dan untuk terakhir kalinya, ia menatap ke bawah — ke arah kota api, ke arah the Long Stair, ke arah pintu yang telah ia kunci.
@@ -148,7 +148,5 @@ Sorin menatap kompas itu lama. Lalu ia tersenyum — senyum yang kecil, yang lel
 Ia menarik napas. Lalu ia melangkah ke arah cahaya, ke arah langit, ke arah dunia — dengan kunci di dadanya, batu dengan retakan di tangannya, dan keputusan di hatinya.
 
 Tiga lapis. Tiga faksi. Satu pintu. Dan satu anak dari langit yang membawa kuncinya — ke atas, ke tempat semua jalan mulai bertemu.
-
-Book 3 selesai: kunci telah turun ke akar dunia, telah mengunci pintu yang tidak boleh dibuka, dan kini naik — untuk membawa dunia ke dalam pilihan terakhirnya. Tiga lapis telah dihubungkan oleh satu anak yang tidak terikat. Dunia belum tahu. Tapi ia akan segera tahu.
 
 Dan di suatu tempat di bawah, di balik pintu yang telah ia kunci, sesuatu yang sangat tua tetap ada — seperti selalu — menunggu, bukan dengan kehendak, hanya dengan keberadaan.

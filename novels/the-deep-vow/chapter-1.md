@@ -37,7 +37,7 @@ Ilka menunjuk. Di kejauhan, di jantung kota itu, Sorin bisa melihatnya: nyala ap
 
 Sorin menatapnya. "Api tahu?"
 
-"Api selalu tahu." Ilka menoleh, dan untuk sesaat, wajahnya serius — serius dengan cara yang aneh untuk seseorang seusianya. "Itulah sebabnya kami menyalakan lentera: agar api tahu di mana kami berada. Agar ia tidak lupa bahwa kami masih di sini."
+"Itulah sebabnya kami menyalakan lentera," kata Ilka, wajahnya serius dengan cara yang aneh untuk seseorang seusianya. "Agar api tahu di mana kami berada. Agar ia tidak lupa bahwa kami masih di sini."
 
 ---
 
@@ -75,7 +75,7 @@ Tidak ada dinding yang tertutup. Kuil ini terbuka: tiang-tiang batu yang menjula
 
 Di antara mereka, berdiri di tepi lubang, seorang wanita tua. Jubahnya tidak abu-abu — warnanya seperti bara: gelap dengan urat-urat merah yang menyala pelan. Rambutnya putih, diikat rapat, dan matanya — ketika ia menoleh ke arah Sorin — matanya seperti abu yang masih menyimpan panas.
 
-"Kau," kata wanita itu. Suaranya rendah, tapi terdengar sampai ke tiang-tiang kuil. "Kau yang datang dari atas. Kau yang membawa Mark Craft di lapis Vow. Kau yang membawa kunci yang dikabarkan."
+"Kau," kata wanita itu. Suaranya rendah, tapi terdengar sampai ke tiang-tiang kuil. "Kau yang datang dari atas. Kau yang membawa Guildmark di lapis Vow. Kau yang membawa kunci yang dikabarkan."
 
 Sorin berdiri di ambang kuil, dan ia bisa merasakan api itu — bukan panasnya, tapi sesuatu yang lain: perhatian. Seolah-olah api itu sedang menatapnya, seolah-olah ia sedang ditimbang.
 

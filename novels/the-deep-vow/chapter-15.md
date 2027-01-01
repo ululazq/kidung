@@ -87,11 +87,11 @@ Sorin menatap ke atas — ke arah tangga, ke arah kota, ke arah langit yang tida
 
 "Ke atas," katanya. "Ke langit, ke tanah, ke semua tempat yang tidak tahu apa yang terjadi di bawah. Ke semua orang yang harus memutuskan — bersama." Ia menatap the Silence Keeper. "Kau menjaga pintu ini. Aku akan menjaga dunia di atasnya. Dan ketika waktunya tiba — ketika the Rejoining datang, atau ketika kebocoran kembali — kita akan bertemu lagi."
 
-The Silence Keeper menatapnya lama. Lalu, pelan, ia berdiri — dan ia menunduk. Penghormatan dari penjaga kepada penjaga.
+The Silence Keeper menatapnya lama. Lalu, pelan, ia menunduk. Penghormatan dari penjaga kepada penjaga.
 
 Sorin membalas. Ia tidak tahu apakah penjaga tertua di dunia ini pernah menunduk kepada siapa pun — tapi ia tahu, dengan cara yang tidak bisa ia jelaskan, bahwa ia baru saja menerima sesuatu yang lebih berharga daripada restu: pengakuan. Di antara semua sekte, semua trah, semua ordo yang telah ia temui, di sinilah — di dasar dunia, di depan pintu yang bocor — ia pertama kali merasa bahwa ia berada di tempat yang seharusnya.
 
-Sorin membalas. Lalu ia berbalik, dan ia mulai mendaki — ke arah tangga, ke arah kota, ke arah cahaya — dengan kunci di dadanya, batu di tangannya, dan keputusan di hatinya.
+Lalu Sorin berbalik, dan ia mulai mendaki — ke arah tangga, ke arah kota, ke arah cahaya — dengan kunci di dadanya, batu di tangannya, dan keputusan di hatinya.
 
 Di belakangnya, the First Seal menyala samar — lebih kuat dari sebelumnya — dan di kakinya, kebocoran itu tertutup, seperti luka yang mulai sembuh.
 

@@ -9,7 +9,7 @@ Sorin tidak melihatnya datang — tidak mendengar langkah, tidak melihat bayanga
 
 "Vowmaster Dain," kata Sorin, dan tangannya secara naluriah menutup di sekitar batu the First Reach di balik jubahnya. "Kau berjalan lebih cepat dari yang kuduga."
 
-"Kami tahu jalan di bawah ini, nak." Dain tersenyum — senyum yang sama, yang tidak bisa dibaca. "Kami mengukir sebagian darinya. Kami menjaga tangga ini sebelum ordo-ordo lain lahir — sebelum the Order of the Deep Vow, sebelum the Ember Fane, kami yang berjalan di sini." Ia menatap Sorin. "Dan kami tidak pernah benar-benar pergi. Kami hanya... belajar berjalan tanpa terlihat."
+"Kami tahu jalan di bawah ini, nak." Dain tersenyum — senyum yang sama, yang tidak bisa dibaca. "Kami mengukir sebagian darinya. Dulu kami dan the Order of the Deep Vow satu ordo penjaga — the Pale Vow. Sejak perpecahan itu, nama lama tinggal pada kami; yang setia menjaga mengambil nama baru." Ia menatap Sorin. "Dan kami tidak pernah benar-benar pergi. Kami hanya... belajar berjalan tanpa terlihat."
 
 Sorin menatapnya. "Dan sekarang kalian berjalan di tangga ini seperti hantu."
 
@@ -42,8 +42,6 @@ Dan dunia berhenti.
 Untuk sesaat — hanya sesaat — Sorin merasakan sesuatu yang aneh: seolah-olah Mark Dain sedang membaca dirinya, seperti gulungan yang dibuka. Ia bisa merasakan Mark itu menyusuri garis-garis di dadanya, menyusuri the Compass di telapaknya, menyusuri cincin segel di jarinya — mencari sesuatu, mencoba menemukan apa yang membuat anak ini berbeda. Dan kemudian, di dadanya, tiga garis itu bangun.
 
 Tidak samar. Tidak pelan. Penuh — merah tua-amber, menyatu ke satu titik, garis horizontal di bawahnya — seperti di atap Hearthhold, seperti di lingkaran batu, seperti di kuil the Ember Fane. The Sealmark bangkit, dan ia tidak meminta izin. Ia tidak pernah meminta izin.
-
-Bukan samar. Bukan pelan. Penuh — merah tua-amber, menyatu ke satu titik, garis horizontal di bawahnya — seperti di atap Hearthhold, seperti di lingkaran batu, seperti di kuil the Ember Fane. The Sealmark bangkit, dan ia tidak meminta izin.
 
 Dan di sekitar Dain, Mark-mark itu mulai terurai.
 
@@ -83,10 +81,6 @@ Tangannya masih gemetar — bukan karena takut, tapi karena sisa kehangatan the 
 
 Ia menatap telapaknya, tempat the Sealmark baru saja bangkit dan padam. Kekuatan yang tidak bisa ia kendalikan. Kekuatan yang membuat orang mundur, yang mengurai tulisan, yang membuat bahkan Vowmaster the Pale Vow mengakui bahwa ia nyata. Ia tidak ingin menjadi kekuatan itu. Tapi ia juga tidak bisa membuangnya — ia adalah bagian dari dirinya, seperti darah, seperti napas, seperti nama yang telah ia bawa sejak lahir.
 
-Kata-kata yang sama. Kata-kata yang diucapkan peziarah pucat di Skyreach, ketika ia memberinya batu the First Reach. Kata-kata yang telah ia bawa selama berminggu-minggu, tanpa tahu siapa yang mengucapkannya.
-
-*Kita akan bertemu lagi — di tempat di mana semua jalan bertemu.*
-
 Sekarang, di tangga yang sunyi ini, kata-kata itu kembali — dan Sorin tahu bahwa ia sedang berjalan menuju ujung dari janji yang telah dibuat di Skyreach, berminggu-minggu yang lalu. Ia tidak tahu apakah yang menunggunya di bawah adalah teman atau musuh. Yang ia tahu: janji itu nyata, dan ia tidak bisa berhenti sebelum memenuhinya.
 
 Sorin menatap ke bawah. Tangga itu masih turun, ke dalam kegelapan yang semakin dalam — dan di suatu tempat di bawah sana, di tempat di mana semua jalan bertemu, sesuatu menunggu.
@@ -95,4 +89,6 @@ Ia menarik napas. Lalu ia terus berjalan turun.
 
 Ia tidak tahu berapa lama lagi. Ia tidak tahu apa yang menunggunya. Tapi untuk pertama kalinya, ia tidak merasa bahwa ia sedang berjalan menuju musuh — ia merasa bahwa ia sedang berjalan menuju jawaban. Dan jawaban, pikirnya, tidak pernah datang tanpa harga.
 
-Di telapaknya, the Compass menyala pelan, menunjuk ke bawah. Ke pintu. Ke jawaban. Ke tempat di mana semua jalan bertemu — dan di mana, untuk pertama kalinya, ia akan bertemu dengan orang yang telah menunggunya sepanjang hidupnya.
+Di telapaknya, the Compass menyala pelan, menunjuk ke bawah. Ke pintu. Ke jawaban. Ke tempat di mana semua jalan bertemu — dan di mana, untuk pertama kalinya, ia akan bertemu dengan orang yang telah menunggunya sepanjang hidupnya. Ia memeriksa jatah lilinnya, memadamkan yang hampir habis, dan menyalakan penggantinya dari cadangan turunan. Tangan yang gemetar itu akhirnya tenang. Dain telah mengujinya dan pergi; yang tersisa adalah turun dengan mata terbuka. Ia tidak lagi bertanya apakah Ossian musuh atau guru; pertanyaan itu hanya bisa dijawab di dasar tangga. Di sana, semua jalan yang selama ini terpisah akhirnya bertemu.
+
+Ia terus turun.

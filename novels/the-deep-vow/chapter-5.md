@@ -11,15 +11,15 @@ Di sekitar lubang itu, tidak ada penjaga lain. Tidak ada pos, tidak ada barikade
 
 Warden Kael terlihat seperti bagian dari batu itu. Jubahnya abu-abu seperti batu, wajahnya tenang seperti batu, dan ketika Sorin mendekat, ia tidak bergerak — tidak menoleh, tidak berdiri, tidak menyapa. Ia hanya duduk, menatap lubang itu, seperti orang yang sudah duduk di sana selama seratus tahun dan berniat duduk di sana seratus tahun lagi.
 
-"Warden Kael," kata Ilka, berdiri di samping Sorin. "Dari the Order of the Deep Vow. Ia tidak bisa mendengar kau, dan ia tidak bisa berbicara kepadamu."
+"Warden Kael," kata Ilka, berdiri di samping Sorin. "Dari the Order of the Deep Vow. Ia bisa mendengarmu — tapi ia tidak akan berbicara kepadamu."
 
-Sorin menatapnya. "Tuli?"
+Sorin menatapnya. "Kenapa?"
 
-"Bersumpah." Ilka menatap warden itu. "Ordo ini bersumpah diam di bawah kedalaman tertentu. Warden Kael adalah penjaga pintu — ia sudah mengambil sumpah diam yang paling dalam. Ia tidak berbicara, tidak mendengar, tidak membaca bibir. Ia hanya menjaga."
+"Bersumpah diam." Ilka menatap warden itu. "Sumpah itu mutlak bagi anggota ordo: mereka tidak mengucapkan kata, di kedalaman mana pun. Bukan tuli, bukan tidak bisa membaca bibir — hanya tidak bicara. Kael mendengar setiap kata yang kau ucapkan; jawabannya selalu tertulis."
 
 "Kalau begitu, bagaimana ia berkomunikasi?"
 
-Ilka menunjuk. Di samping kursi batu itu, ada sebuah papan batu kecil dengan semangkuk air dan sebuah jari batu — seperti alat tulis. "Ia menulis. Di batu. Dengan air." Ia menatap Sorin. "Dan ia membaca apa yang kau tulis. Kalau kau bisa menulis."
+Ilka menunjuk. Di samping kursi batu itu, ada sebuah papan batu kecil dengan semangkuk air dan sebuah jari batu — seperti alat tulis. "Ia menulis. Di batu. Dengan air." Ia menatap Sorin. "Kau boleh bicara; ia akan menjawab dengan tulisan."
 
 Sorin berjalan mendekat, berdiri di depan warden itu. Kael menatapnya — mata yang tenang, yang tidak berkedip, yang telah melihat terlalu banyak hal untuk terkejut oleh apa pun. Sorin mengambil jari batu itu, mencelupkannya ke dalam air, dan menulis di papan batu itu:
 
@@ -73,17 +73,15 @@ Ia menatap ukiran-ukiran yang menyala itu lama — sangat lama — dan kemudian,
 
 Ia menatap Sorin. Lalu ia melangkah ke samping — dan untuk pertama kalinya, jalan menuju lubang itu terbuka.
 
-"Terima kasih," kata Sorin. Kael tidak menjawab — ia tidak bisa. Tapi untuk sesaat, di mata batunya, ada sesuatu yang hampir seperti penghormatan.
-
 Sorin melangkah ke ambang itu. Di belakangnya, Ilka melangkah maju — dan Kael mengulurkan tangannya, menahan.
 
-Sorin menoleh. "Terima kasih," katanya kepada warden itu — lalu ia tersenyum kecil. "Maaf. Kau tidak bisa mendengarku." Kael tidak menjawab. Tapi di matanya — mata yang tenang, yang telah melihat terlalu banyak hal — ada sesuatu yang hampir seperti penghormatan, dan ia menulis di papan batunya satu kata terakhir: *Jaga.*
+Sorin menoleh. "Terima kasih," katanya kepada warden itu. Kael mendengarnya — ia mengangguk sekali, dan di matanya ada sesuatu yang hampir seperti penghormatan. Lalu ia menulis di papan batunya satu kata terakhir: *Jaga.*
 
 "Ilka?" Sorin menoleh.
 
 Ilka menatap warden itu, lalu menatap Sorin, dan wajahnya — wajah yang selalu blak-blakan — tiba-tiba terlihat lebih muda, lebih takut, lebih kecil.
 
-"Aku tidak bisa ikut," katanya. "Sumpahku — cahaya — aku tidak bisa tidur dalam kegelapan total. Di bawah, di kedalaman tertentu, tidak ada cahaya yang bisa kujaga." Ia menatap lubang itu. "Dan ordo ini tidak mengizinkan siapa pun turun kecuali yang diizinkan pintu. Kau diizinkan. Aku tidak."
+"Aku tidak bisa ikut," katanya. "Batas resonance-ku berhenti di ambang ini. Vowmark pembawa cahayaku terikat pada api Fane — makin dalam aku turun, makin resonance itu ditarik padam, sampai sumpahku sendiri yang mati. Lentera bisa kunyalakan dengan kehendak di kota; di bawah garis ordo, kehendak itu tidak lagi menjangkau." Ia menatap lubang itu. "Karena itu ordo hanya mengizinkan yang diizinkan pintu. Kau diizinkan. Aku tidak."
 
 Sorin menatapnya lama. "Terima kasih, Ilka. Atas semuanya."
 
@@ -91,7 +89,7 @@ Sorin menatapnya lama. "Terima kasih, Ilka. Atas semuanya."
 
 Sorin menatapnya lama. Ia sudah mengucapkan perpisahan seperti ini sebelumnya — kepada Tove di gerbang Aerie, kepada Maren di bawah pohon di perbatasan barat — dan ia sudah belajar bahwa perpisahan tidak menjadi lebih mudah hanya karena kau melakukannya berkali-kali. "Jaga dirimu, Ilka," katanya. "Dan jaga apimu." "Api itu bisa menjaga dirinya sendiri," kata Ilka. "Aku hanya menjaga orang-orang yang menjaganya."
 
-Sorin mengangguk. Lalu ia berbalik, menatap lubang itu — kegelapan yang turun, yang menelan cahaya, yang telah menunggu lama untuk kedatangannya.
+Ilka menyodorkan ikat lilin dari jubahnya — jatah ordo untuk penurun yang diizinkan, cukup dihemat untuk turun dan naik. "Jangan bakar dua sekaligus, anak dari atas." Sorin menerimanya dan mengangguk. Lalu ia berbalik, menatap lubang itu — kegelapan yang turun, yang menelan cahaya, yang telah menunggu lama untuk kedatangannya.
 
 "Ke bawah," bisiknya.
 
@@ -99,10 +97,6 @@ Dan ia melangkah ke dalam lubang itu, dan kegelapan menutup di belakangnya seper
 
 Tangga pertama terasa seperti melangkah ke dalam air yang lebih dingin dari apa pun yang pernah ia rasakan. Di atas, kota itu masih bernyanyi — suara api, suara gong, suara orang-orang yang tidak pernah tidur — tapi setiap anak tangga menenggelamkannya, satu per satu, seperti halaman yang tertutup. Tangan Sorin menemukan dinding di kedua sisinya, dan batu itu hangat — masih hangat dari panas di atas — dan ia berjalan turun dengan satu tangan di dinding, menolak menyalakan lilin sebelum ia benar-benar jauh dari mulut lubang itu.
 
-Di ambang, Warden Kael duduk kembali di kursi batunya. Dan untuk sesaat — hanya sesaat — ia menatap ukiran-ukiran yang masih menyala samar di ambang itu, dan ia menulis satu kata di papan batunya, yang tidak akan dibaca siapa pun:
+Di belakangnya, cahaya kota menyusut jadi garis tipis, lalu hilang. Yang tersisa hanya tangga, dinding yang masih hangat, dan tarikan kompas di telapaknya — ke bawah, selalu ke bawah. Ia menyalakan satu lilin dari jatah itu, menaungi apinya dengan telapak tangan, dan menghitung anak tangga hanya sampai hitungan terasa tidak berguna. Di bawah sana, waktu akan diukur dengan lilin yang dihemat, bukan dengan keberanian yang dibakar sekaligus. Setiap anak tangga menjauhkan suara kota dan mendekatkan keheningan yang harus ia hormati, bukan lawan. Ia melangkah lebih pelan, membiarkan gelap mengajarinya cara berjalan yang baru.
 
-*Tiba.*
-
-Di bawah, di dalam kegelapan, Sorin berjalan turun — dan di belakangnya, di ambang pintu itu, ukiran-ukiran itu masih menyala, seperti jejak cahaya yang ditinggalkan oleh sesuatu yang telah lama hilang dan akhirnya kembali.
-
-Di atas, di kota yang tidak pernah tidur, Ilka berdiri di tepi lubang itu lama, menatap ke bawah, dan ia berdoa kepada api yang tidak pernah padam — bukan untuk dirinya sendiri, tapi untuk anak dari atas yang telah membawa cahayanya ke tempat yang tidak bisa ia ikuti. Api itu tidak menjawab. Api tidak pernah menjawab. Tapi untuk sesaat, nyalanya bergeser — seperti sesuatu yang mendengar.
+Ia terus turun.

@@ -71,7 +71,7 @@ Sorin menatapnya. "Kau akan menunggu?"
 
 Sorin duduk di platform batu itu, di depan the First Seal, dan ia membaca.
 
-Bukan gulungan — ia sudah membaca semuanya di kamar arsip. Ia membaca pintu itu sendiri: tulisan-tulisan yang menyala samar di permukaan obsidian, berjuta-juta garis yang saling menjalin, yang telah menahan sesuatu di baliknya sejak sebelum nama-nama lahir. Ia membaca dengan telapaknya — the Compass menyala pelan, menunjuk ke pintu itu — dan dengan dadanya — tiga garis yang berdenyut mengikuti irama tulisan-tulisan itu, seperti jantung yang belajar berdetak mengikuti jantung yang lain.
+Ia membaca pintu itu sendiri: tulisan-tulisan yang menyala samar di permukaan obsidian, berjuta-juta garis yang saling menjalin, yang telah menahan sesuatu di baliknya sejak sebelum nama-nama lahir. Ia membaca dengan telapaknya — the Compass menyala pelan, menunjuk ke pintu itu — dan dengan dadanya — tiga garis yang berdenyut mengikuti irama tulisan-tulisan itu, seperti jantung yang belajar berdetak mengikuti jantung yang lain.
 
 Dan semakin lama ia membaca, semakin ia mengerti.
 
@@ -85,10 +85,12 @@ Bukan untuk membuka. Bukan untuk menulis ulang. Untuk menjaga.
 
 Ia membuka matanya. Di depannya, the First Seal menyala samar, tenang, seperti sesuatu yang telah menunggu lama untuk diakui. Dan di belakangnya, di tepi bayangan, Ossian menunggu — dengan kesabaran orang yang telah menunggu seratus tahun.
 
+Di sisinya, the Silence Keeper mengangkat papan batunya. Ia tidak bicara — sumpahnya mutlak — tapi tulisannya jelas: *Kunci tidak pernah dimaksudkan untuk menulis ulang — hanya untuk menjaga.* Sorin membaca kalimat itu lama. Bukan perintah. Pengingat dari penjaga kepada penjaga.
+
 Sorin belum siap untuk menjawab. Tapi untuk pertama kalinya, ia tahu pertanyaan apa yang harus ia jawab.
 
 Ia menatap Ossian. "Besok," katanya. "Atau lusa. Aku akan memberitahumu keputusanku ketika aku siap." Ossian mengangguk. "Aku akan di sini, nak. Aku selalu di sini."
 
 Dan di dalam dirinya, pelan, seperti sesuatu yang bangun dari tidur panjang, jawaban itu mulai terbentuk — bukan dari kata-kata, tapi dari semua yang telah ia pelajari: dari the Compass yang menunjuk ke bawah, dari the Sealmark yang bangkit tanpa izin, dari batu yang panas di telapaknya, dari gulungan-gulungan di kamar arsip, dari kata-kata para penulis: *Kunci dimaksudkan untuk menjaga.* Ia belum siap mengucapkannya dengan lantang. Tapi ia tahu ke mana arahnya.
 
-Ia menyentuh batu the First Reach di balik jubahnya — batu yang telah menghangat di dekat pintu ini, yang telah berkedip di dekat glow-grove yang mati. Ia tidak tahu apa artinya. Tapi ia tahu satu hal: batu ini tidak datang kepadanya secara kebetulan. Tidak ada yang datang secara kebetulan — bukan kompas, bukan nama, bukan pintu ini.
+Ia menyentuh batu the First Reach di balik jubahnya — batu yang telah menghangat di dekat glow-grove yang mati, berkedip di Quiet Zone, dan kini panas di dekat pintu ini. Ia tidak tahu apa artinya. Tapi ia tahu satu hal: batu ini tidak datang kepadanya secara kebetulan. Tidak ada yang datang secara kebetulan — bukan kompas, bukan nama, bukan pintu ini.

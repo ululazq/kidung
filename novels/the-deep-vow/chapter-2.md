@@ -31,9 +31,7 @@ Sorin merasakan sesuatu yang dingin merayap di punggungnya. Ia sudah menghadapi 
 
 Sorin menatap mangkuk itu lama, dan di dalam dirinya, ia mencoba menghitung hal-hal yang ia bawa. Cincin segel Veyr — besi tua yang diwariskan dari ayah ke anak, yang telah ia kenakan di gerbang Deepmarch. Batu the First Reach — dingin, abu-abu, dengan Mark pertama yang mati. Surat Idrith — kertas yang sudah lusuh karena terlalu sering dibaca. Tiga garis di dadanya — yang lebih tua dari namanya, yang telah menuntunnya ke bawah sejak sebelum ia tahu apa artinya. Dan di suatu tempat, jauh di dalam, sesuatu yang lain: orang-orang. Tove di langit. Seren di tanah. Maren yang menunggu. Semua orang yang telah ia tinggalkan, dan yang ia bawa ke mana pun ia pergi.
 
-Sorin menatap mangkuk itu lama. Di balik jubahnya, ia bisa merasakan beban-beban yang ia bawa: cincin segel Veyr di jarinya, batu the First Reach di saku jubahnya, surat Idrith yang sudah lusuh, dan — paling berat — tiga garis di dadanya yang telah menuntunnya ke bawah sejak ia lahir.
-
-Ia tidak tahu mana yang paling ia pegang erat. Mungkin itu masalahnya.
+Ia tidak tahu mana yang paling ia pegang erat. Mungkin itu masalahnya. Benda-benda itu bisa hilang satu per satu; orang-orang itu tidak bisa ia letakkan begitu saja. Kalau api meminta yang paling erat, jawabannya mungkin bukan yang ada di sakunya, melainkan nama-nama yang terus ia bawa menuruni setiap tangga.
 
 Ia mengulurkan tangan. Jari-jarinya menyentuh tepi mangkuk tembaga — dan abu itu menyala.
 

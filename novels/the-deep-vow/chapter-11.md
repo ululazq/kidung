@@ -1,5 +1,5 @@
 ---
-title: "Bab 11: The First Seal"
+title: "Bab 11: Ossian"
 chapter: 11
 ---
 
@@ -29,7 +29,7 @@ Sorin menatapnya lama. Di dadanya, tiga garis itu menyala pelan — bukan pering
 
 "Kenapa kau memberiku batu itu?" tanyanya. "Kenapa tidak kau simpan untuk dirimu sendiri?"
 
-"Karena aku tidak butuh lagi," kata Ossian. "Dan kau — kau akan butuh. Di tempat di mana Marks orang terikat tidur, di tempat di mana resonance padam, kau akan butuh sesuatu yang lebih tua dari semua itu." Ia menatap batu itu. "Dan aku benar, kan? Batu itu hangat di dekat glow-grove yang mati. Ia menyala di dekat pintu ini. Ia adalah bagian dari tulisan pertama — dan ia tahu di mana ia berada."
+"Karena aku tidak butuh lagi," kata Ossian. "Dan kau — kau akan butuh. Di tempat di mana Marks orang terikat tidur, di tempat di mana resonance padam, kau akan butuh sesuatu yang lebih tua dari semua itu." Ia menatap batu itu. "Dain mengabarkan glow-grove yang mati di tepi kota. Batu seperti ini selalu menghangat dekat tulisan yang sedang diurai — aku pernah membawanya, jadi aku tahu tandanya. Dan di dekat pintu ini, ia menyala. Ia adalah bagian dari tulisan pertama — dan ia tahu di mana ia berada."
 
 Sorin menatap batu itu. Mark yang mati itu masih menyala di permukaannya — terang, hidup, seperti jantung yang baru saja mulai berdetak lagi — dan di pintu di belakangnya, Marks-marks yang paling dekat menyala lebih terang, seperti sedang menanggapi.
 

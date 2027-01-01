@@ -1,5 +1,5 @@
 ---
-title: "Bab 12: Ossian"
+title: "Bab 12: The First Seal"
 chapter: 12
 ---
 
@@ -53,7 +53,7 @@ Mereka duduk di platform batu itu, di depan the First Seal — dua Unbound, satu
 
 Sorin mendengarkan, dan ia belajar hal-hal yang tidak pernah diajarkan siapa pun kepadanya: bahwa ada kehidupan sebelum the Binding, bahwa ada orang-orang yang tidak pernah terikat, bahwa the Unbound bukan kutukan yang langka — mereka adalah sisa dari cara yang lebih tua. Ia juga belajar hal yang lebih menyakitkan: bahwa Ossian tidak berbicara seperti orang yang membenci dunia — ia berbicara seperti orang yang telah mencintainya terlalu lama, dan telah melihatnya terluka terlalu lama, dan tidak tahan lagi untuk hanya menonton.
 
-"Aku lahir di bawah," kata Ossian. "Di lapis Vow, di antara sekte-sekte, seperti kau lahir di langit di antara tali-temali. Aku tidak pernah terikat — seperti kau, aku lahir kosong, dan orang-orang menyebutku kutukan. Aku tumbuh di the Pale Vow — ordo yang menjaga tangga ini — dan ketika aku dewasa, aku menjadi Vowmaster mereka. Aku menjaga pintu ini selama bertahun-tahun. Aku menyaksikan kebocorannya tumbuh. Aku membaca catatan-catatan the First Reach. Dan aku sampai pada kesimpulan yang sama dengan yang kau dengar dari Dain: segel ini bocor, dan menahan tidak akan menyembuhkan apa pun."
+"Aku lahir di bawah," kata Ossian. "Di lapis Vow, di antara sekte-sekte, seperti kau lahir di langit di antara tali-temali. Aku tidak pernah terikat — seperti kau, aku lahir kosong, dan orang-orang menyebutku kutukan. Aku tumbuh di the Pale Vow — ordo penjaga tangga ini, sebelum ia terpecah — dan ketika aku dewasa, aku menjadi Vowmaster mereka. Ketika aku mengajarkan the Rejoining, pengikutku mempertahankan nama the Pale Vow; yang setia menjaga menjadi the Order of the Deep Vow. Aku menjaga pintu ini selama bertahun-tahun. Aku menyaksikan kebocorannya tumbuh. Aku membaca catatan-catatan the First Reach. Dan aku sampai pada kesimpulan yang sama dengan yang kau dengar dari Dain: segel ini bocor, dan menahan tidak akan menyembuhkan apa pun."
 
 "Tapi kau tidak menulis ulang," kata Sorin. "Kau melepaskan kuncinya."
 

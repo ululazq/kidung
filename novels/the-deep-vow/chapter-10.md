@@ -29,13 +29,15 @@ Quiet Zone. Tumbuh di kaki pintu yang seharusnya menahannya.
 
 Sorin berlutut di depan lingkaran gelap itu, dan ia mengulurkan tangan, hampir menyentuhnya — lalu menariknya kembali. Ia sudah berdiri di dalam Quiet Zone di tangga; ia tahu rasanya. Tapi ini berbeda. Ini bukan tempat di mana Marks tidak bisa lahir — ini tempat di mana Marks sedang diurai, dihapus, dikembalikan menjadi tidak tertulis. Tepi pintu itu — tulisan-tulisan yang paling dekat dengan lingkaran itu — tidak utuh: garis-garisnya putus-putus, redup, seperti kata-kata yang sedang memudar dari halaman. Dan Sorin mengerti, dengan kepastian yang dingin, bahwa ia sedang melihat sesuatu yang tidak seharusnya bisa dilihat siapa pun: pintu yang sedang melemah.
 
-"Kau melihatnya," kata sebuah suara. "Kebocorannya."
+Di lantai, bersandar pada kursi batu di dekat pintu, ada papan batu kecil dengan tulisan air yang masih basah:
 
-Sorin berbalik. Di dekat pintu itu, di kursi batu yang nyaris tidak terlihat di antara bayangan, duduk seorang sosok — jubah abu-abu tua, wajah yang tersembunyi di balik tudung, dan tangan-tangan yang tampak seperti batu. Sosok itu tidak bergerak ketika Sorin mendekat. Ia hanya duduk, menatap pintu itu, seperti orang yang telah duduk di sana selama berabad-abad.
+*Kau melihatnya. Kebocorannya.*
+
+Sorin berbalik. Di kursi batu yang nyaris tidak terlihat di antara bayangan itu duduk seorang sosok — jubah abu-abu tua, wajah yang tersembunyi di balik tudung, dan tangan-tangan yang tampak seperti batu. Sosok itu tidak bergerak ketika Sorin mendekat. Ia hanya duduk, menatap pintu itu, seperti orang yang telah duduk di sana selama berabad-abad.
 
 "Kau the Silence Keeper," kata Sorin. "Penjaga terdalam the Order of the Deep Vow."
 
-Sosok itu tidak menjawab. Ia tidak bisa — di kedalaman ini, di bawah sumpah diam yang paling dalam, bahkan napas pun diatur. Ia mengulurkan tangannya — tangan yang kurus, tua — dan di telapaknya ada sesuatu: papan batu kecil dan sebatang jari batu, seperti milik Warden Kael di atas, tapi lebih tua, lebih usang.
+Sosok itu tidak menjawab dengan suara. Sumpah diam anggota ordo mutlak — ia mendengar, tapi tidak pernah mengucapkan kata. Ia mengulurkan tangannya — tangan yang kurus, tua — dan di telapaknya ada sesuatu: papan batu kecil dan sebatang jari batu, seperti milik Warden Kael di atas, tapi lebih tua, lebih usang.
 
 Ia menulis di papan itu, dan mengulurkannya ke arah Sorin:
 
@@ -50,6 +52,8 @@ Kata-kata itu terasa aneh di mulutnya — aneh, tapi benar. Di Hearthhold, ia ad
 The Silence Keeper menatapnya lama. Lalu ia menulis lagi:
 
 *Maka kau telah tiba di tempat yang tepat. Ini pintunya. Inilah yang kau jaga.*
+
+Di depan pintu itu, Sorin teringat gulungan kecil Emlyn. Ia membukanya di sana, seperti yang diminta arsiparis itu. Tambahan dari tangan para penulis hanya satu baris: *Yang mengunci tidak menulis ulang; yang menulis ulang harus memegang tiga tangan sekaligus.* Ia menggulungnya kembali. Belum jawaban — tapi batas yang jelas.
 
 ---
 
@@ -89,8 +93,6 @@ Sorin berdiri di depan the First Seal, batu yang panas di telapaknya, dan untuk 
 
 Ossian.
 
-Di belakang Sorin, the Silence Keeper duduk di kursi batunya, dan untuk sesaat — hanya sesaat — tangannya berhenti di atas papan batunya. Ia telah menjaga pintu ini selama bertahun-tahun, mungkin puluhan tahun, dan ia telah menyaksikan banyak hal datang dan pergi di gua ini. Tapi dua Unbound — dua gema dari bangsa yang telah pergi — berdiri berhadapan di depan pintu yang mereka jaga... itu adalah sesuatu yang bahkan ia belum pernah saksikan.
-
-Ia tidak menulis apa-apa. Ada hal-hal yang terlalu besar untuk ditulis di batu.
+Di belakang Sorin, the Silence Keeper tetap duduk di kursi batunya. Tangannya berhenti di atas papan batu itu, lalu turun tanpa menulis. Sorin tidak tahu apa yang penjaga itu pikirkan — dan untuk sekali ini, keheningan itu terasa seperti jawaban yang cukup.
 
 Dan di depan pintu itu, dua orang yang tidak terikat — dua gema dari bangsa yang telah pergi — berdiri berhadapan, dan dunia menahan napas.

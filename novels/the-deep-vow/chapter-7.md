@@ -21,15 +21,13 @@ Sorin mundur selangkah. Di telapaknya, the Compass berkedip lagi — dan Sorin m
 
 Tempat yang terlalu dekat dengan diam.
 
-Ia sudah mendengar tentang Quiet Zones — dari gulungan-gulungan di kamar arsip, dari kalimat-kalimat yang ia baca di bible: kantong-kantong di kedalaman tempat Marks tidak bisa lahir sama sekali. Ia tahu mereka ada. Ia tahu mereka tumbuh. Tapi mengetahui tidak sama dengan berdiri di dalamnya — tidak sama dengan merasakan Marks-nya sendiri berkedip seperti lampu yang kehabisan minyak, tidak sama dengan menyaksikan tulisan mati di depan matanya.
+Ia sudah mendengar namanya — Dain menyebut Quiet Zones yang tumbuh, dan Ilka memperingatkan tepi glow-grove yang terlalu dekat dengan diam. Tapi ia belum pernah memasukinya. Mengetahui namanya tidak sama dengan berdiri di dalamnya — tidak sama dengan merasakan Marks-nya sendiri berkedip seperti lampu yang kehabisan minyak, tidak sama dengan menyaksikan tulisan mati di depan matanya.
 
 ---
 
 Ia tidak bisa berhenti di sini. Ia tidak punya pilihan — tangga ini adalah satu-satunya jalan ke bawah, dan Quiet Zone ini membentang di sepanjangnya, sejauh yang bisa ia lihat.
 
-Ia bisa berbalik. Ia bisa kembali ke atas, ke kota yang hangat, ke api yang tidak pernah padam, ke Ilka yang menunggu — dan tidak ada yang akan menyalahkannya. Tidak ada yang memaksanya masuk ke tempat ini. Tapi di telapaknya, the Compass masih menunjuk ke bawah — redup, tapi menunjuk — dan Sorin sudah belajar satu hal selama hidupnya: ketika kompas ini menunjuk, ia tidak pernah salah. Ia menggenggam lilin itu, menarik napas, dan melangkah ke dalam keheningan itu.
-
-Sorin menarik napas, menggenggam lilin itu lebih erat, dan terus berjalan.
+Ia bisa berbalik. Ia bisa kembali ke atas, ke kota yang hangat, ke api yang tidak pernah padam, ke Ilka yang menunggu — dan tidak ada yang akan menyalahkannya. Tidak ada yang memaksanya masuk ke tempat ini. Tapi di telapaknya, the Compass masih menunjuk ke bawah — redup, tapi menunjuk — dan Sorin sudah belajar satu hal selama hidupnya: ketika kompas ini menunjuk, ia tidak pernah salah. Ia menggenggam lilin itu lebih erat, menarik napas, dan melangkah ke dalam keheningan itu.
 
 Setiap langkah terasa berbeda dari langkah-langkah sebelumnya. Di luar Quiet Zone, the Compass adalah teman yang berjalan di sampingnya — tarikan yang menuntun, yang tidak pernah ragu. Di dalam Quiet Zone, ia menjadi sesuatu yang lain: beban. Sorin bisa merasakannya — bukan dengan pikirannya, tapi dengan sesuatu yang lebih dalam — Mark yang menetap di telapaknya berjuang untuk tetap ada, seperti orang yang sedang berenang melawan arus. Dan di dadanya, the Sealmark berdenyut tidak teratur: hangat, dingin, hangat, dingin, seperti jantung yang sedang berdebar tidak menentu.
 
@@ -41,7 +39,7 @@ Sorin tidak tahu apakah Mark-mark itu milik orang-orang yang masih hidup atau su
 
 Ia tidak tahu apakah itu benar — tidak tahu apakah Mark yang hilang berarti bagian dari orang itu juga hilang, atau apakah ia hanya kehilangan tanda yang pernah ada di kulitnya. Tapi ia bisa merasakan sesuatu di dalam dirinya sendiri: the Compass, yang selama ini terasa seperti bagian dari tangannya, kini terasa seperti sesuatu yang terpisah — sesuatu yang bisa diambil, yang bisa dilepaskan, yang bisa dilupakan. Dan untuk sesaat, Sorin merasakan apa yang mungkin dirasakan orang-orang terikat ketika mereka memasuki tempat ini: ketakutan. Bukan takut mati — takut kehilangan siapa mereka.
 
-Ia tidak tahu apakah itu benar. Tapi ia bisa merasakannya — merasakan bahwa tempat ini tidak hanya mengurai Marks; ia mengurai apa yang tertulis, apa yang dipegang, apa yang diingat. Dan ia, yang membawa dua Mark dan satu batu dengan Mark mati di permukaannya, sedang berjalan di tengahnya.
+Tapi ia bisa merasakannya — tempat ini tidak hanya mengurai Marks; ia mengurai apa yang tertulis, apa yang dipegang, apa yang diingat. Dan ia, yang membawa dua Mark dan satu batu dengan Mark mati di permukaannya, sedang berjalan di tengahnya.
 
 Ia tidak tahu berapa lama ia berjalan di dalam Quiet Zone itu. Waktu bergerak aneh di tempat seperti ini — seperti di the Seam, seperti di the Long Stair, tapi lebih dalam, lebih sunyi, seolah-olah tempat ini tidak hanya mengurai tulisan, tapi juga mengurai waktu itu sendiri. Lilinnya meleleh lebih cepat dari yang seharusnya, dan Sorin berhenti menghitung. Yang tersisa hanyalah langkah, napas, dan tarikan di telapaknya — tarikan yang redup, tapi tidak pernah hilang, yang menuntunnya maju melewati keheningan.
 
@@ -78,3 +76,5 @@ Dan di dalam dirinya, untuk pertama kalinya, ia mulai mengerti apa yang mungkin 
 Sorin menatap ke bawah. Di suatu tempat di sana, pintu itu menunggu — dan di baliknya, sesuatu yang sangat tua, yang telah mengurai dunia ini dari dalam sejak sebelum nama-nama lahir.
 
 Ia terus berjalan.
+
+Di belakangnya, bekas Mark yang mati itu tetap kosong. Sorin tidak menoleh lagi. Ada hal-hal yang hanya bisa dilewati dengan terus melangkah, dan ia menyimpan sisa lilinnya untuk jalan yang belum terlihat.

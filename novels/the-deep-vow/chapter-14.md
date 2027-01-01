@@ -3,7 +3,7 @@ title: "Bab 14: The Refusal"
 chapter: 14
 ---
 
-Sorin menemukan jawabannya pada malam ketiga di dasar gua itu — dan jawabannya bukan salah satu dari dua yang ditawarkan Ossian.
+Sorin menemukan jawabannya pada pagi ketiga di dasar gua itu — dan jawabannya bukan salah satu dari dua yang ditawarkan Ossian.
 
 Ia tidak bisa mengatakan tepat kapan jawaban itu terbentuk. Mungkin ketika ia membaca pintu itu untuk kesekian kalinya. Mungkin ketika ia menyaksikan kebocoran itu dan mengerti bahwa menahan bukanlah kekalahan. Mungkin ketika ia mendengar Ossian berbicara tentang menulis ulang dan menyadari bahwa ia tidak bisa membiarkan satu orang — bahkan orang yang tulus — bertaruh dengan dunia orang lain. Yang ia tahu: ketika ia bangun pada pagi ketiga — atau apa pun sebutan waktu di tempat ini — jawaban itu sudah ada di sana, utuh, seperti sesuatu yang telah menunggu lama untuk ditemukan.
 
@@ -27,7 +27,7 @@ Ossian mengerutkan dahi. "Apa?"
 
 Ossian menatapnya lama. "Kau menolak the Rejoining."
 
-"Aku menolak cara itu," kata Sorin. "Kau bilang menahan tidak menyembuhkan. Mungkin kau benar. Tapi menulis ulang — membuka pintu ini, bahkan untuk sesaat, dengan kunci yang tidak dimaksudkan untuk itu — itu bukan operasi. Itu taruhan. Dan kau tidak bertanya kepada siapa pun sebelum bertaruh dengan dunia mereka." Ia menatap Ossian. "Kalau kau benar-benar percaya bahwa the Rejoining adalah satu-satunya jalan, maka kau harus meyakinkan dunia — bukan memutuskan untuk dunia."
+"Aku menolak caramu memutuskannya sendirian," kata Sorin. "Bukan kebenaran soal kebocorannya — caramu mempertaruhkan dunia orang lain tanpa bertanya kepada mereka."
 
 ---
 
@@ -83,4 +83,4 @@ Ia telah menolak the Rejoining. Ia telah memilih jalan ketiga. Dan sekarang — 
 
 Ia tidak tahu apakah ia akan berhasil. Ia tidak tahu apakah dunia akan mendengarkan. Tapi untuk pertama kalinya, ia tidak merasa bahwa ia sedang berjalan sendirian — ia membawa the Sealmark, batu the First Reach, kata-kata para penulis, dan sekarang, di suatu tempat di dalam dirinya, sebuah keyakinan yang tidak bisa ia jelaskan: bahwa jalan ketiga itu ada, bahwa ia bisa ditemukan, bahwa ia layak diperjuangkan.
 
-Ia menatap pintu itu sekali lagi — pintu yang telah ia tolak untuk ditulis ulang, pintu yang akan ia kunci. "Aku akan kembali," bisiknya. "Ketika waktunya tiba."
+Ia menatap pintu itu sekali lagi — pintu yang telah ia tolak untuk ditulis ulang, pintu yang akan ia kunci. "Aku akan kembali," bisiknya. "Ketika waktunya tiba." Malam itu — atau apa pun namanya di dasar gua — ia menyiapkan batu, lilin terakhir untuk berjaga, dan keberanian yang tidak lagi dipinjam dari siapa pun. Besok, kunci itu harus bekerja. Dan untuk pertama kalinya, ia tidak takut pada bunyi kuncinya sendiri.

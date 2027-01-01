@@ -3,7 +3,7 @@ title: "Bab 4: The Pale Whisper Returns"
 chapter: 4
 ---
 
-Vowmaster Dain menemuinya di pasar, pada sore hari kedua, di antara kios-kios lentera.
+Vowmaster Dain menemuinya di pasar, pada sore berikutnya setelah dua hari penantian di kota, di antara kios-kios lentera.
 
 Sorin tidak melihatnya datang. Ia sedang menatap lentera yang dijual seorang pedagang tua — lentera dengan ukiran gelombang di permukaannya — ketika sebuah suara di belakangnya berkata, pelan: "Kau memilih lentera yang bagus, nak. Tapi kau tidak butuh lentera. Kau membawa cahaya sendiri."
 
@@ -23,7 +23,7 @@ Sorin menatapnya. Di pasar yang ramai itu, di antara kios-kios lentera dan orang
 
 Sorin menatapnya. "Kalian menuju ke bawah?"
 
-"Kami sudah lama menuju ke bawah, nak. Sebelum kau lahir. Sebelum trahmu dihapus." Dain menatapnya lama. "The Pale Vow dulunya adalah penjaga bawah — sebelum the Order of the Deep Vow, sebelum the Ember Fane, kami yang menjaga tangga itu dan pintu di bawahnya. Dan kami diusir. Diburu. Dibuang ke tempat yang tidak bisa kami sebut." Ia berhenti. "Karena kami menemukan kebenaran yang tidak ingin didengar siapa pun."
+"Kami sudah lama menuju ke bawah, nak. Sebelum kau lahir. Sebelum trahmu dihapus." Dain menatapnya lama. "Dulu kami satu ordo penjaga bawah: the Pale Vow, yang menjaga tangga itu dan pintu di bawahnya. Ketika Ossian mengajarkan the Rejoining, ordo itu terpecah — pengikutnya mempertahankan nama the Pale Vow, sedangkan yang setia menjaga menamai diri the Order of the Deep Vow dan mengusir kami. Diburu. Dibuang ke tempat yang tidak bisa kami sebut." Ia berhenti. "Karena kami menemukan kebenaran yang tidak ingin didengar siapa pun."
 
 "Kebenaran apa?"
 
@@ -35,7 +35,7 @@ Sorin menatapnya lama. Kata-kata itu — kata-kata yang sama yang diucapkan peng
 
 Mereka berjalan ke tepi kota, ke tempat yang lebih sepi, dan Dain berbicara — pelan, tenang, seperti orang yang sudah mengucapkan kata-kata ini ribuan kali.
 
-"The dunia ini dulu satu," kata Dain. "Satu daratan, satu langit, satu tanah di bawah kaki. Lalu the Sundering merobeknya menjadi tiga — langit, tanah, dan akar — dan kalian menyebutnya segel. Kalian menyebutnya pengorbanan. Kalian menyebutnya damai." Ia berhenti. "Tapi luka tidak menjadi damai hanya karena kau menamainya damai, nak. Luka tetap luka. Dan luka yang tidak dirawat akan terus berdarah."
+"Dunia ini dulu satu," kata Dain. "Satu daratan, satu langit, satu tanah di bawah kaki. Lalu the Sundering merobeknya menjadi tiga — langit, tanah, dan akar — dan kalian menyebutnya segel. Kalian menyebutnya pengorbanan. Kalian menyebutnya damai." Ia berhenti. "Tapi luka tidak menjadi damai hanya karena kau menamainya damai, nak. Luka tetap luka. Dan luka yang tidak dirawat akan terus berdarah."
 
 "Aku sudah mendengar ini," kata Sorin. "Dari orang-orang yang percaya pada the Rejoining."
 
@@ -51,15 +51,14 @@ Sorin diam. Ia tidak bisa membantah — ia telah melihat glow-grove yang mati, t
 
 Sorin merasakan dingin di punggungnya. "Aku."
 
-"Kau." Dain menatapnya lama. "Kau adalah kunci the First Seal, Sorin Veyr. Kau satu-satunya yang bisa menulis ulang pintu itu. Dan di bawah, di dasar tangga, ada orang yang sudah menunggu lama untuk bertemu denganmu."
+"Kau." Dain menatapnya lama. "Kau adalah kunci the First Seal, Sorin Veyr. Kau satu-satunya yang bisa menulis ulang pintu itu. Dan di bawah, di dasar tangga, Ossian sudah menunggu lama untuk bertemu denganmu."
 
 "Aku tidak akan menulis ulang apa pun," kata Sorin. "Aku tidak tahu apa-apa tentang menulis ulang. Aku hanya tahu cara menjaga."
 
 "Menjaga," ulang Dain, dan untuk sesaat, kata itu terdengar aneh di mulutnya — seperti kata yang sudah lama tidak ia ucapkan. "Kami juga pernah menjaga, nak. Kami menjaga tangga ini selama berabad-abad — sebelum ordo-ordo lain lahir, sebelum kota ini ada, kami yang berjalan di bawah dan menjaga pintu itu. Dan apa yang kami dapatkan? Dibuang. Diburu. Disebut pengkhianat oleh orang-orang yang tidak pernah melihat apa yang kami lihat." Ia menatap Sorin. "Menjaga itu indah, nak — sampai kau menyadari bahwa yang kau jaga sedang mati di tanganmu."
 
-"Siapa?"
-
-Dain tersenyum — senyum yang penuh dengan hal-hal yang tidak bisa diucapkan. "Kau akan tahu, nak. Kalau kau benar-benar turun." Ia berbalik, mulai berjalan pergi. "Tapi ingat satu hal: the Order of the Deep Vow tidak akan membiarkan kunci turun sendirian. Mereka takut pada apa yang kau bawa — dan orang yang takut selalu membangun tembok." Ia berhenti, tidak menoleh. "Kalau tembok itu menutup di depanmu, cari kami. Kami tahu jalan ke bawah yang tidak mereka jaga."
+"Ossian siapa?"
+Dain tersenyum — senyum yang penuh dengan hal-hal yang tidak bisa diucapkan. "Pemimpin kami. Vowmaster tertua the Pale Vow. Kau akan tahu lebih banyak, nak, kalau kau benar-benar turun." Ia berbalik, mulai berjalan pergi. "Tapi ingat satu hal: the Order of the Deep Vow tidak akan membiarkan kunci turun sendirian. Mereka takut pada apa yang kau bawa — dan orang yang takut selalu membangun tembok." Ia berhenti, tidak menoleh. "Kalau tembok itu menutup di depanmu, cari kami. Kami tahu jalan ke bawah yang tidak mereka jaga."
 
 Dain berjalan pergi, bergabung dengan kerumunan pasar, dan sebelum Sorin sempat bertanya lagi, ia sudah hilang — seperti orang yang tidak pernah benar-benar ada.
 
@@ -67,11 +66,11 @@ Dain berjalan pergi, bergabung dengan kerumunan pasar, dan sebelum Sorin sempat 
 
 Sorin berdiri di tepi kota itu lama, menatap tempat Dain menghilang, dan ia mencoba menenangkan detak jantungnya.
 
-Ia tidak tahu harus percaya pada apa. Kata-kata Dain masuk akal — terlalu masuk akal. Ia telah melihat glow-grove yang mati. Ia telah menyentuh batang yang Mark-nya diurai. Ia telah berdiri di tepi Quiet Zone dan merasakan resonance-nya sendiri goyah. Kebocoran itu nyata — ia tidak bisa membantahnya. Tapi di balik kata-kata yang masuk akal itu, ada sesuatu yang lain: ajakan. Ajakan untuk percaya, untuk mengikuti, untuk membuka pintu yang telah ditutup sejak sebelum nama-nama lahir. Dan Sorin, yang sepanjang hidupnya belajar bahwa pintu yang ditutup biasanya ditutup karena suatu alasan, tidak bisa membiarkan ajakan itu menjawab untuknya.
+Ia tidak tahu harus percaya pada apa. Kata-kata Dain masuk akal — terlalu masuk akal. Ia telah melihat glow-grove yang mati. Ia telah menyentuh batang yang Mark-nya diurai. Ia telah berdiri di tepi glow-grove yang mati dan merasakan ketiadaan yang mengurai tulisan di sana. Kebocoran itu nyata — ia tidak bisa membantahnya. Tapi di balik kata-kata yang masuk akal itu, ada sesuatu yang lain: ajakan. Ajakan untuk percaya, untuk mengikuti, untuk membuka pintu yang telah ditutup sejak sebelum nama-nama lahir. Dan Sorin, yang sepanjang hidupnya belajar bahwa pintu yang ditutup biasanya ditutup karena suatu alasan, tidak bisa membiarkan ajakan itu menjawab untuknya.
 
 *The Rejoining.* Kata yang ia dengar pertama kali dari pengkhotbah di Heartland — pengkhotbah yang berkhotbah tentang dunia yang dirobek, yang melihatnya dan tersenyum, yang berkata *"Dia menunggumu di bawah."* Sekarang kata itu datang lagi, dari Vowmaster the Pale Vow, dengan undangan yang lebih jelas: *di dasar tangga, ada orang yang sudah menunggu lama.*
 
-Ossian. Nama yang tidak pernah ia dengar diucapkan, tapi yang ia rasakan di balik setiap bayangan — di balik peziarah pucat yang memberinya batu, di balik pengkhotbah yang berkhotbah tentang dunia yang dirobek, di balik batu dengan Mark pertama yang mati. Seseorang yang Unbound, seperti dia. Seseorang yang tahu namanya sebelum ia sendiri tahu. Seseorang yang menunggu di bawah.
+Ossian. Nama yang baru saja diucapkan Dain, tapi yang kini ia rasakan di balik setiap bayangan — di balik peziarah pucat yang memberinya batu, di balik pengkhotbah yang berkhotbah tentang dunia yang dirobek, di balik batu dengan Mark pertama yang mati. Seseorang yang Unbound, seperti dia. Seseorang yang tahu namanya sebelum ia sendiri tahu. Seseorang yang menunggu di bawah.
 
 Dan sekarang Dain menawarkan kepadanya: *cari kami. Kami tahu jalan ke bawah yang tidak mereka jaga.*
 
