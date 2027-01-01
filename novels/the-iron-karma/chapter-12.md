@@ -5,7 +5,7 @@ chapter: 12
 
 Fajar belum sepenuhnya menyingsing di atas perlintasan rel Stasiun 13 ketika deru helikopter tempur dan asap hitam roket membakar langit Kota Tua. Cahaya pagi yang pucat tertutup oleh gulungan asap tebal yang membumbung tinggi dari gardu-gardu listrik yang dihantam tembakan. Udara di perlintasan rel berbau minyak trafo terbakar, mesiu pekat, dan bau seng panas yang membara.
 
-Hanya dua jam setelah dokumen rahasia *Proyek Ekstraksi Karma* tersebar luas di seluruh terminal publik Jakarta, Faksi JagadBumi melancarkan penyerbuan balasan habis-habisan dengan mengerahkan seluruh kekuatan militer mereka. Tiga truk lapis baja hitam mendobrak pagar perlintasan Stasiun 13, disusul oleh belasan prajurit berzirah Exoskeleton Berat yang dipimpin langsung oleh Komandan Vane.
+Menjelang fajar, beberapa jam setelah dokumen rahasia *Proyek Ekstraksi Karma* tersebar luas di seluruh terminal publik Jakarta, Faksi JagadBumi melancarkan penyerbuan balasan habis-habisan dengan mengerahkan seluruh kekuatan militer mereka. Semalam, di basemen dua, sentuhan *Karma Trace* Bagas memang sempat memaksa katup pembuangan zirah Vane terbuka dan mematikan medan pelindungnya beberapa detik — cukup untuk Bagas meloloskan diri lewat saluran ventilasi dan kembali ke bengkel, tetapi tidak cukup untuk melumpuhkan zirah itu selamanya. Vane memulihkan pendorongnya sebelum fajar, dan kini ia datang membalas. Tiga truk lapis baja hitam mendobrak pagar perlintasan Stasiun 13, disusul oleh belasan prajurit berzirah Exoskeleton Berat yang dipimpin langsung oleh Komandan Vane.
 
 *BOOOOOOOOM!*
 
@@ -59,7 +59,7 @@ Dimas terduduk di tangga semen yang dingin, menangis sesenggukan memegangi dadan
 
 Bagas berdiri kaku di kegelapan lorong rel bawah tanah yang dingin, lembap, dan sepi. Air mata panas membasahi pipinya yang bernoda jelaga hitam. Untuk pertama kalinya sejak menerima relik gaib ini, Bagas merasakan kehampaan dan rasa sakit yang jauh lebih menusuk daripada *cellular necrosis*.
 
-Tiga tahun lalu, saat cedera lutut menghentikan langkahnya di matras wushu, Bagas merasa hidupnya telah berakhir dan menjadi sampah terbuang. Pak Seno adalah orang yang menerimanya di bengkel ini, mengajarinya cara menghagut luka, dan mengangkatnya menjadi seorang pelindung. Pak Seno bukan sekadar mentor mekanik; dia adalah sosok ayah yang mengembalikan arah hidup Bagas dari kegelapan. Kini, sekutu terdekat dan gurunya itu telah gugur di depan matanya sendiri demi memberinya waktu meloloskan diri.
+Tiga tahun lalu, saat cedera lutut menghentikan langkahnya di matras wushu, Bagas merasa hidupnya telah berakhir dan menjadi sampah terbuang. Pak Seno adalah orang yang menerimanya di bengkel ini, mengajarinya cara menanggung luka, dan mengangkatnya menjadi seorang pelindung. Pak Seno bukan sekadar mentor mekanik; dia adalah sosok ayah yang mengembalikan arah hidup Bagas dari kegelapan. Kini, sekutu terdekat dan gurunya itu telah gugur di depan matanya sendiri demi memberinya waktu meloloskan diri.
 
 ---
 
@@ -73,7 +73,7 @@ Bagas merogoh gulungan peta kertas kulit tua yang diberikan Pak Seno sebelum pen
 
 "Kita tidak akan melarikan diri lagi, Dimas," kata Bagas, suaranya mendadak berubah menjadi sangat tenang, dalam, dan tajam bagaikan besi yang baru saja disepuh di dalam pijar tempa. "Pak Seno gugur untuk memberi kita kesempatan terakhir ini. Kalau kita lari sekarang, pengorbanan Beliau akan sia-sia. Kita harus menyelesaikan apa yang belum selesai."
 
-"Maksud lu... kita bakal serbu markas utama JagadBumi di Sektor 1?" tanya Dimas, suaranya bergetar antara cemas dan tekad yang menyala.
+"Maksud lu... kita bakal serbu reaktor mereka di Sektor 1?" tanya Dimas, suaranya bergetar antara cemas dan tekad yang menyala.
 
 "Ya," jawab Bagas tegas seraya mengepalkan jemari lengan besinya *Astra Besi*. "Reaktor *Godframe* di bawah tanah Sektor 1 harus dihancurkan sebelum purnama berakhir. Kita akan menyelesaikan apa yang telah dimulai oleh Pak Seno dan para penempa Sangha. Tidak ada lagi jalan mundur bagi kita. Kita akan meruntuhkan Lupa Corp dan JagadBumi sampai akar-akarnya."
 

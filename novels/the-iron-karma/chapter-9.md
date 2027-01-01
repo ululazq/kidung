@@ -5,7 +5,7 @@ chapter: 9
 
 Dini hari pukul empat, hujan gerimis yang mengguyur Kota Tua perlahan-lahan reda, menyisakan hawa dingin yang lembap dan meresap ke dalam celah-celah dinding basemen bengkel Pak Seno. Asap hitam pekat dari ledakan menara Stasiun 13 di kejauhan masih tertiup angin malam melintasi perlintasan rel, membawa bau ozon, belerang, dan karet terbakar hingga ke ruang persembunyian mereka. Udara di dalam ruang belakang terasa hangat oleh uap teh tubruk dan aroma minyak trafo tua.
 
-Bagas duduk di atas bale kayu jati di ruang belakang bengkel, memandangi lengan kanan besinya yang kaku dan terbakar. Kulit di sekitar pergelangan kakinya tampak keabu-abuan akibat trauma *cellular necrosis*, urat-urat darahnya mengeras bagai kawat, dan pelat *Astra Besi* terasa amat berat di tangannya. Setiap kali ia mencoba menggerakkan ibu jarinya, rasa ngilu yang tajam menusuk dari siku hingga ke belikat.
+Bagas duduk di atas bale kayu jati di ruang belakang bengkel, memandangi lengan kanan besinya yang kaku dan terbakar. Kulit di sekitar pergelangan tangannya tampak keabu-abuan akibat trauma *cellular necrosis*, urat-urat darahnya mengeras bagai kawat, dan pelat *Astra Besi* terasa amat berat di tangannya. Setiap kali ia mencoba menggerakkan ibu jarinya, rasa ngilu yang tajam menusuk dari siku hingga ke belikat.
 
 Dimas mengompres keningnya yang lebam dengan kain kassa basah, sementara Pak Seno sibuk menyiapkan cairan antiseptik herbal dan alat pemindai frekuensi kuno di atas meja kerja.
 
@@ -45,7 +45,7 @@ Bagas menatap pelindung tembaga itu dengan takjub. Pendaran hangat dari sigil pe
 
 Pak Seno mengangkat pelindung tembaga itu dari dalam peti dengan kedua tangannya yang gemetar.
 
-"Dua hari lalu kau cuma seorang kurir *Midnight Runner* yang terdesak uang obat ibu," lanjut Pak Seno seraya melangkah mendekati Bagas. "Malam ini, di depan kehancuran menara Stasiun 13, kau telah membuktikan bahwa kau bertarung bukan demi amarah atau uang, melainkan demi melindungi ingatan orang-orang kecil. Kau sudah pantas menerima warisan ini, Bagas."
+"Baru kemarin lusa kau cuma seorang kurir *Midnight Runner* yang terdesak uang obat ibu," lanjut Pak Seno seraya melangkah mendekati Bagas. "Malam ini, di depan kehancuran menara Stasiun 13, kau telah membuktikan bahwa kau bertarung bukan demi amarah atau uang, melainkan demi melindungi ingatan orang-orang kecil. Kau sudah pantas menerima warisan ini, Bagas."
 
 Pak Seno mendekatkan modul *Regulator Tembaga Sejati* ke bahu dan tulang belikat kanan Bagas.
 
@@ -53,9 +53,9 @@ Pak Seno mendekatkan modul *Regulator Tembaga Sejati* ke bahu dan tulang belikat
 
 Tiga pin tembaga mikro di bawah modul meluncur presisi menembus celah pelat *Astra Besi*, menyatu langsung dengan simpul sirkuit saraf di bahu Bagas!
 
-Sensasi hangat luar biasa mendadak menyembur mengalir dari bahunya menuju pergelangan tangan kanannya. Rasa sakit membakar akibat *cellular necrosis* surut seketika, urat-urat darahnya yang kaku melunak kembali, dan pendaran garis keemasan di pelat *Astra Besi* menyala jernih dan harmonis!
+Sensasi hangat luar biasa mendadak menyembur mengalir dari bahunya menuju pergelangan tangan kanannya. Rasa sakit membakar akibat *cellular necrosis* mereda jauh — tidak hilang, dan jaringan yang sudah rusak tidak pulih seketika, tetapi arus baliknya kini teredam sebelum membakar lebih dalam. Urat-urat darahnya yang kaku melunak kembali, dan pendaran garis keemasan di pelat *Astra Besi* menyala jernih dan harmonis!
 
-Bagas mengepalkan jemari besi tangan kanannya, merasakan denial dan denyutan kekuatan murni yang mengalir utuh tanpa rasa sakit sedikit pun.
+Bagas mengepalkan jemari besi tangan kanannya, merasakan denyutan kekuatan murni yang mengalir jauh lebih terkendali.
 
 Pak Seno tersenyum puas, lalu merogoh laci peti dan mengeluarkan sebuah gulungan peta kertas kulit tua yang memuat skema internal Markas Utama Faksi JagadBumi.
 
@@ -73,7 +73,7 @@ Dimas melangkah mendekati mereka dari tangga palka, matanya memandangi modul tem
 
 "Ini bukan sekadar teknologi mekanis biasa," ujar Pak Seno pelan, suaranya sarat akan penghormatan pada sejarah panjang para pendahulunya. "Ini adalah selarasnya kehendak manusia dengan materi besi. Ketika seorang penempa mengikatkan jiwanya pada tugas pelindung, relik ini tidak lagi menjadi beban kinetik yang merusak tubuh, melainkan perpanjangan alami dari lengannya sendiri."
 
-Bagas menatap pendaran keemasan yang mengalir di sepanjang pelat *Astra Besi* hingga ke bahunya. Rasa sakit membakar dan ancaman *cellular necrosis* yang sebelumnya menghantuinya kini telah diredam penuh oleh *Regulator Tembaga Sejati*. Untuk pertama kalinya sejak peti D3 pecah di Dermaga 4, Bagas merasakan keseimbangan murni antara kekuatan kinetik besi dan aliran darah di dalam tubuhnya.
+Bagas menatap pendaran keemasan yang mengalir di sepanjang pelat *Astra Besi* hingga ke bahunya. Rasa sakit membakar dan ancaman *cellular necrosis* yang sebelumnya menghantuinya kini telah diredam oleh *Regulator Tembaga Sejati* — bukan disembuhkan, tetapi cukup terkendali untuk bertarung. Untuk pertama kalinya sejak peti D3 pecah di Dermaga 4, Bagas merasakan keseimbangan murni antara kekuatan kinetik besi dan aliran darah di dalam tubuhnya.
 
 "Kita akan menyusun strategi penyerbuan ke markas utama," kata Bagas, suaranya tenang, tajam, dan mantap. "Komandan Vane dan Lupa Corp berpikir mereka bisa menghapus ingatan Kota Tua besok malam saat purnama. Tapi kita akan membawa pertarungan ini langsung ke pusat kekuatan mereka sebelum mereka sempat mengaktifkan reaktor."
 
@@ -81,7 +81,7 @@ Bagas menatap pendaran keemasan yang mengalir di sepanjang pelat *Astra Besi* hi
 
 "Aku akan menyiapkan modul dekoder tambahan untuk menembus pintu laboratorium utama mereka," tambah Pak Seno seraya mengumpulkan perkakas temponya dari meja. "Kita tidak boleh memberi Komandan Vane kesempatan untuk merekonstruksi menara cadangan di Sektor 2."
 
-"Bagus," pangkas Bagas dengan tegas. "Kita selesaikan ancaman Lupa Corp dan JagadBumi malam ini juga sampai tuntas tanpa ada yang tersisa."
+"Bagus," pangkas Bagas dengan tegas. "Kita selesaikan ancaman Lupa Corp dan JagadBumi besok malam juga sampai tuntas tanpa ada yang tersisa."
 
 Pak Seno mengangguk setuju dengan raut wajah bangga, meletakkan kunci kuningan tuanya kembali ke lehernya. "Istirahatlah beberapa jam untuk memulihkan staminamu, Bagas. Besok malam, fajar baru bagi Kota Tua akan ditentukan di bawah tanah Jakarta."
 

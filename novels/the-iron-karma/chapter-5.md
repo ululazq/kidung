@@ -9,11 +9,11 @@ Di dalam ruang belakang bengkel yang remang-remang, Dimas duduk di atas bale kay
 
 "Tadi malam gue bener-bener mikir bakal mati dibedah di Dermaga 2, Gas," kata Dimas pelan, suaranya serak saat memandang Bagas yang sedang merapikan tali kargo di tasnya. "Waktu Komandan Vane ngangkat meriam pneumatik berat itu ke muka gue... gue mikir lu berdua bakal hancur di dalam gudang kontainer."
 
-"Siswa penempa tua di sampingmu ini yang ngasih tahu jalan masuk lewat ventilasi atap," jawab Bagas seraya menunjuk Pak Seno dengan dagunya.
+"Si penempa tua di sampingmu ini yang ngasih tahu jalan masuk lewat ventilasi atap," jawab Bagas seraya menunjuk Pak Seno dengan dagunya.
 
 Pak Seno yang sedang menyolder sirkuit decoder di meja kerja hanya bergumam pelan tanpa memalingkan wajah tuanya dari papan sirkuit. "Kalau kau tidak melompat tepat waktu dari atap ventilasi itu, kalian berdua sudah jadi bangkai tanpa identitas di dalam kontainer besi."
 
-Dimas menyesap teh hangatnya pelan-pelan, lalu menatap Bagas dengan raut wajah sangat cemas. "Gue udah kirim pesan suara terenkripsi ke lima belas kurir *Midnight Runner* di rute barat dan selatan. Gue suruh mereka sembunyi di safehouse dan matikan aplikasi panggil sementara waktu. Faksi JagadBumi udah masang barikade pemindai sinyal magnetik di setiap titik stasiun."
+Dimas menyesap teh hangatnya pelan-pelan, lalu menatap Bagas dengan raut wajah sangat cemas. "Sebelum ditangkap semalam, gue sempat kirim pesan suara terenkripsi ke lima belas kurir *Midnight Runner* di rute barat dan selatan. Gue suruh mereka sembunyi di safehouse dan matikan aplikasi panggil sementara waktu. Faksi JagadBumi udah masang barikade pemindai sinyal magnetik di setiap titik stasiun."
 
 "Bagus," kata Bagas, suaranya tenang dan tegas. "Tetap tinggal di bengkel ini sampai luka di bahumu sembuh total, Dimas. Jangan pernah menyalakan radio panggil analog milikmu lagi sebelum sinyal mereka benar-benar bersih."
 
@@ -37,7 +37,7 @@ Ini adalah ruang tempa rahasia peninggalan era *Penempa Sangha* yang dibangun be
 
 Pak Seno berjalan ke arah tumpukan lempengan baja sasis kereta tua, mengambil sepotong lempengan baja tebal lima sentimeter yang sangat berat, lalu memasangnya kaku di atas catok besi anvil utama.
 
-"Tadi malam kau berhasil menyelamatkan nyawa Dimas di Dermaga 2," kata Pak Seno seraya menunjuk lempengan baja tebal itu dengan telunjuknya. "Tapi kau hampir mati tersungkur karena *cellular necrosis* di bahumu sendiri. Kau tahu kenapa?"
+"Tadi malam kau berhasil menyelamatkan nyawa Dimas di Dermaga 2," kata Pak Seno seraya menunjuk lempengan baja tebal itu dengan telunjuknya. "Tapi kau hampir mati tersungkur karena *cellular necrosis* di lengan kananmu sendiri. Kau tahu kenapa?"
 
 Bagas meraba lengan besinya yang terasa dingin di permukaan. "Pukulan *Vajra Strike* dari atap ventilasi tadi malam menyedot terlalu banyak cadangan energi biologis dan kalori dari dalam dadaku."
 

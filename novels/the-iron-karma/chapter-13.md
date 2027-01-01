@@ -31,7 +31,7 @@ Dimas duduk di sampingnya di atas tanggul semen, mematikan senter taktisnya seje
 
 "Pak Seno tidak pernah melihatku sebagai orang cacat," lanjut Bagas, matanya menatap pendaran keemasan redup di pelat besinya. "Beliau melihat luka ini sebagai titik pijak keberanian. Beliau mengajariku bahwa besi yang paling kuat adalah besi yang pernah ditempa dan dilipat berulang kali di dalam pijar api. Kekuatan sejati lahir bukan dari fisik yang utuh, melainkan dari kehendak yang tak patah di tengah penderitaan. Luka ini adalah bagian dari takdir yang menempaku."
 
-Bagas memejamkan matanya rapat-rapt, menarik napas dalam-dalam menyerap dinginnya udara terowongan bawah tanah. Ia melepaskan seluruh rasa benci, penyangkalan, dan penderitaan batin yang selama ini membelenggu pikirannya. Ia menerima lututnya yang cedera, menerima perjalanan hidupnya yang retak, dan menerima *Astra Besi* bukan sebagai beban penderitaan, melainkan sebagai karma dan amanat suci untuk melindungi sesama warga Kota Tua.
+Bagas memejamkan matanya rapat-rapat, menarik napas dalam-dalam menyerap dinginnya udara terowongan bawah tanah. Ia melepaskan seluruh rasa benci, penyangkalan, dan penderitaan batin yang selama ini membelenggu pikirannya. Ia menerima lututnya yang cedera, menerima perjalanan hidupnya yang retak, dan menerima *Astra Besi* bukan sebagai beban penderitaan, melainkan sebagai karma dan amanat suci untuk melindungi sesama warga Kota Tua.
 
 ---
 
@@ -41,11 +41,11 @@ Seketika itu juga, sesuatu yang luar biasa terjadi di dalam sirkuit relik.
 
 Modul *Regulator Tembaga Sejati* di bahu kanan Bagas melepaskan pendaran sinar keemasan murni yang sangat terang, hangat, dan menenangkan! Sinar itu mengalir deras menyusuri setiap sirkuit kuningan *Astra Besi*, menyatu secara harmonis dengan denyut nadi dan aliran darah di sepanjang lengan kanan Bagas!
 
-Rasa nyeri menusuk di lutut kanannya perlahan-lahan mereda dan hilang total, digantikan oleh sensasi hangat yang menjalar tenang ke seluruh persendian kakinya. Gelombang kinetik relik tidak lagi saling berbenturan kasar di dalam ototnya, melainkan mengalir selaras dalam irama napas wushu yang sempurna. Aliran energi kinetik itu menyelimuti seluruh tubuhnya bagaikan pelindung yang tak kasat mata. Rasa percaya diri dan ketenangan batin yang murni meresap ke dalam jiwanya.
+Rasa nyeri menusuk di lutut kanannya perlahan-lahan mereda — lutut itu tetap lutut yang cedera, ligamennya tidak pulih, tetapi gelombang kinetik relik yang selaras kini menopang langkahnya seperti penyangga dari dalam, digantikan oleh sensasi hangat yang menjalar tenang ke seluruh persendian kakinya. Gelombang kinetik relik tidak lagi saling berbenturan kasar di dalam ototnya, melainkan mengalir selaras dalam irama napas wushu yang sempurna. Aliran energi kinetik itu menyelimuti seluruh tubuhnya bagaikan pelindung yang tak kasat mata. Rasa percaya diri dan ketenangan batin yang murni meresap ke dalam jiwanya.
 
 Bagas membuka matanya. Pandangannya kini jernih, tajam, dan terang benderang di kegelapan malam terowongan.
 
-Ia berdiri tegak di atas lantai bata tanpa sedikit pun goyah atau gemetar di lutut kanannya. Tubuhnya terasa lebih ringan dan utuh daripada sebelumnya.
+Ia berdiri tegak di atas lantai bata, lutut kanannya masih berdenyut tetapi tidak lagi mengunci langkahnya. Tubuhnya terasa lebih ringan daripada sebelumnya — bukan utuh, melainkan berdamai dengan retaknya.
 
 "Gas... lengan dan bahu lu..." bisik Dimas terperangah menatap pendaran keemasan harmonis yang membungkus seluruh tubuh Bagas di kegelapan.
 

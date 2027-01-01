@@ -14,7 +14,7 @@ Bagas (26), mantan atlet wushu yang cedera, secara tak sengaja menerima relik ga
 | Akhir Babak I | 4 | Bagas memutuskan tidak menyerahkan Astra Besi dan bergabung dengan Pak Seno |
 | Titik tengah | 8 | Pertempuran Stasiun 13; Bagas menemukan Faksi JagadBumi mendanai Lupa Corp |
 | Titik terendah | 12 | Pak Seno gugur melindungi bengkel; Bagas menderita *cellular necrosis* parah |
-| Klimaks | 14 | Penyerbuan Markas JagadBumi; Bagas menguasai harmoni penuh Astra Besi |
+| Klimaks | 14 | Penyerbuan Reaktor Godframe Sektor 1; Bagas menguasai harmoni penuh Astra Besi |
 | Resolusi | 15 | Aset JagadBumi dibekukan; Bagas mendirikan stasiun kurir perlawanan baru |
 
 ## Arc protagonis
@@ -38,11 +38,11 @@ Bagas (26), mantan atlet wushu yang cedera, secara tak sengaja menerima relik ga
 | 5 | Bagas | 2 (GCD, GCD) | Latihan mengendalikan Karma Trace → pengguna liar jadi petarung terstruktur | selesai |
 | 6 | Bagas | 2 (GCD, RDD) | Pengadangan konvoi JagadBumi → bertahan jadi menyerang | selesai |
 | 7 | Bagas | 2 (RDD, GCD) | Rahasia laboratorium Lupa Corp terungkap → konflik lokal jadi ancaman kota | selesai |
-| 8 | Bagas | 3 (GCD, GCD, RDD) | Sabotase Stasiun 13 → menang taktis tapi tubuh mengalami *cellular necrosis* pertama | selesai |
+| 8 | Bagas | 3 (GCD, GCD, RDD) | Sabotase menara Stasiun 13 → menang taktis tapi tubuh mengalami *cellular necrosis* berat | selesai |
 | 9 | Bagas | 2 (GCD, RDD) | Pak Seno menyerahkan Regulator Tembaga → pengguna tunggal jadi bagian dari garis penempa | selesai |
-| 10 | Bagas | 2 (GCD, GCD) | Penyusupan ke menara komunikasi JagadBumi → informasi terselubung jadi dokumen terbuka | selesai |
+| 10 | Bagas | 2 (GCD, GCD) | Penyusupan ke server Markas Utama JagadBumi Sektor 3 → informasi terselubung jadi dokumen terbuka | selesai |
 | 11 | Bagas | 2 (GCD, RDD) | Komandan Vane mengaktifkan zirah Exoskeleton Berat → musuh biasa jadi ancaman mesin pembunuh | selesai |
 | 12 | Bagas | 2 (RDD, GCD) | Bengkel Pak Seno diserang; Pak Seno gugur → sekutu terdekat gugur, Bagas sendirian | selesai |
 | 13 | Bagas | 2 (GCD, RDD) | Bagas menerima penderitaan kakinya dan harmoni relik → meratapi luka jadi menerima karma | selesai |
-| 14 | Bagas | 3 (GCD, GCD, RDD) | Penyerbuan Markas JagadBumi & duel Komandan Vane → pertarungan hidup mati | selesai |
+| 14 | Bagas | 3 (GCD, GCD, RDD) | Penyerbuan Reaktor Godframe Sektor 1 & duel Komandan Vane → pertarungan hidup mati | selesai |
 | 15 | Bagas | 2 (RDD, GCD) | Pemulihan kota & peresmian Midnight Runner baru → korban terbuang jadi pelindung malam | selesai |

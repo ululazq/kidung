@@ -31,7 +31,7 @@ Dimas meludah ke tanah lumpur di bawah kursinya, ludahnya bercampur darah kental
 
 Komandan Vane menekan tombol panggil di pinggir alat pemindainya. *BZZZT!* "Tim Dua, perketat penjagaan di sepanjang perlintasan rel luar Stasiun 13. Sinyal magnetik *Astra Besi* terdeteksi merambat mendekati sektor dermaga ini."
 
-Di atas balok atap seng, Bagas menarik napas dalam-dalam. Petunjuk Pak Seno benar—Faksi JagadBumi tidak pernah bermaksud membebaskan Dimas secara adil. Di empat sudut bawah gudang, Bagas melihat dua prajurit lain bersiap di balik tumpukan kontainer baja dengan membawa alat pemotong laser biometrik yang biasa digunakan untuk membedah zirah keras dan mengekstrak logam dari jaringan daging. Kalau ia melangkah masuk dari gerbang utama seperti yang diminta Komandan Vane, ia akan langsung dikepung oleh tembakan granat dan pemotong laser dari empat arah.
+Di atas balok atap seng, Bagas menarik napas dalam-dalam. Petunjuk Pak Seno benar—Faksi JagadBumi tidak pernah bermaksud membebaskan Dimas secara adil. Di dua sudut bawah gudang, Bagas melihat dua prajurit lain bersiap di balik tumpukan kontainer baja dengan membawa alat pemotong laser biometrik yang biasa digunakan untuk membedah zirah keras dan mengekstrak logam dari jaringan daging. Kalau ia melangkah masuk dari gerbang utama seperti yang diminta Komandan Vane, ia akan langsung dikepung oleh tembakan granat dan pemotong laser dari empat arah.
 
 Ia tidak punya waktu lagi untuk menimbang-nimbang risiko harga kinetik *Astra Besi*.
 
@@ -117,4 +117,4 @@ Komandan Vane menyempitkan pandangannya di balik visor helm bertutup penuh, lalu
 
 *BOOOOOOOOOOM!*
 
-Tembakan gelombang pneumatik raksasa meledak membelah udara gudang, dan Bagas menyambutnya dengan lompatan lurus menerobos kobaran uap panas demi membuka jalurnya sendiri sebagai petarung sejati yang tidak lagi melarikan diri.
+Tembakan gelombang pneumatik raksasa meledak membelah udara gudang. Bagas tidak menyambutnya dengan dada terbuka: ia menjatuhkan diri menyamping, dan gelombang itu menghantam tumpukan kontainer di belakangnya sampai runtuh menutup jalur antara dirinya dan Komandan Vane. Dua prajurit pemotong laser yang hendak mengejarnya terpaksa mundur dari reruntuhan yang masih bergetar. Di celah asap itu Bagas menyelinap keluar lewat lorong kontainer timur, menyusul Dimas yang sudah menyalakan sepeda motor Pak Seno di balik pagar perlintasan. Mereka melesat pergi sebelum Vane berhasil memanjat reruntuhan — bukan menang, tetapi hidup, dan untuk malam itu cukup.

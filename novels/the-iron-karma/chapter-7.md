@@ -59,7 +59,7 @@ Di dalam benaknya, bayangan ibunya yang sedang terbaring di bangsal rumah sakit 
 
 Setiap garis ukiran keemasan di lengannya yang tadi pagi dipelajarinya lewat teknik *Karma Trace* kini terasa membawa bobot tanggung jawab yang jauh lebih besar. Ancaman yang ia hadapi tidak lagi sebatas keselamatan dirinya dan Dimas dari kejaran Komandan Vane, melainkan keselamatan ingatan, sejarah, dan identitas ribuan orang kecil yang bertahan hidup di lorong-lorong Kota Tua.
 
-"Kalau menara Stasiun 13 itu sempat diaktifkan," kata Bagas, suaranya Datar namun sarat keputusan yang tajam, "semua orang di kamp relokasi, para kurir malam, bahkan ibu yang sedang terbaring di rumah sakit... akan lupa siapa diri mereka."
+"Kalau menara Stasiun 13 itu sempat diaktifkan," kata Bagas, suaranya datar namun sarat keputusan yang tajam, "semua orang di kamp relokasi, para kurir malam, bahkan ibu yang sedang terbaring di rumah sakit... akan lupa siapa diri mereka."
 
 "Mereka akan menjadi cangkang manusia kosong tanpa identitas dan sejarah," kata Pak Seno pelan, jari tuanya mengepal di meja. "Menjadi konsumen abadi produk terapi buatan Lupa Corp."
 
@@ -77,7 +77,7 @@ Pak Seno memandangi Bagas lama sekali, lalu mengangguk setuju dengan raut wajah 
 
 Pak Seno merogoh laci meja, mengeluarkan sepotong komponen tembaga kecil berukir sigil pelindung, lalu menyerahkannya kepada Bagas. "Pasang modul Regulator Tembaga ini di bahumu sebelum kita berangkat. Modul ini akan menyerap lompatan arus listrik bertegangan tinggi saat kau menyentuh transformator daya, sehingga saraf lenganmu tidak terbakar oleh lonjakan arus balik."
 
-Bagas mengambil modul tembaga itu, menyimpannya rapat di kantong jaketnya.
+Bagas mengambil modul tembaga itu, menyimpannya rapat di kantong jaketnya. Pak Seno juga menyelipkan dua bom asap rakitannya dan satu tabung detonator kecil ke tas kargo Bagas. "Bom asap untuk kabur, detonator untuk reaktor — jangan tertukar," katanya.
 
 Dimas melangkah mendekati meja, meletakkan tangannya di bahu kiri Bagas. "Gue ikut jaga jalur komunikasi bawah rel, Gas. Biar kalau JagadBumi menguji sinyal darurat, gue bisa mengacak frekuensi mereka dari sini."
 

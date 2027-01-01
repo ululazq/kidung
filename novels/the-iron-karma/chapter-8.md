@@ -5,7 +5,7 @@ chapter: 8
 
 Pukul sepuluh malam, hujan rintik-rintik yang mengguyur perlintasan rel Stasiun 13 membawa hawa dingin yang menusuk tulang dan meresap ke dalam pakaian. Menara komunikasi Faksi JagadBumi menjulang kaku sepanjang tiga puluh meter ke angkasa malam yang gelap, dibalut oleh kerangka baja hitam yang rapat dan sorotan lampu laser pemindai merah yang berputar lambat di puncaknya. Udara di perlintasan rel berbau minyak trafo basah, jelaga batu bara, dan aroma seng panas yang terbakar dari gardu listrik.
 
-Bagas berjongkok tenang di balik gerbong kargo tua yang terparkir di rel mati, lima puluh meter dari dasar menara. Di bahu kanannya, modul *Regulator Tembaga* pemberian Pak Seno telah terpasang kaku di bawah kain jaket parasutnya, memancarkan pendaran keemasan tipis yang menempel kaku di kulit shoulder-nya.
+Bagas berjongkok tenang di balik gerbong kargo tua yang terparkir di rel mati, lima puluh meter dari dasar menara. Di bahu kanannya, modul *Regulator Tembaga* pemberian Pak Seno telah terpasang kaku di bawah kain jaket parasutnya, memancarkan pendaran keemasan tipis yang menempel kaku di kulit bahunya.
 
 Di sekeliling dasar menara, empat prajurit JagadBumi berzirah komposit hitam berpatroli dengan senapan otomatis di tangan, sementara dua menara lampu sorot menyapu perlintasan rel setiap sepuluh detik. Bagas menghitung selisih waktu putaran lampu sorot tersebut dengan tenang—tujuh detik kosong di lorong gelap antara gerbong dan dinding beton bawah menara.
 
@@ -85,7 +85,7 @@ Bagas bersandar pada tembok beton yang retak, memandangi Komandan Vane dari keti
 
 "Menaramu sudah jadi abu, Vane," kata Bagas seraya merogoh bom asap rakitan Pak Seno dari kantongnya. "Dan ingatan Kota Tua tetap milik orang-orang di sini."
 
-Bagas membanting bom asap itu ke lantai, memicu ledakan kabut abu-abu pekat yang membumbung menyelimuti seluruh area lantai dua, lalu melompat turun ke lorong rel bawah tanah bersama Dimas dan Pak Seno yang telah menunggunya di persembunyian.
+Bagas membanting bom asap itu ke lantai, memicu ledakan kabut abu-abu pekat yang membumbung menyelimuti seluruh area lantai dua, lalu melompat turun ke lorong rel bawah tanah, tempat Dimas dan Pak Seno — yang sejak sirene pertama bergerak menyusuri jalur kabel menuju titik temu itu — telah menunggunya di persembunyian. Dua prajurit patroli yang tersisa tidak mengejar; mereka sibuk menyeret rekan-rekannya menjauhi menara yang runtuh.
 
 Di dalam lorong rel bawah tanah yang gelap dan basah, Bagas berlari dengan langkah terengah-engah. Dimas merangkul bahu kirinya untuk membantu menyangga tubuh Bagas yang lemas dan bergetar, sementara Pak Seno berjalan cepat di depan memimpin jalan menembus lorong rel mati yang tertutup semak gelagah liar.
 
@@ -97,7 +97,7 @@ Di dalam lorong rel bawah tanah yang gelap dan basah, Bagas berlari dengan langk
 
 Dimas menatap Bagas dengan rasa hormat yang mendalam dan tulus. "Gue bangga berjuang di samping lu, Gas. Seluruh warga kamp dan kurir Kota Tua utang nyawa dan ingatan sama lu malam ini."
 
-"Kita belum menang sepenuhnya," kata Bagas pelan seraya menatap kegelapan lorong di depannya. "Lupa Corp masih punya markas besar dan reaktor utama. Tapi malam ini, kita sudah membuktikan bahwa mereka tidak tidak terkalahkan."
+"Kita belum menang sepenuhnya," kata Bagas pelan seraya menatap kegelapan lorong di depannya. "Lupa Corp masih punya markas besar dan reaktor utama. Tapi malam ini, kita sudah membuktikan bahwa mereka tidak terkalahkan."
 
 Pak Seno menepuk bahu Bagas dengan lembut. "Besok kita mulai tahap berikutnya dari rencana perlawanan ini. Sekarang, kita harus kembali ke bengkel sebelum prajurit JagadBumi mengepung lorong rel mati."
 

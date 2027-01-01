@@ -51,7 +51,7 @@ Di bawah kanopi seng bekas tempat penyimpanan semen, sebuah peti kayu dilapisi t
 
 Pria itu merogoh kantong jaketnya, mengeluarkan amplop cokelat tebal berisi uang tunai dan melemparkannya ke arah Bagas. Bagas menangkapnya dengan tangan kiri yang cekatan, memeriksa tebal lembaran uang di dalamnya melalui bukaan amplop.
 
-"Dua setengah juta pas," kata pria itu. "Barangnya di dalam peti besi kecil di bawah terpal. Luasnya sepuluh senti, beratnya sekitar delapan kilo. Jangan dijatuhkan, jangan dibuka, dan jangan pernah berhenti sampai lu tiba di bengkel rel Stasiun 13."
+"Dua setengah juta pas," kata pria itu. "Barangnya di dalam peti kecil di bawah terpal. Sisinya sekitar sepuluh senti, beratnya sekitar delapan kilo. Jangan dijatuhkan, jangan dibuka, dan jangan pernah berhenti sampai lu tiba di bengkel rel Stasiun 13."
 
 "Penerimanya siapa?"
 

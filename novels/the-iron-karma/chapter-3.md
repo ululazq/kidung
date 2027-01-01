@@ -57,7 +57,7 @@ Bukan suara Dimas. Suara itu terasa rendah, berat, dan dipenuhi oleh resonansi s
 
 Bagas menatap Pak Seno. Wajah tua Pak Seno menggelap total dalam sekejap, matanya menatap tajam perangkat radio di tangan Bagas seolah-olah benda plastik hitam itu adalah ular berbisa yang siap mematuk dadanya.
 
-"Siapa kau?" tanya Bagas, memusatkan seluruh daya tahan mentalnya untuk mengendalikan nada suaranya agar tetap Datar dan tidak memperlihatkan guncangan hebat di dadanya.
+"Siapa kau?" tanya Bagas, memusatkan seluruh daya tahan mentalnya untuk mengendalikan nada suaranya agar tetap datar dan tidak memperlihatkan guncangan hebat di dadanya.
 
 "Komandan Vane," jawab suara di radio tanpa basa-basi. "Pimpinan operasional pasukan Faksi JagadBumi Sektor Kota Tua."
 
@@ -95,11 +95,11 @@ Bagas menoleh cepat memandang Pak Seno. "Dia Dimas, Pak Seno! Dia orang yang mem
 
 "Kau belum paham betul berapa besar harga yang harus dibayar tubuhmu, Bagas!" seru Pak Seno, suaranya bergetar campuran antara amarah dan kekhawatiran yang mendalam. "Tubuhmu baru saja mengalami proses koneksi sinapsis pertama dengan Astra Besi kurang dari dua jam lalu! Jaringan otot dan pembuluh darahmu di lengan kanan masih dalam kondisi sangat rentan! Kalau kau memakainya bertarung dalam skala penuh di Dermaga 2 malam ini, *cellular necrosis* akan membusukkan lenganmu sampai ke tulang sebelum kau sempat mendaratkan satu pukulan ke dada Komandan Vane!"
 
-Bagas menatap lengan besinya dengan lekat. Pelat-pelat logam tua berukirkan garis Jawa kuno itu memancarkan pendaran cahaya keemasan tipis yang menawan di bawah temaram bohlam gantung, terasa dingin di permukaan tetapi menyimpan kerapatan structural yang kokoh dan solid luar biasa.
+Bagas menatap lengan besinya dengan lekat. Pelat-pelat logam tua berukirkan garis Jawa kuno itu memancarkan pendaran cahaya keemasan tipis yang menawan di bawah temaram bohlam gantung, terasa dingin di permukaan tetapi menyimpan kerapatan struktural yang kokoh dan solid luar biasa.
 
 Ia memegang hulu lengan besinya dengan telapak tangan kirinya, merasakan getaran hangat yang mengalir lambat melintasi siku dan bahunya.
 
-"Waktu aku mengalami cedera ligamen di matras kejuaraan wushu tiga tahun lalu," kata Bagas pelan, suaranya kembali Datar, dingin, dan penuh ketetapan hati, "semua orang bilang aku harus mundur dan menyelamatkan karier akademisku sendiri. Pelatihku, kawan-kawanku, sponsor... semua menyuruhku menyerah saat itu."
+"Waktu aku mengalami cedera ligamen di matras kejuaraan wushu tiga tahun lalu," kata Bagas pelan, suaranya kembali datar, dingin, dan penuh ketetapan hati, "semua orang bilang aku harus mundur dan menyelamatkan karier akademisku sendiri. Pelatihku, kawan-kawanku, sponsor... semua menyuruhku menyerah saat itu."
 
 Ia mengangkat matanya yang tajam, menatap lurus ke dalam mata tua Pak Seno yang tegang.
 

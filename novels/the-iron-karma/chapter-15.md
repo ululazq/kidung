@@ -5,11 +5,11 @@ chapter: 15
 
 Tetesan air dingin dan desisan uap panas berbenturan melintasi celah palka bawah tanah Sektor 1. Tiga minggu setelah runtuhnya Reaktor *Godframe* dan berhembusnya kabar kaburnya jajaran eksekutif Lupa Corp dari pelabuhan internasional, udara fajar di sepanjang perlintasan rel Stasiun 13 terasa jauh lebih bersih dan lega. Sinar matahari pagi menembus celah-celah pilar beton melayang Kota Tua Jakarta, memancarkan kehangatan yang telah lama hilang di bawah bayang-bayang ketakutan Faksi JagadBumi. Desisan uap minyak dan jelaga pabrik yang biasa menyengat kini berganti aroma embun pagi yang menyejukkan.
 
-Di sepanjang gang-gang pemukiman rel Sektor 1 hingga Sektor 3, kehidupan warga kecil telah pulih sepenuhnya. Pasar kaget kembali ramai oleh seruan para pedagang yang mengingat nama-nama langganan mereka, orang-orang tua berkumpul di pos ronda menceritakan kembali kenangan masa lalu yang sempat terenggut, dan anak-orang muda berlarian bebas di antara perlintasan kereta tanpa takut disergap patroli zirah hitam. Aset-aset korporasi JagadBumi dibekukan total oleh otoritas daerah setelah pembongkaran arsip rahasia Lupa Corp yang disiarkan Bagas ke publik. Laporan forensik keuangan mengungkapkan penyelewengan dana miliar rupiah yang kini disita untuk dana pemulihan infrastruktur Kota Tua.
+Di sepanjang gang-gang pemukiman rel Sektor 1 hingga Sektor 3, kehidupan warga kecil telah pulih sepenuhnya. Pasar kaget kembali ramai oleh seruan para pedagang yang mengingat nama-nama langganan mereka, orang-orang tua berkumpul di pos ronda menceritakan kembali kenangan masa lalu yang sempat terenggut, dan anak-anak muda berlarian bebas di antara perlintasan kereta tanpa takut disergap patroli zirah hitam. Aset-aset korporasi JagadBumi dibekukan total oleh otoritas daerah setelah pembongkaran arsip rahasia Lupa Corp yang disiarkan Bagas ke publik. Laporan forensik keuangan mengungkapkan penyelewengan dana miliar rupiah yang kini disita untuk dana pemulihan infrastruktur Kota Tua.
 
 Di atas tanah bekas reruntuhan bengkel Pak Seno yang dulu hancur dilalap api, aroma kayu jati baru, cat antikarat, dan pijar las menyengat lembut di udara pagi. Pondasi beton dan tiang-tiang penyangga baru berdiri kokoh di atas lokasi lama, dibangun bersama oleh puluhan relawan warga dan bekas kurir Midnight Runner. Suara dentukan palu dan raungan mesin pemotong besi bergema saling bersahutan, menandai kebangkitan kembali stasiun perlindungan perlawanan mereka. Para warga membawa sumbangan makanan hangat dan teh manis untuk para pekerja yang bergotong royong dengan riang gembira. Gelak tawa dan semangat gotong royong memenuhi seluruh sudut area perlintasan rel.
 
-Bagas berdiri di tengah pilar kayu utama stasiun yang baru dibangun, memegangi tiang penyangga dari kayu jati tua buatan para penempa Sangha. Mantel parasut hitamnya berkibar pelan ditiup angin pagi. Lengan kanannya—tempat pelat *Astra Besi* dan modul *Regulator Tembaga Sejati* bersemayam—memancarkan pendaran keemasan yang tenang, tidak lagi bergetar liar atau memicu kejut saraf. Cederanya di lutut kanan kini terawat dengan baik, bergerak luwes mengikuti setiap langkahnya tanpa kepedihan.
+Bagas berdiri di tengah pilar kayu utama stasiun yang baru dibangun, memegangi tiang penyangga dari kayu jati tua buatan para penempa Sangha. Mantel parasut hitamnya berkibar pelan ditiup angin pagi. Lengan kanannya—tempat pelat *Astra Besi* dan modul *Regulator Tembaga Sejati* bersemayam—memancarkan pendaran keemasan yang tenang, tidak lagi bergetar liar atau memicu kejut saraf. Cederanya di lutut kanan kini terawat dengan baik; ia masih memakai penyangga elastis dan langkahnya tidak akan pernah seperti sebelum cedera, tetapi nyerinya terkendali dan tidak lagi menentukan hidupnya.
 
 "Sedikit lagi geser ke kiri, Dimas!" seru Bagas seraya menunjuk ke arah balok penyangga atap seng. "Pastikan klem baja pengikatnya terkunci rapat agar tidak goyah saat diterpa angin malam!"
 
@@ -27,7 +27,7 @@ Dimas berjalan mendekat dari arah ruang simpan bawah tanah seraya membawa sebuah
 
 "Gue temukan ini di balik brankas besi tahan api di ceruk rahasia Pak Seno dua hari lalu, Gas," kata Dimas pelan. "Pak Seno bikin ini seminggu sebelum serangan JagadBumi. Beliau udah nyiapin ini buat lu dan stasiun baru kita. Pak Seno percaya tempat ini bakal bangkit lagi."
 
-Bagas membuka lipatan kain terpal lusuh itu dengan perlahan. Di dalamnya, terbaring sebuah papan ukiran kayu jati tebal berkilau vernis cokelat tua. Di atas permukaan kayu itu, terukir huruf-bahasa Jawa kuno dan tulisan Indonesia bergaris tegas buatan tangan Pak Seno: *BENGKEL & STASIUN KURIR PENEMPA 13*.
+Bagas membuka lipatan kain terpal lusuh itu dengan perlahan. Di dalamnya, terbaring sebuah papan ukiran kayu jati tebal berkilau vernis cokelat tua. Di atas permukaan kayu itu, terukir huruf bahasa Jawa kuno dan tulisan Indonesia bergaris tegas buatan tangan Pak Seno: *BENGKEL & STASIUN KURIR PENEMPA 13*.
 
 Dada Bagas bergetar hangat saat jemarinya menyusuri setiap ukiran huruf buatan gurunya. Ingatan akan petuah Pak Seno tentang arti sejati seorang penempa kembali bergema jernih di dalam benaknya.
 
@@ -67,7 +67,7 @@ Bagas menatap pendaran keemasan redup di pelat besinya. Tiga tahun lalu, saat lu
 
 Penerimaan penuh atas luka dan cederanya telah mengubah *Astra Besi* dari beban terkutuk menjadi pendorong kebaikan. Ia tidak lagi bertarung sendirian, melainkan berdiri bersama keluarga dan barisan perlawanan warga Kota Tua.
 
-Ibu Bagas, yang kini telah sembuh dan tinggal di tempat kediaman baru yang aman dekat Stasiun 13, berjalan menghampiri Bagas seraya membawa semangkuk sup hangat. Matanya berbinar dengan rasa bangga saat memeluk putra sulungnya.
+Ibu Bagas, yang kini telah sembuh setelah perawatan yang dibiayai dari uang imbalan D3 dan dana pemulihan sitaan JagadBumi, dan tinggal di tempat kediaman baru yang aman dekat Stasiun 13, berjalan menghampiri Bagas seraya membawa semangkuk sup hangat. Matanya berbinar dengan rasa bangga saat memeluk putranya.
 
 "Ibu bangga padamu, Bagas," bisik ibunya lembut seraya mengusap bahu mantel Bagas. "Kau tidak pernah menyerah pada penderitaanmu, dan sekarang kau menjadi pelindung bagi begitu banyak orang. Pak Seno memilih orang yang sangat tepat untuk meneruskan perjuangan ini."
 

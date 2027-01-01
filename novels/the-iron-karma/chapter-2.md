@@ -37,7 +37,7 @@ Kacamata pembesar bersudut ganda di dahinya diturunkan dengan satu gerakan tanga
 
 Di bawah temaram cahaya bohlam tembaga yang bergoyang, sarung lengan besi tua yang membalut pergelangan tangan Bagas hingga ke siku masih memancarkan pendaran garis-garis biru petir yang halus. Pelat-pelat besinya rapat menempel kaku di kulit, seolah-olah logam tua itu dilas secara permanen langsung ke jaringan daging dan pembuluh darahnya.
 
-"Astra Besi..." bisik Pak Seno. Suaranya tidak lagi terdengar santai atau Datar. Ada ketegangan tebal yang mendadak memadat dan memenuhi udara di dalam bengkel remang-remang itu.
+"Astra Besi..." bisik Pak Seno. Suaranya tidak lagi terdengar santai atau datar. Ada ketegangan tebal yang mendadak memadat dan memenuhi udara di dalam bengkel remang-remang itu.
 
 Pak Seno berdiri dari kursi kayunya dengan kecepatan yang tidak wajar bagi pria seusianya. Ia melangkah cepat mendekati Bagas, menyambar gagang pintu geser seng, lalu menguncinya dari dalam menggunakan tiga selak besi tebal yang berat.
 

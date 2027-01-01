@@ -15,15 +15,15 @@ Bagas tidak panik sedikit pun. Ia menyilangkan lengan kanan besinya di depan dad
 
 *BRZZZZT!*
 
-Kubah magnetik biru terang meledak melingkar dari pelat *Astra Besi*, mengaktifkan teknik pertahanan *Iron Reflection* skala penuh! Tiga stun-granat kinetik yang membal balik menghantam lantai di depan pasukan pengawal, meledakkan gelombang kejut yang meremukkan visor helm komposit mereka dan melemparkan keempat prajurit itu tersungkur pingsan ke dinding beton! hantaman itu menghancurkan sistem transmisi zirah ringan mereka hingga tak berdaya.
+Kubah magnetik biru terang meledak melingkar dari pelat *Astra Besi*, mengaktifkan teknik pertahanan *Iron Reflection* skala penuh! Tiga stun-granat kinetik yang membal balik menghantam lantai di depan pasukan pengawal, meledakkan gelombang kejut yang meremukkan visor helm komposit mereka dan melemparkan keempat prajurit itu tersungkur pingsan ke dinding beton! Hantaman itu menghancurkan sistem transmisi zirah ringan mereka hingga tak berdaya.
 
 Asap membumbung tinggi, menyisakan Bagas dan Komandan Vane yang berdiri berhadapan di tengah lorong basemen dua yang berasap.
 
 Komandan Vane menatap prajuritnya yang tersungkur tidak berdaya, lalu memandangi modul perunggu murni di bahu kanan Bagas dengan mata menyala penuh ketakutan dan kedengkian dari balik visor helmnya.
 
-"Regulator Tembaga Sejati..." desis Komandan Vane, suaranya bertingkat dan berat melalui pengeras suara sintetisnya. "Pantas saja kau bisa menahan lonjakan arus di menara Stasiun 13 semalam tanpa hancur. Seno tua itu telah menyerahkan relik suci Penempa Sangha padamu."
+"Regulator Tembaga Sejati..." desis Komandan Vane, suaranya bertingkat dan berat melalui pengeras suara sintetisnya. "Jadi Seno tua itu akhirnya menyerahkan relik suci Penempa Sangha padamu — setelah menara Stasiun 13 semalam hampir membakarmu hidup-hidup."
 
-"Pak Seno menyerahkan ini karena dia tahu aku tidak akan menggunakan kekuatan ini untuk merindas orang kecil," kata Bagas dingin seraya memasang kuda-kuda *pobu* rendah yang kokoh di atas lantai epoksi. "Kekuatan ini diciptakan untuk melindungi, bukan untuk menjajah. Kalian menggunakan relik untuk memperbudak pikiran orang-orang."
+"Pak Seno menyerahkan ini karena dia tahu aku tidak akan menggunakan kekuatan ini untuk menindas orang kecil," kata Bagas dingin seraya memasang kuda-kuda *pobu* rendah yang kokoh di atas lantai epoksi. "Kekuatan ini diciptakan untuk melindungi, bukan untuk menjajah. Kalian menggunakan relik untuk memperbudak pikiran orang-orang."
 
 Komandan Vane tertawa dingin, suara tawa sintetisnya memantul keras di dinding basemen dua. "Kalau begitu, mari kita lihat apakah relik kuno penempamu sanggup menahan daya lecut penuh teknologi Exoskeleton generasi empat buatan Lupa Corp! Korporasi kami tidak pernah kalah dari kelompok tua berkarat seperti Penempa Sangha!"
 
@@ -63,7 +63,7 @@ Namun sebelum denyut kinetik Bagas sempat merambat masuk ke dalam engsel, medan 
 
 Rekoil gelombang kinetik balik yang sangat keras membentur lengan kanan Bagas, melemparkan tubuhnya lima meter ke belakang hingga dadanya menabrak dinding saluran pipa uap!
 
-Bagas tersungkur berlutut di tanah basemen, terbatuk-batuk hebat saat udara di paru-parunya terdesak keluar. Modul *Regulator Tembaga Sejati* di bahunya bergetar kancamg, menyerap sebagian besar guncangan balik agar saraf lengannya tidak terbakar.
+Bagas tersungkur berlutut di tanah basemen, terbatuk-batuk hebat saat udara di paru-parunya terdesak keluar. Modul *Regulator Tembaga Sejati* di bahunya bergetar kencang, menyerap sebagian besar guncangan balik agar saraf lengannya tidak terbakar.
 
 Komandan Vane melangkah mendekat dengan cepat, pendorong uap di punggungnya meraung-raung melepaskan semburan uap merah yang semakin pekat dan berisik.
 
@@ -91,7 +91,7 @@ Di dalam celah saluran ventilasi bawah tanah yang sempit dan berdebu, Bagas meny
 
 Bagas teringat latihan wushu masa kecilnya di matras kejuaraan. Pelatih tuanya selalu berpesan bahwa lawan yang paling berbahaya bukanlah lawan yang kuat dan agresif, melainkan lawan yang kehilangan kendali atas emosi dan tenaganya sendiri. Komandan Vane dengan zirah Overdrive-nya telah terjebak dalam jebakan kekuatan kasar Lupa Corp.
 
-melalui sambungan radio terenkripsi, suara Dimas terdengar penuh keheranan.
+Melalui sambungan radio terenkripsi, suara Dimas terdengar penuh keheranan.
 
 "Bagas, guncangan hantaman Vane barusan kedengaran kencang banget sampai sini," kata Dimas dari jalur kabel mati. "Lu nggak apa-apa di basemen dua?"
 
@@ -117,5 +117,5 @@ Ia mengambil napas panjang, menenangkan seluruh emosi dan kehendaknya, lalu mela
 
 Setiap desisan uap dan gemuruh guncangan basemen kini menjadi penanda akhir bagi dominasi Zirah Hitam Vane. Seluruh lorong basemen dua gemetar saat Bagas pasang kuda-kuda *pobu* rendah di bawah pendaran bulan purnama. Sinar keemasan *Astra Besi* menyala terang, membelah kegelapan lorong dengan tekad yang bulat dan tak tergoyahkan. Bagas melangkah maju menyongsong kobaran uap panas dengan kepastian penuh bahwa perlawanan orang-orang kecil tidak akan pernah bisa dipadamkan oleh zirah besi korporasi mana pun. Seluruh jiwa dan raganya kini menyatu sepenuhnya sebagai pelindung sejati Kota Tua yang tak gentar menghadapi ancaman sebesar apa pun di hadapannya.
 
-"Ini akhir dari zirahmatimu, Vane," bisik Bagas seraya menerjang maju menerobos uap.
+"Ini akhir dari zirahmu, Vane," bisik Bagas seraya menerjang maju menerobos uap.
 ---

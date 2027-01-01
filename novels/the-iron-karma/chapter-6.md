@@ -9,7 +9,7 @@ Bagas berjongkok tenang di balik benteng tiang pancang nomor sembilan, memandang
 
 Di balik matanya, pemandangan Kota Tua membentang kelam. Di utara, kontainer-kontainer berkarat Dermaga 2 masih mengepulkan sisa-sisa uap bekas insiden penyanderaan semalam. Di selatan, gedung-gedung pencakar langit korporasi *Lupa Corp* berdiri megah berbalut kaca reflektif perak, memancarkan kontras yang tajam dengan kumuh dan beceknya perkampungan kurir di bawah rel Stasiun 13.
 
-Bagas memikirkan Dimas yang saat ini sedang dirawat oleh Pak Seno di ruang belakang bengkel. Bahu Dimas yang terbebat kassa masih lemah, tetapi keberanian kawan kurirnya itu mengirim peringatan terenkripsi ke seluruh jaringan *Midnight Runner* telah menyelamatkan belasan nyawa lain dari perangkap JagadBumi. Malam ini, tanggung jawab untuk memastikan peringatan itu tidak sia-sia ada di pundaknya.
+Bagas memikirkan Dimas yang saat ini sedang dirawat oleh Pak Seno di ruang belakang bengkel. Bahu Dimas yang terbebat kassa masih lemah, tetapi keberanian kawan kurirnya itu mengirim peringatan terenkripsi ke seluruh jaringan *Midnight Runner* telah menyelamatkan belasan nyawa lain dari perangkap JagadBumi. Hari ini, tanggung jawab untuk memastikan peringatan itu tidak sia-sia ada di pundaknya.
 
 Di telinga kirinya, earphone taktis kabel kecil yang terhubung ke perangkat radio panggil Pak Seno berdesis pelan di antara gangguan gelombang pendek Sektor 3.
 
@@ -17,7 +17,7 @@ Di telinga kirinya, earphone taktis kabel kecil yang terhubung ke perangkat radi
 
 "Berapa estimasi jarak tempuh mereka ke titik ini?" tanya Bagas tanpa mengalihkan pandangannya dari lekukan tikungan jalan di sebelah barat.
 
-"Kurang dari tiga menit lagi," jawab Pak Seno tegas. "Ingat baik-baik petunjukku, Bagas. Jangan pernah membuang energimu untuk melayani jip pengawal terdepan. Target utama kau adalah unit pemindai sinyal magnetik generasi baru yang disimpan di dalam box kargo belakang truk tengah. Pemindai buatan Lupa Corp itu menggunakan pemutar kristal frekuensi ganda. Kalau unit itu sempat dipasang dan diaktifkan di menara pengawas Sektor 13, dalam waktu kurang dari dua jam seluruh lokasi persembunyian kurir *Midnight Runner* dan bengkel kita ini akan terlacak presisi."
+"Kurang dari tiga menit lagi," jawab Pak Seno tegas. "Ingat baik-baik petunjukku, Bagas. Jangan pernah membuang energimu untuk melayani jip pengawal terdepan. Target utama kau adalah unit pemindai sinyal magnetik generasi baru yang disimpan di dalam box kargo belakang truk tengah. Pemindai buatan Lupa Corp itu menggunakan pemutar kristal frekuensi ganda. Kalau unit itu sempat dipasang dan diaktifkan di menara pengawas Stasiun 13, dalam waktu kurang dari dua jam seluruh lokasi persembunyian kurir *Midnight Runner* dan bengkel kita ini akan terlacak presisi."
 
 "Diterima, Pak Seno," kata Bagas pelan. "Aku paham taruhannya."
 
@@ -63,7 +63,7 @@ Truk besar itu melintir miring di atas jalanan aspal basah. Dua prajurit dari ji
 
 *PWOOOOSH-PWOOOOSH!*
 
-Bagas tidak panik sedikit pun. Ia menyilangkan lengan kanan besinya di depan dada, mengaktifkan teknik pertahanan *Iron Reflection* tanpa menguras stamina biologis tubuhnya.
+Bagas tidak panik sedikit pun. Ia menyilangkan lengan kanan besinya di depan dada, mengaktifkan teknik pertahanan *Iron Reflection* — dan merasakan harga kinetiknya tetap menarik stamina tubuhnya, meski jauh lebih ringan daripada pukulan *Vajra Strike* semalam.
 
 *BRZZZZT!*
 
@@ -103,7 +103,7 @@ Bagas memikul peti perak itu di bahu kirinya dengan mantap. Benda itu berat, nam
 
 "Bagus sekali, Bagas!" suara Pak Seno terdengar luar biasa lega dan puas dari radio. "Sekarang cepat tinggalkan jalur arteri itu sebelum helikopter patroli Komandan Vane mencapai lokasi pengadangan!"
 
-Bagas memandangi tiga prajurit JagadBumi yang tergeletak tidak berdaya di atas aspal basah. Dengan satu gerakan teratur, ia merapikan tali mantel parasutnya, melompati pembatas jalan layang yang retak, dan meluncur turun dengan lincah menyusuri lorong semak gelagah menuju jalan rahasia Stasiun 13.
+Jip penutup di belakang truk, yang kehilangan dua kendaraan di depannya, memilih mundur sambil menyeret pengemudinya yang terluka — mereka tidak berani mendekat lagi. Bagas memandangi tiga prajurit JagadBumi yang tergeletak tidak berdaya di atas aspal basah. Dengan satu gerakan teratur, ia merapikan tali mantel parasutnya, melompati pembatas jalan layang yang retak, dan meluncur turun dengan lincah menyusuri lorong semak gelagah menuju jalan rahasia Stasiun 13.
 
 Langkah kakinya ringan dan pasti di atas tanah becek. Di balik punggungnya, asap hitam dari truk JagadBumi yang lumpuh membumbung tinggi ke langit Kota Tua.
 

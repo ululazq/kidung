@@ -7,13 +7,13 @@ Pukul sembilan malam, bulan purnama penuh menggantung pucat di atas cakrawala Ko
 
 Di bawah tanah, di dalam saluran air limbah kanal bawah tanah yang lembap dan berbau lumpur asam, Bagas merayap perlahan menyusuri celah pipa transmisi utama. Kain mantel parasut hitamnya lembap oleh cipratan air, tetapi langkah kakinya ringan, teratur, dan presisi di atas lantai semen.
 
-Di bahu kanannya, modul *Regulator Tembaga Sejati* memancarkan denyutan hangat yang stabil, menyalurkan aliran energi kinetik yang seimbang ke seluruh sirkuit pelat *Astra Besi* di lengan kanannya. Rasa ngilu akibat *cellular necrosis* yang sebelumnya menyiksa kini telah hilang total, digantikan oleh rasa menyatu yang murni antara tubuh dan besi.
+Di bahu kanannya, modul *Regulator Tembaga Sejati* memancarkan denyutan hangat yang stabil, menyalurkan aliran energi kinetik yang seimbang ke seluruh sirkuit pelat *Astra Besi* di lengan kanannya. Rasa ngilu akibat *cellular necrosis* yang sebelumnya menyiksa kini mereda jauh di bawah redaman Regulator, digantikan oleh rasa menyatu yang lebih terkendali antara tubuh dan besi.
 
 Di earphone taktisnya, suara Dimas berbisik melalui sambungan radio terenkripsi dari sudut lorong kabel mati.
 
 "Gue udah berhasil menembus firewall luar pintu kanal Sektor 3 dari sini, Gas," kata Dimas pelan dengan nada penuh konsentrasi. "Sinyal pemindai perimeter di pintu basemen dua udah gue acak selama dua belas menit. Lu punya jeda waktu sempit sebelum sistem komputer menara menyadari bahwa arus cadangan mereka diputus."
 
-"Bagus, Dimas," jawab Bagas pelan seraya menyesuaikan posisi kacamata taktisnya. "Berapa jumlah pengawal di lorong server utama saat ini?"
+"Bagus, Dimas," jawab Bagas pelan seraya menyesuaikan posisi earphone taktisnya. "Berapa jumlah pengawal di lorong server utama saat ini?"
 
 "Hasil pemindaian sensor akustik menunjukkan dua prajurit berzirah komposit di luar pintu server dan dua teknisi di dalam ruang kontrol," sahut Pak Seno dari radio. "Ingat baik-baik petunjukku, Bagas. Target utama kau adalah konsol server pusat. Unggah seluruh manifes *Proyek Ekstraksi Karma* dan dokumen pendanaan Lupa Corp ke saluran frekuensi publik sebelum Komandan Vane menyadari bahwa pertahanan basemennya telah ditembus."
 
