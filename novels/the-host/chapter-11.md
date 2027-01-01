@@ -81,7 +81,7 @@ Satu detik. Dua detik. Dunia berputar.
 
 Arif dan Maya muncul di antara batu karang, persis di samping perahu motor yang tersamar di balik dedaunan. Arif langsung jatuh berlutut, muntah ke pasir—rasa sakit meledak di setiap sendi.
 
-*Satu minggu lagi,* bisik Rahwana. *Total, kamu sudah membayar lima belas hari.*
+*Satu minggu lagi,* bisik Rahwana. *Harga langkah-langkahmu saja sudah lima belas hari — di luar dua belas tahun di Prambanan.*
 
 Maya menopangnya. "Kamu gila," katanya. "Benar-benar gila."
 

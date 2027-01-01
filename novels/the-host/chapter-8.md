@@ -89,7 +89,7 @@ Tiga host. Hilang.
 
 Arif menatap layar. Rahwana tidak bicara. Tapi Arif merasakan sesuatu—tekanan di dada, seperti ada tangan yang memegang jantungnya.
 
-Ia membaca ulang berita itu tiga kali, mencari detail yang tidak ada: nama-nama, lokasi, waktu. Tiga host. Hilang dalam dua minggu terakhir, kata artikel itu. Dua minggu—waktu yang sama dengan sejak ia pertama kali mendengar nama Sangha Network. Dunia ini baru saja mulai, dan ia sudah mulai memakan orang-orangnya.
+Ia membaca ulang berita itu tiga kali, mencari detail yang tidak ada: nama-nama, lokasi, waktu. Tiga host. Hilang dalam dua minggu terakhir, kata artikel itu. Dua minggu—lebih lama dari delapan hari sejak ia pertama kali mendengar nama Sangha Network. Mereka sudah diambil sebelum Arif tahu dunia ini ada. Dunia ini baru saja mulai, dan ia sudah mulai memakan orang-orangnya.
 
 Arif membuka Mind Palace, membandingkan nama-nama itu dengan data pertemuan Sangha. Laki-laki, tiga puluh empat tahun, manajer restoran di Kemang—host Arjuna. Perempuan, dua puluh sembilan tahun, guru SMA di Depok—host Srikandi. Laki-laki, empat puluh satu tahun, pengusaha properti di Kelapa Gading—host Kumbakarna. Tidak ada kesamaan umur, profesi, atau lokasi. Tapi ada satu pola yang tidak ia lihat sebelumnya: semuanya host dari ancient tingkat tinggi. Bukan sembarang host. Host yang berharga.
 

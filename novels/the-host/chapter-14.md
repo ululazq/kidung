@@ -157,11 +157,11 @@ Ia merasakan tubuh ini—lemah, menua, hampir hancur. Tapi masih cukup kuat untu
 
 Ia meraih utas hitam itu lagi.
 
-Dan kali ini, ia tidak hanya menarik. Ia memutuskan.
+Dan kali ini, ia tidak hanya menarik. Ia memutuskan — seratus dua puluh dua utas lagi, satu per satu, sampai total yang terputus malam itu dua ratus tiga puluh dua. Ditambah dua belas tahun di Prambanan, harga seluruhnya dua ratus empat puluh empat tahun.
 
 *Soul Whisper.*
 
-Skill kelima. Skill yang paling berbahaya. Skill yang memungkinkan ancient consciousness untuk berbicara langsung dengan jiwa lain—bahkan jiwa yang sudah terjebak.
+Skill keempat yang dulu ia sebutkan — yang kelima, Karma Severing, sudah Arif pakai. Soul Whisper memungkinkan ancient consciousness berbicara langsung dengan jiwa lain—bahkan jiwa yang sudah terjebak.
 
 Rahwana berbisik ke dalam utas itu.
 

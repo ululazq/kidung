@@ -65,13 +65,13 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 5 | Arif | 3 (GCD toko Maya, RDD pengejaran Purists, GCD safe house) | Purists mengejar Arif → dari aman jadi diburu, berlindung di safe house Cipete | selesai |
 | 6 | Arif | 2 (GCD pertemuan Sangha, RDD observasi) | Arif datang ke pertemuan Sangha → dari outsider jadi dikenali semua faksi, terdeteksi Agung | selesai |
 | 7 | Arif | 2 (GCD safe house, RDD memory dive Rahwana) | Rahwana ungkap rahasia Brahma → dari tidak tahu musuh jadi paham Agung punya agenda besar | selesai |
-| 8 | Arif | 2 (GCD kantor, RDD apartemen → safe house) | Arif pakai Shadow Step kedua → dari menua 1 hari jadi 8 hari total, tapi selamat dari pemburu | selesai |
+| 8 | Arif | 2 (GCD kantor, RDD apartemen → safe house) | Arif pakai Shadow Step pertama → dari menua 1 hari jadi 8 hari total, tapi selamat dari pemburu | selesai |
 | 9 | Arif | 2 (GCD kampus UI, RDD Sari berkhianat) | Sari mengungkap pengkhianatan → dari percaya Sari jadi tahu dia pernah jadi mata-mata Agung | selesai |
 | 10 | Arif | 3 (GCD perjalanan, RDD ritual Candi Prambanan, GCD mobil pulang) | Arif memutus 12 utas karma → dari relatif muda jadi menua 12 tahun (hari +20), menghentikan ritual Agung | selesai |
-| 11 | Arif | 4 (RDD escape pulau, GCD dermaga, GCD mobil, GCD TechNovus) | Aliansi dengan Hendra terbentuk → dari musuhan jadi sekutu, dapat markas aman | selesai |
+| 11 | Arif | 4 (RDD escape Prambanan, GCD dermaga, GCD mobil, GCD TechNovus) | Aliansi dengan Hendra terbentuk → dari musuhan jadi sekutu, dapat markas aman | selesai |
 | 12 | Arif | 3 (GCD markas TechNovus, RDD serangan wadah, GCD apartemen aman) | Agung serang markas, Rahwana ungkap wadah Brahma → dari tidak tahu lokasi jadi tahu Pulau Semut, kabur tepat waktu | selesai |
 | 13 | Arif | 2 (GCD rapat rencana, RDD Arif memutuskan berkorban) | Arif memutuskan infiltrasi Pulau Semut → dari ingin hidup jadi siap mati untuk menyelamatkan 63 host | selesai |
-| 14 | Arif | 4 (GCD perahu, RDD infiltrasi, RDD ritual karma severing, GCD aftermath) | Arif memutus ribuan utas karma → dari hidup jadi sekarat (menua 122 tahun total), tapi menghancurkan wadah dan menyelamatkan semua | selesai |
+| 14 | Arif | 4 (GCD perahu, RDD infiltrasi, RDD ritual karma severing, GCD aftermath) | Arif & Rahwana memutus 232 utas karma → dari hidup jadi sekarat (harga total 244 tahun dibagi separuh; Arif menua 122 tahun), tapi menghancurkan wadah dan menyelamatkan semua | selesai |
 | 15 | Arif | 3 (GCD rumah sakit, RDD percakapan Arif-Rahwana, GCD kematian + epilog) | Arif meninggal → dari sekarat jadi mati, Sangha Network direstrukturisasi, kedamaian tercapai | selesai |
 
 ## Catatan Arc
@@ -79,9 +79,9 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 - **Bab 1-3**: Setup. Arif menolak Rahwana, belajar dunia baru, bertemu mentor.
 - **Bab 4-6**: Rising action. Tawaran aliansi, ancaman Purists, masuk Sangha Network.
 - **Bab 7-9**: Complications. Rahwana buka rahasia, Arif pakai skill lebih sering (menua cepat), Sari berkhianat.
-- **Bab 10**: Midpoint. Ritual Candi Prambanan, Arif bayar harga besar pertama kali (18 tahun), Agung gagal.
+- **Bab 10**: Midpoint. Ritual Candi Prambanan, Arif bayar harga besar pertama kali (12 tahun), Agung gagal.
 - **Bab 11-13**: Rising action II. Aliansi dengan Hendra, Agung pindah ke Pulau Semut, persiapan infiltrasi, keputusan berkorban.
-- **Bab 14**: Climax. Pulau Semut, memutus ribuan utas, menghancurkan wadah, Arif menua 122 tahun total.
+- **Bab 14**: Climax. Pulau Semut, memutus 232 utas, menghancurkan wadah, harga 244 tahun dibagi separuh — Arif menua 122 tahun.
 - **Bab 15**: Resolution. Kematian Arif, epilog damai, Sangha Network restrukturisasi.
 
 ## Penyimpangan dari Aturan (untuk dicek)
@@ -105,4 +105,4 @@ Semua bab sudah mengikuti aturan keras novel-factory-v4-pro-plus:
 - Artefak copy-paste di bab 9 ("它往往" di tengah teks Indonesia) sudah diperbaiki jadi "alasannya sering kali"
 - Konsistensi bagus: setiap bab ditutup dengan bagian italic refleksi POV Rahwana
 - Harga skill selalu disebutkan eksplisit setelah penggunaan
-- Penuaan kumulatif konsisten: 1 hari (ch2) → 8 hari (ch8) → 15 hari (ch11) → 12 tahun (ch10) → 244 tahun total dibagi separuh (ch14: 122 tahun untuk Arif → 150 tahun biologis di akhir)
+- Penuaan kumulatif (diselaraskan audit 2027-01-02): 1 hari (ch2) → 8 hari (ch8) → +12 tahun (ch10) → harga Shadow Step saja 15 hari (ch11) → +232 tahun severing (ch14) = total 244 tahun dibagi separuh (122 tahun untuk Arif → 150 tahun biologis di akhir)

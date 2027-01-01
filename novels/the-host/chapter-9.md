@@ -7,9 +7,9 @@ Sembilan belas hari sejak Rahwana terjaga—sehari setelah malam Shadow Step per
 
 Arif menatap cermin kamar mandi. Rambutnya sudah mulai beruban di pelipis. Garis-garis halus di dahi lebih dalam dari sebelumnya. Lingkaran hitam di bawah matanya permanen, tidak lagi hilang setelah tidur.
 
-Ia terlihat seperti berusia 35 tahun.
+Ia terlihat lebih tua dari dua puluh delapan tahun yang seharusnya — uban dan garis-garis itu bukan milik laki-laki seusianya.
 
-Tiga puluh lima. Angka yang ia kenal—usia ayahnya ketika penyakit itu mulai. Arif menekan pikiran itu, menutup keran air. Tidak sekarang. Tidak sebelum ia tahu apa yang Sari inginkan.
+Tua sebelum waktunya. Seperti ayahnya, ketika penyakit itu mulai. Arif menekan pikiran itu, menutup keran air. Tidak sekarang. Tidak sebelum ia tahu apa yang Sari inginkan.
 
 *Sudah siap?*
 
@@ -205,11 +205,9 @@ Sari diam. Lalu pelan:
 
 "Bayangkan," ulang Arif pelan. "Itulah masalahnya. Aku tidak perlu membayangkan. Aku sudah melihat videonya."
 
-Arif menatap tangannya lagi. Sembilan belas hari sudah cukup membuatnya terlihat seperti berusia 35. Satu tahun lagi akan membuatnya seperti 45. Lima tahun lagi—ia tidak berani menyelesaikan hitungan itu.
+Arif menatap tangannya lagi. Delapan hari penuaan sudah cukup mengubah wajah di cermin itu. Satu tahun lagi—ia tidak berani menyelesaikan hitungan itu.
 
 Tapi ia memikirkan tiga host yang hilang. Tiga nyawa yang terjebak di dalam fusion Agung. Tiga orang yang, seandainya ia tidak melakukan apa-apa, akan menjadi bagian dari Tuhan yang tidak pernah diminta siapa pun.
-
-Tapi ia memikirkan tiga host yang hilang. Tiga nyawa yang terjebak di dalam fusion Agung.
 
 "Baik," katanya. "Aku bersedia."
 

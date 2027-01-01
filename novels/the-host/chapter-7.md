@@ -3,7 +3,7 @@ title: "Memory Dive"
 chapter: 7
 ---
 
-Tiga hari sejak pertemuan Sangha Network. Empat hari sejak Arif kembali ke Maya's safe house. Dua hari sejak ponselnya menerima pesan dari nomor yang tidak dikenal: **"Purists sudah tahu kamu ada di sana."**
+Tiga hari sejak pertemuan Sangha Network. Empat hari sejak Arif kembali ke safe house Maya. Dua hari sejak ponselnya menerima pesan dari nomor yang tidak dikenal: **"Purists sudah tahu kamu ada di sana."**
 
 Arif duduk di sofa tua di ruang bawah tanah Maya. Lampu kecil di atas meja menyorot buku-buku tebal, lukisan-lukisan kuno, dan peta yang penuh dengan tanda-tanda. Di tangannya, secangkir teh yang sudah dingin.
 

@@ -15,7 +15,7 @@ Dan Agung.
 
 *Dia belum menyebut Agung sebelumnya.*
 
-Arif membuka Mind Palace, mencari buku yang baru muncul seminggu lalu. *"Mereka yang Berbagi Tubuh - Kasus 5: Brahma Shard."*
+Arif membuka Mind Palace, mencari buku yang baru muncul sepuluh hari lalu. *"Mereka yang Berbagi Tubuh - Kasus 5: Brahma Shard."*
 
 Buku ini baru muncul setelah pertemuan dengan Sari. Seolah ada sesuatu yang terhubung—satu informasi membuka jalan untuk informasi lain.
 

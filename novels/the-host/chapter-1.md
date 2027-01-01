@@ -37,7 +37,7 @@ Sampai suara itu muncul.
 
 *Pertanyaan yang salah. Pertanyaan yang tepat: siapa aku? Dan siapa kamu?*
 
-Arif tidak menjawab. Ia tidak bisa menjawab. Throathnya terasa kering, dan dunia tiba-tiba berputar. Ia melihat bayangan—sekelumit gambar yang bukan miliknya. Istana tinggi dengan pilar emas. Wanita berpakaian putih berdiri di tepi tangga, matanya penuh air mata. Laki-laki dengan busur di punggungnya, wajahnya samar tapi tatapannya tajam seperti pisau.
+Arif tidak menjawab. Ia tidak bisa menjawab. Tenggorokannya terasa kering, dan dunia tiba-tiba berputar. Ia melihat bayangan—sekelumit gambar yang bukan miliknya. Istana tinggi dengan pilar emas. Wanita berpakaian putih berdiri di tepi tangga, matanya penuh air mata. Laki-laki dengan busur di punggungnya, wajahnya samar tapi tatapannya tajam seperti pisau.
 
 *Itu... Lanka. Itu... Sita. Itu...*
 

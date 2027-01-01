@@ -14,12 +14,13 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Rahwana | ancient consciousness | raja Alengka, sepuluh kepala (mitos), kesadaran kuno |
 | Dr. Sari Wulandari | mentor, psikolog UI | host Sita, 30-an tahun, Assimilationist |
 | Sita | ancient consciousness dalam Sari | permaisuri, bijak |
-| Hendra | rival jadi sekutu | CEO TechNovus, host Indrajit, awalnya Purist |
+| Hendra Wijaya | rival jadi sekutu | CEO TechNovus, host Indrajit, awalnya Purist |
 | Indrajit | ancient consciousness dalam Hendra | putra Rahwana |
 | Maya | sekutu independen | pemilik toko antik, host Surpanakha, tidak terikat faksi |
 | Surpanakha | ancient consciousness dalam Maya | saudari Rahwana |
 | Agung | antagonis utama | Sangha elder, host sebagian Brahma (shard) |
 | Brahma | dewa pencipta | hanya sebagian (shard) ada di Agung |
+| Arjuna, Srikandi, Kumbakarna | ancient consciousness tiga host korban pertama Agung | Host mereka (manajer restoran Kemang 34, guru SMA Depok 29, pengusaha properti Kelapa Gading 41) diambil sebelum bab 6; ritual Prambanan bab 10 |
 
 ### Tempat
 | Nama baku | Catatan |
@@ -75,7 +76,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Lie**: "Kesempurnaan datang dari penyatuan total. Individualitas adalah kelemahan."
 - **Want**: Menciptakan Sang Penjaga Akhir, wadah tunggal untuk semua consciousness
 - **Need**: Menerima bahwa kesempurnaan tidak pernah ada, dan diversity adalah kekuatan
-- **Pembelaan dirinya**: "Aku tidak membunuh—aku menciptakan. Aku mengakhiri penderaan host yang terpecah-pecah, memberikan mereka kesatuan abadi. Setiap consciousness yang kuambil akan hidup selamanya dalam wadah yang sempurna. Ini bukan pengorbanan—ini evolusi. Dan kalian yang menolak hanyalah takut pada perubahan yang tidak bisa kalian pahami."
+- **Pembelaan dirinya**: "Aku tidak membunuh—aku menciptakan. Aku mengakhiri penderitaan host yang terpecah-pecah, memberikan mereka kesatuan abadi. Setiap consciousness yang kuambil akan hidup selamanya dalam wadah yang sempurna. Ini bukan pengorbanan—ini evolusi. Dan kalian yang menolak hanyalah takut pada perubahan yang tidak bisa kalian pahami."
 - **Jadwalnya**: 
   - Bab 3-6: mengamati, mengumpulkan informasi tentang Arif
   - Bab 7-9: mengambil 3 host pertama untuk ritual
@@ -129,7 +130,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
   - Mind Palace: bab 2
   - Karma Sense: bab 7, 8, 10
   - Shadow Step: bab 8, 11
-  - Karma Severing: bab 10 (12 utas), bab 14 (ribuan utas)
+  - Karma Severing: bab 10 (12 utas = 12 tahun), bab 14 (232 utas: 110 oleh Arif + 122 oleh Rahwana = 232 tahun; total 244 tahun, dibagi separuh)
 
 ## Timeline
 
@@ -161,7 +162,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 
 | Ditanam di bab | Apa | Sudah ditembakkan? |
 |---|---|---|
-| 2 | Lima skill Rahwana (Mind Palace, Karma Sense, Shadow Step, Soul Whisper, +1 lagi) | Ya—semua digunakan kecuali 1 yang tidak disebutkan |
+| 2 | Lima skill Rahwana (Mind Palace, Karma Sense, Shadow Step, Soul Whisper, +1 lagi) | Ya—yang kelima adalah Karma Severing (terungkap bab 10); Soul Whisper dipakai Agung bab 12 dan Rahwana bab 14 |
 | 3 | "Jangan percaya siapapun sepenuhnya" | Ya—Sari berkhianat bab 9 |
 | 4 | Hendra menawarkan fusion total | Ya—ditolak, lalu aliansi bab 11 |
 | 5 | Karma Stone | Ya—digunakan bab 5 |

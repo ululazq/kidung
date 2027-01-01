@@ -137,7 +137,7 @@ Arif menatap tangannya yang gemetar. "Berapa tahun lagi aku punya?"
 
 *Angka yang salah yang menakutkan, Arif. Dan malam ini, semua angka kita salah.*
 
-Arif menatap tangannya. Kulitnya mengkerut seperti orang berusia 70 tahun. Rambutnya putih sepenuhnya. Punggungnya bengkok.
+Arif menatap tangannya. Kulitnya mengerut jauh melampaui usianya. Rambutnya putih sepenuhnya. Punggungnya bengkok.
 
 Dua belas tahun. Ia baru berusia 28. Sekarang ia terlihat seperti 40.
 

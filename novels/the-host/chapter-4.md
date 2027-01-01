@@ -3,7 +3,7 @@ title: "Rival Revealed"
 chapter: 4
 ---
 
-Dua minggu sejak pertemuan dengan Dr. Sari.
+Sehari sejak pertemuan dengan Dr. Sari.
 
 Arif kembali ke rutinitasnya. Pagi: kerja di kantor Senayan, menatap spreadsheet dan kode. Siang: makan di warung tepi jalan, nasi goreng dengan telur ceplok. Malam: apartemen kecil, laptop, dan percakapan panjang dengan Rahwana.
 
