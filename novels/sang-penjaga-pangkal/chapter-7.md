@@ -7,9 +7,9 @@ Rangga tidak pergi langsung.
 
 Ia berhenti di tepi kawasan pada pagi setelah potongan itu, duduk di tempat yang sama seperti biasanya, dengan potongan itu di pangkuannya — terbungkus serat yang basah, berdenyut pelan seperti jantung yang baru lahir. Ia tidak berbicara lama. Ia hanya duduk, dan menyimak, dan aku menyimak balik.
 
-"Ada yang harus kubereskan dulu," katanya akhirnya. "Sebelum aku pergi ke Sarang. Ada satu orang yang harus kutemui — di kampung di ujung jembatan utara. Kepala kampungnya. Mak Inah."
+"Ada yang harus kubereskan dulu," katanya akhirnya. "Sebelum aku pergi ke Sarang. Ada satu orang yang harus kutemui — di kampung di ujung Jembatan Utara. Kepala kampungnya. Mak Inah."
 
-Aku menyimak denyutnya ketika ia menyebut nama itu, dan aku menyimak sesuatu yang tidak ia katakan: Rangga tidak hanya akan melewati kampung itu. Ia akan berhenti di sana. Ia akan bertanya. Dan aku — yang telah menyimak Mak Inah selama dua puluh delapan tahun, yang menyimpan denyut janjinya di tepi kampung yang hanyut, yang telah menyimak para pemangkas datang dan pergi dari Ranting dengan pesan-pesan dari Sarang — aku tahu apa yang akan terjadi kalau Rangga bertanya kepada perempuan itu tentang potongan yang ia bawa.
+Aku menyimak denyutnya ketika ia menyebut nama itu, dan aku menyimak sesuatu yang tidak ia katakan: Rangga tidak hanya akan melewati kampung itu. Ia akan berhenti di sana. Ia akan bertanya. Dan aku — yang telah menyimak Mak Inah selama dua puluh delapan tahun, yang menyimpan denyut janjinya di tepi kampung yang hanyut, yang telah menyimak para Pemangkas datang dan pergi dari Ranting dengan pesan-pesan dari Sarang — aku tahu apa yang akan terjadi kalau Rangga bertanya kepada perempuan itu tentang potongan yang ia bawa.
 
 Aku ingin menghentikannya. Aku ingin mengirim denyut yang berkata: *jangan ke sana. Kembali. Bawa potongan itu langsung ke Sarang, lewat jalur selatan, jangan berhenti.* Tetapi aku tidak bisa. Bukan karena aku tidak bergerak — aku tidak pernah bergerak — tetapi karena denyut yang kusimpan di dadaku, denyut Rangga, sudah memutuskan. Ia tahu risiko. Ia memilih untuk tetap pergi. Dan yang bisa dilakukan penjaga ketika seseorang yang dicintainya memilih adalah menyimpan, dan menunggu, dan berharap bahwa ia salah tentang apa yang akan terjadi.
 
@@ -17,15 +17,15 @@ Aku ingin menghentikannya. Aku ingin mengirim denyut yang berkata: *jangan ke sa
 
 Aku tidak menjawab. Tidak perlu. Ia sudah membacanya.
 
-"Aku harus," katanya. "Potongan ini berasal dari Pangkal. Widura menyuruhku membawanya ke Sarang. Tapi ada yang aneh — Widura tidak pernah menyebut Ranting. Tidak pernah. Ia menyuruhku lewat jalur selatan, menghindari jembatan utara, menghindari kampung itu." Ia menatap potongan itu. "Kenapa? Apa yang ada di Ranting yang tidak ingin ia kulihat?"
+"Aku harus," katanya. "Potongan ini berasal dari Pangkal. Widura menyuruhku membawanya ke Sarang. Tapi ada yang aneh — Widura tidak pernah menyebut Ranting. Tidak pernah. Ia menyuruhku lewat jalur selatan, menghindari Jembatan Utara, menghindari kampung itu." Ia menatap potongan itu. "Kenapa? Apa yang ada di Ranting yang tidak ingin ia kulihat?"
 
-Aku menyimak denyutnya, dan aku melihat: ia sudah tahu sebagian jawabannya. Ia tahu karena ia telah belajar membaca — dan karena potongan itu, yang merupakan bagian dari tubuhku, mengalirkan sesuatu kepadanya: denyut Ranting, denyut Titik yang dijaga perempuan tua itu, denyut sesuatu yang terkubur di bawahnya yang telah lama kusimpan dalam ingatanku.
+Aku menyimak denyutnya, dan aku melihat: ia sudah tahu sebagian jawabannya. Ia tahu karena ia telah belajar membaca — dan karena potongan itu, yang merupakan bagian dari tubuhku, mengalirkan sesuatu kepadanya: denyut Ranting, denyut Titik yang dijaga perempuan tua itu, denyut janji perempuan itu, dan denyut pesan-pesan yang selama ini datang ke Ranting dari Sarang.
 
-"Ada sesuatu di bawah Titik itu," bisik Rangga. "Bukan Benih. Sesuatu yang lain. Dan Mak Inah menjaganya — bukan menjaga, menyembunyikan."
+"Ada sesuatu yang disembunyikan di Ranting," bisik Rangga. "Bukan Benih. Sesuatu yang lain. Dan Mak Inah tahu — ia menyembunyikannya, bukan menjaganya."
 
 Aku mengirim satu denyut: *ya.*
 
-Ia menatapku lama. Lalu ia berkata: "Kalau begitu aku harus ke sana dulu. Sebelum aku membawa ini ke Sarang. Aku harus melihat sendiri apa yang ia sembunyikan — supaya aku tahu apa yang harus kubawa."
+Ia menatapku lama. Lalu ia berkata: "Kalau begitu aku harus ke sana dulu. Sebelum aku membawa ini ke Sarang. Aku harus melihat sendiri apa yang ia sembunyikan — supaya aku tahu apa yang sebenarnya harus kubawa, dan kepada siapa."
 
 ---
 
@@ -51,7 +51,7 @@ Aku menyimpan kata-kata itu juga.
 
 Sekarang ia mengukir tanda itu di tabung, dan ia membuka tabung itu, dan ia berbicara ke dalamnya — pelan, seperti orang yang berbicara kepada anaknya yang sedang tidur. Aku menyimak isi pesannya: kata-kata tentang jalur, tentang kabut, tentang cinta; kata-kata yang tidak bisa ia ucapkan di depan umum; kata-kata terakhir yang disiapkan seseorang yang tidak tahu apakah ia akan pulang.
 
-"Kalau kau mendengar ini," katanya ke dalam tabung, "berarti sesuatu telah terjadi padaku. Dan aku ingin kau tahu — Jaya — bahwa apa pun yang terjadi, aku pergi untuk membawa sesuatu pulang. Aku tidak tahu apakah aku akan sampai. Tetapi kalau aku tidak sampai, kau harus tahu: ayahmu tidak pernah menyerah. Ayahmu hanya terlambat."
+"Kalau kau mendengar ini," katanya ke dalam tabung, "berarti jembatan itu sudah dipotong, dan aku sudah tidak bisa kembali. Dan aku ingin kau tahu — Jaya — bahwa apa pun yang terjadi, aku pergi untuk membawa sesuatu pulang. Aku tidak tahu apakah aku akan sampai. Tetapi kalau aku tidak sampai, kau harus tahu: ayahmu tidak pernah menyerah. Ayahmu hanya terlambat."
 
 Ia menutup tabung itu. Ia mengikatnya dengan tali serat — dan aku menyimak ia mengikatnya dengan simpul yang khusus, simpul yang hanya diajarkan para penghubung kepada anak-anak mereka. Ia menekan tabung itu ke dadanya sebentar, seperti orang yang memeluk sesuatu yang tidak bisa ia peluk, lalu ia meletakkannya di pangkuannya dan menatapnya lama.
 
@@ -81,12 +81,12 @@ Dan kemudian aku menunggu.
 
 Aku menunggu dengan cara yang berbeda dari dua puluh delapan tahun sebelumnya. Sebelum Rangga, menunggu adalah tugas — menyimak, menyimpan, bertahan. Sekarang menunggu adalah sesuatu yang lain. Sekarang aku menunggu seseorang. Sekarang aku menunggu dengan denyut potongan itu di dadaku — denyut yang hangat, yang berdenyut pelan seperti jantung, yang masih bagian dari tubuhku — dan aku menyimaknya bergerak di sepanjang jalur utara, menjauh, semakin jauh, menuju kampung di ujung jembatan yang menghadap ke arah Pangkal.
 
-Aku menyimak denyut itu selama tiga hari. Aku menyimaknya melewati pondok penghubung, melewati kampung-kampung, melewati kabut. Aku menyimaknya sampai ia tiba di Ranting — kampung di ujung jembatan utara, kampung dengan Titik yang dijaga perempuan tua yang berjanji.
+Aku menyimak denyut itu selama tiga hari. Aku menyimaknya melewati pondok penghubung, melewati kampung-kampung, melewati kabut. Aku menyimaknya sampai ia tiba di Ranting — kampung di ujung Jembatan Utara, kampung dengan Titik yang dijaga perempuan tua yang berjanji.
 
-Aku menyimak ia disambut seperti tamu yang dihormati — karena ia penghubung, karena ia membawa tabung berstempel, karena kepala kampung menerimanya di beranda dengan teh serap yang hangat. Aku menyimak ia berbicara dengan Mak Inah — menyimak ia bertanya dengan cara yang pelan, menyimak ia menyebut potongan itu, menyimak ia menyebut Pangkal, menyimak ia menyebut Benih. Dan aku menyimak Mak Inah mendengarkan.
+Aku menyimak ia disambut seperti tamu yang dihormati — karena ia penghubung, karena ia membawa tabung perintah berstempel Dewan, karena kepala kampung menerimanya di beranda dengan teh serap yang hangat. Aku menyimak ia berbicara dengan Mak Inah — menyimak ia bertanya dengan cara yang pelan, menyimak ia menyebut potongan itu, menyimak ia menyebut Pangkal, menyimak ia menyebut Benih. Dan aku menyimak Mak Inah mendengarkan.
 
 Aku tidak bisa mendengar kata-kata mereka — hanya denyut — tetapi aku menyimak denyut Mak Inah berubah. Aku menyimak denyut yang pernah kubisiki *jangan* menutup diri, pelan, seperti pintu yang ditutup dari dalam. Aku menyimak Rangga terus bertanya. Aku menyimak Mak Inah tidak menjawab.
 
-Dan malam itu, ketika Rangga pergi ke pondok penghubung untuk tidur, aku menyimak Mak Inah berdiri di berandanya, menatap ke arah jalur Pangkal, dengan denyut yang berkata: *ia tahu. Ia tahu apa yang terkubur.*
+Dan malam itu, ketika Rangga pergi ke pondok penghubung untuk tidur, aku menyimak Mak Inah berdiri di berandanya, menatap ke arah jalur Pangkal, dengan denyut yang berkata: *ia tahu. Ia tahu apa yang ia bawa.*
 
 Dan kemudian denyut itu berhenti.

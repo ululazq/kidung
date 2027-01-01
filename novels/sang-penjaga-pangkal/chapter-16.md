@@ -5,9 +5,9 @@ title: "Bab 16: Dua Denyut"
 
 Pagi itu, denyut dunia berhenti.
 
-Bukan berhenti selamanya — berhenti seperti jantung yang menahan napas sebelum lompatan. Aku menyimak dari pangkuan, dan untuk sesaat semuanya hening: pemangkas yang menunggu, kampung yang belum tahu, kabut yang menggantung di atas jembatan yang sekarat. Dunia sedang menahan napas. Dunia tidak tahu bahwa ia sedang menahan napas — tetapi aku tahu. Aku telah menyimak dunia cukup lama untuk mengenali momen-momen seperti ini: momen ketika semuanya berubah, dan tidak ada yang tahu bahwa semuanya berubah, kecuali yang menyimak.
+Bukan berhenti selamanya — berhenti seperti jantung yang menahan napas sebelum lompatan. Aku menyimak dari pangkuan, dan untuk sesaat semuanya hening: Pemangkas yang menunggu, kampung yang belum tahu, kabut yang menggantung di atas jembatan yang sekarat. Dunia sedang menahan napas. Dunia tidak tahu bahwa ia sedang menahan napas — tetapi aku tahu. Aku telah menyimak dunia cukup lama untuk mengenali momen-momen seperti ini: momen ketika semuanya berubah, dan tidak ada yang tahu bahwa semuanya berubah, kecuali yang menyimak.
 
-Dan aku menyimak. Aku menyimak dari pangkuan, dan aku menyimak semuanya bergerak ke satu titik: Ranting. Pemangkas yang menunggu di pinggir kampung. Kepala kampung yang berdiri di berandanya. Pemuda penghubung yang tiba di tengah kabut. Gadis yang jalinnya salah, yang pergi ke jembatan yang sekarat — jembatan yang menyimpan suara Rangga — untuk yang terakhir kalinya sebelum semuanya terjadi.
+Dan aku menyimak. Aku menyimak dari pangkuan, dan aku menyimak semuanya bergerak ke satu titik: Ranting. Pemangkas yang menunggu di pinggir kampung. Kepala kampung yang berdiri di berandanya. Pemuda penghubung yang mendekat di tengah kabut. Gadis yang jalinnya salah, yang pergi ke jembatan yang sekarat — jembatan yang menyimpan suara Rangga — untuk yang terakhir kalinya sebelum semuanya terjadi.
 
 Aku menyimak ia berjalan ke jembatan itu. Aku menyimak ia berlutut di atas serat yang dingin. Aku menyimak ia meletakkan telapak tangannya di atas akar.
 
@@ -23,7 +23,7 @@ Aku menyimak akar itu berbicara.
 
 Bukan dengan kata-kata yang bisa didengar telinga. Dengan cara akar berbicara: dengan mengalirkan denyut, dengan membuka ingatan, dengan melepaskan suara yang telah disimpannya selama dua belas tahun. Aku menyimak suara Rangga mengalir ke telapak tangan gadis itu — suara yang terengah-engah, suara yang basah, suara yang tidak pernah selesai — dan aku menyimak gadis itu menerimanya. Ia menerimanya seperti menerima sesuatu yang berat dan berharga, seperti menerima sesuatu yang akan ia bawa selama sisa hidupnya. Aku menyimak denyutnya sendiri — denyut yang menyimak seperti aku menyimak, denyut yang tidak bisa berhenti, denyut yang telah mendengar hal-hal yang tidak seharusnya didengar siapa pun — dan aku menyimak ia mendengar.
 
-Bukan denyut. Suara. Suara lelaki yang terengah-engah, suara yang telah kusimpan selama dua belas tahun, suara yang telah kuletakkan di akar jembatan itu seperti menaruh anak di pangkuan orang yang tepat:
+Bukan denyut. Suara. Suara lelaki yang terengah-engah, suara yang telah kujaga agar tidak pudar selama dua belas tahun, suara yang disimpan akar jembatan itu sejak malam ia mati:
 
 *Benih... mereka potong Pangkal, bukan Layu alami... Inah tahu. Inah yang mengubur...*
 
@@ -35,17 +35,17 @@ Ayu.
 
 Aku menyimpan nama itu seperti menyimpan semuanya — di dadaku, di samping Karang Tua, di samping nama Widura, di samping tawa Rangga, di samping semua yang dunia coba lupakan. Aku menyimpannya, karena aku tahu: nama ini akan menjadi bagian dari cerita yang lebih besar. Nama ini akan membawa kebenaran keluar dari jembatan yang sekarat, ke dalam kampung, ke dalam dunia. Nama ini adalah awal.
 
-Dan aku, yang telah menyimpan awal-awal selama seratus dua puluh tahun, menyimpan yang ini dengan cara yang paling hati-hati.
+Dan aku, yang telah menyimpan begitu banyak awal selama seratus dua puluh tahun, menyimpan yang ini dengan cara yang paling hati-hati.
 
 ---
 
 Aku menyimak dunia bergerak setelah itu.
 
-Aku menyimak Ayu pergi ke gubuk penjalin tertua, menyimak ia menceritakan apa yang ia dengar, menyimak penjalin tua itu membuka rahasia yang telah ia simpan selama dua belas tahun. Aku menyimak denyut penjalin tua itu — denyut yang telah menunggu selama dua belas tahun untuk seseorang yang siap mendengar, denyut yang berkata: *jembatan itu tidak putus sendiri.* Aku menyimak Ayu menerima rahasia itu, dan aku menyimak ia memutuskan: ia akan menyimak sampai ke ujungnya. Ia akan menyimak sampai ia tahu apa yang dikubur.
+Aku menyimak Ayu masih berlutut di jembatan itu, telapaknya belum berani terangkat sepenuhnya, dan aku menyimak ia memutuskan: ia akan menyimak sampai ke ujungnya. Ia akan menyimak sampai ia tahu apa yang dikubur.
 
-Aku menyimpan itu juga. Aku menyimpan keputusannya, seperti aku menyimpan keputusan Rangga, seperti aku menyimpan keputusan setiap orang yang memilih untuk membawa kebenaran. Keputusan adalah hal yang paling berat untuk disimpan — tetapi juga yang paling penting, karena keputusanlah yang menggerakkan dunia. Aku menyimak pemuda penghubung bergerak di jalur-jalur, membawa surat ayahnya, tidak tahu bahwa ia sedang mendekati kuburan ayahnya. Aku menyimak kepala kampung yang berdiri di berandanya, dengan denyut yang bergetar, yang telah memilih dan tidak bisa lagi berbalik. Aku menyimak pemangkas-pemangkas yang menunggu di pinggir kampung, dengan pisau yang tajam, dengan perintah yang sudah lama dikeluarkan.
+Aku menyimpan itu juga. Aku menyimpan keputusannya, seperti aku menyimpan keputusan Rangga, seperti aku menyimpan keputusan setiap orang yang memilih untuk membawa kebenaran. Keputusan adalah hal yang paling berat untuk disimpan — tetapi juga yang paling penting, karena keputusanlah yang menggerakkan dunia. Aku menyimak pemuda penghubung bergerak di jalur-jalur, membawa surat ayahnya, tidak tahu bahwa ia sedang mendekati kuburan ayahnya. Aku menyimak kepala kampung yang berdiri di berandanya, dengan denyut yang bergetar, yang telah memilih dan tidak bisa lagi berbalik. Aku menyimak Pemangkas-Pemangkas yang menunggu di pinggir kampung, dengan pisau yang tajam, dengan perintah yang sudah lama dikeluarkan.
 
-Semuanya bergerak ke titik yang sama. Semuanya bergerak ke kebenaran yang telah kusimpan selama empat puluh tahun — kebenaran yang telah kubiarkan Rangga bawa, kebenaran yang telah kubiarkan potongan itu tunggu, kebenaran yang telah kuletakkan di akar jembatan yang sekarat.
+Semuanya bergerak ke titik yang sama. Semuanya bergerak ke kebenaran yang telah kusimpan selama empat puluh tahun — kebenaran yang telah kubiarkan Rangga bawa, kebenaran yang telah kubiarkan potongan itu tunggu, kebenaran yang telah kujaga di akar jembatan yang sekarat.
 
 Dan aku menyimak diriku sendiri — duduk di pangkuan Pangkal, seperti aku telah duduk selama seratus dua puluh tahun, dengan para penjaga lain di antara akar-akar, dengan denyut dunia yang mulai bergerak — dan untuk pertama kalinya, aku tidak merasa bahwa aku sedang menunggu sesuatu yang akan datang.
 
@@ -67,9 +67,9 @@ Aku telah menunggu seratus dua puluh tahun. Aku bisa menunggu dua belas tahun la
 
 Yang kutunggu sekarang sedang berjalan. Dan yang berjalan — aku telah belajar, dari Rangga, dari potongan yang menjawab, dari gadis yang mendengar — yang berjalan selalu tiba. Tidak selalu hari ini. Tidak selalu besok. Tetapi ia tiba, dan ketika ia tiba, ia membawa apa yang telah kusimpan, dan apa yang telah kusimpan menjadi apa yang pulang.
 
-Di Kampung Ranting, di ujung Jembatan Utara, seorang gadis yang jalinnya salah sedang berjalan menuju rumahnya, dengan suara orang mati di telapak tangannya dan kebenaran yang mulai bergerak di dalam dadanya. Ia tidak tahu apa yang baru saja ia dengar. Ia tidak tahu bahwa ia telah menjadi pembawa — bahwa kebenaran yang telah kusimpan selama empat puluh tahun, yang telah kubiarkan Rangga bawa, yang telah kubiarkan potongan itu tunggu, baru saja jatuh ke telapak tangannya seperti benih yang jatuh ke tanah yang siap.
+Di Kampung Ranting, di ujung Jembatan Utara, seorang gadis yang jalinnya salah masih berlutut di ujung jembatan itu, dengan suara orang mati di telapak tangannya dan kebenaran yang mulai bergerak di dalam dadanya. Ia tidak tahu apa yang baru saja ia dengar. Ia tidak tahu bahwa ia telah menjadi pembawa — bahwa kebenaran yang telah kusimpan selama empat puluh tahun, yang telah kubiarkan Rangga bawa, yang telah kubiarkan potongan itu tunggu, baru saja jatuh ke telapak tangannya seperti benih yang jatuh ke tanah yang siap.
 
-Di jalur-jalur, seorang pemuda penghubung sedang membawa surat ayahnya ke arah kuburan yang terbuka. Ia tidak tahu bahwa di ujung jalur itu, di bawah Titik kampung yang tidak pernah ia kunjungi, ayahnya telah menunggunya selama dua belas tahun — dan bahwa potongan yang akan ia bawa pulang adalah potongan yang sama dengan potongan yang ayahnya pernah bawa, potongan yang merupakan bagian dari tubuhku.
+Di jalur-jalur, seorang pemuda penghubung sedang membawa surat ayahnya ke arah kuburan yang akan dibuka. Ia tidak tahu bahwa di ujung jalur itu, di bawah Titik kampung yang tidak pernah ia kunjungi, ayahnya telah menunggunya selama dua belas tahun — dan bahwa potongan yang akan ia bawa pulang adalah potongan yang sama dengan potongan yang ayahnya pernah bawa, potongan yang merupakan bagian dari tubuhku.
 
 Dan di bawah Titik kampung itu, potongan yang merupakan bagian dari tubuhku sedang berdenyut — pelan, teratur, seperti jantung yang telah menunggu — menunggu tangan yang akan mengangkatnya, menunggu perjalanan pulang yang telah kunanti.
 
@@ -83,7 +83,7 @@ Dan di ujung dunia, akar Jembatan Utara berdenyut dengan irama yang bukan milikn
 
 Itu denyutku.
 
-Aku menyimak denyut itu berlari melewati akar-akar, melewati kabut, melewati jarak — dan aku menyimak gadis itu merasakannya, di bawah telapak tangannya, denyut yang bukan milik jembatan yang sekarat itu. Aku menyimak ia menoleh, menyimak ia mencari, menyimak ia tidak menemukan apa pun kecuali denyut yang semakin cepat. Ia belum tahu apa yang telah mulai bergerak. Ia belum tahu bahwa kebenaran telah jatuh ke telapak tangannya.
+Aku menyimak denyut itu berlari melewati akar-akar, melewati kabut, melewati jarak — dan aku menyimak gadis itu meletakkan lagi telapaknya dan merasakannya di bawah telapak tangannya, denyut yang bukan milik jembatan yang sekarat itu. Aku menyimak ia menoleh, menyimak ia mencari, menyimak ia tidak menemukan apa pun kecuali denyut yang semakin cepat. Ia belum tahu apa yang telah mulai bergerak. Ia belum tahu bahwa kebenaran telah jatuh ke telapak tangannya.
 
 Tetapi ia akan tahu. Itu janjiku.
 

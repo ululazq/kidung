@@ -3,7 +3,7 @@ chapter: 10
 title: "Bab 10: Nama yang Dibuang"
 ---
 
-Sudah waktunya aku menceritakan dari mana aku berasal.
+Malam ini aku mengingat dari mana aku berasal.
 
 Seratus dua puluh tahun lalu, sebelum Widura, sebelum racun, sebelum Pangkal mengeluh — aku bernama Wening.
 
@@ -11,13 +11,13 @@ Aku adalah penjalin dari kampung di jalur utara, dekat tempat akar-akar mulai na
 
 Ketika Pemangkasan Besar datang, aku berusia dua puluh tiga tahun.
 
-Aku menyimaknya sebelum para pemangkas tiba — denyut Pulau Karang Tua yang berubah, denyut yang mulai memudar seperti cahaya yang kehabisan minyak. Aku menyimak denyut itu selama berhari-hari, dan aku menyimak hal yang tidak bisa kupercayai: pulau itu tidak mati. Ia layu, ia sakit, denyutnya semakin pelan — tetapi di dalam denyut yang pelan itu, di dalam intinya, masih ada sesuatu yang berdenyut dengan cara yang tidak bisa kusebut mati. Ia menunggu. Aku tidak tahu apa yang ia tunggu. Aku hanya tahu bahwa ia menunggu.
+Aku menyimaknya sebelum para Pemangkas tiba — denyut Pulau Karang Tua yang berubah, denyut yang mulai memudar seperti cahaya yang kehabisan minyak. Aku menyimak denyut itu selama berhari-hari, dan aku menyimak hal yang tidak bisa kupercayai: pulau itu tidak mati. Ia layu, ia sakit, denyutnya semakin pelan — tetapi di dalam denyut yang pelan itu, di dalam intinya, masih ada sesuatu yang berdenyut dengan cara yang tidak bisa kusebut mati. Ia menunggu. Aku tidak tahu apa yang ia tunggu. Aku hanya tahu bahwa ia menunggu.
 
-Aku pergi ke tepi kampungku dan aku menyimak lebih dalam — menyimak sampai ke ujung Jalinan, ke arah utara, ke tempat pulau besar itu menggantung di ujung akar-akar. Dan aku menyimak para pemangkas datang dengan pisau mereka. Aku menyimak pulau itu sakit — bukan mati, tetapi sakit, layu, dengan denyut yang semakin pelan. Dan aku menyimak para pemangkas tiba dengan pisau mereka, dan aku menyimak mereka mengukur, dan aku menyimak mereka memotong.
+Aku pergi ke tepi kampungku dan aku menyimak lebih dalam — menyimak sampai ke ujung Jalinan, ke arah utara, ke tempat pulau besar itu menggantung di ujung akar-akar. Dan aku menyimak para Pemangkas datang dengan pisau mereka. Aku menyimak pulau itu sakit — bukan mati, tetapi sakit, layu, dengan denyut yang semakin pelan. Dan aku menyimak para Pemangkas tiba dengan pisau mereka, dan aku menyimak mereka mengukur, dan aku menyimak mereka memotong.
 
-Aku tidak bisa melihatnya dari kampungku. Tetapi aku menyimaknya — menyimak denyut Karang Tua putus dari Jalinan, menyimak pulau itu hanyut, menyimak denyutnya menjauh semakin jauh, semakin samar, seperti suara yang tenggelam. Aku menyimak pemangkas-pemangkas itu membersihkan pisau mereka dan berjalan pergi, menyimak Dewan mencatat pemangkasan besar pertama sebagai kemenangan, menyimak para penghubung membawa kabar itu ke seluruh Jalinan dengan wajah yang tenang. "Pulau yang sakit," kata mereka. "Pulau yang harus dilepaskan. Yang tersisa akan lebih kuat."
+Aku tidak bisa melihatnya dari kampungku. Tetapi aku menyimaknya — menyimak denyut Karang Tua putus dari Jalinan, menyimak pulau itu hanyut, menyimak denyutnya menjauh semakin jauh, semakin samar, seperti suara yang tenggelam. Aku menyimak Pemangkas-Pemangkas itu membersihkan pisau mereka dan berjalan pergi, menyimak Dewan mencatat Pemangkasan Besar pertama sebagai kemenangan, menyimak para penghubung membawa kabar itu ke seluruh Jalinan dengan wajah yang tenang. "Pulau yang sakit," kata mereka. "Pulau yang harus dilepaskan. Yang tersisa akan lebih kuat."
 
-Aku menyimak kampungku malam itu — orang-orang yang duduk di dapur umum, yang tidak tahu bahwa sesuatu yang besar telah dipotong dari dunia mereka, yang terus tertawa tentang hal-hal yang kecil. Dan aku menyimak denyut Karang Tua yang semakin jauh, yang masih berdetak di dalam air, yang tidak bisa didengar siapa pun kecuali aku — dan aku mengerti bahwa aku tidak bisa membiarkannya pergi. Aku menyimak seluruh dunia melupakan — para penjalin kembali ke pekerjaan mereka, para penghubung kembali meluncur, Dewan mencatat pemangkasan besar pertama sebagai kemenangan. Aku menyimak dunia bergerak maju, dan aku menyimak Karang Tua yang tertinggal, hanyut, tanpa siapa pun yang mengingatnya kecuali denyut yang samar itu yang terus berdetak di dalam air.
+Aku menyimak kampungku malam itu — orang-orang yang duduk di dapur umum, yang tidak tahu bahwa sesuatu yang besar telah dipotong dari dunia mereka, yang terus tertawa tentang hal-hal yang kecil. Dan aku menyimak denyut Karang Tua yang semakin jauh, yang masih berdetak di dalam air, yang tidak bisa didengar siapa pun kecuali aku — dan aku mengerti bahwa aku tidak bisa membiarkannya pergi. Aku menyimak seluruh dunia melupakan — para penjalin kembali ke pekerjaan mereka, para penghubung kembali meluncur, Dewan mencatat Pemangkasan Besar pertama sebagai kemenangan. Aku menyimak dunia bergerak maju, dan aku menyimak Karang Tua yang tertinggal, hanyut, tanpa siapa pun yang mengingatnya kecuali denyut yang samar itu yang terus berdetak di dalam air.
 
 Aku pergi ke tepi kawasan Pangkal malam itu. Aku tidak tahu mengapa. Aku hanya tahu bahwa aku harus pergi ke tempat yang paling dekat dengan pulau yang hanyut — dan tempat itu adalah gunung tempat seluruh Jalinan tumbuh.
 
@@ -53,7 +53,7 @@ Aku menyimpannya di dadaku, di antara denyut Karang Tua dan denyut kampung yang 
 
 Malam ini, ketika aku menyimak dunia yang semakin layu dan potongan yang menjawab dari dalam tanah, aku menyimpan namaku sekali lagi — pelan, seperti menyimpan sesuatu yang sangat rapuh — dan aku berpikir tentang apa artinya menjadi yang terakhir yang mengingat.
 
-Ada satu hal lagi yang ingin kuceritakan tentang malam itu — malam aku memilih duduk di sini. Bukan tentang Karang Tua, bukan tentang keputusan. Tentang yang termuda di antara para penjaga sekarang — ia bukan yang pertama yang datang setelah aku. Ada banyak yang datang dan pergi selama bertahun-tahun: beberapa tinggal beberapa musim, beberapa tinggal beberapa tahun, beberapa menjadi akar seperti aku dan tidak pernah pergi lagi. Aku menyimpan mereka semua — denyut mereka, nama-nama mereka yang dibuang, cara mereka duduk. Dan ketika aku berpikir tentang apa yang akan terjadi setelah aku, aku berpikir tentang mereka.
+Ada satu hal lagi yang kuingat tentang malam itu — malam aku memilih duduk di sini. Bukan tentang Karang Tua, bukan tentang keputusan. Tentang yang termuda di antara para penjaga sekarang — ia bukan yang pertama yang datang setelah aku. Ada banyak yang datang dan pergi selama bertahun-tahun: beberapa tinggal beberapa musim, beberapa tinggal beberapa tahun, beberapa menjadi akar seperti aku dan tidak pernah pergi lagi. Aku menyimpan mereka semua — denyut mereka, nama-nama mereka yang dibuang, cara mereka duduk. Dan ketika aku berpikir tentang apa yang akan terjadi setelah aku, aku berpikir tentang mereka.
 
 Yang termuda bertanya kepadaku sekali, bertahun-tahun lalu: *kalau kau tenggelam, siapa yang akan duduk di sini?*
 

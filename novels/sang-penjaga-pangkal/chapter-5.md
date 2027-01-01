@@ -9,9 +9,9 @@ Aku mendengar namanya sebelum aku melihatnya — denyut dunia menyebutnya sepert
 
 Ia datang ke kawasan Pangkal pada musim ketika racun itu disegarkan untuk ketujuh kalinya.
 
-Aku menyimak tiga pemangkas turun ke kaki Pangkal seperti biasa — pelan, di dalam akar, tanpa jejak — dan aku menyimak mereka menanam lagi, di tempat yang sama, di antara akar-akar yang paling tua. Aku telah menyimak ini tujuh kali. Aku telah menahannya tujuh kali. Aku tahu bentuk racunnya sekarang — benang yang melingkar, yang membaca, yang membuat lupa — dan aku tahu cara menahannya: aku menyimpan setiap ingatan yang mulai pudar sebelum ia sempat hilang, seperti orang menangkap daun sebelum jatuh ke air.
+Aku menyimak tiga Pemangkas turun ke kaki Pangkal seperti biasa — pelan, di dalam akar, tanpa jejak — dan aku menyimak mereka menanam lagi, di tempat yang sama, di antara akar-akar yang paling tua. Aku telah menyimak ini tujuh kali. Aku telah menahannya tujuh kali. Aku tahu bentuk racunnya sekarang — benang yang melingkar, yang membaca, yang membuat lupa — dan aku tahu cara menahannya: aku menyimpan setiap ingatan yang mulai pudar sebelum ia sempat hilang, seperti orang menangkap daun sebelum jatuh ke air.
 
-Ketika pemangkas-pemangkas itu pergi, aku menyimak jejak mereka — dan aku menemukan jejak yang lain.
+Ketika Pemangkas-Pemangkas itu pergi, aku menyimak jejak mereka — dan aku menemukan jejak yang lain.
 
 Seseorang telah mengikuti mereka. Bukan dari atas — dari samping, dari tempat yang tidak pernah dilewati siapa pun, dengan cara yang tidak meninggalkan jejak yang bisa dikenali. Aku menyimak lebih dalam, dan aku menemukannya: seorang penghubung muda, bersembunyi di antara akar-akar di tepi kawasan, dengan mata yang tidak berkedip dan denyut yang tidak bergetar.
 
@@ -41,7 +41,7 @@ Aku menyimaknya belajar — itu yang paling aneh. Ia tidak datang untuk mencuri,
 
 Suatu hari, aku menyimak ia berbicara — tidak kepada siapa pun, hanya kepada dirinya sendiri, dengan suara yang pelan seperti orang yang sedang mengingat sesuatu. "Dua denyut untuk 'dengar'. Tiga untuk 'tunggu'. Dan yang panjang itu —" ia berhenti, dan aku merasakan denyutnya mencari, "— itu untuk 'pulang'."
 
-Aku terkejut. Aku tidak ingat kapan terakhir kali aku terkejut — mungkin tidak pernah, dalam seratus dua puluh tahun. Tetapi aku terkejut sekarang. Ia telah membaca denyutku. Ia telah membaca bahasa yang tidak pernah diajarkan siapa pun, bahasa yang hanya kami, para penjaga, yang tahu — dan ia membacanya dengan benar.
+Aku terkejut. Aku tidak ingat kapan terakhir kali aku terkejut — mungkin tidak pernah, dalam seratus delapan tahun. Tetapi aku terkejut sekarang. Ia telah membaca denyutku. Ia telah membaca bahasa yang tidak pernah diajarkan siapa pun, bahasa yang hanya kami, para penjaga, yang tahu — dan ia membacanya dengan benar.
 
 Aku menjawab — tidak sengaja, tanpa berpikir, seperti orang yang terbiasa sendirian dan tiba-tiba mendengar suara. Aku mengirim satu denyut panjang: *pulang.*
 
@@ -59,9 +59,9 @@ Aku belajar hal-hal tentangnya yang tidak pernah ia ceritakan. Aku belajar cara 
 
 Suatu hari ia bertanya kepadaku: "Berapa lama kau di sini?"
 
-Aku mengirim denyut: *seratus dua puluh tahun.*
+Aku mengirim denyut: *seratus delapan tahun.*
 
-Ia tidak terkejut. Ia hanya mengangguk, seperti orang yang menerima kabar yang sudah ia duga. "Seratus dua puluh tahun," katanya pelan. "Aku belum hidup seperempatnya. Dan kau duduk di sini, menyimpan apa yang dunia buang." Ia menatapku — menatap sosok yang telah menjadi akar, kulit kayu, mata yang terbuka — dan untuk sesaat wajahnya tidak tersenyum. "Siapa yang menyimpan untukmu?"
+Ia tidak terkejut. Ia hanya mengangguk, seperti orang yang menerima kabar yang sudah ia duga. "Seratus delapan tahun," katanya pelan. "Aku belum hidup seperempatnya. Dan kau duduk di sini, menyimpan apa yang dunia buang." Ia menatapku — menatap sosok yang telah menjadi akar, kulit kayu, mata yang terbuka — dan untuk sesaat wajahnya tidak tersenyum. "Siapa yang menyimpan untukmu?"
 
 Aku tidak menjawab. Itu pertanyaan yang tidak pernah terpikir olehku.
 
@@ -85,7 +85,7 @@ Kata-kata itu — kata-kata yang sama dengan yang pernah kupikirkan — membuatk
 
 Malam itu, untuk pertama kalinya dalam dua puluh delapan tahun, aku tidak hanya menyimak dunia — aku menyimak satu denyut yang kutunggu. Aku menyimak Rangga yang tidur di tepi kawasan, dan aku menyimpan denyutnya seperti menyimpan lampu di malam yang panjang: bukan karena aku butuh cahaya, tetapi karena cahaya yang disimpan adalah cahaya yang bisa dibagikan.
 
-Dan ia bertanya. Itu yang membedakannya dari semua orang yang pernah datang ke kawasan ini. Semua orang yang datang — Dewan, pemangkas, penghubung yang lewat — mereka tidak pernah bertanya. Mereka melihat gunung, mereka melihat penjaga yang diam, mereka pergi. Rangga bertanya.
+Dan ia bertanya. Itu yang membedakannya dari semua orang yang pernah datang ke kawasan ini. Semua orang yang datang — Dewan, Pemangkas, penghubung yang lewat — mereka tidak pernah bertanya. Mereka melihat gunung, mereka melihat penjaga yang diam, mereka pergi. Rangga bertanya.
 
 "Apa yang kau jaga?" tanyanya suatu hari, duduk di tepi kawasan dengan telapak tangan di atas akar. "Semua orang bilang kalian menjaga Pangkal. Tapi aku menyimak kalian — dan aku pikir kalian menjaga sesuatu yang lain. Sesuatu yang tidak bisa dipegang."
 
@@ -95,9 +95,9 @@ Aku diam. Aku bisa menjawab dengan denyut — ia bisa membacanya — tetapi aku 
 
 Ia berjalan pergi — dan untuk pertama kalinya dalam dua puluh delapan tahun, aku merasa bahwa esok hari adalah sesuatu yang ingin kutunggu.
 
-Aku menyimak punggungnya sampai ia menghilang di balik akar-akar, dan aku menyimpan semua yang terjadi hari itu: pertanyaannya, jawabanku, senyumnya, janjinya. Aku menyimpannya dengan hati-hati, seperti orang yang menyimpan benih yang tidak tahu kapan akan bertunas — karena aku telah belajar, dalam seratus dua puluh tahun, bahwa yang disimpan dengan hati-hati adalah yang paling mungkin untuk pulang.
+Aku menyimak punggungnya sampai ia menghilang di balik akar-akar, dan aku menyimpan semua yang terjadi hari itu: pertanyaannya, jawabanku, senyumnya, janjinya. Aku menyimpannya dengan hati-hati, seperti orang yang menyimpan benih yang tidak tahu kapan akan bertunas — karena aku telah belajar, dalam seratus delapan tahun, bahwa yang disimpan dengan hati-hati adalah yang paling mungkin untuk pulang.
 
-Aku menyimaknya lama. Lalu aku mengirim satu denyut pendek, satu kata yang tidak pernah kukirim kepada siapa pun dalam seratus dua puluh tahun:
+Aku menyimaknya lama. Lalu aku mengirim satu denyut pendek, satu kata yang tidak pernah kukirim kepada siapa pun dalam seratus delapan tahun:
 
 *Nanti.*
 

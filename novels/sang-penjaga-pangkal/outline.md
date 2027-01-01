@@ -1,6 +1,6 @@
 # Outline: Sang Penjaga Pangkal
 
-Target: 16 bab @ 1.500–2.500 kata
+Target awal: 16 bab @ 1.500–2.500 kata; naskah final ±1.378–1.537 kata/bab (total 24.129 kata, bab 6 paling pendek setelah pengulangan adegan dibuang)
 
 ## Premis
 
@@ -14,7 +14,7 @@ Penjaga Pangkal — makhluk tanpa nama yang denyutnya adalah kata-kata — telah
 | Akhir Babak I | 4 | Kampung-kampung dipangkas; Penjaga bersumpah: "kami menjaga Pangkal, bukan menjaga kebohongan" |
 | Titik tengah | 6–7 | Rangga memotong akar kedua atas perintah Dewan, tahu kebenaran, membelot membawa potongan itu |
 | Titik terendah | 8 | Mak Inah memotong jembatan di bawah kaki Rangga; ia mati; Penjaga menunggu anaknya |
-| Klimaks | 13–16 | Penjaga melepaskan ingatan: suara Rangga disimpan di akar jembatan; tangan Ayu menyentuh; denyut dilepas — persis sebelum sang-penjalin bab 1 |
+| Klimaks | 13–16 | Penjaga melepaskan ingatan: penahan atas suara Rangga di akar jembatan dilepas; tangan Ayu menyentuh; denyut dilepas — persis sebelum sang-penjalin bab 1 |
 | Resolusi | 16 | (satu bab) irama dua kali cepat berlari ke Jembatan Utara — yang menunggu, pada akhirnya, akan pulang |
 
 ## Arc protagonis
@@ -55,11 +55,11 @@ Penjaga Pangkal — makhluk tanpa nama yang denyutnya adalah kata-kata — telah
 | 10 | Penjaga | 3 (kilas balik: Karang Tua, nama dibuang) | Wening muda → Penjaga Pangkal | selesai |
 | 11 | Penjaga | 3 (Pangkal Layu, pulau hanyut, jembatan sekarat) | Penjaga utuh → rapuh, Jalinan di ujung | selesai |
 | 12 | Penjaga | 3 (tiga benang, belajar suara, keputusan) | Penjaga menunggu → memilih momen | selesai |
-| 13 | Penjaga | 3 (ingatan dikirim, suara di jembatan, "Inah tahu") | Penjaga menyimpan → meletakkan pesan | selesai |
+| 13 | Penjaga | 3 (penahan dilepas, suara di jembatan, "Inah tahu") | Penjaga menjaga → melepaskan pesan yang tersimpan di akar | selesai |
 | 14 | Penjaga | 3 (Pemangkas bergerak, para penjaga, kesiapan) | Penjaga diam → menyampaikan rencana | selesai |
 | 15 | Penjaga | 3 (pesan ke akar kedua, "pulang", pelepasan) | Penjaga menahan → melepas semuanya | selesai |
 | 16 | Penjaga | 3 (dua denyut, nama Ayu, irama berlari) | Penjaga menunggu → kebenaran bergerak | selesai |
 
 ## Target kata per bab
 
-1.500–1.650 kata; total ~24.800.
+Aktual final ±1.378–1.537 kata/bab; total 24.129 kata.

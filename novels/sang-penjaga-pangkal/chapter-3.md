@@ -5,7 +5,7 @@ title: "Bab 3: Melupakan"
 
 Widura datang ke Pangkal untuk pertama kalinya sepuluh hari setelah racun itu ditanam.
 
-Aku tahu ia datang sebelum aku melihatnya — denyut dunia berubah ketika orang yang berkuasa bergerak. Para penghubung meluncur lebih cepat, para penjalin berdiri lebih tegak, dan di dalam semua itu ada denyut yang berbeda: denyut orang yang terbiasa didengar. Ia datang bersama empat anggota Dewan dan dua pemangkas, dan mereka berhenti di tepi kawasan Pangkal, di tempat akar-akar mulai naik seperti tangga raksasa.
+Aku tahu ia datang sebelum aku melihatnya — denyut dunia berubah ketika orang yang berkuasa bergerak. Para penghubung meluncur lebih cepat, para penjalin berdiri lebih tegak, dan di dalam semua itu ada denyut yang berbeda: denyut orang yang terbiasa didengar. Ia datang bersama empat anggota Dewan dan dua Pemangkas, dan mereka berhenti di tepi kawasan Pangkal, di tempat akar-akar mulai naik seperti tangga raksasa.
 
 Aku menyimak mereka dari pangkuan. Widura berdiri di depan — lelaki muda, lebih muda dari yang kuduga, dengan wajah yang tenang dan mata yang menghitung. Ia menatap Pangkal seperti orang menatap lawan yang harus dikalahkan: dengan rasa hormat, dan dengan rencana. Ia tidak terkejut melihat gunung yang bernapas ini. Ia sudah tahu apa yang akan ia lihat — ia datang bukan untuk melihat, tetapi untuk mengukur.
 
@@ -27,7 +27,7 @@ Ia menunggu. Aku diam.
 
 "Jadi begitu," kata Widura, dan ada sesuatu yang hampir seperti senyum di suaranya. "Kalian diam. Baik. Aku bisa bekerja dengan yang diam. Orang yang diam tidak mengganggu, dan orang yang tidak mengganggu tidak perlu dihilangkan."
 
-Ia berbalik dan berjalan pergi, diikuti empat anggota Dewan dan dua pemangkas, dan denyut kawasan Pangkal kembali normal — normal seperti sebelum ada yang berubah, normal seperti orang yang menutup pintu di atas sesuatu yang membusuk.
+Ia berbalik dan berjalan pergi, diikuti empat anggota Dewan dan dua Pemangkas, dan denyut kawasan Pangkal kembali normal — normal seperti sebelum ada yang berubah, normal seperti orang yang menutup pintu di atas sesuatu yang membusuk.
 
 Setelah ia pergi, para penjaga lain berkumpul di pangkuan — untuk pertama kalinya dalam waktu yang lama, denyut mereka tidak tenang.
 
@@ -39,7 +39,6 @@ Setelah ia pergi, para penjaga lain berkumpul di pangkuan — untuk pertama kali
 
 *Aku harap kau benar,* kataku. *Karena aku tidak suka ketika orang yang takut memperhatikan sesuatu yang tidak bisa ia kendalikan. Orang yang takut selalu memotong apa yang tidak bisa ia kendalikan.*
 
-Malam itu kami semua menyimak lebih dalam dari biasanya, dan denyut kawasan Pangkal kembali normal — normal seperti sebelum ada yang berubah, normal seperti orang yang menutup pintu di atas sesuatu yang membusuk.
 
 ---
 
@@ -53,13 +52,13 @@ Dan ia takut. Bukan pada kematian — aku menyimak itu juga. Ia takut pada sesua
 
 Itulah yang kusimpan dari kunjungan Widura, di samping Karang Tua, di samping ketakutannya sendiri: Widura tidak takut Pangkal sakit. Widura takut Pangkal *sembuh* — karena Pangkal yang sembuh adalah Pangkal yang mengingat, dan Pangkal yang mengingat adalah Pangkal yang bisa berkata: kau yang memotong.
 
-Aku tidak tahu apakah Widura yang menanam racun itu. Aku tidak pernah melihat wajahnya di malam itu. Tetapi aku menyimak denyut dunia, dan aku melihat pola yang tidak bisa kusalahkan: racun masuk dari bawah, dan ketakutan Widura tumbuh dari atas, dan keduanya bertemu di tengah seperti dua tangan yang saling mencari.
+Aku tidak pernah melihat wajahnya di malam itu, dan aku tidak punya bukti yang bisa kutunjukkan kepada siapa pun. Tetapi aku menyimak denyut dunia, dan aku melihat pola yang tidak bisa kusalahkan: racun masuk dari bawah, dan ketakutan Widura tumbuh dari atas, dan keduanya bertemu di tengah seperti dua tangan yang saling mencari.
 
 ---
 
 Aku juga menyimak perintah-perintahnya — bukan perintah yang diucapkan, tetapi perintah yang tersimpan di dalam denyut, di dalam jejak yang ia tinggalkan di akar ketika ia berjalan. Aku belajar membaca Widura seperti membaca akar: dari cara ia berdiri, dari cara ia menoleh, dari denyut yang tidak pernah ia sadari ia kirimkan. Orang yang tidak pernah diam tidak bisa menyembunyikan apa pun dari yang diam.
 
-Ia menyimpan daftar di kepalanya. Aku menyimaknya dari jauh — daftar kampung yang akan dipangkas, daftar penjalin yang bisa dipercaya, daftar pemangkas yang ia kirim ke tempat-tempat yang tidak ingin dilihat siapa pun. Dan di bagian paling dalam daftar itu, di tempat yang paling tersembunyi, ada satu nama yang ia takutkan: bukan namaku — aku bukan apa-apa baginya, hanya bagian dari lanskap. Ia takut pada satu nama yang lain, nama yang ia sendiri tidak berani menyebut. Nama yang akan datang membawa potongan Pangkal itu dan membuka semuanya.
+Ia menyimpan daftar di kepalanya. Aku menyimaknya dari jauh — daftar kampung yang akan dipangkas, daftar penjalin yang bisa dipercaya, daftar Pemangkas yang ia kirim ke tempat-tempat yang tidak ingin dilihat siapa pun. Dan di bagian paling dalam daftar itu, di tempat yang paling tersembunyi, ada satu nama yang ia takutkan: bukan namaku — aku bukan apa-apa baginya, hanya bagian dari lanskap. Ia takut pada satu nama yang lain, nama yang ia sendiri tidak berani menyebut. Nama yang akan datang membawa potongan Pangkal itu dan membuka semuanya.
 
 Ia tidak tahu nama itu belum lahir. Ia tidak tahu ia sedang menunggu sesuatu yang akan datang dua puluh delapan tahun kemudian, dengan senyum dan pertanyaan-pertanyaan yang tidak bisa ia jawab. Widura mengunjungi Pangkal dua kali lagi pada tahun itu, dan setiap kunjungan membuatku menyimpan lebih banyak: cara ia bertanya kepada para penjaga lain dan tidak mendapat jawaban, cara ia menghitung langkah dari pangkuan ke tepi kawasan, cara ia menatap kaki Pangkal — tempat racun itu ditanam — seperti orang yang memeriksa pekerjaan yang sudah ia pesan.
 
@@ -75,7 +74,7 @@ Aku menjawab: *kalau aku tidak menyimpan, dunia melupakan.*
 
 *Dan kalau kau tenggelam?* tanyanya.
 
-Aku tidak menjawab. Karena jawabannya adalah jawaban yang sudah kuketahui sejak seratus dua puluh tahun lalu, ketika aku memilih duduk di pangkuan ini: *maka aku tenggelam, dan yang kusimpan tetap hidup.*
+Aku tidak menjawab. Karena jawabannya adalah jawaban yang sudah kuketahui sejak delapan puluh tahun lalu, ketika aku memilih duduk di pangkuan ini: *maka aku tenggelam, dan yang kusimpan tetap hidup.*
 
 Di Sarang, Widura menyebar kata-kata yang sama ke seluruh Jalinan, dan aku menyimaknya lewat denyut: *Pangkal sakit. Jalinan butuh pertolongan. Ada yang harus dipotong supaya yang hidup selamat.*
 

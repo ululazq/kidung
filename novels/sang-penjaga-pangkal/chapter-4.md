@@ -7,11 +7,11 @@ Mereka mulai memotong pada tahun kedua.
 
 Aku menyimak kampung pertama yang dipangkas dari jauh — denyutnya berubah seperti orang yang jatuh ke air: satu tarikan napas yang tajam, lalu hening. Bukan hening yang tenang. Hening yang patah. Aku menyimak akar-akar yang dipotong dari Jalinan, pulau yang mulai hanyut pelan-pelan ke Laut Bawah, dan aku menyimak denyut orang-orang yang ditinggalkan — denyut yang tidak bisa kupotong dari ingatanku, yang akan kubawa selamanya.
 
-Mereka menyebutnya "membersihkan". Para pemangkas datang dengan pisau melengkung, mereka mengukur, mereka memotong, dan mereka pergi. Mereka tidak pernah marah. Mereka tidak pernah ragu. Mereka bekerja seperti orang yang membersihkan rumah: pelan, teliti, tanpa perasaan. Kampung yang akarnya dipotong dari Jalinan tidak langsung tenggelam — ia hanyut pelan, seperti daun yang lepas dari rantingnya, dan orang-orang di atasnya tahu. Mereka tahu sebelum akar terakhir putus. Mereka tahu dari cara dunia berhenti berbicara kepada mereka.
+Mereka menyebutnya "membersihkan". Para Pemangkas datang dengan pisau melengkung, mereka mengukur, mereka memotong, dan mereka pergi. Mereka tidak pernah marah. Mereka tidak pernah ragu. Mereka bekerja seperti orang yang membersihkan rumah: pelan, teliti, tanpa perasaan. Kampung yang akarnya dipotong dari Jalinan tidak langsung tenggelam — ia hanyut pelan, seperti daun yang lepas dari rantingnya, dan orang-orang di atasnya tahu. Mereka tahu sebelum akar terakhir putus. Mereka tahu dari cara dunia berhenti berbicara kepada mereka.
 
 Aku menyimak satu demi satu. Kampung di selatan yang akarnya mati karena musim. Kampung di barat yang jembatannya putus dan tidak pernah disambung. Kampung di utara yang "terlalu dekat dengan yang sakit". Setiap potongan membuat Jalinan lebih senyap, dan setiap keheningan membuat racun bekerja lebih mudah — karena yang dipotong dan tidak diingat adalah yang benar-benar mati, dan itulah yang Widura inginkan.
 
-Aku menyimak cara mereka memilih. Itu yang paling mengerikan — bukan pisaunya, tetapi pengukurannya. Para pemangkas datang dengan membawa ukuran: berapa banyak akar yang harus hidup untuk sebuah kampung dianggap sehat, berapa banyak denyut yang harus tersisa untuk sebuah jembatan dianggap layak. Mereka tidak memotong karena marah. Mereka memotong karena angka. Dan angka tidak pernah menangis ketika orang-orang di atas akar itu menangis.
+Aku menyimak cara mereka memilih. Itu yang paling mengerikan — bukan pisaunya, tetapi pengukurannya. Para Pemangkas datang dengan membawa ukuran: berapa banyak akar yang harus hidup untuk sebuah kampung dianggap sehat, berapa banyak denyut yang harus tersisa untuk sebuah jembatan dianggap layak. Mereka tidak memotong karena marah. Mereka memotong karena angka. Dan angka tidak pernah menangis ketika orang-orang di atas akar itu menangis.
 
 Kadang-kadang aku berpikir tentang Widura yang tidur di Sarang, di rumah yang hangat, dengan angka-angka itu di kepalanya. Aku berpikir tentang bagaimana ia bisa tidur setelah memotong kampung demi kampung. Dan aku tahu jawabannya: karena racun itu. Karena setiap kampung yang ia potong, racun itu membuat Jalinan melupakannya — dan orang yang tidak lagi diingat oleh dunia adalah orang yang tidak lagi mengganggu tidur siapa pun.
 
@@ -19,9 +19,9 @@ Aku menahan semuanya. Aku menyimpan denyut kampung-kampung itu di dadaku, di sam
 
 Dan kemudian aku menyimak sesuatu yang membuatku berhenti.
 
-Sebuah kampung di jalur utara — kampung kecil, tidak berbeda dari yang lain, dengan Titik yang dijaga seorang perempuan muda. Para pemangkas datang ke kampung itu pada musim ketika racun mulai menyentuh akar-akarnya, dan mereka mengukur, dan mereka memutuskan: potong. Aku menyimak denyut perempuan itu ketika ia berdiri di depan pemangkas — denyut yang tidak bergetar, denyut yang berkata: *jangan.*
+Sebuah kampung di jalur utara — kampung kecil, tidak berbeda dari yang lain, dengan Titik yang dijaga seorang perempuan muda. Para Pemangkas datang ke kampung itu pada musim ketika racun mulai menyentuh akar-akarnya, dan mereka mengukur, dan mereka memutuskan: potong. Aku menyimak denyut perempuan itu ketika ia berdiri di depan Pemangkas — denyut yang tidak bergetar, denyut yang berkata: *jangan.*
 
-Para pemangkas tidak mendengar denyut. Mereka memotong.
+Para Pemangkas tidak mendengar denyut. Mereka memotong.
 
 Aku menyimak kampung itu hanyut. Aku menyimak perempuan itu berdiri di tepi pulau yang meninggalkannya, dan aku menyimak sesuatu yang lain di dalam denyutnya — bukan kesedihan, bukan kemarahan, tetapi sesuatu yang lebih tua: sebuah keputusan. Ia berjanji pada dirinya sendiri, di tepi kampung yang hanyut, bahwa ia tidak akan pernah membiarkan ini terjadi pada kampung yang ia cintai lagi. Bahwa ia akan melakukan apa pun untuk melindunginya — apa pun, termasuk hal-hal yang tidak bisa dimaafkan.
 
@@ -29,7 +29,7 @@ Aku tidak tahu namanya waktu itu. Sekarang aku tahu. Mak Inah.
 
 Aku menyimpan denyut itu juga. Aku menyimpan semuanya, karena itulah tugasku, dan karena kalau aku tidak menyimpan, tidak ada yang akan.
 
-Setelah kampung itu hanyut, aku menyimak denyut perempuan itu selama bertahun-tahun — bukan karena aku ingin, tetapi karena aku tidak bisa berhenti. Aku menyimak ia menikah, aku menyimak ia pindah ke kampung lain di jalur utara, aku menyimak ia menjadi kepala kampung yang baru — kampung dengan jembatan di ujungnya, jembatan yang menghadap ke arah Pangkal. Aku menyimak ia menanam Titik dengan tangannya sendiri, menyimak ia menjaga kampung itu seperti orang menjaga api di musim hujan. Dan aku menyimak diam-diam sesuatu yang lain: denyut janji yang ia buat di tepi kampung yang hanyut itu, yang tidak pernah padam, yang semakin kuat setiap tahun.
+Setelah kampung itu hanyut, aku menyimak denyut perempuan itu selama bertahun-tahun — bukan karena aku ingin, tetapi karena aku tidak bisa berhenti. Aku menyimak ia hidup tanpa suaminya — suami yang ikut hanyut bersama kampung itu — aku menyimak ia pindah ke kampung lain di jalur utara, aku menyimak ia menjadi kepala kampung yang baru — kampung dengan jembatan di ujungnya, jembatan yang menghadap ke arah Pangkal. Aku menyimak ia menanam Titik dengan tangannya sendiri, menyimak ia menjaga kampung itu seperti orang menjaga api di musim hujan. Dan aku menyimak diam-diam sesuatu yang lain: denyut janji yang ia buat di tepi kampung yang hanyut itu, yang tidak pernah padam, yang semakin kuat setiap tahun.
 
 Ia tidak akan pernah membiarkan kampungnya dipotong. Itu janjinya. Dan aku — yang menyimpan semua janji yang tidak bisa diucapkan siapa pun — aku menyimpan janjinya juga, seperti menyimpan benih yang tidak tahu kapan akan bertunas.
 
@@ -37,7 +37,7 @@ Ia tidak akan pernah membiarkan kampungnya dipotong. Itu janjinya. Dan aku — y
 
 Para penjaga lain merasakannya juga. Mereka berdiri di antara akar-akar, denyut mereka tidak tenang, dan malam itu aku melihat yang termuda menatap ke arah jalur utara — ke arah kampung yang hanyut — dengan cara orang menatap sesuatu yang tidak bisa ia perbaiki.
 
-Malam itu, untuk pertama kalinya dalam seratus dua puluh tahun, aku berbicara kepada para penjaga lain — bukan dengan denyut yang pendek, tetapi dengan denyut yang panjang, seperti orang yang menyusun kata-kata terakhirnya.
+Malam itu, untuk pertama kalinya dalam delapan puluh tahun, aku berbicara kepada para penjaga lain — bukan dengan denyut yang pendek, tetapi dengan denyut yang panjang, seperti orang yang menyusun kata-kata terakhirnya.
 
 *Kami menjaga Pangkal,* kataku. *Bukan menjaga kebohongan.*
 
@@ -59,7 +59,7 @@ Ia tidak tahu bahwa di pangkuan Pangkal, di dalam dadaku, semua yang ia potong m
 
 Dua puluh delapan tahun berlalu.
 
-Aku tidak bisa menjelaskan waktu dengan cara orang lain menjelaskannya. Bagiku, waktu adalah denyut: musim yang lewat seperti napas, kampung yang dipangkas seperti jeda, racun yang disegarkan oleh tiga pemangkas setiap beberapa tahun seperti detak yang sama. Aku menyimak mereka datang — selalu tiga, selalu di dalam akar, selalu di malam hari — dan aku menyimak mereka menanam lagi, di tempat yang sama, di antara akar-akar yang paling tua. Aku tidak bisa menghentikan mereka. Aku hanya bisa menyimak, dan menahan, dan memastikan bahwa tidak ada ingatan yang hilang tanpa disimpan lebih dulu.
+Aku tidak bisa menjelaskan waktu dengan cara orang lain menjelaskannya. Bagiku, waktu adalah denyut: musim yang lewat seperti napas, kampung yang dipangkas seperti jeda, racun yang disegarkan oleh tiga Pemangkas setiap beberapa tahun seperti detak yang sama. Aku menyimak mereka datang — selalu tiga, selalu di dalam akar, selalu di malam hari — dan aku menyimak mereka menanam lagi, di tempat yang sama, di antara akar-akar yang paling tua. Aku tidak bisa menghentikan mereka. Aku hanya bisa menyimak, dan menahan, dan memastikan bahwa tidak ada ingatan yang hilang tanpa disimpan lebih dulu.
 
 Para penjaga lain datang dan pergi — yang termuda menua, dan ia tetap tinggal, dan suatu hari denyutnya menjadi bagian dari akar seperti denyutku. Penjaga-penjaga baru bergabung: penghubung tua yang lelah meluncur, penjalin yang tidak tahan melihat potongan. Mereka semua duduk, dan mereka semua belajar diam, dan mereka semua belajar menyimak.
 

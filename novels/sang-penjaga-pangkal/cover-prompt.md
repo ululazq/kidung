@@ -2,12 +2,12 @@
 
 ## Concept
 
-Sosok tanpa wajah duduk bersila di pangkuan akar raksasa, tubuhnya menyatu dengan kayu dan diterangi kerlip samar kata-kata yang berdenyut naik dari dalam tanah seperti detak jantung. Di kakinya, sebuah luka tua pada akar kedua menyala lemah, menunggu. Kontras: keheningan abadi penjaga melawan denyut ingatan yang tidak pernah berhenti.
+Sosok tanpa wajah duduk bersila di pangkuan akar raksasa, tubuhnya menyatu dengan kayu dan diterangi kerlip samar kata-kata yang berdenyut naik dari dalam tanah seperti detak jantung. Di pangkuannya, luka tua tempat akar kedua dulu dipotong dari tubuhnya menyala lemah, menunggu (akar keduanya sendiri terkubur jauh di Ranting, tidak tampak di cover). Kontras: keheningan abadi penjaga melawan denyut ingatan yang tidak pernah berhenti.
 
 ## Prompt (siap tempel ke AI image generator)
 
 ```
-A faceless, genderless figure wrapped in root-bark, seated cross-legged at the heart of a colossal root mountain. Its body merges into the living wood, and faint runes and words pulse beneath its skin like a slow heartbeat. At its feet, a single old wound in a second root glows weakly, waiting. Around it, the vast hollow of Pangkal is silent — dust and root fibers drifting in still air, no sun, no sky. Light source: a soft internal glow from the figure's chest and the wounded root. Mood: eternal stillness, patience, buried grief. Color palette: deep brown, charcoal, pale gold, faint teal glow. Style: semi-realistic digital painting, quiet sacred atmosphere. No text on the image. Portrait orientation (3:4 aspect ratio).
+A faceless, genderless figure wrapped in root-bark, seated cross-legged at the heart of a colossal root mountain. Its body merges into the living wood, and faint runes and words pulse beneath its skin like a slow heartbeat. In its lap, a single old wound where a second root was once cut from its body glows weakly, waiting. Around it, the vast hollow of Pangkal is silent — dust and root fibers drifting in still air, no sun, no sky. Light source: a soft internal glow from the figure's chest and the wounded root. Mood: eternal stillness, patience, buried grief. Color palette: deep brown, charcoal, pale gold, faint teal glow. Style: semi-realistic digital painting, quiet sacred atmosphere. No text on the image. Portrait orientation (3:4 aspect ratio).
 ```
 
 ## Style
@@ -42,7 +42,7 @@ A faceless, genderless figure wrapped in root-bark, seated cross-legged at the h
 ## Catatan untuk Iterasi
 
 - Jika sosoknya terlihat seperti manusia biasa: biarkan wajahnya kosong atau tertutup kabut dan tubuhnya menyatu dengan akar.
-- Jika sebagian kulit terlihat: jaga warna kulit sawo matang, jangan terlalu pucat.
+- Jangan tampilkan kulit manusia yang jelas: tubuhnya kulit kayu dan akar, wajah kosong/tertutup anyaman.
 - Detail yang paling sering salah: kata-kata di kulit harus berdenyut (ada yang terang, ada yang redup), bukan teks statis yang terbaca.
 
 ## Lokasi File Cover

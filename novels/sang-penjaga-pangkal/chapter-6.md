@@ -39,19 +39,9 @@ Aku mengirim denyut: *aku tahu. Dan aku menyimpannya.*
 
 Aku menyimak kata-katanya, dan untuk sesaat aku ingin berkata: *kalau kau yang membawanya, dunia siap lebih cepat.* Tetapi aku tidak berkata apa-apa. Aku hanya menyimak, dan menyimpan, dan menunggu — tiga hal yang kulakukan paling baik.
 
-Bukan semua — tidak mungkin. Tetapi sebagian. Aku membiarkan denyut Karang Tua mengalir keluar dariku, pelan, seperti air yang merembes dari tanah yang retak. Aku membiarkan denyut kampung-kampung yang dipangkas ikut mengalir. Aku membiarkan denyut racun itu sendiri — benang yang melingkar, yang membaca, yang membuat lupa — mengalir ke dalam simakannya.
+Ia menatapku lama. Lalu ia berkata, pelan: "Aku akan membantu."
 
-Rangga membeku. Ia menutup matanya. Ia membaca.
-
-Dan ketika ia membuka matanya, aku melihat sesuatu di dalamnya yang belum pernah kulihat pada siapa pun yang datang ke kawasan ini: pemahaman. Bukan ketakutan. Bukan kemarahan. Pemahaman.
-
-"Kau menyimpan semuanya," bisiknya. "Ini bukan sekadar Pangkal. Ini ingatannya. Dan racun itu —" ia berhenti, dan suaranya pecah, "— racun itu membuatnya melupakan."
-
-Aku mengirim satu denyut: *ya.*
-
-"Dua puluh delapan tahun," katanya. "Kau menahan ini sendirian selama dua puluh delapan tahun." Ia menatapku — menatap sosok yang duduk di pangkuan, kulit kayu, mata yang terbuka — dan untuk pertama kalinya, ia tidak bertanya. Ia hanya berkata: "Aku akan membantu."
-
-Aku menyimak kata-kata itu seperti menyimak denyut yang baru lahir — pelan, rapuh, belum tahu bentuknya. *Aku akan membantu.* Tidak ada yang pernah berkata itu kepadaku. Tidak dalam seratus dua puluh tahun. Para penjaga lain datang dan duduk dan menyimak bersamaku, tetapi mereka datang untuk menjaga, bukan untuk membantu — bukan untuk mengubah apa pun, bukan untuk membawa apa pun keluar dari kawasan ini. Rangga adalah yang pertama yang berkata: aku akan membantu.
+Aku menyimak kata-kata itu seperti menyimak denyut yang baru lahir — pelan, rapuh, belum tahu bentuknya. *Aku akan membantu.* Tidak ada yang pernah berkata itu kepadaku. Tidak dalam seratus delapan tahun. Para penjaga lain datang dan duduk dan menyimak bersamaku, tetapi mereka datang untuk menjaga, bukan untuk membantu — bukan untuk mengubah apa pun, bukan untuk membawa apa pun keluar dari kawasan ini. Rangga adalah yang pertama yang berkata: aku akan membantu.
 
 Aku tidak tahu apakah ia bisa. Aku tidak tahu apakah ada yang bisa. Tetapi aku menyimpan kata-katanya — menyimpannya di samping semua yang lain — karena bahkan kalau dunia tidak bisa diselamatkan, setidaknya ada yang mencoba.
 
@@ -79,7 +69,7 @@ Aku bisa menghentikannya. Aku bisa menutup diriku, menolak dipotong, membuat pis
 
 Aku membiarkan pisaunya masuk.
 
-Potongan itu keluar dari pangkuan — dari tubuhku — sepanjang lengan, hangat, berdenyut. Aku merasakannya seperti merasakan lengan yang lepas, seperti merasakan bagian dari diriku yang mulai berjalan sendiri. Rangga menangkapnya dengan kedua tangan, dan untuk sesaat ia berdiri di sana, memegang potongan itu, dengan wajah yang basah. Potongan itu berdenyut di tangannya — denyut yang sama dengan denyutku, denyut Pangkal, denyut yang telah kusimpan seratus dua puluh tahun — dan aku menyimak Rangga merasakannya: aku menyimak ia tersentak, menyimak matanya terbuka lebar, menyimak ia menyadari bahwa yang ia pegang bukan hanya akar. Yang ia pegang adalah bagian dari tubuh yang hidup.
+Potongan itu keluar dari pangkuan — dari tubuhku — sepanjang lengan, hangat, berdenyut. Aku merasakannya seperti merasakan lengan yang lepas, seperti merasakan bagian dari diriku yang mulai berjalan sendiri. Rangga menangkapnya dengan kedua tangan, dan untuk sesaat ia berdiri di sana, memegang potongan itu, dengan wajah yang basah. Potongan itu berdenyut di tangannya — denyut yang sama dengan denyutku, denyut Pangkal, denyut yang telah kusimpan seratus delapan tahun — dan aku menyimak Rangga merasakannya: aku menyimak ia tersentak, menyimak matanya terbuka lebar, menyimak ia menyadari bahwa yang ia pegang bukan hanya akar. Yang ia pegang adalah bagian dari tubuh yang hidup.
 
 "Kau hidup," bisiknya. "Aku bisa merasakannya. Kau hidup, dan aku memotongmu."
 
