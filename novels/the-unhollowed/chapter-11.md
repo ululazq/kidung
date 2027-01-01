@@ -7,7 +7,7 @@ Pintu itu tidak terkunci.
 
 Aku tidak tahu apakah Ilara meninggalkannya terbuka karena ia ingin kami masuk, atau karena ia tidak peduli lagi siapa yang masuk. Yang kuketahui hanyalah bahwa ketika aku mendorong pintu itu, ia terbuka tanpa perlawanan — dan di dalam kegelapan bangunan itu, di tengah ruangan yang luas, Ilara sedang menunggu.
 
-Ia duduk di kursi batu di tengah ruangan itu, dengan sembilan fragmen mahkota yang tersusun rapi di hadapannya, seperti seseorang yang sedang memandang mahkota yang belum selesai. Ketika kami masuk, ia tidak menoleh.
+Ia duduk di kursi batu di tengah ruangan itu, dengan delapan fragmen mahkota yang tersusun rapi di hadapannya, seperti seseorang yang sedang memandang mahkota yang belum selesai. Ketika kami masuk, ia tidak menoleh.
 
 "Aku tahu kau akan datang," katanya, dengan suara yang datar. "Aku tahu kau akan mencoba menghentikanku."
 
@@ -49,7 +49,7 @@ Ilara tidak menjawab. Ia hanya menatap fragmen-fragmen itu untuk waktu yang lama
 
 Malam itu, kami berkemah di bangunan yang sama — bukan sebagai tahanan, tetapi sebagai tamu yang tidak diinginkan. Ilara tidak mengusir kami. Ia tidak menyerang kami. Ia hanya... menunggu, seperti seseorang yang sedang menunggu sesuatu yang tidak bisa ia kendalikan.
 
-Aku tidak bisa tidur. Aku duduk di dekat jendela, menatap kota yang kosong itu, dan aku memikirkan tentang Vesper — Voice of the Hollow yang telah memilih untuk berhenti, yang telah memotong koneksinya dengan mahkota itu, yang telah mengorbankan dirinya sendiri agar orang lain bisa hidup. Rook pernah bercerita tentangnya, ketika aku masih terkurung — tetapi aku tidak pernah benar-benar memikirkannya sampai sekarang.
+Aku tidak bisa tidur. Aku duduk di dekat jendela, menatap kota yang kosong itu, dan aku memikirkan tentang Vesper — Voice of the Hollow yang telah memilih untuk berhenti, yang telah memotong koneksinya dengan mahkota itu, yang telah mengorbankan dirinya sendiri agar orang lain bisa hidup. Rook menceritakannya kepadaku di jalan ke selatan — tetapi aku tidak pernah benar-benar memikirkannya sampai sekarang.
 
 Ia telah memilih. Itulah yang membedakannya dari Ilara. Vesper memilih untuk berhenti, bahkan ketika ia bisa terus melayani. Dan Ilara sedang berjalan ke arah yang sama dengan yang pernah kutempuh, dan ia tidak bisa melihat ke mana jalan itu menuju.
 
@@ -57,7 +57,7 @@ Ia telah memilih. Itulah yang membedakannya dari Ilara. Vesper memilih untuk ber
 
 "Aku tidak bisa," kataku. "Ada terlalu banyak yang harus kupikirkan."
 
-Ia berjalan masuk dan duduk di sampingku. "Aku juga tidak bisa tidur," katanya. "Setiap kali aku menutup mataku, aku melihat ibuku — bukan sebagai orang yang hollow, tetapi sebagai orang yang baru saja bangun, yang baru saja menerima apinya kembali. Dan aku bertanya-tanya: kapan giliranku?"
+Ia berjalan masuk dan duduk di sampingku. "Aku juga tidak bisa tidur," katanya. "Setiap kali aku menutup mataku, aku melihat ibuku — bukan sebagai orang yang hollow, tetapi sebagai orang yang suatu hari bangun, yang menerima apinya kembali. Dan aku bertanya-tanya: kapan giliranku?"
 
 "Kau bisa melakukannya kapan saja," kataku. "Besok. Lusa. Kapan pun kau siap."
 
@@ -95,21 +95,21 @@ Di dalam lubangku, aku merasakan sesuatu yang tidak pernah kurasakan sebelumnya 
 
 Pada pagi hari, Ilara tidak ada di ruangan itu.
 
-Kami menemukannya di atap bangunan, berdiri di tepi, dengan sembilan fragmen mahkota yang tersusun di hadapannya — dan di tangannya, satu fragmen yang terakhir, yang belum pernah kami lihat sebelumnya.
+Kami menemukannya di atap bangunan, berdiri di tepi, dengan delapan fragmen mahkota tersusun di hadapannya.
 
-"Aku tahu di mana fragmen terakhir itu berada," katanya, tanpa menoleh, ketika kami naik ke atap. "Aku selalu tahu. Ia berada di dalam segel — di dalam mahkota yang telah kau pakai selama seribu tahun. Dan ketika kau keluar dari segel itu, ia ikut keluar bersamamu." Ia menatapku. "Ia tidak pernah meninggalkanmu, Eryx. Mahkota itu tidak pernah meninggalkanmu. Ia hanya... menunggu."
+"Delapan," katanya, tanpa menoleh, ketika kami naik ke atap. "Bertahun-tahun aku mengumpulkan delapan. Dan aku selalu tahu di mana yang kesembilan berada." Ia menoleh kepadaku. "Di dalam dirimu, Eryx. Fragmen terakhir tidak pernah ditemukan karena ia tidak pernah tersebar. Ia tertanam di lubang Hollow King, dan ketika kau keluar dari segel itu, ia ikut keluar bersamamu. Kesetiaan mahkota itu telah pergi darimu — tetapi pecahan terakhirnya masih kau bawa."
 
-Aku menatap fragmen yang terakhir itu — fragmen yang tidak pernah kurasakan, yang tidak pernah kulihat, yang telah menjadi bagian dari diriku tanpa aku sadari. Dan di dalam lubangku, untuk pertama kalinya sejak aku keluar dari segel, aku merasakan mahkota itu lagi.
+Aku menatap delapan fragmen itu — dan di dalam lubangku, sesuatu yang kecil dan keras, yang telah kurasakan tertanam sejak Hollowmere, mulai bergerak.
 
-Ia tidak pergi.
+Ia tidak pergi. Ia hanya menunggu — menunggu tangan yang bersedia mengambilnya.
 
-Ia hanya menunggu — menunggu aku untuk membuat pilihan yang tepat, atau untuk membuat pilihan yang salah.
+Ilara mengulurkan tangannya ke arah dadaku, tidak menyentuhku. Delapan fragmen di hadapannya berdenyut bersamaan, seperti jantung yang sedang bangun dari tidur panjang — dan fragmen kesembilan menjawab dari dalam lubangku, menarik dirinya keluar dengan rasa sakit yang tidak pernah kurasakan dalam seribu tahun. Bukan luka. Pelepasan. Seperti gigi terakhir yang dicabut dari mulut yang telah lama membusuk.
+
+Fragmen itu melayang ke tangan Ilara yang terulur.
 
 "Kau telah membawanya selama ini," bisikku, kepada diriku sendiri, kepada sesuatu yang telah menjadi bagian dari diriku tanpa aku sadari. "Kau telah membawanya keluar dari segel itu."
 
 "Dan sekarang," kata Ilara, "aku akan menyelesaikannya."
-
-Ia mengangkat fragmen yang terakhir itu — dan sembilan fragmen yang lain mulai berdenyut, bersamaan, seperti jantung yang sedang bangun dari tidur panjang.
 
 "Aku tahu kau pikir kau sedang menyelamatkan dunia," kataku. "Aku tahu kau pikir kau sedang membebaskannya. Tetapi aku juga pernah berpikir begitu, Ilara. Aku juga pernah percaya bahwa aku sedang melakukan hal yang benar. Dan aku telah menghabiskan seribu tahun di dalam segel untuk belajar bahwa aku salah."
 
@@ -129,4 +129,4 @@ Aku menatap Ilara lama. "Ia bukan orang pertama yang memilih untuk meninggalkan 
 
 "Aku tidak pernah dikalahkan, Ilara," kataku pelan. "Aku dikosongkan. Dan itulah yang akan terjadi padamu juga."
 
-Ilara menatapku lama. Dan kemudian, dengan tangan yang tidak gemetar, ia menyatukan sembilan fragmen mahkota itu — dan mahkota itu, untuk pertama kalinya dalam seribu tahun, menjadi utuh kembali.
+Ilara menatapku lama. Dan kemudian, dengan tangan yang tidak gemetar, ia menyatukan kesembilan fragmen mahkota itu — dan mahkota itu, untuk pertama kalinya dalam seribu tahun, menjadi utuh kembali.

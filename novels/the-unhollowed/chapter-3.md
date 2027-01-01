@@ -3,7 +3,7 @@ title: "Bab 3: The First Sin"
 chapter: 3
 ---
 
-Aku menceritakan kisah Serana kepada Mara pada malam itu, di tepi desa yang kosong, di bawah bintang-bintang yang tidak pernah berubah selama seribu tahun.
+Aku menceritakan kisah Serana kepada Mara pada malam berikutnya, di tepi desa yang kosong, di bawah bintang-bintang yang tidak pernah berubah selama seribu tahun.
 
 "Aku adalah Raja pertama," kataku, dan kata-kata itu terasa asing di mulutku — kata-kata yang tidak kuucapkan selama seribu tahun. "Bukan raja yang mewarisi takhta. Tetapi raja yang membangunnya. Rimbor tidak ada sebelum aku — hanya desa-desa yang tersebar, yang saling berperang, yang saling mengosongkan. Aku menyatukan mereka. Aku membangun tembok. Aku membuat dunia ini punya aturan."
 
@@ -17,7 +17,7 @@ Aku menceritakan kisah Serana kepada Mara pada malam itu, di tepi desa yang koso
 
 "Mahkota," bisik Mara.
 
-"Mahkota." Aku mengangguk. "Crown of the Hollow. Artefak yang ditinggalkan Vael — ras yang menulis aturan sistem — yang seharusnya tidak pernah ditemukan. Dan ketika aku memegangnya, aku merasakan sesuatu yang belum pernah kurasakan sebelumnya: kekuatan tanpa batas. Aku bisa menembus cap 80. Aku bisa menjadi lebih dari apa pun yang pernah ada. Yang harus kulakukan hanyalah... membayarnya."
+"Mahkota." Aku mengangguk. "Crown of the Hollow. Artefak yang ditinggalkan Vael — ras yang menulis aturan sistem — yang seharusnya tidak pernah ditemukan. Dan ketika aku memegangnya, aku merasakan sesuatu yang belum pernah kurasakan sebelumnya: kekuatan tanpa batas. Aku bisa menembus cap 80. Aku bisa melewati batas yang diberikan sistem kepada ras-ku. Yang harus kulakukan hanyalah... membayarnya."
 
 "Bayar dengan apa?"
 
@@ -27,7 +27,7 @@ Aku menceritakan kisah Serana kepada Mara pada malam itu, di tepi desa yang koso
 
 Aku menatap kegelapan untuk waktu yang lama.
 
-"Serana adalah ratuku," kataku akhirnya. "Aku mencintainya sebelum aku menjadi raja. Ketika aku menemukan mahkota itu, aku tidak memberitahunya. Aku takut. Aku takut ia akan mencoba menghentikanku — atau lebih buruk, bahwa ia akan bergabung denganku, dan bahwa dosa itu akan menjadi milik kita berdua. Jadi aku menyimpannya sendiri. Aku meminum Hearth pertama dalam kegelapan, sendirian, dan aku merasa... kuat."
+"Serana adalah ratuku," kataku akhirnya. "Aku mencintainya sebelum aku menjadi raja. Ketika aku menemukan mahkota itu, aku tidak memberitahunya. Aku takut. Aku takut ia akan mencoba menghentikanku — atau lebih buruk, bahwa ia akan bergabung denganku, dan bahwa dosa itu akan menjadi milik kita berdua. Jadi aku menyimpannya sendiri. Aku belum meminum apa pun. Aku baru memegang mahkota itu, dan membayangkan apa yang bisa kulakukan dengannya."
 
 "Dan kemudian?"
 
@@ -43,7 +43,7 @@ Aku berhenti. Cerita ini tidak pernah kuceritakan kepada siapa pun — tidak dal
 
 Keheningan menggantung di antara kami.
 
-"Aku merasakan api itu masuk ke dalam diriku," bisikku. "Api pertama. Api yang paling hangat, yang paling kukenal, yang paling kucintai. Dan ketika aku menoleh, Serana berbaring di lantai, dengan mata yang terbuka dan kosong — hidup, tetapi tidak lagi di sana. Aku telah mengosongkan orang yang paling kucintai di dunia ini, untuk level yang tidak pernah aku butuhkan."
+"Aku merasakan api itu masuk ke dalam diriku," bisikku. "Api pertama yang pernah kuminum. Yang pertama — bukan yang kesekian, bukan korban yang tidak kukenal. Istriku." Api yang paling hangat, yang paling kukenal, yang paling kucintai. Dan ketika aku menoleh, Serana berbaring di lantai, dengan mata yang terbuka dan kosong — hidup, tetapi tidak lagi di sana. Aku telah mengosongkan orang yang paling kucintai di dunia ini, untuk level yang tidak pernah aku butuhkan."
 
 "Dan ia tidak mati," kata Mara pelan. "Ia hollowed. Seperti mereka semua."
 

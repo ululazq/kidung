@@ -9,7 +9,7 @@ Ia tidak jauh berbeda dari dunia yang telah kutinggalkan seribu tahun yang lalu.
 
 Mereka tidak tahu bahwa keheningan itu adalah kebebasanku.
 
-Aku mendengarkan mereka dari kejauhan — dari tepi desa, dari balik pohon, dari tempat-tempat di mana orang-orang yang dikosongkan tidak lagi peduli siapa yang datang dan pergi. Aku belajar tentang Arden, Prism generasi ini, yang telah mengembalikan Hearth curian di Rimbor. Aku belajar tentang Elira, Keeper Scepter of the Deep, yang telah menutup pintu segelku tanpa pengorbanan. Aku belajar tentang Rook, Wraithborn yang telah menolak takhtaku.
+Aku mendengarkan dari kejauhan — bukan dari orang-orang desa itu, yang terlalu kosong untuk bercerita, melainkan dari para pengelana dan pedagang yang singgah di jalan di luar desa dan tidak tahu siapa yang mendengarkan dari balik pohon. Aku belajar tentang Arden, Prism generasi ini, yang telah mengembalikan Hearth curian di Rimbor. Aku belajar tentang Elira, Keeper Scepter of the Deep, yang telah menutup pintu segelku tanpa pengorbanan. Aku belajar tentang Rook, Wraithborn yang telah menolak takhtaku.
 
 *Aku belajar bahwa dunia telah belajar cara melawanku.*
 
@@ -37,7 +37,7 @@ Aku menoleh perlahan.
 
 Seorang perempuan berdiri di ambang pintu — muda, dengan rambut yang diikat ketat dan mata yang membara dengan kebencian yang telah lama dipupuk. Di pinggangnya tergantung pedang, dan di dalam Hearth-nya — aku bisa merasakannya bahkan dari sini, bahkan tanpa Sight — ada api yang tidak pernah menjadi miliknya.
 
-Ia membawa Hearth curian.
+Ia membawa Hearth curian. Seorang Seer akan membaca levelnya sebagai Gold 32, class Swordarm — angka dan gelar yang dibangun di atas api orang lain.
 
 "Kau tahu siapa aku," kataku, tanpa bertanya.
 
@@ -53,81 +53,19 @@ Ia membawa Hearth curian.
 
 "Untuk apa?"
 
-"Untuk membunuhmu."
+"Untuk membunuhmu. Namaku Mara. Ingatlah nama itu."
 
 ---
 
-Namanya Mara.
-
-Aku mempelajarinya dari cara ia menyerang — tidak seperti prajurit yang dilatih kultus, tetapi seperti seseorang yang telah berlatih untuk satu tujuan sepanjang hidupnya. Pedangnya tidak pernah berhenti, tidak pernah ragu, tidak pernah menawarkan ruang untuk bernapas. Setiap tebasan adalah kalimat yang sama: *kau mengambil segalanya dariku.*
-
-Ia menekan maju, dan aku mundur ke halaman yang gelap, ke antara rumah-rumah yang kosong. Pedangnya menyabet udara tempat kepalaku berada sedetik yang lalu, dan aku merasakan anginnya di pipiku — dingin, tajam, penuh niat.
-
-"Berhenti lari!" teriaknya.
-
-"Aku tidak lari," kataku. "Aku hanya tidak ingin melawan."
-
-"Kau pikir itu membuatmu lebih baik?" Ia menyabet lagi. "Kau pikir tidak melawan membuatmu berbeda dari monster yang mengosongkan desaku?"
-
-Aku menghindar. "Tidak. Aku pikir melawan membuatku sama."
-
-Ia berhenti. Untuk sesaat, pedangnya menggantung di udara, dan wajahnya — wajah yang telah dipahat oleh dua puluh tahun kebencian — berubah menjadi sesuatu yang tidak bisa kubaca.
-
-"Apa maksudmu?"
-
-"Setiap cara yang kupelajari untuk melawan," kataku, "adalah cara yang kupelajari dari mencuri. Dari mengosongkan. Dari mengambil. Selama seribu tahun, aku tidak pernah melawan apa pun — aku hanya mengambil. Dan jika aku melawanmu sekarang dengan cara itu, maka aku masih menjadi orang yang sama." Aku menatapnya. "Aku tidak ingin menjadi orang yang sama."
-
-Mara menatapku lama. Lalu ia menurunkan pedangnya — bukan karena ia percaya, tetapi karena ia bingung.
-
-"Kau gila," katanya akhirnya.
-
-"Mungkin," jawabku. "Tetapi gila karena mencoba menjadi baik masih lebih baik daripada waras karena menjadi monster."
-
-Ia menatapku untuk waktu yang lama. Dan untuk pertama kalinya, aku melihat sesuatu yang lain di matanya — bukan kebencian, bukan kebingungan, tetapi sesuatu yang lebih tua: pengenalan. Seperti ia telah melihat dirinya sendiri di dalam diriku.
-
----
-
-Malam itu, Mara duduk di tepi desa itu, dengan pedangnya di pangkuannya, dan aku duduk di sisi lain api yang tidak pernah ia nyalakan.
-
-"Kau tidak menyalakan api," kataku.
-
-"Api menarik perhatian," jawabnya. "Kultus mengirimku untuk menemukanmu. Aku tidak ingin mereka menemukan kita berdua sebelum aku memutuskan apa yang harus kulakukan denganmu."
-
-"Dan apa yang akan kau lakukan denganku?"
-
-Ia menatapku lama. "Aku tidak tahu," katanya jujur. "Sepuluh tahun, aku bermimpi tentang malam ini. Aku membayangkan bahwa aku akan menemukanmu, dan bahwa aku akan membunuhmu, dan bahwa segalanya akan selesai. Tetapi sekarang kau di sini — dan kau tidak seperti yang kubayangkan."
-
-"Aku tidak seperti apa yang kubayangkan juga," kataku. "Aku membayangkan bahwa aku akan keluar dari segel itu dan menemukan cara untuk mengembalikan semuanya. Aku tidak membayangkan bahwa sistem akan menolak setiap usahaku."
-
-"Jadi kau benar-benar mencoba," katanya pelan. "Di rumah lelaki tua itu. Kau benar-benar mencoba membantunya."
-
-"Aku mencoba." Aku menatap kegelapan. "Dan aku gagal."
-
-"Gagal karena mencoba masih lebih baik daripada berhasil karena mencuri," kata Mara, mengulang kata-kataku sendiri, dengan nada yang tidak bisa kubaca.
-
-Aku menatapnya. "Kau belajar cepat."
-
-"Aku punya guru yang baik," jawabnya, dan untuk sesaat — sangat singkat — sesuatu yang mirip senyum melintas di wajahnya.
-
-Kemudian ia menatap desa yang kosong itu, dan senyum itu hilang.
-
-"Besok," katanya, "kau akan memberitahuku siapa Hearth yang pertama itu. Orang yang telah menunggumu selama seribu tahun."
-
-"Kenapa?"
-
-"Karena," katanya, dengan suara yang pelan, "jika kau bisa mengembalikan yang pertama, maka mungkin — mungkin — ada harapan untuk yang lainnya."
-
-Dan untuk pertama kalinya sejak ia mengangkat pedangnya ke arahku, aku percaya bahwa ia mungkin benar.
-
-Aku menghindar. Aku tidak melawan.
+Ia menyerang. Aku menghindar. Aku tidak melawan.
 
 Bukan karena aku tidak bisa. Aku bisa — aku bisa menghentikannya dengan satu gerakan, dengan ratusan ribu cara yang berbeda. Dengan level curian di dalam diriku, aku bisa menghancurkannya tanpa menyentuhnya. Tetapi setiap cara untuk menghentikannya adalah cara yang telah kupelajari dari mencuri. Dan aku telah memutuskan: aku tidak akan menggunakan apa pun yang telah kucuri untuk melukai siapa pun lagi.
 
 "Ayo, lawan!" teriaknya, dengan pedang yang menghunjam ke arahku. "Tunjukkan padaku monster yang mengosongkan desaku!"
 
-"Desamu?" Aku menghindari tebasan itu, dan untuk pertama kalinya, aku benar-benar melihatnya — bukan sebagai pembunuh, tetapi sebagai orang yang rusak seperti desa ini. "Kau dari desa ini?"
+"Desamu?" Aku menghindari tebasan itu, dan untuk pertama kalinya, aku benar-benar melihatnya — bukan sebagai pembunuh, tetapi sebagai orang yang rusak seperti desa ini. "Desa ini?"
 
-"Ashford," katanya, dan kata itu keluar seperti luka. "Aku dari Ashford. Dua puluh tahun yang lalu, kultusmu datang ke desa ini. Mereka mengosongkan semua orang — semua orang kecuali yang muda dan kuat, yang mereka isi ulang dengan Hearth curian untuk dijadikan prajurit." Ia menekan, dan aku mundur. "Aku berusia empat tahun. Aku tidak tahu apa yang terjadi. Aku hanya tahu bahwa suatu hari, aku terbangun dengan api yang bukan milikku di dalam dadaku — dan semua orang yang kucintai telah menjadi kosong."
+"Bukan desa ini," katanya, dan kata itu keluar seperti luka. "Ashford. Aku dari Ashford, jauh di utara. Dua puluh tahun yang lalu, kultusmu datang ke Ashford. Mereka mengosongkan semua orang — semua orang kecuali yang muda dan kuat, yang mereka isi ulang dengan Hearth curian untuk dijadikan prajurit." Ia menekan, dan aku mundur. "Aku berusia empat tahun. Aku tidak tahu apa yang terjadi. Aku hanya tahu bahwa suatu hari, aku terbangun dengan api yang bukan milikku di dalam dadaku — dan semua orang yang kucintai telah menjadi kosong."
 
 Aku berhenti.
 
@@ -163,7 +101,7 @@ Ia menatapku lama.
 
 "Dan kau?" tanyanya akhirnya. "Kenapa kau mengembalikannya? Kenapa kau tidak mencuri lebih banyak, seperti yang selalu kau lakukan?"
 
-Aku menatap desa yang kosong itu — desa tempat ia dilahirkan, desa yang telah kuisi dengan kekosongan dua puluh tahun yang lalu, desa yang kini menjadi saksi dari janji yang paling mustahil yang pernah kuucapkan.
+Aku menatap desa yang kosong itu — desa kosong ini — bukan Ashford tempat ia dilahirkan, bukan desa yang dikosongkan kultusku atas namaku dua puluh tahun yang lalu, tetapi desa yang kini menjadi saksi dari janji yang paling mustahil yang pernah kuucapkan.
 
 "Karena," kataku, "ada satu Hearth di dalam diriku yang tidak pernah berhenti menunggu. Dan ia telah menunggu cukup lama."
 
@@ -172,3 +110,37 @@ Mara menatapku, dengan pedang yang masih terangkat, dengan api curian yang berke
 Bukan kepercayaan. Belum.
 
 Tetapi sesuatu yang mirip — sangat samar, sangat jauh — seperti pintu yang mulai terbuka.
+
+---
+
+Ketika pedangnya akhirnya turun untuk malam itu, Mara duduk di tepi desa itu dengan pedang di pangkuannya, dan aku duduk di sisi lain api yang tidak pernah ia nyalakan.
+
+"Kau tidak menyalakan api," kataku.
+
+"Api menarik perhatian," jawabnya. "Kultus mengirimku untuk menemukanmu. Aku tidak ingin mereka menemukan kita berdua sebelum aku memutuskan apa yang harus kulakukan denganmu."
+
+"Dan apa yang akan kau lakukan denganku?"
+
+Ia menatapku lama. "Aku tidak tahu," katanya jujur. "Sepuluh tahun, aku bermimpi tentang malam ini. Aku membayangkan bahwa aku akan menemukanmu, dan bahwa aku akan membunuhmu, dan bahwa segalanya akan selesai. Tetapi sekarang kau di sini — dan kau tidak seperti yang kubayangkan."
+
+"Aku tidak seperti apa yang kubayangkan juga," kataku. "Aku membayangkan bahwa aku akan keluar dari segel itu dan menemukan cara untuk mengembalikan semuanya. Aku tidak membayangkan bahwa sistem akan menolak setiap usahaku."
+
+"Jadi kau benar-benar mencoba," katanya pelan. "Di rumah lelaki tua itu. Kau benar-benar mencoba membantunya."
+
+"Aku mencoba." Aku menatap kegelapan. "Dan aku gagal."
+
+"Gagal karena mencoba masih lebih baik daripada berhasil karena mencuri," kata Mara, dengan nada yang tidak bisa kubaca.
+
+Aku menatapnya. "Kau belajar cepat."
+
+"Aku punya guru yang baik," jawabnya, dan untuk sesaat — sangat singkat — sesuatu yang mirip senyum melintas di wajahnya.
+
+Kemudian ia menatap desa yang kosong itu, dan senyum itu hilang.
+
+"Besok," katanya, "kau akan memberitahuku siapa Hearth yang pertama itu. Orang yang telah menunggumu selama seribu tahun."
+
+"Kenapa?"
+
+"Karena," katanya, dengan suara yang pelan, "jika kau bisa mengembalikan yang pertama, maka mungkin — mungkin — ada harapan untuk yang lainnya."
+
+Dan untuk pertama kalinya sejak ia mengangkat pedangnya ke arahku, aku percaya bahwa ia mungkin benar.

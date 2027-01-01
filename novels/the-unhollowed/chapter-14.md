@@ -17,7 +17,11 @@ Aku menutup mataku dan merasakannya. Hearth-ku — api yang kecil, yang baru, ya
 
 "Dan jika ia tidak pernah tumbuh?" tanyaku. "Jika aku tetap kecil selamanya?"
 
-"Kalau begitu," kata Arden, "kau akan menjadi orang yang utuh dengan Hearth yang kecil. Dan itu lebih dari yang bisa dikatakan oleh kebanyakan orang di dunia ini."
+"Kalau begitu," kata Arden, "kau akan menjadi orang yang utuh dengan Hearth yang kecil. Dan itu lebih dari yang bisa dikatakan oleh kebanyakan orang di dunia ini." Ia berhenti, menatap dadaku dengan mata Prism-nya. "Tunggu. Aku bisa membacanya sekarang. Iron 10."
+
+"Levelku?"
+
+"Level jujurmu," kata Arden. "Bukan Starfall. Bukan curian. Sistem menghitung deeds-mu — setiap pengembalian, setiap kali kau berhenti menahan — dan sekarang, dengan Hearth aslimu kembali, ia menetapkannya. Iron 10, Eryx. Kecil. Dan milikmu."
 
 ---
 
@@ -25,7 +29,7 @@ Ilara menyerang pada malam itu.
 
 Ia tidak menunggu. Ia tidak memberi waktu bagi dunia untuk bersiap. Ia datang ke Heart Garrison dengan kekuatan yang telah ia kumpulkan — tidak dengan pasukan, tetapi dengan sesuatu yang lebih mengerikan: dengan mahkota itu sendiri. Dengan kemampuan untuk mengambil apa pun yang ia inginkan dari siapa pun yang ia inginkan.
 
-Para prajurit Orde jatuh satu per satu — bukan karena dikalahkan dalam pertempuran, tetapi karena dikosongkan. Level mereka pergi. Kekuatan mereka pergi. Dan mereka jatuh ke tanah, hidup tetapi kosong, dengan mata yang terbuka dan tidak melihat.
+Rook dan Wren menarik yang jatuh menjauh dari medan itu, satu demi satu, sementara para prajurit Orde jatuh — bukan karena dikalahkan dalam pertempuran, tetapi karena dikosongkan. Level mereka pergi. Kekuatan mereka pergi. Dan mereka jatuh ke tanah, hidup tetapi kosong, dengan mata yang terbuka dan tidak melihat.
 
 "Dia mengambil semuanya," bisik Mara, dengan tangan yang gemetar di gagang pedangnya yang kosong. "Dia mengambil semuanya."
 
@@ -33,7 +37,7 @@ Para prajurit Orde jatuh satu per satu — bukan karena dikalahkan dalam pertemp
 
 "Cap?" tanya Wren.
 
-"Cap mahkota," kata Arden. "Aku tidak tahu persisnya — tetapi aku bisa merasakan bahwa ada batasnya. Sesuatu yang tidak bisa ia lewati. Sesuatu yang membuatnya berhenti."
+"Cap mahkota," kata Arden. "Starfall 90 — batas yang sama yang menghentikanmu dulu. Mahkota itu tidak bisa mengangkat pemakainya melewati 90, seberapa banyak pun ia minum. Ia hanya bisa membuatnya semakin kosong di bawah batas itu."
 
 Aku menatap ke arah Ilara yang berdiri di tengah medan pertempuran, dengan mahkota yang menyala di kepalanya, dengan mata yang kosong, dengan kekuatan yang terus bertambah.
 
@@ -145,6 +149,8 @@ Dan ketika semuanya pergi, Ilara berbaring di tanah, dengan mata yang terbuka da
 
 "Sekarang," kataku, berlutut di sampingnya, "kau bisa mulai mengisi."
 
+Di belakangku, Elira sudah bergerak. Ia tidak menyentuh mahkota yang terbaring di tanah itu dengan tangan kosong — ia membungkusnya dengan kain segel Orde, dan Gren, yang telah menunggu di gerbang, membawakan peti besi dari ruangan mesin. "Fragmen-fragmennya akan dipisahkan lagi malam ini juga," kata Elira. "Satu untuk setiap Scepter, seperti dulu. Dan Ilara—" ia menatap perempuan yang tersungkur itu, yang Hearth-nya sendiri, kecil dan jujur di bawah semua level curian yang telah pergi, masih berdenyut "—Ilara akan dijaga Orde. Bukan sebagai tawanan. Sebagai orang yang baru saja melepaskan mahkota dan belum tahu siapa dirinya tanpa mahkota itu. Ia akan mendapat kesempatan yang sama seperti kau, Eryx. Kalau ia mau mengambilnya."
+
 ---
 
 Di kejauhan, di seluruh dunia, sesuatu yang luar biasa terjadi.
@@ -163,7 +169,7 @@ Ia tidak tumbuh. Ia tidak menjadi besar. Tetapi ia ada. Ia adalah milikku. Dan u
 
 ---
 
-Malam itu, ketika Heart Garrison mulai pulih, aku melakukan hal yang telah kutunggu selama seribu tahun.
+Beberapa hari kemudian, ketika Heart Garrison mulai pulih dan orang-orang yang bangun di seluruh negeri mulai mengirim kabar, aku melakukan perjalanan ke Rimbor untuk hal yang telah kutunggu selama seribu tahun.
 
 Aku pergi ke ruangan yang terkunci di bawah Rimbor — ruangan yang telah kubangun seribu tahun yang lalu, yang telah kusegel dengan mantra yang tidak bisa dibuka siapa pun, yang telah menyimpan satu-satunya hal yang tidak pernah bisa kulupakan.
 
@@ -187,6 +193,6 @@ Lalu Serana menarik napas — napas pertama dalam seribu tahun — dan membuka m
 
 "Eryx," bisiknya, dan namanya keluar seperti sesuatu yang telah disimpan selama seribu tahun. "Kau... kau mengembalikannya."
 
-"Aku mengembalikannya," kataku, dengan suara yang pecah. "Aku mengembalikan semuanya."
+"Aku mengembalikannya," kataku, dengan suara yang pecah. "Semua yang masih bisa kukembalikan."
 
 Dan untuk pertama kalinya dalam seribu tahun, aku menangis — menangis bukan karena kesedihan, tetapi karena sesuatu yang lain: kepulangan. Kepulangan yang telah menunggu seribu tahun untuk terjadi.

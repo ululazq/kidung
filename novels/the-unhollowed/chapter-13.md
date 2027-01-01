@@ -3,7 +3,11 @@ title: "Bab 13: The Hollow Queen"
 chapter: 13
 ---
 
-Ilara memakai mahkota itu pada pagi berikutnya, dan dunia berubah.
+Satu hari itu kami habiskan di Ashes Market yang kosong.
+
+Mara — level 5, tanpa kekuatan curian, dengan Hearth kecilnya sendiri — berjalan di antara orang-orang hollow kota itu dan berbicara kepada mereka seperti orang berbicara kepada tetangga, bukan kepada korban. Arden menunjukkan kepada Ilara jejak api yang telah pulang ke Ashford, ke Thornfield, ke Fenwick. Aku tidak menunjukkan apa-apa. Aku hanya berhenti menahan, satu demi satu, Hearth-Hearth yang masih bisa kupulangkan dari lubangku, dan membiarkan Ilara menyaksikannya.
+
+Ia menyaksikan semuanya dalam diam. Dan pada pagi berikutnya — setelah satu hari penuh, seperti yang ia janjikan — Ilara memakai mahkota itu, dan dunia berubah.
 
 Aku tidak menyaksikannya dengan mataku — aku tidak berada di atap itu ketika ia melakukannya. Tetapi aku merasakannya. Di dalam lubangku, ratusan ribu api curian yang masih berkelahi tiba-tiba berhenti — berhenti sepenuhnya, untuk sesaat — dan kemudian mereka mulai bergetar, bukan dengan kemarahan, tetapi dengan sesuatu yang lain: pengakuan. Pengakuan terhadap sesuatu yang lebih tua, yang lebih gelap, yang telah kembali ke dunia.
 
@@ -45,15 +49,15 @@ Aku merasakannya — ratusan ribu api itu meninggalkan lubangku satu per satu, s
 
 "Mereka bukan milikku," kataku, dan aku merasakan beban yang telah ku bawa selama seribu tahun mulai terangkat dari pundakku. "Mereka tidak pernah menjadi milikku. Aku hanya menahan mereka. Dan sekarang mereka sedang pulang — bukan kepada pemiliknya, tetapi kepada mahkota itu. Kepada Ilara."
 
-Ratusan ribu api itu terus mengalir keluar dari lubangku — dan setiap api yang pergi adalah level yang hilang, adalah beban yang terangkat, adalah bagian dari kekosongan yang akhirnya terisi dengan sesuatu yang lain.
+Ratusan ribu api itu terus mengalir keluar dari lubangku — dan setiap api yang pergi adalah beban yang terangkat.
 
-Starfall 90. Diamond. Amethyst. Level demi level runtuh di dalam diriku, seperti bangunan yang akhirnya dibongkar, dan aku membiarkannya pergi.
+Sisa Starfall-ku runtuh. Diamond. Amethyst. Level demi level runtuh di dalam diriku, seperti bangunan yang akhirnya dibongkar, dan aku membiarkannya pergi.
 
 Sapphire. Emerald. Gold. Silver. Bronze.
 
-Dan ketika api yang terakhir meninggalkan lubangku, aku berdiri di sana, di hadapan Hollow Queen, dengan tangan yang kosong dan dada yang kosong — dan untuk pertama kalinya dalam seribu tahun, aku tidak merasakan apa-apa selain diriku sendiri.
+Dan ketika aliran itu berhenti, aku berdiri di sana, di hadapan Hollow Queen, dengan tangan yang kosong dan dada yang nyaris kosong. Nyaris — karena satu api tidak ikut pergi. Yang pertama. Serana tetap tenang di tempat terdalam lubangku, menolak panggilan mahkota itu seperti ia telah menolak berkelahi selama seribu tahun. Mahkota itu bisa menarik apa yang pernah menjadi miliknya. Serana tidak pernah menjadi miliknya. Ia hanya menunggu aku melepaskannya sendiri.
 
-"Aku kosong," bisikku, dan kata-kata itu terasa seperti kebebasan.
+"Aku nyaris kosong," bisikku, dan kata-kata itu terasa seperti kebebasan.
 
 Ilara menatapku, dan untuk sesaat, aku melihat sesuatu di matanya yang kosong itu — bukan kemenangan, tetapi kebingungan. "Kau membiarkannya pergi," katanya, dengan suara yang tidak percaya. "Kau membiarkan semuanya pergi. Kau tidak melawan."
 
@@ -61,7 +65,7 @@ Ilara menatapku, dan untuk sesaat, aku melihat sesuatu di matanya yang kosong it
 
 ---
 
-Ilara membawa kita ke utara, menuju Heart Garrison.
+Perjalanan ke utara menuju Heart Garrison memakan sembilan hari, dan Ilara membawa kami bersamanya sepanjang jalan itu.
 
 Bukan sebagai tawanan — sebagai saksi. Ia ingin kami melihat. Ia ingin dunia melihat apa yang telah ia capai, apa yang telah ia menjadi, betapa kuatnya ia. Dan kami mengikutinya — bukan karena kami tidak bisa melawan, tetapi karena kami tahu bahwa melawannya dengan kekuatan adalah hal yang tidak bisa kami lakukan.
 
@@ -95,7 +99,7 @@ Di kejauhan, di utara, Heart Garrison berdiri seperti benteng terakhir yang mena
 
 ---
 
-Kami mencapai Heart Garrison pada sore hari, dan Orde sudah menunggu.
+Kami mencapai Heart Garrison pada sore hari kesembilan, dan Orde sudah menunggu.
 
 Mereka telah mendengar — semua orang telah mendengar. Berita tentang Hollow Queen telah menyebar lebih cepat daripada berita tentang pengembalianku, karena berita tentang kehancuran selalu menyebar lebih cepat daripada berita tentang penyembuhan. Dan di gerbang Heart Garrison, Elira berdiri dengan pasukan Orde di belakangnya, dengan Scepter of the Deep di tangannya.
 
@@ -133,4 +137,4 @@ Ia mengulurkan Scepter itu kepadaku. Dan di dalam dadaku, di tempat yang telah k
 
 Aku menatap Scepter itu untuk waktu yang lama. Dan kemudian, dengan tangan yang gemetar, aku menerimanya.
 
-Dan di dalam dadaku, untuk pertama kalinya dalam seribu tahun, Hearth-ku menyala kembali.
+Dan di dalam dadaku, percikan kecil yang telah tumbuh dari setiap pengembalian menyambut api asliku pulang — bukan dua api, melainkan satu: percikan itu adalah wadahnya, dan Hearth asliku adalah isinya. Untuk pertama kalinya dalam seribu tahun, Hearth-ku menyala kembali.

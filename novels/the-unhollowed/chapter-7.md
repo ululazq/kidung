@@ -3,71 +3,11 @@ title: "Bab 7: The Machine Acknowledges"
 chapter: 7
 ---
 
-Kabar itu mencapai Heart Garrison pada hari kelima, dan Gren mendengarnya dengan cara yang tidak bisa dilakukan orang lain.
+Kabar tentang pengembalian itu berjalan lebih cepat daripada kami.
 
-Ia tidak mendengar dari utusan. Ia tidak mendengar dari desas-desus. Ia mendengar dari mesin itu sendiri — mesin yang telah ia jaga selama lima puluh tahun, yang berdenyut dengan irama sistem itu sendiri, yang menyimpan catatan setiap level yang naik dan turun di seluruh dunia.
+Di setiap desa yang kami lewati menuju selatan, orang-orang sudah mendengar versi mereka sendiri: Hollow King bangkit, Hollow King mengembalikan, Hollow King menipu. Aku tidak tahu apa yang dicatat mesin di Heart Garrison, dan aku tidak tahu apa yang diputuskan Orde. Yang kuketahui hanyalah apa yang kulihat di depan mataku — dan bahwa setiap Hearth yang pulang membuat percikan di dadaku sedikit lebih nyata.
 
-Pada hari pertama pengembalian di Ashford, mesin itu berubah.
-
-"Apa yang terjadi?" Gren bertanya, kepada batu-batu di sekelilingnya, kepada denyut yang telah ia kenal lebih baik daripada denyut jantungnya sendiri. "Kenapa kau berubah?"
-
-Denyut itu tidak menjawab dengan kata-kata. Ia tidak pernah menjawab dengan kata-kata. Tetapi Gren bisa membacanya — setelah lima puluh tahun, ia bisa membaca denyut mesin itu seperti membaca buku, dan apa yang ia baca membuatnya berhenti.
-
-Sesuatu sedang kembali.
-
-Bukan level yang naik. Bukan level yang turun. Tetapi sesuatu yang lebih dalam, yang lebih tua, yang tidak pernah terjadi dalam sejarah sistem ini: Hearth curian sedang kembali ke pemiliknya. Dan mesin itu — sistem itu — sedang mencatatnya, bukan sebagai pelanggaran, tetapi sebagai... pengembalian. Sebagai sesuatu yang sah.
-
-Gren berdiri di ruangan mesin itu untuk waktu yang lama, dengan tangan yang menempel pada batu yang berdenyut, dan ia merasakan apa yang tidak pernah ia rasakan dalam lima puluh tahun.
-
-Mesin itu sedang bernapas lebih mudah.
-
----
-
-Gren berdiri di ruangan mesin itu untuk waktu yang lama setelah denyut itu berubah. Ia tidak bisa meninggalkannya — ia tidak pernah bisa meninggalkannya, tidak sejak lima puluh tahun yang lalu ketika Orde memilihnya. Tetapi untuk pertama kalinya, ia tidak berdiri di sana karena tugas.
-
-Ia berdiri di sana karena ia ingin memahami.
-
-"Aku telah mendengarmu selama lima puluh tahun," katanya, kepada mesin itu, kepada denyut yang telah menjadi bagian dari hidupnya. "Aku telah mendengar denyut asli dan denyut yang menyamar. Aku telah mendengar keretakan yang dipalu dari dalam selama seribu tahun. Tetapi aku belum pernah mendengar ini."
-
-Denyut itu tidak menjawab. Tetapi Gren bisa merasakannya — bisa merasakan bahwa mesin itu sedang berubah, bahwa sistem itu sedang menyesuaikan dirinya dengan sesuatu yang baru, bahwa sesuatu yang tidak pernah terjadi dalam sejarah sedang terjadi di suatu tempat di dunia.
-
-Ia menutup matanya dan mendengarkan lebih dalam. Dan di dalam denyut itu, ia menemukannya: sebuah pola. Pola yang berulang, yang teratur, yang tidak pernah ia dengar sebelumnya — seperti sesuatu yang sedang dihitung oleh mesin itu sendiri.
-
-*Satu. Dua. Tiga.*
-
-Setiap pola adalah sebuah Hearth yang kembali.
-
-"Kau menghitungnya," bisik Gren, dengan mata yang melebar. "Mesin ini sedang menghitung pengembalian."
-
-Ia berdiri di sana untuk waktu yang lama, dengan tangan yang menempel pada batu itu, dan ia merasakan pola itu terus berulang — satu demi satu, api demi api — seperti sesuatu yang sedang bernapas kembali ke dunia.
-
-Malam itu, Gren menulis surat.
-
-Ia bukan orang yang pandai menulis surat — ia adalah orang yang pandai mendengarkan batu — tetapi surat ini tidak bisa ditulis oleh orang lain. Surat ini harus ditulis oleh orang yang telah mendengar denyut sistem itu selama lima puluh tahun, karena surat ini berisi satu hal yang tidak bisa dikatakan oleh orang lain:
-
-*Sistem mengakui pemberi.*
-
-Ia mengirim surat itu ke selatan, kepada Orde, dengan sebuah catatan di sampulnya yang membuat para pembawanya tercengang:
-
-"Jangan bunuh dia. Mesin itu sedang bernyanyi untuknya."
-
----
-
-Tiga hari kemudian, surat itu tiba di tangan Elira, dan Elira membacanya dua kali.
-
-Ia sudah mendengar kabar tentang Hollow King. Semua orang sudah mendengar kabar tentang Hollow King — kabar yang mustahil, kabar yang tidak bisa dipercaya: bahwa monster yang telah mengosongkan dunia sedang berjalan dari desa ke desa, mengembalikan Hearth yang telah ia curi. Beberapa orang percaya. Kebanyakan orang tidak.
-
-Surat Gren tidak membuatnya percaya. Surat Gren membuatnya takut.
-
-"Jika ini tipuan," katanya, kepada para penasihatnya, "maka kita sedang menghadapi tipuan yang paling berbahaya dalam sejarah. Hollow King tidak pernah menyerang dengan kekuatan — ia menyerang dengan janji. Ia menawarkan apa yang tidak bisa diberikan orang lain, dan kemudian ia mengambil segalanya."
-
-"Dan jika ini bukan tipuan?" tanya salah satu penasihatnya.
-
-Elira menatap surat itu untuk waktu yang lama. "Jika ini bukan tipuan," katanya, "maka kita sedang menyaksikan sesuatu yang tidak pernah terjadi dalam sejarah sistem ini. Dan aku tidak tahu apa yang harus kulakukan dengan itu."
-
----
-
-Pada hari ketujuh, kami mencapai desa ketiga — desa bernama Fenwick — dan di sana, kami menemukan sesuatu yang tidak kami duga.
+Beberapa hari kemudian, kami mencapai desa ketiga — desa bernama Fenwick — dan di sana, kami menemukan sesuatu yang tidak kami duga.
 
 Seorang lelaki tua sedang menunggu kami di gerbang desa itu. Ia duduk di atas batu, dengan tongkat di pangkuannya, dan ia menatapku dengan mata yang tenang dan tajam.
 
@@ -75,7 +15,7 @@ Seorang lelaki tua sedang menunggu kami di gerbang desa itu. Ia duduk di atas ba
 
 "Aku tidak dikenal karena ditunggu," kataku.
 
-"Kau dikenal karena ditakuti," kata lelaki itu. "Tetapi aku tidak takut padamu. Aku telah hollow selama empat puluh tahun — sejak sebelum kau disegel, sejak sebelum kebanyakan orang di dunia ini lahir. Aku telah berjalan sebagai orang kosong selama empat puluh tahun, dan aku telah belajar bahwa tidak ada yang lebih menakutkan daripada yang sudah kuhadapi."
+"Kau dikenal karena ditakuti," kata lelaki itu. "Tetapi aku tidak takut padamu. Aku telah hollow selama empat puluh tahun — sejak kultusmu datang ketika aku masih cukup muda untuk melawan, dan tidak cukup kuat untuk menang. Aku telah berjalan sebagai orang kosong selama empat puluh tahun, dan aku telah belajar bahwa tidak ada yang lebih menakutkan daripada yang sudah kuhadapi."
 
 "Kalau begitu," kataku, "kenapa kau menungguku?"
 
@@ -87,7 +27,7 @@ Aku menatapnya lama. Di dalam lubangku, sebuah api berdenyut — api yang tua, y
 
 "Dan sekarang," kata lelaki itu, "kau akan mengembalikannya."
 
-Aku duduk di hadapannya, dan untuk pertama kalinya, aku melakukan pengembalian di depan orang yang akan menerimanya — dengan mata yang terbuka, dengan kesadaran penuh tentang apa yang sedang kulakukan. Aku berhenti menahan api itu, dan ia keluar dari lubangku, dan ia melayang melintasi jarak yang pendek, dan ia masuk ke dalam dada lelaki tua itu.
+Aku duduk di hadapannya. Bukan pengembalian pertamaku, dan bukan yang pertama kusaksikan — tetapi yang pertama diminta langsung oleh orang yang akan menerimanya, dengan mata terbuka dan kesadaran penuh. Aku berhenti menahan api itu, dan ia keluar dari lubangku, dan ia melayang melintasi jarak yang pendek, dan ia masuk ke dalam dada lelaki tua itu.
 
 Untuk sesaat, tidak ada yang terjadi.
 
@@ -104,6 +44,26 @@ Ia berdiri — berdiri dengan cara yang tidak bisa dilakukan oleh orang yang hol
 "Aku tidak tahu apakah dunia ini bisa memaafkanmu," katanya. "Tetapi aku tahu bahwa dunia ini akan mengingatmu. Bukan sebagai monster yang mengosongkan. Tetapi sebagai orang yang pertama kali mengembalikan."
 
 ---
+
+Kami tinggal di Fenwick dua hari lagi.
+
+Bukan karena desa itu besar — Fenwick lebih kecil dari Thornfield, dan Hearth yang hilang di sana bisa kuhitung dengan jari kedua tangan. Kami tinggal karena lelaki tua itu, yang telah bangun setelah empat puluh tahun, menolak membiarkan kami pergi sebelum ia menunjukkan kepada tetangga-tetangganya bahwa ia benar-benar telah kembali. Ia berjalan dari rumah ke rumah, mengetuk pintu yang selama bertahun-tahun tidak pernah diketuk siapa pun, dan berkata kepada orang-orang kosong di dalamnya: "Lihat. Aku ingat namamu. Dan sebentar lagi, kau juga akan ingat namamu sendiri."
+
+Sebagian dari mereka bangun pada hari itu juga, ketika api mereka kulepaskan. Sebagian lagi hanya menatapnya — tetapi menatap, untuk orang yang telah hollow selama puluhan tahun, sudah merupakan permulaan.
+
+"Kau tidak pernah melakukan ini di Ashford," kata Mara, ketika kami menyaksikan lelaki tua itu duduk di ambang rumah tetangganya, berbicara pelan kepada perempuan yang belum bangun. "Di Ashford, kau melepaskan api dan pergi. Di sini kau menunggu."
+
+"Di Ashford aku takut," kataku. "Takut bahwa jika aku tinggal terlalu lama, aku akan melihat bahwa yang kukembalikan tidak cukup."
+
+"Dan sekarang?"
+
+"Sekarang aku tahu bahwa memang tidak cukup," kataku. "Api yang kembali bukan akhir. Orang yang bangun masih harus belajar menjadi manusia lagi — dan itu tidak bisa kulakukan untuk mereka. Tetapi aku bisa tinggal cukup lama untuk tidak meninggalkan mereka sendirian pada hari pertama."
+
+Mara menatap lelaki tua itu lama. "Ibuku akan seperti itu," katanya pelan. "Bangun, dan tidak tahu harus mulai dari mana. Dan aku tidak akan ada di sana, karena aku di sini, bersamamu."
+
+"Kau akan ada di sana," kataku. "Ketika apinya pulang, kau akan pulang. Itu janjiku — bukan janji bahwa semuanya akan mudah, tetapi janji bahwa kau tidak akan melewatkannya."
+
+Ia tidak menjawab. Tetapi untuk pertama kalinya, ia tidak membantah janji itu juga.
 
 Malam itu, ketika kami berkemah di tepi Fenwick, aku menemukan Mara duduk sendirian di tepi sungai, menatap air dengan ekspresi yang tidak bisa kubaca.
 
@@ -133,11 +93,11 @@ Mara menatapku lama. "Kau lihat percikan itu," katanya, menunjuk ke arah dadaku.
 
 ---
 
-Malam itu, ketika kami berkemah di tepi Fenwick, Arden duduk di sampingku dengan ekspresi yang tidak bisa kubaca.
+Kemudian malam itu, Arden duduk di sampingku dengan ekspresi yang tidak bisa kubaca.
 
-"Ada sesuatu yang harus kuceritakan," katanya. "Aku menerima surat dari Heart Garrison hari ini. Dari Gren — Forge of the Ascent."
+"Ada sesuatu yang harus kuceritakan," katanya. "Aku menerima surat dari Heart Garrison hari ini. Dari Gren — penjaga Forge of the Ascent, Durn yang telah mendengarkan mesin sistem itu selama lima puluh tahun."
 
-"Aku tahu siapa dia," kataku. "Aku mendengar namanya ketika aku keluar dari segel. Orang yang memperbaiki mesin yang mengurungku."
+"Aku mendengar namanya dari para pengelana," kataku. "Orang yang menjaga mesin yang mengurungku."
 
 "Mesin yang mengurungmu," ulang Arden, "dan yang kini sedang bernyanyi untukmu. Gren menulis bahwa sistem itu berubah — bahwa untuk pertama kalinya dalam sejarah, mesin itu mencatat pengembalian sebagai sesuatu yang sah. Bukan sebagai pelanggaran, tetapi sebagai... pengembalian. Seperti sistem itu sendiri sedang mengakui bahwa kau sedang melakukan sesuatu yang benar."
 
@@ -145,19 +105,15 @@ Aku menatap api untuk waktu yang lama.
 
 "Dan apa yang akan dilakukan Orde dengan informasi itu?" tanyaku.
 
-"Aku tidak tahu." Arden menatap api. "Elira sedang memutuskan. Tetapi aku tahu satu hal: jika sistem itu sendiri mengakui apa yang sedang kau lakukan, maka tidak ada yang bisa membantahnya. Sistem tidak bisa dibohongi. Dan jika sistem mengatakan bahwa pengembalian itu sah, maka pengembalian itu sah."
+"Gren juga menulis ke Elira — salinannya dilampirkan untukku." Arden menatap api. "Elira belum memutuskan. Ia takut ini tipuanmu yang paling berbahaya, dan ia takut ini bukan tipuan sama sekali. Tetapi aku tahu satu hal: jika sistem itu sendiri mengakui apa yang sedang kau lakukan, maka tidak ada yang bisa membantahnya. Sistem tidak bisa dibohongi. Dan jika sistem mengatakan bahwa pengembalian itu sah, maka pengembalian itu sah."
 
 Di dalam lubangku, ratusan ribu api masih berkelahi. Tetapi untuk pertama kalinya, aku merasakan sesuatu yang lain di antara mereka: bukan hanya percikan kecil yang telah kulihat, tetapi sesuatu yang lebih besar, yang lebih dalam, yang sedang tumbuh.
 
-Dan di selatan, di Ashes Market, Ilara meletakkan fragmen mahkota yang terakhir di atas meja batu itu, dan ia menatap sembilan pecahan yang kini telah lengkap.
+Dan jauh di selatan, denyut pecahan-pecahan mahkota itu berubah — lebih teratur, lebih dekat satu sama lain, seperti delapan jantung yang mulai berdetak seirama. Mara mendengarkanku menggambarkannya dan mengangguk muram.
 
-"Sudah lengkap," bisiknya, kepada kegelapan, kepada sesuatu yang telah menunggu seribu tahun. "Sembilan fragmen. Satu untuk setiap Scepter. Satu untuk setiap kota yang pernah kau sentuh."
+"Delapan," katanya. "Kalau denyutnya sudah seirama, Ilara sudah mengumpulkan delapan fragmen di Ashes Market. Voice of the North itu telah mengumpulkannya bertahun-tahun. Yang kesembilan tidak pernah ditemukan siapa pun."
 
-Ia mengulurkan tangannya ke arah fragmen-fragmen itu — dan untuk pertama kalinya, fragmen-fragmen itu tidak berdenyut menunggu.
-
-Mereka berdenyut menanggapi.
-
-Di utara, di tepi Fenwick, mahkota yang tidak pernah kulepaskan itu bergetar dengan keras — lebih keras dari sebelumnya, seperti sesuatu yang sedang mencoba melepaskan diri dariku.
+Di utara, di tepi Fenwick, ikatan mahkota di dalam lubangku bergetar dengan keras — lebih keras dari sebelumnya, seperti sesuatu yang sedang mencoba melepaskan diri dariku.
 
 Dan di dalam lubangku, untuk pertama kalinya sejak aku keluar dari segel, aku merasakan sesuatu yang bukan kelegaan, bukan kehampaan, tetapi sesuatu yang lebih tua:
 

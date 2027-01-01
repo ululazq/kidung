@@ -97,7 +97,7 @@ Bukan kelegaan. Bukan kehampaan. Tetapi sesuatu yang lebih tua, yang lebih dalam
 
 Lalu matanya terbuka lebar.
 
-"Aku bisa melihatnya," katanya, dengan suara yang tercekat. "Di dalam dirimu — di antara semua api curian itu — ada sebuah percikan. Kecil. Hampir tidak ada. Tetapi ia ada." Ia menatapku. "Itu Hearth, Eryx. Kau sedang menumbuhkan Hearth."
+"Aku bisa melihatnya," katanya, dengan suara yang tercekat. "Di dalam dirimu — di antara semua api curian itu — ada sebuah percikan. Kecil. Hampir tidak ada. Tetapi ia ada." Ia menatapku. "Itu percikan Hearth, Eryx. Bukan Hearth utuh — belum. Kau sedang menumbuhkan sesuatu."
 
 Aku menatapnya. "Itu tidak mungkin. Aku mengosongkan Hearth-ku sendiri seribu tahun yang lalu. Aku tidak punya Hearth."
 
@@ -107,13 +107,13 @@ Aku merasakan dunia terasa lebih ringan di sekelilingku — atau mungkin lebih b
 
 "Aku menumbuhkan Hearth," bisikku, dan kata-kata itu terasa seperti keajaiban yang paling mustahil.
 
-"Kau menumbuhkan Hearth," ulang Arden. "Dan aku tidak tahu apa artinya. Aku tidak tahu apakah sistem akan membiarkanmu naik level seperti orang lain, atau apakah ini adalah sesuatu yang baru — sesuatu yang tidak pernah terjadi sebelumnya." Ia menatapku lama. "Tetapi aku tahu satu hal: apa yang sedang kau lakukan adalah hal yang paling penting yang pernah terjadi pada sistem ini."
+"Kau menumbuhkan percikan itu," ulang Arden. "Dan aku tidak tahu apa artinya. Aku tidak tahu apakah sistem akan membiarkanmu naik level seperti orang lain, atau apakah ini adalah sesuatu yang baru — sesuatu yang tidak pernah terjadi sebelumnya." Ia menatapku lama. "Tetapi aku tahu satu hal: apa yang sedang kau lakukan adalah hal yang paling penting yang pernah terjadi pada sistem ini."
 
 ---
 
 Pada pagi berikutnya, kami melanjutkan pengembalian.
 
-Empat puluh dua Hearth di Thornfield. Satu per satu, aku melepaskannya — api demi api, orang demi orang, dari lelaki tua yang telah kosong selama tiga puluh tahun hingga gadis kecil yang baru saja dikosongkan seminggu yang lalu. Setiap pengembalian adalah level yang hilang dari Starfall 90. Setiap pengembalian adalah percikan yang tumbuh di dalam lubangku.
+Empat puluh dua Hearth di Thornfield. Satu per satu, aku melepaskannya — api demi api, orang demi orang, dari lelaki tua yang telah kosong selama tiga puluh tahun hingga gadis kecil yang baru saja dikosongkan seminggu yang lalu. Setiap pengembalian mengikis lagi tumpukan level curianku — bukan satu level penuh, tetapi cukup untuk kurasakan. Dan setiap pengembalian adalah percikan yang tumbuh di dalam lubangku.
 
 Kabar menyebar lebih cepat daripada yang kami kira.
 

@@ -3,7 +3,7 @@ title: "Bab 8: The Crown Chooses"
 chapter: 8
 ---
 
-Mahkota itu mulai menolakku pada malam kedelapan.
+Mahkota itu mulai menolakku pada malam kami tiba di Hollowmere.
 
 Aku tidak tahu kapan tepatnya ia mulai. Mungkin ketika aku mengembalikan Hearth keseratus. Mungkin ketika aku mengembalikan yang keseratus satu. Tetapi ketika aku duduk di tepi desa bernama Hollowmere pada malam itu, dengan tangan yang gemetar karena kelelahan, aku merasakannya untuk pertama kalinya:
 
@@ -29,43 +29,21 @@ Aku merasakan dingin merambat di punggungku — dingin yang tidak datang dari ud
 
 ---
 
-Pada malam yang sama, di selatan, di Ashes Market, Ilara memegang sembilan fragmen mahkota itu di tangannya.
+Malam itu aku tidak bisa tidur, dan Mara menemukanku duduk menatap ke selatan.
 
-Ia tidak tahu apa yang sedang terjadi — ia tidak bisa merasakan apa yang kurasakan, tidak bisa melihat apa yang bisa dilihat Arden. Tetapi ia bisa merasakan satu hal: fragmen-fragmen itu hidup. Setelah bertahun-tahun mengumpulkannya, setelah bertahun-tahun mereka menjadi benda mati di dalam kotaknya, mereka akhirnya hidup.
+"Kau merasakan mereka lagi," katanya. Bukan pertanyaan.
 
-"Raja kita bangkit," bisiknya, kepada kegelapan, kepada fragmen-fragmen yang berdenyut di tangannya. "Dan ia memanggil kita."
+"Delapan denyut," kataku. "Seirama. Dan ikatan di dalam lubangku menjawabnya seperti anjing yang mendengar tuannya memanggil dari kejauhan."
 
-Tetapi bahkan ketika ia mengucapkan kata-kata itu, sesuatu yang lain berbisik di dalam dirinya — sesuatu yang lebih tua, yang lebih gelap, yang telah tumbuh di dalam dirinya selama bertahun-tahun mengumpulkan fragmen-fragmen itu:
+Mara duduk di sampingku. "Ilara," katanya. "Voice of the North. Sil'vael, murid lama Elira — dulu Amethyst 63, sekarang Sapphire 55 sejak ia melepas sebagian level curiannya ketika ia pura-pura menebus diri. Atau sungguh-sungguh menebus diri. Kultus tidak pernah sepakat soal itu." Ia menatap kegelapan. "Ia bukan Chosen sepertiku — ia memilih. Ia mengisi ulang Hearth-nya sendiri dengan api curian, lalu melepas sebagian, lalu mengumpulkannya lagi. Delapan fragmen mahkota ada di tangannya di Ashes Market. Ia telah mengumpulkannya bertahun-tahun, membunuh untuknya, berbohong untuknya — semua atas nama mempersiapkan kebangkitanmu."
 
-*Ia tidak memanggil kita. Ia sedang mencari.*
+"Dan sekarang?"
 
-*Dan ia tidak mencari raja.*
+"Sekarang rajanya bangkit dan malah mengembalikan Hearth," kata Mara. "Kalau aku jadi dia, aku akan bertanya-tanya apakah mahkota itu masih membutuhkan raja — atau hanya membutuhkan pemakai."
 
-*Ia mencari pewaris.*
+Di dalam lubangku, ikatan itu bergeser lagi, ke arah selatan, ke arah delapan denyut yang seirama itu. Bukan pergi. Belum. Tetapi condong — seperti tanaman yang condong ke cahaya yang salah.
 
-Ilara menatap fragmen-fragmen itu untuk waktu yang lama. Dan di dalam Hearth-nya — Hearth yang jujur, Hearth yang telah ia jaga selama bertahun-tahun, Hearth yang tidak pernah dicuri — sesuatu yang baru mulai terbentuk.
-
-Bukan keinginan untuk melayani.
-
-Keinginan untuk menjadi.
-
-Ia telah melayani mahkota itu selama dua puluh tahun. Ia telah mengumpulkan fragmen-fragmennya, melindungi rahasianya, membunuh untuknya. Ia telah percaya bahwa ia sedang mempersiapkan kebangkitan raja — bahwa ia hanyalah seorang pelayan, seorang utusan, sebuah suara di antara banyak suara.
-
-Tetapi di dalam kegelapan ruangan itu, dengan sembilan fragmen yang berdenyut di tangannya, ia akhirnya mengakui apa yang telah ia ketahui selama bertahun-tahun:
-
-Ia tidak ingin menjadi pelayan.
-
-Ia ingin menjadi raja.
-
-"Aku sudah lama mengumpulkanmu," bisiknya, kepada fragmen-fragmen itu. "Aku sudah lama menjagamu. Aku tahu setiap pecahanmu, setiap ukiranmu, setiap rahasiamu. Aku tahu apa yang kau butuhkan — dan aku tahu bahwa pemilikmu yang lama telah menjadi lemah."
-
-Fragmen-fragmen itu berdenyut — bukan dengan ketidaksetujuan, tetapi dengan sesuatu yang lain: pengakuan. Seperti sesuatu yang telah menunggu, yang telah memilih, yang telah menemukan apa yang sedang ia cari.
-
-"Pemilikmu yang lama telah menjadi pemberi," kata Ilara, dengan suara yang pelan dan dingin. "Ia telah menjadi lemah. Ia telah melupakan apa artinya menjadi kuat. Tetapi aku — aku tidak pernah melupakan."
-
-Ia menutup tangannya di atas fragmen-fragmen itu, dan untuk pertama kalinya, ia merasakan sesuatu yang tidak pernah ia rasakan dari mereka sebelumnya:
-
-Mereka meresponsnya.
+"Mahkota itu tidak mencari raja," kataku pelan. "Ia mencari pewaris. Dan ia sudah menemukan calonnya."
 
 ---
 
@@ -73,15 +51,15 @@ Pada pagi hari, aku terbangun dengan perasaan bahwa ada sesuatu yang salah.
 
 Aku tidak bisa menjelaskannya. Tidak ada yang berubah secara fisik — api-api itu masih berkelahi di dalam diriku, percikan itu masih tumbuh, Mara dan Arden masih tidur di sampingku. Tetapi ada sesuatu yang berbeda. Sesuatu yang lebih pelan, lebih dalam, lebih tua.
 
-Mahkota itu tidak bergetar lagi.
+Ikatan mahkota itu tidak bergetar lagi.
 
 Selama seribu tahun, mahkota itu selalu bergetar — dengan lapar, dengan keinginan, dengan dorongan untuk mencuri. Aku sudah terbiasa dengan getaran itu seperti terbiasa dengan detak jantungku sendiri. Tetapi pada pagi itu, getaran itu berhenti.
 
-Dan ketika aku menutup mataku dan merasakan ke dalam lubangku, aku menemukan bahwa mahkota itu — bagian dari kekosongan yang telah menjadi rumahku selama seribu tahun — sedang kosong.
+Dan ketika aku menutup mataku dan merasakan ke dalam lubangku, aku menemukan bahwa tempat yang selama seribu tahun ditempati ikatan mahkota itu — bagian dari kekosongan yang telah menjadi rumahku — sedang kosong.
 
-Bukan hilang. Tetapi kosong. Seperti sesuatu yang telah meninggalkan tempatnya, yang telah pergi ke tempat lain, yang sedang menunggu.
+Bukan hilang seluruhnya. Ada sesuatu yang masih tertanam jauh di dalam, terlalu dalam untuk kurasakan bentuknya. Tetapi kesetiaannya telah pergi. Seperti sesuatu yang telah meninggalkan tempatnya dan sedang menunggu di tempat lain.
 
-"Aku tidak bisa merasakannya lagi," kataku, kepada Arden dan Mara, ketika mereka terbangun. "Mahkota itu. Ia tidak lagi... di sini."
+"Aku tidak bisa merasakannya lagi," kataku, kepada Arden dan Mara, ketika mereka terbangun. "Ikatan mahkota itu. Ia tidak lagi... condong kepadaku."
 
 Mara menatapku dengan mata yang tajam. "Apa maksudmu, tidak di sini?"
 
@@ -99,7 +77,7 @@ Arden menatapku lama, dan untuk sesaat, aku melihat sesuatu yang tidak bisa ia s
 
 Kami melanjutkan perjalanan ke selatan pada hari itu, dan untuk pertama kalinya sejak aku keluar dari segel, aku tidak merasakan mahkota itu di dalam diriku.
 
-Ia tidak hilang sepenuhnya. Aku bisa merasakan jejaknya — seperti jejak kaki yang ditinggalkan di dalam pasir, seperti bau yang tertinggal di ruangan yang telah lama ditinggalkan. Tetapi ia tidak lagi berada di dalam diriku. Ia telah pergi ke suatu tempat, ke arah selatan, ke arah sesuatu yang telah menunggu selama bertahun-tahun.
+Ia tidak hilang sepenuhnya. Aku bisa merasakan jejaknya — seperti jejak kaki yang ditinggalkan di dalam pasir. Dan jauh di dalam lubangku, sesuatu yang kecil dan keras masih tertanam, tidak bergerak, tidak menjawab. Tetapi kesetiaan mahkota itu tidak lagi kepadaku. Ia telah condong ke selatan, ke arah seseorang yang telah menunggu selama bertahun-tahun.
 
 Selama seribu tahun, aku telah berpikir bahwa mahkota itu adalah bagian dari diriku — bahwa aku adalah Hollow King, dan bahwa tanpa mahkota itu, aku tidak akan menjadi apa-apa. Tetapi sekarang, ketika ia pergi, aku menyadari sesuatu yang tidak pernah kusadari sebelumnya: aku tidak kehilangan apa pun.
 
@@ -146,5 +124,9 @@ Mara menatapku lama, dan untuk sesaat, aku melihat sesuatu yang tidak pernah ia 
 "Dan sekarang?" tanyaku.
 
 "Dan sekarang," katanya, "aku belajar bahwa iblis bisa menjadi sesuatu yang lain. Jika ia memilihnya."
+
+"Dan pewarisnya?" tanyaku.
+
+"Pewarisnya juga," kata Mara. "Itulah yang membuatku takut — dan yang membuatku tetap berjalan."
 
 Aku tidak menjawab. Aku hanya berjalan ke selatan, menuju Ashes Market, menuju sesuatu yang telah menunggu selama bertahun-tahun — dan di dalam lubangku, percikan kecil itu terus tumbuh, seperti sesuatu yang akhirnya menemukan rumahnya.

@@ -19,13 +19,13 @@ language: "Indonesian"
 
 ## Sinopsis
 
-Setelah **The Knock**, alarm yang selama seribu tahun memperingatkan dunia setiap kali kegelapan menekan pintu itu **berhenti**. Di dalam segelnya, **Hollow King** mendengar keheningan itu — dan untuk pertama kalinya dalam seribu tahun, ia bebas bergerak tanpa ada yang mendengar.
+Setahun setelah **The Knock**, alarm yang selama seribu tahun memperingatkan dunia setiap kali kegelapan menekan pintu itu telah lama **berhenti** — dan Eryx, yang menghabiskan setahun itu mendengarkan keheningan dari ambang segelnya, akhirnya melangkah keluar. Di dalam segelnya, **Hollow King** mendengar keheningan itu — dan untuk pertama kalinya dalam seribu tahun, ia bebas bergerak tanpa ada yang mendengar.
 
 Tapi **Eryx Valmor**, First King of Humans yang jatuh, tidak keluar untuk mencuri. Seribu tahun Hearth curian berkelahi di dalam dirinya, dan ia telah belajar satu hal: tidak ada jumlah pencurian yang bisa meredamnya. Satu-satunya cara untuk meredam api curian adalah **mengembalikannya**.
 
-Ia keluar dari segel dengan satu tujuan: memberi kembali setiap Hearth yang pernah ia ambil. Tapi dunia yang ia hampiri hancurkan tidak mempercayai pencuri — mahkota yang selama ini ia kira alatnya ternyata sedang mencari pewaris baru, dan satu-satunya orang yang memahami apa artinya membawa api yang bukan milikmu adalah **Mara**, seorang Chosen yang di-hollow oleh kultusnya sendiri — dan yang lebih ingin membunuhnya daripada siapa pun.
+Ia keluar dari segel dengan satu tujuan: memberi kembali setiap Hearth yang pernah ia ambil. Tapi dunia yang hampir ia hancurkan tidak mempercayai pencuri — mahkota yang selama ini ia kira alatnya ternyata sedang mencari pewaris baru, dan satu-satunya orang yang memahami apa artinya membawa api yang bukan milikmu adalah **Mara**, seorang Chosen yang di-hollow oleh kultusnya sendiri — dan yang lebih ingin membunuhnya daripada siapa pun.
 
-**The Unhollowed** adalah novel keenam universe Auren — dan yang pertama yang menceritakan kisah dari sisi penjahatnya. POV **first person** dari Hollow King sendiri. Pertanyaan inti: **bisakah hal yang paling hampa di dunia ini diisi kembali?** Jawabannya bukan kekuatan — jawabannya adalah satu deeds yang jujur.
+**The Unhollowed** adalah novel keenam universe Auren — dan yang pertama yang menceritakan kisah dari sisi penjahatnya. POV **first person** dari Hollow King sendiri. Pertanyaan inti: **bisakah hal yang paling hampa di dunia ini diisi kembali?** Jawabannya bukan kekuatan — jawabannya adalah satu deed yang jujur.
 
 16 bab. High fantasy dengan sistem level RPG diegetik, villain protagonis, POV first person, romance antara pembenci dan raja yang jatuh, twist mahkota yang memilih pewaris baru, dan klimaks di mana sistem memberi level kepada Hollow King — bukan karena ia mencuri, tetapi karena ia memberi.
 

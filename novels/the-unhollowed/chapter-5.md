@@ -11,7 +11,7 @@ Setiap pengembalian membuatku lebih ringan. Setiap pengembalian membuatku lebih 
 
 "Kau menurun," kata Mara, pada malam hari ketiga, ketika aku duduk di tepi sumur dengan kelelahan yang tidak pernah kurasakan sebelumnya. "Levelmu. Aku tidak bisa melihatnya — aku tidak punya Sight — tetapi aku bisa merasakannya. Setiap kali kau mengembalikan satu, sesuatu di dalam dirimu menjadi lebih kecil."
 
-"Aku kehilangan level curian," kataku. "Setiap Hearth yang kukembalikan adalah level yang hilang dari Starfall 90. Aku tidak tahu berapa banyak yang tersisa."
+"Aku kehilangan level curian," kataku. "Bukan satu Hearth satu level — level curian itu tumpukan, dan setiap pengembalian mengikisnya. Aku tidak tahu berapa banyak yang tersisa dari Starfall 90."
 
 "Dan kau tidak takut?"
 
@@ -33,7 +33,7 @@ Ia masih muda — lebih muda dari yang kubayangkan — dengan rambut gelap yang 
 
 "Kau tahu?" Suaranya datar, tetapi ada sesuatu di baliknya — bukan ketakutan, bukan kebencian, tetapi sesuatu yang lebih dekat dengan... rasa ingin tahu yang tidak sehat.
 
-"Kau adalah Prism," kataku. "Arden Ash. Orang yang mengembalikan Hearth curian di Rimbor. Satu-satunya orang di dunia ini yang bisa melihat apa yang sedang kulakukan."
+"Kau adalah Prism," kataku. "Arden Ash. Emerald 45, kata para pengelana. Orang yang mengembalikan Hearth curian di Rimbor. Satu-satunya orang di dunia ini yang bisa melihat apa yang sedang kulakukan."
 
 Arden tersenyum — senyum yang tipis dan tidak hangat. "Dan kau adalah Hollow King," katanya. "Monster yang telah mencuri lebih banyak Hearth daripada jumlah orang yang masih hidup di dunia ini. Orang yang kuhabiskan hidupku untuk belajar cara melawannya."
 
@@ -59,7 +59,7 @@ Arden menatapku lama. Lalu ia berkata, dengan suara yang rendah: "Aku datang ke 
 
 ---
 
-Pada pagi hari kelima, aku melakukan pengembalian keduabelas — dan kali ini, dengan Arden di sampingku, aku akhirnya bisa *melihat* apa yang sedang kulakukan.
+Pada pagi hari kelima, aku melakukan pengembalian kedua belas — dan kali ini, dengan Arden di sampingku, aku akhirnya bisa *melihat* apa yang sedang kulakukan.
 
 "Ada di sana," kata Arden, dengan mata yang tertutup, dengan tangan yang terulur ke arah reruntuhan di hadapanku. "Ia bergerak. Perlahan — seperti sesuatu yang tidak yakin apakah ia boleh pulang. Tetapi ia bergerak."
 
@@ -73,7 +73,7 @@ Aku merasakannya — kelegaan yang pelan dan hangat, ketika api yang telah kubaw
 
 "Kau turun," kata Arden, dengan mata yang melebar. "Aku bisa melihatnya. Levelmu — ia baru saja turun."
 
-"Setiap pengembalian," kataku, "adalah level yang kukembalikan. Bukan dihitung sebagai pengurangan oleh sistem, tetapi sebagai... pengembalian. Aku tidak bisa menjelaskannya."
+"Dua belas pengembalian untuk satu level," kataku. "Bukan dihitung sebagai pengurangan oleh sistem, tetapi sebagai... pengembalian. Aku tidak bisa menjelaskannya."
 
 "Dan sistem mengizinkannya?" Arden menatapku dengan ekspresi yang tidak bisa kubaca. "Sistem tidak pernah mengizinkan apa pun yang tidak sesuai dengan aturannya. Dan tidak ada aturan tentang pengembalian Hearth."
 
@@ -119,11 +119,11 @@ Aku masih mendengar mereka — ribuan dari mereka, ratusan ribu — tetapi untuk
 
 "Dan sekarang," katanya, dengan suara yang pelan, "aku sedang menatap orang yang melakukannya."
 
-Aku tidak menjawab. Aku tidak tahu apa yang harus kukatakan. Di dalam lubangku, ribuan api yang telah kukembalikan telah pergi — dan di tempat mereka, untuk pertama kalinya, ada sesuatu yang lain: keheningan. Keheningan yang tidak kosong, tetapi penuh, seperti ruangan yang telah menunggu selama seribu tahun untuk akhirnya diisi dengan sesuatu yang bukan api curian.
+Aku tidak menjawab. Aku tidak tahu apa yang harus kukatakan. Di dalam lubangku, dua belas api yang telah kukembalikan telah pergi — dan di tempat mereka, untuk pertama kalinya, ada sesuatu yang lain: keheningan. Keheningan yang tidak kosong, tetapi penuh, seperti ruangan yang telah menunggu selama seribu tahun untuk akhirnya diisi dengan sesuatu yang bukan api curian.
 
-Di selatan, di Ashes Market, fragmen-fragmen mahkota itu berdenyut lagi — lebih cepat sekarang, seperti jantung yang sedang mendekati pemiliknya.
+Jauh di selatan, pecahan-pecahan mahkota itu berdenyut lagi — lebih cepat sekarang, seperti jantung yang sedang mendekati pemiliknya. Mara yang memberitahuku ke mana arah denyut itu menunjuk: Ashes Market, tempat para Voice berkumpul.
 
-Dan di dalam diriku, mahkota yang tidak pernah kulepaskan itu mulai bergetar dengan cara yang tidak pernah kurasakan sebelumnya.
+Dan di dalam diriku, ikatan mahkota itu mulai bergetar dengan cara yang tidak pernah kurasakan sebelumnya.
 
 Bukan lapar.
 

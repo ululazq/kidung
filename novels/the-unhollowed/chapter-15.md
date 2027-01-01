@@ -3,9 +3,9 @@ title: "Bab 15: The Witness"
 chapter: 15
 ---
 
-Serana tidak mengenaliku pada awalnya.
+Serana mengenaliku seketika — dan itulah yang menakutkannya.
 
-Ia duduk di tepi tempat tidur batu itu, dengan tangan yang gemetar, dengan mata yang menatapku seperti menatap sesuatu yang telah lama hilang — dan untuk sesaat, aku melihat ketakutan di matanya. Ketakutan yang wajar, mengingat apa yang telah kulakukan padanya seribu tahun yang lalu.
+Ia duduk di tepi tempat tidur batu itu, dengan tangan yang gemetar, dengan mata yang menatapku seperti menatap sesuatu yang telah lama hilang — dan untuk sesaat, aku melihat ketakutan di matanya. Bukan karena ia tidak tahu siapa aku. Karena ia tahu persis siapa aku, dan apa yang telah kulakukan padanya seribu tahun yang lalu.
 
 "Serana," kataku, dengan suara yang serak. "Aku tahu kau tidak bisa memaafkanku. Aku tidak memintamu memaafkanku. Aku hanya ingin kau tahu bahwa aku telah mengembalikan semuanya."
 
@@ -31,11 +31,11 @@ Serana menatapku lama. Dan kemudian, dengan tangan yang gemetar, ia mengulurkan 
 
 ---
 
-Kami membawa Serana kembali ke Rimbor, dan dunia menyambutnya dengan cara yang tidak pernah ia bayangkan.
+Kami membawa Serana naik dari ruangan di bawah kota itu ke Rimbor yang hidup di atasnya, dan dunia menyambutnya dengan cara yang tidak pernah ia bayangkan.
 
 Rimbor telah berubah. Kota yang dulu ia kenal — kota yang telah ia bantu bangun, kota yang telah ia ratu — kini menjadi kota yang berbeda, dengan Orde yang berbeda, dengan aturan yang berbeda. Tetapi ketika ia berjalan melewati gerbangnya, orang-orang berhenti dan menatapnya — bukan dengan ketakutan, tetapi dengan pengakuan. Pengakuan terhadap sesuatu yang telah lama hilang, yang telah kembali.
 
-"Ratu Serana," bisik seseorang. "Ratu Serana telah kembali."
+"Ratu Serana," bisik seseorang yang telah melihat patungnya di alun-alun seumur hidupnya. "Ratu Serana telah kembali."
 
 Dan di dalam Hearth-ku yang kecil, aku merasakan sesuatu yang tidak pernah kurasakan sebelumnya: bukan kebanggaan, tetapi kedamaian. Kedamaian yang telah menunggu seribu tahun untuk datang.
 
@@ -65,7 +65,7 @@ Mara tersenyum — senyum yang tulus, yang pertama yang pernah kulihat darinya. 
 
 "Aku tidak tahu apakah aku pantas berada di sana," kataku. "Ashford adalah tempat di mana aku—"
 
-"Ashford adalah tempat di mana kau mengembalikan sesuatu," kata Mara. "Dan ibuku ingin berterima kasih kepada orang yang mengembalikan apinya."
+"Ashford adalah tempat di mana kau mengembalikan sesuatu," kata Mara. "Dan ibuku ingin bertemu orang yang mengajariku cara melepaskan apinya."
 
 Aku menatapnya lama. "Baiklah," kataku. "Aku akan pulang bersamamu."
 
@@ -113,7 +113,7 @@ Tidak ada yang berbicara. Tidak ada yang bergerak. Mereka hanya menatapku — de
 
 Aku berhenti. Dan kemudian aku berkata, dengan suara yang paling jujur yang pernah kumiliki: "Aku tidak meminta pengampunan. Aku tidak pantas menerimanya. Aku hanya meminta satu hal: biarkan aku terus mengembalikan. Biarkan aku menghabiskan sisa hidupku untuk memperbaiki apa yang telah kuhancurkan. Dan jika dunia ini memutuskan bahwa itu tidak cukup — maka aku akan menerimanya."
 
-Keheningan yang panjang. Dan kemudian, dari tengah kerumunan itu, seorang perempuan tua melangkah maju — perempuan yang telah kubangunkan di Ashford, yang telah menerima Hearth-nya kembali dari tanganku.
+Keheningan yang panjang. Dan kemudian, dari tengah kerumunan itu, seorang perempuan tua melangkah maju — perempuan yang dulu menjaga Mara kecil, orang pertama dari Ashford yang menerima Hearth-nya kembali dari tanganku.
 
 "Aku mengenalmu," katanya, dengan suara yang pelan. "Kau adalah orang yang mengembalikan apiku. Aku telah hollow selama dua puluh tahun, dan kau mengembalikan apiku."
 

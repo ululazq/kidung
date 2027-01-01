@@ -35,7 +35,7 @@ Ilara menatapku dengan ekspresi yang tidak bisa kubaca. "Kau telah berubah," kat
 
 "Bagimu, mungkin." Ilara melangkah maju. "Tetapi bagi dunia ini, itu adalah kelemahan. Dunia ini tidak butuh pemberi, Eryx. Dunia ini butuh penjaga. Dunia ini butuh seseorang yang cukup kuat untuk melindungi apa yang menjadi miliknya."
 
-"Dunia ini telah kuhampiri hancurkan," kataku. "Dan aku tidak akan menghancurkannya lagi."
+"Dunia ini hampir kuhancurkan," kataku. "Dan aku tidak akan menghancurkannya lagi."
 
 ---
 
@@ -77,13 +77,15 @@ Aku menatapnya lama. "Dan kau tidak bersedia."
 
 "Aku tidak bersedia," kata Rook. "Dan kau — kau pernah bersedia. Kau bersedia untuk mengosongkan dunia ini, dan mahkota itu memilihmu. Tetapi sekarang kau tidak bersedia lagi. Kau telah memilih jalan yang lain. Dan mahkota itu—" Ia menatap ke selatan. "—tidak bisa tinggal di dalam orang yang telah berhenti bersedia."
 
+"Pernah ada Voice yang berhenti," kata Rook. "Vesper. Suara mahkota itu sendiri, bertahun-tahun — lalu ia memotong koneksinya dan memilih orang-orang yang ia cintai. Ingat itu, Eryx. Suara-suara mahkota bisa memilih. Itu berarti Ilara juga bisa — ke arah mana pun."
+
 "Jadi ia mencari orang lain," kataku.
 
 "Ia mencari orang lain," ulang Rook. "Dan ia akan menemukannya. Pertanyaannya bukan apakah Ilara akan memakainya. Pertanyaannya adalah apa yang akan terjadi ketika ia melakukannya."
 
 ---
 
-Malam itu, Rook berbicara dengan Mara di tepi perkemahan, sementara Arden dan aku menjaga jarak dari barisan kultus yang diam itu.
+Malam itu, Rook berbicara dengan Mara di tepi perkemahan. Arden dan aku duduk tidak jauh dari mereka — cukup jauh untuk tidak ikut campur, cukup dekat untuk mendengar setiap kata yang tidak mereka sembunyikan.
 
 "Kau adalah Chosen," kata Rook, tanpa bertanya. "Kau membawa Hearth yang bukan milikmu."
 
@@ -131,7 +133,7 @@ Aku menatapnya lama. "Aku tidak tahu bagaimana kisah ini berakhir," kataku jujur
 
 "Kalau begitu," kata Rook, "kita mulai bergerak. Karena mahkota itu tidak akan menunggu."
 
-Dan di kejauhan, di selatan, di Ashes Market, sembilan fragmen mahkota itu berdenyut — lebih cepat, lebih keras, seperti jantung yang sedang mendekati detak terakhirnya.
+Dan di kejauhan, di selatan, di Ashes Market, delapan fragmen mahkota itu berdenyut — lebih cepat, lebih keras, seperti jantung yang sedang mendekati detak terakhirnya.
 
 Kami mulai berjalan, dan di sampingku, Mara berjalan dengan langkah yang lebih tegas dari sebelumnya — langkah seseorang yang telah membuat keputusan, yang telah memilih jalan, yang tidak akan kembali.
 

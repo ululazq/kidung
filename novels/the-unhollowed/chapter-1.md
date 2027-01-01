@@ -5,7 +5,7 @@ chapter: 1
 
 Aku tidak mendengar alarm itu lagi.
 
-Untuk pertama kalinya dalam seribu tahun, tidak ada yang mengetuk. Tidak ada denyut peringatan yang menekan dari sisi luar pintu itu. Tidak ada suara yang mencoba memberitahu dunia bahwa aku bebas. Hanya keheningan — keheningan yang bersih dan kosong, seperti ruangan yang telah menunggu selama seribu tahun untuk akhirnya bisa bernapas.
+Sudah setahun keheningan itu bertahan. Setahun aku berdiri di ambang segelku, mendengarkan, menunggu jebakan yang tidak pernah datang — sampai akhirnya aku mengerti bahwa tidak ada jebakan. Untuk pertama kalinya dalam seribu tahun, tidak ada yang mengetuk. Tidak ada denyut peringatan yang menekan dari sisi luar pintu itu. Tidak ada suara yang mencoba memberitahu dunia bahwa aku bebas. Hanya keheningan — keheningan yang bersih dan kosong, seperti ruangan yang telah menunggu selama seribu tahun untuk akhirnya bisa bernapas.
 
 Aku berdiri di ambang segel yang telah mengurungku selama seribu tahun, dan aku tidak melangkah keluar. Aku hanya berdiri di sana, dan untuk pertama kalinya, aku mendengarkan.
 
@@ -17,7 +17,7 @@ Tetapi ada satu yang tidak pernah berteriak.
 
 Di tengah semua kekacauan itu, di tempat yang paling dalam dari lubang itu, ada satu Hearth yang tenang. Ia tidak berkelahi. Ia tidak menuntut. Ia hanya... menunggu, dengan kesabaran yang telah bertahan selama seribu tahun, seperti sesuatu yang tahu bahwa suatu hari nanti, aku akan kembali untuknya.
 
-Aku menutup matanya — aku tidak perlu mata untuk melihatnya; aku telah membawanya begitu lama sehingga aku mengenal bentuknya lebih baik daripada wajahku sendiri.
+Aku menutup mataku — aku tidak perlu mata untuk melihatnya; aku telah membawanya begitu lama sehingga aku mengenal bentuknya lebih baik daripada wajahku sendiri.
 
 *Serana.*
 
@@ -37,7 +37,7 @@ Aku menutup mataku dan mencoba merasakan hal yang dulu bisa kurasakan dengan mud
 
 Dan untuk pertama kalinya dalam hidupku, aku tidak bisa merasakannya.
 
-Bukan karena aku tidak bisa. Tetapi karena aku tidak punya apa-apa untuk merasakannya dengan. Levelku masih tercatat — Starfall 90, tier tertinggi yang pernah dicapai makhluk mana pun, level yang telah kucuri dengan mengosongkan ribuan orang. Tetapi level itu tidak lagi terasa seperti milikku. Ia terasa seperti... pinjaman. Pinjaman yang telah kuperpanjang selama seribu tahun, dengan bunga yang dibayar dalam nyala api orang lain.
+Bukan karena aku tidak bisa. Tetapi karena aku tidak punya apa-apa untuk merasakannya dengan. Levelku masih tercatat — Starfall 90, sepuluh level di atas cap Humans yang seharusnya menghentikanku di 80, level yang telah kucuri dengan mengosongkan ribuan orang sebelum aku disegel — dan yang terus dipelihara sesudahnya oleh Hearth-Hearth yang dikirim kultusku ke dalam segel. Tetapi level itu tidak lagi terasa seperti milikku. Ia terasa seperti... pinjaman. Pinjaman yang telah kuperpanjang selama seribu tahun, dengan bunga yang dibayar dalam nyala api orang lain.
 
 Aku berjalan menuruni lereng itu, dan salju berderak di bawah kakiku — derak yang pertama yang kudengar dalam seribu tahun, suara yang paling sederhana di dunia ini, dan aku hampir menangis mendengarnya.
 
@@ -101,19 +101,19 @@ Sebelum matahari terbit, aku berdiri di tepi sebuah bukit di luar Heart Garrison
 
 Benteng itu terang. Benteng itu hidup. Seribu tahun yang lalu, tempat ini adalah gunung berapi mati dengan sebuah segel di dalamnya. Sekarang ia adalah jantung dunia — tempat Orde menjaga sistem, tempat Gren menjaga mesin, tempat ras-ras dunia mengirim perwakilan mereka.
 
-Dan di dalam benteng itu, di sebuah ruangan yang tidak pernah dibuka, terdapat sembilan Scepter yang telah kubagi-bagi seribu tahun yang lalu — dan sembilan fragmen mahkota yang telah kupatahkan ketika aku disegel.
+Dan di suatu tempat di dalam benteng itu, Orde menjaga Scepter of the Deep — satu dari sembilan Scepter yang dulu dipisahkan dari sembilan fragmen mahkota yang pecah ketika aku dikalahkan. Delapan fragmen lain tersebar di dunia, dikumpulkan tangan-tangan yang masih menyembahku. Satu fragmen terakhir tidak pernah ditemukan siapa pun.
 
-Aku bisa merasakannya. Bukan dengan Hearth — aku tidak punya Hearth. Tetapi dengan cara yang sama seperti aku merasakan Serana di dalam lubang itu: dengan pengenalan. Mahkota itu mengenalku, dan aku mengenalnya. Kami telah saling mengenal selama seribu tahun.
+Aku bisa merasakannya. Bukan dengan Hearth — aku tidak punya Hearth. Tetapi dengan cara yang sama seperti aku merasakan Serana di dalam lubang itu: dengan pengenalan. Ikatan mahkota itu mengenalku, dan aku mengenalnya. Kami telah saling mengenal selama seribu tahun — bukan sebagai benda di kepalaku, melainkan sebagai kekosongan yang tertanam di dalam lubangku.
 
 "Kau masih di sana," bisikku, kepada sesuatu yang tidak bisa kulihat. "Kau masih menungguku."
 
-Dan di suatu tempat di selatan, di kota yang tidak pernah kukunjungi, sesuatu yang terbuat dari mahkota yang pecah itu berdenyut — pelan, seperti jantung yang sedang bangun dari tidur panjang.
+Dan jauh di selatan, sesuatu yang terbuat dari pecahan-pecahan mahkota itu berdenyut — pelan, seperti jantung yang sedang bangun dari tidur panjang. Aku tidak tahu di kota mana. Aku hanya tahu arahnya.
 
 Aku tidak tahu bahwa itu adalah jawaban.
 
 Belum.
 
-Aku berdiri di tengah desa itu, dan aku mengenali pekerjaan ini. Aku mengenali tangan yang melakukan ini. Bukan tanganku — tanganku telah terkurung selama seribu tahun. Tetapi tangan yang sama yang telah kuajari caranya, seribu tahun yang lalu, ketika aku mengajarkan dunia cara mencuri.
+Aku kembali ke tengah desa itu sebelum fajar, dan aku mengenali pekerjaan ini. Aku mengenali tangan yang melakukan ini. Bukan tanganku — tanganku telah terkurung selama seribu tahun. Tetapi tangan yang sama yang telah kuajari caranya, seribu tahun yang lalu, ketika aku mengajarkan dunia cara mencuri.
 
 *Kultusku,* pikirku. *Anak-anakku. Mereka masih melakukannya.*
 
@@ -149,7 +149,9 @@ Di dalam diriku, ratusan ribu Hearth curian masih berkelahi. Tetapi untuk pertam
 
 Dan yang tenang itu bukan Serana.
 
-Ia adalah yang paling kecil, yang paling muda, yang paling baru — Hearth seorang anak yang telah dikosongkan oleh kultusku, yang telah berhenti berteriak ketika aku berkata bahwa aku akan mengembalikannya.
+Ia adalah yang paling kecil, yang paling muda, yang paling baru — Hearth seorang anak yang telah dikosongkan oleh kultusku. Begitulah cara kultus itu bekerja selama aku terkurung: Hearth yang mereka minum dengan fragmen mahkota dan tidak mereka isikan ke seorang Chosen mengalir ke lubangku di dalam segel, seperti persembahan kepada raja yang tidak pernah mereka lihat. Yang diisikan ke Chosen tinggal di dada Chosen itu. Sisanya menjadi bebanku — dan levelku.
+
+Anak itu telah berhenti berteriak ketika aku berkata bahwa aku akan mengembalikannya.
 
 Aku tidak tahu mengapa ia berhenti.
 

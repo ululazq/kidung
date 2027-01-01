@@ -3,7 +3,7 @@ title: "Bab 10: The New Knock"
 chapter: 10
 ---
 
-Kami bertemu Wren di persimpangan jalan, tiga hari kemudian.
+Kami bertemu Wren di persimpangan jalan, tiga hari kemudian. Rook berjalan bersama kami sejak barisan kultus itu pergi — diam, waspada, dan tidak pernah menjelaskan mengapa ia tetap tinggal selain bahwa ia ingin melihat akhir kisah ini.
 
 Ia berdiri di tengah jalan dengan busur di bahunya dan mata yang tertutup — mata yang tidak melihat jalan, tetapi sedang mendengarkan sesuatu yang tidak bisa didengar orang lain. Ketika kami mendekat, ia membuka matanya dan menatapku, dan untuk sesaat, aku merasa bahwa ia sedang melihat sesuatu yang tidak bisa kulihat.
 
@@ -29,7 +29,7 @@ Arden mengulurkan tangannya, dan Wren menatapnya dengan keheranan. "Kau?" katany
 
 Aku menatapnya lama. "Kau bisa merasakan pengembalian itu?"
 
-"Kau bisa merasakan bahaya yang datang," kata Wren, "dan aku bisa merasakan bahaya yang pergi. Itulah bedanya." Ia menatapku. "Dan untuk pertama kalinya dalam hidupku, aku sedang merasakan bahaya yang pergi — bukan bahaya yang datang."
+"Kau dulu adalah bahaya yang datang," kata Wren, "dan aku bisa merasakan bahaya yang pergi. Itulah bedanya." Ia menatapku. "Dan untuk pertama kalinya dalam hidupku, aku sedang merasakan bahaya yang pergi — bukan bahaya yang datang."
 
 ---
 

@@ -65,12 +65,6 @@ Mara menunduk. Ia menatap dadanya — tempat api itu telah berada selama dua pul
 
 "Dengan dirimu sendiri," kataku.
 
-Dan di dalam lubangku, aku melakukan hal yang sama — aku berhenti menahan satu Hearth curian lagi, satu dari ratusan ribu yang masih berkelahi di dalam diriku, dan aku membiarkannya pergi.
-
-Dan ketika aku melakukannya, aku merasakan sesuatu yang tidak pernah kurasakan sebelumnya.
-
-Bukan kelegaan. Bukan kehampaan. Tetapi sesuatu yang lain — sesuatu yang tumbuh di tempat yang kosong itu, sesuatu yang hangat, sesuatu yang... hidup.
-
 "Aku bisa merasakannya," bisik Mara, dengan mata yang melebar. "Di dalam dadaku. Sesuatu yang baru. Sesuatu yang kecil. Apakah itu...?"
 
 "Buka matamu," kataku.
@@ -99,7 +93,7 @@ Mara menatap tangannya sendiri — tangan yang telah memegang pedang selama dua 
 
 Mara menatap percikan kecil di dalam dadanya. "Berapa lama?" tanyanya. "Berapa lama sampai ia tumbuh?"
 
-"Aku tidak tahu," kataku jujur. "Tidak ada yang pernah melakukannya sebelum kau. Tidak ada yang pernah mengembalikan Hearth curian dan menumbuhkan Hearth yang baru. Kau adalah yang pertama — rekindled pertama di dunia ini."
+"Aku tidak tahu," kataku jujur. "Percikanku baru percikan — belum Hearth, belum rekindled. Tidak ada Chosen yang pernah mengembalikan api yang dibawanya dan menumbuhkan Hearth yang baru. Kau adalah yang pertama — rekindled pertama di dunia ini."
 
 "Rekindled," ulang Mara, dan kata itu terasa seperti identitas yang baru, seperti nama yang telah menunggu sepanjang hidupnya untuk ditemukan.
 
@@ -157,9 +151,9 @@ Ilara menatap Mara untuk waktu yang lama — dan untuk pertama kalinya, aku meli
 
 "Bagaimana?" tanyanya akhirnya.
 
-"Kau berhenti menahannya," kata Mara. "Itu saja. Kau tidak mengembalikan Hearth dengan kekuatan. Kau mengembalikannya dengan melepaskan. Dan ketika kau melepaskan, sistem memberimu sesuatu yang baru — bukan sebagai hadiah, tetapi sebagai pengakuan. Pengakuan bahwa kau telah melakukan hal yang benar."
+"Kau berhenti menahannya," kata Mara. "Itu saja. Seperti kata Eryx: kau tidak mengembalikan Hearth dengan kekuatan. Kau mengembalikannya dengan melepaskan. Dan ketika kau melepaskan, sistem memberimu sesuatu yang baru — bukan sebagai hadiah, tetapi sebagai pengakuan. Pengakuan bahwa kau telah melakukan hal yang benar."
 
-Ilara menatap mahkota itu, lalu menatap Mara, lalu menatapku. Dan untuk sesaat — sangat singkat — aku melihat sesuatu yang lain di matanya: bukan keyakinan, tetapi keraguan. Keraguan yang telah ada di sana selama bertahun-tahun, yang tidak pernah ia izinkan untuk keluar.
+Ilara menatap mahkota itu, lalu menatap Mara, lalu menatapku. Dan untuk sesaat aku melihat keraguan yang telah ia kubur bertahun-tahun mulai berbicara — keraguan yang selama ini tidak pernah ia izinkan keluar.
 
 "Satu hari," katanya akhirnya. "Satu hari. Dan kemudian aku akan memutuskan."
 

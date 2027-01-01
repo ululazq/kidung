@@ -19,7 +19,7 @@ Di lereng bukit itu, aku melihat salah satu dari mereka — seorang pemuda yang 
 
 "Dan sekarang," kata Mara, dengan senyum yang pelan, "aku tidak perlu bertarung. Aku perlu hidup. Dan itulah yang kulakukan."
 
-Aku menatapnya lama. "Kau tahu," kataku, "setahun yang lalu, aku membencimu. Sekarang aku berdiri di sampingmu, dan aku tidak bisa membayangkan hidup tanpa dirimu."
+Aku menatapnya lama. "Kau tahu," kata Mara, "setahun yang lalu, aku membencimu. Sekarang aku berdiri di sampingmu, dan aku tidak bisa membayangkan hidup tanpa dirimu."
 
 Aku menatapnya. "Aku tidak tahu apakah aku pantas—"
 
@@ -35,7 +35,7 @@ Aku tersenyum — senyum yang pertama yang benar-benar kurasakan dalam seribu ta
 
 ---
 
-Kami berjalan kembali ke Ashford pada sore itu, dan di desa yang telah kuosongkan dua puluh tahun yang lalu, aku menemukan hal-hal yang tidak pernah kukira akan kulihat lagi.
+Kami berjalan kembali ke Ashford pada sore itu, dan di desa yang dikosongkan kultusku atas namaku dua puluh tahun yang lalu, aku menemukan hal-hal yang tidak pernah kukira akan kulihat lagi.
 
 Ibu Mara duduk di ambang pintu rumahnya, dengan Hearth yang berdenyut di dadanya, dengan senyum yang hangat di wajahnya — senyum yang telah menunggu dua puluh tahun untuk kembali. Ketika melihatku, ia tidak berdiri. Ia tidak berlari. Ia hanya menatapku dengan mata yang tenang, dan untuk sesaat, aku tidak tahu apa yang harus kurasakan.
 
@@ -55,9 +55,9 @@ Aku menatapnya lama. "Terima kasih," kataku, dan kata-kata itu terasa kecil, tid
 
 ---
 
-Pada sore hari itu, aku berjalan sendirian ke tepi desa, dan aku menemukan Serana yang sedang duduk di bawah pohon tua yang sama tempat kami duduk seribu tahun yang lalu — ketika aku masih menjadi raja, ketika ia masih menjadi ratuku, ketika dunia ini masih muda.
+Pada sore hari itu, aku berjalan sendirian ke tepi desa, dan aku menemukan Serana yang sedang duduk di bawah pohon tua di tepi Ashford — bukan pohon yang sama dengan pohon di Rimbor tempat aku melamarnya seribu tahun yang lalu, tetapi pohon yang cukup tua untuk mengingatkannya.
 
-"Aku ingat pohon ini," katanya, tanpa menoleh, ketika aku duduk di sampingnya. "Kau melamarku di bawah pohon ini."
+"Pohon di Rimbor sudah tidak ada," katanya, tanpa menoleh, ketika aku duduk di sampingnya. "Aku memeriksanya. Seribu tahun terlalu lama bahkan untuk pohon."
 
 "Aku ingat," kataku. "Kau berkata ya sebelum aku selesai bertanya."
 
@@ -73,7 +73,7 @@ Kami duduk dalam keheningan yang nyaman, di bawah pohon yang telah menyaksikan s
 
 Aku menatap desa yang mulai hidup di kejauhan. "Aku tidak tahu," kataku jujur. "Tetapi aku sedang mencoba untuk menemukannya."
 
-Serana menatapku lama. "Kalau begitu," katanya pelan, "kita akan mencarinya bersama. Seperti dulu."
+Serana menatapku lama. "Aku bukan ratumu lagi, Eryx," katanya pelan. "Dan kau bukan rajaku. Apa pun yang kita cari sekarang, kita mencarinya sebagai dua orang yang pernah saling mencintai dan saling menghancurkan — bukan sebagai suami-istri yang tinggal melanjutkan." Ia tersenyum tipis. "Mara menunggumu di alun-alun. Pergilah kepadanya. Aku akan menemukan tempatku sendiri, dan untuk pertama kalinya dalam seribu tahun, tempat itu akan kupilih sendiri."
 
 ---
 
@@ -103,7 +103,7 @@ Keesokan paginya, Rook datang menemuiku di tepi desa.
 
 "Dan aku ingin tahu," kata Rook, "apa yang akan kau lakukan sekarang. Dengan hidupmu. Dengan Hearth-mu yang baru. Dengan dunia yang telah kau selamatkan."
 
-Aku menatap desa yang mulai hidup di sekeliling kami — desa yang telah kuosongkan dua puluh tahun yang lalu, yang kini penuh dengan suara, penuh dengan cahaya, penuh dengan kehidupan.
+Aku menatap desa yang mulai hidup di sekeliling kami — desa yang dikosongkan kultusku atas namaku dua puluh tahun yang lalu, yang kini penuh dengan suara, penuh dengan cahaya, penuh dengan kehidupan.
 
 "Aku akan hidup," kataku. "Untuk pertama kalinya dalam seribu tahun, aku akan hidup. Aku akan mengajar para rekindled. Aku akan membantu orang-orang yang masih kosong. Aku akan menghabiskan sisa hidupku untuk mengembalikan apa yang telah kuambil." Aku menatap Rook. "Dan aku akan menjadi orang yang memiliki Hearth. Untuk pertama kalinya."
 
@@ -119,21 +119,13 @@ Aku menatapnya lama. "Terima kasih," kataku. "Untuk percaya padaku."
 
 ---
 
-Di ujung dunia, di bawah Ruins of the Vael, di tempat yang tidak pernah dilihat siapa pun selama seribu tahun, sembilan Scepter mulai bernyanyi.
-
-Bukan dengan suara. Bukan dengan cahaya. Tetapi dengan cara yang lebih tua, yang lebih dalam, yang tidak bisa didengar oleh telinga mana pun: dengan denyut. Sembilan Scepter, sembilan denyut, yang berdetak bersama untuk pertama kalinya dalam seribu tahun — sejak sembilan fragmen mahkota itu tersebar, sejak takhta itu jatuh.
-
-Dan di dalam kegelapan di bawah reruntuhan itu, sesuatu yang telah tidur selama seribu tahun mulai bergerak.
-
-Bukan Hollow King. Bukan Hollow Queen. Bukan sesuatu yang pernah dilihat dunia ini sebelumnya. Tetapi sesuatu yang telah menunggu — yang telah menunggu sejak Vael menulis aturan sistem, sejak sebelum Hollow King, sejak sebelum segalanya — dan yang kini, untuk pertama kalinya, sedang mendengarkan sembilan Scepter yang bernyanyi.
-
-Di Ashford, pada malam yang sama, Wren tiba-tiba berhenti berjalan, dan menatap ke arah utara untuk waktu yang lama.
+Malam itu di Ashford, Wren tiba-tiba berhenti berjalan, dan menatap ke arah utara untuk waktu yang lama.
 
 "Apa yang terjadi?" tanya Mara, yang berjalan di sampingnya.
 
-"Aku tidak tahu," kata Wren, dengan mata yang tertutup. "Aku mendengar sesuatu. Bukan ketukan. Bukan denyut Hearth yang pulang. Tetapi sesuatu yang lain. Sesuatu yang... tua. Sangat tua."
+"Aku tidak tahu," kata Wren, dengan mata yang tertutup. "Bukan ketukan. Bukan denyut Hearth yang pulang. Sembilan denyut, dari sembilan arah — Scepter-Scepter itu, di tempat mereka masing-masing disimpan. Mereka bernyanyi bersama untuk pertama kalinya." Ia membuka matanya. "Dan sesuatu di bawah Ruins of the Vael mendengarkannya. Sesuatu yang tua. Sangat tua. Lebih tua dari Hollow King. Lebih tua dari mahkota itu."
 
-"Berbahaya?"
+"Berbahaya?" tanya Mara.
 
 Wren menatap ke arah utara untuk waktu yang lama. "Aku tidak tahu," katanya akhirnya. "Tetapi aku tahu bahwa ia sedang bangun."
 
@@ -145,4 +137,4 @@ Tetapi keingintahuan. Keingintahuan tentang apa yang sedang menunggu di bawah re
 
 Karena aku telah belajar satu hal dalam seribu tahun: tidak ada yang benar-benar berakhir.
 
-Ia hanya berubah menjadi sesuatu yang lain.
+Ia hanya berubah menjadi sesuatu yang lain. Dan untuk pertama kalinya dalam seribu tahun, aku tidak takut pada perubahan itu.

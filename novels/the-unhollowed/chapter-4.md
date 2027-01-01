@@ -7,7 +7,7 @@ Kami mencapai Ashford pada sore hari ketiga, dan aku tahu bahwa kami telah tiba 
 
 Aku merasakannya dari dalam lubangku — ratusan ribu api curian yang berkelahi di dalam diriku tiba-tiba menjadi lebih tenang, seperti lautan yang memasuki pelabuhan. Mereka mengenali tempat ini. Mereka mengenali tanah tempat mereka telah dicabut.
 
-Ashford tidak seperti desa yang telah kusinggahi di utara. Ia adalah desa yang telah mati dua puluh tahun yang lalu, dan yang tidak pernah dikuburkan.
+Ashford tidak seperti desa yang telah kusinggahi di dekat Heart Garrison. Ia adalah desa yang telah mati dua puluh tahun yang lalu, dan yang tidak pernah dikuburkan.
 
 Rumah-rumahnya masih berdiri, tetapi atap-atapnya telah runtuh, dan tanaman merambat telah mengambil alih dinding-dinding yang kosong. Di alun-alun, sebuah sumur tua berdiri di tengah, dengan tali yang telah membusuk. Di baliknya, sebuah bangunan yang lebih besar — mungkin balai desa — dengan pintu yang terbuka lebar, menatap kami seperti mulut yang kosong.
 
@@ -79,7 +79,7 @@ Ia tidak keluar. Aku merasakannya berjuang di dalam lubangku, seperti burung yan
 
 Hearth yang dicuri hanya bisa diminum. Itulah aturannya.
 
-"Kau tidak bisa melakukannya dengan kekuatan," kata Mara, dari tepi alun-alun. "Aku sudah mencoba selama dua puluh tahun. Hearth yang dicuri tidak bisa diberikan. Mereka hanya bisa diminum."
+"Kau tidak bisa melakukannya dengan kekuatan," kata Mara, dari tepi alun-alun. "Aku sudah mencoba selama sepuluh tahun. Hearth yang dicuri tidak bisa diberikan. Mereka hanya bisa diminum."
 
 "Aku tidak mencoba memberikannya," kataku, tanpa membuka mataku. "Aku mencoba... membiarkannya pergi."
 
@@ -129,21 +129,21 @@ Lalu, dari dalam rumah itu, sebuah suara — suara yang telah kosong selama dua 
 
 Bukan lagu. Bukan kata-kata. Tetapi suara yang pelan dan serak, seperti seseorang yang telah lama tidak menggunakan suaranya, yang sedang mencoba mengingat bagaimana rasanya menjadi hidup.
 
-Mara menatapku dengan mata yang melebar. "Itu... itu ibuku."
+Mara menatapku dengan mata yang melebar. "Itu... aku kenal rumah itu."
 
 Aku menatapnya. "Apa?"
 
-"Rumah itu." Suaranya pecah. "Rumah itu adalah rumah ibuku. Api yang kau lepaskan... api itu masuk ke rumah ibuku." Ia berlari — berlari menuju rumah itu dengan cara yang belum pernah kulihat ia berlari, dengan cara yang tidak pernah ia izinkan dirinya berlari selama dua puluh tahun.
+"Rumah di sebelah rumah ibuku." Suaranya pecah. "Perempuan tua yang dulu menjagaku ketika ibu bekerja. Api yang kau lepaskan... api itu masuk ke rumahnya." Ia berlari — berlari menuju rumah itu dengan cara yang belum pernah kulihat ia berlari, dengan cara yang tidak pernah ia izinkan dirinya berlari selama dua puluh tahun.
 
 Aku mengikutinya.
 
 Di dalam rumah yang atapnya telah runtuh, di bawah cahaya yang bocor melalui celah-celah, seorang perempuan tua duduk di lantai. Ia tidak bergerak. Matanya kosong — tetapi untuk pertama kalinya dalam dua puluh tahun, di dalam dadanya, ada sebuah api. Api yang kecil, yang lemah, yang baru saja kembali — tetapi api.
 
-Mara berlutut di hadapannya, dan untuk pertama kalinya dalam dua puluh tahun, ia melihat wajah ibunya.
+Mara berlutut di hadapannya, dan untuk pertama kalinya dalam dua puluh tahun, ia melihat wajah perempuan yang dulu menjaganya.
 
-"Bu," bisiknya, dengan suara yang pecah oleh dua puluh tahun yang tidak pernah ia izinkan dirinya rasakan. "Bu, aku pulang."
+"Bi," bisiknya, dengan suara yang pecah oleh dua puluh tahun yang tidak pernah ia izinkan dirinya rasakan. "Bi, aku pulang."
 
-Dan ibu itu — yang matanya masih kosong, yang tubuhnya masih tidak bergerak — mengangkat tangannya, perlahan, seperti sesuatu yang baru belajar bergerak, dan menyentuh wajah putrinya.
+Dan perempuan tua itu — yang matanya masih kosong, yang tubuhnya masih tidak bergerak — mengangkat tangannya, perlahan, seperti sesuatu yang baru belajar bergerak, dan menyentuh wajah Mara.
 
 Mereka tidak mengatakan apa-apa lagi.
 
@@ -153,7 +153,11 @@ Mereka tidak perlu.
 
 Aku berdiri di luar rumah itu sampai malam, dan ketika Mara akhirnya keluar, dengan mata yang merah dan basah, ia tidak berbicara untuk waktu yang lama.
 
-"Dua puluh tahun," katanya akhirnya, dengan suara yang serak. "Dua puluh tahun aku membawa apinya, dan aku tidak pernah tahu bahwa ia bisa kembali." Ia menatapku. "Kau benar. Sistem tidak mengizinkannya — tetapi bukan karena sistem tidak bisa. Tetapi karena tidak ada yang pernah mencoba dengan cara yang benar."
+"Dua puluh tahun," katanya akhirnya, dengan suara yang serak. "Dua puluh tahun ia kosong, dan aku tidak pernah tahu bahwa apinya bisa kembali." Ia menatapku, lalu menatap rumah di sebelahnya — rumah ibunya, yang masih gelap. "Tapi apinya ada padamu. Api ibuku tidak. Api ibuku ada di dadaku."
+
+"Ya," kataku. "Yang diisikan kultus ke seorang Chosen tidak mengalir kepadaku. Aku tidak bisa melepaskan apa yang tidak kutahan, Mara. Hanya kau yang bisa melepaskan api ibumu."
+
+Ia mengangguk pelan, seperti orang yang baru mendengar vonis sekaligus janji. "Kau benar soal caranya. Sistem tidak mengizinkannya — tetapi bukan karena sistem tidak bisa. Tetapi karena tidak ada yang pernah mencoba dengan cara yang benar."
 
 "Cara yang benar adalah melepaskan," kataku. "Bukan memberi. Bukan memaksa. Hanya... melepaskan."
 
@@ -161,21 +165,15 @@ Aku berdiri di luar rumah itu sampai malam, dan ketika Mara akhirnya keluar, den
 
 "Karena," kataku, "selama seribu tahun, satu-satunya hal yang kulakukan adalah menggenggam. Dan aku baru menyadari — ketika aku berhenti — bahwa menggenggam adalah satu-satunya hal yang membuat api itu tetap di dalam diriku."
 
-Mara menatapku lama. "Kau mengembalikan ibuku," katanya pelan. "Aku tidak tahu bagaimana cara berterima kasih untuk itu."
+Mara menatapku lama. "Kau mengembalikan orang pertama dari Ashford," katanya pelan. "Aku tidak tahu bagaimana cara berterima kasih untuk itu."
 
 "Kau tidak perlu berterima kasih," kataku. "Kau hanya perlu membantuku mengembalikan yang lainnya."
 
 ---
 
-Di selatan, di Ashes Market, di sebuah ruangan yang tidak pernah melihat matahari, seorang perempuan duduk di hadapan sebuah meja yang dipenuhi fragmen-fragmen logam gelap.
+Jauh di selatan, di tempat yang belum kuketahui namanya, pecahan-pecahan mahkota itu berdenyut bersamaan untuk pertama kalinya sejak aku keluar dari segel — seperti jantung yang sedang bangun. Aku tidak melihat siapa yang menyimpannya. Aku hanya merasakan arahnya, dan bahwa denyut itu menjawab sesuatu yang baru saja terjadi di Ashford.
 
-Ilara, Voice of the North, menatap fragmen-fragmen itu — sembilan pecahan yang telah ia kumpulkan selama bertahun-tahun, satu per satu, dari kota-kota yang tersebar di seluruh benua. Dan untuk pertama kalinya sejak ia mulai mengumpulkannya, fragmen-fragmen itu berdenyut.
-
-Bersamaan. Seperti jantung yang sedang bangun.
-
-"Raja kita bangkit," bisiknya, kepada kegelapan, kepada fragmen-fragmen itu, kepada sesuatu yang telah menunggu selama seribu tahun.
-
-Dan di dalam lubangku, di Ashford yang jauh di utara, mahkota yang telah kupakai selama seribu tahun itu — mahkota yang tidak pernah kulepaskan, yang tidak pernah bisa kulepaskan — bergetar.
+Dan di dalam lubangku, ikatan mahkota yang telah tertanam selama seribu tahun itu bergetar.
 
 Untuk pertama kalinya, ia bergetar bukan karena lapar.
 
