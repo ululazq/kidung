@@ -23,11 +23,11 @@ Mereka berjalan melalui kota yang sunyi itu dengan langkah yang pelan dan waspad
 
 Di tengah kota, di sebuah alun-alun yang luas, berdiri sebuah gerbang.
 
-Gerbang itu tidak seperti yang lain di kota itu. Ia terbuat dari batu yang lebih gelap, yang memancarkan cahaya yang samar-samar, dan permukaannya dipenuhi ukiran-ukiran yang bergerak — bukan bergerak secara fisik, tetapi bergerak di mata, seperti ukiran yang berubah bentuk setiap kali Wren mencoba menatapnya. Di tengah gerbang itu, ada sebuah lingkaran yang tertutup — lingkaran yang sama dengan yang ada di kepingan perunggu yang diberikan Osha kepadanya.
+Gerbang itu tidak seperti yang lain di kota itu. Ia terbuat dari batu yang lebih gelap, yang memancarkan cahaya yang samar-samar, dan permukaannya dipenuhi ukiran-ukiran yang bergerak — bukan bergerak secara fisik, tetapi bergerak di mata, seperti ukiran yang berubah bentuk setiap kali Wren mencoba menatapnya. Di tengah gerbang itu, ada sebuah lingkaran yang tertutup — lingkaran yang mirip dengan yang ada di kepingan perunggu yang diberikan Osha kepadanya, tetapi tidak sama.
 
-Wren mengeluarkan kepingan itu dari kantongnya dan membandingkannya. Ukirannya identik.
+Wren mengeluarkan kepingan itu dari kantongnya dan membandingkannya. Ukiran pusarannya sama, garis demi garis — kecuali lingkarannya: lingkaran gerbang tertutup rapat, sedangkan lingkaran kepingan terbuka di satu sisi, setengah terbuka. Perbedaan kecil itu terasa seperti seluruh maksudnya.
 
-"Aku tahu lingkaran ini," katanya pelan. "Aku sudah membawanya sepanjang jalan tanpa tahu apa artinya."
+"Aku tahu lingkaran ini," katanya pelan. "Aku sudah membawanya sepanjang jalan tanpa tahu apa artinya — dan sekarang aku melihat bahwa ia belum selesai."
 
 "Gerbang yang hanya bisa dibuka oleh yang memilih," bisik Corin, mengingat sesuatu — mungkin catatan yang pernah ia baca di perpustakaan Heart Garrison. "Legenda tentang gerbang ini berkata bahwa ia tidak merespons kekuatan. Ia merespons pilihan."
 
@@ -67,7 +67,7 @@ Sosok itu menatapnya lama.
 
 Sosok itu menatap Gren lama. Lalu ia mengangguk, pelan, dengan sesuatu yang mirip penghargaan di matanya.
 
-*"Namaku Verak,"* katanya. *"Aku adalah salah satu dari yang terakhir — salah satu dari sedikit yang memilih untuk kembali. Dan aku di sini karena ketukan itu akhirnya dijawab."*
+"Namaku Verak,"* katanya. *"Aku adalah salah satu dari yang terakhir — satu-satunya yang memilih untuk tidak ikut pergi, yang tinggal di antara dua sisi pintu itu selama seribu tahun. Dan aku di sini, melangkah kembali ke sisi dalam, karena ketukan itu akhirnya didengar dengan jelas."*
 
 Ia menatap Wren.
 
@@ -79,11 +79,11 @@ Ia menatap Wren.
 
 "Kenapa tidak dikunci?" tanya Corin.
 
-*"Karena kunci itu butuh dua sisi,"* kata Verak, dengan mata yang menatap Corin. *"Kami menutup pintu itu dari sisi dalam. Tetapi kuncinya — kunci yang sebenarnya — harus dipasang dari sisi luar. Dan tidak ada satu pun dari kami yang tersisa di sisi luar untuk memasangnya."*
+"Karena kunci itu butuh dua sisi,"* kata Verak, dengan mata yang menatap Corin. *"Kami menutup pintu itu dari sisi dalam. Tetapi kuncinya — kunci yang sebenarnya — menurut keyakinanku harus dipasang dari sisi luar. Ras kami memang berada di sisi luar, tetapi mereka telah melepaskan ikatan mereka dengan sistem sepenuhnya ketika mereka pergi; tangan yang sudah tidak terikat tidak bisa menyentuh kunci yang ditulis ke dalam aturan. Aku satu-satunya yang tinggal di antara dua sisi, masih terikat tipis pada keduanya — jadi hanya aku yang bisa menyeberang dan memasangnya, jika ada pendengar di sisi dalam yang menahan celahnya."*
 
 "Jadi selama seribu tahun," kata Wren pelan, "pintu itu tidak pernah terkunci."
 
-*"Selama seribu tahun,"* ulang Verak, *"pintu itu tidak pernah terkunci. Hanya ditutup. Dan ditahan — oleh sistem yang kami tulis, oleh level yang kami berikan kepada ras-ras dunia, oleh mesin yang dibangun Gren di bawah Heart. Semuanya menahan pintu itu. Tetapi tidak ada yang menguncinya. Dan sekarang, sesuatu di sisi lain telah tumbuh cukup kuat untuk mengetuk dengan cara yang bisa didengar oleh sistem."*
+*"Selama seribu tahun,"* ulang Verak, *"pintu itu tidak pernah terkunci. Hanya ditutup. Dan ditahan — oleh sistem yang kami tulis, oleh level yang kami berikan kepada ras-ras dunia, oleh mesin di bawah Heart yang selama lima puluh tahun dijaga dan diselaraskan Gren. Semuanya menahan pintu itu. Tetapi tidak ada yang menguncinya. Dan sekarang, sesuatu di sisi lain telah tumbuh cukup kuat untuk mengetuk dengan cara yang bisa didengar oleh sistem."*
 
 Wren menatap Verak lama. "Dan kau berkata bahwa aku adalah orang yang telah kalian tunggu."
 
@@ -123,7 +123,7 @@ Namun, sebelum tidur, Wren melakukan satu hal.
 
 Ia mengeluarkan kepingan perunggu dari kantongnya dan meletakkannya di atas telapak tangannya. Di bawah cahaya api, ukiran lingkaran yang setengah terbuka itu tampak hidup, seperti sedang berdenyut mengikuti irama yang sama dengan Hearth-nya.
 
-"Kau tahu apa ini," bisik Wren, kepada kepingan itu, kepada dirinya sendiri, kepada sesuatu yang telah menunggu sepanjang hidupnya. "Kau tahu apa artinya. Kau dibawa oleh seorang Hearthkin yang pergi ke utara dan tidak pernah kembali — tiga puluh tahun yang lalu, ke arah yang sama dengan tempat kita berada sekarang."
+"Kau tahu apa ini," bisik Wren, kepada kepingan itu, kepada dirinya sendiri, kepada sesuatu yang getarannya telah ia rasakan sepanjang hidupnya. "Kau tahu apa artinya. Kau dititipkan oleh Sani kepada Osha sebelum ia menyeberang — tiga puluh tahun yang lalu, di tempat yang sama dengan tempat kita berada sekarang."
 
 Ia menatap lingkaran yang setengah terbuka itu lama.
 

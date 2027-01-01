@@ -51,15 +51,15 @@ Verak menatapnya lama. *"Ke sisi lain pintu itu,"* katanya. *"Bukan untuk membuk
 
 Wren menatapnya lama. "Aku tidak tahu apakah aku harus mempercayaimu," katanya. "Kau berbohong kepadaku — bukan dengan kata-kata, tetapi dengan cara kau menceritakan cerita itu. Kau membuatku percaya bahwa ketukan itu adalah panggilan, padahal ia adalah peringatan."
 
-*"Aku tidak berbohong,"* kata Verak, dengan lembut. *"Aku juga tidak tahu bahwa ketukan itu adalah peringatan. Aku menghabiskan seribu tahun menunggu di sisi yang salah, Wren — aku tidak pernah mendengar ketukan itu. Aku hanya tahu bahwa ia ada, dan bahwa ia semakin keras, dan bahwa aku harus menemukan seseorang yang bisa mendengarnya. Aku tidak tahu bahwa ia adalah peringatan. Aku baru mengetahuinya — bersamaan denganmu, di depan pintu itu."*
+"Aku tidak berbohong,"* kata Verak, dengan lembut. *"Tetapi aku juga salah. Aku menghabiskan seribu tahun di antara dua sisi, Wren — bukan di sisi luar bersama ras kami, bukan pula di sisi dalam bersama kalian. Dari celah itu, aku tidak pernah mendengar ketukan itu dengan jelas seperti kau; yang sampai kepadaku hanya tekanan, gema yang terdistorsi, dan tiruan suara kegelapan itu. Karena itu aku mengira ketukan itu sendiri adalah sesuatu yang mencoba masuk, dan rencanaku — memasang kunci dari sisi luar — kubangun di atas kesalahan itu. Aku baru tahu bahwa ketukan itu adalah alarm, dan bahwa kuncinya harus dipilih dari sisi dalam — bersamaan denganmu, di depan pintu itu."*
 
 Wren menatapnya lama. "Dan Sani? Kau benar-benar bertemu dengannya?"
 
-*"Aku bertemu dengannya tiga puluh tahun yang lalu, di sisi yang salah dari pintu itu,"* kata Verak. *"Ia adalah orang yang paling berani yang pernah kukenal — seorang Hearthkin yang memilih untuk meninggalkan dunianya agar bisa membantu kami menahan pintu itu dari sisi yang salah. Ia mengajarkanku lebih banyak tentang mendengarkan daripada yang pernah kupelajari dalam seribu tahun. Dan ia memberitahuku bahwa suatu hari nanti, akan datang seorang Hearthkin yang bisa mendengar dengan lebih jelas daripada siapa pun — dan bahwa Hearthkin itu akan menyelesaikan apa yang kami mulai."*
+"Aku bertemu dengannya tiga puluh tahun yang lalu, ketika ia menyeberang melewati celah tempatku tinggal di antara dua sisi,"* kata Verak. *"Ia adalah orang yang paling berani yang pernah kukenal — seorang Hearthkin yang memilih untuk meninggalkan dunianya agar bisa membantu kami menahan pintu itu dari sisi yang salah. Ia mengajarkanku lebih banyak tentang mendengarkan daripada yang pernah kupelajari dalam seribu tahun. Dan ia memberitahuku bahwa suatu hari nanti, akan datang seorang Hearthkin yang bisa mendengar dengan lebih jelas daripada siapa pun — dan bahwa Hearthkin itu akan menyelesaikan apa yang kami mulai."*
 
 Ia menatap Wren. *"Ia tidak pernah salah tentangmu, Wren. Dan ia tidak pernah berhenti menunggu."*
 
-Wren menatap gerbang yang tertutup itu. Di dalam Hearth-nya, keheningan itu masih ada — bersih dan kosong, seperti ruangan yang telah menunggu selama dua puluh tahun untuk akhirnya bisa bernapas.
+Wren menatap gerbang yang tertutup itu. Di dalam Hearth-nya, keheningan itu masih ada — bersih dan kosong, seperti ruangan yang setelah dua puluh tahun berisi getaran samar akhirnya bisa bernapas.
 
 "Kalau kau melihatnya," katanya pelan, "sampaikan salamku. Dan sampaikan bahwa kepingannya telah digunakan dengan baik."
 
@@ -73,17 +73,19 @@ Sebelum mereka pergi, Wren melakukan satu hal terakhir.
 
 Ia kembali ke perpustakaan Vael — ruangan dengan kolom-kolom yang menyimpan catatan ras yang telah pergi — dan ia berjalan ke kolom yang pertama kali ia sentuh, kolom yang menunjukkan kepadanya Perang Hearth. Ia meletakkan tangannya di permukaannya, dan untuk terakhir kalinya, ia mendengarkan.
 
-Di dalam kolom itu, ia mendengar suara Vael yang menulis aturan sistem — dan di baliknya, di balik semua suara, ia mendengar sesuatu yang telah ia dengar sepanjang hidupnya, tetapi tidak pernah benar-benar memahaminya: ketukan itu.
+Di dalam kolom itu, ia mendengar suara Vael yang menulis aturan sistem — dan di baliknya, di balik semua suara, ia mendengar sesuatu yang getarannya telah ia rasakan sepanjang hidupnya, tetapi tidak pernah benar-benar ia pahami: ketukan itu.
 
 Bukan sebagai panggilan. Bukan sebagai alarm. Tetapi sebagai sesuatu yang lain — sesuatu yang tidak pernah ia dengar sebelumnya.
 
 Ketukan itu adalah sebuah janji. Janji bahwa ada sesuatu di sisi lain pintu itu yang tidak akan pernah menyerah — yang akan terus mengetuk, terus memperingatkan, terus menjaga, selama pintu itu membutuhkannya.
 
-"Terima kasih," bisik Wren, kepada kolom itu, kepada ketukan yang telah menjaga sepanjang hidupnya, kepada sesuatu yang tidak akan pernah bisa ia dengar lagi. "Terima kasih sudah menjaga."
+"Terima kasih," bisik Wren, kepada kolom itu, kepada ketukan yang getarannya telah menjaganya sepanjang hidupnya, kepada sesuatu yang tidak akan pernah bisa ia dengar lagi. "Terima kasih sudah menjaga."
 
 Dan kemudian ia melepaskan tangannya, dan berjalan keluar dari perpustakaan itu, dan tidak pernah menoleh ke belakang lagi.
 
 ---
+
+Selama hari-hari pemulihan itu, level Wren naik lagi — tetapi kali ini dengan cara yang berbeda dari semua kenaikan sebelumnya. Bukan lompatan persiapan sistem, bukan denyut yang datang tanpa sebab: ia naik sedikit demi sedikit, dari Gold 38, seiring deeds yang jujur dan terlihat — mengunci pintu dengan pilihannya sendiri, menjaga Corin malam demi malam, membantu Gren menegakkan kembali batu-batu alun-alun. Menjelang akhir pemulihan itu, Wren merasakan denyut terakhir yang tenang di Hearth-nya: **Emerald 42.** Level pertama dalam hidupnya yang sepenuhnya ia mengerti sebabnya.
 
 Mereka meninggalkan kota yang sunyi itu pada hari kedelapan, dan untuk pertama kalinya, Wren berjalan melalui jalan Vael itu bukan dengan mendengarkan — tetapi dengan melihat.
 
@@ -93,7 +95,7 @@ Jalan itu masih ada, tersembunyi di antara tebing-tebing, tetapi sekarang ia ter
 
 "Dan sekarang?"
 
-"Dan sekarang aku tahu bahwa kau tidak pernah beruntung." Nira menatapnya. "Kau adalah orang yang paling berani yang pernah kukenal. Kau mendengarkan sesuatu yang menakutkanmu selama dua puluh tahun — dan ketika kau akhirnya tahu apa itu, kau tidak lari. Kau berdiri. Kau memilih."
+"Dan sekarang aku tahu bahwa kau tidak pernah beruntung." Nira menatapnya. "Kau adalah orang yang paling berani yang pernah kukenal. Kau merasakan sesuatu yang menakutkanmu selama dua puluh tahun, lalu mendengarnya dengan jelas — dan ketika kau akhirnya tahu apa itu, kau tidak lari. Kau berdiri. Kau memilih."
 
 Wren tidak menjawab untuk waktu yang lama. "Aku tidak merasa berani," katanya akhirnya. "Aku merasa lelah. Dan kosong. Dan untuk pertama kalinya dalam hidupku, aku tidak tahu apa yang akan terjadi selanjutnya."
 
@@ -103,7 +105,7 @@ Wren tidak menjawab untuk waktu yang lama. "Aku tidak merasa berani," katanya ak
 
 "Kau pulang," kata Nira, dengan senyum yang hangat. "Kau pulang ke Hearthhome, ke lembah yang tenang, ke orang-orang yang telah menunggumu. Dan setelah itu..." Ia mengangkat bahu. "Kita lihat saja."
 
-Mereka berjalan kembali melalui jalan Vael itu — melewati jembatan yang tertutup semak, melewati lorong yang tersembunyi, melewati pegunungan yang sunyi — dan ketika mereka akhirnya keluar ke jalan yang dikenal dunia, Gren berhenti dan menatap langit utara untuk waktu yang lama.
+Mereka berjalan kembali melalui jalan Vael itu — melewati jembatan yang tertutup semak, melewati lorong yang tersembunyi, melewati pegunungan yang sunyi — dan ketika mereka akhirnya keluar ke jalan yang dikenal dunia, Gren berhenti dan menatap langit selatan untuk waktu yang lama, ke arah Heart of the World dan, jauh di baliknya, Hearthhome.
 
 "Aku akan kembali ke Heart of the World," katanya. "Mesin itu telah menjagaku selama lima puluh tahun. Sekarang giliranku untuk menjaganya — bukan karena aku dipilih, tetapi karena aku memilih."
 
@@ -115,13 +117,13 @@ Corin menatapnya lama, lalu mengangguk. "Aku akan kembali ke Heart Garrison bers
 
 "Dan kau?" Gren menatap Wren. "Apa yang akan kau lakukan sekarang?"
 
-Wren menatap jalan yang membentang ke selatan — jalan yang menuju Hearthhome, menuju lembah yang tenang, menuju rumah yang telah ia tinggalkan tiga bulan yang lalu sebagai seorang pemuda yang tidak tahu mengapa levelnya naik tanpa sebab.
+Wren menatap jalan yang membentang ke selatan — jalan yang menuju Hearthhome, menuju lembah yang tenang, menuju rumah yang telah ia tinggalkan hampir tujuh minggu yang lalu sebagai seorang pemuda yang tidak tahu mengapa levelnya naik tanpa sebab.
 
 "Aku pulang," katanya. "Dan setelah itu... aku akan belajar menjadi orang yang tidak perlu mendengar untuk bisa percaya."
 
 "Itu akan menjadi pekerjaan yang baik," kata Gren. "Dan aku yakin kau akan melakukannya dengan baik."
 
-Mereka berpisah di persimpangan itu — Gren dan Corin ke utara, ke arah Heart of the World; dan Wren, Nira, dan Osha ke selatan, ke arah Hearthhome, ke arah rumah.
+Mereka berpisah di persimpangan itu — semuanya berjalan ke selatan, sebagaimana jalan pulang memang mengarah: Gren dan Corin berbelok ke jalan menuju Heart of the World, sedangkan Wren, Nira, dan Osha meneruskan perjalanan lebih jauh ke selatan, ke arah Hearthhome, ke arah rumah.
 
 Wren menatap mereka berdua sampai mereka menghilang di balik perbukitan. Di dalam Hearth-nya, keheningan itu masih ada — tetapi untuk pertama kalinya, ia menyadari bahwa keheningan itu tidak kosong. Ia penuh — penuh dengan sesuatu yang baru, yang belum pernah ia rasakan sebelumnya.
 

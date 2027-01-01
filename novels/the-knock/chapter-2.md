@@ -3,7 +3,9 @@ title: "Bab 2: The Forewarning"
 chapter: 2
 ---
 
-Tiga hari kemudian, Wren merasakan kedatangannya sebelum ia melihat apa pun.
+Tiga hari kemudian, kedatangan yang telah dirasakan Wren berminggu-minggu akhirnya mengeras menjadi kepastian.
+
+Getaran itu sebenarnya sudah ada jauh sebelum ketukan itu menjadi jelas — sejak kira-kira tiga minggu lalu, sebuah denyut samar di Hearth-nya yang berkata *sesuatu sedang mendekat*, terlalu jauh dan terlalu kabur untuk diberi arah. Itulah Forewarning yang selama ini hanya ia kenal sebagai kegelisahan tanpa nama: peringatan yang datang berminggu-minggu sebelum peristiwa, bukan pada hari peristiwa itu sendiri. Pagi itu, untuk pertama kalinya, peringatan lama itu menemukan bentuknya.
 
 Itu terjadi di pagi hari, saat ia sedang memperbaiki atap gudang jerami dengan Osha. Ia membungkuk untuk mengambil paku baru — dan tiba-tiba Hearth-nya berdenyut, bukan seperti ketukan, tetapi seperti lonceng yang dipukul sekali, keras dan tegas: *sesuatu sedang mendekat.*
 
@@ -25,25 +27,25 @@ Namun, menjelang senja, mereka datang — dan Wren telah menunggu mereka di gerb
 
 Dua puluh prajurit berjalan di barisan yang rapi, dengan zirah perunggu muda yang berkilau dalam cahaya matahari terbenam — zirah yang dikenalnya: lambang Orde, lingkaran besi yang melingkari nyala api. Di depan barisan, seorang pria berjalan dengan mantel abu-abu panjang dan pedang yang menggantung tenang di pinggangnya. Ia tidak tinggi, tapi ia berjalan seperti seseorang yang telah diajari bahwa ia tidak perlu tinggi untuk menguasai ruangan.
 
-Ia berhenti di hadapan Wren, mengukur pemuda itu dengan satu pandangan, dan mengulurkan tangannya. "Corin," katanya. "Ordo Penegak. Aku diperintahkan untuk mengawal seorang Hearthkin dari lembah ini menuju Heart of the World."
+Ia berhenti di hadapan Wren, mengukur pemuda itu dengan satu pandangan, dan mengulurkan tangannya. "Corin," katanya. "Orde Penegak. Gold 35, Swordarm. Aku diperintahkan untuk mengawal seorang Hearthkin dari lembah ini menuju Heart of the World."
 
-"Ordo Penegak tidak datang ke Hearthhome," kata Wren, tanpa menjabat tangannya. "Kami tidak menarik perhatian siapa pun. Itulah gunanya kami."
+"Orde Penegak tidak datang ke Hearthhome," kata Wren, tanpa menjabat tangannya. "Kami tidak menarik perhatian siapa pun. Itulah gunanya kami."
 
 "Dan sekarang," kata Corin, tanpa menurunkan tangannya, "kalian menarik perhatian seseorang."
 
 "Katakan padaku namanya dulu," ujar Osha dari balik bahu Wren. "Kalau kau membawa surat, baca isinya di depan semua orang. Kalau tidak, kembalilah ke jalan yang membawamu ke sini."
 
-Corin menatap Osha lama. Lalu, dengan gerakan yang pelan dan bisa dibaca, ia menurunkan tangannya, merogoh mantelnya, dan mengeluarkan selembar perkamen yang tersegel dengan lilin merah bergambar lingkaran besi — stempel Orde Agung itu sendiri. Ia menyerahkannya kepada Osha, bukan kepada Wren.
+Corin menatap Osha lama. Lalu, dengan gerakan yang pelan dan bisa dibaca, ia menurunkan tangannya, merogoh mantelnya, dan mengeluarkan selembar perkamen yang tersegel dengan lilin merah bergambar lingkaran besi — stempel Orde Penegak itu sendiri. Ia menyerahkannya kepada Osha, bukan kepada Wren.
 
 Osha membuka segelnya dan membaca. Wajahnya tidak berubah — tetapi di sampingnya, Wren merasakan denyut di Hearth-nya, kecil dan tajam, seperti pisau yang menyentuh kulit.
 
 "Apa isinya?" tanya Wren.
 
-"Surat ini ditulis oleh tangan Pemangku Agung," kata Osha pelan, "dan ditujukan kepada 'Hearthkin yang mendengar.'" Ia mengangkat matanya. "Kau, Wren."
+"Surat ini ditulis oleh tangan Elira sendiri — Pemangku Agung Orde Penegak," kata Osha pelan, "dan ditujukan kepada 'Hearthkin yang mendengar.'" Ia mengangkat matanya. "Kau, Wren."
 
-"Kenapa Orde Agung tahu aku mendengar sesuatu?" tanya Wren, dan kali ini ia menatap Corin, bukan Osha. "Aku tidak pernah meninggalkan lembah ini. Aku tidak pernah menulis surat. Tidak ada orang di sini yang tahu apa yang aku dengar — kecuali Osha, dan Osha tidak akan memberi tahu siapa pun."
+"Kenapa Orde Penegak tahu aku mendengar sesuatu?" tanya Wren, dan kali ini ia menatap Corin, bukan Osha. "Aku tidak pernah meninggalkan lembah ini. Aku tidak pernah menulis surat. Tidak ada orang di sini yang tahu apa yang aku dengar — kecuali Osha, dan Osha tidak akan memberi tahu siapa pun."
 
-"Orde Agung tidak perlu diberi tahu," kata Corin. "Mereka melihat. Ada pencatat di setiap kota, di setiap lembah — orang-orang biasa yang tugasnya satu: mencatat Hearthkin yang levelnya naik tanpa sebab. Kau pikir kau tidak terlihat, Wren? Semua Hearthkin yang levelnya naik dengan cara itu tercatat sejak mereka lahir."
+"Orde Penegak tidak perlu diberi tahu," kata Corin. "Mereka melihat. Ada pencatat di setiap kota, di setiap lembah — orang-orang biasa yang tugasnya satu: mencatat Hearthkin yang levelnya naik tanpa sebab. Kau pikir kau tidak terlihat, Wren? Semua Hearthkin yang levelnya naik dengan cara itu tercatat sejak mereka lahir."
 
 "Kami dicatat," bisik Osha, dan untuk pertama kalinya Wren mendengar sesuatu yang patah dalam suaranya. "Kami dicatat seperti barang. Sejak lahir."
 
@@ -51,7 +53,7 @@ Osha membuka segelnya dan membaca. Wajahnya tidak berubah — tetapi di sampingn
 
 "Tapi kau datang untuk mengambilku," kata Wren. "Kau datang untuk mengawal seorang 'alat' ke Heart of the World. Ke mana? Untuk apa?"
 
-Corin menatapnya — dan Wren menyadari bahwa ia sedang dinilai, bahwa setiap kata yang ia ucapkan sedang ditimbang. Lalu Corin berkata, dengan suara yang rendah dan jujur: "Aku tidak tahu. Aku hanya tahu bahwa tiga minggu lalu, sesuatu terjadi di Heart of the World yang tidak terjadi dalam seribu tahun. Dan sejak saat itu, Orde Agung sedang mencari Hearthkin yang bisa mendengar."
+Corin menatapnya — dan Wren menyadari bahwa ia sedang dinilai, bahwa setiap kata yang ia ucapkan sedang ditimbang. Lalu Corin berkata, dengan suara yang rendah dan jujur: "Aku tidak tahu. Aku hanya tahu bahwa tiga minggu lalu, sesuatu terjadi di Heart of the World yang tidak terjadi dalam seribu tahun. Dan sejak saat itu, Orde Penegak sedang mencari Hearthkin yang bisa mendengar."
 
 "Seribu tahun?" Wren mengerutkan dahi. "Sesuatu yang terakhir terjadi seribu tahun lalu?"
 
@@ -69,7 +71,7 @@ Wren menatapnya. Di belakangnya, matahari tenggelam penuh di balik perbukitan, d
 
 "Itu tidak mungkin," katanya. "Bagaimana mereka bisa tahu sebelum aku sendiri tahu?"
 
-"Aku tidak tahu." Corin mengangkat bahu. "Tapi aku telah belajar satu hal selama sepuluh tahun bertugas di Orde: ketika Orde Agung tahu sesuatu sebelum orang lain tahu, biasanya ada alasannya. Dan biasanya alasannya bukan hal yang baik."
+"Aku tidak tahu." Corin mengangkat bahu. "Tapi aku telah belajar satu hal selama sepuluh tahun bertugas di Orde: ketika Orde Penegak tahu sesuatu sebelum orang lain tahu, biasanya ada alasannya. Dan biasanya alasannya bukan hal yang baik."
 
 ---
 
@@ -95,7 +97,7 @@ Ia bertemu Corin lagi di pagi hari, di gerbang desa, saat barisan Orde bersiap u
 
 "Aku belum bilang ya," kata Wren, sebelum Corin sempat bicara.
 
-"Kau tidak perlu bilang sekarang." Corin sedang memeriksa tali pelana kudanya. "Tapi aku ingin kau mengerti satu hal: aku tidak menangkapmu. Aku tidak memaksamu. Aku di sini untuk mengawal — dan Orde Agung tidak memerintahkan pemaksaan, hanya pengawalan. Kalau kau menolak, aku akan kembali ke Heart of the World dengan tangan kosong, dan aku akan melaporkan bahwa Hearthkin yang mereka cari memilih untuk tinggal di lembahnya."
+"Kau tidak perlu bilang sekarang." Corin sedang memeriksa tali pelana kudanya. "Tapi aku ingin kau mengerti satu hal: aku tidak menangkapmu. Aku tidak memaksamu. Aku di sini untuk mengawal — dan Orde Penegak tidak memerintahkan pemaksaan, hanya pengawalan. Kalau kau menolak, aku akan kembali ke Heart of the World dengan tangan kosong, dan aku akan melaporkan bahwa Hearthkin yang mereka cari memilih untuk tinggal di lembahnya."
 
 "Dan mereka akan mengirim yang lain."
 
@@ -107,7 +109,7 @@ Wren menatapnya — dan untuk sesaat, ia melihat sesuatu di wajah Corin yang tid
 
 "Aku percaya pada tugas." Corin membetulkan ikatan pelananya. "Tugas adalah satu-satunya hal yang tidak pernah berbohong padaku."
 
-"Dan kalau tugasmu berbohong? Kalau Orde Agung sedang mengirimmu ke tempat yang salah?"
+"Dan kalau tugasmu berbohong? Kalau Orde Penegak sedang mengirimmu ke tempat yang salah?"
 
 "Kalau begitu," kata Corin, "aku akan berjalan ke tempat yang salah dengan mata terbuka. Itu sudah lebih baik daripada kebanyakan orang di dunia ini."
 
@@ -133,10 +135,10 @@ Osha menunggunya di ambang pintu, dengan sebuah kantong kulit yang sudah diikat 
 
 "Kau tahu, atau kau mendengar?"
 
-"Tidak penting." Osha menyodorkan kantong itu. "Di dalamnya ada roti, air, dan satu hal lagi — sesuatu yang diberikan kepadaku tiga puluh tahun lalu oleh Hearthkin yang mendengar sebelum aku. Seorang perempuan yang pergi ke Heart of the World dan tidak pernah kembali. Ia bilang: 'Berikan ini kepada yang mendengar berikutnya.'"
+"Tidak penting." Osha menyodorkan kantong itu. "Di dalamnya ada roti, air, dan satu hal lagi — sesuatu yang dititipkan kepadaku tiga puluh tahun lalu oleh Sani, pendengar jelas generasi sebelumku, sebelum ia menyeberang ke sisi lain pintu itu dan tidak pernah kembali. Ia bilang: 'Simpan ini, Osha. Berikan kepada yang mendengar berikutnya.'"
 
 Wren menerima kantong itu. Di dalamnya, di bawah roti dan botol air, ada sebuah benda kecil yang terbungkus kain hitam — sesuatu yang datar, dingin, dan ringan. Ia tidak membukanya.
 
 "Apa ini?"
 
-"Aku tidak tahu," kata Osha. "Tapi aku tahu bahwa ia pergi ke utara — ke arah yang sama denganmu — dan ia tidak pernah kembali. Mungkin kau akan menemukan mengapa."
+"Aku tidak tahu," kata Osha. "Tapi aku tahu bahwa aku menemaninya ke utara — ke arah yang sama denganmu — dan aku pulang sendirian, membawa titipannya. Mungkin kau akan menemukan mengapa ia tidak ikut pulang."

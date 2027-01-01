@@ -7,7 +7,7 @@ Satu tahun kemudian, Wren berdiri di lereng lembah Hearthhome, dengan busur di t
 
 Ia tidak mendengar apa-apa.
 
-Itu masih terasa aneh — bahkan setelah satu tahun. Ia telah menghabiskan dua puluh tahun hidupnya mendengarkan ketukan yang tidak pernah berhenti, dan sekarang, ketika ia menutup matanya, yang ia temukan hanyalah keheningan. Keheningan yang bersih, yang tidak diisi oleh apa pun, yang memungkinkannya mendengar hal-hal yang tidak pernah ia dengar sebelumnya: suara angin di antara pepohonan, suara sungai di kejauhan, suara napasnya sendiri.
+Itu masih terasa aneh — bahkan setelah satu tahun. Ia telah menghabiskan dua puluh tahun hidupnya merasakan getaran samar di Hearth-nya — dan beberapa minggu terakhirnya mendengarkan ketukan jelas yang tidak pernah berhenti — dan sekarang, ketika ia menutup matanya, yang ia temukan hanyalah keheningan. Keheningan yang bersih, yang tidak diisi oleh apa pun, yang memungkinkannya mendengar hal-hal yang tidak pernah ia dengar sebelumnya: suara angin di antara pepohonan, suara sungai di kejauhan, suara napasnya sendiri.
 
 Ia melepaskan anak panah itu. Anak panah itu melesat lurus dan menancap tepat di tengah target — dan di dalam Hearth-nya, tidak ada denyut yang memberitahunya ke mana harus membidik.
 
@@ -29,7 +29,7 @@ Banyak yang telah berubah dalam satu tahun itu.
 
 Di Hearthhome, sebuah kebiasaan baru telah lahir. Setiap malam, ketika matahari tenggelam di balik perbukitan, para Hearthkin berkumpul di alun-alun desa — bukan untuk mendengarkan sesuatu, tetapi untuk menceritakan sesuatu. Mereka menceritakan kisah Sani, yang pergi ke utara dan tidak pernah kembali. Mereka menceritakan kisah Wren, yang mendengar ketukan yang tidak bisa didengar siapa pun, dan yang menutup pintu yang tidak pernah tertutup dalam seribu tahun. Dan mereka menceritakan kisah mereka sendiri — kisah tentang ras yang selama ini dipanggil "beruntung", yang akhirnya tahu bahwa mereka adalah penjaga-pendengar, dan bahwa mereka telah menjaga dunia ini tanpa pernah tahu bahwa mereka sedang menjaganya.
 
-Osha duduk di tengah lingkaran itu setiap malam, dengan tongkatnya di pangkuannya, dan ia mendengarkan. Ia tidak pernah banyak bicara — ia tidak perlu. Ia telah menunggu enam puluh tahun untuk melihat rasnya memahami siapa mereka sebenarnya. Dan sekarang, ketika ia melihat mereka berkumpul di bawah cahaya bintang, menceritakan kisah mereka sendiri, ia merasa bahwa menunggu itu telah terbayar.
+Osha duduk di tengah lingkaran itu setiap malam, dengan tongkatnya di pangkuannya, dan ia mendengarkan. Ia tidak pernah banyak bicara — ia tidak perlu. Ia telah menunggu seumur hidupnya, enam puluh tahun, untuk melihat rasnya memahami siapa mereka sebenarnya. Dan sekarang, ketika ia melihat mereka berkumpul di bawah cahaya bintang, menceritakan kisah mereka sendiri, ia merasa bahwa menunggu itu telah terbayar.
 
 "Kau tahu," katanya suatu malam, ketika lingkaran itu mulai bubar, "ketika aku masih muda, aku pikir bahwa menjadi Hearthkin berarti menjadi ras yang ditunggu-tunggu. Aku pikir bahwa suatu hari nanti, sesuatu akan datang, dan kita akan tahu mengapa kita dilahirkan seperti ini." Ia menatap Wren. "Sekarang aku tahu bahwa kita tidak ditunggu-tunggu untuk datang. Kita ditunggu-tunggu untuk mendengarkan. Dan mendengarkan — mendengarkan yang sesungguhnya — adalah hal yang paling sulit di dunia ini."
 
@@ -55,7 +55,7 @@ Pada sore itu, di lereng lembah, Wren duduk di samping Nira dan menatap matahari
 
 "Kau tahu," kata Nira, "ketika aku masih kecil, aku selalu berpikir bahwa menjadi Hearthkin yang 'beruntung' adalah hal yang paling kuinginkan. Level naik tanpa sebab. Bahaya selalu melewati. Semua orang iri padamu." Ia menatap Wren. "Sekarang aku tahu bahwa kau tidak pernah beruntung. Kau hanya... berbeda. Dan berbeda itu berat."
 
-"Berat," ulang Wren. "Itu kata yang tepat. Aku tidak pernah tahu betapa beratnya sampai ia hilang." Ia menatap langit. "Dan sekarang, ketika ia sudah hilang, aku baru menyadari betapa banyak yang telah ia ambil dariku. Dua puluh tahun mendengarkan sesuatu yang tidak bisa kudengar dengan jelas. Dua puluh tahun tidak pernah bisa mempercayai levelku sendiri, karena level itu tidak pernah menjadi milikku."
+"Berat," ulang Wren. "Itu kata yang tepat. Aku tidak pernah tahu betapa beratnya sampai ia hilang." Ia menatap langit. "Dan sekarang, ketika ia sudah hilang, aku baru menyadari betapa banyak yang telah ia ambil dariku. Dua puluh tahun merasakan getaran yang tidak bisa kudengar dengan jelas, lalu beberapa minggu mendengar ketukannya tanpa henti. Dua puluh tahun tidak pernah bisa mempercayai levelku sendiri, karena level itu tidak pernah menjadi milikku."
 
 "Dan sekarang?"
 
@@ -69,11 +69,11 @@ Mereka duduk dalam keheningan yang nyaman, menatap matahari yang tenggelam. Dan 
 
 "Kau tahu," kata Nira pelan, "kadang-kadang aku bertanya-tanya. Ketukan itu. Apa yang sebenarnya terjadi padanya?"
 
-"Ketukan itu tidak pergi," kata Wren. "Ia masih ada. Ia hanya... tidak perlu mengetuk lagi. Pintu itu terkunci. Dan sesuatu yang mengetuk itu — sesuatu yang telah menjaga sepanjang hidupku — akhirnya bisa beristirahat."
+"Ketukan itu tidak pergi," kata Wren. "Ia masih ada. Ia hanya... tidak perlu mengetuk lagi. Pintu itu terkunci. Dan sesuatu yang mengetuk itu — sesuatu yang getarannya telah menjagaku sepanjang hidupku — akhirnya bisa beristirahat."
 
 "Kau tidak sedih?"
 
-Wren menatap langit yang mulai gelap. "Sedih?" Ia menggeleng. "Aku berterima kasih. Ia menjaga aku selama dua puluh tahun — menjaga semua orang, selama seribu tahun — tanpa pernah meminta apa pun sebagai balasannya. Aku tidak bisa mendengarnya lagi. Tetapi aku tidak akan pernah melupakan apa yang ia lakukan untukku."
+Wren menatap langit yang mulai gelap. "Sedih?" Ia menggeleng. "Aku berterima kasih. Getarannya menjaga aku selama dua puluh tahun, ketukannya menjagaku di minggu-minggu terakhir — dan alarm itu menjaga semua orang, selama seribu tahun — tanpa pernah meminta apa pun sebagai balasannya. Aku tidak bisa mendengarnya lagi. Tetapi aku tidak akan pernah melupakan apa yang ia lakukan untukku."
 
 Ia menatap Nira. "Dan sekarang, aku punya hal-hal lain untuk didengarkan."
 
@@ -81,7 +81,7 @@ Ia menatap Nira. "Dan sekarang, aku punya hal-hal lain untuk didengarkan."
 
 Di ujung dunia, di sisi yang salah dari pintu yang telah terkunci, seorang perempuan tua duduk di tepi sebuah ruangan yang tidak memiliki dinding, dan ia mendengarkan.
 
-Ia telah mendengarkan selama tiga puluh tahun — sejak ia memilih untuk tidak kembali, sejak ia memilih untuk membantu menahan pintu itu dari sisi yang salah, sejak ia memilih untuk mempercayakan kepingan perunggu itu kepada seseorang yang akan datang setelahnya. Dan selama tiga puluh tahun, ketukan itu tidak pernah berhenti.
+Ia telah mendengarkan selama tiga puluh tahun — sejak ia memilih untuk tidak kembali, sejak ia memilih untuk membantu menahan pintu itu dari sisi yang salah, sejak ia memilih untuk menitipkan kepingan perunggu itu kepada Osha untuk seseorang yang akan datang setelahnya. Dan selama tiga puluh tahun, ketukan itu tidak pernah berhenti.
 
 Sampai sekarang.
 

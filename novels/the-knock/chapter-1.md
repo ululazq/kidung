@@ -39,7 +39,7 @@ Ia tidak sedang menghadapi bahaya. Ia tidak sedang melindungi siapa pun. Ia hany
 
 Itu seharusnya tidak mungkin. Semua orang tahu bahwa level naik hanya dari deeds — dari bertahan dari bahaya nyata, dari melindungi yang lemah, dari mengalahkan ancaman. Sistem tidak bisa dibohongi. Tapi Wren telah naik level tanpa melakukan apa-apa — seperti yang selalu ia alami sepanjang hidupnya.
 
-"Kau naik lagi?" Osha berdiri di belakangnya, dengan tongkat di tangannya dan mata yang tua dan tajam. Tetua Hearthhome — Hearthkin tertua di lembah itu, yang telah melihat lebih banyak daripada siapa pun.
+"Kau naik lagi?" Osha berdiri di belakangnya, dengan tongkat di tangannya dan mata yang tua dan tajam. Tetua Hearthhome — Hearthkin tertua di lembah itu, Sapphire 55, Windrunner yang levelnya hanya lima tingkat dari cap rasnya, yang telah melihat lebih banyak daripada siapa pun.
 
 "Silver 25." Wren tidak menoleh. "Tanpa alasan. Seperti biasa."
 
@@ -107,7 +107,7 @@ Ia duduk di ambang jendela kamarnya, dengan busur di pangkuannya, dan ia mendeng
 
 Ia menatap tangannya sendiri — tangan yang tidak pernah lelah, yang selalu tahu ke mana harus bergerak, yang levelnya naik tanpa sebab.
 
-"Aku selalu berpikir bahwa keberuntunganku adalah pekerjaan yang tidak terlihat," katanya pelan. "Tapi mungkin — mungkin itu bukan pekerjaan. Mungkin itu adalah... sesuatu yang lain. Sesuatu yang telah menunggu sepanjang hidupku untuk didengar."
+"Aku selalu berpikir bahwa keberuntunganku adalah pekerjaan yang tidak terlihat," katanya pelan. "Tapi mungkin — mungkin itu bukan pekerjaan. Mungkin itu adalah... sesuatu yang lain. Sesuatu yang sepanjang hidupku hanya kurasakan sebagai getaran samar — dan baru sekarang mengeras menjadi ketukan yang jelas."
 
 Di kejauhan, di dalam kegelapan, ketukan itu terus berlanjut — pelan, sabar, tidak berhenti.
 
@@ -125,7 +125,7 @@ Osha menatapnya lama — begitu lama sehingga Wren mulai berpikir bahwa tetua it
 
 "Apa?"
 
-"Ketukan." Osha menatapnya dengan mata yang tua dan basah. "Kau pikir kau yang pertama, Wren? Hearthkin selalu mendengar ketukan itu — selalu, sejak ras kita lahir. Tapi hanya satu dari setiap generasi yang bisa mendengarnya dengan jelas. Hanya satu yang bisa merasakannya cukup kuat untuk mengikuti arahnya. Dan kau — kau adalah orang itu."
+"Ketukan." Osha menatapnya dengan mata yang tua dan basah. "Kau pikir kau yang pertama, Wren? Hearthkin selalu merasakan getarannya — selalu, sejak ras kita lahir: peringatan samar di Hearth, yang datang dan pergi tanpa pernah menjadi suara. Tapi hanya satu dari setiap generasi yang mendengarnya mengeras menjadi ketukan yang jelas, cukup kuat untuk diikuti arahnya. Di generasiku, orang itu bukan aku — getaranku tidak pernah jelas, dan kadang terputus bertahun-tahun. Orang itu adalah Sani. Di generasimu, Wren, hanya kau."
 
 "Kenapa aku?"
 

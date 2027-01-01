@@ -3,7 +3,7 @@ title: "Bab 6: The Road That Isn't There"
 chapter: 6
 ---
 
-Elira menyetujui misi itu pada pagi hari ketujuh — tetapi tidak sebelum membuat Wren mengerti apa yang ia hadapi.
+Elira menyetujui misi itu pada pagi hari ketiga mereka di Heart Garrison — setelah dua hari perdebatan di antara para pencatat Orde Penegak, dua hari Wren menunggu tanpa satu pun kenaikan level, membuktikan bahwa persiapan sistem tidak berjalan menurut jadwal manusia — tetapi tidak sebelum membuat Wren mengerti apa yang ia hadapi.
 
 "Ruins of the Vael berada di utara, dua minggu perjalanan dari sini," katanya, dengan peta yang terbentang di meja di hadapan mereka. "Di sana, menurut catatan paling tua yang kami miliki, adalah tempat Vael menulis aturan sistem untuk terakhir kalinya. Jika ada jawaban tentang ketukan itu — tentang apa yang mengetuk, tentang mengapa jarum itu bergerak — jawaban itu ada di sana."
 
@@ -27,7 +27,7 @@ Pada malam pertama, di tepi api, Nira bertanya kepadanya sesuatu yang tidak pern
 
 "Bagaimana rasanya?" tanyanya. "Mendengar sesuatu yang tidak bisa didengar siapa pun?"
 
-Wren menatap api untuk waktu yang lama. "Seperti memiliki pintu di dalam kepalaku," katanya akhirnya. "Pintu yang selalu tertutup, yang tidak bisa kubuka, tetapi yang selalu kudengar orang mengetuk dari sisi lain. Sepanjang hidupku. Tanpa henti. Dan tidak ada siapa pun yang bisa kuceritakan, karena tidak ada yang bisa mendengarnya."
+Wren menatap api untuk waktu yang lama. "Seperti memiliki pintu di dalam kepalaku," katanya akhirnya. "Pintu yang selalu tertutup, yang tidak bisa kubuka. Sepanjang hidupku yang kudengar hanya getaran samar dari sisi lain — peringatan tanpa suara. Baru beberapa minggu ini getaran itu mengeras menjadi ketukan yang jelas, tanpa henti. Dan tidak ada siapa pun yang bisa kuceritakan, karena tidak ada yang bisa mendengarnya."
 
 "Dan sekarang?"
 
@@ -99,7 +99,7 @@ Wren menatap jalan batu yang membentang ke kejauhan, menghilang di antara tebing
 
 "Dan dibuat untuk dilalui oleh orang yang mendengar," kata Corin, dan untuk pertama kalinya sejak mereka bertemu, suaranya tidak mengandung keraguan sama sekali.
 
-Malam itu, di tepi jalan Vael, Wren naik level lagi — Gold 32, dua level dalam seminggu — dan untuk pertama kalinya, ia tidak merasa bahwa level itu datang tanpa sebab.
+Malam itu, di tepi jalan Vael, Wren naik level lagi — Gold 32, lompatan dua level sekaligus dari Silver 30, lebih dari seminggu setelah lompatan sebelumnya di perjalanan menuju Heart — dan untuk pertama kalinya, ia tidak merasa bahwa level itu datang tanpa sebab.
 
 Ia merasa bahwa ia telah membayar untuk itu: dengan kepercayaan, dengan jalan yang tidak ada di peta, dengan langkah yang diambil tanpa bukti apa pun selain denyut di dalam dadanya.
 

@@ -41,7 +41,7 @@ Wren merasakan dingin merambat di punggungnya. "Kau bisa merasakanku?"
 
 "Tapi aku tidak tahu apa yang harus kulakukan dengannya," kata Wren. "Aku hanya mendengar. Aku tidak mengerti apa yang ia katakan."
 
-"Tidak ada yang mengerti apa yang dikatakan mesin pada awalnya," kata Gren. "Aku butuh dua puluh tahun untuk memahami denyut pertama. Kau baru mendengar selama tiga minggu. Beri dirimu waktu." Ia menatap Wren dengan mata yang tajam. "Tapi jangan terlalu lama. Denyut yang menyamar itu semakin keras — dan ketika ia keras cukup, sesuatu yang sedang mengetuk dari luar tidak akan bisa menahan diri untuk menjawab."
+"Tidak ada yang mengerti apa yang dikatakan mesin pada awalnya," kata Gren. "Aku butuh dua puluh tahun untuk memahami denyut pertama. Kau baru mendengarnya dengan jelas sejak getaran itu mengeras beberapa minggu lalu. Beri dirimu waktu." Ia menatap Wren dengan mata yang tajam. "Tapi jangan terlalu lama. Denyut yang menyamar itu semakin keras — dan ketika ia keras cukup, sesuatu yang sedang mengetuk dari luar tidak akan bisa menahan diri untuk menjawab."
 
 ---
 
@@ -73,11 +73,11 @@ Gren tertawa — tawa yang dalam dan bergetar, seperti batu yang bergeser di dal
 
 "Pekerjaan mendengarkan," kata Wren.
 
-"Pekerjaan mendengarkan." Gren mengangguk. "Dan sekarang, untuk pertama kalinya dalam seribu tahun, ada sesuatu yang datang — dan sistem telah menaikkan gaji Hearthkin yang paling tajam sebagai persiapan." Ia menatap Wren. "Kau naik ke Silver 30 semalam, bukan? Lompatan dua level. Sistem tidak pernah melakukan itu tanpa alasan."
+"Pekerjaan mendengarkan." Gren mengangguk. "Dan sekarang, untuk pertama kalinya dalam seribu tahun, ada sesuatu yang datang — dan sistem telah menaikkan gaji Hearthkin yang paling tajam sebagai persiapan." Ia menatap Wren. "Kau naik ke Silver 30 semalam, bukan? Lompatan tiga level, dari 27. Sistem tidak pernah melakukan itu tanpa alasan."
 
 Wren menatapnya, dan untuk sesaat, ia tidak tahu harus berkata apa. "Kau tahu tentang itu?"
 
-"Aku mendengar denyutnya," kata Gren. "Ketika levelmu berubah, mesin ini berubah bersamamu. Aku tidak perlu meninggalkan ruangan ini untuk mengetahui bahwa kau telah berubah." Ia menatap kolom di depannya. "Dan aku tahu bahwa besok, kau akan naik lagi. Dan lusa, kau akan naik lagi. Sistem sedang memberi kau kekuatan, Wren — dan ia sedang melakukannya dengan cepat, karena ia tahu bahwa sesuatu sedang datang, dan ia ingin kau siap."
+"Aku mendengar denyutnya," kata Gren. "Ketika levelmu berubah, mesin ini berubah bersamamu. Aku tidak perlu meninggalkan ruangan ini untuk mengetahui bahwa kau telah berubah." Ia menatap kolom di depannya. "Dan aku tahu bahwa kau akan naik lagi sebelum kau berdiri di depan pintu itu — entah besok, entah berminggu-minggu lagi; mesin ini tidak memberi jadwal, hanya arah. Sistem sedang memberi kau kekuatan, Wren — dan ia sedang melakukannya dengan cepat, karena ia tahu bahwa sesuatu sedang datang, dan ia ingin kau siap."
 
 "Untuk apa?" tanya Wren, dan suaranya lebih pelan dari yang ia inginkan.
 
@@ -95,7 +95,7 @@ Dan di sana, di dalam denyut yang pelan dan teratur, ia merasakan sesuatu yang t
 
 Ia bangkit dan berjalan ke jendela. Di luar, lembah itu tenggelam dalam kegelapan, dan kubah itu berdiri di bawah cahaya bintang, sunyi dan berat, seperti sesuatu yang sedang menahan napas.
 
-"Apa yang kau persiapkan untukku?" bisik Wren, kepada kegelapan, kepada sistem, kepada sesuatu yang telah menunggu sepanjang hidupnya. "Dan kenapa kau memilihku?"
+"Apa yang kau persiapkan untukku?" bisik Wren, kepada kegelapan, kepada sistem, kepada sesuatu yang getarannya telah ia rasakan sepanjang hidupnya. "Dan kenapa kau memilihku?"
 
 Di dalam Hearth-nya, ketukan itu berdetak — pelan, sabar, teratur — dan untuk sesaat, Wren merasa bahwa ia hampir bisa mendengar jawabannya. Bukan dalam kata-kata, tetapi dalam irama — seperti sesuatu yang sedang berkata: *bukan aku yang memilihmu. Kau yang mendengar.*
 

@@ -3,7 +3,7 @@ title: "Bab 13: The Pressing"
 chapter: 13
 ---
 
-Mereka membuka gerbang itu pada malam ketujuh — atau lebih tepatnya, Verak membukanya, dan Wren menjadi kuncinya.
+Mereka membuka gerbang itu pada malam berikutnya — malam kesembilan mereka di kota yang sunyi itu, setelah sehari penuh persiapan — atau lebih tepatnya, Verak membukanya, dan Wren menjadi kuncinya. Osha berdiri di tepi alun-alun dengan tongkatnya, menyaksikan apa yang tiga puluh tahun lalu hanya bisa ia rasakan sebagai getaran samar ketika Sani menyeberang.
 
 Wren tidak mengerti bagaimana ia melakukannya. Verak berdiri di hadapan gerbang itu dengan tangan yang terangkat, dan Wren berdiri di sampingnya dengan kepingan perunggu di tangannya — dan tiba-tiba, tanpa perintah, Hearth-nya mulai berdenyut dengan irama yang berbeda. Bukan irama ketukan itu. Irama yang lebih tua, yang lebih dalam, yang datang dari dalam sistem itu sendiri — dan ketika irama itu bertemu dengan irama ketukan itu, gerbang itu mulai bergeser.
 
@@ -51,9 +51,9 @@ Dan di dalam Hearth Wren, ketukan itu berubah lagi. Bukan lagi mendesak. Melaink
 
 "Apa?" Corin menoleh. "Ketukan itu bukan yang menekan?"
 
-"Ketukan itu adalah peringatan!" Wren menatap celah yang terus melebar itu. "Selama ini, aku mengira ketukan itu adalah sesuatu yang ingin masuk. Tetapi ketukan itu... ketukan itu adalah alarm. Ia adalah alarm yang telah berbunyi selama seribu tahun, memperingatkan siapa pun yang bisa mendengar bahwa ada sesuatu yang sedang menekan pintu itu. Dan aku — aku mengira ia adalah panggilan."
+"Ketukan itu adalah peringatan!" Wren menatap celah yang terus melebar itu. "Selama ini, aku mengira ketukan itu adalah sesuatu yang ingin masuk. Tetapi ketukan itu... ketukan itu adalah alarm. Ia adalah alarm yang telah berbunyi selama seribu tahun, memperingatkan siapa pun yang bisa mendengar bahwa ada sesuatu yang sedang menekan pintu itu. Alarm itu sendiri tidak pernah membujukku, tidak pernah memintaku membuka apa pun — suara yang membujukku di malam-malam sebelumnya adalah kegelapan ini, yang meniru irama alarm itu untuk berbicara. Dan aku — aku mengira keduanya adalah panggilan."
 
-Wren merasakan dunia terasa dingin di sekelilingnya. Ia telah salah selama tiga minggu. Ia telah mengira bahwa ia sedang dipanggil — tetapi ia sedang diperingatkan. Dan karena ia tidak bisa membedakannya, ia telah membuka pintu yang seharusnya tetap tertutup.
+Wren merasakan dunia terasa dingin di sekelilingnya. Ia telah salah sejak ketukan itu mengeras beberapa minggu lalu. Ia telah mengira bahwa ia sedang dipanggil — tetapi ia sedang diperingatkan. Dan karena ia tidak bisa membedakannya, ia telah membuka pintu yang seharusnya tetap tertutup.
 
 ---
 
@@ -111,7 +111,7 @@ Sesuatu yang gelap itu berhenti. Ia menoleh — jika sesuatu yang tidak berbentu
 
 "TIDAK!" Wren berteriak.
 
-Tetapi sebelum sesuatu itu bisa bergerak, sebuah anak panah menancap di tengah-tengah kegelapan itu — anak panah yang terbang dari arah yang tidak terduga, yang datang dari balik gerbang, yang ditembakkan oleh Nira dengan busur yang gemetar di tangannya.
+Tetapi sebelum sesuatu itu bisa bergerak, sebuah anak panah menancap di tengah-tengah kegelapan itu — anak panah yang ditembakkan Nira dari sisi dalam alun-alun, dari samping Wren, dengan busur yang gemetar di tangannya. Di tepi alun-alun, Osha menahan napas, tongkatnya terangkat seperti ingin ikut menahan sesuatu yang tidak bisa ia dengar dengan jelas.
 
 Kegelapan itu terhuyung. Bukan terluka — tetapi terganggu, seperti sesuatu yang tidak terbiasa disentuh.
 
@@ -127,9 +127,9 @@ Bukan tekanan. Bukan ketukan. Tetapi kemarahan — kemarahan yang murni dan tua,
 
 Celah itu menyempit dengan paksa. Satu langkah. Setengah langkah. Seperempat.
 
-Dan kemudian — di dalam Hearth Wren, di balik semua tekanan, di balik semua kegelapan, di balik semua suara yang bersaing — Wren mendengar suara yang ia kenal. Suara yang telah mengetuk sepanjang hidupnya. Suara yang selama ini ia kira adalah panggilan.
+Dan kemudian — di dalam Hearth Wren, di balik semua tekanan, di balik semua kegelapan, di balik semua suara yang bersaing — Wren mendengar irama yang ia kenal. Irama yang getarannya ia rasakan sepanjang hidupnya, dan yang baru beberapa minggu ini terdengar sebagai ketukan yang jelas. Irama yang selama ini ia kira adalah panggilan, padahal ia tidak pernah meminta apa pun.
 
-*"Terima kasih,"* kata suara itu — dan Wren menyadari, dengan kesedihan yang membakar, bahwa ia telah salah tentang ketukan itu sepanjang waktu.
+Tidak ada kata-kata di dalam irama itu — alarm tidak berbicara, dan tidak membujuk. Tetapi untuk pertama kalinya Wren memahaminya apa adanya, dan dengan kesedihan yang membakar ia menyadari bahwa ia telah salah tentang ketukan itu sepanjang waktu.
 
 Ketukan itu tidak ingin masuk.
 

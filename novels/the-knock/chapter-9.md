@@ -5,7 +5,7 @@ chapter: 9
 
 Mereka tinggal di kota yang sunyi itu selama tiga hari, dan selama tiga hari itu, Wren tidak bisa mengambil keputusan.
 
-Verak tidak mendesaknya. Ia menjelaskan, dengan sabar, apa yang akan terjadi jika Wren memilih untuk membantu: pintu akan dibuka cukup untuk memutuskan ikatan antara dunia dan sesuatu yang telah mengetuk selama seribu tahun — dan kemudian dikunci dari sisi luar, dengan kunci yang tidak bisa dibuka oleh siapa pun. Sesuatu yang mengetuk itu tidak akan bisa masuk. Tetapi Vael yang masih berada di sisi luar — ras Verak sendiri — juga tidak akan pernah bisa kembali.
+Verak tidak mendesaknya. Ia menjelaskan, dengan sabar, rencana yang sama yang ia sampaikan di perpustakaan: celah dibuka sempit, cukup untuk Verak menyeberang ke sisi luar sementara Wren menahannya tetap sempit dari sisi dalam dengan mendengar iramanya — lalu Verak memasang kunci dari sisi luar, kunci yang tidak bisa dibuka oleh siapa pun. Sesuatu yang menekan itu tidak akan bisa masuk. Tetapi Vael yang masih berada di sisi luar — ras Verak sendiri — juga tidak akan pernah bisa kembali melalui pintu itu.
 
 "Kau akan mengorbankan rasmu sendiri," kata Wren, pada malam pertama setelah kebenaran itu. "Untuk menutup pintu yang rasmu sendiri yang membukanya."
 
@@ -65,7 +65,7 @@ Wren tidak menjawab. Ia hanya menatap api, dan di dalam Hearth-nya, ketukan itu 
 
 ---
 
-Pada pagi hari kedua, Gren menemukan Wren di tepi alun-alun dan duduk di sampingnya tanpa berkata apa-apa.
+Pagi berikutnya, setelah pertengkaran itu — pagi hari ketiga mereka menunggu di kota itu — Gren menemukan Wren di tepi alun-alun dan duduk di sampingnya tanpa berkata apa-apa.
 
 Untuk waktu yang lama, mereka hanya duduk bersama, menatap kota yang sunyi itu. Lalu Gren berkata, dengan suara yang seperti batu yang bergeser: "Kau tahu, ada satu hal yang tidak pernah kuceritakan kepada siapa pun tentang mesin itu."
 
@@ -81,7 +81,7 @@ Untuk waktu yang lama, mereka hanya duduk bersama, menatap kota yang sunyi itu. 
 
 "Itu adalah pilihan yang paling sulit," kata Gren. "Bukan pilihan antara yang benar dan yang salah. Tetapi pilihan antara menerima beban yang tidak kau minta, dan berpura-pura bahwa beban itu tidak ada."
 
-Wren menatapnya lama. "Dan kau?
+Wren menatapnya lama. "Dan kau?"
 
 "Aku sudah membuat pilihanku lima puluh tahun yang lalu," kata Gren. "Sekarang giliranmu."
 
@@ -129,11 +129,11 @@ Ia kembali ke rumah tempat mereka berkemah dengan langkah yang pelan, dan menemu
 
 "Tidak." Nira menggeleng. "Tapi aku bisa melihatnya di wajahmu ketika kau kembali." Ia menatapnya lama. "Ada sesuatu yang berubah, bukan? Bukan di dalam gerbang itu. Di dalam dirimu."
 
-Wren menatap tangannya sendiri. "Selama ini aku mengira bahwa aku adalah orang yang paling beruntung di dunia," katanya pelan. "Level naik tanpa sebab. Bahaya selalu melewati. Semua orang memanggilku beruntung. Dan aku tidak pernah bisa menjelaskan mengapa." Ia menatap Nira. "Sekarang aku tahu. Aku bukan beruntung, Nira. Aku sedang dipersiapkan. Seluruh hidupku — setiap level, setiap peringatan, setiap bahaya yang berhasil kuhindari — semuanya adalah persiapan untuk malam ini. Untuk pintu ini. Untuk sesuatu yang telah menunggu sepanjang hidupku untuk didengar."
+Wren menatap tangannya sendiri. "Selama ini aku mengira bahwa aku adalah orang yang paling beruntung di dunia," katanya pelan. "Level naik tanpa sebab. Bahaya selalu melewati. Semua orang memanggilku beruntung. Dan aku tidak pernah bisa menjelaskan mengapa." Ia menatap Nira. "Sekarang aku tahu. Aku bukan beruntung, Nira. Aku sedang dipersiapkan. Seluruh hidupku — setiap level, setiap peringatan, setiap bahaya yang berhasil kuhindari — semuanya adalah persiapan untuk malam ini. Untuk pintu ini. Untuk sesuatu yang getarannya kurasakan sepanjang hidupku, dan yang baru sekarang terdengar jelas."
 
 "Dan kau takut," kata Nira, pelan.
 
-"Aku takut," ulang Wren. "Tetapi aku juga... lega. Selama dua puluh tahun, aku hidup dengan misteri yang tidak bisa kujelaskan. Sekarang aku tahu jawabannya. Dan meskipun jawaban itu menakutkan, setidaknya aku tahu bahwa aku tidak gila. Setidaknya aku tahu bahwa apa yang selama ini kudengar itu nyata."
+"Aku takut," ulang Wren. "Tetapi aku juga... lega. Selama dua puluh tahun, aku hidup dengan getaran samar yang tidak bisa kujelaskan. Sekarang getaran itu mengeras menjadi ketukan yang jelas, dan aku tahu jawabannya. Dan meskipun jawaban itu menakutkan, setidaknya aku tahu bahwa aku tidak gila. Setidaknya aku tahu bahwa apa yang selama ini kurasakan itu nyata."
 
 Nira menatapnya lama. "Kalau begitu," katanya, "apa pun yang kau putuskan, aku akan berdiri di sampingmu. Bukan karena aku percaya pada ketukan itu. Tetapi karena aku percaya padamu."
 
@@ -145,7 +145,7 @@ Nira menatapnya lama. "Dan kau percaya padanya?"
 
 "Apa maksudmu?"
 
-"Verak menunggu seseorang untuk membantunya mengunci pintu," kata Wren pelan. "Dan apa pun yang mengetuk itu menunggu seseorang untuk membukanya. Mereka berdua menunggu aku. Pertanyaannya bukan 'apakah aku percaya pada salah satunya'."
+"Verak menunggu seseorang untuk membantunya mengunci pintu," kata Wren pelan. "Dan suara yang berbicara tadi — yang meniru irama ketukan itu — menunggu seseorang untuk membukanya. Mereka berdua menunggu aku. Pertanyaannya bukan 'apakah aku percaya pada salah satunya'."
 
 Ia menatap Nira.
 

@@ -61,7 +61,7 @@ Corin menatapnya, dan untuk sesaat, ada sesuatu yang berubah di wajahnya — ses
 
 "Osha menyebutkannya. Ia bilang Vael adalah ras yang menulis aturan sistem. Tapi ia tidak pernah menjelaskan lebih dari itu." Wren menatapnya. "Kenapa kau ragu untuk mengatakannya?"
 
-"Karena nama itu tidak boleh diucapkan dengan sembarangan di Heart Garrison," kata Corin pelan. "Vael adalah ras yang dianggap telah binasa seribu tahun lalu — binasa dalam Perang Hearth, perang yang sama yang melahirkan Hollow King dan menghancurkan dunia. Orde Agung mengajarkan bahwa Vael mengorbankan diri mereka untuk menutup pintu yang dibuka Hollow King. Bahwa mereka menulis aturan sistem sebagai pengorbanan terakhir, dan kemudian menghilang selamanya."
+"Karena nama itu tidak boleh diucapkan dengan sembarangan di Heart Garrison," kata Corin pelan. "Vael adalah ras yang dianggap telah binasa seribu tahun lalu — binasa dalam Perang Hearth, perang yang sama yang melahirkan Hollow King dan menghancurkan dunia. Orde Penegak mengajarkan bahwa Vael mengorbankan diri mereka untuk menutup pintu yang dibuka Hollow King. Bahwa mereka menulis aturan sistem sebagai pengorbanan terakhir, dan kemudian menghilang selamanya."
 
 "Tapi buku yang kau temukan—"
 
@@ -75,13 +75,13 @@ Atau apakah ia sedang datang dari dua arah: satu dari luar, dan satu dari dalam.
 
 Pada malam kelima, Wren naik level.
 
-Mereka sedang menyeberangi sebuah padang rumput yang sunyi ketika ia merasakannya — denyut di Hearth-nya, yang berbeda dari ketukan, yang seperti lonceng kecil yang dipukul sekali: Silver 27. Dua level dalam sembilan hari, tanpa bahaya, tanpa deeds, tanpa apa pun yang terlihat oleh siapa pun.
+Mereka sedang menyeberangi sebuah padang rumput yang sunyi ketika ia merasakannya — denyut di Hearth-nya, yang berbeda dari ketukan, yang seperti lonceng kecil yang dipukul sekali: Silver 27. Bukan naik satu level dari Silver 25 yang ia capai di Hearthhome, melainkan lompatan dua level dalam satu denyut — sembilan hari sejak ketukan itu pertama kali mengeras, tanpa bahaya, tanpa deeds, tanpa apa pun yang terlihat oleh siapa pun. Sistem tidak pernah melompat seperti itu untuk Hearthkin biasa; lompatan itu sendiri adalah pesan bahwa persiapan sedang dipercepat.
 
 Wren berhenti di tengah padang rumput. Corin, yang berjalan di sampingnya, berhenti juga dan menatapnya tanpa bicara.
 
 "Silver 27," kata Wren, karena ia sudah berjanji untuk jujur.
 
-Corin tidak tersenyum dan tidak terkejut. Ia hanya menatap langit utara, ke arah yang mereka tuju, dan berkata dengan suara yang rendah: "Dua level dalam seminggu. Catatan Orde bilang Hearthkin biasa naik dua level dalam dua tahun."
+Corin tidak tersenyum dan tidak terkejut. Ia hanya menatap langit utara, ke arah yang mereka tuju, dan berkata dengan suara yang rendah: "Dua level dalam satu lompatan, sembilan hari setelah yang terakhir. Catatan Orde bilang Hearthkin biasa naik dua level dalam dua tahun — dan tidak pernah sekaligus."
 
 "Aku bukan Hearthkin biasa."
 

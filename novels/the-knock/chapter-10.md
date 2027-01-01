@@ -43,9 +43,9 @@ Wren menarik tangannya dari kolom itu dengan napas yang terengah-engah. "Kau tet
 
 "Menunggu aku."
 
-*"Menunggu seseorang,"* koreksi Verak, dengan lembut. *"Kau bukan yang pertama yang bisa mendengar, Wren. Tiga puluh tahun yang lalu, ada seorang Hearthkin yang datang ke utara — seorang perempuan yang berjalan melewati jalan yang tidak ada di peta, yang membawa sebuah kepingan perunggu dengan lingkaran yang setengah terbuka. Ia bisa mendengar ketukan itu. Ia bisa mendengar dengan lebih jelas daripada siapa pun yang pernah kukenal."*
+"Menunggu seseorang,"* koreksi Verak, dengan lembut. *"Kau bukan yang pertama yang bisa mendengar, Wren. Tiga puluh tahun yang lalu, ada seorang Hearthkin yang datang ke utara — seorang perempuan yang berjalan melewati jalan yang tidak ada di peta, ditemani tetuamu Osha, yang membawa sebuah kepingan perunggu dengan lingkaran yang setengah terbuka. Ia bisa mendengar ketukan itu. Ia bisa mendengar dengan lebih jelas daripada siapa pun yang pernah kukenal."*
 
-Wren merasakan dingin merambat di punggungnya. Ia mengeluarkan kepingan perunggu itu dari kantongnya. "Kepingan ini," katanya. "Ia miliknya. Osha memberikannya kepadaku — ia berkata bahwa perempuan itu pergi ke utara dan tidak pernah kembali."
+Wren merasakan dingin merambat di punggungnya. Ia mengeluarkan kepingan perunggu itu dari kantongnya. "Kepingan ini," katanya. "Ia miliknya. Sani menitipkannya kepada Osha sebelum menyeberang, dan Osha menyimpannya tiga puluh tahun untuk memberikannya kepadaku."
 
 Verak menatap kepingan itu lama. Sesuatu yang mirip kesedihan melintas di matanya yang berwarna perak.
 
@@ -59,11 +59,11 @@ Wren menatap kepingan perunggu itu. Tiba-tiba, beratnya terasa berbeda.
 
 "Ia pergi ke luar," bisiknya. "Ia adalah Hearthkin yang pergi ke luar sistem."
 
-*"Dan sekarang,"* kata Verak, *"kepingan itu ada di tanganmu. Bukan karena kebetulan. Tetapi karena ia telah memilihmu — ia telah mendengar bahwa ada seseorang di sisi dalam yang akhirnya bisa mendengar dengan jelas. Dan ia mempercayakan kepadamu apa yang ia percayakan kepada kepingan itu."*
+"Dan sekarang,"* kata Verak, *"kepingan itu ada di tanganmu. Bukan karena kebetulan. Sani menitipkannya kepada Osha untuk pendengar jelas berikutnya — dan Osha menepati titipan itu. Ia mempercayakan kepadamu apa yang ia percayakan kepada kepingan itu."*
 
 "Apa yang ia percayakan?"
 
-*"Pilihan."* Verak menatapnya. *"Ia tidak meninggalkan instruksi. Ia tidak meninggalkan jawaban. Ia hanya meninggalkan kepingan itu — simbol dari pintu yang setengah terbuka — dan mempercayakan kepadamu keputusan tentang apa yang harus dilakukan dengan pintu itu."*
+"Pilihan."* Verak menatapnya. *"Ia tidak meninggalkan instruksi. Ia tidak meninggalkan jawaban. Ia hanya menitipkan kepingan itu — simbol dari pintu yang setengah terbuka — dan mempercayakan kepadamu keputusan tentang apa yang harus dilakukan dengan pintu itu."*
 
 Wren menatap kepingan perunggu di tangannya. Di dalam Hearth-nya, ketukan itu berdetak — pelan, sabar, teratur — dan untuk pertama kalinya, ia merasa bahwa ia sedang memegang sesuatu yang hidup.
 
@@ -125,4 +125,4 @@ Wren menatapnya lama. "Aku akan membuka pintu itu," katanya. "Cukup untuk menyel
 
 Corin menatapnya lama. "Dan kalau kau salah?"
 
-"Kalau aku salah," kata Wren, "maka aku akan menjadi orang yang menanggung akibatnya. Bukan kau. Bukan Nira. Bukan Gren." Ia menatap kepingan perunggu di tangannya. "Perempuan yang pergi ke utara itu mempercayakan pilihan ini kepadaku. Dan aku akan menanggungnya."
+"Kalau aku salah," kata Wren, "maka aku akan menjadi orang yang menanggung akibatnya. Bukan kau. Bukan Nira. Bukan Gren." Ia menatap kepingan perunggu di tangannya. "Sani mempercayakan pilihan ini kepadaku, lewat titipannya kepada Osha. Dan aku akan menanggungnya."

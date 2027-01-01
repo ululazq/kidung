@@ -69,7 +69,7 @@ Keheningan menyelimuti perpustakaan itu.
 
 *"Kami menulis aturan itu,"* kata Verak, *"dan kami tahu bahwa aturan itu adalah penjara. Jadi kami membuka pintu yang pernah kami tutup — bukan cukup untuk membiarkan Hollow King keluar, tetapi cukup untuk membiarkan kami masuk ke sisi lain. Kami mengorbankan dunia ini, sebagian — kami membiarkan Hollow King tetap terkurung, tetapi kami meninggalkan dunia yang kami ciptakan untuk tinggal di dunia yang tidak kami ciptakan."*
 
-"Dan ketukan itu," kata Wren, dan suaranya tercekat. "Ketukan yang kudengar sepanjang hidupku. Itu bukan panggilan kalian, bukan?"
+"Dan ketukan itu," kata Wren, dan suaranya tercekat. "Ketukan yang baru beberapa minggu ini kudengar dengan jelas, setelah seumur hidup hanya merasakan getarannya. Itu bukan panggilan kalian, bukan?"
 
 Verak menatapnya — dan untuk pertama kalinya, Wren melihat sesuatu yang mirip ketakutan di mata berwarna perak itu.
 
@@ -79,11 +79,9 @@ Verak menatapnya — dan untuk pertama kalinya, Wren melihat sesuatu yang mirip 
 
 Verak menatapnya lama, sebelum akhirnya berbicara.
 
-*"Ketukan itu adalah sesuatu yang sedang mencoba masuk,"* katanya. *"Dan kami — ras yang pergi — kami adalah orang-orang yang membukakan pintu untuknya."*
+"Ketukan itu, sejauh yang bisa kurasakan dari antara dua sisi, adalah sesuatu yang sedang mencoba masuk,"* katanya. *"Aku sendiri tidak pernah mendengarnya dengan jelas seperti kau — yang sampai kepadaku di celah itu hanya tekanan dan gema yang terdistorsi. Dan kami — ras yang pergi — kami adalah orang-orang yang membukakan celah untuknya."*
 
 ---
-
-Malam itu, Wren duduk di tepi alun-alun, dengan kepingan perunggu di tangannya, dan ia mencoba memahami apa yang baru saja ia dengar.
 
 Gren adalah orang yang paling terguncang oleh kebenaran itu.
 
@@ -91,13 +89,13 @@ Durn tua itu tidak banyak berbicara ketika Verak menceritakan kisahnya. Ia hanya
 
 *"Mesin itu adalah penjara,"* kata Verak, tanpa menghindari tatapannya. *"Tetapi penjara yang melindungi — sama seperti dinding melindungi orang-orang di baliknya. Kau tidak salah memperbaiki mesin itu, Gren. Kau salah jika kau berpikir bahwa mesin itu adalah tujuan."*
 
-Gren tidak menjawab. Ia hanya menatap kolom batu di hadapannya — kolom yang telah ia sentuh setiap hari selama setengah abad — dan untuk pertama kalinya, Wren melihat Durn tua itu terlihat tua.
+Gren tidak menjawab. Ia hanya menatap kolom batu di hadapannya — kolom perpustakaan Vael yang baru hari ini disentuhnya, asing di bawah tangannya, tidak seperti kolom-kolom mesin di bawah Heart yang telah ia sentuh setiap hari selama setengah abad — dan untuk pertama kalinya, Wren melihat Durn tua itu terlihat tua.
 
 "Aku perlu waktu," kata Gren akhirnya, dan berjalan keluar dari perpustakaan, dengan punggung yang membungkuk seperti membawa beban yang baru saja ia temukan.
 
 Corin menatap kepergiannya, lalu menatap Verak. "Dan apa yang akan kau lakukan sekarang?" tanyanya. "Kau berkata bahwa kau kembali untuk membantu. Tapi apa yang bisa kau lakukan untuk memperbaiki kesalahan rasmu?"
 
-Verak menatapnya lama. *"Aku bisa melakukan satu hal,"* katanya. *"Aku bisa membuka pintu itu — cukup untuk membiarkan sesuatu yang mengetuk masuk — dan kemudian menguncinya dari sisi luar, dengan kunci yang tidak bisa dibuka oleh siapa pun. Tetapi untuk melakukan itu, aku butuh seseorang di sisi dalam yang bisa mendengar."* Ia menatap Wren. *"Kau."*
+Verak menatapnya lama. "Aku bisa melakukan satu hal,"* katanya. *"Rencanaku sejak semula: kita buka celah sempit — cukup untuk aku menyeberang ke sisi luar, tidak lebih — lalu aku pasang kuncinya dari sana, kunci yang tidak bisa dibuka oleh siapa pun. Tetapi selama aku menyeberang, celah itu harus ditahan tetap sempit dari sisi dalam, oleh seseorang yang bisa mendengar iramanya. Aku butuh pendengar itu."* Ia menatap Wren. *"Kau."*
 
 Keheningan menyelimuti perpustakaan itu — dan di dalam Hearth Wren, ketukan itu berdetak, pelan, sabar, seperti sesuatu yang menyetujui.
 
@@ -121,15 +119,15 @@ Wren menatap api. "Aku tidak tahu bahwa aku menduganya," katanya. "Tetapi ketika
 
 Wren menutup matanya dan mendengarkan. Ketukan itu masih ada — pelan, sabar, teratur — tetapi sekarang, setelah mengetahui kebenarannya, ia bisa mendengar sesuatu yang baru di dalam iramanya. Sesuatu yang tidak pernah ia dengar sebelumnya.
 
-"Ketukan itu sedang mencoba meniru," bisik Wren. "Ketukan itu bukan irama yang alami. Ia sedang meniru sesuatu — sesuatu yang hidup, sesuatu yang sedang belajar berbicara dalam bahasa sistem. Dan ia sedang belajar dengan cara mendengarkan kita." Ia menatap Corin. "Ketukan itu tahu kita mendengarnya. Dan ketukan itu sedang belajar dariku."
+"Ada sesuatu yang sedang meniru ketukan itu," bisik Wren. "Di bawah irama yang teratur itu ada irama kedua yang tidak alami — sesuatu yang hidup, yang sedang belajar berbicara dalam bahasa sistem dengan meniru ketukan itu, dan yang belajar dengan cara mendengarkan kita." Ia menatap Corin. "Sesuatu itu tahu kita mendengarnya. Dan sesuatu itu sedang belajar dariku."
 
-Di dalam Hearth Wren, untuk pertama kalinya sejak ia mendengar ketukan itu, sesuatu yang mirip dengan rasa ngeri mulai terbentuk — karena ia menyadari bahwa selama tiga minggu, ia telah menjadi telinga bagi sesuatu yang tidak seharusnya masuk, dan bahwa sesuatu itu telah mendengarkannya kembali.
+Di dalam Hearth Wren, untuk pertama kalinya sejak ia mendengar ketukan itu, sesuatu yang mirip dengan rasa ngeri mulai terbentuk — karena ia menyadari bahwa sejak ketukan itu mengeras beberapa minggu lalu, ia telah menjadi telinga bagi sesuatu yang tidak seharusnya masuk, dan bahwa sesuatu itu telah mendengarkannya kembali.
 
 ---
 
 "Jadi kau akan melakukannya?" tanya Nira, dari sisi lain api. "Kau akan membantunya membuka pintu itu?"
 
-Wren menatapnya. "Aku tidak tahu," katanya jujur. "Tiga minggu yang lalu, aku hanya seorang Hearthkin yang levelnya naik tanpa sebab. Sekarang aku berdiri di depan pintu yang tidak boleh dibuka, dan seseorang berkata bahwa aku adalah kunci yang hidup. Aku tidak tahu apa yang harus kupercayai."
+Wren menatapnya. "Aku tidak tahu," katanya jujur. "Beberapa minggu yang lalu, aku hanya seorang Hearthkin yang levelnya naik tanpa sebab. Sekarang aku berdiri di depan pintu yang tidak boleh dibuka, dan seseorang berkata bahwa aku adalah kunci yang hidup. Aku tidak tahu apa yang harus kupercayai."
 
 "Kau tidak harus memutuskan semuanya malam ini," kata Nira. "Kau hanya harus memutuskan satu hal: apakah kau akan mendengarkan sampai akhir, atau berhenti di tengah jalan."
 

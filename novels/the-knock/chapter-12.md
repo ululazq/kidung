@@ -23,11 +23,11 @@ Mereka duduk di tepi alun-alun, di bawah cahaya bintang, dan Osha mulai berbicar
 
 "Kau bisa mendengar ketukan itu," bisik Wren.
 
-"Sejak aku berusia tujuh tahun," kata Osha. "Aku mendengarnya sepanjang hidupku, sama seperti kau. Dan tiga puluh tahun yang lalu, ketika aku berusia tiga puluh tahun, aku melakukan perjalanan ke utara — ke kota ini, ke jalan yang tidak ada di peta — untuk mencari tahu apa yang sedang kudengar. Di sinilah aku bertemu dengannya."
+"Getarannya, sejak aku berusia tujuh tahun," kata Osha. "Tetapi tidak seperti kau, Wren — dan tidak seperti Sani. Getaranku tidak pernah mengeras menjadi ketukan yang jelas; ia datang samar, lalu terputus bertahun-tahun, lalu kembali samar. Aku pendengar generasi sebelumnya yang tidak pernah benar-benar mendengar. Tiga puluh tahun yang lalu, ketika aku berusia tiga puluh tahun, aku menemani Sani ke utara — ke kota ini, ke jalan yang tidak ada di peta — karena ia mendengar dengan jelas apa yang hanya kurasakan sebagai getaran."
 
 "Siapa?"
 
-"Perempuan yang kepingannya kuberikan kepadamu." Osha menatap kepingan perunggu di tangan Wren. "Namanya Sani. Ia adalah Hearthkin yang paling tajam yang pernah kukenal — lebih tajam dariku, lebih tajam dari siapa pun. Ia bisa mendengar ketukan itu dengan jelas sejak ia berusia lima tahun. Dan ketika kami sampai di kota ini, ia bisa mendengar sesuatu yang tidak bisa kudengar: ia bisa mendengar bahwa ketukan itu bukan satu suara."
+"Perempuan yang kepingannya kutitipkan kepadamu." Osha menatap kepingan perunggu di tangan Wren. "Namanya Sani. Ia adalah pendengar jelas generasiku — Hearthkin yang paling tajam yang pernah kukenal, lebih tajam dari siapa pun. Getarannya mengeras menjadi ketukan yang jelas ketika ia dewasa, sama seperti ketukanmu mengeras beberapa minggu lalu. Dan ketika kami sampai di kota ini, ia bisa mendengar sesuatu yang tidak bisa kudengar: ia bisa mendengar bahwa di sisi lain pintu itu ada lebih dari satu hal."
 
 Wren mengerutkan dahi. "Bukan satu suara?"
 
@@ -35,7 +35,7 @@ Wren mengerutkan dahi. "Bukan satu suara?"
 
 "Sani mendengar dua hal," bisik Wren. "Dua hal di sisi lain pintu itu."
 
-"Dan ia memilih untuk pergi ke sana." Osha menatapnya. "Ia berkata bahwa ada sesuatu yang perlu diselesaikan di sisi yang salah dari pintu itu — sesuatu yang tidak bisa diselesaikan dari sisi dalam. Dan ia pergi, dengan kepingan ini, dan ia tidak pernah kembali."
+"Dan ia memilih untuk pergi ke sana." Osha menatapnya. "Ia berkata bahwa ada sesuatu yang perlu diselesaikan di sisi yang salah dari pintu itu — sesuatu yang tidak bisa diselesaikan dari sisi dalam. Sebelum menyeberang, ia menitipkan kepingan ini kepadaku: 'Simpan ini, Osha. Berikan kepada yang mendengar berikutnya.' Lalu ia pergi, dan aku pulang sendirian. Ia tidak pernah kembali."
 
 "Verak berkata bahwa Sani pergi untuk membantu menahan pintu itu dari sisi luar," kata Wren.
 
@@ -81,7 +81,7 @@ Verak menatap Osha lama — dan untuk sesaat, Wren melihat sesuatu yang mirip ke
 
 "Mengapa ia memilih untuk tinggal?"
 
-*"Karena ia berkata bahwa di sisi yang salah dari pintu itu, ia akhirnya bisa mendengar dengan jelas,"* kata Verak. *"Tanpa sistem. Tanpa level. Tanpa kebisingan dari seribu Hearth yang mendengarkan secara bersamaan. Ia berkata bahwa di sana, ketukan itu bukan lagi misteri — tetapi sebuah bahasa. Dan ia berkata bahwa ketika telinganya cukup tajam, ia akan mengirim pesan ke sisi dalam — kepada orang yang akan datang setelahnya."* Ia menatap kepingan perunggu di tangan Wren. *"Dan aku percaya bahwa kepingan itu adalah pesannya."*
+*"Karena ia berkata bahwa di sisi yang salah dari pintu itu, ia akhirnya bisa mendengar dengan jelas,"* kata Verak. *"Tanpa sistem. Tanpa level. Tanpa kebisingan dari seribu Hearth yang mendengarkan secara bersamaan. Ia berkata bahwa di sana, ketukan itu bukan lagi misteri — tetapi sebuah bahasa."* Ia menatap kepingan perunggu di tangan Wren. *"Dan pesannya untuk yang datang setelahnya sudah ia titipkan sebelum menyeberang — kepada Osha, untuk diberikan kepadamu. Kepingan itu."*
 
 Wren menatap kepingan itu. Di dalam Hearth-nya, ketukan itu berdetak — pelan, sabar, teratur — dan untuk sesaat, ia merasa bahwa ia bisa mendengar, di balik irama itu, sesuatu yang hampir seperti suara seorang perempuan yang sedang berbicara.
 
@@ -99,9 +99,11 @@ Ia menatap gerbang itu lama.
 
 "Tetapi tidak ada seorang pun yang bertanya apa yang kuinginkan."
 
-Keheningan yang panjang. Ketukan itu berhenti — dan kemudian, di dalam Hearth-nya, suara yang ia kenal itu datang lagi, pelan dan hati-hati:
+Keheningan yang panjang. Ketukan itu berhenti — dan kemudian, di dalam Hearth-nya, suara yang ia kenal itu datang lagi, pelan dan hati-hati, meniru irama ketukan itu seperti yang telah dilakukannya di malam-malam sebelumnya:
 
 *"Apa... yang... kau inginkan?"*
+
+Wren kini cukup jernih untuk membedakannya, walau belum bisa membuktikannya: ketukan itu sendiri tidak pernah bertanya, tidak pernah membujuk, tidak pernah meminta dibuka. Yang bertanya adalah sesuatu lain — sesuatu yang telah belajar meniru irama ketukan itu untuk berbicara, dan untuk membujuk.
 
 Wren menatap gerbang itu. Dan untuk pertama kalinya dalam hidupnya, ia mengucapkan jawaban yang telah ia simpan selama dua puluh tahun, tanpa pernah tahu bahwa ia menyimpannya:
 
@@ -121,7 +123,7 @@ Ia kembali ke rumah tempat mereka berkemah dengan langkah yang pelan, dan menemu
 
 Mereka tidak bertanya apa yang telah ia dengar di gerbang itu. Mereka hanya menatapnya — menunggu, seperti orang-orang yang telah belajar bahwa beberapa cerita hanya bisa diceritakan ketika pemiliknya siap.
 
-Wren duduk di dekat api dan menatap api itu untuk waktu yang lama. "Kau tahu," katanya akhirnya, "selama dua puluh tahun, aku berpikir bahwa ada sesuatu yang salah denganku. Aku mendengar sesuatu yang tidak bisa didengar siapa pun. Aku merasakan sesuatu yang tidak bisa dirasakan siapa pun. Aku pikir aku gila — atau bahwa aku dikutuk, atau bahwa ada sesuatu yang rusak di dalam diriku." Ia menatap mereka. "Sekarang aku tahu bahwa tidak ada yang rusak. Aku hanya berbeda. Aku adalah antena — dan antena tidak pernah salah. Ia hanya mendengar apa yang ia dengar."
+Wren duduk di dekat api dan menatap api itu untuk waktu yang lama. "Kau tahu," katanya akhirnya, "selama dua puluh tahun, aku berpikir bahwa ada sesuatu yang salah denganku. Aku merasakan getaran yang tidak bisa dirasakan siapa pun — dan beberapa minggu ini getaran itu menjadi ketukan yang tidak bisa didengar siapa pun selain aku. Aku pikir aku gila — atau bahwa aku dikutuk, atau bahwa ada sesuatu yang rusak di dalam diriku." Ia menatap mereka. "Sekarang aku tahu bahwa tidak ada yang rusak. Aku hanya berbeda. Aku adalah antena — dan antena tidak pernah salah. Ia hanya mendengar apa yang ia dengar."
 
 "Dan itu menakutkan," kata Gren, "bukan karena kau berbeda. Tetapi karena akhirnya, kau tahu mengapa kau berbeda."
 

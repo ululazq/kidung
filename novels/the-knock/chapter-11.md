@@ -3,9 +3,9 @@ title: "Bab 11: The Antenna"
 chapter: 11
 ---
 
-Pada malam keenam di kota yang sunyi itu, Wren naik level lagi — dan kali ini, ia merasakannya dengan cara yang berbeda.
+Dua malam kemudian — pada malam keenam di kota yang sunyi itu, Wren naik level lagi — dan kali ini, ia merasakannya dengan cara yang berbeda.
 
-Ia sedang duduk di tepi alun-alun, dengan kepingan perunggu di pangkuannya, ketika denyut itu datang — bukan seperti lonceng, tetapi seperti ombak, yang merambat melalui Hearth-nya dari bawah ke atas: Gold 35. Tiga level dalam sepuluh hari. Lompatan yang belum pernah terjadi dalam sejarah Hearthkin mana pun.
+Ia sedang duduk di tepi alun-alun, dengan kepingan perunggu di pangkuannya, ketika denyut itu datang — bukan seperti lonceng, tetapi seperti ombak, yang merambat melalui Hearth-nya dari bawah ke atas: Gold 35. Lompatan tiga level sekaligus dari Gold 32, lebih dari sepuluh hari setelah lompatan sebelumnya di jalan Vael. Lompatan yang belum pernah terjadi dalam sejarah Hearthkin mana pun.
 
 Wren merasakan denyut itu menjalar melalui tubuhnya, dan untuk sesaat, ia merasakan sesuatu yang aneh: seolah-olah seluruh kota itu ikut berdenyut bersamanya — seolah-olah gerbang itu, dan perpustakaan di bawahnya, dan jalan Vael yang tersembunyi, semuanya sedang bernapas dengan irama yang sama dengan Hearth-nya.
 
@@ -39,7 +39,7 @@ Malam itu, Wren menemui Gren.
 
 Durn tua itu sedang duduk di dekat api, dengan tangan yang menempel pada batu lantai, seperti sedang berbicara dengan kota itu sendiri. Ketika Wren duduk di sampingnya, Gren tidak menoleh — tetapi ia berkata, dengan suaranya yang dalam: "Kau naik level lagi."
 
-"Aku Gold 35 sekarang," kata Wren. "Tiga level dalam sepuluh hari."
+"Aku Gold 35 sekarang," kata Wren. "Tiga level sekaligus."
 
 "Mesin di bawah Heart akan merasakannya," kata Gren. "Ia akan menyesuaikan dirinya — denyutnya akan berubah, iramanya akan menyesuaikan dengan kekuatan barumu. Aku bisa merasakannya bahkan dari sini, melalui tanah ini." Ia menatap Wren. "Kau menjadi lebih kuat, anak muda. Tetapi kekuatan yang datang terlalu cepat selalu punya harga."
 
@@ -67,7 +67,7 @@ Gren menatapnya, dan untuk pertama kalinya, sesuatu yang mirip senyum melintas d
 
 Keesokan paginya, Wren naik level lagi.
 
-Ia sedang duduk di tepi gerbang, mencoba memahami apa yang sedang terjadi pada dirinya, ketika denyut itu datang — bukan seperti ombak, tetapi seperti ledakan: Gold 38. Tiga level dalam satu malam. Wren terhuyung, dan untuk sesaat, dunia di sekelilingnya berputar.
+Ia sedang duduk di tepi gerbang, mencoba memahami apa yang sedang terjadi pada dirinya, ketika denyut itu datang — bukan seperti ombak, tetapi seperti ledakan: Gold 38. Tiga level lagi dalam satu lompatan, hanya semalam setelah Gold 35. Wren terhuyung, dan untuk sesaat, dunia di sekelilingnya berputar.
 
 Dan kemudian, ia mendengarnya.
 
@@ -85,13 +85,13 @@ Keheningan yang panjang. Dan kemudian, irama itu datang lagi — lebih jelas sek
 
 *"Karena... kau... mendengar. Dan karena... kau... tidak takut... untuk mendengarkan."*
 
-Wren merasakan sesuatu yang aneh di dalam dirinya — bukan ketakutan, tetapi sesuatu yang lebih rumit. Sesuatu yang seperti... pengakuan. Selama dua puluh tahun, ia telah mendengarkan ketukan itu tanpa henti, tanpa tahu apa itu, tanpa tahu mengapa. Dan sekarang, untuk pertama kalinya, sesuatu di sisi lain pintu itu sedang berbicara kepadanya — dan ia tahu bahwa ia telah didengar.
+Wren merasakan sesuatu yang aneh di dalam dirinya — bukan ketakutan, tetapi sesuatu yang lebih rumit. Sesuatu yang seperti... pengakuan. Selama dua puluh tahun, ia hanya merasakan getaran samar tanpa tahu apa itu, tanpa tahu mengapa; baru beberapa minggu ini getaran itu mengeras menjadi ketukan yang jelas. Dan sekarang, sesuatu di sisi lain pintu itu sedang berbicara kepadanya dengan meniru irama ketukan itu — dan ia tahu bahwa ia telah didengar.
 
 "Kau salah," bisik Wren. "Aku takut. Aku takut sepanjang waktu."
 
 *"Ketakutan... bukan... alasan... untuk berhenti mendengarkan,"* datang irama itu. *"Itulah... mengapa... kau... adalah... antena. Dan antena... tidak memilih... apa yang... ia dengar. Ia hanya... mendengar."*
 
-Dan kemudian, irama itu menghilang — dan Wren duduk di tepi gerbang itu dengan jantung yang berdebar, dengan level yang naik tiga kali dalam satu malam, dengan pemahaman baru yang berat di dalam dadanya.
+Dan kemudian, irama itu menghilang — dan Wren duduk di tepi gerbang itu dengan jantung yang berdebar, dengan level yang naik tiga tingkat dalam satu lompatan semalam, dengan pemahaman baru yang berat di dalam dadanya.
 
 Ia adalah antena. Dan antena tidak memilih apa yang ia dengar.
 
