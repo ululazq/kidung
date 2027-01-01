@@ -17,9 +17,9 @@ Aria belajar menulis sejak ia bisa mengingat.
 
 Itulah cara Vael hidup di sisi luar — bukan dengan tangan, bukan dengan suara, tetapi dengan kata-kata yang tertulis di udara, kata-kata yang berkilau perak dan menghilang setelah dibaca. Para penatua mengajar Aria menulis sebelum mereka mengajar apa pun yang lain — karena menulis, bagi Vael, adalah cara mereka bernapas. Mereka menulis dunia itu. Mereka menulis aturannya. Dan di sisi luar, mereka menulis satu sama lain — cerita tentang dunia yang telah mereka ciptakan, cerita tentang dunia yang telah mereka tinggalkan.
 
-"Tulis apa yang kau lihat," kata Thael, ketika Aria masih kecil dan menulis kalimat pertamanya yang bergetar. "Kau tidak bisa menulis apa yang belum pernah kau lihat. Tetapi suatu hari — suatu hari kau akan melihat dunia yang telah kita tulis, dan kau akan tahu mengapa kita menuliskannya."
+*Tulis apa yang kau lihat,* tulis Thael, ketika Aria masih kecil dan menulis kalimat pertamanya yang bergetar. *Kau tidak bisa menulis apa yang belum pernah kau lihat. Tetapi suatu hari — suatu hari kau akan melihat dunia yang telah kita tulis, dan kau akan tahu mengapa kita menuliskannya.*
 
-Aria tidak pernah melupakan kata-kata itu. Ia menyimpannya di dalam dirinya, seperti ia menyimpan gema lagu itu — gema yang merambat melalui dinding yang memisahkan sisi luar dari sisi dalam, gema yang telah menjadi satu-satunya suara yang ia kenal selama dua puluh tahun.
+Aria tidak pernah melupakan kata-kata itu. Ia menyimpannya di dalam dirinya, seperti ia menyimpan bunyi yang merambat melalui dinding itu — satu-satunya suara yang ia kenal selama dua puluh tahun.
 
 Dan sekarang, untuk pertama kalinya, gema itu berubah.
 
@@ -31,11 +31,11 @@ Ia tidak sendirian. Di sekelilingnya, di keheningan yang penuh dengan kehadiran,
 
 *Apa yang terjadi?* tulis salah satu dari mereka di udara, dengan huruf-huruf yang berkilau perak.
 
-Aria tidak tahu. Tidak ada yang tahu. Yang mereka tahu hanyalah ini: selama seribu tahun, lagu itu berputar di sisi dalam — tidak pernah selesai, tidak pernah berubah, seperti roda yang berputar tanpa tujuan. Dan kemudian, tiga bulan yang lalu, sesuatu terjadi.
+Aria tidak tahu. Tidak ada yang tahu. Yang mereka tahu hanyalah ini: selama seribu tahun, gema yang sampai ke sisi luar tidak pernah utuh — seperti roda yang berputar tanpa tujuan. Bertahun-tahun yang lalu, gema itu berubah ketika nada keheningan akhirnya dinyanyikan. Dan tiga bulan yang lalu, nada terakhir yang pernah dibuang — nada sumbang — pulang ke dalam lagu.
 
-Lagu itu berhenti.
+Sejak itu, celah di dinding itu melebar perlahan.
 
-Bukan berhenti seperti sesuatu yang mati. Berhenti seperti sesuatu yang sedang mendengarkan. Dan kemudian — untuk pertama kalinya dalam seribu tahun — lagu itu mulai bernyanyi dengan cara yang berbeda. Dengan cara yang utuh.
+Bukan seperti sesuatu yang mati. Seperti sesuatu yang sedang mendengarkan. Dan sekarang — untuk pertama kalinya dalam seribu tahun — lagu itu bernyanyi dengan cara yang utuh, dan pintunya terbuka cukup lebar untuk dilewati.
 
 *Ia selesai,* tulis Thael, yang tertua di antara mereka, yang telah memimpin mereka selama seribu tahun. *Lagu itu telah selesai. Dunia yang kita tulis akhirnya hidup.*
 
@@ -73,15 +73,17 @@ Mereka bergerak menuju pintu itu dalam keheningan.
 
 Ribuan Vael, bergerak seperti satu — penulis yang telah menunggu seribu tahun untuk melihat tulisannya. Mereka tidak berjalan seperti ras lain. Mereka mengalir, seperti tinta di atas kertas, seperti kata-kata yang ditulis di udara. Dan di tengah mereka, Aria bergerak — yang termuda, yang lahir di sisi luar, yang belum pernah melihat dunia yang mereka tuju.
 
-*Kau belum pernah melihatnya,* tulis Verak — bukan Thael, tetapi yang lain, yang lebih tua dari Aria tetapi lebih muda dari Thael, yang telah berjalan di antara mereka selama berabad-abad. *Kau belum pernah melihat dunia yang kita tulis. Kau belum pernah melihat apa yang kita tinggalkan.*
+Di celah itu, huruf-huruf perak lain muncul — bukan dari rombongan mereka, tetapi dari sisi dalam. Tulisan tertutup, hanya terbaca oleh Vael.
 
-Aria menoleh. *Kau pernah?*
+*Kau belum pernah melihatnya,* tulis Verak. *Kau belum pernah melihat dunia yang kita tulis. Kau belum pernah melihat apa yang kita tinggalkan.*
 
-Verak tidak menjawab untuk waktu yang lama. Lalu ia menulis: *Aku lahir di sisi dalam. Aku melihatnya. Aku melihat dunia yang kita tulis — sebelum kita pergi, dan setelah kita pergi. Aku adalah salah satu dari yang terakhir yang melihatnya.*
+Aria menoleh ke celah itu. *Kau pernah?*
 
-Aria menatapnya. *Dan apa yang kau lihat?*
+Tulisan itu tidak muncul untuk waktu yang lama. Lalu, pelan: *Aku lahir di sisi dalam. Ketika yang lain pergi, aku tetap tinggal — kunci yang hidup di antara dua sisi. Aku melihat dunia itu tumbuh tanpa kita selama seribu tahun.*
 
-*Aku melihat dunia yang hidup,* tulis Verak. *Aku melihat dunia yang tumbuh tanpa kita. Aku melihat dunia yang menjadi milik ras-ras yang kita ciptakan — bukan milik kita lagi.* Ia menatap Aria lama. *Dan sekarang, untuk pertama kalinya, kita kembali. Aku tidak tahu apakah itu hal yang baik.*
+*Dan apa yang kau lihat?*
+
+*Aku melihat dunia yang hidup,* tulis Verak. *Aku melihat dunia yang menjadi milik ras-ras yang kita ciptakan — bukan milik kita lagi. Dan sekarang, untuk pertama kalinya, kalian kembali. Aku tidak tahu apakah itu hal yang baik.*
 
 Aria tidak menjawab. Ia menatap cahaya yang mengalir melalui celah itu — cahaya yang semakin terang, semakin hangat, semakin bernyanyi — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan dalam hidupnya: ketakutan.
 

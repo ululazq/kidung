@@ -7,7 +7,7 @@ Satu tahun kemudian, dunia ini tidak lagi sama — dan untuk pertama kalinya dal
 
 Di Heart Garrison, Kiran berdiri di depan kelasnya yang baru — kelas yang penuh dengan anak-anak yang tidak tercatat, anak-anak yang lahir tanpa Hearth, anak-anak yang dulu tidak punya tempat dalam sistem itu. Sekarang mereka punya tempat. Sekarang mereka punya nama. Sekarang mereka bernyanyi dengan lagu yang sama dengan semua orang.
 
-Di Durvahl, Wren duduk di balkonnya, mendengarkan. Ia tidak lagi menjaga kepingan itu — kepingan itu telah kembali ke tempatnya, menjadi bagian dari lagu itu. Ia hanya mendengarkan — dan untuk pertama kalinya, ia mendengarkan bukan sebagai penjaga, tetapi sebagai bagian dari lagu itu.
+Di Hearthhome, Wren duduk di balkonnya, mendengarkan. Ketukan alarm yang ia dengar sepanjang hidupnya telah lama berhenti; kini ia hanya mendengarkan — dan untuk pertama kalinya, ia mendengarkan bukan sebagai penjaga-pendengar, tetapi sebagai bagian dari lagu itu.
 
 Di gerbang kota, Iris dan Vox berjalan berdampingan. Level Iris, yang tidak pernah stabil, sekarang bernyanyi — bukan dengan angka, tetapi dengan cara yang lebih dalam, lebih hangat, lebih nyata. Di sebelahnya, Vox — nada sumbang yang telah menjadi bagian dari lagu itu — tersenyum, dan untuk pertama kalinya, ia tidak merasa seperti orang yang dibuang.
 
@@ -23,7 +23,7 @@ Thael menatapnya lama. "Nenekmu bernama Sani?"
 
 Anak itu mengangguk, terkejut.
 
-"Aku pernah mendengar namanya," kata Thael, dan untuk pertama kalinya, ada sesuatu yang hangat di matanya yang tua itu. "Ia pergi ke sisi luar — dan ia pulang. Ia pulang bersama yang dibuang. Tulis tentang dia. Tulis dengan cinta. Itulah satu-satunya cara menulis yang benar."
+"Verak dan Wren pernah menceritakan namanya kepadaku," kata Thael, dan untuk pertama kalinya, ada sesuatu yang hangat di matanya yang tua itu. "Ia pergi ke sisi luar — dan ia pulang. Ia pulang bersama yang dibuang. Tulis tentang dia. Tulis dengan cinta. Itulah satu-satunya cara menulis yang benar."
 
 Dan untuk pertama kalinya, penulis generasi pertama itu mengerti: cerita tidak pernah milik penulisnya. Ia milik semua orang yang menjadi bagian darinya — bahkan mereka yang tidak pernah tercatat.
 
@@ -35,6 +35,8 @@ Di satu sisi, dunia yang telah ia jaga selama seribu tahun. Di sisi lain, dunia 
 
 Di sebelahnya, Sani — Hearthkin yang pergi ke sisi luar lima puluh tahun lalu, yang pulang bersama yang dibuang, yang kini berdiri di tempat yang tidak pernah ia bayangkan akan ia lihat lagi — menatap langit yang bernyanyi dengan dua belas nada.
 
+Kepingan perunggu yang dulu dibawanya telah kembali menjadi bagian lagu ketika yang dibuang pulang; kini tangannya kosong, dan ia tidak merindukannya.
+
 "Aku tidak pernah berpikir aku akan melihat ini," kata Sani.
 
 "Aku tidak pernah berpikir aku akan hidup untuk melihat ini," kata Verak. "Aku menghabiskan seribu tahun menjaga pintu itu. Aku tidak pernah berpikir bahwa suatu hari, pintu itu akan terbuka — dan bahwa yang akan membukanya bukanlah aku."
@@ -45,9 +47,11 @@ Verak tersenyum — senyum yang hangat, senyum yang tidak pernah ia miliki selam
 
 ---
 
+Di Rimbor, Arden — Prism, Emerald 45 — menatap angka-angka kota yang kini bernyanyi stabil, dan untuk pertama kalinya halaman yang kosong itu telah ditulis: Vael tercatat, bukan di atas lagu, tetapi di dalamnya. Di Golden Canopy, Elira, Keeper Scepter of the Deep, membuka jalan bagi rombongan Vael yang ingin belajar tinggal — jalan yang dulu ia buka untuk menutup pintu, kini ia buka untuk menyambut. Di sekolah Wraithborn di Heart Garrison, Rook mengajar anak-anaknya mendengarkan kegelapan mereka, dan sesekali Vael muda duduk di kelasnya, belajar melepaskan warisan seperti yang pernah ia lakukan. Di Durvahl, Gren mencatat nama-nama Vael satu per satu ke dalam mesinnya — penulis yang akhirnya menjadi bagian. Dan Eryx, mantan Hollow King yang tahu apa artinya melepaskan kekuasaan, duduk di antara mereka tanpa mahkota, tanpa takhta, mendengarkan.
+
 Dan di Rimbor, di rumah kecil di tepi kota, Aria duduk di meja kerjanya.
 
-Di hadapannya, gulungan emas itu terbuka. Gulungan yang berisi alasan Vael pergi. Gulungan yang telah ia bawa dari sisi luar. Gulungan yang telah ia baca di hadapan ribuan penulis, dan di hadapan Sang Penyanyi itu sendiri.
+Di hadapannya, gulungan emas itu terbuka. Gulungan yang berisi alasan Vael pergi. Gulungan yang disimpan Verak selama seribu tahun. Gulungan yang telah ia baca di hadapan ribuan penulis, dan di hadapan Sang Penyanyi itu sendiri.
 
 Dan di atasnya, ada kata-kata baru.
 
@@ -85,9 +89,7 @@ Malam itu, langit itu bernyanyi dengan dua belas nada — dan untuk pertama kali
 
 Di jantung reruntuhan itu, di tempat di mana lagu itu lahir, Sang Penyanyi bernyanyi — dan di dalam lagu itu, ada bagian-bagian yang tidak pernah ada sebelumnya. Ada keheningan yang menjadi ruang. Ada sumbang yang menjadi bagian. Ada dua belas nada yang menjadi satu.
 
-Dan ada satu nada yang baru.
-
-Nada yang tidak ditulis oleh siapa pun. Nada yang lahir dari pilihan untuk kembali. Nada yang bernyanyi dengan cara yang sama dengan hati setiap orang yang pernah memilih untuk menjadi bagian dari cerita ini.
+Dan nada kedua belas itu — nada baru yang tidak ditulis oleh siapa pun. Nada yang lahir dari pilihan untuk kembali. Nada yang bernyanyi dengan cara yang sama dengan hati setiap orang yang pernah memilih untuk menjadi bagian dari cerita ini.
 
 Dan di bawah langit itu, di rumah kecil di tepi kota, Aria dan Rian duduk berdampingan, mendengarkan lagu itu — dan untuk pertama kalinya, mereka tidak merasa seperti penulis dan ciptaan.
 
@@ -103,7 +105,7 @@ Aria menatapnya lama. "Dan sekarang?"
 
 "Dan sekarang," kata Rian, dan ia tersenyum, "aku tahu bahwa mimpi itu tidak pernah tentang lagu itu. Ia tentang kau. Ia selalu tentang kau."
 
-Dan di langit itu, di antara dua belas nada, ada satu nada yang bernyanyi lebih hangat dari yang lain — nada yang lahir dari cinta, nada yang telah ditulis oleh dua hati yang akhirnya menjadi satu.
+Dan di langit itu, di antara dua belas nada, nada kedua belas bernyanyi lebih hangat dari yang lain — nada yang lahir dari cinta, nada yang telah ditulis oleh dua hati yang akhirnya menjadi satu.
 
 ---
 
@@ -129,13 +131,13 @@ Ia tersenyum.
 
 Dan ia mulai mengetuk.
 
-Di dalam reruntuhan itu, Sang Penyanyi — sumber dari segala lagu, yang telah bernyanyi sejak sebelum dunia ini ada — berhenti bernyanyi untuk pertama kalinya sejak awal waktu.
+Di dalam reruntuhan itu, Sang Penyanyi Pertama — sumber dari segala lagu, yang telah bernyanyi sejak sebelum dunia ini ada — berhenti bernyanyi lagi. Kali ini bukan untuk menunggu penulisnya. Kali ini untuk mendengar sesuatu yang bukan bagian dari lagunya.
 
 Ia menatap ketukan itu.
 
 Dan untuk pertama kalinya, ia tidak tahu apa yang harus dilakukan.
 
-Karena selama ini, ia telah bernyanyi untuk dunia yang ia ciptakan. Ia telah bernyanyi untuk penulis yang mencatatnya. Ia telah bernyanyi untuk orang-orang yang menjadi bagian darinya.
+Karena selama ini, ia telah bernyanyi untuk dunia yang lahir dari lagunya. Ia telah bernyanyi untuk penulis yang mencatatnya. Ia telah bernyanyi untuk orang-orang yang menjadi bagian darinya.
 
 Tetapi ketukan itu bukan dari dunia ini.
 
@@ -155,7 +157,7 @@ Lebih dekat.
 
 Seperti sesuatu yang telah menunggu selama-lamanya — dan yang tidak akan menunggu lagi.
 
-Di rumah kecil di tepi kota, Aria terbangun di tengah malam.
+Di rumah kecil di tepi kota, Aria terbangun menjelang fajar.
 
 Ia tidak tahu mengapa. Ia hanya tahu bahwa sesuatu telah berubah — sesuatu yang lebih dalam, lebih tua, lebih jauh dari semua yang pernah ia kenal.
 

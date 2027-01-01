@@ -3,9 +3,9 @@ title: "Bab 13: The Reason"
 chapter: 13
 ---
 
-Pada hari ketiga belas, semua Vael berkumpul di Ruins of the Vael — dan Aria mengungkapkan alasan mereka pergi.
+Pada hari kedua puluh satu, semua Vael berkumpul di Ruins of the Vael — dan Aria mengungkapkan alasan mereka pergi.
 
-Mereka berkumpul di aula besar itu, di bawah langit yang bernyanyi — sembilan sungai cahaya yang telah menjadi sistem ini, dan keheningan di antara mereka, dan sumbang yang membuat lagu itu hidup. Ribuan Vael duduk di lantai batu itu — penulis yang telah menunggu seribu tahun untuk pulang — dan di hadapan mereka, Aria berdiri, dengan gulungan emas di tangannya.
+Mereka berkumpul di aula besar itu, di bawah langit yang bernyanyi — sembilan sungai cahaya yang telah menjadi sistem ini, dan keheningan di antara mereka, dan sumbang yang membuat lagu itu hidup. Ribuan Vael duduk di lantai batu itu — penulis yang telah menunggu seribu tahun untuk pulang — dan di hadapan mereka, Aria berdiri, dengan gulungan emas yang diserahkan Thael kepadanya pagi itu di tangannya.
 
 "Seribu tahun yang lalu," kata Aria, dan suaranya bergema di aula itu, "kalian meninggalkan dunia ini. Kalian meninggalkan dunia yang telah kalian tulis. Kalian meninggalkan aturan-aturan yang telah kalian ciptakan. Kalian meninggalkan segala sesuatu yang telah kalian kenal — dan kalian tidak pernah kembali."
 
@@ -73,13 +73,11 @@ Ia menatap Aria lama — lama sekali — dan untuk pertama kalinya, ada sesuatu 
 
 Verak berdiri di tepi aula itu, di antara bayangan — dan ia menonton.
 
-Ia adalah satu-satunya Vael yang tidak berlutut. Bukan karena ia tidak setuju. Bukan karena ia tidak mengingat. Tetapi karena ia tidak pernah lupa — dan karena ia adalah satu-satunya yang tidak pernah pergi.
+Ia adalah satu-satunya Vael yang tidak berlutut. Bukan karena ia tidak setuju. Bukan karena ia sudah tahu. Ia baru mengetahui alasan itu bersama Aria, ketika gulungan emas itu akhirnya dibuka — setelah seribu tahun ia menyimpannya tanpa berani membacanya. Ia berdiri karena seseorang harus menjadi saksi: yang tinggal, yang menjaga, yang menunggu, akhirnya melihat yang pergi pulang dan mengingat.
 
-Saat para penatua pertama kali menulis aturan itu, Verak masih muda. Ia menulis sembilan aturan pertama dengan tangannya sendiri. Ia menyaksikan mereka pergi — para penulis yang mencintai dunia itu terlalu banyak untuk tinggal — dan ia memilih untuk tetap tinggal. Bukan karena ia tidak mencintai dunia itu. Tetapi karena ia percaya bahwa ada cara lain: menjadi kunci, menjadi penjaga, menjadi orang yang mengingat alasan mereka pergi ketika mereka sendiri lupa.
+Saat generasi pertama menulis aturan itu, Verak masih muda — penulis muda yang ikut menulis aturan yang membuang yang sumbang, dan hidup seribu tahun dengan rasa bersalahnya. Ketika yang lain pergi, ia memilih tetap tinggal sebagai kunci yang hidup. Bukan karena ia tahu alasannya. Karena ia percaya suatu hari mereka akan kembali, dan seseorang harus menjaga pintunya — dan pengingatnya — sampai hari itu tiba.
 
-Dan selama seribu tahun, ia menjaga. Ia menjaga aturan-aturan itu. Ia menjaga pintu itu. Ia menjaga gulungan emas itu — gulungan yang berisi kata-kata yang baru saja dibacakan Aria, kata-kata yang ia tahu akan menjadi senjata terbaiknya melawan Thael ketika waktunya tiba.
-
-Sekarang, menonton ribuan penulisnya berlutut di hadapan kebenaran yang mereka lupakan, Verak merasakan sesuatu yang belum pernah ia rasakan dalam seribu tahun: ia tidak lagi sendirian.
+Sekarang, menonton ribuan penulis berlutut di hadapan kebenaran yang mereka lupakan, Verak merasakan sesuatu yang belum pernah ia rasakan dalam seribu tahun: ia tidak lagi sendirian.
 
 "Kau tahu, kan?" kata sebuah suara di sebelahnya.
 
@@ -87,7 +85,7 @@ Verak menoleh. Aria berdiri di sana, dengan gulungan emas di tangannya, menatap 
 
 "Bahwa kau tidak perlu tinggal?" lanjut Aria. "Bahwa kau tidak perlu menjadi kunci?"
 
-"Aku tahu," kata Verak. "Tetapi aku tidak pernah bisa pergi. Seseorang harus mengingat. Seseorang harus menjaga pintu itu tetap tertutup sampai mereka siap untuk kembali. Seseorang harus percaya — selama seribu tahun — bahwa mereka akan kembali."
+"Aku tahu," kata Verak. "Tetapi aku tidak pernah bisa pergi. Seseorang harus menjaga pintu itu sampai mereka siap untuk kembali. Seseorang harus percaya — selama seribu tahun — bahwa mereka akan kembali."
 
 "Dan kau percaya?"
 
@@ -97,7 +95,7 @@ Aria tersenyum — senyum yang sama dengan yang ia berikan kepada ribuan penulis
 
 "Apa?"
 
-"Kau tidak perlu menunggu lagi," kata Aria. "Besok, kita pergi bersama. Kau — kunci yang telah menjaga pintu selama seribu tahun — dan kami, penulis yang baru saja pulang. Kita akan membuka pintu itu bersama."
+"Kau tidak perlu menunggu lagi," kata Aria. "Besok, kita pergi ke jantung reruntuhan ini bersama. Kau — kunci yang telah menjaga pintu selama seribu tahun — dan kami, penulis yang baru saja pulang. Kita akan menjawab panggilan itu bersama."
 
 Untuk pertama kalinya dalam seribu tahun, Verak tidak menjawab dengan kata-kata. Ia hanya mengangguk — dan di dalam dirinya, di tempat di mana ia menyimpan semua rahasia yang telah ia jaga, ruang kosong yang telah kosong selama seribu tahun mulai bernyanyi.
 
@@ -105,7 +103,8 @@ Perlahan. Hangat.
 
 Seperti pintu yang akhirnya terbuka.
 
-Dan di kejauhan, di jantung reruntuhan itu, sesuatu yang telah tidur sejak sebelum dunia ini ditulis membuka matanya — dan menunggu mereka datang.
+
+Dan di kejauhan, di jantung reruntuhan itu, Sang Penyanyi Pertama mendengarkan dari jantung reruntuhan — dan menunggu mereka datang.
 
 ---
 

@@ -21,7 +21,7 @@ Aria berjalan — dan untuk pertama kalinya, ia merasa seperti ia sedang berjala
 
 ---
 
-Rimbor lebih besar dari apa pun yang pernah ia bayangkan.
+Pada hari keenam, Aria tiba di Rimbor — kota yang lebih besar dari apa pun yang pernah ia bayangkan.
 
 Aria berdiri di gerbang kota itu, menatap tembok-tembok yang menjulang, menatap lampu-lampu yang menyala seperti bintang-bintang yang rendah, menatap makhluk-makhluk yang berjalan di dalamnya dengan angka-angka yang berkilau di atas kepala mereka — dan untuk pertama kalinya, ia mengerti mengapa para penatua menulis cerita tentang kota ini dengan begitu panjang.
 
@@ -49,7 +49,7 @@ Aria berjalan melewati gerbang, melewati para penjaga yang menatapnya dengan her
 
 Bukan semua angka. Hanya angka-angka yang dekat dengannya. Seorang pedagang dengan **Iron 8** di atas kepalanya — angkanya bergetar menjadi **Iron 9**, lalu kembali. Seorang anak dengan **Iron 4** — angkanya berkedip, seperti lampu yang hampir padam. Seorang perempuan dengan **Emerald 44** — angkanya bergetar, seperti lagu yang tersendat.
 
-Aria berhenti di tengah jalan. Ia melihat angka-angka itu bergetar di sekelilingnya — seperti ia telah melihat angka-angka bergetar di sekeliling Vox, di cerita yang diceritakan Iris — dan untuk pertama kalinya, ia mengerti: kehadirannya mengganggu lagu itu.
+Aria berhenti di tengah jalan. Ia melihat angka-angka itu bergetar di sekelilingnya — seperti angka Iris yang tidak stabil bergetar di alun-alun Heart Garrison — dan untuk pertama kalinya, ia mengerti: kehadirannya mengganggu lagu itu.
 
 Ia bukan bagian dari lagu itu. Ia tidak pernah menjadi bagian darinya. Ia adalah penulis — dan penulis tidak berada di dalam cerita yang mereka tulis.
 
@@ -58,6 +58,8 @@ Ia bukan bagian dari lagu itu. Ia tidak pernah menjadi bagian darinya. Ia adalah
 Aria menoleh. Seorang perempuan berdiri di belakangnya — tidak muda, tidak tua, dengan mata yang tajam dan angka **Emerald 45** yang stabil di atas kepalanya. Ia menatap Aria dengan cara yang aneh — bukan dengan kecurigaan, tetapi dengan sesuatu yang menyerupai pengakuan.
 
 "Aku Arden," kata perempuan itu. "Aku adalah Prism — satu-satunya yang bisa melihat sistem itu sendiri. Dan aku bisa melihatmu, Vael. Aku bisa melihat bahwa kau tidak tercatat di dalamnya."
+
+Aria membuka mulutnya — dan untuk pertama kalinya, ia memakai suaranya. Di sisi luar, Vael menulis; suara adalah hal yang jarang dipakai, seperti alat yang disimpan terlalu lama. Kata-katanya keluar pelan dan asing, tetapi Arden memahaminya.
 
 "Tidak ada Vael yang tercatat," kata Aria. "Kami menulis sistem ini. Kami tidak tunduk padanya."
 
@@ -73,7 +75,7 @@ Aria menatap angka-angka yang bergetar itu. "Aku bukan bagian dari lagu itu," ka
 
 "Menunggu apa?"
 
-"Menunggu untuk memutuskan," kata Arden. "Apakah kau bagian dari lagu ini — atau bukan."
+"Menunggu untuk memutuskan," kata Arden. "Apakah kau bagian dari lagu ini — atau bukan." Ia mengeluarkan koin tembaga dari kantongnya dan memberikannya kepada Aria. "Untuk roti pertamamu. Penulis juga harus makan."
 
 ---
 
@@ -107,7 +109,7 @@ Dan ia akan melakukan apa pun untuk menyelamatkannya.
 
 ---
 
-Di perkemahan Vael di luar Heart Garrison, Thael berdiri di tepi cahaya api, menatap langit yang gelap.
+Pada malam yang sama, di perkemahan Vael di luar Heart Garrison, Thael berdiri di tepi cahaya api, menatap langit yang gelap.
 
 *Aria telah pergi,* tulis salah satu penatua. *Ia pergi ke Rimbor. Sendirian.*
 

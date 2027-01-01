@@ -1,75 +1,75 @@
 # Outline — The Scribes
 
-POV third person terbatas — dari Aria (Vael muda). Penutup busur utama universe Auren.
+POV third person berpusat pada Aria (Vael muda), dengan cutaway terbatas. Penutup busur utama universe Auren. Rentang bab 1–15: 22 hari; bab 16 epilog satu tahun kemudian. Diselaraskan dengan teks pada audit 2027-01-02.
 
 ## Babak I — The Returning (bab 1–4)
 
-**Bab 1 — The Unwritten World**
+**Bab 1 — The Unwritten World** (hari 1)
 **Status**: selesai
-- Sisi luar. Vael mendengar lagu yang selesai — dan mulai kembali. Aria, Vael muda yang lahir di sisi luar, tidak pernah melihat dunia dalam. Ia tidak punya angka, tidak punya Hearth — ia penulis yang belum pernah melihat tulisannya. Rombongan Vael, dipimpin Thael, bergerak menuju pintu.
+- Sisi luar. Nada sumbang telah pulang tiga bulan lalu; lagu utuh dan pintu terbuka. Aria, Vael muda yang lahir di sisi luar, pertama kali melangkah ke dunia dalam. Thael ingin mengambil kembali apa yang mereka tulis; tulisan Verak menyambut dari sisi dalam — Verak adalah kunci yang hidup yang tetap tinggal, bukan bagian rombongan.
 
-**Bab 2 — The Living Key**
+**Bab 2 — The Living Key** (hari 2–3)
 **Status**: selesai
-- Verak bertemu rombongan Vael — konflik generasi: Verak (yang tinggal, melihat dunia diperbaiki) vs Thael (yang ingin mengambil kembali). Aria di antara — ia mendengar dua versi cerita yang sama.
+- Verak menunggu di gerbang Heart Garrison — konflik generasi: Verak (yang tinggal dan melihat dunia diperbaiki) vs Thael (yang ingin mengambil kembali). Order of the Seal menyambut Vael. Aria masuk kota sebelum fajar. Verak menyebut alasan pergi yang ia simpan tanpa pernah membacanya.
 
-**Bab 3 — The Restoration**
+**Bab 3 — The Restoration** (hari 3)
 **Status**: selesai
-- Thael mengumumkan tujuan: memulihkan sistem ke kemurnian — menghapus keheningan dan sumbang yang "merusak" aturan asli. Aria ragu — ia belum pernah melihat apa yang akan "dipulihkan".
+- Thael mengumumkan tujuan: memulihkan sistem ke kemurnian — menghapus keheningan dan sumbang. Kiran dan Iris/Vox membela keduanya. Aria menantang Thael dengan tulisan terbuka. Verak menunjukkan catatan generasi pertama di Ruins of the Vael.
 
-**Bab 4 — The First Step**
+**Bab 4 — The First Step** (hari 4–8)
 **Status**: selesai
-- Aria masuk ke dunia dalam untuk pertama kalinya — semuanya bernyanyi; sistem bereaksi terhadap kehadirannya: angka orang bergetar, "pintu tidak mau menerima penulisnya". Akhir Babak I: Aria berdiri di dunia yang nenek moyangnya tulis.
+- Aria pergi sendiri ke Rimbor (dua hari perjalanan, tiga hari di sana) — langkah pertamanya sebagai dirinya sendiri. Angka-angka bergetar di dekatnya; Arden (Prism, Emerald 45) menjelaskan sistem sedang menunggu untuk memutuskan. Aria pertama kali memakai suaranya. Cutaway: Thael mulai ragu.
 
 ## Babak II — The Living Story (bab 5–8)
 
-**Bab 5 — The Student of the Story**
+**Bab 5 — The Student of the Story** (hari 11)
 **Status**: selesai
-- Aria menjelajah Rimbor — dunia yang diperbaiki; bertemu Rian (murid Kiran di sekolah untuk yang tidak tercatat) — orang pertama yang menyambutnya tanpa takut; awal romance.
+- Kembali ke Heart Garrison; sekolah Kiran untuk yang tidak tercatat; bertemu Rian (Gold 37, anak generasi rekindled, murid Kiran) — orang pertama yang menyambutnya tanpa takut; awal romance.
 
-**Bab 6 — The Song Calls**
+**Bab 6 — The Song Calls** (hari 12–13)
 **Status**: selesai
-- Wren mendengar lagu memanggil penulisnya; Gren — mesin mencoba mencatat Vael dan gagal; Aria melihat sekolah Kiran — dunia yang tidak tercatat, dunia yang telah hidup tanpa penulisnya.
+- Wren mendengar lagu memanggil penulisnya pulang. Aria dan Rian ke Durvahl (satu hari perjalanan); mesin pencatat Gren di Forge mencoba mencatat Aria dan gagal. Malam di Durvahl. Cutaway: Thael merasakan kehilangan.
 
-**Bab 7 — The First Scribes**
+**Bab 7 — The First Scribes** (hari 15)
 **Status**: selesai
-- Verak bercerita — alasan pergi, catatan generasi pertama (disimpan Verak selama seribu tahun); Aria mulai memahami; Rian dan Aria — momen bersama di tepi kota.
+- Verak membawa Aria ke Ruins of the Vael; gulungan emas catatan generasi pertama dibuka — alasan sebenarnya Vael pergi: memberi ruang. Verak mengetahuinya bersama Aria. Rian menunggu di gerbang.
 
-**Bab 8 — The Discarded (midpoint twist)**
+**Bab 8 — The Discarded** (malam hari 16, midpoint twist)
 **Status**: selesai
-- Vael tidak bisa kembali selama seribu tahun karena sistem menolak penulisnya; Vael = The Unheard yang pertama (karma pembuangan nada sumbang di The Unheard); sekarang lagu selesai, sistem memanggil mereka pulang. Thael tahu — dan itulah mengapa ia ingin "memulihkan": ia takut sistem akan memanggil mereka sebagai bagian, bukan penulis.
+- Aria menyerahkan gulungan emas kepada Thael; Thael mengingat dan menangis, lalu mengungkap: sistem menolak penulisnya selama seribu tahun; Vael = The Unheard yang pertama. Thael ingin memulihkan kemurnian karena takut dipanggil sebagai bagian, bukan penulis.
 
 ## Babak III — The Restoration (bab 9–12)
 
-**Bab 9 — The Unwriting**
+**Bab 9 — The Unwriting** (hari 17)
 **Status**: selesai
-- Thael mulai menulis ulang aturan — menghapus keheningan; dunia mulai berubah (angka orang mulai membeku, dunia menuju "kemurnian"); pahlawan bereaksi; Aria di antara dua sisi.
+- Thael tetap menulis ulang aturan — menghapus keheningan dan sumbang; angka membeku di Rimbor, mesin Gren melambat di Durvahl, Wren kehilangan lagu di Hearthhome. Aria gagal melawannya dengan tulisan. Gren berangkat membawa jarum penunjuk.
 
-**Bab 10 — The Choice**
+**Bab 10 — The Choice** (hari 18)
 **Status**: selesai
-- Konfrontasi — semua pahlawan menolak Thael; Aria memilih berdiri di sisi dunia yang diperbaiki; Gren — mesin mencatat Aria (pertama kali dalam sejarah, mesin mencatat Vael).
+- Konfrontasi di Ruins of the Vael; Aria memilih berdiri di sisi dunia yang diperbaiki; para penatua menyeberang ke sisinya; mesin Gren mencatat Aria — dan melalui dia para Vael — pertama kali dalam sejarah. Thael belum bisa memilih.
 
-**Bab 11 — The Separation**
+**Bab 11 — The Separation** (malam hari 19)
 **Status**: selesai
-- Perpisahan — Thael membawa Aria kembali ke sisi luar (atau mencoba); Rian dan Aria — cinta yang tumbuh di antara dua sisi; keputusan Aria: ia harus kembali.
+- Thael menghapus baris pemulihan yang belum selesai, lalu membawa seluruh Vael kecuali Aria dan Verak kembali ke sisi luar untuk berpikir. Dunia mencair. Aria memilih tinggal; Rian di sisinya.
 
-**Bab 12 — The Record**
+**Bab 12 — The Bridge** (hari 20)
 **Status**: selesai
-- Aria menemukan catatan generasi pertama — alasan sebenarnya Vael pergi (memberi ruang pada lagu untuk tumbuh); Verak membantu; ia harus menghentikan Thael — bukan dengan kekuatan, tetapi dengan kebenaran.
+- Aria menjemput Vael pulang dari sisi luar sebagai jembatan. Mereka kembali bukan sebagai penulis, tetapi sebagai bagian. Besok: menjawab panggilan di jantung reruntuhan.
 
 ## Babak IV — The Last Verse (bab 13–16)
 
-**Bab 13 — The Reason (twist kedua)**
+**Bab 13 — The Reason** (hari 21)
 **Status**: selesai
-- Di hadapan semua pahlawan, Aria mengungkap alasan pergi; Thael berguncang — ia ingat, dan ia menangis; konfrontasi emosional; Thael mulai melepaskan.
+- Di hadapan ribuan Vael, Aria membacakan catatan generasi pertama (gulungan diserahkan kembali oleh Thael); para penatua mengingat; Thael melepaskan klaimnya; Verak menjadi saksi yang akhirnya tidak sendirian.
 
-**Bab 14 — The Answer**
+**Bab 14 — The Answer** (hari 22)
 **Status**: selesai
-- Di hadapan Sang Penyanyi; Thael hampir menghapus keheningan; Aria bergabung dengan lagu — bukan sebagai penulis, tetapi sebagai bagian; sistem mencatat Vael (Gren); Thael melepaskan klaimnya; lagu tetap utuh; tidak ada yang dikorbankan.
+- Di hadapan Sang Penyanyi Pertama, Aria menjawab dengan kata-katanya sendiri: Vael kembali untuk menjadi bagian, bukan menguasai. Lagu menjadi dua belas nada. Tidak ada yang dikorbankan.
 
 **Bab 15 — The Scribes**
 **Status**: selesai
-- Setelahnya — Vael tinggal, belajar menjadi bagian dunia; Aria dan Rian — romance selesai; class Aria: Scribe; Verak jembatan penuh.
+- Vael keluar ke alun-alun Heart Garrison dan tinggal, belajar menjadi bagian dunia; romance Aria dan Rian selesai; Verak berhenti menjaga; class Aria tercatat: Scribe, tanpa angka.
 
 **Bab 16 — The Story Continues**
 **Status**: selesai
-- Semua pahlawan universe Auren berkumpul (Arden, Elira, Rook, Gren, Wren, Eryx, Kiran, Iris, Vox, Aria, Rian); lagu yang utuh bernyanyi; penutup busur utama. Hook kecil: di luar sistem, sesuatu mendengar lagu yang selesai — pintu ke universe berikutnya terbuka.
+- Epilog satu tahun kemudian: semua pahlawan universe Auren hadir (Kiran, Wren, Iris, Vox, Arden, Elira, Rook, Gren, Eryx, Sani, Verak, Thael, Aria, Rian); lagu dua belas nada bernyanyi; hook: di balik lagu yang selesai, sesuatu yang lebih tua mulai mengetuk.

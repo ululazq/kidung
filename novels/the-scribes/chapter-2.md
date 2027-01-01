@@ -33,7 +33,7 @@ Dan di antara dua penulis itu — dua generasi, dua versi dari cerita yang sama 
 
 ---
 
-Ordo Penegak datang pada siang hari.
+Order of the Seal datang pada siang hari.
 
 Mereka datang dengan pakaian resmi, dengan senjata yang berkilau, dengan wajah-wajah yang serius — dan untuk sesaat, Aria merasakan ketakutan yang belum pernah ia rasakan sebelumnya. Ia tidak tahu apa yang akan dilakukan makhluk-makhluk ini terhadap penulis yang telah kembali. Ia tidak tahu apakah mereka akan menyerang. Ia tidak tahu apakah mereka akan lari.
 
@@ -105,7 +105,7 @@ Mereka tidak melihatnya. Mereka tidak tahu siapa dia. Mereka hanya berjalan, ber
 
 ---
 
-Di pagi hari, Aria menemui Verak di tepi perkemahan.
+Menjelang pagi, Aria kembali ke perkemahan. Di sana, ia menemui Verak di tepinya.
 
 *Kau harus menghentikan mereka,* tulisnya, dan huruf-huruf itu bergetar. *Kau harus menghentikan Thael. Ia akan menghancurkan dunia ini.*
 
@@ -119,6 +119,6 @@ Verak menatapnya — dan untuk pertama kalinya, ada sesuatu yang aneh di matanya
 
 Aria menatapnya. *Apa yang telah ia lupakan?*
 
-Verak menatap bintang-bintang itu — bintang-bintang yang pertama kali ia lihat ketika ia masih kecil, bintang-bintang yang telah ia tinggalkan selama seribu tahun — dan untuk pertama kalinya, ada air mata di matanya yang tua itu.
+Verak menatap bintang-bintang itu — bintang-bintang yang pertama kali ia lihat ketika ia masih kecil dan telah ia jaga dari sisi dalam selama seribu tahun — dan untuk pertama kalinya, ada air mata di matanya yang tua itu.
 
 *Alasan kami pergi,* tulisnya. *Alasan yang sebenarnya. Aku telah menyimpannya selama seribu tahun — di tempat yang tidak akan pernah ditemukan Thael. Dan jika kau ingin menghentikannya, Aria, kau harus menemukannya sebelum ia menghancurkan dunia yang telah kami tulis.*

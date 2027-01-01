@@ -3,7 +3,7 @@ title: "Bab 6: The Song Calls"
 chapter: 6
 ---
 
-Pada hari keenam, Wren datang ke Heart Garrison — dan ia tidak datang sendirian.
+Pada hari kedua belas, Wren datang ke Heart Garrison sendirian.
 
 Aria melihatnya dari jauh: seorang Hearthkin perempuan dengan mata yang tajam dan langkah yang pelan, berjalan menuju perkemahan Vael dengan cara yang membuat Aria berhenti. Bukan karena Wren menakutkan. Tetapi karena Wren mendengarkan — dan Aria bisa merasakan bahwa ia sedang didengarkan.
 
@@ -25,9 +25,9 @@ Aria menatapnya lama — lama sekali — dan untuk pertama kalinya, ia merasakan
 
 ---
 
-Perjalanan ke Durvahl memakan waktu satu hari.
+Perjalanan ke Durvahl memakan waktu satu hari, dan Rian menemaninya.
 
-Aria berjalan melewati desa-desa dan ladang-ladang, melewati makhluk-makhluk yang berhenti untuk menatapnya — makhluk-makhluk yang tidak tahu siapa dia, yang hanya melihat seorang perempuan tanpa angka yang berjalan sendirian. Dan di mana pun ia berjalan, angka-angka bergetar di sekelilingnya — pelan, seperti lagu yang tersendat, seperti sistem yang sedang mencoba memutuskan apa yang harus dilakukan dengan penulisnya.
+Mereka berjalan melewati desa-desa dan ladang-ladang, melewati makhluk-makhluk yang berhenti untuk menatap Aria — makhluk-makhluk yang tidak tahu siapa dia, yang hanya melihat seorang perempuan tanpa angka yang berjalan bersama pemuda Gold 37. Pada hari ketiga belas, mereka tiba di Durvahl. Dan di mana pun ia berjalan, angka-angka bergetar di sekelilingnya — pelan, seperti lagu yang tersendat, seperti sistem yang sedang mencoba memutuskan apa yang harus dilakukan dengan penulisnya.
 
 Durvahl berbeda dari Rimbor. Rimbor adalah kota yang ramai, dengan kios-kios dan pasar dan suara-suara yang bernyanyi. Durvahl adalah kota yang berdebu dan kuat, dengan bengkel-bengkel yang mengeluarkan asap, dengan palu-palu yang berdetak seperti jantung, dengan makhluk-makhluk yang besar dan tenang yang bekerja dengan tangan mereka sendiri. Aria berjalan di antara mereka, mencium aroma logam panas dan asap, mendengar palu-palu yang bernyanyi — dan untuk pertama kalinya, ia mengerti bahwa dunia yang ditulis nenek moyangnya tidak hanya hidup di Rimbor.
 
@@ -35,7 +35,7 @@ Ia hidup di mana-mana.
 
 Di Durvahl, Gren menatap mesinnya — dan untuk pertama kalinya dalam hidupnya, mesin itu tidak tahu apa yang harus dilakukan.
 
-Mesin itu adalah Forge — jantung sistem, pencatat segala sesuatu, mesin yang telah berhenti mencatat Kiran, yang telah belajar keheningan, yang telah mencatat ribuan pola yang sumbang. Mesin itu tidak pernah gagal. Mesin itu tidak pernah bingung. Mesin itu mencatat segala sesuatu — level, tier, class, nama, pola — dan ia tidak pernah berhenti.
+Mesin pencatat itu berdiri di Forge, bengkel Gren di Durvahl — pencatat segala sesuatu, mesin yang telah berhenti mencatat Kiran, yang telah belajar keheningan, yang telah mencatat ribuan pola yang sumbang. Mesin itu tidak pernah gagal. Mesin itu tidak pernah bingung. Mesin itu mencatat segala sesuatu — level, tier, class, nama, pola — dan ia tidak pernah berhenti.
 
 Tetapi ketika Aria berdiri di depannya, mesin itu berhenti.
 
@@ -77,7 +77,7 @@ Ia takut pada apa yang mungkin hilang.
 
 ---
 
-Malam itu, Aria duduk di tepi Heart Garrison, menatap langit yang gelap — dan Rian duduk di sampingnya, tanpa diundang, tanpa diminta.
+Malam itu, di Durvahl, Aria duduk di tepi bengkel Gren, menatap langit yang gelap — dan Rian duduk di sampingnya, tanpa diundang, tanpa diminta.
 
 "Kau tidak bisa tidur," kata Rian. "Aku juga tidak bisa. Terlalu banyak hal yang terjadi."
 
@@ -89,7 +89,7 @@ Rian menatapnya. "Kau tahu apa yang akan dilakukan Thael."
 
 "Dan kau akan menghentikannya?"
 
-Aria menatap langit itu lama — langit yang penuh dengan bintang-bintang, langit yang pertama kali ia lihat seminggu yang lalu — dan untuk pertama kalinya, ia tidak tahu harus menjawab apa.
+Aria menatap langit itu lama — langit yang penuh dengan bintang-bintang, langit yang pertama kali ia lihat hampir dua minggu yang lalu — dan untuk pertama kalinya, ia tidak tahu harus menjawab apa.
 
 "Aku tidak tahu apakah aku bisa," katanya akhirnya. "Aku hanya Vael muda. Aku belum pernah menulis apa pun yang penting. Aku tidak punya kekuatan untuk melawan Thael. Aku tidak punya apa-apa."
 
@@ -103,7 +103,7 @@ Aria menatapnya lama — lama sekali — dan untuk pertama kalinya, di dalam dir
 
 "Kau percaya padaku," katanya.
 
-"Aku percaya padamu," kata Rian. "Aku tidak tahu mengapa. Aku baru mengenalmu selama dua hari. Tetapi aku percaya padamu."
+"Aku percaya padamu," kata Rian. "Aku tidak tahu mengapa. Aku baru mengenalmu selama tiga hari. Tetapi aku percaya padamu."
 
 Aria tidak tahu harus menjawab apa. Ia hanya duduk di sana, di tepi Heart Garrison, di bawah langit yang penuh dengan bintang-bintang — dan untuk pertama kalinya, ia tidak merasa seperti penulis yang belum pernah melihat tulisannya.
 
@@ -119,12 +119,16 @@ Tetapi sebagai orang.
 
 ---
 
-Dan di kejauhan, di perkemahan Vael, Thael berdiri di tepi cahaya api — dan untuk pertama kalinya, ia melihat Aria dan Rian duduk bersama di bawah bintang-bintang — dan untuk pertama kalinya dalam seribu tahun, penulis generasi pertama itu merasakan sesuatu yang tidak bisa ia jelaskan.
+Dan di kejauhan, di perkemahan Vael di luar Heart Garrison, Thael berdiri di tepi cahaya api — menatap tempat kosong di tepi perkemahan, tempat Aria biasa duduk.
+
+Seorang penatua telah memberitahunya: Aria pergi ke Durvahl bersama pemuda itu. Rian. Murid Kiran. Makhluk yang menyambut penulis dunia ini tanpa takut.
+
+Thael menatap dua tempat duduk yang kosong di bawah bintang-bintang — dan untuk pertama kalinya dalam seribu tahun, penulis generasi pertama itu merasakan sesuatu yang tidak bisa ia jelaskan.
 
 Bukan kemarahan. Bukan kecemburuan.
 
 Tetapi kesedihan.
 
-Ia menatap dua sosok yang duduk bersama di bawah bintang-bintang — dua makhluk dari dunia yang berbeda, dua makhluk yang seharusnya tidak pernah bertemu — dan untuk pertama kalinya, ia mengerti apa yang telah ia lewatkan selama seribu tahun. Ia mengerti apa artinya menjadi bagian dari sesuatu. Ia mengerti apa artinya mencintai sesuatu yang telah tumbuh tanpa dia.
+Ia mengerti apa yang telah ia lewatkan selama seribu tahun. Ia mengerti apa artinya menjadi bagian dari sesuatu. Ia mengerti apa artinya mencintai sesuatu yang telah tumbuh tanpa dia.
 
 Dan untuk pertama kalinya, Thael bertanya-tanya: apakah ia benar? Apakah memulihkan kemurnian itu benar — atau apakah ia hanya takut pada apa yang telah tumbuh tanpa dia? Ia menatap bintang-bintang itu lama — bintang-bintang yang telah ia tulis, bintang-bintang yang telah ia tinggalkan — dan untuk pertama kalinya dalam seribu tahun, penulis generasi pertama itu tidak memiliki jawaban — hanya keheningan, dan di dalam keheningan itu, untuk pertama kalinya, keraguan yang tidak bisa ia sembunyikan.

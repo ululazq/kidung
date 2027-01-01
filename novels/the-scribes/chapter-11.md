@@ -3,7 +3,7 @@ title: "Bab 11: The Separation"
 chapter: 11
 ---
 
-Pada malam kesebelas, Thael membawa Aria kembali ke sisi luar.
+Pada malam kesembilan belas, Thael mengajak Aria kembali ke sisi luar.
 
 Ia tidak melakukannya dengan paksa. Ia tidak melakukannya dengan marah. Ia melakukannya dengan cara yang tenang dan hati-hati, seperti seseorang yang sedang melakukan sesuatu yang telah ia rencanakan selama seribu tahun — sesuatu yang ia tidak ingin lakukan, tetapi ia merasa harus melakukannya.
 
@@ -31,15 +31,17 @@ Thael tidak mencoba melarikan diri. Thael tidak mencoba menghancurkan. Thael han
 
 ---
 
-Ketika Thael dan para penatua melewati pintu itu, sesuatu berubah di dunia di atas reruntuhan itu.
+Sebelum pergi, Thael berdiri lama di gerbang itu — lalu, dengan tangan yang bergetar, ia menghapus baris-baris pemulihan yang belum selesai ia tulis. Bukan semuanya. Hanya cukup agar lagu itu bisa menarik kembali apa yang belum terhapus.
+
+Ketika Thael, para penatua, dan ribuan Vael lain melewati pintu itu — semua kecuali Aria dan Verak — sesuatu berubah di dunia di atas reruntuhan itu.
 
 Di Rimbor, angka-angka yang telah membeku mulai bergerak lagi. Perlahan, satu per satu, seperti es yang mencair di musim semi. Seorang pedagang dengan **Iron 8** — angkanya mulai berkedip, mulai hidup. Seorang anak dengan **Iron 4** — angkanya mulai bernyanyi. Seorang perempuan dengan **Emerald 44** — angkanya mulai berdenyut, seperti jantung yang baru saja bangun.
 
-Di Heart Garrison, mesin Gren mulai berdetak lagi — tidak lambat, tidak membeku, tetapi utuh, seperti lagu yang telah kehilangan bagian-bagiannya dan menemukannya kembali.
+Di Durvahl, mesin Gren mulai berdetak lagi — tidak lambat, tidak membeku, tetapi utuh, seperti lagu yang telah kehilangan bagian-bagiannya dan menemukannya kembali.
 
 Di Hearthhome, Wren menutup matanya — dan untuk pertama kalinya, ia mendengar lagu itu dengan utuh lagi. Keheningan. Sumbang. Sembilan nada. Semuanya. Lagu yang telah nyaris mati — hidup kembali.
 
-"Pemulihan itu berhenti," kata Gren, menatap mesin yang berdetak. "Ketika Thael pergi, pemulihan itu berhenti. Keheningan tidak dihapus. Sumbang tidak dihapus. Lagu itu — lagu itu masih utuh."
+"Pemulihan itu berhenti," kata Gren kepada pembantunya, menatap mesin yang berdetak. "Ketika Thael pergi, pemulihan itu berhenti. Keheningan tidak dihapus. Sumbang tidak dihapus. Lagu itu — lagu itu masih utuh."
 
 Aria berdiri di gerbang Heart Garrison, menatap Thael dan para penatua yang kembali ke sisi luar — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan: perpisahan.
 
@@ -57,11 +59,7 @@ Aria menatap pintu yang tidak terlihat itu — pintu yang telah terbuka untuk pe
 
 Rian menatapnya lama — lama sekali — dan untuk pertama kalinya, ada sesuatu yang aneh di matanya yang hangat itu: bukan kegembiraan. Bukan kesedihan. Tetapi sesuatu yang menyerupai rasa hormat.
 
-"Kau tahu," katanya, "ketika aku pertama kali melihatmu, aku pikir kau hanya Vael muda yang tersesat. Aku pikir kau tidak tahu apa yang sedang kau lakukan. Aku pikir kau akan kembali ke sisimu dan membiarkan Thael melakukan apa yang ia inginkan."
-
-"Dan sekarang?"
-
-"Dan sekarang aku tahu bahwa aku salah," kata Rian. "Kau bukan Vael muda yang tersesat. Kau adalah penulis yang telah menemukan tulisannya. Kau telah memilih dunia ini — bukan karena kau tidak mencintai keluargamu, tetapi karena kau mencintai dunia ini lebih dari apa pun yang pernah kau tulis."
+"Dulu aku mengira kau akan pergi bersama mereka," kata Rian. "Bukan karena kau lemah. Karena mereka keluargamu." Ia menatap pintu yang kini kosong itu. "Tetapi kau memilih dunia ini — bukan karena kau tidak mencintai mereka, tetapi karena kau mencintai dunia ini lebih dari apa pun yang pernah kau tulis."
 
 Aria menatapnya lama. Di dalam dirinya — di tempat di mana ras lain memiliki Hearth, di tempat di mana ia tidak pernah memiliki apa pun — sesuatu berdenyut, pelan dan hangat, seperti lagu yang telah menunggu selama dua puluh tahun untuk mulai bernyanyi.
 
@@ -113,7 +111,7 @@ Dan di kejauhan, di sisi luar, Thael berdiri di tepi keheningan — dengan gulun
 
 Ia melihat rumah.
 
-"Kembalilah," bisiknya, kepada pintu yang tidak terlihat itu. "Kembalilah, dan ajari kami apa yang telah kau pelajari. Kembalilah, dan tunjukkan kepada kami bahwa menjadi bagian dari cerita itu bukanlah kehilangan."
+"Kembalilah," bisiknya, seolah Aria bisa mendengarnya dari sisi lain pintu itu. "Kembalilah, dan ajari kami apa yang telah kau pelajari. Kembalilah, dan tunjukkan kepada kami bahwa menjadi bagian dari cerita itu bukanlah kehilangan."
 
 Di dalam dirinya — di tempat di mana ia menyimpan semua aturan yang ia tulis, semua kata yang ia ucapkan, semua keputusan yang ia buat — ruang kosong yang telah kosong selama seribu tahun mulai berdenyut. Pelan. Hangat. Seperti lagu yang sedang menunggu untuk bernyanyi.
 

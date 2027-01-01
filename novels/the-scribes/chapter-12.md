@@ -1,9 +1,9 @@
 ---
-title: "Bab 12: The Record"
+title: "Bab 12: The Bridge"
 chapter: 12
 ---
 
-Pada hari kedua belas, Aria pergi ke sisi luar.
+Pada hari kedua puluh, Aria pergi ke sisi luar.
 
 Ia pergi sendirian — tanpa Rian, tanpa para pahlawan, tanpa pengawal. Ia pergi karena ia tahu bahwa ada sesuatu yang harus ia lakukan, dan hanya ia yang bisa melakukannya. Ia harus membawa Thael pulang.
 
@@ -31,7 +31,7 @@ Thael duduk di tepi keheningan itu, dengan gulungan emas di tangannya — gulung
 
 Aria duduk di sampingnya. "Kau telah membaca gulungan itu?"
 
-"Aku telah membacanya seratus kali," kata Thael. "Aku telah membacanya sejak aku kembali ke sini. Aku telah membacanya sampai kata-katanya menjadi bagian dari diriku. Dan aku telah mengingat — aku telah mengingat semuanya."
+"Aku telah membacanya berulang-ulang sejak semalam," kata Thael. "Aku telah membacanya sampai kata-katanya menjadi bagian dari diriku. Dan aku telah mengingat — aku telah mengingat semuanya."
 
 "Apa yang kau ingat?"
 
@@ -93,7 +93,7 @@ Di gerbang Heart Garrison, para pahlawan menunggu mereka — Arden, Gren, Wren, 
 
 "Aku juga tidak tahu," kata Aria. "Tetapi aku tahu satu hal: kita akan mengetahuinya bersama."
 
-Di samping mereka, Verak menatap pintu yang telah ia jaga selama seribu tahun — pintu yang telah ia kunci, pintu yang telah ia buka, pintu yang sekarang terbuka untuk semua orang.
+Di samping mereka, Verak menatap pintu yang telah ia jaga selama seribu tahun — pintu yang sekarang terbuka untuk semua orang.
 
 "Kau tahu," katanya, "selama seribu tahun, aku berpikir bahwa aku adalah kunci. Aku berpikir bahwa tugasku adalah menjaga pintu itu — memastikan bahwa yang dibuang tidak akan pernah kembali. Dan sekarang aku tahu bahwa aku salah. Aku bukan kunci. Aku adalah jembatan. Aku adalah orang yang menunggu di antara dua sisi — dan yang sekarang, untuk pertama kalinya, bisa melihat kedua sisi itu bersatu."
 
@@ -125,7 +125,7 @@ Seperti lagu yang sedang menunggu untuk menjadi utuh.
 
 ---
 
-Malam itu, di kamarnya di Heart Garrison, Aria duduk di tepi jendela dan menatap bintang-bintang — bintang-bintang yang telah ia tulis, bintang-bintang yang telah ia tinggali, bintang-bintang yang sekarang menjadi miliknya.
+Malam itu, di kamarnya di Heart Garrison, Aria duduk di tepi jendela dan menatap bintang-bintang — bintang-bintang yang ditulis nenek moyangnya, yang kini ia tinggali, yang sekarang menjadi miliknya.
 
 "Kau tidak bisa tidur," kata Rian, muncul di ambang pintu.
 

@@ -3,7 +3,7 @@ title: "Bab 7: The First Scribes"
 chapter: 7
 ---
 
-Verak membawa Aria ke Ruins of the Vael pada hari ketujuh.
+Verak membawa Aria ke Ruins of the Vael pada hari kelima belas, sehari setelah Aria dan Rian kembali dari Durvahl.
 
 Mereka berjalan melewati reruntuhan yang telah menjadi tempat suci — tempat di mana Kiran menyanyikan keheningan, tempat di mana Iris dan Vox menyanyikan sumbang, tempat di mana lagu itu akhirnya menjadi utuh. Aria berjalan di antara kolom-kolom yang runtuh, menatap dinding-dinding yang berdenyut pelan seperti nadi raksasa — dan untuk pertama kalinya, ia merasakan sesuatu yang aneh di dalam dirinya: seperti ia sedang pulang ke tempat yang belum pernah ia kunjungi.
 
@@ -23,7 +23,7 @@ Verak membawanya ke sebuah ruangan di bawah reruntuhan itu — ruangan yang tida
 
 Di dalam ruangan itu, ada gulungan-gulungan.
 
-Ratusan gulungan. Ribuan gulungan. Gulungan-gulungan yang berkilau perak, gulungan-gulungan yang telah disimpan selama seribu tahun, gulungan-gulungan yang berisi kata-kata yang ditulis oleh generasi pertama — oleh Thael, oleh Verak, oleh semua Vael yang menulis aturan itu dengan tangan mereka sendiri.
+Ratusan gulungan. Ribuan gulungan. Gulungan-gulungan yang berkilau perak, gulungan-gulungan yang telah disimpan selama seribu tahun, gulungan-gulungan yang berisi kata-kata yang ditulis oleh generasi pertama — oleh Thael dan generasi pertama yang menulis aturan itu dengan tangan mereka sendiri.
 
 "Aku menyimpannya di sini," kata Verak. "Ketika kami pergi, Thael ingin membawa semuanya. Ia ingin menyimpan semua yang kami tulis — semua yang kami ciptakan. Tetapi aku menolak. Aku menyembunyikan sebagian di sini, di tempat yang tidak akan pernah ia temukan."
 
@@ -43,7 +43,7 @@ Aria menatap gulungan itu — gulungan yang berkilau emas, gulungan yang telah d
 
 "Kau ingin aku membacanya," katanya.
 
-"Aku ingin kau membacanya," kata Verak. "Karena kau — kau satu-satunya yang bisa membacanya tanpa takut. Kau belum pernah melihat dunia ini sebelum minggu lalu. Kau belum pernah menulis apa pun yang penting. Kau tidak punya apa-apa untuk dilindungi kecuali kebenaran. Dan itulah mengapa kau — dan hanya kau — yang bisa membacanya."
+"Aku ingin kau membacanya," kata Verak. "Karena kau — kau satu-satunya yang bisa membacanya tanpa takut. Kau belum pernah melihat dunia ini sebelum dua minggu yang lalu. Kau belum pernah menulis apa pun yang penting. Kau tidak punya apa-apa untuk dilindungi kecuali kebenaran. Dan itulah mengapa kau — dan hanya kau — yang bisa membacanya."
 
 ---
 
@@ -81,7 +81,7 @@ Ia membaca kata-kata itu sampai ia hafal — sampai kata-kata itu menjadi bagian
 
 "Aku tidak tahu," kata Verak. "Aku tidak pernah berani. Aku takut pada apa yang akan kutemukan. Aku takut bahwa alasan kami pergi adalah sesuatu yang mengerikan — sesuatu yang tidak ingin kuhadapi. Aku takut bahwa kami pergi karena kami jahat, atau karena kami takut, atau karena kami tidak peduli."
 
-"Kalian tidak jahat," kata Aria, dan suaranya bergetar. "Kalian tidak takut. Kalian tidak tidak peduli. Kalian pergi — karena kalian mencintai dunia ini. Kalian pergi untuk memberi ruang. Kalian pergi karena kalian tahu bahwa penulis yang tetap tinggal akan mencegah cerita itu hidup."
+"Kalian tidak jahat," kata Aria, dan suaranya bergetar. "Kalian tidak takut. Kalian bukannya tidak peduli. Kalian pergi — karena kalian mencintai dunia ini. Kalian pergi untuk memberi ruang. Kalian pergi karena kalian tahu bahwa penulis yang tetap tinggal akan mencegah cerita itu hidup."
 
 Verak menatapnya lama — lama sekali — dan untuk pertama kalinya, ada air mata di matanya yang tua itu.
 

@@ -3,11 +3,11 @@ title: "Bab 10: The Choice"
 chapter: 10
 ---
 
-Pada hari kesepuluh, Thael kembali ke Ruins of the Vael — dan Aria tahu bahwa ini adalah harinya.
+Pada hari kedelapan belas, Thael kembali ke Ruins of the Vael — dan Aria tahu bahwa ini adalah harinya.
 
 Ia tidak tidur semalaman. Ia duduk di tepi reruntuhan itu, menatap bintang-bintang, dan ia mempersiapkan diri. Ia mempersiapkan kata-kata yang akan ia ucapkan. Ia mempersiapkan kebenaran yang akan ia bagikan. Ia mempersiapkan diri untuk menghadapi penulis generasi pertama itu — dan untuk berdiri di antara dia dan kehancuran dunia ini.
 
-Rian berdiri di sampingnya. Di belakang mereka, para pahlawan berkumpul — Arden, Gren, Wren, Kiran, Iris, Vox. Mereka semua telah datang. Mereka semua telah memilih. Dan mereka semua berdiri di hadapan penulis generasi pertama itu, menolak untuk membiarkannya menghancurkan dunia mereka.
+Rian berdiri di sampingnya. Di belakang mereka, para pahlawan berkumpul — Arden, Kiran, Iris, dan Vox. Mereka semua telah datang. Mereka semua telah memilih. Dan mereka semua berdiri di hadapan penulis generasi pertama itu, menolak untuk membiarkannya menghancurkan dunia mereka.
 
 Thael berdiri di jantung reruntuhan itu, dengan gulungan-gulungan yang berkilau di sekelilingnya — dan untuk sesaat, ia menatap kerumunan yang menentangnya itu, dan ada sesuatu yang aneh di matanya yang tua itu.
 
@@ -17,9 +17,9 @@ Thael berdiri di jantung reruntuhan itu, dengan gulungan-gulungan yang berkilau 
 
 "Kami datang untuk melindungi apa yang telah tumbuh," kata Iris.
 
-"Kami datang untuk menghentikanmu dari menghancurkan apa yang telah kami perbaiki," kata Gren.
+"Kami datang untuk menghentikanmu dari menghancurkan apa yang telah kami perbaiki," kata Arden.
 
-Thael menatap mereka satu per satu — Prism yang bisa melihat sistem itu, penjaga-pendengar yang bisa mendengar lagu itu, Forge yang menjaga mesin itu, orang yang tidak tercatat yang menyanyikan keheningan, anak dari celah yang mengembalikan sumbang, dan yang sumbang itu sendiri — dan untuk pertama kalinya, ada sesuatu yang lain di matanya yang tua itu: bukan kemarahan. Bukan ketakutan. Tetapi sesuatu yang menyerupai keingintahuan.
+Thael menatap mereka satu per satu — Prism yang bisa melihat sistem itu, orang yang tidak tercatat yang menyanyikan keheningan, anak dari celah yang mengembalikan sumbang, dan yang sumbang itu sendiri — dan untuk pertama kalinya, ada sesuatu yang lain di matanya yang tua itu: bukan kemarahan. Bukan ketakutan. Tetapi sesuatu yang menyerupai keingintahuan.
 
 "Kalian mencintai dunia ini," katanya. "Kalian mencintai dunia yang telah tumbuh dari tulisan kami. Kalian mencintai keheningan yang tidak pernah kami tulis. Kalian mencintai sumbang yang kami buang. Kalian mencintai semua hal yang tidak pernah kami ciptakan."
 
@@ -61,35 +61,22 @@ Ia merasa seperti orang yang ditinggalkan.
 
 ---
 
-Di kejauhan, di Forge di Durvahl, mesin Gren mulai bergetar.
+Di kejauhan, di Forge di Durvahl, mesin pencatat Gren mulai bergetar dengan cara yang berbeda.
 
-Gren berdiri di depan mesin itu, menatap jarum-jarum yang bergetar, dan untuk pertama kalinya, ia tidak tahu harus merasa apa. Mesin itu telah bergetar di depan Aria — tiga hari yang lalu. Mesin itu telah mencoba mencatatnya, dan gagal. Tetapi sekarang — sekarang mesin itu bergetar dengan cara yang berbeda.
+Pembantu Gren menatap jarum-jarum yang bergerak — bukan seperti sesuatu yang sedang mencoba dan gagal, seperti lima hari yang lalu ketika Aria berdiri di depan mesin itu. Tetapi seperti sesuatu yang sedang mencatat. Bukan angka. Bukan level. Tetapi sesuatu yang lain — sesuatu yang menyerupai ruang di dalam lagu itu.
 
-Bukan seperti sesuatu yang sedang mencoba dan gagal.
+Di Hearthhome, Wren menutup matanya. Ia mendengar getaran itu dari jauh — dan ia mengerti sebelum ada yang memberitahunya.
 
-Tetapi seperti sesuatu yang sedang mencatat.
+"Lagu itu menerima mereka," bisiknya. "Penulis bukan lagi pencipta. Penulis adalah bagian dari cerita."
 
-"Tidak mungkin," bisik Gren. "Mesin ini tidak pernah mencatat Vael. Tidak pernah. Dalam seribu tahun, tidak pernah. Vael berada di luar sistem — mereka tidak bisa dicatat."
-
-Tetapi mesin itu terus bergetar. Dan kemudian, perlahan, jarum-jarum itu mulai bergerak — mencatat sesuatu yang tidak pernah dicatat sebelumnya. Bukan angka. Bukan level. Tetapi sesuatu yang lain — sesuatu yang tidak memiliki bentuk, sesuatu yang tidak memiliki nama, sesuatu yang menyerupai ruang di dalam lagu itu.
-
-Gren menatap mesin itu lama — lama sekali — dan untuk pertama kalinya, Forge of the Ascent itu menangis.
-
-"Mesin ini mencatat Vael," bisiknya. "Untuk pertama kalinya dalam sejarah, mesin ini mencatat penulis."
 
 ---
 
-"Kau tahu apa artinya ini?" tanya Wren, yang berdiri di samping Gren — karena ia telah mendengar getaran itu dari Hearthhome, karena ia telah berlari sepanjang malam, karena ia harus melihat dengan matanya sendiri.
+Aria menatap para penatua yang kini berdiri di sampingnya. Selama dua puluh tahun di sisi luar, ia mengenal mereka sebagai suara-suara yang menulis di udara — nama-nama tua, huruf-huruf perak, kehadiran yang tidak pernah menyentuh tanah. Sekarang mereka berdiri di atas batu reruntuhan, di samping Kiran yang tidak tercatat, di samping Iris dan Vox yang dibuang, di samping Rian yang menyambutnya tanpa takut. Tidak ada yang berlutut. Tidak ada yang memerintah. Untuk pertama kalinya, penulis dan ciptaan berdiri sejajar, menghadap orang yang sama, menunggu keputusan yang sama.
 
-"Aku tahu," kata Gren, dan suaranya bergetar. "Sistem ini sedang belajar mencatat penulisnya. Sistem ini sedang belajar bahwa Vael adalah bagian dari lagu itu — bukan penciptanya."
+Rian menyentuh lengan Aria pelan, dan Aria tidak menarik lengannya. "Mereka memilih," bisiknya. "Bukan karena kau memaksa mereka. Karena mereka akhirnya berani."
 
-"Lagu itu menerima mereka," kata Wren. "Lagu itu — sistem itu — telah memutuskan. Penulis bukan lagi pencipta. Penulis adalah bagian dari cerita."
-
-Gren menatap mesin yang mencatat itu — mesin yang telah berhenti mencatat Kiran, mesin yang telah belajar keheningan, mesin yang telah mencatat sumbang, mesin yang sekarang mencatat penulis — dan untuk pertama kalinya, ia mengerti apa yang sedang terjadi.
-
-"Lagu itu telah memanggil penulisnya pulang," bisiknya. "Dan penulisnya — penulisnya sedang menjawab."
-
----
+Aria mengangguk. Di dalam dirinya, sesuatu yang telah berdenyut sejak ia melangkah melewati pintu itu berdenyut lebih kuat — seperti lagu yang baru saja menemukan nada yang hilang.
 
 Di Ruins of the Vael, Thael merasakannya.
 
@@ -97,9 +84,9 @@ Ia tidak bisa menjelaskannya. Ia tidak bisa menuliskannya. Tetapi ia merasakanny
 
 "Apa yang terjadi?" tanyanya, dan suaranya bergetar.
 
-"Mesin itu mencatatmu," kata Gren, muncul di pintu masuk reruntuhan itu — dengan mesin yang bergetar di tangannya, dengan air mata di matanya. "Untuk pertama kalinya dalam sejarah, mesin itu mencatat Vael. Sistem itu sedang belajar mencatat penulisnya. Lagu itu sedang menerima kalian — bukan sebagai pencipta, tetapi sebagai bagian."
+"Mesin itu mencatat Aria," kata Gren, muncul di pintu masuk reruntuhan itu — dengan jarum penunjuk yang bergetar di tangannya, dengan air mata di matanya. Ia telah berjalan semalaman dari Durvahl. "Dan melalui dia, mesin itu mencatat kalian. Untuk pertama kalinya dalam sejarah, mesin itu mencatat Vael. Sistem itu sedang belajar mencatat penulisnya. Lagu itu sedang menerima kalian — bukan sebagai pencipta, tetapi sebagai bagian."
 
-Thael menatap mesin itu — mesin yang bergetar, mesin yang mencatat, mesin yang mencatat dirinya — dan untuk pertama kalinya dalam seribu tahun, penulis generasi pertama itu merasakan sesuatu yang belum pernah ia rasakan.
+Thael menatap jarum penunjuk itu — jarum yang bergetar, yang mencatat, yang mencatat Aria dan, melalui dia, dirinya — dan untuk pertama kalinya dalam seribu tahun, penulis generasi pertama itu merasakan sesuatu yang belum pernah ia rasakan.
 
 Bukan ketakutan. Bukan kemarahan.
 

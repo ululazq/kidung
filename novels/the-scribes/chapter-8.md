@@ -3,7 +3,7 @@ title: "Bab 8: The Discarded"
 chapter: 8
 ---
 
-Pada malam kedelapan, Thael datang kepada Aria.
+Pada malam keenam belas, Thael datang kepada Aria.
 
 Ia datang sendirian — tanpa penatua, tanpa pengawal, tanpa kata-kata yang tertulis di udara. Ia hanya berdiri di depan kamar Aria, dengan mata yang pucat seperti bulan dan wajah yang lelah, dan ia berkata: "Aku perlu berbicara denganmu."
 
@@ -77,7 +77,7 @@ Aria melangkah maju. "Apa?"
 
 Thael menatapnya lama — dan untuk pertama kalinya, ada sesuatu yang patah di wajahnya yang tua itu.
 
-"Aku mencoba," katanya, dan suaranya lebih pelan dari sebelumnya. "Aku mencoba tiga kali. Pertama kali, beberapa bulan setelah kami pergi. Aku berdiri di depan pintu itu — pintu yang telah kami tulis, pintu yang telah kami ciptakan — dan aku melangkah maju. Dan pintu itu menolakku. Bukan dengan kekerasan. Bukan dengan kemarahan. Tetapi dengan keheningan — keheningan yang sama dengan keheningan yang kami ciptakan ketika kami membuang yang sumbang. Sistem yang kami tulis tidak mengenaliku. Aku adalah penulisnya — dan ia tidak mengenaliku."
+"Aku mencoba," katanya, dan suaranya lebih pelan dari sebelumnya. "Aku mencoba dua kali — dan pada kali ketiga, aku bahkan tidak berani mencoba. Pertama kali, beberapa bulan setelah kami pergi. Aku berdiri di depan pintu itu — pintu yang telah kami tulis, pintu yang telah kami ciptakan — dan aku melangkah maju. Dan pintu itu menolakku. Bukan dengan kekerasan. Bukan dengan kemarahan. Tetapi dengan keheningan — keheningan yang sama dengan keheningan yang kami ciptakan ketika kami membuang yang sumbang. Sistem yang kami tulis tidak mengenaliku. Aku adalah penulisnya — dan ia tidak mengenaliku."
 
 "Kedua kalinya," lanjut Thael, "beberapa tahun kemudian. Aku membawa para penatua. Kami berdiri di depan pintu itu bersama-sama — semua penulis yang telah menulis aturan itu — dan kami melangkah maju bersama. Dan pintu itu menolak kami. Sama seperti sebelumnya. Keheningan yang sama. Penolakan yang sama."
 

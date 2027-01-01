@@ -3,7 +3,7 @@ title: "Bab 9: The Unwriting"
 chapter: 9
 ---
 
-Pada hari kesembilan, Thael mulai menulis ulang aturan itu — dan dunia mulai berubah.
+Pada hari ketujuh belas, Thael mulai menulis ulang aturan itu — dan dunia mulai berubah.
 
 Ia tidak melakukannya dengan marah. Ia tidak melakukannya dengan tergesa-gesa. Ia melakukannya dengan cara yang tenang dan hati-hati, seperti seseorang yang sedang melakukan sesuatu yang telah ia rencanakan selama seribu tahun. Ia berdiri di jantung Ruins of the Vael, dengan gulungan-gulungan yang berkilau di sekelilingnya — aturan-aturan yang telah ia tulis, aturan-aturan yang telah ia bawa dari sisi luar — dan ia mulai menulis.
 
@@ -11,7 +11,7 @@ Bukan dengan pena. Bukan dengan tinta. Tetapi dengan kata-kata yang tertulis di 
 
 "Thael, berhenti."
 
-Aria berdiri di pintu masuk reruntuhan itu, dengan gulungan emas di tangannya, dengan Rian di sampingnya dan para pahlawan di belakangnya — Arden, Gren, Wren, Kiran, Iris, Vox. Mereka semua telah datang. Mereka semua telah mendengar. Dan mereka semua berdiri di hadapan penulis generasi pertama itu, menolak untuk membiarkannya menghancurkan dunia mereka.
+Aria berdiri di pintu masuk reruntuhan itu, dengan Rian di sampingnya dan para pahlawan yang telah berkumpul di Heart Garrison sejak pengumuman Thael di belakangnya — Arden, Kiran, Iris, dan Vox. Mereka semua telah datang. Mereka semua telah mendengar. Dan mereka semua berdiri di hadapan penulis generasi pertama itu, menolak untuk membiarkannya menghancurkan dunia mereka.
 
 Thael tidak berhenti. Ia terus menulis — dan di dunia di atas reruntuhan itu, sesuatu mulai berubah.
 
@@ -21,9 +21,9 @@ Di Rimbor, angka-angka mulai membeku.
 
 Bukan semua angka. Bukan sekaligus. Tetapi perlahan, satu per satu, seperti air yang mulai membeku di musim dingin. Seorang pedagang dengan **Iron 8** di atas kepalanya — angkanya berhenti bergetar, berhenti berkedip, berhenti hidup. Ia menjadi patung yang diam. Seorang anak dengan **Iron 4** — angkanya membeku. Seorang perempuan dengan **Emerald 44** — angkanya membeku.
 
-Di Heart Garrison, Gren menatap mesinnya — dan untuk pertama kalinya, mesin itu mulai melambat. Jarum-jarumnya bergerak lebih pelan. Roda-rodanya berputar lebih lambat. Mesin itu sedang... membeku.
+Di Durvahl, Gren menatap mesin pencatatnya — dan untuk pertama kalinya, mesin itu mulai melambat. Jarum-jarumnya bergerak lebih pelan. Roda-rodanya berputar lebih lambat. Mesin itu sedang... membeku.
 
-"Sistem itu sedang dihapus," bisik Gren, dan suaranya bergetar. "Keheningan sedang dihapus. Sumbang sedang dihapus. Sistem itu sedang dikembalikan ke kemurnian — dan kemurnian itu adalah kebekuan."
+"Sistem itu sedang dihapus," bisik Gren kepada pembantunya, dan suaranya bergetar. "Keheningan sedang dihapus. Sumbang sedang dihapus. Sistem itu sedang dikembalikan ke kemurnian — dan kemurnian itu adalah kebekuan."
 
 Di Hearthhome, Wren menutup matanya — dan untuk pertama kalinya, ia tidak bisa mendengar lagu itu dengan utuh. Lagu itu sedang kehilangan bagian-bagiannya. Keheningan yang telah dinyanyikan Kiran — menghilang. Sumbang yang telah dinyanyikan Iris dan Vox — menghilang. Lagu itu sedang dikembalikan ke sembilan nada — dan sembilan nada, tanpa keheningan dan sumbang, adalah kebisingan yang sempurna.
 
@@ -91,7 +91,7 @@ Aria menatap para penatua itu lama — para penatua yang telah takut selama seri
 
 Di dunia di atas reruntuhan itu, angka-angka terus membeku.
 
-Di Rimbor, setengah kota telah menjadi patung — makhluk-makhluk yang berdiri diam, dengan angka yang membeku di atas kepala mereka, dengan kehidupan yang berhenti di tengah langkah. Di Heart Garrison, mesin Gren hampir berhenti. Di Hearthhome, Wren tidak bisa mendengar keheningan lagi.
+Di Rimbor, setengah kota telah menjadi patung — makhluk-makhluk yang berdiri diam, dengan angka yang membeku di atas kepala mereka, dengan kehidupan yang berhenti di tengah langkah. Di Durvahl, mesin Gren hampir berhenti. Di Hearthhome, Wren tidak bisa mendengar keheningan lagi.
 
 "Sistem itu sedang sekarat," bisik Gren. "Keheningan sedang dihapus. Sumbang sedang dihapus. Dan tanpa keduanya, sistem itu tidak bisa hidup."
 
@@ -126,6 +126,8 @@ Ia tidak bisa menghentikan Thael dengan menulis melawannya.
 Ia harus menghentikannya dengan kebenaran.
 
 ---
+
+Di Durvahl, Gren mengemas jarum penunjuk yang terhubung ke mesin pencatatnya — jarum kecil yang bergetar mengikuti denyut mesin utama — dan berangkat ke Ruins of the Vael malam itu juga.
 
 Malam itu, ketika Thael akhirnya berhenti menulis — ketika para penatua membawanya kembali ke perkemahan, ketika dunia di atas reruntuhan itu berhenti membeku untuk sementara waktu — Aria duduk di tepi reruntuhan, menatap bintang-bintang, dan untuk pertama kalinya, ia tidak tahu harus melakukan apa.
 

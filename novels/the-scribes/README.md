@@ -25,7 +25,7 @@ Vael menulis sistem Ascent dari lagu dunia — lalu mereka pergi ke luar sistem 
 
 **The Scribes** adalah novel kesembilan — dan **penutup busur utama** — universe Auren: kisah tentang penulis dan ciptaan, tentang melepaskan apa yang telah kau ciptakan, dan tentang kebenaran paling tua yang ditemukan Aria: Vael tidak pergi karena takut — mereka pergi **untuk memberi ruang** pada lagu itu tumbuh. Vael adalah The Unheard yang pertama. Dan sekarang, untuk pertama kalinya, lagu itu memanggil penulisnya pulang.
 
-16 bab. POV Vael pertama di universe. Romance antara penulis dan cerita. Semua pahlawan universe Auren berkumpul di epilog penutup. Klimaks di mana penulis tidak mengambil kembali — ia menjadi bagian dari cerita.
+16 bab. POV Vael pertama di universe (pusat Aria, dengan cutaway terbatas). Romance antara penulis dan cerita. Semua pahlawan universe Auren hadir di epilog penutup. Klimaks di mana penulis tidak mengambil kembali — ia menjadi bagian dari cerita, dan lagu utuh menjadi dua belas nada.
 
 ## Tier (gelar sistem)
 
@@ -39,5 +39,6 @@ Mereka menulis dunia ini. Mereka pergi agar dunia ini bisa hidup. Dan ketika dun
 
 - `bible.md` — kanon novel (merujuk `novels/auren/bible.md`)
 - `outline.md` — outline 16 bab
+- `continuity-report.md` — laporan kontinuitas (audit 2027-01-02)
 - `cover-prompt.md` — prompt cover
 - `chapter-1.md` … `chapter-16.md` — bab

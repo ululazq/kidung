@@ -3,11 +3,11 @@ title: "Bab 3: The Restoration"
 chapter: 3
 ---
 
-Thael mengumumkan tujuannya pada hari ketiga, di hadapan semua Vael — dan di hadapan perwakilan ras-ras yang telah diundang Ordo Penegak untuk mendengarkan.
+Thael mengumumkan tujuannya pada hari ketiga, di hadapan semua Vael — dan di hadapan perwakilan ras-ras yang telah diundang Order of the Seal untuk mendengarkan.
 
 Mereka berkumpul di alun-alun Heart Garrison — ribuan Vael di satu sisi, dan makhluk-makhluk yang telah hidup di dunia yang mereka tulis di sisi lain. Di tengah, Thael berdiri, dengan gulungan-gulungan yang berkilau di tangannya — gulungan-gulungan yang telah ia bawa dari sisi luar, gulungan-gulungan yang berisi aturan-aturan yang telah ia tulis seribu tahun yang lalu.
 
-"Kami menulis dunia ini," tulis Thael di udara, dan huruf-huruf itu berkilau seperti api perak, terlihat oleh semua orang — karena Thael, penulis generasi pertama, bisa menulis kata-kata yang bisa dibaca semua orang, bukan hanya Vael. "Kami menulis aturannya. Kami menulis lagunya. Kami menulis sistem yang telah mengatur hidup kalian selama seribu tahun."
+"Kami menulis dunia ini," tulis Thael di udara, dan huruf-huruf itu berkilau seperti api perak, terlihat oleh semua orang — karena ia menulisnya terbuka — huruf yang sengaja dibuat terbaca semua orang, bukan hanya Vael seperti tulisan tertutup yang miring. "Kami menulis aturannya. Kami menulis lagunya. Kami menulis sistem yang telah mengatur hidup kalian selama seribu tahun."
 
 Alun-alun itu sunyi. Makhluk-makhluk itu menatap huruf-huruf yang berkilau itu — huruf-huruf yang telah mereka baca dalam buku-buku sejarah, huruf-huruf yang telah menjadi mitos dan legenda — dan mereka tidak tahu harus merasa apa.
 
@@ -25,7 +25,7 @@ Alun-alun itu bergolak.
 
 "Kami telah memperbaiki dunia kalian," kata sebuah suara dari tengah kerumunan.
 
-Semua orang menoleh. Seorang pemuda berdiri di tengah alun-alun itu — kurus, dengan mata yang tenang dan tidak ada angka di atas kepalanya sama sekali. Ia menatap Thael tanpa takut.
+Semua orang menoleh. Seorang laki-laki kurus berdiri di tengah alun-alun itu — kurus, dengan mata yang tenang dan tidak ada angka di atas kepalanya sama sekali. Ia menatap Thael tanpa takut.
 
 "Namaku Kiran," kata pemuda itu. "Aku adalah orang yang menyanyikan keheningan. Aku adalah orang yang menyelesaikan lagu yang tidak bisa kalian selesaikan. Dan aku bisa memberitahumu satu hal, Thael: kami tidak merusak dunia kalian. Kami memperbaikinya."
 
@@ -33,7 +33,7 @@ Thael menatap Kiran lama — lama sekali — dan untuk pertama kalinya, ada sesu
 
 "Kau tidak punya angka," tulis Thael.
 
-"Aku tidak pernah punya," kata Kiran. "Aku lahir tanpa Hearth. Sistem kalian tidak bisa menulisku. Dan selama delapan belas tahun, aku hidup sebagai bayangan — karena kalian tidak pernah menuliskan ruang untuk orang-orang sepertiku. Tetapi kemudian aku menyanyikan keheningan — dan sistem kalian belajar bahwa ada ruang untuk yang tidak tercatat."
+"Aku tidak pernah punya," kata Kiran. "Aku lahir tanpa Hearth. Sistem kalian tidak bisa menulisku. Dan selama delapan belas tahun setelah Kindling-ku gagal, aku hidup sebagai bayangan — karena kalian tidak pernah menuliskan ruang untuk orang-orang sepertiku. Tetapi kemudian aku menyanyikan keheningan — dan sistem kalian belajar bahwa ada ruang untuk yang tidak tercatat."
 
 "Keheningan itu," tulis Thael, "bukan bagian dari aturan kami."
 
@@ -53,7 +53,7 @@ Aria tidak menjawab untuk waktu yang lama. Ia menatap alun-alun itu — menatap 
 
 "Ia."
 
-Aria menoleh. Seorang perempuan muda berdiri di tepi alun-alun itu — dengan angka yang tidak stabil di atas kepalanya, dengan sesuatu yang tidak bernyanyi berdiri di sampingnya, terlihat hanya olehnya.
+Aria menoleh. Seorang perempuan muda berdiri di tepi alun-alun itu — dengan angka yang tidak stabil di atas kepalanya, dengan Vox berdiri di sampingnya — yang sumbang itu kini samar terlihat oleh semua orang sejak ia pulang, tetapi paling jelas terlihat oleh Iris.
 
 "Namaku Iris," kata perempuan itu. "Dan ini Vox — yang sumbang, yang dibuang oleh aturan kalian seribu tahun yang lalu, yang telah menunggu seribu tahun untuk pulang. Kalian membuangnya karena ia tidak cocok dengan aturan kalian. Kalian membuangnya karena kalian tidak bisa mengendalikannya. Dan sekarang ia telah kembali — bukan untuk menghancurkan, tetapi untuk menjadi bagian dari lagu itu."
 
@@ -69,7 +69,7 @@ Aria tidak bisa berdiri diam lagi.
 
 Ia melangkah maju — melewati kerumunan, melewati para penatua, melewati Thael — dan berdiri di tengah alun-alun itu, di antara penulis dan ciptaan.
 
-"Thael," tulisnya, dan huruf-hurufnya bergetar — huruf-huruf Vael muda, huruf-huruf yang belum pernah menulis apa pun yang penting. "Aku telah mendengarkan cerita kalian tentang dunia ini selama dua puluh tahun. Aku telah menulis tentang dunia ini tanpa pernah melihatnya. Dan sekarang aku melihatnya — dan ia tidak seperti apa yang kalian katakan."
+"Thael," tulisnya terbuka, dan huruf-hurufnya bergetar — huruf-huruf Vael muda, huruf-huruf yang belum pernah menulis apa pun yang penting. "Aku telah mendengarkan cerita kalian tentang dunia ini selama dua puluh tahun. Aku telah menulis tentang dunia ini tanpa pernah melihatnya. Dan sekarang aku melihatnya — dan ia tidak seperti apa yang kalian katakan."
 
 Thael menatapnya. *Apa maksudmu?*
 
@@ -93,7 +93,7 @@ Dan untuk pertama kalinya, Aria tahu bahwa ia telah melakukan sesuatu yang belum
 
 Alun-alun itu bubar tanpa keputusan.
 
-Para penatua menarik Thael ke tenda mereka, dengan huruf-huruf yang berkilau panik di udara. Ordo Penegak membawa perwakilan ras-ras ke ruang mereka, dengan suara-suara yang rendah dan khawatir. Dan Aria — yang telah berbicara di hadapan semua orang, yang telah menantang penulis generasi pertama — berdiri sendirian di tengah alun-alun yang kosong, dengan jantung yang berdebar dan tangan yang gemetar.
+Para penatua menarik Thael ke tenda mereka, dengan huruf-huruf yang berkilau panik di udara. Order of the Seal membawa perwakilan ras-ras ke ruang mereka, dengan suara-suara yang rendah dan khawatir. Dan Aria — yang telah berbicara di hadapan semua orang, yang telah menantang penulis generasi pertama — berdiri sendirian di tengah alun-alun yang kosong, dengan jantung yang berdebar dan tangan yang gemetar.
 
 *Apa yang baru saja kulakukan?* tulisnya di udara, kepada dirinya sendiri — huruf-huruf yang berkilau perak, huruf-huruf yang tidak bisa dibaca siapa pun kecuali Vael.
 
@@ -113,10 +113,10 @@ Aria menatapnya lama. *Aku tidak tahu apa yang harus kulakukan,* tulisnya. *Aku 
 
 *Apa itu?* tanya Aria. *Di mana itu?*
 
-Verak menatap langit yang gelap itu — langit yang pertama kali ia lihat ketika ia masih kecil, langit yang telah ia tinggalkan selama seribu tahun — dan untuk pertama kalinya, ada sesuatu yang patah di wajahnya yang tua itu.
+Verak menatap langit yang gelap itu — langit yang telah ia jaga dari sisi dalam selama seribu tahun — dan untuk pertama kalinya, ada sesuatu yang patah di wajahnya yang tua itu.
 
 *Di Ruins of the Vael,* tulisnya. *Di tempat di mana kami menulis aturan-aturan itu. Di tempat di mana kami memutuskan untuk pergi. Di sana, tersembunyi di antara gulungan-gulungan yang tidak pernah dibaca siapa pun — ada catatan dari generasi pertama. Catatan tentang alasan kami pergi.*
 
 *Dan Thael tidak tahu?*
 
-*Thael tidak pernah membaca catatan itu,* tulis Verak. *Ia terlalu takut. Ia terlalu takut pada apa yang akan ditemukannya.* Ia menatap Aria lama. *Tetapi kau — kau belum pernah melihat dunia ini sebelum tiga hari yang lalu. Kau belum pernah menulis apa pun yang penting. Kau tidak punya apa pun untuk dilindungi kecuali kebenaran. Dan itulah mengapa kau — dan hanya kau — yang bisa menemukannya.*
+*Thael tidak tahu ruangan itu,* tulis Verak. *Ia menulis catatan itu, lalu pergi — dan selama seribu tahun ia melupakan alasannya sendiri.* Ia menatap Aria lama. *Tetapi kau — kau belum pernah melihat dunia ini sebelum kita kembali. Kau belum pernah menulis apa pun yang penting. Kau tidak punya apa pun untuk dilindungi kecuali kebenaran. Dan itulah mengapa kau — dan hanya kau — yang bisa menemukannya.*

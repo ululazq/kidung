@@ -3,7 +3,7 @@ title: "Bab 14: The Answer"
 chapter: 14
 ---
 
-Pada hari keempat belas, mereka pergi ke jantung reruntuhan itu — dan ribuan Vael, untuk pertama kalinya dalam seribu tahun, menjawab panggilan lagu itu.
+Pada hari kedua puluh dua, mereka pergi ke jantung reruntuhan itu — dan ribuan Vael, untuk pertama kalinya dalam seribu tahun, menjawab panggilan lagu itu.
 
 Mereka berjalan dalam diam. Ribuan penulis, di bawah langit yang bernyanyi, menuruni tangga-tangga batu yang telah tua sejak sebelum dunia ini ditulis. Di depan mereka, Aria membawa gulungan emas itu. Di sebelahnya, Verak — kunci yang telah menjaga pintu selama seribu tahun. Dan di belakang mereka, Thael — penulis generasi pertama yang telah melepaskan segalanya, berjalan bersama orang-orang yang pernah ingin ia kuasai.
 
@@ -31,7 +31,7 @@ Bukan keheningan yang menakutkan. Bukan keheningan yang membekukan. Tetapi kehen
 
 Aria membuka gulungan emas itu.
 
-Dan untuk pertama kalinya, di hadapan Sang Penyanyi itu sendiri, ia membacakan kata-kata yang telah ditulis generasi pertama — bukan kepada para penulis, tetapi kepada sumber lagu itu sendiri.
+Dan untuk pertama kalinya, di hadapan Sang Penyanyi itu sendiri, ia menjawab sumber lagu itu sendiri — bukan dengan membacakan gulungan itu kata demi kata, tetapi dengan kata-katanya sendiri, berdasarkan alasan yang tertulis di dalamnya.
 
 "*Kami menulis dunia ini,*" katanya, dan suaranya bergema di ruang itu. "*Kami mendengarkan lagumu — lagu yang telah bernyanyi sejak sebelum dunia ini ada — dan kami menuliskannya. Kami menuliskan sembilan nada. Kami menuliskan aturan-aturan. Kami menuliskan sistem yang menjadi dunia ini. Kami mengira kami menciptakannya. Kami mengira kami adalah pencipta. Tetapi sekarang kami tahu: kami hanyalah pencatat. Kami menuliskan apa yang telah kau nyanyikan. Dan ketika kami selesai, kami pergi — karena kami mencintai dunia ini, dan kami tahu bahwa satu-satunya cara ia bisa hidup adalah jika kami melepaskannya.*"
 
@@ -113,13 +113,13 @@ Dan ketika lagu itu selesai, sesuatu terjadi.
 
 Bukan di dalam sistem. Bukan di dalam reruntuhan. Tetapi di dalam setiap orang yang pernah menyentuh lagu itu — di dalam setiap orang yang pernah menulis, di dalam setiap orang yang pernah menjadi bagian dari cerita ini.
 
-Di Heart Garrison, Kiran berhenti di tengah pelajarannya. Ia merasakan sesuatu — sesuatu yang hangat, sesuatu yang telah menunggu — dan untuk pertama kalinya, Hearth-nya, yang tidak pernah tercatat, bernyanyi dengan lagu yang sama.
+Di Heart Garrison, Kiran berhenti di tengah pelajarannya. Ia merasakan sesuatu — sesuatu yang hangat, sesuatu yang telah menunggu — dan untuk pertama kalinya, Hearth yang dulu tidak tercatat itu bernyanyi dengan lagu yang sama.
 
-Di Durvahl, Wren menutup matanya. Ia mendengar lagu itu — lagu yang lengkap, lagu yang telah ia tunggu sepanjang hidupnya — dan ia tersenyum, karena ia tahu: lagu itu akhirnya utuh.
+Di Hearthhome, Wren menutup matanya. Ia mendengar lagu itu — lagu yang lengkap, lagu yang telah ia tunggu sepanjang hidupnya — dan ia tersenyum, karena ia tahu: lagu itu akhirnya utuh.
 
 Di gerbang kota, Iris berhenti di tengah langkahnya. Levelnya, yang tidak pernah stabil, bergetar — dan kemudian diam, bukan karena berhenti, tetapi karena akhirnya sejalan dengan sesuatu yang lebih besar dari angka. Di sebelahnya, Vox — nada sumbang yang telah menjadi bagian dari lagu itu — bernyanyi, dan untuk pertama kalinya, sumbang itu tidak terdengar seperti kesalahan. Ia terdengar seperti bagian.
 
-Di mesin tua Durvahl, Gren — mesin yang berhenti mencatat karena ia sendiri adalah lagu — mulai bernyanyi. Bukan melodi. Bukan nada. Tetapi sesuatu yang lebih tua: keheningan yang dipilih untuk menjadi bagian.
+Di Durvahl, Gren berdiri di depan mesin pencatatnya. Mesin itu tidak lagi bergetar menolak; jarum-jarumnya bergerak tenang, mencatat Vael sebagai bagian lagu — dan Gren, Forge of the Ascent, menunduk mendengarkan keheningan yang dipilih untuk menjadi bagian.
 
 Di kota, di desa, di tempat-tempat yang tidak tercatat, orang-orang berhenti. Mereka merasakan sesuatu — sesuatu yang telah lama hilang, sesuatu yang telah lama menunggu — dan untuk pertama kalinya, mereka tidak merasa sendirian.
 

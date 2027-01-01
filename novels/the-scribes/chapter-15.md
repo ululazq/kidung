@@ -11,7 +11,7 @@ Dan ketika mereka keluar, dunia menunggu mereka.
 
 Bukan dengan ketakutan. Bukan dengan kecurigaan. Tetapi dengan keheningan — keheningan yang hangat, keheningan yang telah menunggu selama seribu tahun untuk bertemu dengan penulisnya.
 
-Di alun-alun Rimbor, ribuan orang berdiri. Mereka tidak tahu apa yang telah terjadi di jantung reruntuhan itu. Mereka tidak tahu apa yang telah selesai. Tetapi mereka merasakannya — mereka merasakan bahwa sesuatu yang telah lama hilang akhirnya kembali, dan mereka menunggu untuk melihatnya.
+Di alun-alun Heart Garrison, ribuan orang berdiri. Mereka tidak tahu apa yang telah terjadi di jantung reruntuhan itu. Mereka tidak tahu apa yang telah selesai. Tetapi mereka merasakannya — mereka merasakan bahwa sesuatu yang telah lama hilang akhirnya kembali, dan mereka menunggu untuk melihatnya.
 
 Dan ketika para Vael itu berjalan ke alun-alun, dengan Aria di depan, dengan Verak di sebelahnya, dengan Thael di belakang mereka — orang-orang tidak berlutut. Mereka tidak takut. Mereka hanya menatap — menatap penulis yang telah pergi, penulis yang telah kembali, penulis yang telah menjadi bagian dari cerita mereka.
 
@@ -57,13 +57,13 @@ Ia tidak lagi menjadi kunci. Ia tidak lagi menjadi penjaga. Ia hanya Verak — V
 
 "Kau terlihat aneh tanpa beban," kata sebuah suara di sebelahnya.
 
-Verak menoleh. Wren berdiri di sana — pendengar yang telah menjaga kepingan itu, pendengar yang telah percaya pada lagu itu sepanjang hidupnya, pendengar yang sekarang menatap penulis yang telah menjaga pintu.
+Verak menoleh. Wren berdiri di sana — penjaga-pendengar yang telah mendengar ketukan itu sepanjang hidupnya, yang telah percaya pada lagu itu, pendengar yang sekarang menatap penulis yang telah menjaga pintu.
 
 "Aku tidak tahu bagaimana rasanya," kata Verak. "Aku sudah lupa."
 
 "Kau akan terbiasa," kata Wren. "Aku butuh waktu — tetapi akhirnya, aku terbiasa. Aku terbiasa dengan gagasan bahwa lagu itu tidak perlu dijaga. Ia hanya perlu didengarkan."
 
-Verak menatapnya lama. "Kau telah menjaga kepingan itu sepanjang hidupmu. Kau telah menunggu selama itu — menunggu sesuatu yang tidak pernah kau pahami sepenuhnya."
+Verak menatapnya lama. "Kau telah mendengarkan ketukan itu sepanjang hidupmu. Kau telah menunggu selama itu — menunggu sesuatu yang tidak pernah kau pahami sepenuhnya."
 
 "Aku tahu," kata Wren. "Tetapi aku tidak pernah menunggu sendirian. Itulah yang membuatku bertahan."
 
@@ -95,7 +95,7 @@ Ia hanya berdiri di sana, di tengah dunia yang telah ia tulis, dan ia menjadi ba
 
 Di antara kerumunan itu, ada orang-orang yang pernah menulis nama Vael di daftar ancaman.
 
-Anggota Ordo Penegak — yang dulu berjaga di gerbang kota, yang dulu menyiapkan diri untuk menghadapi kembalinya penulis sistem — berdiri di tepi alun-alun itu, dan mereka tidak tahu harus melakukan apa. Mereka telah menghabiskan berabad-abad bersiap menghadapi momen ini. Mereka telah menghabiskan berabad-abad membayangkan perang.
+Anggota Order of the Seal — yang dulu berjaga di gerbang kota, yang dulu menyiapkan diri untuk menghadapi kembalinya penulis sistem — berdiri di tepi alun-alun itu, dan mereka tidak tahu harus melakukan apa. Mereka telah menghabiskan berabad-abad bersiap menghadapi momen ini. Mereka telah menghabiskan berabad-abad membayangkan perang.
 
 Tetapi tidak ada perang. Tidak ada yang perlu dilawan.
 
@@ -105,7 +105,7 @@ Ia duduk di samping seorang Vael tua, dan ia bertanya, "Apa yang kau tulis?"
 
 Vael tua itu menatapnya lama — lalu tersenyum. "Aku tidak tahu," katanya. "Aku telah lupa. Tetapi malam ini, mungkin aku akan mengingatnya."
 
-Dan untuk pertama kalinya, Ordo Penegak — yang telah bersiap melawan penulis sistem selama seribu tahun — menyadari bahwa mereka tidak perlu lagi bersiap.
+Dan untuk pertama kalinya, Order of the Seal — yang telah bersiap melawan penulis sistem selama seribu tahun — menyadari bahwa mereka tidak perlu lagi bersiap.
 
 Mereka hanya perlu belajar hidup bersama.
 
@@ -125,7 +125,7 @@ Aria menatap langit itu — langit yang bernyanyi, langit yang telah ia bantu se
 
 Setelah kerumunan itu bubar, Aria berjalan sendirian ke tepi kota.
 
-Ia membawa gulungan emas itu — gulungan yang telah ia bawa dari sisi luar, gulungan yang berisi alasan Vael pergi — dan untuk pertama kalinya, ia membukanya bukan untuk membacakannya, tetapi untuk menulis.
+Ia membawa gulungan emas itu — gulungan yang disimpan Verak selama seribu tahun, gulungan yang berisi alasan Vael pergi — dan untuk pertama kalinya, ia membukanya bukan untuk membacakannya, tetapi untuk menulis.
 
 Ia menulis tentang dunia yang telah ia lihat. Ia menulis tentang lagu yang telah ia bantu selesaikan. Ia menulis tentang penulis yang telah pulang, dan ciptaan yang telah menunggu, dan cerita yang akhirnya menjadi utuh.
 
@@ -137,6 +137,8 @@ Bukan seperti catatan. Bukan seperti aturan. Tetapi seperti bagian dari lagu itu
 
 Untuk pertama kalinya, Aria memahami apa artinya menjadi Scribe.
 
+Di tepi penglihatannya, sesuatu yang tidak pernah ada sebelumnya kini tercatat — bukan angka, bukan tier, bukan level. Hanya satu kata, tenang seperti nada yang akhirnya menemukan tempatnya: **Scribe**. Sistem itu mencatat class-nya. Bukan sebagai penulis yang berada di atas cerita, tetapi sebagai bagian dari lagu itu.
+
 Bukan penulis yang menguasai cerita. Bukan pencipta yang mengendalikan dunia. Tetapi orang yang menulis karena mencintai — orang yang menulis sebagai bagian dari cerita itu, bukan di atasnya.
 
 Ia menutup gulungan itu, dan untuk pertama kalinya, ia tidak merasa perlu menulis lagi.
@@ -147,7 +149,7 @@ Aria tersenyum. Lalu ia berjalan pulang.
 
 ---
 
-Dan di langit itu, di antara dua belas nada, ada satu nada yang baru — nada yang tidak ditulis oleh siapa pun, nada yang lahir dari pilihan untuk kembali, nada yang bernyanyi dengan cara yang sama dengan hati Aria.
+Dan di langit itu, di antara dua belas nada, ada nada kedua belas — nada baru yang tidak ditulis oleh siapa pun, nada yang lahir dari pilihan untuk kembali, nada yang bernyanyi dengan cara yang sama dengan hati Aria.
 
 Pelan. Hangat.
 
