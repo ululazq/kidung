@@ -81,7 +81,7 @@ Bukan karena sedih. Bukan karena takut. Tetapi karena sesuatu yang lebih tua, le
 
 "Aku bukan siapa-siapa," katanya, dan suaranya pecah. "Selama delapan belas tahun, aku pikir aku bukan siapa-siapa. Aku pikir sistem itu benar. Aku pikir aku adalah kegagalan, ruang kosong, bayangan yang tidak pernah diisi."
 
-"Dan sekarang kau tahu," kata Nadia, duduk di sampingnya, "bahwa kau adalah satu-satunya orang di dunia ini yang membawa bagian dari lagu itu. Kau bukan ruang kosong, Kiran. Kau adalah ruang yang membuat lagu itu bisa selesai."
+"Dan sekarang kau tahu," kata Nadia, duduk di sampingnya, "bahwa kau adalah satu-satunya orang yang hidup sekarang yang bisa menyanyikan bagian lagu yang hilang itu. Kau bukan ruang kosong, Kiran. Kau adalah ruang yang membuat lagu itu bisa selesai."
 
 Kiran menatap langit yang bernyanyi itu. Sembilan sungai cahaya, mengalir di atasnya, menunggu.
 
@@ -107,7 +107,7 @@ Kiran menatap langit yang bernyanyi itu. "Aku tidak tahu. Aku tidak pernah menya
 
 Kiran menatapnya lama. "Kau percaya padaku."
 
-"Aku tidak percaya pada angka," kata Nadia. "Aku tidak percaya pada sistem. Aku tidak percaya pada lagu yang tidak pernah selesai. Tetapi aku percaya padamu." Ia menatap Kiran, dan di matanya yang perak, ada sesuatu yang lebih dalam dari rasa ingin tahu — sesuatu yang telah tumbuh selama perjalanan ini, pelan dan sabar seperti keheningan di dalam dada Kiran. "Kau satu-satunya orang yang tidak bisa kuukur, Kiran. Maka kau satu-satunya orang yang bisa kupercaya apa adanya."
+"Aku tidak percaya pada angka," kata Nadia. "Aku tidak percaya pada sistem. Aku tidak percaya pada lagu yang tidak pernah selesai. Tetapi aku percaya padamu." Ia menatap Kiran, dan di matanya yang perak, ada sesuatu yang lebih dalam dari rasa ingin tahu — sesuatu yang telah tumbuh selama perjalanan ini, pelan dan sabar seperti keheningan di dalam dada Kiran. "Kau satu-satunya orang yang pernah kutemui yang tidak bisa kuukur, Kiran. Maka kau satu-satunya orang yang bisa kupercaya apa adanya."
 
 ---
 
@@ -139,4 +139,4 @@ Ia menatap langit yang bernyanyi itu — sembilan sungai cahaya, menunggu nada y
 
 Nadia berdiri di sampingnya, tanpa berkata apa-apa. Ia hanya mengulurkan tangannya, dan Kiran mengambilnya.
 
-Di bawah langit yang bernyanyi, di bawah sembilan sungai cahaya, di bawah keheningan yang telah menunggu selama ribuan tahun, dua orang yang tidak bisa diukur itu berdiri bersama — dan untuk pertama kalinya, keheningan di dalam dada Kiran terasa seperti rumah.
+Di bawah langit yang bernyanyi, di bawah sembilan sungai cahaya, di bawah keheningan yang telah menunggu selama ribuan tahun, dua orang itu — yang tidak bisa diukur, dan yang tidak bisa mengukurnya — berdiri bersama — dan untuk pertama kalinya, keheningan di dalam dada Kiran terasa seperti rumah.

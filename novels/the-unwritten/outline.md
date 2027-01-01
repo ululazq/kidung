@@ -1,77 +1,90 @@
 # Outline — The Unwritten
 
-16 bab, 4 babak. ~1.800 kata/bab. POV third person terbatas (Kiran).
+16 bab, 4 babak. ~1.500–1.700 kata/bab. POV third person terbatas (Kiran), kecuali sisipan pendek detak membeku/klimaks/epilog.
 
 ## Babak I — The Unrecorded (bab 1–4)
 
 **Bab 1 — The Failed Kindling**
 **Status**: selesai
-- Rimbor; Kiran, 19 tahun, hidup sebagai bayangan — Kindling-nya gagal 18 tahun lalu, sistem tidak bisa menulisnya.
-- Sembilan Scepter bernyanyi untuk pertama kalinya; Kiran mendengar *seluruh* lagu.
+- Rimbor; Kiran, ~30 tahun, hidup sebagai bayangan — Kindling-nya gagal usia 12, delapan belas tahun lalu; sistem tidak bisa menulisnya. Ia bukan satu-satunya orang tidak tercatat yang pernah ada, tetapi satu-satunya kegagalan yang diakui terbuka dalam catatan Rimbor.
+- Malam sembilan Scepter bernyanyi untuk pertama kalinya; Kiran mendengar *seluruh* lagu dan bertemu Nadia (Seer bermata perak) di jalan.
 
 **Bab 2 — The Seer Who Couldn't See**
 **Status**: selesai
-- Nadia (Seer) — tidak bisa melihat level Kiran; pertemuan pertama di Rimbor Archives.
-- Lagu semakin jelas; Kiran tahu ia harus mencari tahu.
+- Sore berikutnya di Rimbor Archives; Nadia (19, Silver 26, bekerja di Archives tiga tahun) menunjukkan catatan ruang kosong / "nada yang tidak ditulis".
+- Keputusan berangkat ke Heart of the World / Heart Garrison.
 
 **Bab 3 — The Nine Sing**
 **Status**: selesai
-- Scepter bernyanyi di seluruh dunia; Wren, Gren, Arden mendengar; desas-desus tentang "yang tidak tercatat".
+- Perjalanan utara sebelas hari; pedagang ikut mendengar lagu; hari keenam gema nada tumbuh dalam diri Kiran (bukan naik level).
+- Hari ketujuh Arden Ash (Emerald 45, Prism) menamai Kiran sebagai penghapusan/ruang kosong; hari kedelapan Wren (Hearthkin, penjaga-pendengar) bergabung.
 
 **Bab 4 — The Decision**
 **Status**: selesai
-- Kiran dan Nadia berangkat ke Heart Garrison; akhir Babak I.
+- Hari kesebelas tiba di Heart Garrison; sembilan Scepter dalam lingkaran batu; Wren mendengar gema tempat nada kesepuluh (bukan keheningannya).
+- Gren (Forge of the Ascent) dan ruangan mesin; batu berkata "Akhirnya"; keputusan pergi ke Ruins of the Vael.
 
 ## Babak II — The Song (bab 5–8)
 
 **Bab 5 — The Prism Sees**
 **Status**: selesai
-- Heart Garrison; Arden — Prism — melihat bahwa Kiran tidak tercatat: "sistem tidak bisa menulismu."
+- Tiga hari perjalanan; kota Vael yang utuh; gerbang keheningan; aturan sistem terasa sebagai nada; gema keheningan menyentuh Kiran (nada tidak dipindahkan).
 
 **Bab 6 — The Listeners**
 **Status**: selesai
-- Wren (cameo) — mendengar lagu untuk pertama kali; Gren (cameo) — mesin mencatat lagu; arah ke Ruins of the Vael.
+- Berkemah tiga hari di reruntuhan; Gren menyusul dari Heart Garrison dan melaporkan mesin berhenti mencatat Kiran sejak malam gerbang.
+- Vael dinamai pencatat, bukan pencipta; keputusan turun; tangga dan pintu batu ditemukan.
 
 **Bab 7 — The Curator**
 **Status**: selesai
-- Perjalanan ke Ruins of the Vael; Veylan — Curator of the Last Note — muncul; ia tahu sesuatu.
+- Arden berangkat ke Rimbor, Wren ke Hearthhome, Gren berkemah di gerbang; Kiran dan Nadia masuk aula bawah kota.
+- Veylan — Curator of the Last Note — menceritakan kebenaran penuh: sistem adalah lagu, nada keheningan disegel karena takut.
 
-**Bab 8 — The Writers (midpoint twist)**
+**Bab 8 — The Writers (midpoint)**
 **Status**: selesai
-- Vael = pencatat, bukan pencipta; sistem = lagu; nada keheningan disembunyikan; Sang Penyanyi bangun.
+- Brankas ruang kosong (nada bukan benda yang disimpan); lagu mencoba selesai tanpa nada keheningan.
+- Dunia membeku satu detak (Rimbor, gerbang reruntuhan, Hearthhome, Durvahl); Sang Penyanyi bergerak di bawah.
 
 ## Babak III — The Silence (bab 9–12)
 
 **Bab 9 — The Unmeasured**
 **Status**: selesai
-- Nadia dan Kiran; "aku tidak bisa melihat levelmu — maka kau satu-satunya yang bisa kulihat apa adanya"; kebenaran keheningan.
+- Jeda satu hari di aula; Nadia menunjukkan level Silver 26 yang muncul pada Kindling usia 12; "aku tidak bisa melihat levelmu — maka kau satu-satunya orang yang pernah kutemui yang bisa kulihat apa adanya".
+- Masa lalu Kiran; Lyra, pendengar tidak tercatat sebelumnya yang turun sendirian dan tidak kembali.
 
 **Bab 10 — The Machine Stops**
 **Status**: selesai
-- Gren — mesin berhenti mencatat Kiran; sistem tidak bisa menulis keheningan; keputusan: turun ke bawah reruntuhan.
+- Gren di gerbang membuktikan mesin portabelnya berhenti di hadapan Kiran; Gren kembali ke Heart Garrison sebagai saksi.
+- Kiran, Nadia, dan Veylan turun melewati lubang di lantai aula.
 
 **Bab 11 — The Born of Silence**
 **Status**: selesai
-- Kebenaran Kiran — ia lahir dari keheningan di antara nada; ia bukan kegagalan; ia adalah satu-satunya yang bisa menyanyikan nada yang hilang.
+- Pintu langit lagu dan catatan pertama Vael; Kiran lahir dari keheningan di antara nada, bukan kegagalan.
+- Ia satu-satunya orang yang hidup sekarang yang bisa menyanyikan nada yang hilang.
 
 **Bab 12 — The Fear of the End**
 **Status**: selesai
-- Veylan mengungkap: ia menyembunyikan nada keheningan karena takut; konfrontasi — Kiran memilih mendengarkan, bukan melawan.
+- Detak kedua hilang; Veylan mencoba menghentikan Kiran di pintu bernyanyi.
+- Kiran memilih mendengarkan kisah Lyra, bukan melawan; bertiga masuk bersama.
 
 ## Babak IV — The Last Note (bab 13–16)
 
 **Bab 13 — The First Singer (twist kedua)**
 **Status**: selesai
-- Sang Penyanyi bangun; tuli terhadap keheningan; ia akan menyelesaikan lagu dengan cara yang salah; Veylan menyadari ia salah.
+- Sang Penyanyi bangun; tuli terhadap keheningan; akan menyelesaikan lagu dengan cara yang salah; Veylan menyadari ia salah.
+- Kiran mulai menyanyikan keheningan di akhir bab.
 
 **Bab 14 — The Silence Sung (klimaks)**
 **Status**: selesai
-- Kiran menyanyikan nada keheningan di hadapan Sang Penyanyi; lagu selesai dengan benar; dunia tidak membeku; sistem terbuka untuk yang tidak tercatat.
+- Nada keheningan menjadi bagian lagu; Sang Penyanyi akhirnya mendengar; dunia tidak membeku.
+- Saksi: Gren dan mesinnya di Heart Garrison, Arden di Rimbor, Wren di Hearthhome; kehangatan menyerupai Hearth tertinggal dalam diri Kiran.
 
 **Bab 15 — The Finished Song**
 **Status**: selesai
-- Setelahnya — Veylan dipahami (akhir bukan kehancuran); Kiran diterima; Nadia dan Kiran.
+- Kembali ke Heart Garrison; Wren datang; orang-orang tidak tercatat lain akhirnya muncul.
+- Orde Penegak mencatat class **Unwritten** tanpa level/tier; Veylan dipahami; Kiran berjanji mengajar.
 
 **Bab 16 — Epilog: The New Note**
 **Status**: selesai
-- Kiran, Unwritten, menjadi bagian dari lagu; Wren mendengar lagu baru; hook universe: lagu yang selesai mengungkap sesuatu — sistem diciptakan untuk menahan sesuatu yang lebih tua, dan lagu itu adalah gerbangnya.
+- Tiga bulan kemudian: sekolah untuk yang tidak tercatat di Heart Garrison; Kiran, Unwritten, menjadi nada kesepuluh.
+- Veylan tinggal di reruntuhan bersama Sang Penyanyi; Wren mendengar lagu utuh; hook universe: lagu yang selesai adalah pintu — sesuatu yang lebih tua, di balik lagu itu, terbangun dan tersenyum.

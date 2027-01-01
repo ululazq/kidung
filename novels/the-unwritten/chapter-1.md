@@ -29,7 +29,7 @@ Kiran ingat Pendeta Orde yang berlutut di hadapannya, dengan tangan yang terulur
 
 Tidak ada yang berteriak. Tidak ada yang bersorak. Para pencatat tidak menuliskan apa pun, karena tidak ada yang bisa ditulis. Dan Kiran berdiri di tengah alun-alun itu, dengan tangan yang kosong, dengan dada yang kosong — dan untuk pertama kalinya, ia merasakan apa artinya menjadi tidak ada.
 
-Itu adalah satu-satunya Kindling yang gagal dalam sejarah Rimbor. Para pencatat tidak tahu apa yang harus ditulis, jadi mereka tidak menulis apa pun. Dan karena tidak ada yang tertulis, tidak ada yang bisa mengingatnya dengan benar — tidak ada catatan tentang wajahnya, tidak ada catatan tentang namanya, tidak ada catatan tentang apa pun.
+Itu adalah satu-satunya Kindling gagal yang pernah diakui terbuka dalam catatan Rimbor. Para pencatat tidak tahu apa yang harus ditulis, jadi mereka tidak menulis apa pun. Dan karena tidak ada yang tertulis, tidak ada yang bisa mengingatnya dengan benar — tidak ada catatan tentang wajahnya, tidak ada catatan tentang namanya, tidak ada catatan tentang apa pun. Jika ada orang lain seperti dia, mereka — seperti dia sesudah hari itu — belajar bersembunyi.
 
 Kiran tidak pernah menerima surat Kindling. Ia tidak pernah menerima catatan level. Ia tidak pernah menerima apa pun dari sistem — kecuali ketiadaan itu sendiri, yang mengikutinya seperti bayangan.
 
@@ -61,7 +61,7 @@ Ia merasakan bahwa ia mengenalnya.
 
 "Kau baik-baik saja?"
 
-Kiran membuka matanya. Seorang perempuan berdiri di hadapannya — muda, dengan rambut gelap yang diikat longgar, dengan mata yang terlalu tajam untuk usianya. Ia tidak menatap Kiran dengan kebingungan yang biasa. Ia menatapnya dengan cara yang berbeda — seperti sedang mencoba membaca sesuatu yang tidak bisa ia baca.
+Kiran membuka matanya. Seorang perempuan berdiri di hadapannya — muda, dengan rambut gelap yang diikat longgar, dengan mata perak yang terlalu tajam untuk usianya. Ia tidak menatap Kiran dengan kebingungan yang biasa. Ia menatapnya dengan cara yang berbeda — seperti sedang mencoba membaca sesuatu yang tidak bisa ia baca.
 
 "Aku baik-baik saja," kata Kiran, dan mencoba melangkah mundur, seperti yang selalu ia lakukan.
 
@@ -125,7 +125,7 @@ Ia tidak tahu ke mana harus mencari. Ia tidak tahu apa yang harus dicari. Tetapi
 
 Ia berpakaian dengan cepat — jubah sederhana, sepatu yang sudah usang, tidak ada senjata, tidak ada apa pun yang bisa diukur — dan ia berjalan ke arah suara itu.
 
-Ke arah tengah kota. Ke arah tempat sembilan Scepter Rimbor berada.
+Ke arah tengah kota. Ke arah Archives, tempat catatan tentang Scepter disimpan.
 
 Di sepanjang jalan, orang-orang menatapnya dengan cara yang sama seperti biasanya — dengan kebingungan, dengan keanehan, dengan tatapan yang bertanya: *siapa kau?* Tetapi untuk pertama kalinya, Kiran tidak menunduk.
 

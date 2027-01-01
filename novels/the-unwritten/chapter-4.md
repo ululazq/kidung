@@ -17,11 +17,11 @@ Kiran menutup matanya. "Ia ada di sini juga," katanya. "Ia lebih kuat di sini. S
 
 "Apa?"
 
-"Bukan sembilan suara," kata Wren, dengan mata yang tertutup. "Aku bisa mendengar sepuluh."
+"Bukan hanya sembilan suara," kata Wren, dengan mata yang tertutup. "Di bawah mereka ada sesuatu yang kesepuluh yang menunggu — bukan nada, bukan pula keheningan itu sendiri. Hanya gema tempatnya."
 
 Kiran menatapnya. "Sepuluh?"
 
-"Sembilan Scepter bernyanyi," kata Wren. "Tetapi ada suara yang kesepuluh — di bawah mereka, di dalam mereka, di balik mereka. Suara yang lebih tua, yang lebih dalam, yang tidak bernyanyi dengan yang lain. Ia... menunggu." Ia membuka matanya. "Dan aku tidak tahu apakah itu suara yang sama dengan ruang kosong yang kau dengar, atau sesuatu yang lain."
+"Sembilan Scepter bernyanyi," kata Wren. "Tetapi di bawah mereka, di dalam mereka, di balik mereka, ada ruang yang lebih tua dan lebih dalam. Ia tidak bernyanyi dengan yang lain. Ia... menunggu." Ia membuka matanya. "Aku tidak bisa mendengar keheningan di dalam ruang itu, Kiran. Hanya kau yang bisa. Aku hanya mendengar bahwa tempatnya ada."
 
 Kiran menatap benteng itu untuk waktu yang lama. Di dalam dirinya, nada yang telah tumbuh selama seminggu terakhir berdenyut — pelan, sabar, seperti sesuatu yang sedang menunggu untuk dinyanyikan.
 
@@ -41,7 +41,7 @@ Di dalam Heart Garrison, di aula besar tempat sembilan Scepter berdiri dalam lin
 
 "Ruang kosong," bisik Nadia. "Kau juga bisa merasakannya."
 
-"Aku tidak bisa merasakannya," kata Gren. "Aku bisa mendengarnya. Mesin ini bernyanyi — sembilan nada, seperti yang kalian tahu. Tetapi sejak tiga minggu yang lalu, ada sesuatu yang berubah. Ada sebuah ruang di antara nada-nada itu yang tidak pernah ada sebelumnya — sebuah ruang yang semakin mengembang, yang sedang mencari sesuatu."
+"Aku tidak bisa merasakannya," kata Gren. "Aku bisa mendengarnya. Mesin ini bernyanyi — sembilan nada, seperti yang kalian tahu. Tetapi sejak malam lagu itu mulai — dua belas malam yang lalu — ada sesuatu yang berubah. Ada sebuah ruang di antara nada-nada itu yang tidak pernah ada sebelumnya — sebuah ruang yang semakin mengembang, yang sedang mencari sesuatu."
 
 "Sedang mencari Kiran," kata Arden.
 
@@ -57,11 +57,11 @@ Malam itu, Gren membawa mereka ke ruangan mesin — ruangan yang tidak pernah di
 
 Itu adalah ruangan yang luas, yang terbentang di bawah seluruh benteng, dengan kolom-kolom batu yang berdiri dalam lingkaran-lingkaran yang saling bertautan. Di tengahnya, sebuah batu besar berdenyut dengan cahaya yang pelan — denyut sistem itu sendiri, jantung dari Ascent.
 
-"Selama lima puluh tahun," kata Gren, "aku telah berdiri di ruangan ini, mendengarkan denyut ini. Aku telah mendengar denyut asli dan denyut yang menyamar. Aku telah mendengar keretakan yang dipalu dari dalam selama seribu tahun. Aku telah mendengar mesin ini bernyanyi ketika Hearth dikembalikan oleh Hollow King. Tetapi aku belum pernah mendengar ini." Ia menatap batu itu. "Batu ini tidak pernah berbicara kepada siapa pun. Ia hanya berdenyut — teratur, seperti jantung. Tetapi sejak tiga minggu yang lalu, denyutnya berubah. Ia tidak lagi berdenyut seperti jantung. Ia bernyanyi seperti... sesuatu yang sedang menunggu."
+"Selama lima puluh tahun," kata Gren, "aku telah berdiri di ruangan ini, mendengarkan denyut ini. Aku telah mendengar denyut asli dan denyut yang menyamar. Aku telah mendengar keretakan yang dipalu dari dalam selama ribuan tahun. Aku telah mendengar mesin ini bernyanyi ketika Hearth dikembalikan oleh Hollow King. Tetapi aku belum pernah mendengar ini." Ia menatap batu itu. "Batu ini tidak pernah berbicara kepada siapa pun. Ia hanya berdenyut — teratur, seperti jantung. Tetapi sejak malam lagu itu mulai, denyutnya berubah. Ia tidak lagi berdenyut seperti jantung. Ia bernyanyi seperti... sesuatu yang sedang menunggu."
 
 "Menunggu apa?" tanya Nadia.
 
-"Aku tidak tahu," kata Gren. "Tetapi aku tahu bahwa sembilan Scepter tidak pernah bernyanyi sebelum tiga minggu yang lalu. Dan aku tahu bahwa mereka tidak akan berhenti bernyanyi sampai sesuatu terjadi." Ia menatap Kiran. "Dan aku tahu bahwa sesuatu itu ada hubungannya denganmu."
+"Aku tidak tahu," kata Gren. "Tetapi aku tahu bahwa sembilan Scepter tidak pernah bernyanyi sebelum malam itu. Dan aku tahu bahwa mereka tidak akan berhenti bernyanyi sampai sesuatu terjadi." Ia menatap Kiran. "Dan aku tahu bahwa sesuatu itu ada hubungannya denganmu."
 
 "Kenapa aku?" tanya Kiran, untuk kesekian kalinya. "Aku bukan siapa-siapa."
 
@@ -95,7 +95,7 @@ Gren menatapnya lama. Kemudian ia berkata, dengan suara yang pelan: "Kau tahu, a
 
 Kiran menatapnya, dengan jantung yang berdebar. "Dan apa yang akan terjadi jika ia mengembalikannya?"
 
-"Aku tidak tahu," kata Gren, dengan suara yang pelan. "Legenda itu tidak pernah berkata. Tetapi aku tahu satu hal: sembilan Scepter tidak pernah bernyanyi sebelum malam kau lahir. Dan mereka tidak pernah berhenti bernyanyi sejak itu." Ia menatap Kiran lama. "Kau bukan kebetulan, Kiran. Kau adalah jawaban dari sebuah pertanyaan yang belum pernah diajukan siapa pun."
+"Aku tidak tahu," kata Gren, dengan suara yang pelan. "Legenda itu tidak pernah berkata. Tetapi aku tahu satu hal: sembilan Scepter tidak pernah bernyanyi sebelum malam kau pertama kali mendengarnya. Mereka diam selama ribuan tahun, lalu mulai — dan kau adalah satu-satunya yang mendengar seluruh lagunya." Ia menatap Kiran lama. "Kau bukan kebetulan, Kiran. Kau adalah jawaban dari sebuah pertanyaan yang belum pernah diajukan siapa pun."
 
 ---
 

@@ -1,39 +1,35 @@
 # Laporan Kontinuitas: The Unwritten
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–16 (novel selesai) terhadap `bible.md`, `outline.md`, dan `novels/auren/bible.md`.
+Cakupan: bab 1–16 (novel selesai) terhadap `bible.md` dan `outline.md`.
+Catatan: laporan lama mengklaim nol drift dan nol masalah; audit ulang terhadap teks penuh menemukan klaim itu tidak benar. Laporan ini menggantikannya dan mencatat keputusan kanon audit ulang.
 
 ## Ringkasan
 
-Enam belas bab diperiksa: nama kanon, ledger level, rantai timeline, sistem kekuatan, rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol kalimat kembar; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; hook bab 16 (lagu selesai = pintu; sesuatu yang lebih tua terbangun) menyambung The Unheard. Perbaikan besar diterapkan dalam audit sebelumnya (pengecualian umur Veylan, konsistensi 12+18=30 Kiran) — semuanya kini konsisten.
+Enam belas bab diperiksa penuh: nama/istilah, ledger level, timeline dan pergerakan tokoh, sistem kekuatan, siapa-tahu-apa, POV, meta-label, dan janji bible/outline. Alur besar tidak diubah. Perbaikan diterapkan pada teks bab dan pada bible/outline/README agar ketiganya menggambarkan novel yang sama.
 
-## Konsistensi terkonfirmasi
+## Keputusan kanon (audit ulang)
 
-- **Nama kanon**: Kiran, Nadia, Veylan, Sang Penyanyi Pertama, Arden (cameo), Gren (cameo), Wren (cameo), Elira (cameo), Eryx (cameo), Serana (cameo), Rimbor, Heart Garrison, Ruins of the Vael, Ashes Market, Unwritten, Curator, nada keheningan. Nol drift.
-- **Usia Kiran** (audit 2026-08): ~30 — Kindling gagal usia 12, "18 tahun lalu" (bab 1) → 12+18 = 30 ✓. Nadia ~19. Veylan ~1.500 (pengecualian umur terdokumentasi: pola penjaga artefak kunci — Seren ~1.000 th; nada keheningan yang ia jaga menopang hidupnya).
-- **Kiran — the Unwritten** (class, bab 15): lahir tanpa Hearth; Kindling gagal; sistem tidak bisa menulisnya — bukan kegagalan, ia lahir *dari* keheningan di antara nada; satu-satunya yang bisa mendengar seluruh lagu termasuk nada hilang. Konsisten dari bab 1–16; sistem "tidak bisa menulis keheningan" (mesin berhenti mencatat, bab 10).
-- **Twist midpoint (bab 8)**: Vael = **pencatat**, bukan pencipta; sistem = lagu; sembilan Scepter = sembilan nada; nada ke-10 (keheningan) disembunyikan Vael karena takut pada akhir. Konsisten dengan The Remembering (Thael menyembunyikan) dan universe bible.
-- **Twist kedua (bab 13)**: yang bangun = **Sang Penyanyi Pertama**, sumber lagu; tuli terhadap keheningan; tanpa nada itu lagu selesai dengan salah = dunia membeku. Bukan jahat — tidak bisa mendengar hal terpenting. Konsisten dengan The Remembering (First Singer menyanyikan lagu pertama) dan The Duet (First Singer akhirnya mendengar keheningan).
-- **Klimaks (bab 14)**: Kiran menyanyikan nada keheningan → lagu selesai dengan benar; dunia tidak membeku; sistem mendapat keheningan; yang tidak tercatat punya tempat. Nol pengorbanan — tema universe.
-- **Sistem kekuatan**: tanpa level untuk Kiran by design; Nadia Seer Silver 26 (kombinasi valid); Arden Emerald 45 (konsisten). Nol pelanggaran; pengecualian keterbacaan Sight (Unwritten) konsisten aturan 3a.
-- **Rantai setup→payoff utama — semua tuntas**: Kiran lahir tanpa Hearth (bab 1 → bab 14); Kindling gagal (bab 1 → bab 11); Nadia tak bisa melihat level Kiran (bab 2 → bab 14); sembilan Scepter bernyanyi (bab 3 → bab 8); Vael = pencatat (bab 6 → bab 8); nada keheningan disembunyikan (bab 7 → bab 12 Veylan menyimpannya); "sistem tidak bisa menulismu" (bab 5 → bab 15); Sang Penyanyi tuli (bab 13 → bab 14); Veylan takut akhir (bab 7 → bab 15 akhir bagian lagu); lagu selesai benar (bab 14 → bab 16); Wren mendengar lagu (bab 6 → bab 16); mesin berhenti mencatat Kiran (bab 10 → bab 16 sistem belajar keheningan).
-- **Siapa tahu apa**: Kiran tidak tahu mengapa ia tidak tercatat sampai bab 8; Nadia tidak tahu artinya sampai bab 9; Veylan tahu nada keheningan ada + di mana (bab 7), takut menyanyikannya (bab 12); Arden pertama menyadari artinya (bab 5); Sang Penyanyi tahu lagu tidak selesai (bab 13). Konsisten.
-- **Timeline besar**: Rimbor, Scepter bernyanyi (bab 1–3) → berangkat ke Heart Garrison (bab 4–5) → Wren/Gren (bab 6) → perjalanan ke Ruins + Veylan (bab 7) → midpoint: dunia membeku satu detak (bab 8) → Babak III (bab 9–10) → kebenaran Kiran (bab 11) → konfrontasi Veylan (bab 12) → Sang Penyanyi bangun (bab 13) → klimaks (bab 14) → setelahnya (bab 15) → epilog: sekolah untuk yang tidak tercatat (bab 16).
-- **Panjang bab**: 16/16 dalam band (rata-rata ±1.557 kata). Nol H1 di body. Nol duplikasi.
+- **Usia**: Kiran ~30 tahun (Kindling gagal usia 12, delapan belas tahun lalu). Outline lama yang menyebut Kiran 19 tahun salah hitung dan diperbaiki. Nadia 19 tahun, bekerja di Archives tiga tahun, Silver 26; levelnya muncul pada Kindling usia 12, bukan sejak lahir. Arden Emerald 45 kini disebut di teks (bab 3). Veylan ~1.500 tahun dengan pengecualian umur penjaga artefak kunci sebagaimana di bible.
+- **Orang tidak tercatat**: Kiran bukan satu-satunya yang pernah ada. Segelintir orang seperti dia hidup bersembunyi (Lyra di masa lalu; kerumunan bab 15); Kindling Kiran adalah satu-satunya kegagalan yang diakui terbuka dalam catatan Rimbor. Kekhasan Kiran adalah ia satu-satunya orang yang hidup sekarang yang mendengar seluruh lagu dan bisa menyanyikan nada yang hilang. Klaim "satu-satunya di dunia" di teks dilunakkan menjadi "satu-satunya yang pernah kutemui / yang hidup sekarang".
+- **Lyra**: pendengar tidak tercatat sebelumnya yang mendengar lagu hampir seluruhnya, tetapi pada zamannya sembilan Scepter masih diam sehingga ia tidak bisa menyanyikan nada yang hilang; ia turun sendirian dan tidak kembali. Nasibnya sengaja tidak diputuskan.
+- **Nada keheningan bukan benda**: tidak bisa dicuri, dipindahkan, dimasukkan ke dalam seseorang, atau disimpan di brankas. Brankas bab 8 menandai ruang yang dikosongkan dan disegel Vael; yang menyentuh Kiran di gerbang bab 5 adalah gemanya. Wren mendengar gema tempat nada kesepuluh, bukan keheningannya sendiri.
+- **Timeline lagu**: Scepter mulai bernyanyi malam bab 1, bukan sejak kelahiran Kiran dan bukan tiga minggu sebelum bab 4. Perjalanan Rimbor ke Heart Garrison sebelas hari; Heart Garrison ke reruntuhan tiga hari; Gren menyusul tiga hari sesudah Kiran masuk gerbang. Vael menghilang ribuan tahun lalu (bukan seribu).
+- **Pergerakan tokoh**: Arden bergabung hari ketujuh dan Wren hari kedelapan di jalan (bab 3), Gren ditemui di Heart Garrison (bab 4). Di gerbang reruntuhan (bab 7) Arden berangkat ke Rimbor, Wren ke Hearthhome, Gren berkemah di gerbang lalu kembali ke Heart Garrison sebelum penurunan terakhir (bab 10). Dengan itu sisipan saksi bab 8/13/14/16 (Rimbor, Heart Garrison, Hearthhome, Durvahl) konsisten.
+- **Twist bertahap**: tulisan-lagu dan gema keheningan bab 5, Vael dinamai pencatat bab 6, kebenaran penuh dari Veylan bab 7, pembuktian brankas kosong dan detak membeku bab 8. Bible/outline lama yang menaruh seluruh twist di bab 8 diperbaiki.
+- **Class Unwritten**: kini dinamai di teks — Orde Penegak mencatatnya di bab 15 tanpa level/tier; Nadia tetap tidak bisa melihat angka di atas kepala Kiran.
+- **Istilah**: "Orde" dan "Orde Penegak" (bukan "Ordo Penegak"); mata perak Nadia ditanam sejak bab 1; Wren perempuan muda Hearthkin; meta-label judul novel lain di dialog Gren (bab 10) diganti peristiwa di dunia ("sejak takhta Hollow jatuh").
+- **Cameo yang tidak ada**: Elira, Eryx, Serana, dan Ashes Market tidak muncul dalam 16 bab; janji cameo/lokasi itu dicabut dari bible, bukan ditambal dengan adegan baru.
+- **POV**: third person terbatas dari Kiran, kecuali sisipan pendek detak membeku/klimaks/epilog (bab 8, 13, 14, 16).
 
-## Perbaikan yang diterapkan (audit 2026-08)
+## Konsistensi terkonfirmasi sesudah perbaikan
 
-1. **Pengecualian umur Veylan** — bible the-unwritten + baris ras Sil'vael universe bible: ~1.500 th didokumentasikan (pola Seren ~1.000 th; penjaga artefak kunci).
-2. **Aritmetika usia Kiran** — 12 + 18 = 30 ✓ diverifikasi; tidak ada perubahan teks.
-3. **Ledger** — Nadia Silver 26, Arden Emerald 45 konsisten; nol drift tier.
+- **Nama kanon**: Kiran, Nadia, Veylan, Lyra (masa lalu), Sang Penyanyi Pertama, Arden Ash, Gren, Wren, Rimbor, Rimbor Archives, Heart Garrison, Ruins of the Vael, Hearthhome, Durvahl, Unwritten, Curator of the Last Note, nada keheningan.
+- **Ledger**: Nadia Silver 26 Seer; Arden Emerald 45 Prism; Kiran tanpa level/tier, class Unwritten sejak bab 15.
+- **Setup→payoff**: Kindling gagal (bab 1 → 11); Nadia tidak bisa melihat level Kiran (bab 1 → 9 → 15); catatan ruang kosong (bab 2 → 8); Arden menamai penghapusan (bab 3 → 14 saksi); Wren mendengar lagu (bab 3 → 16 lagu utuh); mesin berhenti mencatat (bab 6 dilaporkan → 10 dibuktikan → 16 belajar keheningan); Lyra (bab 9 → 12 Veylan ikut turun); Sang Penyanyi tuli (bab 13 → 14 mendengar); sekolah yang tidak tercatat (bab 15 janji → 16 terwujud); lagu selesai sebagai pintu (bab 16 hook universe).
+- **Panjang bab**: 16/16 dalam band 1.500–2.200 kata; frontmatter tiga baris; nol H1 di body.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Sisa yang sengaja tidak diputuskan
 
-1. **Nadia di bab 15–16** — romance dengan Kiran selesai tanpa banyak layar; konsisten dengan pola epilog universe.
-2. **"Dunia membeku satu detak" (bab 8)** — hanya Rimbor/Durvahl/Hearthhome yang ditampilkan; cakupan global diinformasikan, tidak didemonstrasikan penuh — keputusan sadar.
-
-## Catatan lintas novel
-
-- **Posisi**: novel ketujuh (order 7) — lanjutan hook The Unhollowed (Scepter bernyanyi; sesuatu tua bangun). Hook bab 16 (lagu selesai = pintu; sesuatu yang lebih tua terbangun dan tersenyum) disambung The Unheard bab 1.
-- **Cameo konsisten**: Arden (Prism melihat Kiran tidak tercatat), Gren (mesin berhenti mencatat), Wren (mendengar lagu), Elira (membuka jalan), Eryx & Serana (bab 16); Kiran di The Unheard (membantu Iris/Vox), The Scribes (sekolah untuk yang tidak tercatat), The Duet. Nol tabrakan.
-- **Nol baris verbatim lintas novel**; istilah sistem memakai ejaan universe persis; "nada keheningan" = istilah lokal (boleh diterjemahkan).
+- Nasib Lyra sesudah turun sendirian.
+- Apakah kehangatan menyerupai Hearth dalam diri Kiran (bab 14–16) adalah Hearth sungguhan; teks membiarkannya tidak bernama.
+- Sifat sesuatu yang lebih tua di balik lagu (bab 16) — hook novel berikutnya.

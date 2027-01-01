@@ -11,7 +11,7 @@ Kiran tidak terkejut. Ia telah merasa bahwa ia akan datang — bukan dengan Sigh
 
 "Aku sudah terbiasa ditatap," kata Kiran. "Aku sudah terbiasa menjadi orang yang aneh."
 
-"Kau lebih dari sekadar aneh," kata Nadia. "Kau adalah orang yang tidak tercatat. Kau adalah satu-satunya orang di dunia ini yang tidak bisa kubaca — dan aku telah membaca ribuan orang." Ia menatap Kiran lama. "Aku ingin tahu mengapa."
+"Kau lebih dari sekadar aneh," kata Nadia. "Kau adalah orang yang tidak tercatat. Kau adalah satu-satunya orang yang pernah kutemui yang tidak bisa kubaca — dan aku telah membaca ribuan orang." Ia menatap Kiran lama. "Aku ingin tahu mengapa."
 
 "Aku juga ingin tahu," kata Kiran. "Itulah sebabnya aku ke sini."
 
@@ -19,7 +19,7 @@ Kiran tidak terkejut. Ia telah merasa bahwa ia akan datang — bukan dengan Sigh
 
 "Untuk mencari tahu apa yang sedang bernyanyi," kata Kiran. "Kau mendengarnya semalam. Sembilan suara, dan ruang kosong di antara mereka. Aku perlu tahu apa itu."
 
-Nadia menatapnya lama. Lalu ia berkata, dengan suara yang pelan: "Aku sudah bekerja di Archives selama tiga tahun. Aku telah membaca setiap catatan tentang sistem yang pernah ditulis — tentang Kindling, tentang Scepter, tentang Vael, tentang segala sesuatu yang berhubungan dengan cara kerja dunia ini. Dan aku belum pernah membaca apa pun tentang sembilan suara yang bernyanyi." Ia berhenti. "Tetapi aku pernah membaca sesuatu tentang ruang kosong."
+Nadia menatapnya lama. Lalu ia berkata, dengan suara yang pelan: "Aku sembilan belas tahun, dan sudah bekerja di Archives selama tiga tahun. Aku telah membaca setiap catatan tentang sistem yang pernah ditulis — tentang Kindling, tentang Scepter, tentang Vael, tentang segala sesuatu yang berhubungan dengan cara kerja dunia ini. Dan aku belum pernah membaca apa pun tentang sembilan suara yang bernyanyi." Ia berhenti. "Tetapi aku pernah membaca sesuatu tentang ruang kosong."
 
 "Apa?"
 

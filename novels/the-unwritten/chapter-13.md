@@ -53,7 +53,7 @@ Sang Penyanyi menatapnya — dan untuk sesaat, ada sesuatu yang aneh di matanya 
 
 "Aku ingin menyelesaikan lagu itu," kata Kiran. "Dengan benar. Dengan keheningan."
 
-"Keheningan mengakhiri lagu," kata Sang Penyanyi. "Keheningan mengakhiri segalanya. Itulah sebabnya aku tidak pernah menciptakannya. Itulah sebabnya aku tidak pernah bernyanyi. Keheningan adalah hal yang paling berbahaya di dunia ini — karena ia mengakhiri."
+"Keheningan mengakhiri lagu," kata Sang Penyanyi. "Keheningan mengakhiri segalanya. Itulah sebabnya aku tidak pernah menciptakannya. Itulah sebabnya aku tidak pernah menyanyikannya. Keheningan adalah hal yang paling berbahaya di dunia ini — karena ia mengakhiri."
 
 "Keheningan bukanlah akhir," kata Kiran. "Keheningan adalah ruang. Ruang di antara nada-nada. Ruang untuk bernapas. Ruang untuk berubah. Ruang untuk hidup."
 
@@ -119,6 +119,6 @@ Kiran melangkah maju — dan di dalam dadanya, keheningan itu, yang telah menung
 
 Di dunia di atas reruntuhan itu, untuk sesaat, semuanya berhenti — bukan karena lagu itu mencoba untuk selesai dengan cara yang salah, tetapi karena sesuatu yang lain sedang terjadi. Di Rimbor, para pedagang berhenti di tengah jalan, tidak tahu mengapa. Di Heart Garrison, Gren menatap mesin yang berhenti mencatat — dan untuk pertama kalinya, jarum-jarum itu tidak berhenti karena tidak bisa mencatat. Mereka berhenti karena sedang mendengarkan. Di Hearthhome, Wren menutup matanya, dan untuk pertama kalinya, ia tidak mendengar ketukan, tidak mendengar alarm, tetapi sesuatu yang lain: keheningan yang bernyanyi.
 
-Dan di jantung reruntuhan itu, di hadapan Sang Penyanyi Pertama, Kiran membuka mulutnya — dan keheningan itu keluar.
+Dan di jantung reruntuhan itu, di hadapan Sang Penyanyi Pertama, Kiran membuka mulutnya — dan keheningan itu mulai keluar. Belum selesai. Baru permulaannya.
 
 Tidak ada yang mendengar suaranya. Tidak ada yang bisa mendengarnya. Tetapi di seluruh Auren, untuk satu detak jantung, setiap orang yang pernah merasa tidak tercatat — setiap orang yang pernah merasa kecil, setiap orang yang pernah merasa tidak dihitung — merasakan sesuatu yang belum pernah mereka rasakan sebelumnya: ruang. Ruang untuk bernapas. Ruang untuk ada.

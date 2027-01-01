@@ -5,7 +5,7 @@ chapter: 8
 
 Mereka turun ke dalam reruntuhan itu pada pagi hari, ketika cahaya pertama masuk melalui celah-celah batu dan membuat debu berkilau seperti bintang yang tenggelam.
 
-Veylan memimpin jalan tanpa obor. Ia tidak membutuhkannya — matanya yang perak bersinar samar dalam gelap, dan langkahnya tahu setiap anak tangga, setiap belokan, seolah-olah ia telah berjalan di tempat ini selama ribuan tahun. Dan mungkin memang begitu. "Brankasnya ada di bawah," katanya, suaranya bergema pelan di antara dinding batu. "Tiga tingkat di bawah aula. Di sana, Vael menyimpan hal-hal yang tidak ingin mereka tulis. Nada keheningan adalah salah satunya."
+Veylan memimpin jalan tanpa obor. Ia tidak membutuhkannya — matanya yang perak bersinar samar dalam gelap, dan langkahnya tahu setiap anak tangga, setiap belokan, seolah-olah ia telah berjalan di tempat ini selama ribuan tahun. Dan mungkin memang begitu. "Brankasnya ada di bawah," katanya, suaranya bergema pelan di antara dinding batu. "Tiga tingkat di bawah aula. Di sana, Vael menandai hal-hal yang tidak ingin mereka tulis. Nada keheningan adalah salah satunya — bukan sebagai benda, melainkan sebagai ruang yang mereka kosongkan dan segel."
 
 "Kau bilang kau menjaganya," kata Nadia, mengikuti di belakangnya. "Tetapi kau membawa kami ke sana."
 
@@ -43,11 +43,11 @@ Di dalamnya ada sebuah ruangan kecil. Dan di tengah ruangan itu, di atas alas ba
 
 "Tidak ada apa-apa di sini," kata Nadia, dan suaranya bergema aneh di ruangan itu. "Brankasnya kosong."
 
-"Tidak," kata Veylan, dan untuk pertama kalinya, ada nada yang berbeda di suaranya — bukan ketenangan, tetapi keterkejutan. "Tidak seharusnya begini. Nada keheningan itu selalu ada di sini. Aku sendiri yang menaruhnya di sini. Aku sendiri yang menjaganya selama ribuan tahun."
+"Tidak," kata Veylan, dan untuk pertama kalinya, ada nada yang berbeda di suaranya — bukan ketenangan, tetapi keterkejutan. "Tidak seharusnya begini. Ruang yang disegel itu selalu terasa di sini, di atas alas ini, seperti tekanan di telinga. Aku sendiri yang menjaganya selama ribuan tahun."
 
 "Dan sekarang ia hilang," kata Kiran.
 
-Veylan menatap alas batu yang kosong itu. "Ia tidak bisa hilang. Ia adalah nada — bukan benda. Ia tidak bisa dicuri, tidak bisa dipindahkan, tidak bisa dihancurkan. Ia hanya bisa... disembunyikan. Dan satu-satunya yang bisa menyembunyikannya adalah seseorang yang bisa mendengar lagu itu."
+Veylan menatap alas batu yang kosong itu. "Ia tidak bisa hilang. Ia adalah nada — bukan benda. Ia tidak bisa dicuri, tidak bisa dipindahkan, tidak bisa dihancurkan. Ia hanya bisa... disembunyikan. Dan jika segelnya tidak lagi terasa, itu berarti ruangnya telah bergerak — menuju seseorang yang bisa mendengar lagu itu."
 
 Keheningan di ruangan itu menjadi lebih pekat.
 
@@ -77,7 +77,7 @@ Di luar ruangan itu, di dunia di atas reruntuhan, sesuatu terjadi.
 
 Di Rimbor, seorang pedagang yang sedang menawarkan buah membeku di tengah kalimat — mulutnya setengah terbuka, tangannya setengah terulur, dan buah yang ia lempar ke udara menggantung di tempatnya, tidak jatuh, tidak bergerak.
 
-Di Heart Garrison, Gren berdiri di depan Forge, dan api di tungku itu membeku seperti patung kuning — tidak berkedip, tidak berdetak, tidak bernyanyi.
+Di gerbang reruntuhan, Gren berdiri di depan tungku perkemahannya, dan api di tungku itu membeku seperti patung kuning — tidak berkedip, tidak berdetak, tidak bernyanyi.
 
 Di Hearthhome, Wren mendengar lagu itu berhenti — dan untuk sesaat, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya: bukan ketukan, bukan alarm, tetapi keheningan yang salah, keheningan yang tidak seharusnya ada di antara nada-nada.
 
@@ -85,9 +85,9 @@ Di Durvahl, di antara palu yang sedang diayunkan dan landasan yang sedang dipuku
 
 Di seluruh Auren, untuk satu detak jantung, dunia berhenti.
 
-Lalu lagu itu bernyanyi lagi, dan dunia bergerak lagi — pedagang itu menyelesaikan kalimatnya tanpa menyadari bahwa ia telah membeku, buah itu jatuh ke tangannya, api di Forge berdetak kembali, dan Wren menggenggam dadanya, merasakan denyut yang aneh dan asing.
+Lalu lagu itu bernyanyi lagi, dan dunia bergerak lagi — pedagang itu menyelesaikan kalimatnya tanpa menyadari bahwa ia telah membeku, buah itu jatuh ke tangannya, api di tungku Gren berdetak kembali, dan Wren menggenggam dadanya, merasakan denyut yang aneh dan asing.
 
-Hanya satu orang di seluruh dunia yang tahu apa yang baru saja terjadi.
+Hampir tidak ada orang di dunia yang tahu apa yang baru saja terjadi. Di bawah reruntuhan, Kiran tahu.
 
 ---
 

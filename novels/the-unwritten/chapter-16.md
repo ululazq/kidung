@@ -41,7 +41,7 @@ Kiran menatap anak itu lama. "Kau tahu apa yang kudengar, setiap kali aku menden
 
 Di bawah langit yang bernyanyi, di jantung reruntuhan yang telah menjadi tempat suci, Sang Penyanyi mendengarkan.
 
-Ia tidak lagi bernyanyi sendirian. Sembilan sungai cahaya itu masih mengalir — tetapi sekarang ada sesuatu yang baru di antara mereka, sesuatu yang tidak terlihat tetapi nyata, sesuatu yang menyerupai ruang. Keheningan. Nada yang kesepuluh. Nada yang diajarkan oleh seorang anak yang tidak tercatat.
+Ia tidak lagi bernyanyi sendirian. Sembilan sungai cahaya itu masih mengalir — tetapi sekarang ada sesuatu yang baru di antara mereka, sesuatu yang tidak terlihat tetapi nyata, sesuatu yang menyerupai ruang. Keheningan. Nada yang kesepuluh. Nada yang diajarkan oleh seorang pria yang tidak tercatat.
 
 "Aku tidak pernah tahu," bisik Sang Penyanyi, kepada keheningan yang kini menjadi bagian dari lagunya, "bahwa lagu yang utuh terasa seperti ini. Aku tidak pernah tahu bahwa keheningan bisa bernyanyi. Aku tidak pernah tahu bahwa ada ruang di antara nada-nada — ruang yang membuat segalanya menjadi mungkin."
 
@@ -61,7 +61,7 @@ Di reruntuhan itu, di bawah langit yang bernyanyi, Veylan duduk di hadapan Sang 
 
 "Maka kau telah belajar," kata Sang Penyanyi, "apa yang tidak bisa kuajari selama ribuan tahun. Kau telah belajar untuk mendengarkan."
 
-"Aku belajar dari seorang anak yang tidak tercatat," kata Veylan. "Aku belajar bahwa tidak tercatat bukanlah kekurangan. Tidak tercatat adalah kebebasan. Dan aku belajar bahwa akhir bukanlah kehancuran — akhir adalah bagian dari lagu."
+"Aku belajar dari seorang pria yang tidak tercatat," kata Veylan. "Aku belajar bahwa tidak tercatat bukanlah kekurangan. Tidak tercatat adalah kebebasan. Dan aku belajar bahwa akhir bukanlah kehancuran — akhir adalah bagian dari lagu."
 
 ---
 

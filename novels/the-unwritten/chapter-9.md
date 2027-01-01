@@ -5,7 +5,7 @@ chapter: 9
 
 Mereka tidak turun ke bawah reruntuhan itu keesokan harinya.
 
-Sebaliknya, mereka menghabiskan hari itu di aula batu — Veylan di tangga batunya dengan gulungan-gulungan yang ia bawa dari Archives, Nadia di dekat pintu dengan buku catatan yang ia buka dan tutup tanpa menulis apa pun, dan Kiran di tengah aula, berdiri diam, mendengarkan lagu itu dengan cara yang tidak bisa ia jelaskan.
+Sebaliknya, mereka menghabiskan hari itu di aula batu — Veylan di tangga batunya dengan gulungan-gulungan tuanya, Nadia di dekat pintu dengan buku catatan yang ia buka dan tutup tanpa menulis apa pun, dan Kiran di tengah aula, berdiri diam, mendengarkan lagu itu dengan cara yang tidak bisa ia jelaskan.
 
 Lagu itu telah berubah sejak malam itu. Sembilan nada itu masih bernyanyi, masih saling mengunci seperti roda, tetapi sekarang ada sesuatu yang berbeda di dalamnya — sesuatu yang menunggu. Menunggu dengan cara yang sama seperti sesuatu menunggu di dalam dadanya: pelan, sabar, seperti sesuatu yang sedang menunggu untuk bernyanyi.
 
@@ -13,7 +13,7 @@ Lagu itu telah berubah sejak malam itu. Sembilan nada itu masih bernyanyi, masih
 
 Kiran menoleh. "Mengapa kau ikut, Nadia? Kau tidak bisa mendengar lagu itu. Kau tidak bisa melihat levelku. Kau tidak punya alasan untuk berada di sini."
 
-Nadia menutup buku catatannya. "Aku punya satu alasan. Kau satu-satunya orang di dunia ini yang tidak bisa kubaca — dan aku ingin tahu mengapa."
+Nadia menutup buku catatannya. "Aku punya satu alasan. Kau satu-satunya orang yang pernah kutemui yang tidak bisa kubaca — dan aku ingin tahu mengapa."
 
 "Dan jika kau tidak menemukan jawabannya?"
 
@@ -31,7 +31,7 @@ Veylan bergabung dengan mereka saat senja, ketika cahaya terakhir masuk melalui 
 
 "Dan kau?"
 
-Veylan tertawa — suara yang aneh, kering, seperti batu yang bergesekan. "Aku telah hidup selama ribuan tahun, Kiran. Aku telah melihat ribuan orang-orang seperti kau. Mereka semua berakhir dengan cara yang sama: sendirian, di tempat yang gelap, dengan rahasia yang tidak mereka bagikan kepada siapa pun."
+Veylan tertawa — suara yang aneh, kering, seperti batu yang bergesekan. "Aku telah hidup selama ribuan tahun, Kiran. Dalam ribuan tahun itu, aku telah melihat segelintir orang seperti kau — cukup sedikit sehingga setiap nama masih kuingat. Mereka semua berakhir dengan cara yang sama: sendirian, di tempat yang gelap, dengan rahasia yang tidak mereka bagikan kepada siapa pun."
 
 "Dan kau tidak mencoba menghentikan mereka?"
 
@@ -43,13 +43,13 @@ Malam itu, ketika api telah menyala di lantai batu dan bayangan-bayangan menari 
 
 "Aku ingin menunjukkan sesuatu kepadamu," katanya pelan.
 
-Ia mengulurkan tangannya, dan di telapak tangannya, Kiran melihat sesuatu yang tidak pernah ia lihat sebelumnya: sebuah angka — kecil, emas, berdenyut dengan cahaya yang pelan. 26. Angka itu tampak seperti bagian dari kulitnya, seperti tato yang telah ada sejak lahir.
+Ia mengulurkan tangannya, dan dengan Sight-nya ia membuat angka itu terlihat di telapak tangannya: kecil, emas, berdenyut dengan cahaya yang pelan. 26.
 
-"Ini levelku," kata Nadia. "Silver 26. Aku lahir dengan ini. Aku tumbuh dengan ini. Setiap orang yang pernah kulihat memiliki salah satu dari ini — kecuali kau." Ia menutup telapak tangannya, dan angka itu menghilang. "Aku tidak tahu apa artinya menjadi orang yang tidak memiliki angka. Aku tidak tahu apakah kau kurang — atau apakah kau bebas."
+"Ini levelku," kata Nadia. "Silver 26. Ia muncul ketika Hearth-ku menyala pada Kindling, saat aku berusia dua belas tahun — seperti semua orang. Setiap orang yang pernah kulihat memiliki salah satu dari ini — kecuali kau." Ia menutup telapak tangannya, dan angka itu menghilang. "Aku tidak tahu apa artinya menjadi orang yang tidak memiliki angka. Aku tidak tahu apakah kau kurang — atau apakah kau bebas."
 
-"Kau tidak bisa melihat levelku," kata Kiran. "Maka kau satu-satunya orang di dunia ini yang bisa melihatku apa adanya."
+"Aku tidak bisa melihat levelmu," kata Nadia pelan. "Maka kau satu-satunya orang yang pernah kutemui yang bisa kulihat apa adanya."
 
-Nadia menatapnya lama. "Itu kalimat yang sama yang pernah kuucapkan kepadamu di Rimbor. Kau mengingatnya."
+Kiran menatapnya lama. "Kau belum pernah mengatakannya seperti itu."
 
 "Aku mengingat semuanya," kata Kiran. "Aku mengingat setiap orang yang pernah melihatku — karena hanya ada sedikit dari mereka."
 
@@ -57,17 +57,17 @@ Nadia menatapnya lama. "Itu kalimat yang sama yang pernah kuucapkan kepadamu di 
 
 Malam itu, untuk pertama kalinya, Kiran bercerita.
 
-Ia bercerita tentang Kindling-nya — hari ketika ia berusia dua belas tahun, ketika semua anak seusianya berdiri di alun-alun Rimbor dengan jantung yang berdebar, menunggu Hearth mereka menyala. Ia bercerita tentang bagaimana api itu tidak pernah datang. Bagaimana Ordo Penegak memeriksanya tiga kali, dan bagaimana mesin itu mencatatnya dengan cara yang sama setiap kali: bukan sebagai gagal, tetapi sebagai *tidak ada*. Tidak ada level. Tidak ada tier. Tidak ada class. Tidak ada nama.
+Ia bercerita tentang Kindling-nya — hari ketika ia berusia dua belas tahun, ketika semua anak seusianya berdiri di alun-alun Rimbor dengan jantung yang berdebar, menunggu Hearth mereka menyala. Ia bercerita tentang bagaimana api itu tidak pernah datang. Bagaimana para pencatat Orde memeriksanya tiga kali, dan bagaimana catatan mereka berbunyi sama setiap kali: bukan gagal, melainkan *tidak ada*. Tidak ada level. Tidak ada tier. Tidak ada class. Tidak ada nama.
 
 "Ibuku menangis," kata Kiran pelan. "Bukan karena aku gagal. Tetapi karena aku tidak tercatat — karena sistem itu tidak bisa menulisku, dan tanpa tulisan itu, aku bukan siapa-siapa. Aku tidak punya tempat di dunia ini."
 
 "Dan kau percaya itu?" tanya Nadia.
 
-"Aku tidak tahu apa yang harus kupercaya," kata Kiran. "Aku tumbuh di Rimbor sebagai bayangan. Aku belajar membaca dari buku-buku yang tidak ada yang menginginkannya. Aku belajar bekerja di tempat-tempat yang tidak ada yang melihat. Dan setiap malam, aku mendengar lagu itu — lagu yang tidak bisa kudengar dengan telingaku, tetapi dengan sesuatu yang lebih dalam, seperti tulang yang mengenali lagu yang pernah menjadi bagian dari dirinya."
+"Aku tidak tahu apa yang harus kupercaya," kata Kiran. "Aku tumbuh di Rimbor sebagai bayangan. Aku belajar membaca dari buku-buku yang tidak ada yang menginginkannya. Aku belajar bekerja di tempat-tempat yang tidak ada yang melihat. Dan setiap malam sejak itu, aku merasakan ruang kosong di antara bunyi-bunyi dunia — bukan lagu, belum, tetapi jeda yang selalu ada di tempat yang sama."
 
-"Kau mendengar lagu itu sejak kecil?" tanya Nadia.
+"Kau merasakannya sejak kecil?" tanya Nadia.
 
-"Sejak Kindling-ku gagal," kata Kiran. "Aku pikir itu hukuman. Aku pikir sistem itu menghantuiku karena aku tidak tercatat. Aku tidak pernah tahu bahwa itu adalah sesuatu yang lain — bahwa aku mendengar apa yang tidak bisa didengar siapa pun."
+"Sejak Kindling-ku gagal," kata Kiran. "Aku pikir itu hukuman. Aku pikir sistem itu menghantuiku karena aku tidak tercatat. Lagu penuhnya baru kudengar malam Scepter mulai bernyanyi. Aku tidak pernah tahu bahwa jeda itu adalah sesuatu yang lain — bahwa aku merasakan apa yang tidak bisa dirasakan siapa pun."
 
 Nadia menatapnya lama. "Kau bukan bayangan, Kiran. Kau hanya belum menemukan tempatmu."
 
@@ -79,7 +79,7 @@ Nadia menatapnya lama. "Kau bukan bayangan, Kiran. Kau hanya belum menemukan tem
 
 Di tangga batunya, Veylan mendengarkan — dan untuk pertama kalinya dalam ribuan tahun, ia merasakan sesuatu yang tidak bisa ia beri nama.
 
-Ia telah menjaga nada keheningan selama ribuan tahun. Ia telah menjaga rahasia Vael selama ribuan tahun. Ia telah melihat ribuan orang-orang yang tidak tercatat datang dan pergi, dan ia tidak pernah mencoba menghentikan mereka lagi — karena ia tahu, dengan kepastian yang dingin seperti air di tulang, bahwa mereka semua akan berakhir dengan cara yang sama: sendirian, di tempat yang gelap, dengan rahasia yang tidak mereka bagikan kepada siapa pun.
+Ia telah menjaga nada keheningan selama ribuan tahun. Ia telah menjaga rahasia Vael selama ribuan tahun. Ia telah melihat segelintir orang yang tidak tercatat datang dan pergi selama ribuan tahun, dan ia tidak pernah mencoba menghentikan mereka lagi — karena ia tahu, dengan kepastian yang dingin seperti air di tulang, bahwa mereka semua akan berakhir dengan cara yang sama: sendirian, di tempat yang gelap, dengan rahasia yang tidak mereka bagikan kepada siapa pun.
 
 Tetapi dua orang ini berbeda.
 
@@ -95,7 +95,7 @@ Ia menatap dua orang muda itu di dekat api, dan untuk pertama kalinya, ia merasa
 
 Keheningan di aula itu menjadi pekat.
 
-"Namanya Lyra," kata Veylan akhirnya, dan suaranya lebih pelan dari sebelumnya. "Dia adalah seorang pendengar — seperti kau. Dia lahir dari keheningan di antara nada-nada. Dia adalah satu-satunya orang yang pernah kukenal yang bisa mendengar seluruh lagu itu."
+"Namanya Lyra," kata Veylan akhirnya, dan suaranya lebih pelan dari sebelumnya. "Dia adalah seorang pendengar — seperti kau. Dia lahir dari keheningan di antara nada-nada. Sebelum kau, dia adalah satu-satunya orang yang pernah kukenal yang bisa mendengar lagu itu hampir seluruhnya. Tetapi pada zamannya, sembilan Scepter masih diam; ia mendengar lagu di bawah dunia, bukan nyanyian mereka. Ia tidak pernah bisa menyanyikan nada yang hilang, karena lagu itu belum meminta untuk selesai."
 
 "Dan kau mencoba menghentikannya?"
 
@@ -139,4 +139,4 @@ Di sampingnya, Nadia terbangun tanpa suara, seperti orang yang tidak pernah bena
 
 Kiran menatapnya. "Kau tidak harus ikut ke bawah sana."
 
-"Kau tidak harus turun ke sana sama sekali," kata Nadia. "Tetapi kau tetap akan pergi. Dan aku tetap akan ikut." Ia tersenyum — senyum yang kecil, hampir tidak terlihat di cahaya fajar. "Kita berdua sama-sama tidak bisa diukur, Kiran. Mungkin di bawah sana, kita akan menemukan jawaban mengapa."
+"Kau tidak harus turun ke sana sama sekali," kata Nadia. "Tetapi kau tetap akan pergi. Dan aku tetap akan ikut." Ia tersenyum — senyum yang kecil, hampir tidak terlihat di cahaya fajar. "Kau tidak bisa diukur, dan aku tidak bisa mengukurmu. Mungkin di bawah sana, kita akan menemukan jawaban mengapa."

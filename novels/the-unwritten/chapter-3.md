@@ -3,7 +3,7 @@ title: "Bab 3: The Nine Sing"
 chapter: 3
 ---
 
-Perjalanan ke utara memakan waktu dua minggu, dan selama dua minggu itu, lagu itu tidak pernah berhenti.
+Perjalanan ke utara akan memakan waktu sebelas hari, dan selama perjalanan itu, lagu itu tidak pernah berhenti.
 
 Bagi Kiran, ia adalah bagian dari udara — sembilan nada yang saling bertautan, yang berputar di kejauhan, yang menjadi lebih jelas setiap hari. Bagi Nadia, ia adalah sesuatu yang berbeda: ia bisa merasakannya melalui Sight-nya, seperti denyut di bawah kulit dunia, tetapi ia tidak bisa mendengarnya seperti Kiran.
 
@@ -53,7 +53,7 @@ Kiran menatap Nadia. Mereka berdua tahu apa artinya itu.
 
 ---
 
-Pada hari keenam, Kiran naik level.
+Pada hari keenam, sesuatu berubah di dalam diri Kiran — bukan level, karena ia tidak pernah memilikinya.
 
 Ia sedang berjalan di samping Nadia ketika tiba-tiba — tanpa peringatan, tanpa alasan — sesuatu berdenyut di dalam dadanya. Bukan Hearth-nya — ia tidak punya Hearth. Tetapi sesuatu yang lain, yang lebih pelan, yang lebih dalam: seperti sebuah nada yang baru saja dinyanyikan di dalam dirinya.
 
@@ -81,11 +81,11 @@ Ia menunggu mereka di persimpangan jalan, dengan jubah perjalanan yang berdebu d
 
 "Aku tahu siapa aku," kata Kiran. "Siapa kau?"
 
-"Arden Ash," kata pria itu. "Prism. Aku adalah satu-satunya orang di dunia ini yang bisa melihat sistem itu sendiri — yang bisa melihat level, Hearth, curian, segala sesuatu yang tersembunyi dari mata biasa." Ia menatap Kiran lama. "Dan aku melihat sesuatu yang belum pernah kulihat dalam hidupku: kau tidak ada di dalam sistem."
+"Arden Ash," kata pria itu. Nadia, di samping Kiran, berbisik membaca angka yang hanya bisa dilihat Sight-nya: "Emerald 45." "Prism. Aku adalah satu-satunya orang di dunia ini yang bisa melihat sistem itu sendiri — yang bisa melihat level, Hearth, curian, segala sesuatu yang tersembunyi dari mata biasa." Ia menatap Kiran lama. "Dan aku melihat sesuatu yang belum pernah kulihat dalam hidupku: kau tidak ada di dalam sistem."
 
 "Aku sudah tahu itu," kata Kiran.
 
-"Kau belum tahu apa artinya," kata Arden. "Kau pikir kau tidak tercatat karena sistem gagal menulismu. Tetapi aku bisa melihatnya — aku bisa melihat seluruh sistem, dan aku bisa melihat bahwa kau bukanlah kegagalan. Kau adalah... penghapusan. Sesuatu telah menghapusmu dari catatan sistem, dengan sengaja, seribu tahun yang lalu. Dan sekarang, ketika Scepter mulai bernyanyi, penghapusan itu mulai terlihat."
+"Kau belum tahu apa artinya," kata Arden. "Kau pikir kau tidak tercatat karena sistem gagal menulismu. Tetapi aku bisa melihatnya — aku bisa melihat seluruh sistem, dan aku bisa melihat bahwa kau bukanlah kegagalan. Kau adalah... penghapusan. Sesuatu telah dihapus dari catatan sistem, dengan sengaja, ribuan tahun yang lalu, ketika Vael menulis aturannya. Dan sekarang, ketika Scepter mulai bernyanyi, penghapusan itu mulai terlihat — dan kau hidup di dalam ruang yang ditinggalkannya."
 
 Kiran menatapnya, dengan jantung yang berdebar. "Apa maksudmu, penghapusan?"
 
@@ -119,7 +119,7 @@ Nadia menatapnya lama. "Kau tahu," katanya pelan, "ketika aku pertama kali melih
 
 "Bebas?"
 
-"Bebas," kata Nadia. "Karena sistem tidak bisa menulismu, sistem juga tidak bisa mengendalikanmu. Kau tidak punya level yang bisa diturunkan, tidak punya class yang bisa dibatasi, tidak punya apa pun yang bisa diambil. Kau adalah satu-satunya orang di dunia ini yang benar-benar bebas dari sistem."
+"Bebas," kata Nadia. "Karena sistem tidak bisa menulismu, sistem juga tidak bisa mengendalikanmu. Kau tidak punya level yang bisa diturunkan, tidak punya class yang bisa dibatasi, tidak punya apa pun yang bisa diambil. Kau adalah orang yang benar-benar bebas dari sistem."
 
 Kiran menatapnya, dan untuk sesaat, ia merasakan sesuatu yang tidak pernah ia rasakan sebelumnya — bukan keanehan, bukan ketakutan, tetapi sesuatu yang lain: harapan.
 
@@ -129,7 +129,7 @@ Dan di kejauhan, sembilan Scepter bernyanyi — lebih keras, lebih jelas, sepert
 
 Pada hari kedelapan, mereka bertemu dengan Wren.
 
-Pemuda Hearthkin itu berdiri di tengah jalan dengan busur di bahunya dan mata yang tertutup — dan ketika mereka mendekat, ia membuka matanya dan menatap Kiran dengan cara yang membuat Kiran berhenti.
+Perempuan muda Hearthkin itu berdiri di tengah jalan dengan busur di bahunya dan mata yang tertutup — dan ketika mereka mendekat, ia membuka matanya dan menatap Kiran dengan cara yang membuat Kiran berhenti.
 
 "Kau," kata Wren, dengan suara yang pelan. "Kau yang sedang mendengarkan."
 

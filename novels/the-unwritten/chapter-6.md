@@ -43,23 +43,19 @@ Keheningan menyelimuti api itu. Wren menatap Kiran lama, dan kemudian ia berkata
 
 "Kau diciptakan untuk menyanyikannya," kata Wren, dengan keyakinan yang tenang. "Antena mendengarkan. Tetapi ada hal lain di dunia ini — alat yang tidak hanya menerima suara, tetapi juga mengirimkannya. Aku tidak tahu apa namanya dalam bahasamu. Tetapi aku tahu bahwa kau adalah salah satunya. Kau bukan hanya pendengar, Kiran. Kau adalah suara."
 
-Kiran menatap api untuk waktu yang lama, dengan keheningan yang berdenyut di dalam dadanya. "Dan jika aku adalah suara," katanya pelan, "maka aku harus belajar cara bernyanyi."
-
-"Apa yang kau maksud?"
-
-"Kau diciptakan untuk menyanyikannya," kata Wren.
+Kiran menatap api untuk waktu yang lama, dengan gema keheningan yang berdenyut di dalam dadanya. "Dan jika aku adalah suara," katanya pelan, "maka aku harus belajar cara bernyanyi."
 
 ---
 
-Pada pagi hari, mereka menemukan bahwa dunia telah berubah selama malam itu.
+Tiga hari mereka berkemah di reruntuhan itu, mempelajari kota yang utuh dan menunggu lagu itu memberi tanda berikutnya. Pada pagi hari ketiga, mereka menemukan bahwa dunia telah berubah.
 
-Gren datang — Durn tua itu berjalan sendirian dari Heart Garrison, dengan wajah yang lelah dan mata yang bersinar dengan sesuatu yang tidak bisa dibaca. Ia tidak membawa apa-apa selain tongkatnya, dan ketika ia tiba di reruntuhan itu, ia berhenti di hadapan Kiran dan menatapnya lama.
+Gren datang — Durn tua itu berjalan sendirian dari Heart Garrison, menempuh perjalanan yang sama yang mereka tempuh, dengan wajah yang lelah dan mata yang bersinar dengan sesuatu yang tidak bisa dibaca. Ia tidak membawa apa-apa selain tongkatnya, dan ketika ia tiba di reruntuhan itu, ia berhenti di hadapan Kiran dan menatapnya lama.
 
 "Mesin itu berhenti mencatatmu," kata Gren, tanpa basa-basi.
 
 "Apa?" Kiran menatapnya.
 
-"Tadi malam, aku sedang mendengarkan mesin itu," kata Gren. "Dan untuk pertama kalinya dalam lima puluh tahun, aku mendengar sesuatu yang belum pernah kudengar: mesin itu berhenti mencatatmu. Bukan karena ia tidak bisa menulismu — seperti sebelumnya. Tetapi karena ia memilih untuk tidak menulismu. Seperti mesin itu sendiri sedang... menunggu."
+"Malam kau masuk gerbang itu, aku sedang mendengarkan mesin itu," kata Gren. "Dan untuk pertama kalinya dalam lima puluh tahun, aku mendengar sesuatu yang belum pernah kudengar: mesin itu berhenti mencatatmu. Bukan karena ia tidak bisa menulismu — seperti sebelumnya. Tetapi karena ia memilih untuk tidak menulismu. Seperti mesin itu sendiri sedang... menunggu."
 
 "Menunggu apa?" tanya Nadia.
 
@@ -105,21 +101,17 @@ Akhirnya, Gren berkata, dengan suaranya yang dalam seperti batu yang bergeser: "
 
 "Maka kita akan menghadapinya," kata Gren. "Kita telah menghadapi Hollow King. Kita telah menghadapi kegelapan dari sisi luar pintu. Kita akan menghadapi ini juga."
 
-Kiran menatap reruntuhan yang sunyi itu, dan di dalam dadanya, keheningan itu berdenyut — pelan, sabar, seperti sesuatu yang sedang menunggu.
-
-"Kalau begitu," katanya, "kita turun besok pagi."
-
 "Aku tidak tahu," kata Arden akhirnya. "Tetapi aku tahu bahwa lagu ini tidak akan pernah berhenti bernyanyi sampai seseorang menyanyikan nada yang hilang itu. Dan aku tahu bahwa jika tidak ada yang menyanyikannya, maka sesuatu yang sedang bangun di bawah reruntuhan ini akan menyelesaikan lagu itu dengan caranya sendiri."
 
 "Dan itu akan menjadi cara yang salah," bisik Nadia.
 
 "Kita tidak tahu itu," kata Gren.
 
-"Kita tahu," kata Nadia, dengan keyakinan yang mengejutkan. "Kita tahu karena keheningan itu sendiri yang memberitahu Kiran. Lagu itu tidak bisa selesai tanpa nada yang hilang. Dan jika ia selesai tanpa nada itu, ia akan selesai dengan cara yang salah." Ia menatap Kiran. "Dan kau — kau adalah satu-satunya yang bisa menyanyikannya."
+"Kita tahu," kata Nadia, dengan keyakinan yang mengejutkan. "Kita tahu karena gema keheningan itu sendiri yang memberitahu Kiran. Lagu itu tidak bisa selesai tanpa nada yang hilang. Dan jika ia selesai tanpa nada itu, ia akan selesai dengan cara yang salah." Ia menatap Kiran. "Dan kau — kau adalah satu-satunya yang bisa menyanyikannya."
 
-Kiran menatap api untuk waktu yang lama. Di dalam dadanya, keheningan itu berdenyut — pelan, sabar, seperti sesuatu yang sedang menunggu.
+Kiran menatap reruntuhan yang sunyi itu, dan di dalam dadanya, gema keheningan itu berdenyut — pelan, sabar, seperti sesuatu yang sedang menunggu.
 
-"Kalau begitu," katanya, "kita harus mencari tahu cara menyanyikannya."
+"Kalau begitu," katanya, "kita turun besok pagi — dan kita cari tahu cara menyanyikannya."
 
 Dan di kejauhan, di bawah reruntuhan itu, di tempat yang tidak pernah dilihat siapa pun selama ribuan tahun, sesuatu yang telah menunggu sejak sebelum Vael menulis aturan sistem akhirnya membuka matanya.
 

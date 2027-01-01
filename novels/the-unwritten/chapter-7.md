@@ -3,29 +3,29 @@ title: "Bab 7: The Curator"
 chapter: 7
 ---
 
-Para pemburu itu meninggalkan mereka di gerbang — dan Kiran serta Nadia berjalan sendirian menuju reruntuhan.
+Arden dan Wren meninggalkan mereka di gerbang kota yang utuh itu — Arden menuju Rimbor untuk memperingatkan Archives, Wren menuju Hearthhome untuk mendengarkan dari tempatnya sendiri. Gren tinggal berkemah di gerbang, menjaga jalan keluar dan mesin portabelnya. Kiran serta Nadia melanjutkan berdua, menuruni tangga yang telah mereka temukan pagi itu, menuju pintu batu di dasarnya.
 
-Reruntuhan itu tampak dari jauh seperti punggung bukit yang patah: tumpukan batu yang runtuh, kolom-kolom yang patah seperti jari-jari yang patah, dan di antara semuanya, keheningan yang tidak wajar. Tidak ada burung. Tidak ada angin yang benar-benar bernyanyi. Bahkan langkah mereka sendiri terdengar seperti bunyi yang salah — seperti nada yang tidak seharusnya berada di tempat ini.
+Di bawah kota, keheningan itu tidak wajar. Tidak ada burung. Tidak ada angin yang benar-benar bernyanyi. Bahkan langkah mereka sendiri terdengar seperti bunyi yang salah — seperti nada yang tidak seharusnya berada di tempat ini.
 
 "Aku tidak bisa melihat apa-apa," kata Nadia pelan, dan ada getaran di suaranya yang belum pernah Kiran dengar sebelumnya. "Biasanya aku bisa melihat level setiap makhluk hidup di sekitarku — bahkan dari kejauhan. Tetapi di sini... tidak ada apa-apa. Seperti kau. Seperti seluruh tempat ini adalah ruang kosong."
 
 "Kau tidak takut?" tanya Kiran.
 
-"Ketakutan tidak membantu," kata Nadia, dan untuk sesaat sudut bibirnya terangkat. "Tetapi aku mengakuinya. Kau satu-satunya orang yang tidak bisa kubaca, Kiran — dan sekarang kau membawaku ke satu-satunya tempat yang juga tidak bisa kubaca. Aku mulai curiga kau menghindari mataku."
+"Ketakutan tidak membantu," kata Nadia, dan untuk sesaat sudut bibirnya terangkat. "Tetapi aku mengakuinya. Kau satu-satunya orang yang pernah kutemui yang tidak bisa kubaca, Kiran — dan sekarang kau membawaku ke satu-satunya tempat yang juga tidak bisa kubaca. Aku mulai curiga kau menghindari mataku."
 
-Kiran tertawa kecil — suara yang aneh di antara reruntuhan yang sunyi. "Mungkin aku hanya ingin ditemani."
+Kiran tertawa kecil — suara yang aneh di antara batu-batu yang sunyi. "Mungkin aku hanya ingin ditemani."
 
-"Mungkin," kata Nadia. "Atau mungkin kau tahu bahwa satu-satunya orang yang bisa dipercaya adalah orang yang tidak bisa melihat levelmu."
+"Mungkin," kata Nadia. "Atau mungkin kau tahu bahwa orang yang bisa dipercaya adalah orang yang tidak bisa melihat levelmu."
 
-Mereka berjalan dalam keheningan setelah itu, dan keheningan itu — keheningan yang selalu ada di dalam dada Kiran — terasa seperti sesuatu yang sedang mengarahkan mereka. Setiap langkah, ia menarik mereka lebih dekat ke pintu batu yang besar di ujung lembah, pintu yang tidak memiliki ukiran, tidak memiliki simbol, tidak memiliki apa pun kecuali keheningan yang begitu pekat sehingga Kiran bisa merasakannya di giginya.
+Mereka berjalan dalam keheningan setelah itu, dan gema keheningan di dada Kiran terasa seperti sesuatu yang sedang mengarahkan mereka — semakin dekat ke pintu batu di dasar tangga, pintu yang tidak memiliki ukiran, tidak memiliki simbol, tidak memiliki apa pun kecuali keheningan yang begitu pekat sehingga Kiran bisa merasakannya di giginya.
 
-Kiran meletakkan tangannya di pintu itu, dan pintu itu terbuka tanpa suara.
+Kiran meletakkan tangannya di pintu yang telah terbuka bagi mereka itu, dan melangkah masuk.
 
 Di balik pintu itu, tidak ada ruangan.
 
 Ada aula — aula yang membentang sejauh mata memandang, dengan kolom-kolom yang menjulang ke langit-langit yang tidak terlihat, dengan lantai yang terbuat dari batu yang bersinar dengan cahaya yang pelan. Dan di tengah aula itu, berdiri sesosok sosok.
 
-Ia tinggi dan ramping, dengan kulit yang pucat seperti bulan dan mata yang berwarna perak — Sil'vael, yang tertua yang pernah dilihat Kiran. Rambutnya panjang dan putih, jatuh di bahunya seperti air terjun yang membeku, dan ia mengenakan jubah abu-abu pucat yang jatuh tanpa lipatan. Di tangannya, ia memegang sebuah gulungan — gulungan yang sama dengan yang ada di Archives, tetapi lebih tua, lebih besar, lebih penting.
+Ia tinggi dan ramping, dengan kulit yang pucat seperti bulan dan mata yang berwarna perak — Sil'vael, yang tertua yang pernah dilihat Kiran. Rambutnya panjang dan putih, jatuh di bahunya seperti air terjun yang membeku, dan ia mengenakan jubah abu-abu pucat yang jatuh tanpa lipatan. Di tangannya, ia memegang sebuah gulungan — mirip gulungan yang ada di Archives, tetapi lebih tua, lebih besar, lebih penting.
 
 "Akhirnya," kata sosok itu, dengan suara yang pelan dan tua seperti batu. "Kau datang."
 
@@ -69,11 +69,11 @@ Veylan menatapnya lama. "Nada keheningan," katanya pelan. "Itulah namanya. Nada 
 
 "Dan sekarang kau memberitahuku," kata Kiran.
 
-"Karena kau bukan siapa-siapa," kata Veylan, dengan suara yang pelan. "Kau adalah satu-satunya orang di dunia ini yang tidak tercatat di dalam sistem. Kau adalah satu-satunya ruang kosong yang berjalan. Dan aku tahu — aku telah tahu sejak aku melihatmu — bahwa kau adalah tempat nada keheningan itu disembunyikan."
+"Karena kau bukan siapa-siapa," kata Veylan, dengan suara yang pelan. "Kau adalah orang tidak tercatat yang lahir di ruang nada yang hilang. Kau adalah ruang kosong yang berjalan. Dan aku tahu — aku telah tahu sejak aku melihatmu — bahwa gemanya telah memilihmu."
 
 Kiran menatapnya, dengan dingin yang merambat di punggungnya. "Apa maksudmu?"
 
-"Keheningan yang telah masuk ke dalam dirimu di gerbang itu," kata Veylan. "Itu bukan keheningan biasa. Itu adalah nada keheningan itu sendiri — atau setidaknya, bagian dari dirinya. Ia telah memilihmu, Kiran. Ia telah menunggu selama ribuan tahun untuk menemukan seseorang yang bisa membawanya — dan kau adalah orang itu."
+"Gema keheningan yang menyentuhmu di gerbang itu," kata Veylan. "Itu bukan keheningan biasa. Nada itu sendiri tidak bisa dipindahkan atau dimasukkan ke dalam seseorang — tetapi gemanya telah memilihmu, Kiran. Ia telah menunggu selama ribuan tahun untuk menemukan seseorang yang lahir di ruangnya — dan kau adalah orang itu."
 
 "Aku tidak memintanya," kata Kiran, dengan suara yang serak.
 

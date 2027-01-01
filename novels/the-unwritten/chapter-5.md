@@ -37,7 +37,7 @@ Kiran menatapnya, dengan dingin yang merambat di punggungnya. "Vael? Ras yang me
 
 "Ras yang meninggalkan ruang kosong di dalam sistem," kata Arden. "Ras yang meninggalkan ruang kosong itu *dengan nama mereka tertulis di dalamnya*. Seperti mereka ingin seseorang menemukannya — seperti mereka ingin seseorang tahu bahwa ruang kosong itu bukan kebetulan."
 
-"Tapi Vael sudah pergi," kata Nadia. "Mereka menghilang seribu tahun yang lalu. Mereka pergi ke luar sistem."
+"Tapi Vael sudah pergi," kata Nadia. "Mereka menghilang ribuan tahun yang lalu. Mereka pergi ke luar sistem."
 
 "Mereka pergi," kata Arden. "Tetapi mereka meninggalkan sesuatu. Dan aku mulai berpikir bahwa sesuatu itu — apa pun itu — sedang menunggu untuk ditemukan."
 
@@ -49,7 +49,7 @@ Kiran telah mendengar tentang reruntuhan itu — semua orang pernah mendengar. T
 
 Tetapi apa yang mereka temukan tidak seperti yang dibayangkan Kiran.
 
-Ia telah membayangkan reruntuhan — batu-batu yang tumbang, kolom-kolom yang hancur, puing-puing yang dilupakan waktu. Yang ia lihat adalah kota yang utuh — kota yang tidak pernah runtuh, yang tidak pernah ditinggalkan dengan tergesa-gesa, yang berdiri persis seperti seribu tahun yang lalu. Rumah-rumah dengan atap yang masih utuh. Jalan-jalan yang bersih. Air mancur di tengah alun-alun yang masih mengalir, dengan suara yang bergema di antara dinding-dinding yang sunyi.
+Ia telah membayangkan reruntuhan — batu-batu yang tumbang, kolom-kolom yang hancur, puing-puing yang dilupakan waktu. Yang ia lihat adalah kota yang utuh — kota yang tidak pernah runtuh, yang tidak pernah ditinggalkan dengan tergesa-gesa, yang berdiri persis seperti ribuan tahun yang lalu. Rumah-rumah dengan atap yang masih utuh. Jalan-jalan yang bersih. Air mancur di tengah alun-alun yang masih mengalir, dengan suara yang bergema di antara dinding-dinding yang sunyi.
 
 "Aku pernah mendengar tentang tempat ini," bisik Wren, dengan mata yang lebar. "Dari Verak — Vael yang kembali. Ia berkata bahwa kota ini tidak tersembunyi dari dunia. Ia tersembunyi dari orang-orang yang tidak bisa mendengar."
 
@@ -121,8 +121,8 @@ Dan ruang kosong itu menjawab.
 
 Bukan dengan kata-kata. Bukan dengan suara. Tetapi dengan cara yang lebih tua, yang lebih dalam, yang tidak bisa dijelaskan oleh siapa pun: ia mengalir ke arah Kiran — keheningan yang selama ribuan tahun telah menunggu, yang akhirnya menemukan orang yang bisa membawanya, yang sedang masuk ke dalam dirinya.
 
-Kiran merasakan keheningan itu memenuhi dadanya — memenuhi ruang kosong yang selama ini ia bawa tanpa menyadarinya, memenuhi tempat yang selama delapan belas tahun ia pikir kosong.
+Kiran merasakan gema keheningan itu menyentuh dadanya — menyentuh ruang kosong yang selama ini ia bawa tanpa menyadarinya, ruang yang sejak Kindling-nya delapan belas tahun lalu ia pikir kosong. Bukan nada itu sendiri; nada tidak bisa dipindahkan seperti benda. Hanya gemanya, seperti bunyi pertama dari senar yang belum dipetik.
 
-Dan untuk pertama kalinya dalam hidupnya, Kiran merasakan bahwa ia utuh.
+Dan untuk pertama kalinya dalam hidupnya, Kiran merasakan bahwa ruang itu bukan ketiadaan.
 
-Bukan utuh seperti orang yang punya Hearth. Bukan utuh seperti orang yang punya level. Tetapi utuh dengan cara yang berbeda — utuh dengan keheningan yang akhirnya menemukan rumahnya.
+Bukan utuh seperti orang yang punya Hearth. Bukan utuh seperti orang yang punya level. Tetapi tidak lagi kosong dengan cara yang sama — seperti rumah yang akhirnya mendengar langkah pemiliknya di kejauhan.

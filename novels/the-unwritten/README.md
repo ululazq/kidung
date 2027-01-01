@@ -19,13 +19,13 @@ language: "Indonesian"
 
 ## Sinopsis
 
-Setelah **The Unhollowed**, takhta Hollow jatuh, mahkota hancur, dan sembilan Scepter — yang selama ribuan tahun menyimpan sembilan fragmen mahkota itu — akhirnya bebas. Untuk pertama kalinya sejak Vael menulis aturan sistem, mereka **bernyanyi**.
+Setelah takhta Hollow jatuh dan mahkota hancur, sembilan Scepter akhirnya bebas. Untuk pertama kalinya sejak Vael menulis aturan sistem, mereka **bernyanyi**.
 
 **Kiran** lahir tanpa Hearth. Kindling-nya gagal ketika ia berusia dua belas tahun — sistem tidak bisa menulis namanya, tidak bisa memberinya level, tier, atau class. Ia adalah *yang tidak tercatat*: orang yang tidak ada menurut Ascent, yang hidup di Rimbor sebagai bayangan di antara orang-orang yang terukur.
 
 Ketika Scepter mulai bernyanyi, Kiran adalah satu-satunya yang bisa mendengar **seluruh** lagu — karena ia lahir dari keheningan di antara nada-nada. Dan ia menemukan kebenaran yang lebih tua dari Vael itu sendiri: sistem bukanlah ciptaan — ia adalah **lagu**, ditulis oleh ras yang mendengarnya. Dan lagu itu kehilangan satu nada: **nada keheningan**, yang disembunyikan Vael karena takut pada apa yang akan terjadi jika ia dinyanyikan.
 
-Tanpa nada itu, lagu dunia sedang menuju akhir yang salah — sebuah kesempurnaan yang membeku, tanpa perubahan, tanpa perpisahan, tanpa hidup. Kiran harus memutuskan: menyanyikan nada keheningan — dan mengakhiri segalanya — atau membiarkan dunia membeku dalam lagu yang tidak pernah selesai.
+Tanpa nada itu, lagu dunia sedang menuju akhir yang salah — sebuah kesempurnaan yang membeku, tanpa perubahan, tanpa perpisahan, tanpa hidup. Kiran harus memutuskan: menyanyikan nada keheningan — dengan akhir yang tidak diketahui siapa pun — atau membiarkan dunia membeku dalam lagu yang tidak pernah selesai.
 
 **The Unwritten** adalah novel ketujuh universe Auren: kisah tentang keheningan dan kebisingan, tentang orang yang tidak tercatat, dan tentang pertanyaan paling sederhana yang tidak pernah dijawab sistem: **apa artinya menjadi?** Bukan memiliki level. Bukan memiliki class. Hanya... menjadi.
 

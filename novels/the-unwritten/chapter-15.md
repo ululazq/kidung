@@ -25,9 +25,9 @@ Gren menatapnya lama. Lalu, untuk pertama kalinya, Forge of the Ascent itu terse
 
 Berita tentang lagu yang selesai menyebar dengan cepat — lebih cepat daripada berita apa pun yang pernah menyebar di Auren.
 
-Seorang Hearthkin datang pertama — seorang perempuan muda dengan mata yang tajam dan langkah yang pelan, yang berjalan ke arah Kiran tanpa memperkenalkan diri dan menatapnya lama.
+Wren datang pertama dari Hearthhome — perempuan muda Hearthkin dengan mata yang tajam dan langkah yang pelan, yang berjalan ke arah Kiran dan menatapnya lama, seperti pada hari mereka bertemu di jalan.
 
-"Namaku Wren," katanya. "Aku adalah penjaga-pendengar. Aku telah mendengar ketukan, alarm, dan lagu selama seluruh hidupku. Tetapi aku tidak pernah mendengar yang ini."
+"Aku penjaga-pendengar," katanya. "Aku telah mendengar ketukan, alarm, dan lagu selama seluruh hidupku. Tetapi aku tidak pernah mendengar yang ini."
 
 "Yang mana?" tanya Kiran.
 
@@ -37,7 +37,7 @@ Seorang Hearthkin datang pertama — seorang perempuan muda dengan mata yang taj
 
 "Maka kau telah melakukan sesuatu yang belum pernah dilakukan siapa pun," kata Wren, dan untuk pertama kalinya, ia tersenyum — senyum yang kecil, hampir tidak terlihat, tetapi nyata. "Kau telah mengajari lagu itu untuk mendengarkan."
 
-Mereka datang dari segala penjuru: para Seer yang tidak bisa lagi melihat angka di atas kepala orang-orang yang tidak tercatat, para Curator yang membuka gulungan-gulungan yang telah lama dikunci, para pendengar yang akhirnya bisa mendengar lagu yang utuh. Dan di antara mereka, satu demi satu, orang-orang yang tidak tercatat mulai muncul.
+Mereka datang dari segala penjuru: para Seer yang akhirnya mengakui ada orang-orang tanpa angka di atas kepala mereka, para penjaga catatan yang membuka gulungan-gulungan yang telah lama dikunci, para pendengar yang akhirnya bisa mendengar lagu yang utuh. Dan di antara mereka, satu demi satu, orang-orang yang tidak tercatat mulai muncul.
 
 Mereka datang dari Rimbor, dari Durvahl, dari Hearthhome, dari desa-desa yang tidak memiliki nama. Mereka adalah orang-orang yang Kindling-nya gagal, orang-orang yang sistemnya tidak bisa menulis, orang-orang yang telah hidup sebagai bayangan sepanjang hidup mereka. Dan untuk pertama kalinya, mereka tidak bersembunyi.
 
@@ -79,13 +79,13 @@ Veylan menatapnya lama. "Kau tahu apa yang paling mengejutkanku? Bukan bahwa kau
 
 ---
 
-Keesokan paginya, Ordo Penegak datang.
+Keesokan paginya, Orde Penegak datang.
 
 Mereka datang dengan pakaian resmi, dengan senjata yang berkilau, dengan wajah-wajah yang serius — dan untuk sesaat, Kiran merasakan ketakutan yang sudah dikenalnya sejak kecil, ketakutan yang sama dengan yang ia rasakan di alun-alun Rimbor pada hari Kindling-nya gagal.
 
 Tetapi pemimpin mereka — seorang perempuan dengan mata yang tajam dan rambut yang pendek — tidak menatapnya dengan kecurigaan. Ia menatapnya dengan sesuatu yang lain. Sesuatu yang menyerupai rasa hormat.
 
-"Kiran," katanya, dan suaranya resmi tetapi tidak dingin. "Aku adalah komandan Ordo Penegak. Aku telah diberitahu tentang apa yang terjadi di bawah reruntuhan itu. Aku telah diberitahu tentang lagu yang selesai. Aku telah diberitahu tentang ruang yang telah diciptakan untuk orang-orang yang tidak tercatat."
+"Kiran," katanya, dan suaranya resmi tetapi tidak dingin. "Aku adalah komandan Orde Penegak. Aku telah diberitahu tentang apa yang terjadi di bawah reruntuhan itu. Aku telah diberitahu tentang lagu yang selesai. Aku telah diberitahu tentang ruang yang telah diciptakan untuk orang-orang yang tidak tercatat."
 
 "Aku tidak melakukan apa-apa," kata Kiran. "Aku hanya menyanyikan keheningan itu."
 
@@ -93,7 +93,9 @@ Tetapi pemimpin mereka — seorang perempuan dengan mata yang tajam dan rambut y
 
 "Aku tidak melakukannya sendirian," kata Kiran. "Nadia melihatku ketika tidak ada yang bisa melihatku. Veylan membawaku ke bawah reruntuhan itu. Gren menunjukkan kepadaku bahwa mesin itu berhenti mencatatku. Sang Penyanyi mendengarkan. Aku tidak melakukannya sendirian."
 
-Komandan itu menatapnya lama. Lalu, perlahan, ia berlutut — dan di belakangnya, satu demi satu, para Penegak itu berlutut.
+Komandan itu menatapnya lama. "Orde akan mencatat apa yang selama ini tidak bisa dicatat," katanya. "Bukan level. Bukan tier. Sebuah class untuk yang tidak tercatat, agar tidak ada lagi anak yang berdiri di alun-alun dan pulang sebagai bukan siapa-siapa. Namanya: **Unwritten**." Ia menatap Kiran. "Kau yang pertama menyandang nama itu di catatan kami — bukan karena kau satu-satunya, tetapi karena kaulah yang menyanyikan ruangnya."
+
+Lalu, perlahan, ia berlutut — dan di belakangnya, satu demi satu, para Penegak itu berlutut.
 
 "Kami tidak berlutut untukmu," kata komandan itu. "Kami berlutut untuk ruang yang telah kau ciptakan. Kami berlutut untuk semua orang yang tidak pernah tercatat. Kami berlutut untuk lagu yang akhirnya selesai."
 
@@ -113,7 +115,7 @@ Malam itu, ketika alun-alun telah sepi dan hanya bintang-bintang yang tersisa, N
 
 "Mengapa?"
 
-"Karena itu berarti kau masih menjadi satu-satunya orang di dunia ini yang bisa kulihat apa adanya," kata Nadia. "Kau tidak akan pernah menjadi angka bagiku, Kiran. Kau tidak akan pernah menjadi level, tier, atau class. Kau akan selalu menjadi ruang — ruang yang membuat lagu itu bisa ada."
+"Karena itu berarti kau masih menjadi satu-satunya orang yang pernah kutemui yang bisa kulihat apa adanya," kata Nadia. "Kau tidak akan pernah menjadi angka bagiku, Kiran. Kau tidak akan pernah menjadi level, tier, atau class. Kau akan selalu menjadi ruang — ruang yang membuat lagu itu bisa ada."
 
 Kiran menatapnya lama. Di dalam dadanya, sesuatu yang baru — sesuatu yang hangat, sesuatu yang bernyanyi — berdenyut pelan, seperti jantung yang telah belajar berdetak.
 
@@ -121,7 +123,7 @@ Kiran menatapnya lama. Di dalam dadanya, sesuatu yang baru — sesuatu yang hang
 
 "Kau tidak harus tahu," kata Nadia. "Kau hanya harus melakukannya. Dan kau tidak harus melakukannya sendirian."
 
-Di bawah mereka, di alun-alun yang sepi, seorang anak kecil berdiri di tepi air mancur — seorang anak yang Kindling-nya gagal pagi itu, seorang anak yang sistemnya tidak bisa menulis, seorang anak yang telah belajar, sejak pagi ini, bahwa ada ruang untuknya di dunia ini.
+Di bawah mereka, di alun-alun yang sepi, seorang anak kecil berdiri di tepi air mancur — anak dari Rimbor yang Kindling-nya gagal minggu lalu, yang kini dicatat sebagai Unwritten, dan yang telah belajar bahwa ada ruang untuknya di dunia ini.
 
 Kiran menatap anak itu, dan untuk pertama kalinya, ia melihat dirinya sendiri — dirinya yang dulu, dirinya yang pernah berdiri di alun-alun Rimbor dengan jantung yang berdebar dan tangan yang kosong.
 

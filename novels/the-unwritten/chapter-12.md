@@ -13,7 +13,7 @@ Ketika lagu itu bernyanyi lagi dan dunia bergerak lagi, Kiran merasakan sesuatu 
 
 "Ia mengambil satu detak lagi," katanya, dan suaranya rendah. "Setiap kali kita menunggu, ia mengambil satu detak lagi. Kita tidak bisa menunggu lagi."
 
-Cahaya yang tidak seperti cahaya apa pun yang pernah dilihat Kiran. Cahaya yang bernyanyi.
+Di ujung lorong, cahaya itu menunggu — cahaya yang tidak seperti cahaya apa pun yang pernah dilihat Kiran. Cahaya yang bernyanyi.
 
 "Di sanalah ia," kata Kiran. "Sang Penyanyi."
 
@@ -107,7 +107,7 @@ Veylan menatapnya lama. Lalu, perlahan, ia berdiri — dan untuk pertama kalinya
 
 ---
 
-Mereka berdiri di depan pintu yang bernyanyi itu — tiga orang yang tidak bisa diukur: yang tidak tercatat, yang tidak bisa melihat, dan yang telah menunggu terlalu lama.
+Mereka berdiri di depan pintu yang bernyanyi itu — tiga orang yang berdiri di luar ukuran dengan cara berbeda: yang tidak tercatat, yang tidak bisa mengukurnya, dan yang telah menunggu terlalu lama.
 
 "Aku tidak tahu apa yang akan kita temukan di sana," kata Kiran.
 

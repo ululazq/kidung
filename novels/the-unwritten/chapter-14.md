@@ -43,7 +43,7 @@ Di Heart Garrison, Gren menatap mesinnya — dan untuk pertama kalinya, jarum-ja
 
 "Sistem itu belajar," bisik Gren, dan untuk pertama kalinya dalam hidupnya, Forge of the Ascent itu menangis. "Sistem itu belajar keheningan."
 
-Dan di Rimbor, di sebuah ruangan yang penuh dengan gulungan-gulungan, Arden berhenti di tengah pekerjaannya.
+Dan di Rimbor, di sebuah ruangan Archives yang penuh dengan gulungan-gulungan — tempat ia pergi untuk memperingatkan para pencatat — Arden berhenti di tengah pekerjaannya.
 
 Ia adalah seorang Prism — satu-satunya orang di dunia ini yang bisa melihat sistem itu sendiri, yang bisa melihat level dan tier dan class seperti sungai-sungai cahaya yang mengalir di antara orang-orang. Dan untuk pertama kalinya dalam hidupnya, ia melihat sesuatu yang tidak pernah dilihat oleh Prism mana pun: sebuah ruang. Bukan ruang yang kosong. Bukan ruang yang gagal. Tetapi ruang yang *nyata* — ruang yang telah menjadi bagian dari sistem, ruang yang telah ditulis ke dalam lagu itu sendiri.
 
@@ -107,7 +107,7 @@ Veylan melangkah maju, dan untuk pertama kalinya, ia berlutut di hadapan Sang Pe
 
 ---
 
-Mereka berdiri di jantung reruntuhan itu — tiga orang yang tidak bisa diukur, di hadapan Sang Penyanyi yang akhirnya bisa mendengar. Di atas mereka, sembilan sungai cahaya mengalir dengan satu keheningan di antara mereka, dan untuk pertama kalinya, langit itu tidak terlihat seperti lagu yang terpotong. Ia terlihat seperti lagu yang utuh.
+Mereka berdiri di jantung reruntuhan itu — tiga orang yang berdiri di luar ukuran dengan cara berbeda, di hadapan Sang Penyanyi yang akhirnya bisa mendengar. Di atas mereka, sembilan sungai cahaya mengalir dengan satu keheningan di antara mereka, dan untuk pertama kalinya, langit itu tidak terlihat seperti lagu yang terpotong. Ia terlihat seperti lagu yang utuh.
 
 "Apa yang terjadi sekarang?" tanya Nadia.
 

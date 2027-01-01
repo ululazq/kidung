@@ -3,19 +3,19 @@ title: "Bab 10: The Machine Stops"
 chapter: 10
 ---
 
-Mereka menemukan Gren di gerbang reruntuhan itu, duduk di atas batu yang runtuh dengan sebuah kotak logam di pangkuannya, menatap langit dengan mata yang tidak berkedip.
+Pagi itu, sebelum turun, mereka naik kembali ke gerbang reruntuhan untuk mengambil perbekalan — dan menemukan Gren di sana, duduk di atas batu yang runtuh dengan sebuah kotak logam di pangkuannya, menatap langit dengan mata yang tidak berkedip. Ia telah berkemah di gerbang sejak Arden dan Wren berangkat, menjaga jalan keluar.
 
 Ia adalah seorang Durn — besar, bertangan kasar, dengan janggut yang abu-abu karena asap dan mata yang pelan seperti batu. Di dadanya, sebuah lencana perunggu berbentuk landasan berkilau samar: tanda Forge of the Ascent, penjaga mesin yang menjadi jantung sistem ini.
 
-"Aku tahu kalian akan datang ke sini," kata Gren tanpa menoleh. "Aku tidak tahu bagaimana aku tahu. Tetapi aku tahu."
+"Aku tahu kalian akan naik lagi sebelum turun," kata Gren tanpa menoleh. "Aku tidak tahu bagaimana aku tahu. Tetapi aku tahu."
 
-"Bagaimana kau menemukan kami?" tanya Kiran.
+"Kau menunggu kami di sini selama ini?" tanya Kiran.
 
 "Mesin itu yang memberi tahu aku," kata Gren. Ia mengangkat kotak logam itu — sebuah alat yang rumit, dengan jarum-jarum dan roda gigi kecil yang berputar pelan. "Aku membawa ini ke mana-mana. Ia mencatat segala sesuatu: level, tier, class, nama. Ia tidak pernah berhenti. Ia tidak pernah gagal. Ia adalah mesin yang paling jujur di seluruh Auren."
 
 "Dan?" tanya Nadia.
 
-"Dan kemarin," kata Gren, "ia berhenti."
+"Dan sejak detak yang hilang itu," kata Gren, "ia berhenti setiap kali diarahkan kepadamu — dan kemarin, ia berhenti sama sekali untuk waktu yang lama."
 
 ---
 
@@ -47,9 +47,9 @@ Bukan melambat. Bukan bergetar. Berhenti — seolah-olah mesin itu sedang menata
 
 ---
 
-Malam itu, di aula batu, Gren membuka gulungan-gulungan yang ia bawa dan meletakkannya di lantai.
+Malam itu, di perkemahan gerbang, Gren membuka gulungan-gulungan yang ia bawa dan meletakkannya di tanah.
 
-"Ini adalah catatan Forge," katanya. "Catatan tentang sembilan Scepter. Aku telah mempelajarinya selama bertahun-tahun — sejak The Unhollowed, ketika Scepter-scepter itu mulai bernyanyi untuk pertama kalinya dalam ribuan tahun."
+"Ini adalah catatan Forge," katanya. "Catatan tentang sembilan Scepter. Aku telah mempelajarinya selama bertahun-tahun. Sejak takhta Hollow jatuh dan Scepter-scepter itu mulai bernyanyi untuk pertama kalinya dalam ribuan tahun, catatan lama ini akhirnya masuk akal."
 
 "Sembilan Scepter," kata Nadia, membaca gulungan itu. "Sembilan nada."
 
@@ -69,7 +69,7 @@ Untuk pertama kalinya, Gren terdiam. Ia menatap Kiran lama, dengan mata yang pel
 
 ---
 
-Di pagi hari, mereka berdiri di tepi lubang yang menganga di lantai aula itu — lubang yang telah terbuka di malam hari, tanpa suara, tanpa peringatan, seperti sesuatu yang sedang menunggu untuk dibuka.
+Di pagi hari, mereka kembali turun ke aula dan berdiri di tepi lubang yang menganga di lantainya — lubang yang telah terbuka sejak mereka pertama kali tiba, tanpa suara, tanpa peringatan, seperti sesuatu yang sedang menunggu untuk dibuka.
 
 Veylan berdiri di tepi lubang itu, menatap ke dalam kegelapan. "Ini adalah jalan ke bawah reruntuhan itu," katanya. "Jalan menuju tempat Sang Penyanyi tidur. Aku telah berdiri di tepi lubang ini seribu kali selama ribuan tahun — dan aku tidak pernah turun."
 
@@ -85,7 +85,7 @@ Kiran menatap ke dalam kegelapan itu. Di dalam dadanya, keheningan itu berdenyut
 
 Kiran menoleh ke arah Gren. "Kau tidak ikut?"
 
-"Aku tidak bisa," kata Gren. "Aku adalah penjaga mesin. Mesin itu berhenti mencatatmu — tetapi ia masih mencatat dunia. Seseorang harus tetap di atas sini, menonton. Seseorang harus memastikan bahwa jika lagu itu mencoba untuk selesai lagi, dunia tidak membeku tanpa saksi."
+"Aku tidak bisa," kata Gren. "Aku adalah penjaga mesin. Mesin itu berhenti mencatatmu — tetapi ia masih mencatat dunia. Aku akan kembali ke Heart Garrison dan menonton dari sana. Seseorang harus memastikan bahwa jika lagu itu mencoba untuk selesai lagi, dunia tidak membeku tanpa saksi."
 
 "Aku tidak ingin menjadi saksi," kata Kiran. "Aku ingin menjadi orang yang menyelesaikannya."
 
@@ -93,7 +93,7 @@ Kiran menoleh ke arah Gren. "Kau tidak ikut?"
 
 ---
 
-Kiran melangkah ke tepi lubang itu. Nadia berdiri di sampingnya. Veylan berdiri di belakang mereka, dengan gulungan yang ia bawa dari Archives, dengan rahasia yang telah ia jaga selama ribuan tahun, dengan ketakutan yang telah ia pelihara selama ribuan tahun.
+Kiran melangkah ke tepi lubang itu. Nadia berdiri di sampingnya. Veylan berdiri di belakang mereka, dengan gulungan tuanya, dengan rahasia yang telah ia jaga selama ribuan tahun, dengan ketakutan yang telah ia pelihara selama ribuan tahun.
 
 "Kau yakin tentang ini?" tanya Nadia.
 
