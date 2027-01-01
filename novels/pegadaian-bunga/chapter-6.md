@@ -3,7 +3,7 @@ title: "Bab 6: Surat"
 chapter: 6
 ---
 
-Melati membaca surat ibunya di meja taksir, dengan Hario di seberang dan Mbok Sri di samping, dan setiap kata yang ia baca terasa seperti barang yang ia taksir untuk pertama kalinya — berat, jujur, dan lebih berharga dari yang terlihat.
+Melati membaca surat ibunya di meja taksir, dengan Hario di seberang dan Mbok Sri di samping, dan setiap kata yang ia baca terasa seperti barang yang belum pernah ia taksir, berat, jujur, dan lebih berharga dari yang terlihat.
 
 Surat itu pendek. Tulisan ibunya, rapi, miring ke kiri, tidak tergesa walau ditulis pada malam yang tidak memberinya banyak waktu.
 
@@ -15,11 +15,11 @@ Surat itu pendek. Tulisan ibunya, rapi, miring ke kiri, tidak tergesa walau ditu
 
 *Aku pernah menjadi penaksir terbaik yang pernah dimiliki Pegadaian Bunga. Aku keluar tahun kau lahir, karena aku tidak mau anakku tumbuh di toko yang menghitung orang seperti menghitung barang. Keluar dari toko ini tidak gratis — kau akan belajar ini sendiri. Syaratku: toko boleh mengambil satu hal dariku, kapan pun ia mau.*
 
-*Toko memilihmu. Kau lahir berbau melati, Melati — anak yang berbau melati tidak bisa disembunyikan, dan toko ini selalu tahu kapan ada penaksir bawaan di kotanya. Malam ini toko itu menagih: sebagai bunga atas kepergianku, ia ingin mengambil tangan penaksir kecil yang belum pernah menaksir apa pun.*
+*Toko memilihmu. Kau lahir berbau melati, Melati, anak yang berbau melati tidak bisa disembunyikan, dan toko ini selalu tahu kapan ada penaksir bawaan di kotanya. Malam ini toko itu menagih: sebagai bunga atas kepergianku, ia ingin mengambil tangan penaksir kecil yang belum pernah menaksir apa pun.*
 
 *Aku tidak punya uang untuk menawar. Aku punya satu hal yang tidak pernah diminta siapa pun: wajahku. Jadi kau tahu apa yang terjadi malam ini. Hario menuliskannya untukku, jam sepuluh malam, dengan kata-kata yang benar. Toko tidak pernah menolak kontrak yang ditulis dengan benar, Melati. Ingat itu. Itu satu-satunya senjata yang kupunya, dan sekarang kau yang memegangnya.*
 
-*Aku tidak tahu apa yang akan kau lakukan keesokan paginya. Aku meninggalkan satu foto untukmu, supaya kau punya sesuatu untuk dibawa kalau kau perlu bertanya. Aku tidak pernah membayangkan kau akan menggadaikan ingatanmu. Itu di luar kontrakku — dan itu artinya hanya kau yang bisa membatalkannya. Aku tidak bisa menebus yang kau gadaikan sendiri.*
+*Aku tidak tahu apa yang akan kau lakukan keesokan paginya. Aku meninggalkan satu foto untukmu, supaya kau punya sesuatu untuk dibawa kalau kau perlu bertanya. Aku tidak pernah membayangkan kau akan menggadaikan ingatanmu. Itu di luar kontrakku, dan itu artinya hanya kau yang bisa membatalkannya. Aku tidak bisa menebus yang kau gadaikan sendiri.*
 
 *Tapi aku bisa memberitahumu satu hal, karena aku penaksir dan kau penaksir: yang kau gadaikan itu bukan untuk dibuang. Anak yang menandatangani kertas itu sedang menyelamatkan diri. Jangan pernah menyesali anak itu.*
 
@@ -29,21 +29,21 @@ Surat itu pendek. Tulisan ibunya, rapi, miring ke kiri, tidak tergesa walau ditu
 
 *— Retno*
 
-Melati selesai membaca. Surat itu jatuh ke meja, dan untuk pertama kalinya pagi itu, toko itu sunyi dengan cara yang berbeda — sunyi seperti ruangan yang baru saja kehilangan seseorang.
+Melati selesai membaca. Surat itu jatuh ke meja, dan baru pagi itu toko itu sunyi dengan cara yang berbeda, sunyi bak ruangan yang baru saja kehilangan seseorang.
 
-Hario tidak bicara. Ia menatap surat itu seperti menatap barang yang ia tulis sendiri empat belas tahun lalu, dan tidak pernah berani membacanya.
+Hario tidak bicara. Ia menatap surat itu seperti menatap barang yang ia tulis sendiri bertahun-tahun lalu, dan tidak pernah berani membacanya.
 
-"Dia datang jam sepuluh malam," kata Hario akhirnya, dan suaranya serak, seperti orang yang membuka pintu yang sudah lama dikunci. "Tidak menangis. Membawa boneka itu dan satu tawaran. Aku tiga tahun menjadi penaksir di toko ini, dan aku belum pernah melihat orang menawar dengan wajahnya sendiri."
+"Dia datang jam sepuluh malam," kata Hario akhirnya, dan suaranya serak, membuka pintu yang sudah lama dikunci. "Tidak menangis. Membawa boneka itu dan satu tawaran. Aku tiga tahun menjadi penaksir di toko ini, dan aku belum pernah melihat orang menawar dengan wajahnya sendiri."
 
 "Kau tidak menolaknya?"
 
-"Aku mencoba. Aku bilang: 'Bu, ini terlalu mahal.' Dia tersenyum — dia tersenyum, Melati — dan dia bilang: 'Anak penaksir tidak akan datang ke sini untuk menggadaikan sesuatu. Dia akan datang untuk menebus. Kau hanya perlu menunggu selama dia butuh.'" Hario menatap surat itu. "Aku menunggu empat belas tahun. Dia benar."
+"Aku mencoba. Aku bilang: 'Bu, ini terlalu mahal.' Dia tersenyum, dia tersenyum, Melati, dan dia bilang: 'Anak penaksir tidak akan datang ke sini untuk menggadaikan sesuatu. Dia akan datang untuk menebus. Kau hanya perlu menunggu selama dia butuh.'" Hario menatap surat itu. "Aku menunggu empat belas tahun. Dia benar."
 
 Mbok Sri mengangkat gelas kopinya, lalu meletakkannya lagi tanpa minum. "Ibumu," katanya, "tidak pernah takut pada toko ini. Yang dia takuti adalah kau belajar takut padanya."
 
 "Seperti apa dia waktu menaksir?" tanya Melati.
 
-Mbok Sri menatapnya. "Ibumu tidak pernah menimbang barang. Ia mendengarkannya. Aku melihatnya menaksir cincin yang tidak berharga — emas tipis, cap toko aus — dan dia menangis, Melati. Penaksir yang menangis di depan barang tidak pernah salah, karena ia tidak menilai harganya. Ia menilai yang membawanya."
+Mbok Sri menatapnya. "Ibumu tidak pernah menimbang barang. Ia mendengarkannya. Aku melihatnya menaksir cincin yang tidak berharga, emas tipis, cap toko aus, dan dia menangis, Melati. Penaksir yang menangis di depan barang tidak pernah salah, karena ia tidak menilai harganya. Ia menilai yang membawanya."
 
 "Kalau begitu aku mewarisi yang salah," kata Melati. "Aku tidak pernah menangis di depan barang."
 
@@ -53,7 +53,7 @@ Mbok Sri menatapnya. "Ibumu tidak pernah menimbang barang. Ia mendengarkannya. A
 
 "Empat," kata Mbok Sri. "Malam pasaran dihitung dari tengah malam. Malam ini sudah terhitung."
 
-Melati menghitung dalam kepalanya, seperti menghitung bunga: Senin, Selasa, Rabu. Tiga malam — empat kalau malam ini ikut dihitung, seperti kata Mbok Sri. Empat malam sampai wajah ibunya matang.
+Melati menghitung dalam kepalanya, menghitung bunga: Senin, Selasa, Rabu. Tiga malam, empat kalau malam ini ikut dihitung, kata Mbok Sri. Empat malam sampai wajah ibunya matang.
 
 "Empat malam," katanya. "Cukup."
 
@@ -65,7 +65,7 @@ Melati menghitung dalam kepalanya, seperti menghitung bunga: Senin, Selasa, Rabu
 
 "Aku tidak akan menawar." Melati menatap Mbok Sri. "Aku akan membayar. Tinggal mencari tahu harganya."
 
-"Dan kalimat ibumu — 'bunga itu bukan utang, bunga itu pesan'?"
+"Dan kalimat ibumu, 'bunga itu bukan utang, bunga itu pesan'?"
 
 Melati menatap surat itu. "Itu kutulis di kepalaku dua kali," katanya. "Sekali sebagai penaksir. Sekali sebagai anak. Belum ada yang selesai kubaca."
 
@@ -91,7 +91,7 @@ Mbok Sri menatapnya. "Lupa Corp sudah bertanya sejak tiga tahun lalu, Melati. Se
 
 "Kenapa belum?"
 
-"Karena Hario belum menaksirnya." Mbok Sri mengangkat gelasnya. "Toko tidak bisa menjual barang tanpa taksiran, Melati. Dan Hario menolak menaksir boneka itu sejak malam ia datang — empat belas tahun lalu."
+"Karena Hario belum menaksirnya." Mbok Sri mengangkat gelasnya. "Toko tidak bisa menjual barang tanpa taksiran, Melati. Dan Hario menolak menaksir boneka itu sejak malam ia datang."
 
 Melati menatap pintu gudang. "Jadi selama Hario menolak, boneka itu aman?"
 
@@ -101,7 +101,7 @@ Melati menatap pintu gudang. "Jadi selama Hario menolak, boneka itu aman?"
 
 "Jadi toko ini menjual lupa?"
 
-"Toko ini menjual kontrak." Mbok Sri menuangkan kopi. "Lupa Corp membeli muatan yang sudah tidak ditebus siapa pun — cinta yang basi, kerinduan yang tidak dijemput, kebohongan yang sudah membusuk — dan mengolahnya menjadi produk. Tenda putih, tiket antrean, teh yang tidak berasa apa-apa. Kau pernah melihat tendanya?"
+"Toko ini menjual kontrak." Mbok Sri menuangkan kopi. "Lupa Corp membeli muatan yang sudah tidak ditebus siapa pun, cinta yang basi, kerinduan yang tidak dijemput, kebohongan yang sudah membusuk, dan mengolahnya menjadi produk. Tenda putih, tiket antrean, teh yang tidak berasa apa-apa. Kau pernah melihat tendanya?"
 
 Melati ingat. Tenda putih Lupa Corp, satu-satunya yang berdiri di tanah paling tinggi di kampung-kampung pinggiran, dengan tiket antrean bernomor dan teh yang selalu sama. Orang-orang datang ke tenda itu untuk melupakan sesuatu, dan membayar dengan sesuatu yang tidak mereka sadari sedang mereka bayar.
 
@@ -115,7 +115,7 @@ Melati menatap halaman belakang yang kosong, tempat mobil putih itu baru saja pe
 
 ---
 
-Setelah Lupa Corp pergi, toko itu kembali sepi. Melati duduk di meja taksir dengan dua tanda terima di hadapannya — yang pertama dari Hario, yang kedua dari kotak musik — dan surat ibunya di pangkuannya.
+Setelah Lupa Corp pergi, toko itu kembali sepi. Melati duduk di meja taksir dengan dua tanda terima di hadapannya, yang pertama dari Hario, yang kedua dari kotak musik, dan surat ibunya di pangkuannya.
 
 "Ada satu hal yang belum kau ceritakan," katanya kepada Hario, yang masih duduk di seberang meja.
 
@@ -123,7 +123,7 @@ Setelah Lupa Corp pergi, toko itu kembali sepi. Melati duduk di meja taksir deng
 
 "Surat ibuku bilang entri pertamanya punya satu syarat yang bisa melunasinya. Kau yang menuliskannya. Dan kalau aku bertanya dengan benar, kau akan memberitahuku."
 
-Hario menatapnya. Untuk pertama kalinya, Melati melihat sesuatu bergerak di wajah penaksir yang tidak pernah salah itu — bukan rasa malu, bukan takut. Pertimbangan. Seperti penaksir yang menimbang muatan barang sebelum menawarkan harga.
+Hario menatapnya. Melati melihat sesuatu bergerak di wajah penaksir yang tidak pernah salah itu — bukan rasa malu, bukan takut. Pertimbangan. Seperti penaksir yang menimbang muatan barang sebelum menawarkan harga.
 
 "Kau belum bertanya dengan benar," kata Hario akhirnya.
 
@@ -131,23 +131,23 @@ Hario menatapnya. Untuk pertama kalinya, Melati melihat sesuatu bergerak di waja
 
 "Kau sudah tahu, Melati." Hario berdiri. "Kau penaksir. Kau tahu pertanyaan apa yang harus ditanyakan sebelum kau menaksir barang." Ia berjalan menuju gudang, dan di ambang pintu ia berhenti tanpa menoleh. "Bukan kepadaku. Kepada barang itu."
 
-Melati menatap pintu gudang yang tertutup. Boneka itu ada di sana, di rak paling bawah, di antara kain hitam — benda yang memuat dua entri, dua tanda terima, satu wajah, dan satu ingatan yang digadaikan oleh anak yang sedang menyelamatkan diri.
+Melati menatap pintu gudang yang tertutup. Boneka itu ada di sana, di rak paling bawah, di antara kain hitam, benda yang memuat dua entri, dua tanda terima, satu wajah, dan satu ingatan yang digadaikan oleh anak yang sedang menyelamatkan diri.
 
 Besok, pikir Melati, aku akan duduk di depan boneka itu dan bertanya dengan benar.
 
-Malam itu, setelah toko tutup, Melati tidak pulang. Ia duduk di lantai gudang, di depan rak paling bawah, di depan kain hitam yang menutupi boneka itu — dan ia bertanya, pelan, kepada barang yang tidak bisa menjawab:
+Malam itu, setelah toko tutup, Melati tidak pulang. Ia duduk di lantai gudang, di depan rak paling bawah, di depan kain hitam yang menutupi boneka itu, dan ia bertanya, pelan, kepada barang yang tidak bisa menjawab:
 
 "Apa yang kau bawa, selain wajah?"
 
-Gudang itu tidak menjawab. Tapi untuk pertama kalinya, Melati mencium dari arah rak itu satu muatan yang tidak pernah ia baca pada barang orang lain. Bukan kesedihan. Bukan kemarahan. Kesabaran — kesabaran yang sudah empat belas tahun duduk di rak ini, menunggu pertanyaan yang tepat.
+Gudang itu tidak menjawab. Tapi malam itu Melati mencium dari arah rak itu satu muatan yang tidak pernah ia baca pada barang orang lain. Bukan kesedihan. Bukan kemarahan. Kesabaran, kesabaran yang sudah bertahun-tahun duduk di rak ini, menunggu pertanyaan yang tepat.
 
-Ia tidak menyentuhnya. Penaksir tidak menyentuh barang sebelum ia tahu pertanyaannya. Tapi malam itu, Melati duduk di lantai gudang sampai beduk tengah malam berbunyi dari langgar di ujung jalan — dan ketika ia bangun, ia tahu pertanyaan yang harus ia tanyakan besok. Bukan *apa yang kau bawa.*
+Ia tidak menyentuhnya. Penaksir tidak menyentuh barang sebelum ia tahu pertanyaannya. Tapi malam itu, Melati duduk di lantai gudang sampai beduk tengah malam berbunyi dari langgar di ujung jalan. Dan ketika ia bangun, ia tahu pertanyaan yang harus ia tanyakan besok. Bukan *apa yang kau bawa.*
 
 Tapi *untuk siapa kau menunggu.*
 
-Penaksir menilai yang membawanya, kata Mbok Sri. Malam ini, yang membawa barang itu adalah Melati sendiri — dan untuk pertama kalinya dalam hidupnya, ia tidak yakin siapa yang sedang menaksir siapa.
+Penaksir menilai yang membawanya, kata Mbok Sri. Malam ini, yang membawa barang itu adalah Melati sendiri. Dan baru kali ini seumur hidupnya ia tidak yakin siapa yang sedang menaksir siapa.
 
-Di luar, Bu Marsini menurunkan terpal kiosnya dan menyiram pot-potnya, dan Melati mendengar suaranya menyanyikan tembang tanpa judul — lagu yang sama dengan kotak musik itu, sama dengan yang dulu dinyanyikan ibunya di dapur. Melati menutup mata, dan untuk pertama kalinya ia mendengar suara ibunya tanpa mencoba mengingatnya — dan ia menyadari bahwa ia tidak perlu mengingatnya lagi.
+Di luar, Bu Marsini menurunkan terpal kiosnya dan menyiram pot-potnya, dan Melati mendengar suaranya menyanyikan tembang tanpa judul, lagu yang sama dengan kotak musik itu, sama dengan yang dulu dinyanyikan ibunya di dapur. Melati menutup mata, dan ia mendengar suara ibunya tanpa mencoba mengingatnya, dan ia menyadari bahwa ia tidak perlu mengingatnya lagi.
 
 Suara itu tidak pernah hilang. Suara itu menunggu, seperti segala sesuatu di jalan ini menunggu: pot melati, kotak musik, tanda terima, dan satu boneka di rak paling bawah gudang.
 

@@ -3,17 +3,17 @@ title: "Bab 3: Dua Entri"
 chapter: 3
 ---
 
-Pagi hari, Pegadaian Bunga adalah toko yang berbeda: jendela yang tadi malam menyala sekarang gelap, terpal kios-kios tetangga belum dibuka, dan Jalan Kembang Jepun hanya didiami oleh bau — sampah yang menunggu gerobak, air selokan yang tidak pernah tidur, dan melati basah yang menetes dari pot-pot Bu Marsini. Melati membuka pintu belakang toko dengan kunci yang selalu ia bawa, dan mencium ruangan yang kosong dari orang-orang. Hanya ada satu bau yang menunggunya: kopi hitam, dan Mbok Sri yang duduk di balik meja taksir meski matahari baru naik.
+Pagi hari, Pegadaian Bunga adalah toko yang berbeda: jendela yang tadi malam menyala sekarang gelap, terpal kios-kios tetangga belum dibuka, dan Jalan Kembang Jepun hanya didiami oleh bau, sampah yang menunggu gerobak, air selokan yang tidak pernah tidur, dan melati basah yang menetes dari pot-pot Bu Marsini. Melati membuka pintu belakang toko dengan kunci yang selalu ia bawa, dan mencium ruangan yang kosong dari orang-orang. Hanya ada satu bau yang menunggunya: kopi hitam, dan Mbok Sri yang duduk di balik meja taksir meski matahari baru naik.
 
 "Kau tidak tidur," kata Melati.
 
 "Toko tidak pernah tidur," jawab Mbok Sri. "Cuma kadang tutup."
 
-Buku Besar sudah terbuka di meja, di halaman paling belakang, seperti disiapkan untuk dibaca. Melati duduk di kursi penaksir, dan untuk pertama kalinya dalam hidupnya ia duduk di kursi itu sebagai orang yang menebus, bukan orang yang menilai.
+Buku Besar sudah terbuka di meja, di halaman paling belakang, sudah disiapkan untuk dibaca. Melati duduk di kursi penaksir, dan untuk pertama kalinya dalam hidupnya ia duduk di kursi itu sebagai orang yang menebus, bukan orang yang menilai.
 
 Dua entri. Tulisan tangan yang rapi, miring ke kiri — entri pertama. Di bawahnya entri kedua, dengan nama pemilik ditulis huruf anak yang besar dan tidak rata.
 
-Melati membaca yang pertama dengan suara pelan, seperti membaca surat yang tidak ditujukan untuknya.
+Melati membaca yang pertama dengan suara pelan, membaca surat yang tidak ditujukan untuknya.
 
 *"Benda: boneka porselen, muka putih, rambut hitam, pakaian merah. Jaminan: wajah. Bunga: melati. Jatuh tempo: malam ulang tahunnya yang kedua puluh tiga."*
 
@@ -21,19 +21,19 @@ Tanggalnya empat belas tahun lalu. Malam yang sama dengan kebakaran pasar malam 
 
 "Jaminan wajah," kata Melati. "Orang menggadaikan wajah?"
 
-"Orang menggadaikan apa yang dibawanya." Mbok Sri menuangkan kopi ke gelasnya, lalu ke gelas lain — gelas kedua, untuk Melati, yang pertama kalinya dalam enam tahun. "Wajah adalah yang paling sering dibawa orang ke sini tanpa sadar. Di sini orang baru sadar."
+"Orang menggadaikan apa yang dibawanya." Mbok Sri menuangkan kopi ke gelasnya, lalu ke gelas lain, gelas kedua, untuk Melati, yang pertama kalinya dalam enam tahun. "Wajah adalah yang paling sering dibawa orang ke sini tanpa sadar. Di sini orang baru sadar."
 
 "Dan siapa yang menggadaikan wajah ini?"
 
-Mbok Sri tidak menjawab. Ia menatap Melati, dan untuk pertama kalinya Melati melihat sesuatu yang tidak pernah ia lihat di mata penjaga buku itu: bukan rahasia. Perhitungan. Seperti penaksir yang menimbang berapa banyak yang bisa dikatakan tanpa merusak muatannya.
+Mbok Sri tidak menjawab. Ia menatap Melati, dan Melati melihat sesuatu yang belum pernah ia lihat di mata penjaga buku itu: bukan rahasia. Perhitungan. Seperti penaksir yang menimbang berapa banyak yang bisa dikatakan tanpa merusak muatannya.
 
 "Baca yang kedua dulu," kata Mbok Sri.
 
-Melati menunduk. Entri kedua. Benda yang sama — boneka yang sama, huruf yang lebih besar — dan di bagian yang berbeda, dua baris yang membuat lantai toko itu hilang dari bawah kakinya:
+Melati menunduk. Entri kedua. Benda yang sama, boneka yang sama, huruf yang lebih besar, dan di bagian yang berbeda, dua baris yang membuat lantai toko itu hilang dari bawah kakinya:
 
 *"Jaminan: ingatan. Pemilik: Melati Kusuma."*
 
-Namanya ditulis dengan huruf besar semua, dan huruf M-nya terbalik, seperti anak-anak yang baru belajar menulis nama sendiri. Melati membaca namanya tiga kali. Keempat kalinya ia berhenti bernapas.
+Namanya ditulis dengan huruf besar semua, dan huruf M-nya terbalik, bak anak yang baru belajar menulis nama sendiri. Melati membaca namanya tiga kali. Keempat kalinya ia berhenti bernapas.
 
 "Nama di entri ini," katanya, dan suaranya keluar lebih kecil dari yang ia mau, "ditulis oleh anak umur sembilan tahun."
 
@@ -51,21 +51,21 @@ Melati menatap Buku Besar itu, lalu menatap tangannya sendiri di atas meja. Tang
 
 "Sembilan."
 
-Melati menutup Buku Besar. Membukanya lagi. Menutupnya. Tangannya mencari kebiasaan lamanya — menggosok ujung jari ke ibu jari — dan untuk pertama kalinya kebiasaan itu tidak menenangkan apa pun.
+Melati menutup Buku Besar. Membukanya lagi. Menutupnya. Tangannya mencari kebiasaan lamanya, menggosok ujung jari ke ibu jari, dan kali ini kebiasaan itu tidak menenangkan apa pun.
 
 "Kalau aku yang menggadaikan ingatan," katanya pelan, "ingatan apa yang aku gadaikan?"
 
 "Baca entri pertama lagi," kata Mbok Sri.
 
-Melati membaca entri pertama lagi. *Jaminan: wajah.* Dan untuk pertama kalinya ia membaca dua entri itu sebagai satu kalimat: wajah, dan ingatan akan wajah itu. Satu benda yang memuat dua hal.
+Melati membaca entri pertama lagi. *Jaminan: wajah.* Dan kini ia membaca dua entri itu sebagai satu kalimat: wajah, dan ingatan akan wajah itu. Satu benda yang memuat dua hal.
 
 "Siapa yang menulis entri pertama, Nek?"
 
-Mbok Sri menatapnya lama. Lalu ia berkata, tanpa menaikkan suaranya, seperti orang menyebut nama yang sudah lama tidak berani disebut:
+Mbok Sri menatapnya lama. Lalu ia berkata, tanpa menaikkan suaranya, menyebut nama yang sudah lama tidak berani disebut:
 
 "Ibumu."
 
-Melati tidak merasa jatuh. Ia merasa lantai yang selama empat belas tahun ia pijak, tiba-tiba tidak ada di bawahnya.
+Melati tidak merasa jatuh. Ia merasa lantai yang selama ini ia pijak, tiba-tiba tidak ada di bawahnya.
 
 "Ibuku menggadaikan wajahnya ke toko ini?"
 
@@ -73,13 +73,13 @@ Melati tidak merasa jatuh. Ia merasa lantai yang selama empat belas tahun ia pij
 
 "Tangan aku? Waktu aku umur sembilan?"
 
-"Kau tidak lahir penaksir, Melati. Kau lahir *berbau melati*. Anak yang berbau melati selalu ditemukan toko-toko seperti ini. Ibumu tahu. Ibumu adalah penaksir — yang terbaik yang pernah dimiliki toko ini, sebelum dia keluar."
+"Kau tidak lahir penaksir, Melati. Kau lahir *berbau melati*. Anak yang berbau melati selalu ditemukan toko-toko semacam ini. Ibumu tahu. Ibumu adalah penaksir, yang terbaik yang pernah dimiliki toko ini, sebelum dia keluar."
 
 "Ibuku penaksir?"
 
-"Keluar dari pegadaian tidak gratis, Melati. Tidak ada yang keluar dari sini tanpa meninggalkan sesuatu. Ibumu meninggalkan sesuatu — dan toko itu ingin mengambil kau sebagai gantinya. Dia menggadaikan wajahnya supaya tanganmu tidak pernah menjadi milik toko ini."
+"Keluar dari pegadaian tidak gratis, Melati. Tidak ada yang keluar dari sini tanpa meninggalkan sesuatu. Ibumu meninggalkan sesuatu, dan toko itu ingin mengambil kau sebagai gantinya. Dia menggadaikan wajahnya supaya tanganmu tidak pernah menjadi milik toko ini."
 
-Melati menatap foto di dinding belakang meja taksir — bingkai kayu jati, wajah buram, yang ia lewati setiap hari selama enam tahun tanpa pernah bertanya. Sekarang ia tahu kenapa tidak pernah bertanya.
+Melati menatap foto di dinding belakang meja taksir, bingkai kayu jati, wajah buram, yang ia lewati setiap hari selama enam tahun tanpa pernah bertanya. Sekarang ia tahu kenapa tidak pernah bertanya.
 
 "Foto itu," katanya, dan suaranya pecah di tengah kalimat. "Foto itu ibuku."
 
@@ -89,13 +89,13 @@ Melati menatap foto di dinding belakang meja taksir — bingkai kayu jati, wajah
 
 Mbok Sri tidak menjawab. Tidak perlu.
 
-Melati berdiri. Ia berjalan ke dinding, mengambil foto itu dari bingkainya — pertama kali dalam enam tahun — dan membaliknya. Ujung jarinya menyentuh kertasnya, dan keahliannya menyala tanpa diminta, seperti lampu yang dinyalakan orang lain: bau melati, sangat tua, dan di bawahnya bau yang sudah ia kenal seumur hidupnya karena ia membawanya di kulit — bau rumah. Bukan rumah tempat ia tidur sekarang. Rumah yang dulu.
+Melati berdiri. Ia berjalan ke dinding, mengambil foto itu dari bingkainya, pertama kali dalam enam tahun, dan membaliknya. Ujung jarinya menyentuh kertasnya, dan keahliannya menyala tanpa diminta, seperti lampu yang dinyalakan orang lain: bau melati, sangat tua, dan di bawahnya bau yang sudah ia kenal seumur hidupnya karena ia membawanya di kulit — bau rumah. Bukan rumah tempat ia tidur sekarang. Rumah yang dulu.
 
 Di balik foto itu, tulisan tangan ibunya, rapi, miring ke kiri, dengan tinta yang sudah pudar:
 
 *Untuk Melati. Semoga kau tidak pernah perlu membaca yang ini. — Retno*
 
-Melati memegang foto itu sampai kertasnya hangat. "Nek, bagaimana cara menebus? Kalau aku mau menebus entri ibuku, dan entriku — bagaimana?"
+Melati memegang foto itu sampai kertasnya hangat. "Nek, bagaimana cara menebus? Kalau aku mau menebus entri ibuku, dan entriku, bagaimana?"
 
 "Bawa tanda terima asli," kata Mbok Sri. "Yang asli, bukan salinan. Tanda terima entri pertama dipegang ibumu. Tanda terima entri kedua dipegang anak yang menulisnya."
 
@@ -117,7 +117,7 @@ Melati menggeleng. "Aku tidak ingat apa-apa dari pagi itu. Aku tidak ingat datan
 
 "Dan dia tidak pernah bilang. Selama enam tahun aku magang di bawahnya."
 
-"Karena penaksir tidak menceritakan barang yang gagal ditaksirnya." Mbok Sri meneguk kopinya. "Hario menaksirmu salah, empat belas tahun lalu. Ia mengira kau anak yang sedang berduka. Kau bukan — kau anak yang sedang membeli cara untuk tidak berduka. Itu barang yang berbeda."
+"Karena penaksir tidak menceritakan barang yang gagal ditaksirnya." Mbok Sri meneguk kopinya. "Hario menaksirmu salah, empat belas tahun lalu. Ia mengira kau anak yang sedang berduka. Kau bukan, kau anak yang sedang membeli cara untuk tidak berduka. Itu barang yang berbeda."
 
 "Kenapa dia tidak pernah mengakuinya?"
 
@@ -131,19 +131,19 @@ Melati menatapnya. "Dan Nek? Nek tahu dari awal?"
 
 "Toko ini tidak pernah menolak kontrak yang ditulis dengan benar." Mbok Sri menatapnya. "Ingat itu. Ibumu ingat itu. Sebab itu dia berani datang ke sini malam itu."
 
-Di luar, Bu Marsini membuka kiosnya dan mulai menyiram pot-potnya, dan suaranya masuk lewat jendela yang setengah terbuka, seperti kabar yang tidak diminta:
+Di luar, Bu Marsini membuka kiosnya dan mulai menyiram pot-potnya, dan suaranya masuk lewat jendela yang setengah terbuka, bak kabar yang tidak diminta:
 
 "Melati, melati naik harga pagi ini! Aneh, ya? Melati itu bunga penebusan. Tidak ada yang menebus, kok naik?"
 
 ---
 
-Sore harinya, Melati duduk di bangku kios Bu Marsini, memegang foto ibunya di pangkuan. Bu Marsini memotong bunga untuk dibungkus dan tidak bertanya kenapa Melati datang — seperti orang yang sudah menunggu kedatangan itu selama empat belas tahun.
+Sore harinya, Melati duduk di bangku kios Bu Marsini, memegang foto ibunya di pangkuan. Bu Marsini memotong bunga untuk dibungkus dan tidak bertanya kenapa Melati datang, sudah menunggu kedatangan itu bertahun-tahun.
 
 "Kau datang dari toko itu," kata Bu Marsini. "Aku tidak pernah masuk ke toko itu, Melati. Sebelah-menyebelah, tiga puluh tahun, aku tidak pernah masuk. Tapi aku pernah melihat orang masuk."
 
 "Siapa?"
 
-"Perempuan. Malam pasar malam itu terbakar — beberapa jam sebelum apinya." Bu Marsini menata tangkai kamboja tanpa menoleh. "Bawa boneka, dibungkus kain hitam. Masuk jam sepuluh, keluar jam sebelas, tangan kosong. Tidak menangis. Itu yang kuingat — dia tidak menangis. Perempuan yang kehilangan anak tidak menangis kalau sudah tahu apa yang harus dia lakukan."
+"Perempuan. Malam pasar malam itu terbakar, beberapa jam sebelum apinya." Bu Marsini menata tangkai kamboja tanpa menoleh. "Bawa boneka, dibungkus kain hitam. Masuk jam sepuluh, keluar jam sebelas, tangan kosong. Tidak menangis. Itu yang kuingat, dia tidak menangis. Perempuan yang kehilangan anak tidak menangis kalau sudah tahu apa yang harus dia lakukan."
 
 "Kau kenal dia?"
 
@@ -151,7 +151,7 @@ Sore harinya, Melati duduk di bangku kios Bu Marsini, memegang foto ibunya di pa
 
 Melati menelan. "Bu kenal ibuku."
 
-"Semua orang di jalan ini kenal ibumu, Melati. Cuma kau yang tidak." Bu Marsini mengembalikan perhatiannya ke bunga. "Rumahnya masih di sana, di tepi Kalimas. Lantainya disapu tiap minggu oleh orang yang tidak bisa berhenti menyapu — meski tidak ada yang tinggal di dalamnya. Kalau kau mencari sesuatu, kau tahu di mana harus mulai."
+"Semua orang di jalan ini kenal ibumu, Melati. Cuma kau yang tidak." Bu Marsini mengembalikan perhatiannya ke bunga. "Rumahnya masih di sana, di tepi Kalimas. Lantainya disapu tiap minggu oleh orang yang tidak bisa berhenti menyapu, meski tidak ada yang tinggal di dalamnya. Kalau kau mencari sesuatu, kau tahu di mana harus mulai."
 
 "Seperti apa suaranya?" tanya Melati.
 
@@ -167,11 +167,11 @@ Bu Marsini berhenti memotong bunga. "Kau tidak ingat?"
 
 "Bu yang menyapu?"
 
-Bu Marsini tidak menjawab. Ia mengikat bungkusan bunga dengan rafia dan mengulurkan ke Melati — setangkai melati, dipetik segar, masih ada airnya.
+Bu Marsini tidak menjawab. Ia mengikat bungkusan bunga dengan rafia dan mengulurkan ke Melati, setangkai melati, dipetik segar, masih ada airnya.
 
 "Bawa ini," katanya. "Pohon melati di halaman belakang itu masih hidup. Aku yang menyiramnya. Kalau kau sampai di sana dan bunganya masih mekar, berarti ibumu tidak pernah benar-benar pergi."
 
-Melati menerima tangkai melati itu, dan untuk pertama kalinya sejak pagi, ia tersenyum — senyum kecil yang tidak sampai ke mata.
+Melati menerima tangkai melati itu, dan baru sejak pagi itu ia tersenyum, senyum kecil yang tidak sampai ke mata.
 
 "Bu, kenapa Bu tidak pernah masuk ke toko itu?"
 
@@ -179,7 +179,7 @@ Bu Marsini menatap toko di sebelah kiosnya, yang pintunya masih tertutup meski m
 
 ---
 
-Matahari hampir tenggelam ketika Melati berdiri di ujung jalan tanah di tepi Kalimas. Rumah panggung itu kecil, catnya mengelupas seperti papan nama toko, dan lantainya tersapu bersih — jejak sapu masih terlihat di pasir halaman, seperti orang baru saja selesai bekerja.
+Matahari hampir tenggelam ketika Melati berdiri di ujung jalan tanah di tepi Kalimas. Rumah panggung itu kecil, catnya mengelupas mirip papan nama toko, dan lantainya tersapu bersih, jejak sapu masih terlihat di pasir halaman, seolah baru saja selesai bekerja.
 
 Di ambang jendela, satu pot melati. Bunganya mekar.
 
