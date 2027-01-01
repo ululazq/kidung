@@ -95,7 +95,7 @@ Keheningan. Gadis itu menatapnya seperti orang yang baru saja melihat sesuatu ya
 
 "Hal apa?"
 
-"Kuali ini tidak pernah mau menyala dengan benar." Yan Rui menatap kuali itu. "Semua pil yang kubuat darinya setengah matang, setengah hancur, atau berubah rasa. Guru-guru bilang jiwaku lemah. Ibuku bilang aku tidak teliti. Tapi kau bilang ia takut pada apa yang akan kum masak di dalamnya."
+"Kuali ini tidak pernah mau menyala dengan benar." Yan Rui menatap kuali itu. "Semua pil yang kubuat darinya setengah matang, setengah hancur, atau berubah rasa. Guru-guru bilang jiwaku lemah. Ibuku bilang aku tidak teliti. Tapi kau bilang ia takut pada apa yang akan kumasak di dalamnya."
 
 "Berarti kau tahu apa yang membuatnya takut?"
 

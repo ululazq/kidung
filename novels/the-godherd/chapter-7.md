@@ -81,7 +81,7 @@ Dan di ujung lembah, di depan rumah desa yang terbesar, ia menemukan Yan Rui sed
 
 Bukan menyoraki Yan Rui.
 
-Menyoraki **surat** yang sedang dipegang seorang peserta — surat dengan segel merah, yang isinya sedang dibacakan dengan suara keras, untuk semua orang mendengar:
+Menyoraki **surat** yang sedang dipegang seorang peserta — surat dengan segel merah klan Yan — bukan surat dari ibu Yan Rui, melainkan pemberitahuan resmi klan yang disita peserta itu — yang isinya sedang dibacakan dengan suara keras, untuk semua orang mendengar:
 
 "—dan oleh karena itu, klan alkemis Yan, pemasok pil esensi kelas tiga untuk Sekte Tianluo, dinyatakan gagal memenuhi kuota bulan keenam. Utang sebesar—"
 

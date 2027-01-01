@@ -3,7 +3,7 @@ title: "Bab 3: Pemburu Dewa"
 chapter: 3
 ---
 
-Tiga penunggang kuda hitam itu tiba di Niu'an tiga hari setelah Mu Yuan mengikat lonceng pertamanya.
+Empat penunggang kuda hitam itu tiba di Niu'an tiga hari setelah Mu Yuan mengikat lonceng pertamanya — Huo Lie dan tiga pemburu dewa.
 
 Mereka datang bukan sebagai tamu. Mereka datang seperti orang yang sedang menagih utang — pelan, berhenti di setiap rumah, menanyakan hal yang sama: apakah ada yang aneh di gunung ini akhir-akhir ini. Apakah ada suara. Apakah ada cahaya. Apakah ada sesuatu yang *berbunyi*.
 
@@ -41,7 +41,7 @@ Mu Yuan menatap pria tua itu lama. Lalu ia menunduk. "Ya, Kakek."
 
 Sensus berlangsung di lapangan yang sama dengan upacara kebangkitan.
 
-Tiga penunggang kuda hitam itu berdiri di bawah pohon beringin, dan para pemburu yang datang bersama mereka — sembilan orang, semuanya bersenjatakan sabit melengkung yang tidak pernah dilihat Mu Yuan — memanggil anak-anak satu per satu. Jiwa mereka diperiksa, dicatat, dilepas. Sabit. Panah. Jaring. Tongkat gembala. Para pemburu itu bekerja dengan gerakan yang terlatih dan dingin, seperti orang yang sudah melakukannya di seratus desa lain — dan Mu Yuan, yang memperhatikan dari balik bahu anak-anak lain, menyadari bahwa mereka tidak sedang mencari jiwa yang kuat. Mereka sedang mencari jiwa yang **hilang**. Setiap kali sebuah jiwa diperiksa, salah satu pemburu menutup mata sejenak, mengecap udara, lalu menggeleng. Seperti anjing yang mencium sesuatu yang tidak bisa ia temukan.
+Huo Lie berdiri di bawah pohon beringin, dan tiga pemburu yang datang bersamanya — semuanya bersenjatakan sabit melengkung yang tidak pernah dilihat Mu Yuan — memanggil anak-anak satu per satu. Jiwa mereka diperiksa, dicatat, dilepas. Sabit. Panah. Jaring. Tongkat gembala. Para pemburu itu bekerja dengan gerakan yang terlatih dan dingin, seperti orang yang sudah melakukannya di seratus desa lain — dan Mu Yuan, yang memperhatikan dari balik bahu anak-anak lain, menyadari bahwa mereka tidak sedang mencari jiwa yang kuat. Mereka sedang mencari jiwa yang **hilang**. Setiap kali sebuah jiwa diperiksa, salah satu pemburu menutup mata sejenak, mengecap udara, lalu menggeleng. Seperti anjing yang mencium sesuatu yang tidak bisa ia temukan.
 
 Pemimpin itu tidak bereaksi ketika nama Mu Yuan disebut — ia bahkan tidak menoleh — tetapi Mu Yuan merasakan mata yang seperti air sumur itu menyentuhnya, sebentar, dan lewat. Di dalam dadanya, lonceng kecil itu berdiri diam, menyembunyikan dirinya seperti domba yang bersembunyi di balik kawanannya, dan Mu Yuan mengerti: inilah yang dimaksud Lao Geng ketika ia berkata *jangan bunyikan loncengmu*.
 
@@ -85,7 +85,7 @@ Huo Lie tertawa — tawa yang kering, tanpa humor. "Anak gembala berjiwa kelas b
 
 Lonceng itu berbunyi.
 
-Bukan di dalam dada Mu Yuan — di **belakang** Huo Lie, dari arah gunung, dentang panjang yang mengguncang tanah dan membuat sembilan pemburu itu terhuyung. Dan ketika Huo Lie menoleh, seekor domba raksasa — terbuat dari cahaya keemasan, sebesar rumah, dengan wol yang mengalir seperti sungai — berdiri di kaki gunung, menatapnya.
+Bukan di dalam dada Mu Yuan — di **belakang** Huo Lie, dari arah gunung, dentang panjang yang mengguncang tanah dan membuat tiga pemburu itu terhuyung. Dan ketika Huo Lie menoleh, seekor domba raksasa — terbuat dari cahaya keemasan, sebesar rumah, dengan wol yang mengalir seperti sungai — berdiri di kaki gunung, menatapnya.
 
 "Aku bilang," kata Mu Yuan, dan suaranya tidak lagi terdengar seperti anak desa, "dia menunggu."
 
@@ -93,7 +93,7 @@ Bukan di dalam dada Mu Yuan — di **belakang** Huo Lie, dari arah gunung, denta
 
 Pertempuran itu berlangsung di lereng gunung, dan Mu Yuan tidak pernah benar-benar melihat jalannya dengan utuh.
 
-Yang ia ingat: Huo Lie menebas dewa domba itu dengan pedang-celahnya, dan dewa itu menjerit — bukan kesakitan, melainkan seperti sesuatu yang sedang **dikuras**. Wol emasnya mengelupas menjadi abu-abu. Mu Yuan berlari, memanggil loncengnya, dan domba-domba desa yang masih hidup — yang kosong, yang tergeletak — bangkit dan berdiri membentuk lingkaran di sekeliling dewa itu, seperti malam serigala itu, dan kali ini mereka menyerap hantaman Huo Lie satu per satu, jatuh dan bangkit lagi. Setiap hantaman yang mereka serap membuat wol dewa itu mengelupas lebih banyak, tetapi setiap hantaman juga membuat Mu Yuan mengerti sesuatu: Huo Lie tidak menyerang dewa itu. Ia menyerang **ikatan** — dan selama kawanan itu berdiri di antara dia dan dewa, ikatan itu tidak bisa dipotong.
+Yang ia ingat: Huo Lie menebas dewa domba itu dengan pedang-celahnya, dan dewa itu menjerit — bukan kesakitan, melainkan seperti sesuatu yang sedang **dikuras**. Wol emasnya mengelupas menjadi abu-abu. Mu Yuan berlari, memanggil loncengnya, dan dari tubuh domba-domba desa yang kosong dan tetap tergeletak itu bangkit bayangan-bayangan emas kawanan — bukan tubuh mereka, melainkan ingatan kawanan yang dijaga dewa itu — membentuk lingkaran di sekeliling dewa itu, seperti malam serigala itu, dan kali ini bayangan-bayangan itu menyerap hantaman Huo Lie satu per satu, buyar dan terbentuk lagi. Setiap hantaman yang mereka serap membuat wol dewa itu mengelupas lebih banyak, tetapi setiap hantaman juga membuat Mu Yuan mengerti sesuatu: Huo Lie tidak menyerang dewa itu. Ia menyerang **ikatan** — dan selama kawanan itu berdiri di antara dia dan dewa, ikatan itu tidak bisa dipotong.
 
 Dan kemudian Lao Geng turun dari kuil.
 
@@ -123,7 +123,7 @@ Malam itu, Lao Geng duduk di samping Mu Yuan di depan kandang, menatap Bai yang 
 
 "Tergantung gembalanya."
 
-Mu Yuan tidak bertanya lagi. Ia menaruh tangan di dada Bai, dan di dalam jiwanya, lonceng itu berbunyi pelan — bukan dentang, melainkan denyut, seperti jantung yang mencoba menghangatkan jantung lain. Dan di bawah telapak tangannya, Bai mengembek — lemah, nyaris tidak terdengar, tetapi **hidup**.
+Mu Yuan tidak bertanya lagi. Ia menaruh tangan di dada Bai, dan di dalam jiwanya, lonceng itu berbunyi pelan — bukan dentang, melainkan denyut, seperti jantung yang mencoba menghangatkan jantung lain. Dan di bawah telapak tangannya, Bai mengembek — lemah, nyaris tidak terdengar, tetapi **hidup**: tanda pertama pemulihan perlahan yang sejak malam itu tidak pernah berhenti, meski Bai masih jauh dari pulih.
 
 "Kakek," kata Mu Yuan, "kenapa mereka butuh dewa kecil seperti kalian?"
 
@@ -151,7 +151,7 @@ Keheningan. Angin malam membawa bau dupa dari kuil.
 
 Untuk pertama kalinya sejak upacara kebangkitan, Mu Yuan hampir tersenyum.
 
-Fajar berikutnya, ia berjalan keluar dari Niu'an — seorang anak gembala dengan tongkat kayu di tangan, lonceng kecil di dalam dadanya, dan sebuah desa yang baru saja kehilangan tujuh puluh dua nyawa yang menunggunya untuk kembali.
+Fajar berikutnya, ia berjalan keluar dari Niu'an — seorang anak gembala dengan tongkat kayu di tangan, lonceng kecil di dalam dadanya, dan sebuah desa dengan tujuh puluh dua ekor domba yang kosong dan perlahan pulih, yang menunggunya untuk kembali.
 
 Di belakangnya, dari dalam gunung, dewa domba tua itu mengembek sekali — panjang, dalam, dan hangat — dan di telinga Mu Yuan, itu terdengar seperti kata-kata:
 

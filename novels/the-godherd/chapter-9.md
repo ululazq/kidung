@@ -85,7 +85,7 @@ Di dalam dada Mu Yuan, lonceng kecil itu berbunyi — bukan dentang, melainkan *
 
 *"Sudah lama sekali, gembala kecil. Sudah lama sekali."*
 
-"Lonceng keduaku," bisik Mu Yuan kepada dirinya sendiri, merasakan denyut baru yang mengalir di dalam dadanya — berbeda dari lonceng domba yang hangat dan kecil; lonceng ini dalam, mengalir, seperti air yang tahu arah. "Kawanan yang kedua."
+"Lonceng keduaku," bisik Mu Yuan kepada dirinya sendiri — gema sumur-sumur Lembah Rongga dan dewa liar akademi tidak pernah menjadi lonceng, tetapi sungai ini menjadi lonceng kedua yang sesungguhnya — merasakan denyut baru yang mengalir di dalam dadanya — berbeda dari lonceng domba yang hangat dan kecil; lonceng ini dalam, mengalir, seperti air yang tahu arah. "Kawanan yang kedua."
 
 Di belakangnya, Tie Zhu berdiri dengan mulut terbuka. "Ia... ia bangkit. Sungai itu bangkit, Mu Yuan. Kau baru saja membangkitkan sungai."
 
@@ -131,7 +131,7 @@ Mereka duduk di tepi air yang mengalir tipis itu, dan untuk beberapa saat tidak 
 
 "Dan kau tetap mau?"
 
-Mu Yuan menatap air yang mengalir — air yang dua puluh tahun lalu sudah mati, yang sekarang mengalir karena seseorang mau mendengarnya. "Di desaku," katanya, "ada domba yang pernah dipanen. Ia kosong selama tiga hari — dan kemudian ia pulih, karena kawanannya tidak pernah berhenti menjaganya. Kakek mengajarkanku bahwa kawanan tidak pernah ditinggal. Kalau aku meninggalkannya di Tianjing, aku bukan gembala — aku hanya orang yang memegang tongkat."
+Mu Yuan menatap air yang mengalir — air yang dua puluh tahun lalu sudah mati, yang sekarang mengalir karena seseorang mau mendengarnya. "Di desaku," katanya, "ada domba yang pernah dipanen. Ia kosong — lalu sejak malam itu ia pulih perlahan, sedikit demi sedikit, karena kawanannya tidak pernah berhenti menjaganya, meski sampai sekarang ia belum pulih sepenuhnya. Kakek mengajarkanku bahwa kawanan tidak pernah ditinggal. Kalau aku meninggalkannya di Tianjing, aku bukan gembala — aku hanya orang yang memegang tongkat."
 
 Yan Rui menatapnya lama. "Kalau begitu," katanya akhirnya, "aku ikut. Bukan karena kau gembala. Karena aku sudah lama tidak punya sesuatu yang layak dipertahankan — dan kau membuatku ingin mempertahankan sesuatu lagi."
 

@@ -53,13 +53,13 @@ Mu Yuan membeku.
 
 "Kau... kau matahari?"
 
-*"Aku adalah matahari yang dijaga orang-orang yang tidak pernah ku kenal, dan dikhianati oleh orang-orang yang ku jaga. Aku adalah cahaya pertama di pagi hari, dan sekarang aku adalah mangkuk yang sedang dikuras."* Suara itu tertawa — tawa yang hangat dan pahit. *"Kau datang untuk menyelamatkanku? Dengan tiga lonceng? Melawan rantai yang dibangun dari tiga ratus tahun esensi?"*
+*"Aku adalah matahari yang dijaga orang-orang yang tidak pernah kukenal, dan dikhianati oleh orang-orang yang kujaga. Aku adalah cahaya pertama di pagi hari, dan sekarang aku adalah mangkuk yang sedang dikuras."* Suara itu tertawa — tawa yang hangat dan pahit. *"Kau datang untuk menyelamatkanku? Dengan tiga lonceng? Melawan rantai yang dibangun dari tiga ratus tahun esensi?"*
 
 "Aku tidak tahu." Mu Yuan jujur. "Tapi aku di sini."
 
 *"Kenapa?"*
 
-Mu Yuan menutup matanya. Di dalam dadanya, tiga lonceng berdetak — domba, sungai, gunung — dan di baliknya, ia merasakan sesuatu yang lain: seluruh kawanan yang pernah ia sentuh. Bai yang kosong. Sumur-sumur di Lembah Rongga. Serigala buta di hutan. Sungai yang bangkit. Gunung yang memilih untuk tinggal.
+Mu Yuan menutup matanya. Di dalam dadanya, tiga lonceng berdetak — domba, sungai, gunung — dan di baliknya, ia merasakan sesuatu yang lain: seluruh kawanan yang pernah ia sentuh. Bai yang pulih perlahan di Niu'an. Sumur-sumur di Lembah Rongga. Serigala buta di hutan. Sungai yang bangkit. Gunung yang memilih untuk tinggal.
 
 "Karena kawanan tidak pernah ditinggal," katanya. "Dan aku sudah tidak bisa berpaling."
 

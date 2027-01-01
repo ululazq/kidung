@@ -37,7 +37,7 @@ Mu Yuan tidak bergerak. Di dalam dadanya, lonceng itu berdetak — bukan pelan, 
 
 "Pemburu Dewa. Anak ini lari dari wilayah panen. Ia membawa jiwa yang belum disetor."
 
-Pemuda berambut gimbal itu meludah ke tanah — darah dan debu. "Desaku **dipanen habis**," katanya, suaranya serak. "Bukan cuma dewa-nya. Orang-orangnya. Ternaknya. Siapa pun yang tersisa mati aneh dalam seminggu — termasuk ibuku. Aku kabur dengan satu-satunya benda yang bisa kuangkat, dan mereka bilang aku pencuri."
+Pemuda berambut gimbal itu meludah ke tanah — darah dan debu. "Desaku **dipanen habis**," katanya, suaranya serak, dan tidak menjelaskan lebih jauh. "Aku kabur dengan satu-satunya benda yang bisa kuangkat, dan mereka bilang aku pencuri."
 
 "Jiwa harus disetor," kata pemburu itu, datar. "Itu hukum."
 
@@ -97,7 +97,7 @@ Tie Zhu bersiul pelan. "Ujian akademi? Jiwa kelas bawah?" Ia menunjuk tongkat Mu
 
 Tie Zhu menatapnya, lalu menatap tongkat kayu yang polos itu, lalu menatapnya lagi. "Kau serius mau ikut ujian demi menang?"
 
-"Bukan demi menang." Mu Yuan menggulung lengan bajunya — di bawahnya, bekas luka dari sabit Huo Lie yang nyaris menyentuhnya. "Guruku bilang ada orang di akademi itu yang masih tahu jalur gembala. Aku datang untuk belajar, bukan untuk menang. Kalau menang ikut, ya ikut."
+"Bukan demi menang." Mu Yuan menggulung lengan bajunya — di bawahnya, goresan baru dari sabit pemburu yang menyerang mereka di jalan tadi. "Guruku bilang ada orang di akademi itu yang masih tahu jalur gembala. Aku datang untuk belajar, bukan untuk menang. Kalau menang ikut, ya ikut."
 
 "Orang yang masih tahu jalur terlarang, di dalam akademi kekaisaran?" Tie Zhu menggaruk kepalanya. "Kau tahu kalau kau ketahuan, mereka tidak akan menertawakanmu lagi?"
 
@@ -109,7 +109,7 @@ Keheningan.
 
 "Itu yang mereka lakukan pada gembala," kata Tie Zhu pelan. "Kau masih mau pergi ke sana?"
 
-Mu Yuan menatap api unggun lama. "Di desaku," katanya akhirnya, "ada domba yang dipanen habis oleh mereka. Ibunya kosong — tidak mati, tetapi seperti kantong yang diambil isinya. Aku berjanji akan pulang dengan cara menyembuhkannya. Kalau aku takut sekarang, aku tidak akan pernah bisa pulang."
+Mu Yuan menatap api unggun lama. "Di desaku," katanya akhirnya, "ada domba yang dipanen oleh mereka. Ia kosong — tidak mati, tetapi seperti kantong yang diambil isinya — dan kini pulih perlahan. Aku berjanji akan pulang dengan cara menyembuhkannya sepenuhnya. Kalau aku takut sekarang, aku tidak akan pernah bisa pulang."
 
 Tie Zhu tidak menjawab. Ia hanya melemparkan sepotong kayu ke api, dan ketika kayu itu menyala, ia berkata: "Kalau begitu, aku ikut kau ke ujian itu. Kalau mereka memotongmu, setidaknya ada yang bisa membawamu pulang."
 
@@ -127,7 +127,7 @@ Mu Yuan menjabat tangannya. "Kalau begitu, kita berdua."
 
 ---
 
-Mereka tiba di Kota Baiyun pada hari kelima belas.
+Mereka tiba di Kota Baiyun pada hari keempat belas, tepat dua minggu setelah Mu Yuan meninggalkan Niu'an.
 
 Kota itu membuat Mu Yuan kewalahan — bukan karena tinggi temboknya, melainkan karena **ramainya**. Seratus ribu orang hidup di dalam tembok itu, menurut penjaga gerbang, dan Mu Yuan hampir percaya: jalan-jalan selebar tiga kereta, pasar yang menjual segala sesuatu dari pil qi sampai burung berkicau yang diajari berbicara, dan di atas segalanya, menjulang di pusat kota, **Akademi Sembilan Puncak** — sembilan menara batu putih yang masing-masing memuncak seperti jarum, dengan jembatan-jembatan gantung di antara mereka.
 
@@ -147,6 +147,6 @@ Mu Yuan tidak menjawab. Ia merasakan lonceng kecil di dalam dadanya — dan untu
 
 Ia melangkah ke gerbang kota, dan di belakangnya, Kota Baiyun menutup seperti rahang yang baru saja menelan mangsa.
 
-Di dalam saku jubahnya, cincin tembaga berukir domba — yang diberikan Lao Geng pada malam pintu batu itu terbuka — terasa lebih hangat dari biasanya, seperti sesuatu yang sedang menegaskan: kau bukan anak gembala lagi. Kau pembawa lonceng.
+Di dalam dadanya, lonceng kecil itu terasa lebih hangat dari biasanya, seperti sesuatu yang sedang menegaskan: kau bukan anak gembala lagi. Kau pembawa lonceng.
 
 Dan di puncak menara tertinggi Akademi Sembilan Puncak, seorang lelaki tua berjubah abu-abu berdiri di balik jendela, menatap gerbang kota, dan menghitung anak-anak muda yang masuk — sampai ia melihat satu yang berjalan dengan cara yang aneh: seperti orang yang sedang menggiring sesuatu yang tidak terlihat.

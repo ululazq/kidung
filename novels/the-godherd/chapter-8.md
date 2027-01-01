@@ -125,15 +125,15 @@ Dan kemudian, dari balik tribun, dari arah yang tidak diduga siapa pun, sebuah s
 
 Lao Geng melangkah keluar dari balik kerumunan. Ia tidak memakai jubah kuil lagi — ia memakai jubah hitam pemburu, yang entah bagaimana ia dapatkan, dan ia berjalan ke tengah pelataran seperti orang yang sudah berjalan ke tempat ini seribu kali dalam mimpinya.
 
-"Penjaga kuil tua dari Niu'an," kata Wei Wudi, dan untuk pertama kalinya ada sesuatu yang hidup di matanya — bukan kehangatan, melainkan **pengakuan**. "Aku bertanya-tanya kapan kau akan muncul."
+"Penjaga kuil tua dari Niu'an," kata Wei Wudi, dan untuk pertama kalinya ada sesuatu yang hidup di matanya — bukan kehangatan, melainkan **pengakuan**. "Aku bertanya-tanya kapan kau akan muncul. Wajahmu mengingatkanku pada gurumu."
 
 "Kau tahu aku menunggu di sini?" tanya Lao Geng.
 
-"Kau tidak pernah pandai menyembunyikan diri, Lao Geng. Empat puluh tahun lalu, kau meninggalkan kawananmu untuk menyelamatkan seorang anak — dan kau pikir aku tidak tahu ke mana anak itu kubawa?"
+"Kau tidak pernah pandai menyembunyikan diri, Lao Geng. Empat puluh tahun lalu, kau dan Zhuo Feng meninggalkan kawanan kalian — dan kau pikir aku tidak tahu ke mana kau bersembunyi?"
 
 Mu Yuan menatap keduanya. "Kakek... kalian saling kenal?"
 
-"Kami satu generasi," kata Lao Geng, dan suaranya tiba-tiba lelah. "Dulu, sebelum ia memilih jalan yang tidak bisa ditinggalkan."
+"Ia mengenal guruku — guru yang sama yang dulu mengajariku dan Zhuo Feng," kata Lao Geng, dan suaranya tiba-tiba lelah. "Wei Wudi sudah tua ketika kami masih muda. Yang sebaya hanya aku dan Zhuo Feng."
 
 "Jalan gembala," kata Wei Wudi, dan kata itu keluar seperti racun. "Aku juga pernah menggembalakan, Lao Geng. Aku juga pernah percaya bahwa menjaga lebih baik daripada memanen. Dan kau tahu apa yang kudapatkan? Dewa-dewa yang lapar. Kawanan yang selalu butuh makan. Dan tidak ada satu pun yang bisa melindungi siapa pun ketika kekaisaran datang dengan sabitnya."
 
@@ -161,4 +161,4 @@ Mu Yuan tidak ingin pergi. Tapi Tie Zhu — yang entah bagaimana sudah berada di
 
 "Mu Yuan! Kalau kau menemukan jalannya — beri tahu kawanan itu bahwa penjaganya tidak pernah menyesal!"
 
-Dan kemudian Baiyun tertinggal di belakangnya, dan Mu Yuan berlari ke utara, dengan tiga lonceng di dalam dadanya — satu yang berdetak untuk seekor domba tua di Niu'an, satu untuk sumur-sumur yang ditinggalkan, satu untuk dewa liar yang memilih untuk percaya — dan di belakangnya, kota yang baru saja mengubah hidupnya menutup seperti rahang yang sedang mengunyah.
+Dan kemudian Baiyun tertinggal di belakangnya, dan Mu Yuan berlari ke utara, dengan satu lonceng di dalam dadanya — lonceng yang berdetak untuk seekor domba tua di Niu'an, sementara gema sumur-sumur yang ditinggalkan dan dewa liar yang memilih untuk percaya menyertainya tanpa menjadi lonceng baru — dan di belakangnya, kota yang baru saja mengubah hidupnya menutup seperti rahang yang sedang mengunyah.

@@ -83,7 +83,7 @@ Gunung itu diam lama.
 
 *"Kau harus bersedia menjadi gunung. Bukan di atasnya — di dalamnya. Gunung tidak pernah bergeser, anak gembala. Gunung tidak pernah meninggalkan apa pun. Kalau kau menggembalakan aku, kau tidak akan bisa berpaling dari kawananmu — tidak pernah — karena aku adalah batu yang menahan semua yang kau berikan."*
 
-Mu Yuan menutup matanya. Ia memikirkan Niu'an. Ia memikirkan Bai yang kosong. Ia memikirkan Lao Geng yang menyerahkan diri di Baiyun, dan Yan Rui yang memilih tinggal, dan Tie Zhu yang berdiri di celah gerbang dengan palu yang tidak mau patah. Ia memikirkan ayahnya, Mu Tian, yang mati untuk seekor domba tua; dan leluhur-leluhurnya yang tetap berdiri di samping dewa-dewa mereka ketika sabit-sabit datang; dan semua gembala yang pernah memilih untuk tidak berpaling, sampai tidak ada lagi yang tersisa untuk memilih.
+Mu Yuan menutup matanya. Ia memikirkan Niu'an. Ia memikirkan Bai yang masih pulih perlahan sejak malam ia dipanen. Ia memikirkan Lao Geng yang menyerahkan diri di Baiyun, dan Yan Rui yang memilih tinggal, dan Tie Zhu yang berdiri di celah gerbang dengan palu yang tidak mau patah. Ia memikirkan ayahnya, Mu Tian, yang mati untuk seekor domba tua; dan leluhur-leluhurnya yang tetap berdiri di samping dewa-dewa mereka ketika sabit-sabit datang; dan semua gembala yang pernah memilih untuk tidak berpaling, sampai tidak ada lagi yang tersisa untuk memilih.
 
 "Aku tidak akan berpaling," katanya. "Aku sudah tidak bisa berpaling."
 
@@ -115,7 +115,7 @@ Ia menoleh, menatap Mu Yuan dengan mata yang tiba-tiba sangat tua.
 
 Ia memerintahkan anak buahnya mundur. Di kaki gunung, ia berhenti, dan berteriak sekali lagi:
 
-"Festival Panen diadakan sepuluh hari lagi, anak gembala! Dewa Matahari akan dipotong di alun-alun Tianjing — dan penjaga kuumu akan duduk di barisan depan untuk menyaksikan dewa yang dijaga rakyatnya dipotong habis. Datanglah. Bawa loncengmu. Atau jangan datang — dan biarkan kawananmu tahu bahwa gembalanya memilih untuk tidak pulang."
+"Festival Panen diadakan sepuluh hari lagi, anak gembala! Dewa Matahari akan dipotong di alun-alun Tianjing — dan penjaga kuilmu akan duduk di barisan depan untuk menyaksikan dewa yang dijaga rakyatnya dipotong habis. Datanglah. Bawa loncengmu. Atau jangan datang — dan biarkan kawananmu tahu bahwa gembalanya memilih untuk tidak pulang."
 
 ---
 

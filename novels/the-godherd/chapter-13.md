@@ -41,11 +41,11 @@ Di luar tembok Tianjing, di hutan yang gelap, mereka berhenti untuk bernapas. Di
 
 "Aku harus bertanya," kata Yan Rui, duduk di akar pohon, napasnya masih tersengal, "kenapa dia melepaskanmu? Aku tidak percaya penjaga tidur karena minyakku."
 
-Mu Yuan menatap api unggun yang baru dinyalakan Tie Zhu. "Karena dia ingin aku mengumpulkan kawanan."
+Mu Yuan menatap api unggun yang baru dinyalakan Tie Zhu. "Mungkin karena dia sengaja membiarkanku pergi. Mungkin dia ingin aku mengumpulkan kawanan."
 
 "Apa?"
 
-"Dia berkata di Festival Panen — semakin banyak lonceng, semakin berharga panennya." Mu Yuan menatap api. "Dia bukan mengancam. Dia **menggembalakan** — menggembalakan aku seperti aku menggembalakan domba. Membiarkan kawananku tumbuh supaya bisa dipanen dalam satu kali."
+"Huo Lie pernah berkata di Puncak Niu: semakin banyak lonceng yang kukumpulkan, semakin berharga panennya." Mu Yuan menatap api. "Kalau Wei Wudi berpikir sama — dan aku hanya bisa menduga — ia bukan sekadar mengancam. Ia **menggembalakan** aku seperti aku menggembalakan domba: membiarkan kawananku tumbuh supaya bisa dipanen dalam satu kali."
 
 "Kita harus pergi ke arah yang berlawanan," kata Tie Zhu. "Jauh dari semua dewa. Supaya kau tidak tumbuh."
 
@@ -61,7 +61,11 @@ Untuk waktu yang lama, tidak ada yang berbicara. Api unggun berderak. Di kejauha
 
 "Itu apa?"
 
-"Keinginan untuk tidak menjadi bagian dari hal yang sama lagi." Yan Rui menatap Tie Zhu. "Wei Wudi membiarkan Mu Yuan pergi karena ia pikir Mu Yuan adalah kawanan yang bisa dipanen. Ia tidak menghitung bahwa kawanan itu bisa berisi orang-orang yang tidak akan pernah menjadi pil."
+"Keinginan untuk tidak menjadi bagian dari hal yang sama lagi." Yan Rui menatap Tie Zhu. "Kalau dugaan Mu Yuan benar dan Wei Wudi memang membiarkannya pergi, itu karena ia pikir Mu Yuan adalah kawanan yang bisa dipanen. Ia tidak menghitung bahwa kawanan itu bisa berisi orang-orang yang tidak akan pernah menjadi pil."
+
+Sebelum mereka berangkat ke timur, Yan Rui mengeluarkan satu-satunya pil esensi yang masih ia bawa dari Baiyun — pil terakhir buatan klannya yang tersisa padanya — dan menghancurkannya di atas batu dengan dasar kualinya, lalu membuang serbuknya ke api unggun sampai tidak ada yang tersisa untuk dijual, ditelan, atau ditagih.
+
+"Utang klanku tidak akan kubayar dengan ini lagi," katanya. "Kalau Tianluo mau menagih, biar mereka menagih pada orang yang sudah berhenti memasak untuk mereka."
 
 ---
 
@@ -85,29 +89,29 @@ Di sini, bisikan-bisikan itu tidak sekarat. Bisikan-bisikan itu **ditinggal** �
 
 *Maka dengarkan satu per satu.*
 
-Ia berjalan ke gerbang desa pertama yang runtuh, dan di sana, di balik pintu yang sudah tidak memiliki daun, ia menemukan **Dewa Gerbang** — dewa yang lahir dari setiap pintu yang pernah dibuka untuk tamu, dari setiap "silakan masuk" yang diucapkan pemilik rumah. Ia sekarat bukan karena dipanen, tetapi karena desa itu sudah tidak punya tamu.
+Di perjalanan ke timur itu, benih lonceng Dewa Matahari yang terbentuk di Festival Panen akhirnya matang menjadi lonceng keempat yang penuh. Ia berjalan ke gerbang desa pertama yang runtuh, dan di sana, di balik pintu yang sudah tidak memiliki daun, ia menemukan **Dewa Gerbang** — dewa yang lahir dari setiap pintu yang pernah dibuka untuk tamu, dari setiap "silakan masuk" yang diucapkan pemilik rumah. Ia sekarat bukan karena dipanen, tetapi karena desa itu sudah tidak punya tamu.
 
 "Aku masuk," kata Mu Yuan, dan melangkah melewati gerbang itu. "Silakan masuk," jawabnya sendiri, menggantikan suara-suara yang sudah tidak ada.
 
-Di dalam dadanya, lonceng keempat — benih itu — berdetak, dan tumbuh sedikit.
+Di dalam dadanya, lonceng kelima berdetak — lonceng Dewa Gerbang.
 
 Ia berjalan ke jalan setapak yang ditumbuhi rumput liar, dan di sana ia menemukan **Dewa Jalan** — dewa yang lahir dari setiap orang yang pernah berjalan pulang, dari setiap jejak kaki yang menuntun orang ke rumahnya. Jalan itu sudah tidak menuntun siapa pun.
 
 "Aku berjalan di atasmu," kata Mu Yuan. "Dan aku pulang ke rumah yang tidak kukenal — tetapi aku pulang."
 
-Lonceng kelima berdetak.
+Lonceng keenam berdetak — lonceng Dewa Jalan.
 
 Ia berhenti di ladang yang kering, dan menemukan **Dewa Hujan Kemarau** — dewa yang lahir dari setiap doa kecil yang diucapkan petani ketika langit tidak mau menurunkan hujan. Ia bukan dewa hujan. Ia dewa **harapan akan hujan** — dan di wilayah yang sudah tidak ditanami siapa pun, tidak ada yang berharap lagi.
 
 "Aku berharap hujan turun," kata Mu Yuan, berlutut di tanah yang retak. "Bukan untukku. Untuk tanah yang menunggumu."
 
-Lonceng keenam berdetak.
+Lonceng ketujuh berdetak — lonceng Dewa Hujan Kemarau.
 
 Dan di desa terakhir, di kandang yang sudah lama kosong, ia menemukan **Dewa Kambing** — dewa yang lahir dari ternak yang pernah dibesarkan desa itu, dari susu dan wol dan kehidupan yang sederhana. Ia sudah hampir hilang — bukan karena dipanen, tetapi karena tidak ada yang mengingat bagaimana rasanya beternak.
 
 "Aku ingat," kata Mu Yuan, duduk di kandang yang kosong. "Aku ingat wol. Aku ingat susu. Aku ingat suara kawanan yang tidur di malam hari. Aku ingat—"
 
-Ia berhenti. Di dalam dadanya, lonceng ketujuh berdetak — dan untuk pertama kalinya, bukan satu suara, melainkan **banyak**: ratusan suara kecil, seperti kawanan yang sedang mengembek dari dalam tanah, dan semuanya mengarah ke satu arah.
+Ia berhenti. Di dalam dadanya, lonceng kedelapan berdetak — lonceng Dewa Kambing — dan untuk pertama kalinya, bukan satu suara, melainkan **banyak**: ratusan suara kecil, seperti kawanan yang sedang mengembek dari dalam tanah, dan semuanya mengarah ke satu arah.
 
 Ke arahnya.
 
@@ -125,7 +129,7 @@ Ia duduk di tengah wilayah rongga, dikelilingi oleh bisikan-bisikan yang tidak l
 
 *"Cara kau menggembalakan domba. Satu suara. Satu arah. Satu janji."*
 
-Mu Yuan menutup matanya. Di dalam dadanya, delapan lonceng — tiga yang besar, lima yang kecil — berdetak, dan di baliknya, ia mendengar sesuatu yang lain: seperti angin yang mengumpulkan seratus suara menjadi satu.
+Mu Yuan menutup matanya. Di dalam dadanya, delapan lonceng berdetak — Domba Terakhir, Sungai Chiyang, Puncak Niu, Matahari, Gerbang, Jalan, Hujan Kemarau, dan Kambing — dan di baliknya, ia mendengar sesuatu yang lain: seperti angin yang mengumpulkan seratus suara menjadi satu.
 
 "Aku Mu Yuan, dari Niu'an," katanya. "Gembala. Aku tidak bisa berjanji bahwa aku akan melindungi kalian semua — karena aku tidak bisa melindungi siapa pun yang kucintai malam ini. Tapi aku bisa berjanji satu hal: aku tidak akan berpaling. Selama aku bisa mendengar, kalian tidak akan ditinggal sendirian."
 
@@ -133,9 +137,9 @@ Tidak ada yang menjawab. Angin berjalan di atas tanah yang kosong, membawa debu,
 
 Mereka tidak berbentuk seperti domba. Mereka berbentuk seperti apa adanya: gerbang yang berkilau, jalan yang menyala, tetesan hujan yang menggantung di udara, kambing-kambing cahaya yang mengembek, tangga yang berkilauan, lentera yang menyala sendiri, jembatan yang tidak pernah putus. Dewa-dewa yang tidak pernah disebut dalam kitab kekaisaran — dewa yang lahir dari hal-hal kecil yang tidak pernah dilindungi siapa pun, yang ditinggal satu per satu selama tiga ratus tahun, dan yang sekarang menemukan arah. Tetapi ketika mereka bangkit, mereka bergerak sebagai **satu** — seperti kawanan yang baru saja menemukan gembalanya, dan yang tahu bahwa untuk pertama kalinya dalam bertahun-tahun, ada arah.
 
-Di dalam dada Mu Yuan, lonceng kedelapan berbunyi.
+Di dalam dada Mu Yuan, lonceng kesembilan mulai terbentuk — lonceng Dewa Kawanan, ratusan dewa kecil yang memilih berjalan sebagai satu kawanan.
 
-Dan di baliknya — jauh di dalam, di tempat yang paling dalam — sesuatu yang kesembilan mulai terbentuk: bukan benih. Bukan lonceng. Sesuatu yang lebih besar, seperti **rumah** — seperti kandang yang sedang dibangun untuk kawanan yang tidak akan pernah ditinggal lagi.
+Dan di baliknya — jauh di dalam, di tempat yang paling dalam — lonceng kesembilan itu terasa seperti **rumah**: kandang yang sedang dibangun untuk kawanan yang tidak akan pernah ditinggal lagi.
 
 Di kejauhan, dari arah barat, terdengar suara — suara yang membuat Mu Yuan berdiri:
 

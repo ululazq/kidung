@@ -81,7 +81,7 @@ Tetapi kali ini, untuk pertama kalinya dalam empat puluh tahun, ia melihat sesua
 
 Seorang anak gembala berjiwa kelas bawah — duduk di bawah pohon, dikelilingi tujuh belas binatang roh yang tidur di sekelilingnya seperti kawanan — sedang membalut kaki serigala tua yang terluka, dengan gerakan yang tenang dan sabar, seperti orang yang sudah melakukannya seumur hidup.
 
-"Kau tahu," kata Zhuo Feng, kepada cermin itu, "surat yang tidak pernah ku kirim itu — aku pikir kau salah alamat, Lao Geng."
+"Kau tahu," kata Zhuo Feng, kepada cermin itu, "surat yang tidak pernah kukirim itu — aku pikir kau salah alamat, Lao Geng."
 
 Ia meletakkan cangkirnya.
 

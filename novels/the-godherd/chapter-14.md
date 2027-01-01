@@ -89,7 +89,7 @@ Suara Mu Yuan mengguncang tenda. Di dalam dadanya, sembilan lonceng berbunyi ber
 
 "Aku tidak akan memberi kawanan untuknya," kata Mu Yuan, suaranya bergetar. "Dan aku tidak akan membiarkanmu menyakitinya."
 
-"Kau tidak bisa memilih dua-duanya," kata Wei Wudi, tenang. "Itulah yang kumaksud dengan menghitung harga. Kamu harus memilih—"
+"Kau tidak bisa memilih dua-duanya," kata Wei Wudi, tenang. "Itulah yang kumaksud dengan menghitung harga. Kau harus memilih—"
 
 "Aku memilih yang ketiga."
 
@@ -119,7 +119,7 @@ Suara itu datang dari belakang — dan Mu Yuan berbalik, dan berdiri: di bawah p
 
 "Kepala akademi?" Mu Yuan tidak percaya. "Kau... kau di sini?"
 
-"Aku di sini sejak Baiyun," kata Zhuo Feng. "Aku menyusul kau, anak gembala. Bukan untuk menangkapmu — untuk melihat sendiri apakah surat yang tidak pernah ku kirim itu benar-benar mengirim gembalanya." Ia menatap cincin yang kini ada di tangan Mu Yuan. "Aku dan Lao Geng pernah menggembalakan bersama, empat puluh tahun lalu — sebelum ia memilih desa, dan aku memilih akademi. Kami berdua memilih dengan cara yang salah, menurut ukuran kami masing-masing. Tapi sekarang, di ujung jalan, kami memilih dengan cara yang sama lagi: di pihak kawanan."
+"Aku di sini sejak Baiyun," kata Zhuo Feng. "Aku menyusul kau, anak gembala. Bukan untuk menangkapmu — untuk melihat sendiri apakah surat yang tidak pernah kukirim itu benar-benar mengirim gembalanya." "Aku dan Lao Geng pernah menggembalakan bersama, empat puluh tahun lalu — sebelum ia memilih desa, dan aku memilih akademi. Kami berdua memilih dengan cara yang salah, menurut ukuran kami masing-masing. Tapi sekarang, di ujung jalan, kami memilih dengan cara yang sama lagi: di pihak kawanan."
 
 Mu Yuan menatap lelaki tua itu. "Kepala akademi tahu apa yang akan terjadi besok pagi?"
 
@@ -139,9 +139,9 @@ Ia mencabut pedangnya — setengah, dan menyarungkannya lagi.
 
 Zhuo Feng melangkah maju, dan dari balik jubahnya, ia mengeluarkan sesuatu — sebuah gulungan tua yang sudah lusuh, dan sebuah **cincin tembaga** berukir domba.
 
-"Cincin ini," kata Zhuo Feng, "dikirim dari sel Lao Geng, melalui tangan seorang penjaga yang ia kenal sejak empat puluh tahun lalu. Ia berkata: kawanan tidak menang dengan satu lonceng. Ia juga berkata: kau tidak perlu menang besok pagi. Kau hanya perlu membuat mesin itu gagal memanen — dan kawanan yang tidak bisa dipanen adalah kawanan yang tahu ke mana harus lari."
+"Cincin ini," kata Zhuo Feng, "dipegang Lao Geng sampai malam ini, lalu dikirim dari selnya lewat aku — melalui tangan seorang penjaga yang ia kenal sejak empat puluh tahun lalu. Ia berkata: kawanan tidak menang dengan satu lonceng. Ia juga berkata: kau tidak perlu menang besok pagi. Kau hanya perlu membuat mesin itu gagal memanen — dan kawanan yang tidak bisa dipanen adalah kawanan yang tahu ke mana harus lari."
 
-Mu Yuan mengambil cincin itu. Cincin yang sama yang ia pegang di malam pintu batu terbuka — cincin ayahnya, cincin leluhurnya, cincin yang kini kembali kepadanya di malam sebelum pertempuran.
+Mu Yuan mengambil cincin itu — untuk pertama kalinya memegangnya, sebab sejak malam pintu batu terbuka cincin itu selalu dipegang Lao Geng. Cincin ayahnya, cincin leluhurnya, kini sampai kepadanya di malam sebelum pertempuran.
 
 "Aku tidak akan lari," katanya.
 

@@ -101,7 +101,7 @@ Dan di dalam rongga itu — untuk pertama kalinya dalam tiga ratus tahun — ses
 
 Wei Wudi menjerit.
 
-Bukan jeritan kesakitan. Jeritan **pengakuan** — karena di dalam lubangnya yang kosong, ratusan dewa yang ia makan selama tiga ratus tahun sedang bangkit: dewa sungai yang kering, dewa desa yang dipanen habis, dewa sapi yang dijaga Tie Zhu, dewa-domba-dewa yang dimakan di seratus desa — semuanya ada di sana, di dalam dirinya, dan semuanya **mengenal** suara yang baru saja berbicara.
+Bukan jeritan kesakitan. Jeritan **pengakuan** — karena di dalam lubangnya yang kosong, ratusan dewa yang ia makan selama tiga ratus tahun sedang bangkit: dewa sungai yang kering, dewa desa yang dipanen habis, dewa sapi Heiyan yang baru dipanen atas perintah Wei Wudi, dewa-domba-dewa yang dimakan di seratus desa — semuanya ada di sana, di dalam dirinya, dan semuanya **mengenal** suara yang baru saja berbicara.
 
 Mereka mengenali lonceng itu.
 
@@ -113,7 +113,7 @@ Dan mereka mulai berbalik.
 
 Satu per satu, dewa-dewa yang dimakan Wei Wudi mulai keluar — bukan sebagai esensi, melainkan sebagai **ingatan** — cahaya-cahaya redup yang meninggalkan lubang itu dan terbang menuju kawanan di lembah, menuju dewa-dewa kecil yang membuka diri untuk mereka, menuju Mu Yuan yang berdiri dengan tangan terentang.
 
-Setiap dewa yang keluar membuat lubang itu semakin kecil. Setiap dewa yang pulang membuat rongga Wei Wudi semakin sempit. Dan ketika dewa yang terakhir — dewa sapi dari Desa Heiyan, yang menunduk sebentar di depan Tie Zhu sebelum terbang ke kawanan — keluar dari dalam dirinya, rongga itu tinggal selebar telapak tangan.
+Setiap dewa yang keluar membuat lubang itu semakin kecil. Setiap dewa yang pulang membuat rongga Wei Wudi semakin sempit. Dan ketika dewa yang terakhir — dewa sapi dari Desa Heiyan, yang dipanen atas perintah Wei Wudi dan bukan dimakan selama tiga ratus tahun — keluar dari dalam dirinya, dewa itu menunduk sebentar di depan Tie Zhu. Tie Zhu menatap dewa desanya lama, lalu membuka tangannya dan merelakannya pergi ke kawanan, tidak menahannya untuk dirinya sendiri. Rongga itu tinggal selebar telapak tangan.
 
 Wei Wudi jatuh berlutut. Topengnya jatuh. Di baliknya — untuk pertama kalinya — ada wajah: wajah lelaki tua yang lelah, dengan mata yang kosong bukan karena kejahatan, melainkan karena tiga ratus tahun memilih dengan cara yang salah.
 
@@ -129,7 +129,7 @@ Mu Yuan berdiri di depannya. Di dalam dadanya, sembilan lonceng berdetak — dan
 
 Ia mengulurkan cincin tembaga berukir domba — cincin Lao Geng, cincin ayahnya, cincin leluhurnya.
 
-"Gembalakan dewa yang pertama," katanya. "Dewa yang kau makan paling pertama — yang ditinggalkan gembalanya, yang menunggumu tiga ratus tahun. Gembalakan ia — dan kau tidak perlu lagi menjadi rongga."
+"Gembalakan dewa yang pertama," katanya. "Dewa sapi Heiyan — yang atas perintahmu dipanen dari desanya, yang baru saja direlakan Tie Zhu ke kawanan. Gembalakan ia — dan kau tidak perlu lagi menjadi rongga."
 
 Wei Wudi menatap cincin itu. Tangan tuanya bergetar — tangan yang tidak gemetar selama tiga ratus tahun.
 
@@ -148,6 +148,10 @@ Ia menaruh cincin itu di telapak tangan Wei Wudi.
 "Selamat datang di kawanan, Gembala Wei."
 
 Di seluruh lembah, para pasukan Tianluo menurunkan senjata mereka satu per satu — bukan karena kalah, tetapi karena mereka menyaksikan sesuatu yang tidak pernah mereka lihat: seorang pemanen yang tidak memanen, seorang gembala yang berlutut di depan pencurinya, dan rongga yang memilih untuk mulai mengisi kembali. Para pendeta yang menjaga mesin itu berdiri diam, dan mesin itu — mangkuk yang lapar itu — berhenti berdenyut, seperti sesuatu yang akhirnya tidur.
+
+Huo Lie menurunkan pedang-celahnya dan tidak mengangkatnya lagi.
+
+Jauh di Tianjing, ketika Wei Wudi runtuh, dua belas rantai Dewa Matahari terlepas satu per satu dan matahari yang dirantai itu naik bebas di atas alun-alun. Di menara istana, para penjaga yang menyaksikan rantai itu lepas membuka sel Lao Geng dan membebaskannya; lelaki tua itu berjalan keluar sendiri, menatap matahari yang bebas, dan tertawa pelan.
 
 Di barisan kawanan, Tie Zhu menghunus palunya ke tanah dan menundukkan kepalanya. Lu Chen menyarungkan pedangnya — dan untuk pertama kalinya, ia melakukannya tanpa merasa bahwa ia kehilangan sesuatu. Yan Rui, di belakang kuali yang menyala tenang, tersenyum — dan tidak menyembunyikannya.
 

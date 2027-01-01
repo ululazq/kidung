@@ -25,11 +25,11 @@ Ia juga membaca hal-hal yang tidak pernah ia duga: bahwa klan Mu tidak pernah pu
 
 Ada satu gulungan yang berbeda dari yang lain — gulungan yang tidak digulung, tetapi dilipat, seperti surat. Mu Yuan membukanya dengan hati-hati. Di dalamnya, tulisannya bukan aksara tua — ini tulisan tangan ayahnya, dan Mu Yuan tidak tahu bagaimana ia bisa yakin, tetapi ia yakin.
 
-*"Kalau kau membaca ini, berarti kau sudah membuka pintu Niu'an. Aku tidak pernah bertemu denganmu, Nak — aku tidak sempat. Tapi aku meninggalkan satu hal yang tidak bisa kuberikan pada siapa pun: nama dewa itu. Ia tidak penting. Ia tidak kuat. Ia hanya domba terakhir yang tidak mau kutinggalkan, dan aku menaruhnya di bawah gunung supaya Kekaisaran tidak menemukannya. Jaga ia. Jaga apa pun yang memilih untuk dijaga. Dan kalau suatu hari kau menemukan jalan yang lebih besar — kembalilah ke puncak ini, dan dengarkan gunungnya."*
+*"Kalau kau membaca ini, berarti kau sudah membuka pintu Niu'an. Aku tidak pernah bertemu denganmu, Nak — aku tidak sempat. Tapi aku meninggalkan satu hal yang tidak bisa kuberikan pada siapa pun: nama dewa itu. Ia tidak penting. Ia tidak kuat. Ia hanya domba terakhir yang tidak mau kutinggalkan. Dewa itu sudah disembunyikan leluhur kita di bawah gunung tiga ratus tahun lalu; tugasku hanya menjaga dan menutup pintunya supaya Kekaisaran tidak menemukannya. Jaga ia. Jaga apa pun yang memilih untuk dijaga. Dan kalau suatu hari kau menemukan jalan yang lebih besar — kembalilah ke puncak ini, dan dengarkan gunungnya."*
 
 Mu Yuan membaca surat itu tiga kali. Lalu ia melipatnya, menyimpannya di dalam jubahnya, di sebelah pil pertama Yan Rui, dan tidak menangis — tetapi untuk waktu yang lama, ia tidak bisa berbicara.
 
-Ia menjadi **rumah**.
+Ia membuka gulungan berikutnya. Kalimat pertamanya pendek: *Ia menjadi **rumah**.*
 
 "Rumah?" gumam Mu Yuan.
 
@@ -43,11 +43,11 @@ Dan di paling bawah daftar itu, sebuah nama yang baru ditulis — tinta yang leb
 
 Catatan di sebelahnya hanya satu baris, dan Mu Yuan harus membacanya dua kali:
 
-*Satu lonceng. Menyembunyikan dewa di Niu'an dan mati memastikan kawanannya tidak ditemukan. Gembala terbaik yang pernah kami miliki.*
+*Satu lonceng. Menjaga dan menutup pintu dewa yang disembunyikan leluhur di Niu'an tiga ratus tahun lalu, dan mati memastikan kawanannya tidak ditemukan. Gembala terbaik yang pernah kami miliki.*
 
 Mu Yuan menatap nama itu lama. "Ayahku," bisiknya. "Namaku Mu Yuan. Namamu Mu Tian. Dan kau mati untuk seekor domba tua."
 
-Tidak ada jawaban. Tetapi di dalam dadanya, lonceng domba tua itu berdetak lebih hangat, dan Mu Yuan mengerti: dewa itu tahu. Sepanjang hidupnya, dewa itu tahu siapa yang menyembunyikannya.
+Tidak ada jawaban. Tetapi di dalam dadanya, lonceng domba tua itu berdetak lebih hangat, dan Mu Yuan mengerti: dewa itu tahu. Sepanjang hidupnya, dewa itu tahu siapa yang menjaganya dan menutup pintunya.
 
 ---
 
@@ -57,7 +57,7 @@ Malam itu, di halaman kuil yang dipenuhi bintang, Tie Zhu akhirnya bercerita.
 
 Mu Yuan tidak menyela.
 
-"Suatu hari, pemburu datang. Bukan untuk ternak kami — untuk dewa kami. Mereka bilang esensinya dibutuhkan untuk mesin utara. Kepala desa menolak. Mereka menebasnya di depan keluarganya." Suara Tie Zhu datar. "Kemudian mereka memanen dewa itu. Aku melihatnya dari balik pagar — dewa sapi itu, yang selama tiga puluh tahun menjaga ternak kami, diubah menjadi asap abu-abu dan dihisap ke dalam sarung pedang. Setelah itu, desa kami... kosong. Bukan karena ditinggalkan. Karena yang tersisa tidak punya apa-apa untuk dijaga lagi."
+"Suatu hari, pemburu datang atas perintah dari Tianjing. Bukan untuk ternak kami — untuk dewa kami. Mereka bilang esensinya dibutuhkan untuk mesin utara. Kepala desa menolak. Mereka menebasnya di depan keluarganya." Suara Tie Zhu datar. "Kemudian mereka memanen dewa itu. Aku melihatnya dari balik pagar — dewa sapi itu, yang selama tiga puluh tahun menjaga ternak kami, diubah menjadi asap abu-abu dan dihisap ke dalam sarung pedang. Setelah itu, desa kami... kosong. Bukan karena ditinggalkan. Karena yang tersisa tidak punya apa-apa untuk dijaga lagi."
 
 Ia menatap tangannya. "Aku kabur dengan palu ayahku. Bukan karena palu itu berharga. Karena itu satu-satunya yang tersisa dari rumahku. Dan selama dua bulan aku berjalan ke selatan, aku bertanya pada diriku sendiri: palu ini tidak bisa melindungi siapa pun. Mengapa aku membawanya?"
 
@@ -141,7 +141,7 @@ Suara itu — Mu Yuan hampir bisa bersumpah — tertawa. Tawa yang dalam, sepert
 
 Gunung itu menarik napas sekali lagi, dan suaranya menjadi lebih pelan.
 
-*"Tiga lonceng belum cukup untuk melawan rantai itu, anak gembala. Tapi kau punya waktu. Festival itu masih beberapa pekan lagi. Pergunakan waktunya untuk bertumbuh — dan ingat: kawanan yang besar dimulai dari gembala yang mau mendengar yang terkecil."*
+*"Dua lonceng belum cukup untuk melawan rantai itu, anak gembala. Tapi kau punya waktu. Festival itu masih tiga belas hari lagi. Pergunakan waktunya untuk bertumbuh — dan ingat: kawanan yang besar dimulai dari gembala yang mau mendengar yang terkecil."*
 
 Kemudian getaran itu berhenti. Gunung itu tidur kembali — tetapi Mu Yuan tidak bisa tidur.
 

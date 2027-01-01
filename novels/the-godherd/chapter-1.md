@@ -5,9 +5,9 @@ chapter: 1
 
 Desa Niu'an berdiri di kaki Gunung Chiyang seperti domba yang tidur di pangkuan induknya: kecil, hangat, dan tidak menyadari betapa besar gunung di belakangnya.
 
-Di pagi upacara kebangkitan jiwa itu, seluruh desa berkumpul di lapangan tanah di depan Balai Bambu. Tiga puluh tujuh anak berbaris menurut umur, dari yang tertua yang baru genap empat belas sampai yang bungsu yang masih menangis di gendongan ibunya. Di tengah lapangan, seorang penaksir kekaisaran membentangkan gulungan kain merah dengan lingkaran-lingkaran yang digambar tinta emas — Sembilan Langit, tangga kultivasi yang setiap anak harapkan untuk dimasuki.
+Di pagi upacara kebangkitan jiwa itu, seluruh desa berkumpul di lapangan tanah di depan Balai Bambu. Tiga puluh tujuh anak berusia tujuh tahun ke atas berbaris menurut umur, dari yang bungsu yang baru genap tujuh tahun sampai yang tertua yang baru genap empat belas. Di tengah lapangan, seorang penaksir kekaisaran membentangkan gulungan kain merah dengan lingkaran-lingkaran yang digambar tinta emas — Sembilan Langit, tangga kultivasi yang setiap anak harapkan untuk dimasuki.
 
-Mu Yuan berdiri di urutan kedua dari belakang dengan tujuh puluh dua ekor domba yang sudah ia hitung sejak subuh — tujuh puluh satu milik klan, satu miliknya — dan itu lebih penting baginya daripada apa pun yang akan terjadi di atas lingkaran merah itu. Usianya empat belas, tapi ia baru ikut upacara tahun ini — upacara sebelumnya selalu terlewat karena ia sakit, atau karena kawanan domba klan sedang melahirkan, atau karena alasan lain yang ditemukan Lao Geng, penjaga kuil tua yang membesarkannya. Tetangga-tetangga bilang Mu Yuan sial. Mu Yuan tidak pernah membantah. Ia terlalu sibuk menghitung domba.
+Mu Yuan berdiri di urutan paling belakang sebagai yang tertua dengan tujuh puluh dua ekor domba yang sudah ia hitung sejak subuh — tujuh puluh satu milik klan, satu miliknya — dan itu lebih penting baginya daripada apa pun yang akan terjadi di atas lingkaran merah itu. Usianya empat belas, tapi ia baru ikut upacara tahun ini — upacara sebelumnya selalu terlewat karena ia sakit, atau karena kawanan domba klan sedang melahirkan, atau karena alasan lain yang ditemukan Lao Geng, penjaga kuil tua yang membesarkannya. Tetangga-tetangga bilang Mu Yuan sial. Mu Yuan tidak pernah membantah. Ia terlalu sibuk menghitung domba.
 
 Di desa seperti Niu'an, upacara kebangkitan bukan sekadar ritual. Ia adalah pintu masuk ke Sembilan Langit — sembilan realm yang diajarkan kitab-kitab kekaisaran, dari Biji tempat qi pertama ditanam sampai Abadi yang hanya ada dalam dongeng. Jiwa menentukan semuanya: seorang anak berjiwa sabit bisa diharapkan jadi prajurit perbatasan; berjiwa jaring, jadi pengawas perikanan; berjiwa tongkat gembala — tidak ada catatannya. Sejauh yang Mu Yuan tahu, tidak ada anak Niu'an yang pernah menerima jiwa yang lebih tinggi dari kelas menengah, dan tidak ada yang benar-benar sedih karenanya. Desa ini hidup dari wol, susu, dan kesabaran. Jiwa kelas atas tidak akan tahu harus diapakan dirinya di sini.
 
@@ -39,7 +39,7 @@ Lalu cahaya itu padam, dan tongkat itu menghilang ke dalam jiwanya.
 
 ---
 
-Upacara berakhir sore hari. Dua jiwa kelas menengah — satu sabit, satu jaring ikan — disambut tepuk tangan. Tidak ada kelas atas. Tidak ada kelas langka. Niu'an adalah desa kecil; keajaiban tidak punya alasan untuk mampir.
+Upacara berakhir sore hari. Dua jiwa kelas menengah — satu panah, satu jaring ikan — disambut tepuk tangan, sementara jiwa sabit kelas bawah hanya dicatat tanpa sorak. Tidak ada kelas atas. Tidak ada kelas langka. Niu'an adalah desa kecil; keajaiban tidak punya alasan untuk mampir.
 
 Malam itu Mu Yuan mengembalikan kawanan domba ke kandang di belakang kuil. Ada tujuh puluh dua ekor — tujuh puluh satu milik klan, dan satu miliknya, seekor domba betina tua bernama **Bai**, yang ia temukan sebagai anak domba pincang lima tahun lalu dan tidak pernah berani disembelih siapa pun karena Mu Yuan selalu berdiri di depannya.
 
@@ -130,9 +130,9 @@ Mu Yuan menatap cincin itu. "Kakek... aku tidak mengerti."
 
 Di dalam gunung, sekali lagi, lonceng itu berbunyi — panjang, dalam, dan hangat.
 
-Mu Yuan tidur nyenyak malam itu, dengan cincin tembaga — yang tidak sempat dikembalikan Lao Geng, karena pria tua itu lupa atau pura-pura lupa — tergenggam erat di tangannya. Di luar, Bai tidur di sebelah pintu kamarnya seperti biasa, telinganya berkedut setiap kali angin menggerakkan obor.
+Mu Yuan tidur nyenyak malam itu, sementara cincin tembaga itu tetap tersimpan di dalam jubah Lao Geng. Di luar, Bai tidur di sebelah pintu kamarnya seperti biasa, telinganya berkedut setiap kali angin menggerakkan obor.
 
-Dan di kejauhan, di sepanjang jalan berdebu yang menuju Niu'an, tiga penunggang kuda hitam berhenti di atas bukit terakhir. Yang terdepan — seorang pria bersenjatakan pedang aneh yang tidak pernah lepas dari sarungnya, dengan mata seperti air sumur yang terlalu dalam — menatap Gunung Chiyang dan tersenyum tipis.
+Dan di kejauhan, di sepanjang jalan berdebu yang menuju Niu'an, empat penunggang kuda hitam berhenti di atas bukit terakhir. Yang terdepan — seorang pria bersenjatakan pedang aneh yang tidak pernah lepas dari sarungnya, dengan mata seperti air sumur yang terlalu dalam — menatap Gunung Chiyang dan tersenyum tipis.
 
 "Ada lonceng di gunung itu," katanya, lebih kepada dirinya sendiri daripada kepada anak buahnya. "Tiga ratus tahun. Dan sekarang, begitu saja, berbunyi."
 

@@ -11,7 +11,7 @@ Di halaman akademi, anak-anak dari seluruh Yunhai berlari-lari — anak-anak yan
 
 Cara mendengar.
 
-"Jangan tarik," kata Mu Yuan, berjalan di antara lingkaran itu, dua puluh tahun lebih tua dari anak gembala yang pernah berdiri di lingkaran merah dengan tongkat kayu di tangannya. "Mendengar bukan menarik. Mendengar adalah membuka. Dewa kecil tidak datang karena kau kuat — ia datang karena kau tidak menakut-nakuti."
+"Jangan tarik," kata Mu Yuan, berjalan di antara lingkaran itu — kini berusia tujuh belas tahun, tiga tahun lebih tua dari anak gembala berusia empat belas tahun yang pernah berdiri di lingkaran merah dengan tongkat kayu di tangannya. "Mendengar bukan menarik. Mendengar adalah membuka. Dewa kecil tidak datang karena kau kuat — ia datang karena kau tidak menakut-nakuti."
 
 Di belakang lingkaran itu, Zhuo Feng duduk di bangku kayu, menatap halaman yang penuh anak-anak. Ia tidak mengajar lagi — kepalanya menyerahkan ruang kelas kepada murid-muridnya — tetapi ia datang setiap pagi, duduk di bangku yang sama, dan menatap. "Empat puluh tahun aku mengajarkan Sembilan Langit," katanya kepada siapa pun yang mau mendengar, "dan tidak satu pun dari kalian yang pernah kuajari hal yang paling penting: bahwa tangga kesembilan tidak didaki. Ia digembalakan."
 
@@ -19,7 +19,7 @@ Di barisan depan, anak perempuan berusia delapan tahun itu mengangkat tangannya 
 
 Zhuo Feng tertawa — tawa yang membuat seluruh halaman menoleh. "Karena tidak ada yang tahu cara mengajarkannya, Nak. Guru Mu sedang mencari caranya — dan kalau kalian mau, kalian bisa membantunya menemukannya."
 
-"Guru Mu," seorang anak perempuan berusia delapan tahun mengangkat tangannya. "Kalau kami tidak menarik, bagaimana dewa itu tahu kami ingin mendengar?"
+"Guru Mu," kata anak perempuan yang sama sambil mengangkat tangannya lagi. "Kalau kami tidak menarik, bagaimana dewa itu tahu kami ingin mendengar?"
 
 Mu Yuan berhenti. Ia tersenyum — senyum yang sama dengan yang dipakai Lao Geng ketika menjawab pertanyaan yang tidak bisa dijawab dengan kitab.
 
@@ -31,7 +31,7 @@ Anak itu mengerutkan kening. "Aku tidak punya domba."
 
 ---
 
-Di sisi lain halaman, Tie Zhu sedang mengajar kelas bertahan — kelas yang tidak pernah ada di akademi lama: kelas untuk anak-anak yang jiwanya "tidak bisa bertarung". "Palu ini," katanya, mengangkat palunya — palu yang sama yang pernah menahan Huo Lie di celah gerbang — "tidak bisa melindungi siapa pun. Itulah yang ku pikirkan selama bertahun-tahun. Lalu aku belajar bahwa palu tidak harus melindungi. Aku yang melindungi. Dan kalian juga bisa." Di barisan depan, seorang anak berjiwa palu mengangkat tangannya, dan Tie Zhu tersenyum — senyum yang tidak pernah ia miliki tiga tahun lalu.
+Di sisi lain halaman, Tie Zhu sedang mengajar kelas bertahan — kelas yang tidak pernah ada di akademi lama: kelas untuk anak-anak yang jiwanya "tidak bisa bertarung". "Palu ini," katanya, mengangkat palunya — palu yang sama yang pernah menahan Huo Lie di celah gerbang — "tidak bisa melindungi siapa pun. Itulah yang kupikirkan selama bertahun-tahun. Lalu aku belajar bahwa palu tidak harus melindungi. Aku yang melindungi. Dan kalian juga bisa." Di barisan depan, seorang anak berjiwa palu mengangkat tangannya, dan Tie Zhu tersenyum — senyum yang tidak pernah ia miliki tiga tahun lalu.
 
 Di tepi halaman, di bawah pohon yang sama yang dulu menaungi pendaftaran ujian, Yan Rui duduk di samping kualinya — kuali yang tidak lagi takut pada api, karena api yang ia pakai sekarang tidak membunuh apa pun untuk menyala.
 
@@ -81,13 +81,13 @@ Di dalam dada Mu Yuan, sembilan lonceng berbunyi — bukan dentang, bukan gelomb
 
 Pada sore harinya, Mu Yuan berjalan ke gerbang akademi untuk menyambut tamu yang datang dari timur.
 
-Tamu itu bukan tamu besar. Ia seorang lelaki tua yang berjalan dengan tongkat — bukan tongkat gembala, melainkan tongkat biasa, untuk menopang kaki yang sudah lelah — dengan jubah wol yang dijahit tangan dan wajah yang berkerut seperti kulit pohon. Di belakangnya, mengekor dengan sabar, seekor domba tua — domba yang sama yang pernah kosong di Niu'an, yang kini mengembek pelan setiap kali Mu Yuan mendekat.
+Tamu itu bukan tamu besar. Ia seorang lelaki tua yang berjalan dengan tongkat — bukan tongkat gembala, melainkan tongkat biasa, untuk menopang kaki yang sudah lelah — dengan jubah wol yang dijahit tangan dan wajah yang berkerut seperti kulit pohon. Di belakangnya, mengekor dengan sabar, seekor domba tua — Bai, yang dipanen di Niu'an dan sejak malam itu pulih perlahan, kini datang bersama Lao Geng dan mengembek pelan setiap kali Mu Yuan mendekat.
 
 "Bai," bisik Mu Yuan, berlutut, dan domba tua itu mencium tangannya seperti ia ingat lima tahun yang lalu. "Kau sudah pulih."
 
-"Dia pulih sejak kau menjadi Gembala Agung," kata Lao Geng. "Ia menunggu sepanjang waktu itu di Niu'an — menunggu gembalanya pulang, atau gembalanya mengirim kabar. Aku yang mengirim kabar: ia tidak mau berpisah darimu lagi."
+"Dia pulih perlahan sejak malam ia dipanen," kata Lao Geng. "Sedikit demi sedikit, selama bertahun-tahun, dijaga kawanannya di Niu'an — sampai akhirnya cukup kuat untuk berjalan bersamaku ke sini. Ia tidak mau berpisah darimu lagi."
 
-Mu Yuan menatap Bai — mata tua yang hangat, yang tidak lagi kosong — dan untuk sesaat, ia adalah anak gembala berusia empat belas tahun lagi, yang baru saja belajar bahwa kawanan tidak pernah ditinggal.
+Mu Yuan menatap Bai — mata tua yang hangat, yang sudah pulih sepenuhnya — dan untuk sesaat, ia adalah anak gembala berusia empat belas tahun lagi, yang baru saja belajar bahwa kawanan tidak pernah ditinggal.
 
 "Kakek," kata Mu Yuan, dan suaranya pecah. "Kakek datang."
 
@@ -95,7 +95,7 @@ Mu Yuan menatap Bai — mata tua yang hangat, yang tidak lagi kosong — dan unt
 
 "Papan itu benar, Kakek."
 
-"Kalau begitu, aku bisa pensiun." Lao Geng mengeluarkan sesuatu dari jubahnya — cincin tembaga berukir domba, yang tiga tahun lalu diberikan Mu Yuan kepada Wei Wudi, dan yang kini kembali kepadanya dengan catatan kecil yang digulung di dalamnya. "Wei Wudi mengirim ini. Ia berkata: ia sudah menggembalakan dewa pertamanya — dewa sapi dari Desa Heiyan, yang tiga ratus tahun ia makan, dan yang kini ia jaga di lembah yang sama tempat ia dulu memanen. Ia berkata ia tidak akan bisa melunasi utangnya — dan ia sudah berhenti mencoba."
+"Kalau begitu, aku bisa pensiun." Lao Geng mengeluarkan sesuatu dari jubahnya — cincin tembaga berukir domba, yang tiga tahun lalu diberikan Mu Yuan kepada Wei Wudi, dan yang kini kembali kepadanya dengan catatan kecil yang digulung di dalamnya. "Wei Wudi mengirim ini. Ia berkata: ia sudah menggembalakan dewa pertamanya — dewa sapi dari Desa Heiyan, yang dulu dipanen atas perintahnya dan direlakan Tie Zhu ke kawanan, dan yang kini ia jaga di lembah yang sama tempat ia dulu memerintahkan panen. Ia berkata ia tidak akan bisa melunasi utangnya — dan ia sudah berhenti mencoba."
 
 Mu Yuan mengambil cincin itu. Di dalam dadanya, sembilan lonceng berdetak — dan di baliknya, untuk sesaat, ia merasakan sesuatu yang lain: satu lonceng baru, kecil dan malu-malu, di ujung lain benua, yang baru saja mulai berbunyi.
 
@@ -113,7 +113,7 @@ Di sana, di bawah langit yang penuh bintang, ia membawa lonceng itu — lonceng 
 
 Ia menaruh tangannya di lonceng itu, dan di dalam dadanya, sembilan lonceng berdetak.
 
-"Kawanan," katanya, kepada bintang-bintang, kepada lembah-lembah yang pulih, kepada ratusan dewa kecil yang tidur di halaman, kepada domba tua di Niu'an yang kini sudah pulih dan kembali mengembek, kepada Wei Wudi yang menggembalakan dewa pertamanya di lembah yang dulu ia panen, kepada Lao Geng yang tidur di kamar tamu dengan senyum di wajahnya, kepada Yan Rui yang tidur di sebelah kuali yang tidak lagi takut — "kalian sudah pulang."
+"Kawanan," katanya, kepada bintang-bintang, kepada lembah-lembah yang pulih, kepada ratusan dewa kecil yang tidur di halaman, kepada Bai yang kini tidur di halaman akademi setelah pulih perlahan sejak malam ia dipanen, kepada Wei Wudi yang menggembalakan dewa pertamanya di lembah yang dulu ia panen, kepada Lao Geng yang tidur di kamar tamu dengan senyum di wajahnya, kepada Yan Rui yang tidur di sebelah kuali yang tidak lagi takut — "kalian sudah pulang."
 
 Ia membunyikan lonceng itu sekali.
 
