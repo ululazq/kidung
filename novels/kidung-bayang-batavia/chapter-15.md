@@ -9,9 +9,9 @@ Di saat-saat paling kritis tersebut, dari dalam kegelapan gedung Museum Fatahill
 
 Pak Raden Suprapto.
 
-Selama puluhan tahun, orang-orang mengenalnya hanya sebagai arsiparis tua yang menjaga ruang penyimpanan Museum Fatahillah — lelaki pendiam yang lebih sering berbicara dengan gulungan peta daripada dengan manusia. Tidak ada yang tahu bahwa ia adalah salah satu anggota terakhir dari Dewan Tujuh Pusaka, dewan yang sejak berabad-abad lalu ditugaskan menjaga pusaka-pusaka Nusantara dan batas antara dua dunia.
+Selama puluhan tahun, orang-orang mengenalnya hanya sebagai arsiparis tua yang menjaga ruang penyimpanan Museum Fatahillah — lelaki pendiam yang lebih sering berbicara dengan gulungan peta daripada dengan manusia. Tidak ada yang tahu bahwa ia adalah anggota terakhir dari Dewan Tujuh Pusaka yang diketahui, dewan yang sejak berabad-abad lalu ditugaskan menjaga pusaka-pusaka Nusantara dan batas antara dua dunia.
 
-Arya tidak pernah bertemu dengannya. Tapi ia pernah mendengar namanya — dari Nyi Sembrani, tiga hari lalu, ketika ia menjelaskan tentang para penjaga yang nyaris punah.
+Arya tidak pernah berkenalan dengannya — ia hanya pernah melihat lelaki tua berjubah arsiparis itu dari seberang jalan, pada siang ia tiba di Kota Tua. Tapi ia pernah mendengar namanya: Pak Raden Suprapto, yang disebut Nyi Sembrani dua malam lalu ketika menjelaskan para penjaga yang nyaris punah.
 
 "Pak Raden?" Arya menatap pria tua itu dengan tidak percaya. "Kau— kau anggota Dewan Tujuh Pusaka?"
 
@@ -57,9 +57,9 @@ Pak Raden membuka Kitab Catatan Jagad Batavia dan meletakkannya di atas retakan 
 
 "Karena halaman ini tidak menunggu untuk ditulis." Pak Raden menatap Arya. "Ia menunggu untuk menjadi penutup. Setiap kitab harus punya penutup — dan penutup sebuah kitab bukanlah kata terakhirnya, melainkan harga yang dibayar agar kata-kata sebelumnya tidak sia-sia."
 
-Ia mulai melantunkan mantra pengorbanan jiwa — sebuah ritual terlarang yang menukar nyawa sang penyihir untuk menyegel keabadian aliran energi gaib.
+Ia mulai melantunkan mantra pengorbanan jiwa — sebuah ritual terlarang yang menukar nyawa pelakunya untuk menyegel aliran energi gaib itu.
 
-"Pak Raden! Jangan!" jerit Arya histeris seraya berusaha merayap mendekat, namun ditahan kuat oleh Nyi Sembrani yang baru tiba di lokasi.
+"Pak Raden! Jangan!" jerit Arya histeris seraya berusaha merayap mendekat, namun ditahan kuat oleh Nyi Sembrani yang sejak tadi menjaga lingkaran di tepi simpang lima.
 
 "Biarkan dia, Arya," bisik Nyi Sembrani dengan air mata menetes di pipinya. "Ini adalah keputusan dan kehormatan tertinggi bagi seorang Arsiparis Jagad."
 
@@ -85,7 +85,7 @@ Yang tersisa di atas retakan yang menutup itu bukan lagi sebuah kitab kulit kerb
 
 Arya berlutut di depan batu kristal itu. Di sekelilingnya, Kota Tua menjadi sunyi — sunyi yang berbeda dari sunyi sebelumnya, sunyi orang yang baru saja selesai berteriak.
 
-"Aku tidak tahu namamu," bisik Arya, kepada batu kristal yang tidak bisa menjawab. "Tapi aku akan menjaganya — dan aku akan menceritakannya kepada siapa pun yang mau mendengar, supaya namamu tidak hilang lagi dari halaman mana pun. Aku janji."
+"Pak Raden Suprapto," bisik Arya, kepada batu kristal yang tidak bisa menjawab. "Aku akan menjaganya — dan aku akan menceritakannya kepada siapa pun yang mau mendengar, supaya namamu tidak hilang lagi dari halaman mana pun. Aku janji."
 
 Ia mengulurkan tangannya dan menyentuh batu kristal itu. Di bawah telapak tangannya, permukaannya hangat — hangat seperti tangan, bukan seperti batu — dan untuk sesaat, Arya bisa bersumpah ia merasakan denyut di dalamnya, denyut yang menyerupai nadi orang yang baru saja beristirahat.
 

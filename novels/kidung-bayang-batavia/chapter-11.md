@@ -1,5 +1,5 @@
 ---
-title: "Bab 11: Jeritan Di Pelabuhan Tua"
+title: "Bab 11: Jeritan di Pelabuhan Tua"
 chapter: 11
 ---
 
@@ -33,7 +33,7 @@ Pelabuhan Sunda Kelapa telah berubah menjadi neraka dunia.
 
 Langit malam yang tadinya hanya diwarnai Gerhana Segara kini telah benar-benar merah pekat, seperti darah segar yang dituangkan ke atas kanvas hitam. Udara dipenuhi oleh jeritan yang tidak ada hentinya—jeritan yang memilukan hati, penuh keputusasaan, penuh duka yang tidak terkira. Jeritan itu bukan berasal dari manusia biasa.
 
-Ribuan arwah penasaran melayang di udara pelabuhan, tubuh tembus pandang mereka berkilauan samar dalam cahaya merah. Mereka bergerak tanpa arah, terseret oleh gravitasi gaib yang terpancar dari satu titik di tengah dermaga. Arya mengenali beberapa wajah di antara arwah-arwah itu—pedagang tua yang pernah memberinya roti saat ia masih bocah, seorang nelayan yang sering merapikan jala di sudut pelabuhan, bahkan wajah-wajah yang jauh lebih tua, mengenakan pakaian abad lampau, korban pertempuran laut zaman VOC yang tidak pernah mendapat pemakaman layak.
+Ribuan arwah penasaran melayang di udara pelabuhan, tubuh tembus pandang mereka berkilauan samar dalam cahaya merah. Mereka bergerak tanpa arah, terseret oleh gravitasi gaib yang terpancar dari satu titik di tengah dermaga. Di antara arwah-arwah itu ada wajah-wajah dari segala zaman — pedagang, nelayan, dan wajah-wajah yang jauh lebih tua, mengenakan pakaian abad lampau, korban pertempuran laut zaman VOC yang tidak pernah mendapat pemakaman layak.
 
 "Nyi!" Arya berteriak seraya merangkak menuju Nyi Sembrani yang tergeletak tak jauh darinya.
 
@@ -103,7 +103,7 @@ Ki Demang bahkan tidak menghindar.
 
 Ia hanya mengangkat cambuk tulang naganya dan menyabetkannya dengan kecepatan kilat.
 
-Sabetan cambuk itu menghantam dada Arya sebelum kerisnya sempat menyentuh Ki Demang. Duri-duri hitam menembus zirah cahaya Arya seperti menembus kertas, menusuk langsung ke tulang dadanya. Arya merasakan tulang rusuknya retak. Napasnya hilang seketika.
+Sabetan cambuk itu menghantam dada Arya sebelum kerisnya sempat menyentuh Ki Demang. Duri-duri hitam menembus sisa aura cahaya Arya seperti menembus kertas, menusuk langsung ke tulang dadanya. Arya merasakan tulang rusuknya retak. Napasnya hilang seketika.
 
 Tubuhnya terlempar deras ke belakang, melayang di udara, lalu menghantam tiang besi dermaga dengan kekuatan yang membuatnya patah menjadi dua. Arya tersungkur di tanah, memuntahkan darah segar yang menggenang di bawah wajahnya.
 

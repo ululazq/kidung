@@ -5,7 +5,7 @@ chapter: 2
 
 Kota Tua tidak pernah tidur, tapi malam itu ia tidur lebih awal dari biasanya.
 
-Arya berjalan menyusuri jalanan yang basah oleh hujan sore, melewati deretan toko yang sudah menurunkan terpalnya, melewati pedagang yang menggelar tikar di bawah lampu jalan dengan mata setengah tertutup. Ia baru beberapa hari di kota ini — sejak gudang-gudang tua itu mulai dipenuhi cerita tentang bayangan yang berjalan tanpa tubuhnya. Ia mencari Nyi Sembrani — nama yang tertulis dalam surat gurunya, dengan alamat sebuah museum tua di pusat kota — tapi setiap kali ia mendekat, ia berhenti.
+Arya berjalan menyusuri jalanan yang basah oleh hujan sore, melewati deretan toko yang sudah menurunkan terpalnya, melewati pedagang yang menggelar tikar di bawah lampu jalan dengan mata setengah tertutup. Ia baru tiba di kota ini siang tadi. Sore harinya, seorang pemuda penjaga malam menunjukkan jalannya menuju pelabuhan ketika ia tersesat di antara gudang-gudang tua; sejak itu gudang-gudang itu terasa dipenuhi cerita tentang bayangan yang berjalan tanpa tubuhnya. Ia mencari Nyi Sembrani — nama yang tertulis dalam surat gurunya, dengan alamat sebuah museum tua di pusat kota — tapi setiap kali ia mendekat, ia berhenti.
 
 Bukan karena takut.
 
@@ -75,7 +75,7 @@ Arya terhuyung mundur, menekan luka dengan telapak tangan. Darah mengalir di ant
 
 Wujud itu berhenti menyerang. Ia berdiri di tengah gudang, memiringkan kepalanya, dan untuk pertama kalinya dua titik hijau fosfor menyala di tempat matanya seharusnya berada.
 
-"Benih sudah tertanam," bisiknya. "Bawalah ia pulang. Rawatlah ia. Dan malam nanti, saat kau memasuki cermin, ia akan bangun."
+"Benih sudah tertanam," bisiknya. "Bawalah ia pulang. Rawatlah ia. Dan pada malam gerhana, saat kau memasuki cermin, ia akan bangun."
 
 "Apa maksudmu?" Arya mengangkat kerisnya — tapi tangannya gemetar, dan cahaya emas keris itu berkedip, nyaris padam.
 
@@ -101,7 +101,7 @@ Arya berjalan keluar, dan ia tidak melihat bayangannya sendiri di genangan mana 
 
 ---
 
-Ia keluar dari gudang dengan langkah sempoyongan. Luka di sisinya berdenyut, dan garis-garis hitam di tepinya tidak mau berhenti merambat. Ia menyobek lengan bajunya, membalut luka itu seadanya — dua lapis, diikat erat, sampai kainnya menyerap hitam — dan berjalan, tidak ke arah museum, tidak ke arah penginapan, tapi ke arah gang-gang gelap di belakang pelabuhan.
+Ia keluar dari gudang dengan langkah sempoyongan. Luka di sisinya berdenyut, dan garis-garis hitam di tepinya tidak mau berhenti merambat. Ia mengencangkan balutan dua lapis itu sampai kainnya menyerap hitam, lalu berjalan, tidak ke arah museum, tidak ke arah penginapan, tapi ke arah gang-gang gelap di belakang pelabuhan.
 
 Ia tidak mencari pertolongan.
 
@@ -125,7 +125,7 @@ Arya mengangkat kepalanya. Seorang perempuan tua berdiri di ujung gang — rambu
 
 Arya meraba dadanya. Surat itu tidak ada. Ia kehilangannya entah kapan — mungkin di pasar, mungkin di tengah kerumunan — dan ia tidak menyadarinya.
 
-"Aku tahu," kata Nyi Sembrani. "Aku sudah membaca surat itu kemarin — kau kehilangannya di pasar, dan seorang anak kecil mengembalikannya kepadaku. Aku mencari pemuda dengan keris itu sejak sore. Kau membuatku menunggu, Arya."
+"Aku tahu," kata Nyi Sembrani. "Aku sudah membaca surat itu sore tadi — kau kehilangannya di pasar, dan seorang anak kecil mengembalikannya kepadaku. Aku mencari pemuda dengan keris itu sejak sore. Kau membuatku menunggu, Arya."
 
 "Aku baru saja bertarung," bisik Arya. "Di gudang. Ada sesuatu di sana — setengah jadi, dari benang hitam — bilang bahwa ia menanam benih—"
 

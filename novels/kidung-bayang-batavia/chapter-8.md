@@ -1,5 +1,5 @@
 ---
-title: "Bab 8: Hujan Asam Di Sunda Kelapa"
+title: "Bab 8: Hujan Asam di Sunda Kelapa"
 chapter: 8
 ---
 
@@ -7,11 +7,11 @@ Hujan yang turun di Sunda Kelapa malam itu tidak seperti hujan mana pun yang per
 
 Tetesan airnya berwarna kehitaman, kental, dan mengeluarkan aroma menyengat yang membakar kulit. Hujan asam gaib yang dipanggil oleh mantra jahat Ki Demang Brata mulai mengikis kayu-kayu kapal tua dan meruntuhkan atap-atap bangunan bersejarah di sepanjang pelabuhan. Di genangan-genangan yang terbentuk di dermaga, permukaan airnya mendidih pelan, dan ikan-ikan kecil mengambang mati di permukaan muara.
 
-Arya mengusap darah yang mengalir dari pelipisnya. Pertempuran melawan Panglima Jiwa Kelam telah menguras separuh energinya, dan kini ia harus menghadapi ancaman lingkungan gaib yang diciptakan musuhnya. Di sekelilingnya, tanah batu mulai melepuh dan mengeluarkan kabut beracun yang sangat berbahaya jika terhirup oleh manusia biasa.
+Arya mengusap air hujan dari pelipisnya. Pertempuran melawan Panglima Jiwa Kelam telah menguras separuh energinya, dan kini ia harus menghadapi ancaman lingkungan gaib yang diciptakan musuhnya. Di sekelilingnya, tanah batu mulai melepuh dan mengeluarkan kabut beracun yang sangat berbahaya jika terhirup oleh manusia biasa.
 
 "Nyi! Kita harus mencari perlindungan!" seru Arya seraya melindungi kepalanya menggunakan jubahnya yang telah terlapisi energi kanuragan.
 
-Nyi Sembrani melompat turun dari atap gudang, hinggap dengan ringan di samping Arya. Wajahnya dipenuhi kecemasan saat melihat tetesan hujan asam mulai menembus benteng pertahanan gaib yang ia ciptakan. "Hujan ini bukan hujan biasa, Arya. Ini adalah Darah Segara yang telah tercemar oleh racun iblis. Jika terus dibiarkan, seluruh muara Ciliwung akan beracun dan membunuh semua makhluk hidup di sekitarnya."
+Nyi Sembrani, yang sudah turun dari atap gudang dan berdiri di samping Arya, menatap tetesan hujan asam yang mulai menembus benteng pertahanan gaib yang ia ciptakan. "Hujan ini bukan hujan biasa, Arya. Ini adalah Darah Segara yang telah tercemar oleh racun iblis. Jika terus dibiarkan, seluruh muara Ciliwung akan beracun dan membunuh semua makhluk hidup di sekitarnya."
 
 "Aku bisa merasakannya," kata Arya. Ia menoleh ke arah muara, di mana air sungai bertemu air laut — dan di mana, di balik kabut hitam, ia bisa melihat ratusan orang berkumpul di tepi jembatan, memandang air yang mendidih dengan wajah bingung dan takut. "Orang-orang itu. Mereka tidak tahu harus lari ke mana."
 
@@ -109,10 +109,10 @@ Nyi Sembrani menatapnya cukup lama. Lalu ia mengulurkan tangannya dan membantu A
 
 "Kau mirip gurumu," katanya pelan. "Terlalu berani untuk diselamatkan, dan terlalu keras kepala untuk dikalahkan. Mari kita lihat apakah keberanian itu cukup untuk membawamu sampai fajar."
 
-"Aku tidak perlu sampai fajar," kata Arya. Ia menatap ke arah laut, ke arah bulan yang tepinya semakin merah. "Aku hanya perlu sampai ke gerbang itu."
+"Aku tidak perlu sampai fajar," kata Arya. Ia menatap ke arah laut, ke arah bulan yang tepinya semakin merah. "Aku hanya perlu bertahan sampai puncak gerhana."
 
-Nyi Sembrani menatapnya. "Dan setelah gerbang itu?"
+Nyi Sembrani menatapnya. "Dan setelah puncak itu?"
 
-"Setelah gerbang itu," kata Arya, "kita lihat."
+"Setelah puncak itu," kata Arya, "kita lihat."
 
-Mereka berjalan meninggalkan pelabuhan, dan di belakang mereka, air muara yang jernih itu mengalir tenang — tidak tahu bahwa semalam ia hampir menjadi kuburan bagi semua yang meminumnya, dan tidak akan pernah tahu nama orang yang menyelamatkannya. Di tepi jembatan, perempuan muda yang tadi menurunkan embernya ke air hitam itu masih berdiri, memandangi air yang kini jernih, dengan ember kosong di tangan — dan Arya tahu, dengan perasaan yang sudah mulai ia kenali, bahwa besok pagi ia tidak akan mengingat apa-apa, dan bahwa itu lebih baik.
+Mereka berjalan meninggalkan pelabuhan, dan di belakang mereka, air muara yang jernih itu mengalir tenang — tidak tahu bahwa malam ini ia hampir menjadi kuburan bagi semua yang meminumnya, dan tidak akan pernah tahu nama orang yang menyelamatkannya. Di tepi jembatan, perempuan muda yang tadi menurunkan embernya ke air hitam itu masih berdiri, memandangi air yang kini jernih, dengan ember kosong di tangan — dan Arya tahu, dengan perasaan yang sudah mulai ia kenali, bahwa besok pagi ia tidak akan mengingat apa-apa, dan bahwa itu lebih baik.

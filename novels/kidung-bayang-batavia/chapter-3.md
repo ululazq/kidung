@@ -21,7 +21,7 @@ Nyi Sembrani menunjuk sembilan titik di peta itu. Sembilan titik itu tersebar di
 
 Arya menggeleng.
 
-"Nama Ki Demang Brata dihapus dari sejarah," kata Nyi Sembrani. "Dihapus dengan sengaja, oleh orang-orang yang tidak ingin namanya diingat. Ia adalah senopati Mataram — panglima perang — yang pada puncak kejayaannya menjual jiwanya demi keabadian. Sejak itu ia tidak bisa mati. Ia bisa dikalahkan, bisa dihancurkan, tapi tidak bisa mati. Dan selama ratusan tahun, ia mengumpulkan kekuatan di tempat yang tidak dijaga orang-orang yang menganggap dirinya menjaga dunia ini."
+"Nama Ki Demang Brata dihapus dari sejarah," kata Nyi Sembrani. "Dihapus dengan sengaja, oleh orang-orang yang tidak ingin namanya diingat. Ia adalah senopati Mataram — panglima perang — yang pada puncak kejayaannya menjual jiwanya demi keabadian. Sejak itu ia tidak bisa mati oleh waktu atau senjata biasa. Ia bisa dikalahkan, bisa dihancurkan wujudnya, tapi hanya bisa benar-benar berakhir bila ia sendiri berhenti. Dan selama ratusan tahun, ia mengumpulkan kekuatan di tempat yang tidak dijaga orang-orang yang menganggap dirinya menjaga dunia ini."
 
 "Kenapa?"
 
@@ -47,11 +47,17 @@ Ia merah. Merah tipis, seperti goresan darah di bawah kuku, tapi nyata — dan s
 
 "Kalau gerbangnya akan terbuka lebar," kata Arya pelan, "kenapa kita masih mencoba menutupnya?"
 
-"Karena ada dua cara gerbang itu terbuka." Nyi Sembrani akhirnya menoleh. "Terbuka dengan kunci, atau terbuka dengan paksa. Kalau ia terbuka dengan kunci — dengan Keris Kyai Sengkelat di tangan yang benar — kita bisa masuk dan keluar, dan kita bisa menutupnya lagi dari dalam. Kalau ia terbuka dengan paksa, di puncak gerhana... maka ia tidak akan pernah bisa ditutup lagi. Dan Sang Penguasa Ombak akan berjalan keluar dari dalamnya."
+"Karena ada dua cara gerbang itu terbuka." Nyi Sembrani akhirnya menoleh. "Terbuka dengan kunci, atau terbuka dengan paksa. Kalau ia terbuka dengan kunci — dengan Keris Kyai Sengkelat di tangan yang benar — ia hanya terbuka selama gerhana, lalu menutup lagi ketika gerhana berlalu. Kalau ia terbuka dengan paksa, di puncak gerhana... maka ia tidak akan pernah bisa ditutup lagi. Dan Sang Penguasa Ombak akan berjalan keluar dari dalamnya."
 
 "Dan Ki Demang?"
 
 "Ki Demang tidak akan membiarkan kita memegang kuncinya." Nyi Sembrani menarik napas. "Itulah sebabnya kita harus segera tiba di gerbang itu — sebelum gerhana memuncak, sementara gerbangnya masih bisa ditutup."
+
+"Satu nama lagi yang harus kau ingat," kata Nyi Sembrani. "Pak Raden Suprapto, arsiparis museum ini. Ia anggota terakhir Dewan Tujuh Pusaka yang kuketahui, penjaga Kitab Catatan Jagad Batavia. Kalau malam gerhana memisahkan kita, carilah dia."
+
+"Dan kalau aku berhadapan dengan pusaka Ki Demang?" tanya Arya.
+
+"Gurumu pernah mengajarkanmu bait Kidung Wahyu Kolosebo, bukan? Tembang penyelaras para wali. Ia bukan senjata untuk mengalahkan. Ingat baitnya, Arya. Suatu malam nanti kau mungkin harus menyelaraskan, bukan menghancurkan."
 
 ---
 
@@ -79,7 +85,7 @@ Nyi Sembrani diam cukup lama. Lalu ia menyalakan lilin itu kembali dan berkata, 
 
 Arya tidak bisa tidur.
 
-Ia berbaring di tikar di sudut ruang arsip, dengan Keris Kyai Sengkelat di sampingnya dan balutan di sisi tubuhnya yang berdenyut pelan. Keris itu berpendar lemah di kegelapan, cahaya emasnya naik turun seperti pernapasan — dan Arya, yang sudah seminggu membawanya, baru menyadari bahwa ia belum pernah sekali pun melihat keris ini dalam keadaan gelap seperti ini.
+Ia berbaring di tikar di sudut ruang arsip, dengan Keris Kyai Sengkelat di sampingnya dan balutan di sisi tubuhnya yang berdenyut pelan. Keris itu berpendar lemah di kegelapan, cahaya emasnya naik turun seperti pernapasan — dan Arya, yang sudah berhari-hari membawanya, baru menyadari bahwa ia belum pernah sekali pun melihat keris ini dalam keadaan gelap seperti ini.
 
 Di padepokan, keris itu selalu tersimpan di dalam peti kayu jati di kamar dalam, dan gurunya selalu menyalakan lampu sebelum membukanya. Sekarang Arya mengerti kenapa: keris ini tidak pernah berhenti bernapas, dan di dalam kegelapan, napasnya terlihat.
 
@@ -107,7 +113,7 @@ Arya merasakan dingin merambat di punggungnya.
 
 "Kalau begitu," katanya, "aku tidak akan kalah."
 
-"Bagus." Nyi Sembrani berbalik di tikarnya. "Itulah jawaban yang tepat. Dan besok, saat kita memasuki lorong itu, ingatlah jawaban itu. Karena di depan gerbang, Ki Demang akan mencoba membuatmu lupa."
+"Bagus." Nyi Sembrani berbalik di tikarnya. "Itulah jawaban yang tepat. Dan lusa malam, saat kita memasuki lorong itu, ingatlah jawaban itu. Karena di depan gerbang, Ki Demang akan mencoba membuatmu lupa."
 
 "Kenapa kau tidak takut?" tanya Arya.
 

@@ -1,11 +1,11 @@
 ---
-title: "Bab 13: Pedang Dan Resonansi"
+title: "Bab 13: Pedang dan Resonansi"
 chapter: 13
 ---
 
 Di atas udara Pelabuhan Sunda Kelapa, hujan tidak lagi jatuh lurus — ia berputar, terseret pusaran energi dua pusaka yang saling menolak. Arya yang kini berselimutkan aura cahaya keseimbangan jiwa melayang anggun di udara, menggenggam Keris Kyai Sengkelat yang telah bertransformasi menjadi Pedang Resonansi Suci.
 
-Di hadapannya, Ki Demang Brata yang telah terluka parah akibat sabetan presisi Arya meraung kesakitan. Tubuh raksasa bersisik hitamnya mulai retak, memancarkan garis-garis sinar keemasan dari dalam luka-lukanya. Namun, sang pengkhianat Mataram itu menolak untuk menyerah begitu saja. Dengan sisa-sisa energi hitamnya, Ki Demang memanggil pusaka kuno terakhir yang ia sembunyikan di dalam jantungnya: Pedang Bayang Segara.
+Di hadapannya, Ki Demang Brata yang telah terluka parah akibat sabetan presisi Arya meraung kesakitan. Tubuh raksasa bersisik hitamnya mulai retak, memancarkan garis-garis sinar putih perak dari dalam luka-lukanya. Namun, sang pengkhianat Mataram itu menolak untuk menyerah begitu saja. Dengan sisa-sisa energi hitamnya, Ki Demang memanggil pusaka kuno terakhir yang ia sembunyikan di dalam jantungnya: Pedang Bayang Segara.
 
 Sebuah pedang legam panjang berukirkan simbol-simbol kematian muncul di genggaman Ki Demang. Bilahnya bukan besi — ia terbuat dari kegelapan yang memadat, dan di permukaannya, wajah-wajah samar bergerak seperti ikan di dalam air yang keruh.
 
@@ -43,7 +43,7 @@ Ia menutup matanya.
 
 "Bahwa aku tidak lagi memeranginya." Arya membuka matanya. "Aku menerimanya. Dan kebencian yang diterima bukan lagi kebencian — ia adalah sejarah. Dan sejarah tidak bisa dihancurkan dengan pedang."
 
-Arya mulai melantunkan bait-bait Kidung Wahyu Kolosebo — tembang suci penyelaras yang diciptakan oleh para wali di tanah Jawa, tembang yang tidak mengalahkan musuh dengan kekuatan, melainkan dengan menyelaraskan frekuensi jiwa yang rusak kembali kepada harmoni.
+Arya mulai melantunkan bait-bait Kidung Wahyu Kolosebo — tembang suci penyelaras yang diciptakan oleh para wali di tanah Jawa, yang baitnya pernah diajarkan gurunya dan diingatkan Nyi Sembrani dua malam lalu. Tembang yang tidak mengalahkan musuh dengan kekuatan, melainkan dengan menyelaraskan frekuensi jiwa yang rusak kembali kepada harmoni.
 
 *"Datan kukara-kara, datan kena ing pati,"* lantun Arya. *(Tidak terusik, tidak tersentuh kematian.)*
 

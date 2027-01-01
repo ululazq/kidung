@@ -64,3 +64,143 @@ Semua temuan di atas sudah diputuskan dalam audit ini atas permintaan "perbaiki 
 - [x] Laporan ditulis ke `novels/kidung-bayang-batavia/continuity-report.md`
 - [x] 23 titik masalah diperbaiki di teks; keputusan sadar dicatat di bible
 - [x] `npm run build` sukses
+
+---
+
+## Audit 2027-01-01
+
+Tanggal: 2027-01-01
+Cakupan: bab 1–18 + `bible.md`, `outline.md`, `README.md`, `cover-prompt.md`
+Metode: baca penuh semua bab; audit kontinuitas, siapa-tahu-apa, timeline,
+istilah/nama, typo, fragmen asing, label meta; pindai mekanis (duplikasi
+kalimat ≥25 karakter, register dialog, nama vs kanon, panjang bab).
+Penulis menyetujui edit `.md` dan menyerahkan keputusan ke Alfia; penyesuaian
+mengikuti kerangka novel sendiri. **Alur besar tidak diubah.**
+
+### Keputusan kanon yang dikunci
+
+1. **Timeline** — Bab 1 sore H-8, serangan subuh H-7, tiba di Kota Tua siang
+   H-3; bab 2 malam H-3 (pemuda penjaga malam menolong sore H-3, kini ditanam
+   di bab 2; surat guru hilang dan kembali sore yang sama, bukan "kemarin");
+   bab 3 H-2 ("lusa malam" untuk lorong, bukan "besok"); bab 4 percobaan
+   Ajian kedua H-1 lalu malam gerhana H-0.
+2. **Gerbang satu pintu, dua mulut** — mulut darat di lorong bawah tanah,
+   mulut samudera berupa pusaran laut (bab 10). Dibuka dengan kunci, ia
+   menutup lagi ketika gerhana berlalu; Arya tidak pernah menutupnya manual
+   (bab 18 disesuaikan). Rencana "menutup dari dalam" di bab 3 diganti
+   mekanisme ini, konsisten dengan bab 5.
+3. **Kutukan ≠ racun benih** — kutukan Ki Ageng Bayang putus di bab 6;
+   racun benih pedang hitam tetap tinggal (bab 6 kini menyatakannya),
+   menyatu dengan Darah Segara di bab 8, ditahan Nyi di bab 16.
+4. **Ingatan kota** — serbuk Sirep habis di bab 9 dan hanya cukup untuk
+   saksi dermaga. Ingatan warga atas sisa malam dikaburkan resonansi,
+   runtuhnya punden, dan penutup Pak Raden (dijelaskan Nyi di bab 16).
+5. **Umur Nyi Sembrani** — jauh melampaui manusia biasa (mengenal Ki Demang
+   sebelum namanya dihapus, bab 13); angka tidak disebut. Sisa umur yang
+   diberikan di bab 12 membuatnya menua nyata.
+6. **Lima murid muda** — istilah baku untuk kelompok bab 17–18 (salah
+   satunya perempuan muda); "pemuda penjaga malam" khusus tokoh tanpa nama.
+   Adegan kedai kopi bab 17 kini denah + penegasan, bukan perkenalan ulang:
+   kelimanya sudah berlatih di padepokan sejak pembuka bab.
+7. **POV selalu Arya** — adegan yang hanya diketahui narator ditulis ulang
+   dari penglihatan/pengetahuan Arya (lilin bab 7, mimpi pemuda bab 9,
+   bayangan pantai bab 10, surat bab 17, tulisan kitab bab 18).
+8. **Register Arya aku/kau** — `saya/Anda` di bab 6 dan 12 diseragamkan;
+   `saya` tersisa hanya pada warga biasa (pemilik warung, bab 4).
+9. **Ki Demang tidak bisa mati oleh waktu/senjata biasa** (bab 3) — ia
+   berakhir karena berhenti (bab 13), bukan karena dibunuh.
+
+### Temuan yang diperbaiki
+
+- **Bab 1** — guru melempar keris ke Arya lalu "keris di tangannya masih
+  menyala"; diganti sisa tenaga terakhir di tangan kosong. "Malam itu/fajar
+  ini" untuk serangan subuh diselaraskan.
+- **Bab 2** — "baru beberapa hari di kota" → baru tiba siang tadi;
+  "malam nanti memasuki cermin" → malam gerhana; balutan luka ganda
+  (membalut dua kali) → mengencangkan balutan; surat "kemarin" → sore tadi.
+- **Bab 3** — ditanam nama Pak Raden Suprapto + Dewan Tujuh Pusaka dan
+  bait Kidung Wahyu Kolosebo (sebelumnya muncul tanpa plant di bab 13/15);
+  "seminggu membawa keris" → berhari-hari.
+- **Bab 4** — obor "dari sakunya" → dari tas kain; "pancer bumi di lorong"
+  dihapus (pancer bumi adalah simpang lima); beat selendang ganda dirapikan.
+- **Bab 5** — regresi lokasi: bab 4 berakhir di ruang gerbang, bab 5
+  mengulang perjalanan lorong dan kedatangan. Ditulis ulang sebagai
+  mengelilingi ruangan berpilar delapan. "Keris bukan kunci" vs "keris
+  sebagai kunci" → "bukan sekadar kunci, ia juga penjaga". "Besok kita
+  selesaikan" ke bayangan → "Malam ini" (cermin malam yang sama).
+- **Bab 6** — garis hitam "sudah tidak ada" bertabrakan dengan racun bab
+  7–8/16; kini memudar tapi denyut benih tetap. Penjelasan Nyi soal
+  "tiga malam sebelum kau tahu" diluruskan. "Nanti malam menghadapi Ki
+  Demang" → malam ini juga.
+- **Bab 7** — air hitam yang "sudah ditelan di dasar laut" disebut sebelum
+  penyelaman bab 8 (bocoran masa depan) dihapus. `Panglima Jiwa`/
+  `Sang Panglima Jiwa` → `Panglima Jiwa Kelam`/`Sang Panglima`.
+- **Bab 8** — Nyi melompat turun atap untuk kedua kalinya; darah pelipis
+  tanpa luka; tujuan "sampai ke gerbang" (sudah terbuka) → bertahan sampai
+  puncak gerhana; "semalam" → malam ini.
+- **Bab 9** — pembuka mengulang Arya naik dermaga + hujan yang sudah
+  berhenti; "terbang di atas dermaga" → melompat dari menara; mimpi laut
+  "belum pernah melihat laut" (penjaga malam pelabuhan) → laut hitam yang
+  mendidih; pemilik warung simpang lima tidak lagi tiba-tiba di dermaga.
+- **Bab 10** — bulan sabit → bulan purnama (gerhana bulan); portal laut
+  disatukan dengan gerbang bawah tanah; instruksi ganda soal ajaran/keris
+  dirapikan; bayangan tanpa tubuh kini sekilas dilihat Arya sebelum masuk
+  pusaran (tetap ambigu, tetap kail).
+- **Bab 11** — arwah pedagang yang memberi roti "saat Arya bocah" dihapus
+  (Arya baru tiba di kota); duri cambuk menembus "zirah cahaya" yang tidak
+  sedang aktif → sisa aura cahaya.
+- **Bab 12** — cahaya luka Ki Demang keemasan → putih perak (konsisten
+  bab 13); register saya/Anda diseragamkan.
+- **Bab 13** — Kidung kini merujuk plant bab 3; cahaya luka putih perak.
+- **Bab 14** — warga "tidak ingat apa pun" saat sedang menyaksikan →
+  tidak mengerti; janji ingatan diselaraskan dengan mekanisme bab 16.
+- **Bab 15** — Arya "mendengar nama Pak Raden tiga hari lalu" (tidak ada
+  di teks) → disebut Nyi dua malam lalu + pernah melihatnya bab 1; Nyi
+  "baru tiba" padahal menjaga lingkaran sejak bab 14; "Aku tidak tahu
+  namamu" → menyebut nama lengkapnya; "penyihir" → pelaku ritual.
+- **Bab 16** — keris "di atas batu kristal" vs tertancap di tanah bab 15
+  diluruskan; "pingsan di dasar laut" (tidak pernah pingsan) dihapus;
+  "besok pagi mereka bangun" padahal sudah pagi; pemuda bangun di pos jaga
+  → di bawah atap gudang tempat ia dibaringkan bab 9.
+- **Bab 17** — regresi kronologi padepokan/lima murid (sudah berlatih di
+  pembuka, lalu "ditemukan" lagi di kedai) dirapikan; Ki Demang "pernah
+  memegang keris" → pernah menghadapi; pundi tertinggal di meja lalu
+  terbawa → diambil Arya dan dibuka di luar kedai; jubah hitam (jubah
+  satu-satunya ditinggal di Ancol bab 10) dihapus.
+- **Bab 18** — "kau menutup gerbang itu" → membuka dengan kunci sehingga
+  menutup saat gerhana berlalu; dialog anak melambai yang terduplikasi
+  dihapus satu; kitab menulis "di bawah kata Jagad" (kata itu dari pesan,
+  bukan kitab) diluruskan; pemuda di alun-alun sekaligus api unggun →
+  pulang lebih dulu.
+- **Judul bab** — kapitalisasi kata tugas diseragamkan di frontmatter,
+  outline, dan README: *Bayangan dalam Cermin*, *Hujan Asam di Sunda
+  Kelapa*, *Jeritan di Pelabuhan Tua*, *Pedang dan Resonansi*, *Fajar di
+  Atas Ciliwung*.
+- **`cover-prompt.md`** — fragmen kanon yang dibatalkan (arsiparis
+  techwear, gamelan resonator) ditulis ulang mengikuti kanon berlaku:
+  Arya + Keris Kyai Sengkelat, Nyi Sembrani + selendang merah, Kota Tua,
+  Sunda Kelapa, bulan gerhana bertepi merah.
+- **`bible.md`** — sisa label lama dibersihkan ("14 bab", "hadir 14 dari
+  14", padepokan "diperkenalkan bab 13", sayap transformasi bab 11–12);
+  keputusan kanon audit ini dicatat di tabel terkait.
+
+### Sisa catatan (sengaja tidak diubah)
+
+- **Bayangan tanpa tubuh di pantai (bab 10)** tetap ambigu sebagai kail;
+  kini dilihat sekilas oleh Arya, identitasnya tidak ditetapkan.
+- **Kail sekuel** tetap terbuka: utusan Kerajaan Gaib Pantai Utara,
+  lima murid muda, "Bab kedua: Masih akan ditulis".
+- **Angka umur Nyi Sembrani** dan asal-usul pundi pusaka/surat naga laut
+  bab 17 tidak ditetapkan lebih jauh dari yang teks nyatakan.
+- Panjang bab setelah audit tetap dalam target 1.500–2.500 kata
+  (terpendek bab 9, terpanjang bab 6 — dihitung termasuk frontmatter).
+
+### Checklist audit 2027-01-01
+
+- [x] Semua bab 1–18 dibaca penuh, plus bible/outline/README/cover-prompt
+- [x] Kontinuitas, siapa-tahu-apa, timeline, istilah/nama, typo, fragmen
+      asing, dan label meta diperiksa
+- [x] Keputusan kanon dicatat di `bible.md`; alur besar tidak diubah
+- [ ] `npm run build` — tidak dijalankan pada audit ini (pekerjaan dilakukan
+      tanpa clone lokal, lewat GitHub API); verifikasi terbatas pada
+      pemeriksaan teks dan diff folder ini

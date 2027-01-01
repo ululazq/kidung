@@ -24,7 +24,7 @@ Arya, pewaris Keris Kyai Sengkelat, berdiri di jalan rencana itu bersama Nyi Sem
 
 Kisahnya dimulai delapan hari sebelum gerhana: gugurnya gurunya, Kyai Ageng Wiraguna, di padepokan yang terbakar; keris yang dititipkan; pertarungan melawan cikal bakal kegelapan di gudang pelabuhan; dan penjelasan Nyi Sembrani tentang ancaman yang sedang naik dari dasar laut. Lalu malam gerhana itu sendiri — pintu yang terbuka, cermin tempat kutukan dihadapi, pasukan jiwa kelam, hujan asam, puncak gerhana di Ancol, dan pertempuran dua wadah di udara di atas pelabuhan.
 
-Harganya bukan kemenangan yang dirayakan. Warga yang menyaksikan pertempuran ingatannya diputihkan; pahlawan malam itu tidak akan pernah dikenali siapa pun. Arya menerimanya — dan meneruskan warisan itu dengan melatih lima pemuda di Padepokan Bayang Jagad, sementara di utara, kekuatan baru mulai bergerak.
+Harganya bukan kemenangan yang dirayakan. Warga yang menyaksikan pertempuran ingatannya diputihkan; pahlawan malam itu tidak akan pernah dikenali siapa pun. Arya menerimanya — dan meneruskan warisan itu dengan melatih lima murid muda di Padepokan Bayang Jagad, sementara di utara, kekuatan baru mulai bergerak.
 
 ## Kondisi naskah
 
@@ -35,6 +35,8 @@ Harganya bukan kemenangan yang dirayakan. Warga yang menyaksikan pertempuran ing
 > - **Semua bab diperluas** ke 1.500–2.500 kata dengan adegan baru.
 > - **Kanon disatukan** (`Sang Penguasa Ombak`, nama, timeline) dan chekhov ditutup (luka sabetan, Ajian Gelap Ngampar, kondisi Nyi, Kitab Jagad).
 > - Kanon yang berlaku ada di `bible.md`; rencana dan catatan revisi di `outline.md`.
+>
+> **Audit ulang 2027-01-01** atas persetujuan penulis: kontinuitas/siapa-tahu-apa/timeline/istilah diperiksa lagi di 18 bab, kanon yang ambigu dikunci di `bible.md`, temuan dicatat jujur di `continuity-report.md`. Alur besar tidak diubah.
 
 ## Setting
 
@@ -42,7 +44,7 @@ Harganya bukan kemenangan yang dirayakan. Warga yang menyaksikan pertempuran ing
 - **Pelabuhan Sunda Kelapa** — arena utama. Dermaga kayu, gudang tua, kapal karam.
 - **Alam Kelam / Samudera Gaib** — dunia di balik Pintu Misteri Segara.
 - **Sungai Ciliwung** — penanda pergantian malam ke fajar di bab 16.
-- **Padepokan Bayang Jagad** — di utara kota; tempat Kitab Jagad disimpan dan lima pemuda dilatih.
+- **Padepokan Bayang Jagad** — di utara kota; tempat Kitab Jagad disimpan dan lima murid muda dilatih.
 
 ## Aturan dunia
 
@@ -68,16 +70,16 @@ Harganya bukan kemenangan yang dirayakan. Warga yang menyaksikan pertempuran ing
 3. [Nyi Sembrani](./chapter-3.md) — Ancaman Ki Demang dan Gerhana Segara dijelaskan; Ajian Gelap Ngampar gagal dikuasai.
 4. [Malam Gerhana](./chapter-4.md) — Kota terbalik; masuk lorong bawah tanah; pengintai dihadapi.
 5. [Pintu Misteri Segara](./chapter-5.md) — Ki Demang menghadang; keris ditancapkan; gerbang terbuka.
-6. [Bayangan Dalam Cermin](./chapter-6.md) — Arya menaklukkan kutukan darahnya dengan menerima, bukan membunuh.
+6. [Bayangan dalam Cermin](./chapter-6.md) — Arya menaklukkan kutukan darahnya dengan menerima, bukan membunuh.
 7. [Pasukan Jiwa Kelam](./chapter-7.md) — Panji Hitam dihancurkan, pasukan arwah musnah.
-8. [Hujan Asam Di Sunda Kelapa](./chapter-8.md) — Arya menyelam menetralkan batu mustika sumber racun.
+8. [Hujan Asam di Sunda Kelapa](./chapter-8.md) — Arya menyelam menetralkan batu mustika sumber racun.
 9. [Pemutihan Ingatan](./chapter-9.md) — Ingatan para saksi dihapus. Arya menerima jadi pahlawan tanpa nama.
-10. [Gerhana Segara Dimulai](./chapter-10.md) — Portal terbuka penuh; Perahu Naga Perak berangkat.
-11. [Jeritan Di Pelabuhan Tua](./chapter-11.md) — Arya terpancing amarah; keris tercemar; ia kalah telak.
+10. [Gerhana Segara Dimulai](./chapter-10.md) — Puncak gerhana; mulut samudera gerbang terbuka; Perahu Naga Perak berangkat.
+11. [Jeritan di Pelabuhan Tua](./chapter-11.md) — Arya terpancing amarah; keris tercemar; ia kalah telak.
 12. [Pertempuran Akhir Dua Wadah](./chapter-12.md) — Nyi Sembrani menahan dengan umurnya; Arya menemukan keseimbangan.
-13. [Pedang Dan Resonansi](./chapter-13.md) — Kidung Wahyu Kolosebo mengurai Pedang Bayang Segara.
+13. [Pedang dan Resonansi](./chapter-13.md) — Kidung Wahyu Kolosebo mengurai Pedang Bayang Segara.
 14. [Hancurnya Sembilan Kerayangan](./chapter-14.md) — Sembilan punden meledak; Arya jadi jembatan energi.
 15. [Pengorbanan Sang Arsiparis](./chapter-15.md) — Pak Raden menukar nyawanya untuk mengunci energi.
-16. [Fajar Di Atas Ciliwung](./chapter-16.md) — Malam berakhir. Kota bangun tanpa ingatan apa pun.
+16. [Fajar di Atas Ciliwung](./chapter-16.md) — Malam berakhir. Kota bangun tanpa ingatan apa pun.
 17. [Warisan Bayang-Bayang](./chapter-17.md) — Beberapa minggu kemudian; Padepokan Bayang Jagad; ancaman baru dari utara.
-18. [Kidung Abadi Batavia](./chapter-18.md) — Perayaan kota; restu leluhur; Arya menghilang ke bayangan.
+18. [Kidung Abadi Batavia](./chapter-18.md) — Perayaan kota; pesan leluhur; Arya pulang ke Padepokan Bayang Jagad.

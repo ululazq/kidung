@@ -99,7 +99,7 @@ Arya mendarat dengan lembut di samping Nyi Sembrani. Ia mengulurkan tangannya da
 
 "Kau... kau berhasil," bisik Nyi Sembrani. Suaranya sangat lemah. Matanya berkaca-kaca. "Kau akhirnya menemukan keseimbangan."
 
-Arya mengangguk. "Berkat Anda, Nyi. Berkat guru. Berkat semua yang telah mengajarkan saya."
+Arya mengangguk. "Berkat kau, Nyi. Berkat guru. Berkat semua yang telah mengajarkan aku."
 
 Ia membantu Nyi Sembrani berdiri, lalu melepaskan tangannya dengan lembut. Wanita tua itu mundur beberapa langkah, tubuhnya masih gemetar, tapi ia tersenyum—senyum penuh lega dan bangga.
 
@@ -109,7 +109,7 @@ Sang iblis bangkit dari reruntuhan gudang. Tubuhnya masih utuh, tapi ada luka sa
 
 "Mustahil!" teriak Ki Demang. "Kau hanya manusia biasa! Kau hanya wadah lemah yang dipilih kebetulan!"
 
-"Anda benar," jawab Arya tenang. Ia melangkah maju perlahan, pedang cahaya di tangannya berpendar stabil. "Saya hanya manusia biasa. Saya hanya wadah. Tapi saya memilih untuk mengisi wadah ini dengan keseimbangan, bukan kegelapan."
+"Kau benar," jawab Arya tenang. Ia melangkah maju perlahan, pedang cahaya di tangannya berpendar stabil. "Aku hanya manusia biasa. Aku hanya wadah. Tapi aku memilih untuk mengisi wadah ini dengan keseimbangan, bukan kegelapan."
 
 Ki Demang meraung sekali lagi. Ia mengerahkan seluruh kekuatan iblis samudera yang tersisa, mengubah tubuh raksasanya menjadi monster aura kehitaman yang siap menelan apa saja di hadapannya. Tanduk-tanduknya memanjang. Sayap hitam tumbuh dari punggungnya. Cakarnya memanjang menjadi pisau-pisau hitam yang menetes racun.
 
@@ -137,7 +137,7 @@ Arya melesat mengejarnya, lalu menebas sekali lagi — tebasan horizontal yang m
 
 Ki Demang terhenti di udara. Matanya terbelalak. Mulutnya terbuka dalam jeritan tanpa suara.
 
-Tubuh raksasanya mulai retak. Garis-garis sinar keemasan merembes keluar dari sela-sela sisiknya, seperti cahaya yang menembus dinding yang mulai runtuh. Asap hitam mengepul dari luka di dadanya.
+Tubuh raksasanya mulai retak. Garis-garis sinar putih perak merembes keluar dari sela-sela sisiknya, seperti cahaya yang menembus dinding yang mulai runtuh. Asap hitam mengepul dari luka di dadanya.
 
 Tapi ia tidak jatuh.
 

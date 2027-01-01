@@ -1,13 +1,13 @@
 ---
-title: "Bab 16: Fajar Di Atas Ciliwung"
+title: "Bab 16: Fajar di Atas Ciliwung"
 chapter: 16
 ---
 
 Hujan yang mengguyur Kota Tua Jakarta sepanjang malam perlahan-lahan mereda saat awan pekat di langit sebelah timur mulai menyibak. Garis-garis cahaya perak keemasan dari fajar pertama mulai merekah di atas permukaan Sungai Ciliwung, membawa kehangatan yang mengusir malam terkelam dalam sejarah Batavia.
 
-Arya berlutut di tanah yang telah tenang di tengah simpang lima Kota Tua. Di hadapannya, Kitab Catatan Jagad Batavia yang telah mengkristal menjadi batu abadi tersimpan rapi di bawah tumpukan Keris Kyai Sengkelat. Pengorbanan Pak Raden Suprapto telah berhasil mengunci seluruh sisa-sisa energi gaib musuh dan mengembalikan keseimbangan alam tanah Jawa.
+Arya berlutut di tanah yang telah tenang di tengah simpang lima Kota Tua. Di hadapannya, Kitab Catatan Jagad Batavia yang telah mengkristal menjadi batu abadi terkunci di atas Keris Kyai Sengkelat yang masih tertancap di retakan tanah. Pengorbanan Pak Raden Suprapto telah berhasil mengunci seluruh sisa-sisa energi gaib musuh dan mengembalikan keseimbangan alam tanah Jawa.
 
-Arya mengangkat kerisnya dari atas batu kristal itu. Bilahnya kini memancarkan pendaran cahaya yang sangat lembut dan tenang, tidak lagi bergejolak seperti sebelumnya. Senjata itu seolah telah menyatu secara sempurna dengan jiwa Arya, menjadi bagian tak terpisahkan dari sang pahlawan muda.
+Arya menggeser batu kristal itu dengan hati-hati, lalu mencabut kerisnya dari tanah. Bilahnya kini memancarkan pendaran cahaya yang sangat lembut dan tenang, tidak lagi bergejolak seperti sebelumnya. Senjata itu seolah telah menyatu secara sempurna dengan jiwa Arya, menjadi bagian tak terpisahkan dari sang pahlawan muda.
 
 "Aku tidak tahu harus membawanya ke mana," kata Arya, menatap batu kristal yang memancarkan cahaya emas pelan itu. "Ini satu-satunya yang tersisa dari Pak Raden."
 
@@ -45,7 +45,7 @@ Nyi Sembrani menoleh perlahan. Wajahnya tidak terkejut — dan Arya menyadari, d
 
 "Kau tahu."
 
-"Aku tahu sejak kau pingsan di dasar laut," kata Nyi Sembrani. "Aku tahu sejak aku melihat garis-garis hitam itu merambat di bawah kulitmu ketika kau mengangkat kerismu di muara. Aku tahu, Arya — dan aku menunggu kau mengatakannya sendiri."
+"Aku tahu sejak kau naik dari dasar laut," kata Nyi Sembrani. "Aku tahu sejak aku melihat garis-garis hitam itu merambat di bawah kulitmu di dermaga. Aku tahu, Arya — dan aku menunggu kau mengatakannya sendiri."
 
 "Kenapa kau tidak bertanya?"
 
@@ -75,9 +75,9 @@ Di jembatan kayu di atas Ciliwung, Arya berhenti. Seorang pedagang sayur melinta
 
 Arya memandangi mereka, dan untuk sesaat ia merasakan sesuatu yang aneh: bukan kesedihan, bukan juga kelegaan, melainkan keheranan — keheranan bahwa kota ini bisa begitu utuh, begitu biasa, begitu tidak tahu, padahal semalam ia berdiri di ambang kehancuran yang tidak akan pernah bisa mereka bayangkan.
 
-"Besok pagi," kata Arya pelan, "mereka akan bangun dan bertanya-tanya kenapa jalanan di depan museum berlubang. Kenapa kaca-kaca rumah mereka retak. Kenapa mereka bermimpi tentang laut sepanjang malam."
+"Pagi ini," kata Arya pelan, "mereka bangun dan bertanya-tanya kenapa jalanan di depan museum berlubang. Kenapa kaca-kaca rumah mereka retak. Kenapa mereka bermimpi tentang laut sepanjang malam."
 
-"Dan mereka tidak akan pernah tahu jawabannya," kata Nyi Sembrani.
+"Dan mereka tidak akan pernah tahu jawabannya," kata Nyi Sembrani. "Serbuk Sirep sudah habis di dermaga, Arya. Yang mengaburkan ingatan kota malam ini bukan ajian itu — melainkan resonansi, runtuhnya punden, dan penutup Pak Raden. Malam ini akan tersisa bagi mereka seperti mimpi yang tidak bisa diceritakan."
 
 "Dan aku harus menerimanya."
 
@@ -95,7 +95,7 @@ Arya tidak menjawab. Ia memandang sungai yang mengalir jernih di bawahnya, dan u
 
 Arya mengangguk. Ia mengencangkan kain yang membungkus batu kristal itu, menatap alur Sungai Ciliwung yang membentang luas hingga ke laut lepas, dan melangkah pergi bersama Nyi Sembrani — meninggalkan simpang lima yang sunyi, meninggalkan kota yang tidak pernah tahu namanya, menuju fajar baru di atas Ciliwung.
 
-Di sepanjang jalan, kota itu bangun di sekeliling mereka. Warung-warung mulai membuka terpalnya. Becak-becak mulai berjalan. Di sebuah pos jaga di dekat pelabuhan, seorang pemuda penjaga malam bangun dari kursinya, mengucek mata, dan memandangi obornya yang sudah padam dengan bingung — seolah-olah ada sesuatu yang seharusnya ia ingat, sesuatu yang penting, yang hilang dari ingatannya seperti mimpi yang memudar.
+Di sepanjang jalan, kota itu bangun di sekeliling mereka. Warung-warung mulai membuka terpalnya. Becak-becak mulai berjalan. Di bawah atap gudang dekat pelabuhan, tempat Arya membaringkannya semalam, seorang pemuda penjaga malam bangun, mengucek mata, dan memandangi obornya yang sudah padam dengan bingung — seolah-olah ada sesuatu yang seharusnya ia ingat, sesuatu yang penting, yang hilang dari ingatannya seperti mimpi yang memudar.
 
 Arya berhenti. Ia menatap pemuda itu dari seberang jalan.
 

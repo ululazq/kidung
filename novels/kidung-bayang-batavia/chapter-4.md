@@ -51,7 +51,7 @@ Pintu masuk lorong bawah tanah Batavia tersembunyi di balik gudang tua yang suda
 
 Pintu besi itu terbuka dengan derit panjang, dan dari dalamnya keluar udara yang dingin dan berbau laut — laut yang jauh lebih dalam daripada laut di permukaan.
 
-Nyi Sembrani menyalakan obor dari sakunya. Cahayanya kuning, kecil, dan di dinding-dinding lorong yang basah, bayangan mereka berjalan panjang di depan mereka.
+Nyi Sembrani menyalakan obor pendek dari tas kainnya. Cahayanya kuning, kecil, dan di dinding-dinding lorong yang basah, bayangan mereka berjalan panjang di depan mereka.
 
 "Arya." Nyi Sembrani berhenti di ambang pintu. "Ada satu hal yang belum kaukatakan padaku, dan kau tahu apa itu."
 
@@ -97,11 +97,11 @@ Arya mencabut Keris Kyai Sengkelat dan melompat ke depan. Tebasan pertamanya mem
 
 "Nyi! Mereka tidak mati!"
 
-"Bukan mati yang kita butuhkan!" Nyi Sembrani menghentakkan tongkatnya. Selendang merahnya terurai dari bahunya, memanjang secara gaib, dan melingkar membentuk dinding angin di antara mereka dan wujud-wujud itu. "Hancurkan mereka cukup lama untuk kita lewat! Pancer bumi di lorong ini menahan mereka — selama kita tidak berhenti, mereka tidak bisa menyatu kembali!"
+"Bukan mati yang kita butuhkan!" Nyi Sembrani menghentakkan tongkatnya. Selendang merahnya terurai dari bahunya, memanjang secara gaib, dan melingkar membentuk dinding angin di antara mereka dan wujud-wujud itu. "Hancurkan mereka cukup lama untuk kita lewat! Selama kita tidak berhenti, mereka tidak bisa menyatu kembali!"
 
 "Berapa lama mereka sudah menunggu di sini?" Arya mencabut kerisnya. "Bagaimana Ki Demang tahu kita akan lewat lorong ini?"
 
-"Karena lorong ini satu-satunya jalan menuju gerbang." Nyi Sembrani mengangkat tongkatnya, dan selendang merahnya mulai memanjang. "Ki Demang tidak perlu tahu kapan kita datang. Ia hanya perlu tahu bahwa kita pasti datang. Dan kita pasti datang."
+"Karena lorong ini satu-satunya jalan menuju gerbang." Nyi Sembrani mengangkat tongkatnya, menahan dinding angin itu tetap terbuka. "Ki Demang tidak perlu tahu kapan kita datang. Ia hanya perlu tahu bahwa kita pasti datang. Dan kita pasti datang."
 
 Arya menebas. Wujud kedua terurai. Wujud ketiga menerjang dari samping, dan Arya berputar — kerisnya menyambar, membelah benang-benangnya — lalu berlari mengejar Nyi Sembrani yang sudah melesat lebih dulu.
 

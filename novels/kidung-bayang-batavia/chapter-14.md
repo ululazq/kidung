@@ -19,7 +19,7 @@ Arya melihat ke arah sembilan pilar cahaya merah yang meledak bergantian di keja
 
 Satu. Dua. Tiga.
 
-Guncangan semakin dekat. Di jalanan, orang-orang berlarian keluar dari rumah mereka — orang-orang yang tidak ingat apa pun tentang malam ini, yang hanya tahu bahwa bumi di bawah kaki mereka sedang marah. Arya melihat seorang ibu berlari dengan anak di gendongannya, seorang pedagang yang meninggalkan gerobaknya, sekelompok orang yang berdiri di tengah jalan dan menatap langit yang berubah-ubah warna.
+Guncangan semakin dekat. Di jalanan, orang-orang berlarian keluar dari rumah mereka — orang-orang yang tidak mengerti apa pun tentang malam ini, yang hanya tahu bahwa bumi di bawah kaki mereka sedang marah. Arya melihat seorang ibu berlari dengan anak di gendongannya, seorang pedagang yang meninggalkan gerobaknya, sekelompok orang yang berdiri di tengah jalan dan menatap langit yang berubah-ubah warna.
 
 "Ke mana mereka akan lari?" Arya berteriak, mencoba mengalahkan deru guncangan. "Nyi, ke mana mereka bisa lari dari ini?"
 
@@ -63,7 +63,7 @@ Di belakangnya, Nyi Sembrani berdiri di tepi simpang lima, selendang merahnya te
 
 "Jangan biarkan mereka mendekat!" teriak Arya, dan suaranya tercekat oleh energi yang mengalir melalui tubuhnya. "Mereka tidak boleh—"
 
-"Mereka tidak akan mengingatnya." Nyi Sembrani menahan lingkaran itu. "Besok pagi, mereka tidak akan ingat apa-apa. Tapi malam ini, mereka tidak boleh terluka. Teruskan, Arya. Alirkan."
+"Mereka tidak akan mengingatnya seperti yang mereka lihat." Nyi Sembrani menahan lingkaran itu. "Besok pagi, malam ini hanya akan tersisa seperti mimpi. Tapi malam ini, mereka tidak boleh terluka. Teruskan, Arya. Alirkan."
 
 Gelombang energi mentah dari sembilan punden yang hancur tersedot masuk ke dalam Keris Kyai Sengkelat dan dialirkan secara aman menuju dasar laut lepas, menyelamatkan tanah Batavia dari ancaman kehancuran total.
 

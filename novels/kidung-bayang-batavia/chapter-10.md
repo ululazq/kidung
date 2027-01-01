@@ -5,11 +5,15 @@ chapter: 10
 
 Jam raksasa di menara Museum Fatahillah berdentang dua belas kali menembus tirai hujan. Suara dentangan itu terdengar begitu berat dan bergema jauh melampaui batas kota — dua belas dentang yang masing-masing terasa seperti pukulan di dada, menandakan tibanya puncak fenomena astronomi gaib yang sangat ditakuti: Gerhana Segara.
 
-Di atas langit Batavia, bulan sabit yang tadinya memancarkan cahaya perak perlahan-lahan tertutup oleh bayangan hitam melingkar yang melingkupi permukaannya. Tepi bulan memancarkan sinar merah darah yang memantul sempurna di atas permukaan air laut pelabuhan, menciptakan garis cahaya mistis yang menghubungkan daratan dengan samudera gaib — sebuah jembatan yang tidak bisa dilihat oleh mata manusia biasa, tapi bisa dirasakan oleh setiap orang yang masih terjaga malam itu, sebagai rasa dingin yang tidak berasal dari udara.
+Di atas langit Batavia, bulan purnama yang tadinya memancarkan cahaya perak perlahan-lahan tertutup oleh bayangan hitam melingkar yang melingkupi permukaannya. Tepi bulan memancarkan sinar merah darah yang memantul sempurna di atas permukaan air laut pelabuhan, menciptakan garis cahaya mistis yang menghubungkan daratan dengan samudera gaib — sebuah jembatan yang tidak bisa dilihat oleh mata manusia biasa, tapi bisa dirasakan oleh setiap orang yang masih terjaga malam itu, sebagai rasa dingin yang tidak berasal dari udara.
 
 Arya dan Nyi Sembrani kini berada di puncak bukit buatan di kawasan Ancol. Dari tempat yang tinggi ini, mereka dapat melihat dengan jelas bagaimana aura kegelapan menyelimuti seluruh garis pantai Jakarta. Gelombang ombak besar mulai bergulung tinggi, membawa hawa dingin ekstrem yang membekukan rumput dan pepohonan di sekitar mereka. Di bawah, di pantai, air surut dengan kecepatan yang tidak wajar — menjauh dari daratan, seperti laut yang sedang menarik napas panjang sebelum menyelam.
 
-"Gerhana Segara telah dimulai," pangkas Nyi Sembrani dengan raut wajah sangat serius. "Portal utama menuju Singgasana Laut Selatan telah terbuka lebar. Ki Demang Brata pasti sudah berada di dalam lorong dimensi untuk membangkitkan Sang Penguasa Ombak."
+"Gerhana Segara telah mencapai puncaknya," kata Nyi Sembrani dengan raut wajah sangat serius. "Pusaran itu adalah mulut samudera dari gerbang yang sama yang kita buka dengan kunci — jalan menuju Singgasana Laut Selatan kini terbuka lebar. Ki Demang Brata pasti sudah berada di dalam lorong dimensi untuk membangkitkan Sang Penguasa Ombak."
+
+"Jadi gerbang di bawah tanah dan pusaran ini satu pintu?" tanya Arya.
+
+"Satu pintu, dua mulut," jawab Nyi Sembrani. "Mulut darat di lorong itu, mulut samudera di sini. Karena kau membukanya dengan kunci, keduanya akan menutup lagi ketika gerhana berlalu — asal Sang Penguasa Ombak tidak sempat melewatinya."
 
 Arya meraba Keris Kyai Sengkelat. Senjata pusaka itu bergetar hebat di dalam sarungnya, seolah merespons gejolak energi gaib yang sangat besar dari arah laut. Pendaran cahaya emasnya meredup, terdesak oleh dominasi energi merah darah dari sang gerhana.
 
@@ -59,7 +63,7 @@ Arya berpikir. Tentang padepokan yang terbakar. Tentang guru yang cahaya kerisny
 
 "Simpan itu," kata Nyi Sembrani. "Di dalam lorong itu, ketika semuanya terasa nyata dan kau ingin mempercayainya, ingatlah hal itu. Bukan wajah gurumu. Ajarannya."
 
-"Kau harus lebih dari itu." Nyi Sembrani menaiki perahu itu dan mengulurkan tangannya. "Kau harus percaya pada satu hal yang tidak bisa ditiru oleh ilusi."
+Nyi Sembrani menaiki perahu itu dan mengulurkan tangannya. "Dan kau harus percaya pada satu hal yang tidak bisa ditiru oleh ilusi."
 
 "Apa itu?"
 
@@ -97,8 +101,6 @@ Dan di depan mereka, pusaran itu terbuka — bukan seperti air, tapi seperti pin
 
 Perahu Naga Perak melesat masuk.
 
-Di belakang mereka, di pantai yang ditinggalkan, rumput-rumput yang beku mulai mencair — dan di dalam kabut yang tersisa, untuk sesaat, sebuah bayangan tanpa tubuh berdiri memandang ke arah laut, menunggu.
+Sesaat sebelum pusaran menelan mereka, Arya menoleh ke pantai yang ditinggalkan. Di dalam kabut yang tersisa, untuk sesaat, ia mengira melihat sebuah bayangan tanpa tubuh berdiri memandang ke arah laut, menunggu.
 
-Bayangan itu tidak punya wajah. Tapi jika ia memilikinya, ia akan tersenyum — karena di atas pusaran itu, di dalam perahu kertas yang sudah tidak akan pernah kembali menjadi kertas, dua orang sedang menuju tempat yang sudah lama ia siapkan untuk mereka.
-
-Bayangan itu menunggu sampai perahu itu hilang dari pandangan. Lalu ia larut ke dalam kabut, dan pantai itu kembali sunyi — sunyi seperti pantai yang tidak pernah tahu bahwa sesuatu baru saja memulai perjalanan yang tidak akan bisa dihentikan.
+Bayangan itu tidak punya wajah. Lalu pusaran menutup di atas mereka, dan Arya tidak pernah tahu apakah bayangan itu nyata — atau ilusi pertama yang mencari celah.

@@ -9,7 +9,7 @@ Suara dentang lonceng Museum Fatahillah beradu merdu dengan gemericik air hujan 
 
 Arya berdiri diam di atas atap tertinggi benteng kuno, di luar jangkauan lampu-lampu perayaan.
 
-Di bawah, di tengah kerumunan, Arya melihatnya — pemuda penjaga malam itu, yang dulu menolongnya menemukan jalan ke pelabuhan, yang kini menjadi salah satu dari lima pemuda di Padepokan Bayang Jagad. Ia sedang menari di samping teman-temannya, tertawa dengan kepala yang terangkat, memegang obor kecil di tangan. Ia tidak tahu bahwa di atas sana ada orang yang pernah menyelamatkan nyawanya. Ia tidak tahu bahwa ia pernah melihat hal-hal yang tidak mungkin, dan bahwa ingatannya tentang hal-hal itu telah diambil.
+Di bawah, di tengah kerumunan, Arya melihatnya — pemuda penjaga malam itu, yang dulu menolongnya menemukan jalan ke pelabuhan, yang kini menjadi salah satu dari lima murid muda di Padepokan Bayang Jagad. Ia sedang menari di samping teman-temannya, tertawa dengan kepala yang terangkat, memegang obor kecil di tangan. Ia tidak tahu bahwa di atas sana ada orang yang pernah menyelamatkan nyawanya. Ia tidak tahu bahwa ia pernah melihat hal-hal yang tidak mungkin, dan bahwa ingatannya tentang hal-hal itu telah diambil.
 
 Ia hanya seorang pemuda yang sedang menikmati perayaan kota — dan Arya menyadari, dengan perasaan yang tidak bisa ia namakan, bahwa itulah yang mereka perjuangkan. Bukan agar orang-orang tahu. Agar orang-orang bisa tertawa tanpa tahu. Dari tempat ketinggian ini, ia menatap seluruh panorama Batavia yang bercahaya indah di malam hari. Di pinggangnya terikat rapi Keris Kyai Sengkelat yang kini tertidur tenang, menjaga aliran energi gaib bumi tetap stabil dan harmonis. Di sampingnya, Nyi Sembrani melipat kedua tangannya di dalam selendang, menikmati hembusan angin malam yang membawa aroma harum bunga melati gaib.
 
@@ -29,7 +29,7 @@ Nyi Sembrani menoleh. "Benarkah?"
 
 "Itu Kidung Abadi Batavia." Arya tersenyum — senyum yang pelan, yang tidak terlihat dari bawah. "Dan aku adalah salah satu dari sedikit orang yang tahu bahwa kidung itu tidak akan pernah ada jika bukan karena orang-orang yang tidak pernah disebut namanya."
 
-"Apakah kau menyesal?" tanya Nyi Sembrani. "Kau menyelamatkan kota ini, Arya. Kau mengalahkan Ki Demang, kau menutup gerbang itu, kau menahan energi sembilan punden. Dan tidak ada satu orang pun di bawah sana yang tahu bahwa kau ada. Apakah kau menyesal?"
+"Apakah kau menyesal?" tanya Nyi Sembrani. "Kau menyelamatkan kota ini, Arya. Kau membuat Ki Demang berhenti, kau membuka gerbang itu dengan kunci sehingga ia menutup lagi ketika gerhana berlalu, kau menahan energi sembilan punden. Dan tidak ada satu orang pun di bawah sana yang tahu bahwa kau ada. Apakah kau menyesal?"
 
 Arya memandang alun-alun yang penuh cahaya itu cukup lama sebelum menjawab.
 
@@ -86,23 +86,21 @@ Arya tertawa pelan. "Aku akan mengingat itu."
 
 "Mengingat apa?" Nyi Sembrani menoleh, dan di bawah cahaya bulan yang mulai bersih, wajah tuanya — wajah yang telah kehilangan begitu banyak dalam satu malam, yang telah menipis rambutnya dan menambah kerut di sudut matanya — tampak hampir damai.
 
-"Bahwa ada anak-anak yang bisa melambaikan tangan."
-
-"Bahwa ada seorang anak yang melambaikan tangan." Arya menatap alun-alun yang mulai sepi. "Mungkin itulah yang sebenarnya kita perjuangkan, Nyi. Bukan agar nama kita diingat. Tapi agar ada anak-anak yang bisa melambaikan tangan tanpa takut, di kota yang tidak pernah tahu siapa yang menjaganya."
+Arya menatap alun-alun yang mulai sepi. "Mungkin itulah yang sebenarnya kita perjuangkan, Nyi. Bukan agar nama kita diingat. Tapi agar ada anak-anak yang bisa melambaikan tangan tanpa takut, di kota yang tidak pernah tahu siapa yang menjaganya."
 
 ---
 
 Malam itu, dari atap benteng yang sunyi itu, Arya dan Nyi Sembrani menyaksikan perayaan sampai musik yang terakhir padam. Lalu mereka turun, dan berjalan menuju utara — pulang ke Padepokan Bayang Jagad, ke tempat yang kini mereka sebut rumah.
 
-Di utara kota, di Padepokan Bayang Jagad, Kitab Catatan Jagad yang telah menjadi batu kristal itu berdenyut pelan dalam cahaya dua lilin yang tidak pernah padam — dan di halaman terakhirnya, di bawah kata *Jagad*, perlahan-lahan muncul tulisan-tulisan baru, ditulis oleh tangan yang tidak terlihat:
+Sesampainya di utara kota, di Padepokan Bayang Jagad, Arya mendapati Kitab Catatan Jagad yang telah menjadi batu kristal itu berdenyut pelan dalam cahaya dua lilin yang tidak pernah padam — dan di halaman terakhirnya perlahan-lahan muncul tulisan-tulisan baru, ditulis oleh tangan yang tidak terlihat:
 
 *Bab pertama: Seorang pemuda datang membawa keris, dan kota yang tidak pernah tahu namanya.*
 
 *Bab kedua: Masih akan ditulis.*
 
-Di bawah tulisan itu, gambar naga laut dengan mata yang terbuka itu berkedip sekali — seperti mata yang menutup, dan kemudian terbuka kembali, menunggu cerita yang belum dimulai. Cerita itu tidak akan lagi ditulis oleh tangan yang tidak terlihat: ia akan ditulis oleh kelima pemuda itu, satu bab demi satu bab, di halaman yang sama.
+Di bawah tulisan itu, gambar naga laut dengan mata yang terbuka itu berkedip sekali — seperti mata yang menutup, dan kemudian terbuka kembali, menunggu cerita yang belum dimulai. Cerita itu tidak akan lagi ditulis oleh tangan yang tidak terlihat: ia akan ditulis oleh kelima murid muda itu, satu bab demi satu bab, di halaman yang sama.
 
-Di halaman padepokan, di bawah langit malam yang mulai cerah, lima pemuda duduk mengelilingi api unggun kecil. Salah satu dari mereka — pemuda penjaga malam yang dulu bermimpi tentang laut — sedang bercerita, dan yang lain mendengarkan dengan wajah yang penuh tanya. Ia tidak tahu bahwa cerita yang ia ceritakan adalah cerita tentang dirinya sendiri, yang ia dengar dari orang lain dan tidak bisa ia ingat. Ia hanya tahu bahwa ada cerita yang harus diceritakan.
+Di halaman padepokan, di bawah langit malam yang mulai cerah, lima murid muda duduk mengelilingi api unggun kecil. Salah satu dari mereka — pemuda penjaga malam yang dulu bermimpi tentang laut hitam, yang sudah pulang lebih dulu dari perayaan — sedang bercerita, dan yang lain mendengarkan dengan wajah yang penuh tanya. Ia tidak tahu bahwa cerita yang ia ceritakan adalah cerita tentang dirinya sendiri, yang ia dengar dari orang lain dan tidak bisa ia ingat. Ia hanya tahu bahwa ada cerita yang harus diceritakan.
 
 Di tepi halaman, di antara bayang-bayang pohon ketapang, Arya dan Nyi Sembrani berdiri, memandang ke arah api unggun itu.
 
@@ -110,7 +108,7 @@ Di tepi halaman, di antara bayang-bayang pohon ketapang, Arya dan Nyi Sembrani b
 
 "Ya." Arya tersenyum. "Dan kali ini, aku tidak akan menghapusnya."
 
-Arya menyaksikan kelima pemuda itu, dan ia tidak lagi merasa bahwa ia sedang menonton dari luar.
+Arya menyaksikan kelima murid muda itu, dan ia tidak lagi merasa bahwa ia sedang menonton dari luar.
 
 Ia sedang menjaga.
 

@@ -57,7 +57,7 @@ Kyai Ageng Wiraguna sudah berdiri di tengah halaman, menghadap ke arah datangnya
 
 "Aku tidak akan pergi meninggalkan Guru."
 
-Kyai Ageng menoleh. Untuk pertama kalinya malam itu, ada sesuatu di matanya yang bukan ketenangan — sesuatu yang menyerupai kesedihan.
+Kyai Ageng menoleh. Untuk pertama kalinya subuh itu, ada sesuatu di matanya yang bukan ketenangan — sesuatu yang menyerupai kesedihan.
 
 "Kau ingat apa yang kuajarkan padamu tentang cermin, Arya?"
 
@@ -67,7 +67,7 @@ Kyai Ageng menoleh. Untuk pertama kalinya malam itu, ada sesuatu di matanya yang
 
 Arya menggeleng.
 
-"Bahwa aku takut," kata sang guru pelan. "Bukan pada makhluk-makhluk ini. Tapi pada apa yang akan terjadi padamu jika kau tinggal. Ada kegelapan di dalam darahmu, Arya — warisan dari leluhurmu yang jauh. Aku sudah menahannya selama bertahun-tahun dengan membiarkanmu tumbuh di tanah yang tenang ini. Tapi malam ini tanah itu tidak akan tenang lagi."
+"Bahwa aku takut," kata sang guru pelan. "Bukan pada makhluk-makhluk ini. Tapi pada apa yang akan terjadi padamu jika kau tinggal. Ada kegelapan di dalam darahmu, Arya — warisan dari leluhurmu yang jauh. Aku sudah menahannya selama bertahun-tahun dengan membiarkanmu tumbuh di tanah yang tenang ini. Tapi fajar ini tanah itu tidak akan tenang lagi."
 
 Lima wujud hitam itu menyerbu.
 
@@ -95,7 +95,7 @@ Ia tidak berani menoleh.
 
 Tapi di tengah lereng, ketika kakinya hampir tersandung akar pohon, ia menoleh — hanya sekali — dan ia melihatnya.
 
-Di puncak bukit yang terbakar itu, di tengah lingkaran lima wujud hitam, Kyai Ageng Wiraguna masih berdiri. Keris di tangannya masih menyala — cahaya emas kecil di tengah kegelapan, seperti lilin yang menolak padam. Sang guru tidak berteriak lagi. Ia tidak memanggil lagi. Ia hanya berdiri, menghadap lima bayangan itu, dengan punggung yang lurus.
+Di puncak bukit yang terbakar itu, di tengah lingkaran lima wujud hitam, Kyai Ageng Wiraguna masih berdiri. Cahaya emas kecil masih menyala di sekeliling tangannya yang kosong — sisa tenaga terakhirnya, seperti lilin yang menolak padam. Sang guru tidak berteriak lagi. Ia tidak memanggil lagi. Ia hanya berdiri, menghadap lima bayangan itu, dengan punggung yang lurus.
 
 Lalu cahaya emas itu padam.
 

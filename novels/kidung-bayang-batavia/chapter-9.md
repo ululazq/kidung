@@ -3,7 +3,7 @@ title: "Bab 9: Pemutihan Ingatan"
 chapter: 9
 ---
 
-Setelah ledakan energi di dasar laut Sunda Kelapa berhenti, yang tersisa hanya suara hujan menghantam papan dermaga — dan kesunyian di bawahnya yang jauh lebih mencekam. Arya merayap naik ke dermaga kayu dengan tubuh yang sangat lemah dan bersimbah air laut. Di sampingnya, Nyi Sembrani berlutut, dengan cepat menyalurkan energi penyembuhan alami melalui telapak tangannya untuk memulihkan luka-luka bakar di kulit Arya.
+Setelah hujan asam berhenti, yang tersisa hanya suara sisa hujan menghantam papan dermaga — dan kesunyian di bawahnya yang jauh lebih mencekam. Arya duduk bersandar di dermaga kayu dengan tubuh yang sangat lemah dan bersimbah air laut. Di sampingnya, Nyi Sembrani berlutut, dengan cepat menyalurkan energi penyembuhan alami melalui telapak tangannya untuk memulihkan luka-luka bakar di kulit Arya.
 
 Tapi energi itu hanya menyentuh permukaan. Arya bisa merasakannya — di dalam dadanya, air hitam yang ia telan masih terbakar, dan di sisi tubuhnya, racun bayangan itu masih menjalar. Ia tidak mengatakannya. Ia sudah belajar bahwa ada luka yang lebih mudah ditanggung jika tidak disebutkan.
 
@@ -21,7 +21,7 @@ Di antara mereka, Arya mengenali seorang pemuda penjaga malam — yang tiga hari
 
 "Aku tidak membuat apa-apa." Arya mengucapkannya dengan tenang, dan ia benci dirinya sendiri karena suaranya bisa setenang itu.
 
-"Jangan bohong. Aku melihatmu." Pemuda itu melangkah maju, dan obornya menyorot wajah Arya. "Aku melihat cahaya emas itu keluar dari tanganmu. Aku melihatmu terbang di atas dermaga. Kau pikir aku gila?"
+"Jangan bohong. Aku melihatmu." Pemuda itu melangkah maju, dan obornya menyorot wajah Arya. "Aku melihat cahaya emas itu keluar dari tanganmu. Aku melihatmu melompat dari menara itu. Kau pikir aku gila?"
 
 "Tidak." Arya menatapnya. "Kau tidak gila."
 
@@ -61,7 +61,7 @@ Tapi ia tidak bisa. Itulah inti dari semuanya. Ia tidak bisa.
 
 "Seperti apa?"
 
-"Seperti orang yang bermimpi tentang laut sepanjang hidupnya, padahal belum pernah sekali pun melihat laut."
+"Seperti orang yang bermimpi tentang laut yang hitam dan mendidih sepanjang hidupnya, padahal laut yang ia kenal tidak pernah seperti itu."
 
 Arya menunduk.
 
@@ -73,7 +73,7 @@ Nyi Sembrani memandangi mangkuk kuningan itu. Di dalamnya, serbuk perak itu hany
 
 "Dan kalau suatu hari nanti kita butuh lagi?"
 
-"Maka kita harus mencari cara lain." Nyi Sembrani menatapnya lama. "Atau memastikan tidak ada yang perlu dilupakan lagi. Itulah pekerjaan kita, Arya — menjaga agar dunia gaib tidak pernah bocor cukup jauh sehingga manusia harus dilupakan untuk menyelamatkannya."
+"Maka kita harus mencari cara lain." Nyi Sembrani menatapnya lama. "Serbuk ini hanya cukup untuk saksi-saksi di dermaga ini, Arya. Ia tidak akan pernah cukup untuk satu kota. Karena itu batas itu harus dijaga sebelum bocor, bukan ditambal sesudahnya." "Atau memastikan tidak ada yang perlu dilupakan lagi. Itulah pekerjaan kita, Arya — menjaga agar dunia gaib tidak pernah bocor cukup jauh sehingga manusia harus dilupakan untuk menyelamatkannya."
 
 ---
 
@@ -95,7 +95,7 @@ Nyi Sembrani tidak berhenti melantun. Ia menundukkan kepalanya, dan serbuk perak
 
 Pemuda itu jatuh.
 
-Arya menangkapnya sebelum tubuhnya menyentuh papan dermaga. Ia membaringkannya dengan hati-hati, lalu — tanpa berkata apa-apa — ia mengangkat pemuda itu ke bahunya dan membawanya ke bawah atap gudang terdekat, menjauh dari hujan. Satu per satu, Arya memindahkan para saksi yang tertidur itu ke tempat yang kering: pemuda itu, perempuan muda yang tadi menurunkan embernya ke air hitam, pemilik warung yang tidak ingat mau pulang, dan belasan orang lain yang tidak pernah ia kenal namanya.
+Arya menangkapnya sebelum tubuhnya menyentuh papan dermaga. Ia membaringkannya dengan hati-hati, lalu — tanpa berkata apa-apa — ia mengangkat pemuda itu ke bahunya dan membawanya ke bawah atap gudang terdekat, menjauh dari hujan. Satu per satu, Arya memindahkan para saksi yang tertidur itu ke tempat yang kering: pemuda itu, perempuan muda yang tadi menurunkan embernya ke air hitam, dan belasan orang lain yang tidak pernah ia kenal namanya.
 
 Ia bekerja tanpa suara, dan Nyi Sembrani membiarkannya bekerja tanpa suara.
 
@@ -113,6 +113,4 @@ Arya mengangguk. Ia bangkit berdiri, menatap langit malam yang kini mulai dihias
 
 Arya mengencangkan ikatan keris di pinggangnya. Di dadanya, air hitam itu masih terbakar — dan di sisi tubuhnya, racun bayangan itu masih menjalar. Ia menekannya, menelan sakit, dan melangkah pergi bersama Nyi Sembrani, meninggalkan pelabuhan tua menuju takdir berikutnya yang telah menanti di kegelapan malam.
 
-Di belakang mereka, pemuda penjaga malam itu bergerak gelisah dalam tidurnya — dan dalam mimpinya, untuk pertama kalinya dalam hidupnya, ia melihat laut yang belum pernah ia kunjungi.
-
-Ia tidak akan pernah ingat bahwa laut itu bukan mimpi. Ia tidak akan pernah ingat bahwa ia pernah melihatnya — hitam, mendidih, penuh cahaya emas yang keluar dari tangan seorang pemuda yang tidak pernah menyebut namanya. Yang tersisa hanyalah perasaan itu, perasaan yang tidak bisa ia namakan, yang akan membawanya kembali ke tepi laut berulang kali selama bertahun-tahun, tanpa pernah tahu apa yang ia cari.
+Di belakang mereka, pemuda penjaga malam itu bergerak gelisah dalam tidurnya. Arya tidak tahu apa yang ia mimpikan. Ia hanya tahu, dari kata-kata Nyi Sembrani, bahwa yang tersisa mungkin hanya perasaan yang tidak bisa ia namakan — perasaan yang akan membawanya kembali ke tepi laut berulang kali selama bertahun-tahun, tanpa pernah tahu apa yang ia cari.

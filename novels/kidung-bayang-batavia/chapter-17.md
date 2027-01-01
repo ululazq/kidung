@@ -43,13 +43,13 @@ Nyi Sembrani masuk ke dalam kedai kopi, mengibaskan air hujan dari selendangnya 
 
 Arya menyesap kopinya perlahan. "Sudah kuduga mereka akan datang. Ki Demang bukan satu-satunya yang tahu tentang keris ini."
 
-"Bukan," jawab Nyi Sembrani. "Tapi ia adalah satu-satunya yang pernah memegang keris itu dan gagal. Sekarang cerita tentang kegagalannya menyebar — dan cerita itu membuat keris ini lebih berharga, dan lebih berbahaya. Ada kekuatan-kekuatan di utara yang selama ini hanya menonton. Sekarang mereka mulai bergerak."
+"Bukan," jawab Nyi Sembrani. "Tapi ia adalah satu-satunya yang pernah menghadapi keris itu dan gagal. Sekarang cerita tentang kegagalannya menyebar — dan cerita itu membuat keris ini lebih berharga, dan lebih berbahaya. Ada kekuatan-kekuatan di utara yang selama ini hanya menonton. Sekarang mereka mulai bergerak."
 
 "Biarkan mereka mencari, Nyi." Arya meletakkan cangkirnya. "Keris ini bukan lagi pusaka yang bisa diperebutkan dengan keserakahan. Senjata ini telah menyatu dengan takdir pelindung tanah ini."
 
 Nyi Sembrani tersenyum puas melihat kedewasaan Arya. Ia merogoh sesuatu dari balik selendangnya dan meletakkannya di atas meja — sebuah gulungan kertas kulit tua berstempel naga mas.
 
-"Ini adalah peta lokasi Padepokan Bayang Jagad yang baru," jelas Nyi Sembrani. "Tempat di mana kau akan melatih lima pemuda pilihan yang memiliki bakat kanuragan untuk menjadi benteng pertahanan Batavia di masa depan. Mereka sudah kutemukan, Arya. Lima pemuda — seorang anak penjaga malam yang tidak bisa melupakan mimpi tentang laut, seorang perempuan muda yang bisa mendengar bisikan peta-peta tua, dan tiga lainnya yang masih kau kenali sendiri."
+"Ini adalah denah Padepokan Bayang Jagad," jelas Nyi Sembrani. "Tempat di mana kau melatih lima murid muda pilihan yang memiliki bakat kanuragan untuk menjadi benteng pertahanan Batavia di masa depan. Mereka sudah kutemukan, Arya. Lima murid muda — pemuda penjaga malam yang tidak bisa melupakan mimpi tentang laut hitam itu, seorang perempuan muda yang bisa mendengar bisikan peta-peta tua, dan tiga lainnya yang kini berlatih di halaman itu."
 
 "Kenapa mereka?"
 
@@ -59,17 +59,17 @@ Arya mengambil gulungan peta tersebut dan membukanya. Di atasnya, digambar denga
 
 "Anak penjaga malam itu," kata Arya pelan. "Yang bermimpi tentang laut."
 
-"Dia." Nyi Sembrani mengangguk. "Ia tidak ingat apa pun tentang malam itu. Tapi setiap malam ia bermimpi tentang laut yang belum pernah ia kunjungi — dan setiap pagi ia bangun dengan perasaan bahwa ia kehilangan sesuatu yang penting. Ia mencari tanpa tahu apa yang ia cari. Itulah tanda terbaik, Arya. Ia tidak mencari kekuatan. Ia mencari jawaban."
+"Dia." Nyi Sembrani mengangguk. "Ia tidak ingat apa pun tentang malam itu. Tapi setiap malam ia bermimpi tentang laut hitam yang mendidih — laut yang tidak pernah ia lihat dalam keadaan terjaga — dan setiap pagi ia bangun dengan perasaan bahwa ia kehilangan sesuatu yang penting. Ia mencari tanpa tahu apa yang ia cari. Itulah tanda terbaik, Arya. Ia tidak mencari kekuatan. Ia mencari jawaban."
 
 Arya menggulung peta itu dan menyimpannya di dalam bajunya. Di luar kedai, hujan sore mulai reda, dan di antara celah awan, seberkas cahaya matahari jatuh ke jalanan yang basah.
 
-"Lima pemuda," ulang Arya pelan. "Dulu aku juga seperti mereka. Aku juga merasa ada sesuatu yang hilang — aku hanya tidak tahu apa. Guru menemukanku di sebuah desa di tepi pantai, dan ia tidak menjelaskan apa-apa. Ia hanya mengajarkanku jurus pertama, dan berkata bahwa suatu hari nanti aku akan mengerti kenapa aku dibawa ke padepokan itu."
+"Lima murid muda," ulang Arya pelan. "Dulu aku juga seperti mereka. Aku juga merasa ada sesuatu yang hilang — aku hanya tidak tahu apa. Guru menemukanku di sebuah desa di tepi pantai, dan ia tidak menjelaskan apa-apa. Ia hanya mengajarkanku jurus pertama, dan berkata bahwa suatu hari nanti aku akan mengerti kenapa aku dibawa ke padepokan itu."
 
 "Dan kau mengerti sekarang?"
 
-"Aku mengerti sekarang." Arya menatap Nyi Sembrani. "Ia membawaku ke padepokan itu bukan untuk mengajariku bertarung. Ia membawaku ke sana supaya aku punya tempat untuk pulang. Dan itulah yang harus kita berikan kepada lima pemuda itu, Nyi — bukan jurus, bukan ajian. Tempat untuk pulang."
+"Aku mengerti sekarang." Arya menatap Nyi Sembrani. "Ia membawaku ke padepokan itu bukan untuk mengajariku bertarung. Ia membawaku ke sana supaya aku punya tempat untuk pulang. Dan itulah yang harus kita berikan kepada lima murid muda itu, Nyi — bukan jurus, bukan ajian. Tempat untuk pulang."
 
-"Aku akan ke sana," katanya. "Besok."
+"Aku akan melatih mereka," katanya. "Mulai besok pagi, lebih sungguh-sungguh."
 
 "Aku tahu." Nyi Sembrani menyesap kopinya. "Dan aku akan menemanimu selama aku masih bisa."
 
@@ -89,7 +89,7 @@ Maka ia tidak berkata apa-apa. Ia hanya mengangguk — dan berjanji, di dalam ha
 
 Arya menatapnya. "Nyi, tentang umurmu—"
 
-"Kita sudah membahasnya." Nyi Sembrani meletakkan cangkirnya dengan bunyi pelan. "Aku masih punya cukup tahun untuk melihatmu melatih lima pemuda itu. Dan setelah itu, siapa yang tahu? Mungkin aku akan menulis catatan — seperti Pak Raden. Seorang arsiparis tua yang mencatat hal-hal yang terjadi di luar jendelanya."
+"Kita sudah membahasnya." Nyi Sembrani meletakkan cangkirnya dengan bunyi pelan. "Aku masih punya cukup tahun untuk melihatmu melatih lima murid muda itu. Dan setelah itu, siapa yang tahu? Mungkin aku akan menulis catatan — seperti Pak Raden. Seorang arsiparis tua yang mencatat hal-hal yang terjadi di luar jendelanya."
 
 "Kau akan menjadi arsiparis yang buruk," kata Arya. "Kau terlalu sering berada di luar jendela."
 
@@ -97,9 +97,9 @@ Nyi Sembrani tertawa — tawa yang pelan, tawa yang tidak sering keluar darinya 
 
 ---
 
-Arya bangkit dari duduknya, mengencangkan ikatan jubah hitamnya, dan melangkah keluar dari kedai kopi menuju hujan sore yang menyejukkan. Bayangan tubuhnya membentang panjang di atas jalanan batu Kota Tua, menjadi lambang warisan bayang-bayang yang siap menjaga kedamaian Batavia selamanya.
+Arya bangkit dari duduknya, mengambil pundi-pundi kain itu dari meja, dan melangkah keluar dari kedai kopi menuju hujan sore yang menyejukkan. Bayangan tubuhnya membentang panjang di atas jalanan batu Kota Tua, menjadi lambang warisan bayang-bayang yang siap menjaga kedamaian Batavia selamanya.
 
-Di dalam kedai, di atas meja yang ia tinggalkan, pundi-pundi kain itu masih terbuka — dan di dalamnya, di antara pusaka-pusaka kecil peninggalan dua orang yang sudah tidak ada, terselip selembar kertas tua yang sudah menguning. Di kertas itu, ditulis dengan tangan yang sudah lama tidak menulis:
+Di luar kedai, di bawah atap empernya, Arya membuka pundi-pundi kain itu sekali lagi — dan di dalamnya, di antara pusaka-pusaka kecil peninggalan dua orang yang sudah tidak ada, terselip selembar kertas tua yang sudah menguning. Di kertas itu, ditulis dengan tangan yang sudah lama tidak menulis:
 
 *Kepada pemuda yang membawa keris itu — kau tidak akan pernah membaca ini. Tapi ketahuilah: halaman kosong itu bukan untuk nama. Ia untuk cerita. Dan ceritamu baru saja dimulai.*
 
@@ -107,6 +107,6 @@ Tidak ada tanda tangan. Tidak ada nama.
 
 Tapi di bawah tulisan itu, ada sebuah gambar kecil yang digambar dengan hati-hati: seekor naga laut, dengan mata yang terbuka.
 
-Di luar kedai, hujan sudah berhenti. Arya berjalan menyusuri jalanan yang basah, dan di belakangnya, di dalam pundi-pundi kain yang ia bawa, surat tanpa nama itu berbaring di antara pusaka-pusaka kecil — tidak tahu bahwa ia akan dibaca ulang ribuan kali di malam-malam sepi, oleh orang yang tidak pernah bisa menjawabnya.
+Di luar kedai, hujan sudah berhenti. Arya berjalan menyusuri jalanan yang basah, membawa pundi-pundi kain itu — dan di dalamnya, surat tanpa nama itu berbaring di antara pusaka-pusaka kecil. Arya tahu ia akan membacanya ulang di malam-malam sepi, meski ia tidak akan pernah bisa menjawabnya.
 
 Dan di langit di atas Kota Tua, di antara awan yang mulai membuka, bulan terbit — utuh, putih, tanpa tepi merah — dan Arya memandangnya, dan untuk pertama kalinya sejak malam gerhana, ia tidak merasa bahwa bulan itu sedang menatap balik.

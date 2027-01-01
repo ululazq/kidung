@@ -3,23 +3,23 @@ title: "Bab 5: Pintu Misteri Segara"
 chapter: 5
 ---
 
-Air hujan merembes dari sela-sela bata Batavia dan menetes ke tengkuk Arya, satu-satu, seperti hitungan mundur. Di lorong bawah tanah ini suara kota di atas sudah hilang sama sekali. Arya berjalan perlahan. Langkah kakinya gontai, menahan rasa sakit luar biasa dari luka sabetan di sisi tubuhnya — luka yang ia sembunyikan dari Nyi Sembrani sejak tiga malam lalu, luka yang sekarang terasa seperti ada sesuatu yang hidup di dalamnya, menunggu.
+Air hujan merembes dari sela-sela bata Batavia dan menetes ke tengkuk Arya, satu-satu, seperti hitungan mundur. Di ruangan berpilar delapan ini suara kota di atas sudah hilang sama sekali. Arya berjalan perlahan mengelilingi gerbang itu. Langkah kakinya gontai, menahan rasa sakit luar biasa dari luka sabetan di sisi tubuhnya — luka yang ia sembunyikan dari Nyi Sembrani sejak tiga malam lalu, luka yang sekarang terasa seperti ada sesuatu yang hidup di dalamnya, menunggu.
 
 Di sampingnya, Nyi Sembrani berjalan legap. Matanya yang tajam bagai mata elang menyapu setiap sudut ruangan yang remang-remang, dan tongkat kayunya mengetuk lantai batu dengan irama yang tidak pernah berubah — irama orang yang sudah menghitung langkahnya sejak lama.
 
-"Kita sudah hampir sampai, Arya," bisik Nyi Sembrani dengan suara serak namun penuh wibawa. "Pintu Misteri Segara tidak akan terbuka lama. Jika gerhana laut berlalu sebelum kita menyeberang, jiwa-jiwa yang terperangkap di Alam Kelam akan selamanya menjadi budak Sang Penguasa Ombak."
+"Kita sudah sampai, Arya," bisik Nyi Sembrani dengan suara serak namun penuh wibawa. "Pintu Misteri Segara harus dibuka dengan kunci sebelum puncak gerhana. Jika ia terbuka dengan paksa, ia tidak akan pernah menutup lagi — dan Sang Penguasa Ombak akan berjalan keluar darinya."
 
-Arya mengangguk perlahan. Tangan kanannya memegang erat Keris Kyai Sengkelat yang memancarkan pendar cahaya keemasan. Pendaran itu menjadi satu-satunya penerang di dalam lorong bawah tanah Batavia yang dingin dan lembap. Suara gemericik air laut yang bocor dari sela-sela dinding batu bata kuno terdengar kian memburu, seolah menyanyikan simfoni kematian bagi siapa saja yang berani melangkah lebih jauh.
+Arya mengangguk perlahan. Tangan kanannya memegang erat Keris Kyai Sengkelat yang memancarkan pendar cahaya keemasan. Pendaran itu menjadi satu-satunya penerang di ruangan bawah tanah Batavia yang dingin dan lembap ini, selain cahaya biru samar dari gerbang. Suara gemericik air laut yang bocor dari sela-sela dinding batu bata kuno terdengar kian memburu, seolah menyanyikan simfoni kematian bagi siapa saja yang berani melangkah lebih jauh.
 
 "Semakin dekat kita ke gerbang," kata Arya, "semakin kuat keris ini berdenyut. Seperti ia mengenali sesuatu di depan sana."
 
-"Karena ia mengenalinya." Nyi Sembrani tidak menoleh. "Keris Kyai Sengkelat dan Pintu Misteri Segara diciptakan pada zaman yang sama, oleh tangan yang sama. Keris ini bukan kunci, Arya. Ia adalah penjaga. Ia tahu kapan pintu harus dibuka, dan kapan harus dikunci."
+"Karena ia mengenalinya." Nyi Sembrani tidak menoleh. "Keris Kyai Sengkelat dan Pintu Misteri Segara diciptakan pada zaman yang sama, oleh tangan yang sama. Keris ini bukan sekadar kunci, Arya. Ia juga penjaga. Ia tahu kapan pintu harus dibuka, dan kapan harus dikunci."
 
 "Lalu kenapa Ki Demang menginginkannya?"
 
 "Karena penjaga yang jatuh ke tangan yang salah," jawab Nyi Sembrani, "berubah menjadi pengkhianat."
 
-Mereka berjalan dalam diam melewati dua belokan terakhir. Di salah satu dinding, di antara coretan naga laut yang semakin besar, Arya melihat ukiran-ukiran lain yang lebih tua — gambar-gambar orang yang sedang membangun, mengangkut batu, menggali tanah.
+Mereka berjalan dalam diam melewati dua pilar terakhir. Di salah satu dinding, di antara coretan naga laut yang semakin besar, Arya melihat ukiran-ukiran lain yang lebih tua — gambar-gambar orang yang sedang membangun, mengangkut batu, menggali tanah.
 
 "Siapa yang membangun lorong ini?" tanyanya.
 
@@ -35,13 +35,13 @@ Arya merasakan keris di tangannya berdenyut — denyut yang hangat, seperti peng
 
 "Maka gerbang ini akan terbuka untuk Ki Demang," jawab Nyi Sembrani pelan, "dan tidak akan ada yang bisa menutupnya lagi."
 
-Mereka berjalan dalam diam. Dua belokan terakhir itu terasa lebih panjang dari sebelumnya — di dinding lorong, coretan naga laut yang sama seperti di bagian atas mulai muncul lagi, semakin besar, semakin hidup, dan kali ini mata-mata mereka terbuka, mengikuti gerakan dua orang yang lewat di bawahnya.
+Mereka berjalan dalam diam. Langkah mengelilingi ruangan itu terasa lebih panjang dari sebelumnya — di dinding, coretan naga laut yang sama seperti di lorong mulai muncul lagi, semakin besar, semakin hidup, dan kali ini mata-mata mereka terbuka, mengikuti gerakan dua orang yang lewat di bawahnya.
 
-Kemudian lorong itu berakhir.
+Kemudian mereka berhenti.
 
 ---
 
-Mereka berdiri di ambang sebuah ruangan melingkar bertiangkan delapan pilar batu hitam. Lantainya dari batu yang dipoles hingga berkilau meskipun berdebu, dan udara di dalamnya berdiri diam — tidak ada angin, tidak ada suara, seolah ruangan ini berada di luar dunia yang bernapas.
+Mereka berdiri di tengah ruangan melingkar bertiangkan delapan pilar batu hitam itu. Lantainya dari batu yang dipoles hingga berkilau meskipun berdebu, dan udara di dalamnya berdiri diam — tidak ada angin, tidak ada suara, seolah ruangan ini berada di luar dunia yang bernapas.
 
 Di tengah ruangan itu berdiri sebuah gerbang raksasa dari kayu jati tua, dilapisi ukiran naga laut yang saling menjalin dari lantai sampai langit-langit. Setiap sisiknya diukir dengan presisi yang tidak mungkin dibuat oleh tangan manusia biasa, dan di antara sisik-sisik itu, tersembunyi aksara-aksara kuno yang berdenyut pelan dengan cahaya biru samudera — seperti jantung yang menunggu.
 
@@ -89,7 +89,7 @@ Keris Kyai Sengkelat berdenyut di tangannya. Cahaya emasnya menyala terang — l
 
 Di sudut matanya, ia melihat bayangannya sendiri di pilar batu terdekat. Bayangan itu berdiri dengan tangan terulur — bukan untuk menahannya, tapi untuk membantunya — dan untuk sesaat, di antara Arya dan bayangannya sendiri, ada sesuatu yang menyerupai kesepakatan.
 
-"Besok," bisik Arya, dan ia tidak tahu kepada siapa ia berbisik. "Besok kita selesaikan ini."
+"Malam ini," bisik Arya, dan ia tidak tahu kepada siapa ia berbisik. "Malam ini kita selesaikan ini."
 
 Bayangan itu menurunkan tangannya.
 

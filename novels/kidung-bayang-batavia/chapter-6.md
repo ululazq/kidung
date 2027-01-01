@@ -1,5 +1,5 @@
 ---
-title: "Bab 6: Bayangan Dalam Cermin"
+title: "Bab 6: Bayangan dalam Cermin"
 chapter: 6
 ---
 
@@ -15,11 +15,11 @@ Luka sabetan itu memanjang dari tulang rusuk bawah sampai ke pinggang. Tepinya t
 
 "Ini bukan luka pedang biasa." Suara Nyi Sembrani datar. "Siapa yang menyabetmu di gudang pelabuhan itu, Arya?"
 
-"Saya tidak melihat wajahnya. Gelap." Arya menghindari tatapan wanita tua itu. "Bilahnya hitam. Ia berbicara seperti sesuatu yang belum selesai dilahirkan."
+"Aku tidak melihat wajahnya. Gelap." Arya menghindari tatapan wanita tua itu. "Bilahnya hitam. Ia berbicara seperti sesuatu yang belum selesai dilahirkan."
 
 "Dan kau tidak menceritakannya padaku selama tiga hari."
 
-"Lukanya menutup sendiri. Saya kira—"
+"Lukanya menutup sendiri. Aku kira—"
 
 "Luka ini tidak menutup." Nyi Sembrani menekan telapak tangannya ke atas garis hitam itu. Cahaya hangat merembes dari sela jarinya, dan Arya menahan napas saat rasa panas menjalar ke dalam dagingnya. "Ia hanya menunggu. Racun bayangan tidak menyembuhkan diri, ia bersembunyi. Dan malam ini, saat kau memasuki alam cermin, ia akan bangun."
 
@@ -51,7 +51,7 @@ Tawa di dalam kepalanya terdengar sampai ke tulang belakangnya.
 
 Nyi Sembrani meletakkan sebuah bejana perunggu berisi air kembang setaman di lantai batu, tepat di antara Arya dan cermin. Wajah wanita tua itu pucat. Ia menaburkan segenggam bunga melati ke permukaan air, lalu merapalkan sesuatu dengan suara yang terlalu pelan untuk didengar.
 
-"Nyi." Arya tidak mengalihkan pandangannya dari cermin. "Jika saya gagal malam ini, apa yang terjadi?"
+"Nyi." Arya tidak mengalihkan pandangannya dari cermin. "Jika aku gagal malam ini, apa yang terjadi?"
 
 Nyi Sembrani berhenti merapal.
 
@@ -61,11 +61,11 @@ Nyi Sembrani berhenti merapal.
 
 "Kalau kau gagal, yang keluar dari ruangan ini bukan kau." Ia bangkit dan menghadap Arya. "Tubuhmu akan berjalan keluar. Ia akan bicara dengan suaramu. Dan pagi nanti ia akan berdiri di sisi Ki Demang Brata di pelabuhan itu, memegang keris yang sama."
 
-Arya menelan ludah. "Lalu apa yang harus saya lakukan?"
+Arya menelan ludah. "Lalu apa yang harus aku lakukan?"
 
 "Ingat pesan gurumu." Nyi Sembrani menatapnya lekat. "Cermin hanya memantulkan ilusi. Kekuatan Ki Ageng Bayang tidak berasal dari pedangnya. Ia berasal dari keraguan dan rasa bersalah yang masih kau simpan. Kau harus memaafkan dirimu atas kematian ayahmu sebelum kau bertarung melawan wujud itu."
 
-"Saya sudah memaafkan diri saya."
+"Aku sudah memaafkan diriku."
 
 Nyi Sembrani menghela napas panjang — helaan yang sama yang selalu mendahului kabar buruk.
 
@@ -105,11 +105,11 @@ Untuk pertama kalinya bayangan itu terlambat menangkis. Bilah keris menyerempet 
 
 Arya merasakan panas terbakar di lengannya sendiri, tepat di tempat yang sama.
 
-Ia menggeretakkan gigi. "Nyi, setiap kali saya melukainya—"
+Ia menggeretakkan gigi. "Nyi, setiap kali aku melukainya—"
 
 "Aku tahu." Suara Nyi Sembrani tercekat. "Berhenti melukainya."
 
-"Lalu bagaimana saya mengalahkannya?"
+"Lalu bagaimana aku mengalahkannya?"
 
 Bayangan itu tidak memberinya waktu untuk mendengar jawaban.
 
@@ -143,7 +143,7 @@ Bukan wajah bayangan itu. Wajahnya sendiri. Basah, pucat, ketakutan.
 
 Wajah anak berusia sepuluh tahun yang bersembunyi di bawah lantai kayu sementara ayahnya berteriak di atasnya.
 
-*"Ayah,"* pikirnya, dan untuk pertama kalinya dalam belasan tahun, ia membiarkan pikiran itu selesai. *"Saya tidak keluar. Saya mendengar semuanya dan saya tidak keluar."*
+*"Ayah,"* pikirnya, dan untuk pertama kalinya dalam belasan tahun, ia membiarkan pikiran itu selesai. *"Aku tidak keluar. Aku mendengar semuanya dan aku tidak keluar."*
 
 Bayangan itu berdiri di atasnya, mengangkat pedang hitamnya tinggi-tinggi.
 
@@ -191,17 +191,17 @@ Cermin tua di hadapan mereka retak seribu dengan satu bunyi tajam yang memenuhi 
 
 Arya berlutut mengambil kerisnya. Ia melihat ke sisi tubuhnya.
 
-Garis-garis hitam itu sudah tidak ada. Yang tersisa hanya bekas luka pucat.
+Garis-garis hitam itu sudah memudar jauh. Yang tersisa bekas luka pucat — dan, di bawahnya, denyut hitam kecil yang masih berdetak pelan. Kutukannya putus, Arya tahu, tapi racun benih dari pedang hitam itu belum pergi.
 
-"Nyi." Arya berdiri dan berbalik. "Pedang yang menyabet saya di gudang itu — bilah yang sama dengan yang dipegang bayangan tadi. Dan ia sudah tahu nama saya."
+"Nyi." Arya berdiri dan berbalik. "Pedang yang menyabetku di gudang itu — bilah yang sama dengan yang dipegang bayangan tadi. Dan ia sudah tahu namaku."
 
 Nyi Sembrani menatap serpihan cermin di lantai. Wajahnya tidak lega sama sekali.
 
-"Aku tahu," katanya pelan. "Ki Demang sudah tahu tentang kutukanmu tiga malam sebelum kau tahu bahwa ia sudah kembali. Ia mengirim seseorang untuk menanamkan luka itu — bukan untuk membunuhmu, tapi untuk menanamkan benih. Supaya ketika kau memasuki alam cermin malam ini, bayanganmu akan datang dengan senjata."
+"Aku tahu," katanya pelan. "Ki Demang sudah tahu tentang kutukanmu sebelum kau tahu bahwa ia sudah kembali. Ia mengirim cikal bakalnya untuk menanamkan luka itu — bukan untuk membunuhmu, tapi untuk menanamkan benih. Supaya ketika kau memasuki alam cermin malam ini, bayanganmu akan datang dengan senjata. Racun benih itu masih ada di tubuhmu, Arya, meski kutukannya sudah putus."
 
-"Kenapa Nyi tidak memberitahu saya?"
+"Kenapa Nyi tidak memberitahuku?"
 
-"Karena jika aku memberitahumu, kau akan takut. Dan ketakutan itulah yang akan memberinya kekuatan." Nyi Sembrani mengambil tongkatnya dan berjalan menuju pintu. "Tapi sekarang kau sudah menaklukkannya. Kutukan darah Ki Ageng Bayang telah putus. Dan nanti malam, saat kita menghadapi Ki Demang di pelabuhan, ia akan menghadapi Arya yang utuh — bukan Arya yang terpecah."
+"Karena jika aku memberitahumu, kau akan takut. Dan ketakutan itulah yang akan memberinya kekuatan." Nyi Sembrani mengambil tongkatnya dan berjalan menuju pintu. "Tapi sekarang kau sudah menaklukkannya. Kutukan darah Ki Ageng Bayang telah putus. Dan malam ini juga, saat kita menghadapi Ki Demang di pelabuhan, ia akan menghadapi Arya yang utuh — bukan Arya yang terpecah."
 
 Arya mengikutinya, tapi di ambang pintu ia berhenti dan menoleh ke belakang.
 
