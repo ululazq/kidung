@@ -31,3 +31,7 @@ Metode: baca penuh 10 bab terhadap bible/outline/README. Laporan lama (2026-08-1
 
 - Rantai utama utuh: penolakan Wulan → pemburu → Dimas → lapuk → anting → Rukmini → buku gerai → kunci → pasar runtuh → gerai titipan.
 - Nama baku konsisten di teks bab (Wulan, Mbah Reso, Jatmiko, Rukmini, Dimas, Mbok Darmi, Mbok Yem, Pak Darmo); tidak ada H1 dan tidak ada paragraf duplikat verbatim di dalam bab yang sama (pemeriksaan otomatis; kemiripan bab 8/10 adalah motif yang disengaja).
+
+## Poles gaya (2 Jan 2027)
+
+Poles antislop-copywriting pada chapter-1..10 saja, tanpa mengubah alur, fakta, nama, angka, atau kontinuitas: em dash 621 → 56 (2–8/bab; sisa hanya interupsi/dialog terputus dan entri buku gerai), simile "seperti" 108 → 79, "seperti orang yang" 11 → 2, "yang tidak bisa ia jelaskan" 18 → 6, "yang tidak bisa ia" 37 → 22, "dua puluh dua tahun" 58 → 47 (motif usia/penantian dipertahankan, yang redundan dipangkas), "untuk pertama kalinya" 25 → 23 (hampir semua titik balik nyata). Negative parallelism "bukan X, bukan Y, tetapi kehadiran" dipertahankan sebagai motif (14 → 14). Sampingan: fragmen duplikat "Kau membawa cincin ini Kau membawa cincin ini" di bab 3 dihapus satu.
