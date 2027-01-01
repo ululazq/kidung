@@ -3,7 +3,7 @@ chapter: 6
 title: "Tunggul"
 ---
 
-Mereka berjalan melewati tunggul Jembatan Utara sebelum fajar, dan Dina berhenti di sana lebih lama dari yang seharusnya.
+Mereka melewati tunggul Jembatan Utara lalu berbalik ke selatan sebelum fajar, dan Dina berhenti di sana lebih lama dari yang seharusnya.
 
 Tunggul itu besar — sebesar gubuk — dan akar-akarnya telah mati selama dua belas tahun, tetapi belum membusuk, karena akar yang mati di dalam Jalinan tidak membusuk seperti kayu biasa. Ia mengering, mengeras, dan tetap berdiri seperti orang yang menolak pergi. Dina telah melewatinya seribu kali seumur hidupnya, tetapi malam ini ia berhenti, karena untuk pertama kalinya ia bisa mendengarnya.
 
@@ -51,7 +51,7 @@ Bu Nilam berhenti, menoleh, dan menatapnya. "Dimakan?"
 
 Sebelum senja, mereka melewati sebuah pulau-akar kecil — tiga gubuk, sepuluh orang, sebuah Titik yang sudah lama tidak berdenyut. Penghuninya berkumpul di depan gubuk utama ketika mereka lewat, dan Dina melihat wajah-wajah yang tidak berbeda dengan wajah-wajah di Ranting: lelah, cemas, dengan mata yang menatap ke arah akar-akar seperti menunggu sesuatu. "Jalur ini dulu ramai," kata salah seorang dari mereka, seorang perempuan tua yang duduk di ambang pintu dengan anak di pangkuannya. "Penghubung lewat tiap hari. Sekarang seminggu sekali, dan itu pun hanya yang berani. Akar-akarnya dingin, Nak. Dingin seperti rumah yang ditinggalkan." Dina tidak menjawab. Ia tidak bisa menceritakan bahwa akar-akar itu tidak sekadar dingin — ia bisa merasakannya, dari jauh, seperti merasakan luka di tubuh orang lain: potongan demi potongan, di tempat-tempat yang tidak terlihat, satu per satu, dalam spiral yang tidak akan berhenti sampai jantungnya tercapai. Ia menunduk dan melanjutkan perjalanan, dan di belakangnya, ia mendengar perempuan tua itu menimang anaknya, menyanyikan lagu tentang jembatan yang masih berdiri.
 
-Malam itu mereka berkemah di bawah akar besar di tepi Jalur Utara, dan Dina tidak bisa tidur. Ia berbaring dengan telapak tangan di tanah, menyimak, dan yang ia rasakan membuat dadanya sesak: Jalinan di bawahnya sedang sekarat dalam diam. Pengumpan demi pengumpan, potongan demi potongan, dalam spiral yang bergerak dari luar ke dalam, dari pinggiran ke jantung. Ia bisa merasakan peta itu di dalam dirinya sekarang — tujuh belas pengumpan, dan tiga di antaranya sudah mati, dan yang keempat sedang dipotong, saat ini, di suatu tempat di utara, oleh tangan yang tidak gemetar.
+Malam itu mereka berkemah di bawah akar besar di tepi Jalur Utara, dan Dina tidak bisa tidur. Ia berbaring dengan telapak tangan di tanah, menyimak, dan yang ia rasakan membuat dadanya sesak: Jalinan di bawahnya sedang sekarat dalam diam. Pengumpan demi pengumpan, potongan demi potongan, dalam spiral yang bergerak dari luar ke dalam, dari pinggiran ke jantung. Ia bisa merasakan peta itu di dalam dirinya sekarang — tujuh belas pengumpan, dan tiga di antaranya sudah mati, dan yang keempat sedang dipotong, saat ini, di suatu tempat di selatan, oleh tangan yang tidak gemetar.
 
 Dan di ujung spiral itu, jauh di selatan, di jantung, ia merasakan dua hal sekaligus: denyut Pangkal yang kuat, yang sedang melawan, dan di sebelahnya, kehadiran yang tenang, yang sedang menunggu, yang sedang menghitung.
 

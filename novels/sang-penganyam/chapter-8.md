@@ -29,7 +29,7 @@ Dina tidak bertanya bagaimana Ayu tahu. Penjalin yang jalinnya salah, yang telah
 
 Ayu menatapnya lama. Di mata Ayu, Dina melihat sesuatu yang tidak ia duga: bukan takjub, bukan takut — kesedihan. Seperti orang yang melihat dirinya sendiri dari masa lalu. "Kemari," kata Ayu. "Ada yang harus kau lihat."
 
-Akar kedua lebih besar dari yang dibayangkan Dina. Ia membentang dari jantung Pangkal ke arah utara seperti tali pusar raksasa, dan di dalamnya, denyut mengalir — denyut yang muda, yang baru belajar, yang membawa kehidupan dari Pangkal ke Ranting dan dari Ranting kembali ke Pangkal. Dina menyentuhnya, dan yang ia rasakan membuat matanya berkaca-kaca: akar ini mengingat. Ia mengingat dikubur di bawah Titik Ranting selama dua belas tahun, bersama mayat penghubung yang tidak pernah sampai ke tujuannya. Ia mengingat dibawa ke Pangkal oleh tangan-tangan yang berlari, dua bulan lalu, di malam yang paling gelap. Ia mengingat disambung — ia mengingat momen ketika dua ujungnya bertemu dan getah mengalir melewatinya untuk pertama kalinya dalam dua belas tahun, dan denyut Pangkal yang lemah itu menguat, seperti orang sakit yang minum air pertama.
+Akar kedua lebih besar dari yang dibayangkan Dina. Ia membentang dari jantung Pangkal ke arah utara seperti tali pusar raksasa, dan di dalamnya, denyut mengalir — denyut yang muda, yang baru belajar, yang membawa kehidupan dari Pangkal ke Ranting dan dari Ranting kembali ke Pangkal. Dina menyentuhnya, dan yang ia rasakan membuat matanya berkaca-kaca: akar ini mengingat. Ia mengingat dikubur di bawah Titik Ranting selama dua belas tahun, bersama mayat penghubung yang tidak pernah sampai ke tujuannya. Ia mengingat dibawa kembali ke Titik Ranting oleh tangan-tangan yang berlari, dua bulan lalu, di malam yang paling gelap. Ia mengingat disambung di sana — ia mengingat momen ketika dua ujungnya bertemu dan getah mengalir melewatinya untuk pertama kalinya dalam dua belas tahun, dan denyut Pangkal yang lemah itu menguat, seperti orang sakit yang minum air pertama.
 
 "Dan sekarang ia akan dipotong lagi," kata Dina.
 
@@ -63,7 +63,7 @@ Ayu berteriak. Ia tidak terluka — yang terluka adalah yang ia jaga. Akar kedua
 
 Dan di dalam kegelapan, di pangkal akar yang terbuka itu, sesosok bayangan berdiri, dan Dina melihatnya untuk pertama kalinya.
 
-Bukan raksasa. Bukan monster. Orang tua dengan rambut putih, dengan tubuh kurus yang dibungkus kain gelap, dengan pisau melengkung di tangan yang tidak gemetar — tangan yang telah memotong selama empat puluh tahun, yang telah memotong jembatan di bawah kaki Rangga, yang telah mengajar Mak Inah memotong, yang telah memotong lengan Dina pada malam yang paling gelap di Jalur Tua.
+Bukan raksasa. Bukan monster. Orang tua dengan rambut putih, dengan tubuh kurus yang dibungkus kain gelap, dengan pisau melengkung di tangan yang tidak gemetar — tangan yang telah memotong selama empat puluh tahun, yang telah mengajar Mak Inah memotong jembatan di bawah kaki Rangga, yang telah memotong lengan Dina pada malam yang paling gelap di Jalur Tua.
 
 Juru Potong menatap Dina. Dan Dina menatapnya.
 

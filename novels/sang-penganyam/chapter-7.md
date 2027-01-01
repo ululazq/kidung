@@ -7,7 +7,7 @@ Pengumpan keempat itu sudah mati ketika mereka menemukannya, di pagi kedua, di k
 
 Akar itu sebesar pergelangan tangan Dina, tumbuh dari jalur utama ke arah rawa, dan ia mati dengan cara yang khas: tidak layu, tidak membusuk, tetapi kosong — seperti rumah yang ditinggalkan, seperti tubuh yang sudah tidak berpenghuni. Dina berlutut di sampingnya dan menyentuhnya, dan yang ia rasakan membuatnya menarik napas: potongan itu ada di dalam, di pangkalnya, bersih dan pasti, dan di balik potongan itu, getah yang mengalir tersendat, berhenti, dan mulai mengering dari ujung ke pangkal.
 
-"Tiga hari," kata Dina. "Ia memotongnya tiga hari lalu. Dan kita baru melihatnya sekarang, padahal ia ada di sepanjang jalur yang kita lalui."
+"Semalam," kata Dina. "Ia memotongnya semalam. Dan kita baru melihatnya sekarang, padahal ia ada di sepanjang jalur yang kita lalui."
 
 "Maka kita tidak bisa menyusuri jalur ini lagi," kata Bu Nilam. "Ia memotong di tempat yang tidak kita lihat. Kita harus berpindah ke jalur yang lebih dalam —"
 
@@ -23,13 +23,13 @@ Dan kemudian, di dalam kegelapan itu, Dina melakukan sesuatu yang tidak ia renca
 
 Ia memanggil. Ia tidak tahu apa nama yang tepat untuknya — bukan kata, bukan suara; sesuatu yang lebih tua, sesuatu yang dipahami oleh getah sebelum dipahami oleh otak. Ia memanggil ujung akar yang mengering itu untuk mengingat: kau pernah utuh. Kau pernah mengalir. Kau ingat bagaimana rasanya air mengalir melewati tempatmu. Datanglah kembali.
 
-Ujung yang mengering itu bergerak. Dina merasakannya, di dalam ingatan itu, seperti merasakan otot yang kaku mulai rileks. Serat-seratnya, yang telah berhenti mengalir selama tiga hari, mulai mengalir lagi — pelan, ragu, seperti air yang menemukan kembali alurnya — dan di tempat potongan itu, serat-serat yang baru tumbuh saling mencari, saling mengunci, saling menyambung, dan getah itu mengalir melewatinya, dan akar itu —
+Ujung yang mengering itu bergerak. Dina merasakannya, di dalam ingatan itu, seperti merasakan otot yang kaku mulai rileks. Serat-seratnya, yang telah berhenti mengalir sejak semalam, mulai mengalir lagi — pelan, ragu, seperti air yang menemukan kembali alurnya — dan di tempat potongan itu, serat-serat yang baru tumbuh saling mencari, saling mengunci, saling menyambung, dan getah itu mengalir melewatinya, dan akar itu —
 
 Akar itu hidup.
 
 Dina membuka matanya. Akar itu utuh. Tidak ada bekas potongan. Di pangkalnya, getah mengalir seperti tidak pernah berhenti, dan di ujung-ujungnya, daun-daun muda yang telah layu mulai tegak.
 
-Bu Nilam menatapnya. Mak Inah menatapnya. Keduanya tidak berkata apa-apa; di belakang mereka, daun-daun muda yang telah layu itu tegak, dan getah mengalir di akar yang telah mati selama tiga hari, dan tidak ada kata-kata yang cukup besar untuk apa yang baru saja terjadi.
+Bu Nilam menatapnya. Mak Inah menatapnya. Keduanya tidak berkata apa-apa; di belakang mereka, daun-daun muda yang telah layu itu tegak, dan getah mengalir di akar yang telah mati sejak semalam, dan tidak ada kata-kata yang cukup besar untuk apa yang baru saja terjadi.
 
 "Aku melakukannya," kata Dina, dan suaranya bergetar. "Aku menyambungnya. Seperti benang pertama itu. Tapi lebih besar." Ia menatap tangannya. "Aku bisa menyambung semuanya, Bu. Tujuh belas pengumpan. Aku bisa menyambung semuanya, dan ia tidak akan bisa memotong jalur ini lagi."
 
@@ -61,7 +61,7 @@ Ia tidak lagi mendengar potongan itu di pengumpan yang ia sambung. Tetapi di tem
 
 Mereka tidak tidur malam itu. Mereka bergiliran menjaga, dan ketika fajar tiba, mereka menemukan sesuatu di tepi kemah: seutas tali serat yang terpotong, diikat dengan simpul yang rapi — simpul yang sama dengan simpul yang digunakan Mak Inah untuk mengikat tali serat Dina pada pagi upacara.
 
-Mak Inah mengambil tali itu. Tangannya tidak bergetar, tetapi wajahnya berubah — wajah yang selalu datar itu retak di satu tempat, di sudut matanya, seperti retakan di tanah yang kering.
+Dina teringat tali terpotong yang diikat ulang di pondok penghubung — simpul yang sama, tangan yang sama. Mak Inah mengambil tali itu. Tangannya tidak bergetar, tetapi wajahnya berubah — wajah yang selalu datar itu retak di satu tempat, di sudut matanya, seperti retakan di tanah yang kering.
 
 "Simpul ini," katanya. "Aku belajar simpul ini dari guruku, dua puluh tahun lalu. Ia mengikatkannya di pergelanganku pada malam pertama pelatihan, dan ia berkata: ingat simpul ini, karena simpul ini adalah tanganmu — ia bisa mengikat, dan ia bisa memotong. Ia berkata: ikat dengan simpul ini, dan yang memegangnya akan tahu bahwa kau bisa dipotong kapan saja. Aku memakai simpul itu selama bertahun-tahun, sampai aku memotong jembatan itu, dan setelah itu aku tidak pernah mengikatnya lagi." Ia menatap tali di tangannya. "Ini bukan pesan untukmu, Dina. Ini pesan untukku. Ia berkata: gurumu masih menunggu. Dan ia berkata: jangan bawa penganyam itu ke Pangkal, karena di Pangkal tidak ada yang bisa kau sambung."
 

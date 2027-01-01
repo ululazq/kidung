@@ -61,13 +61,13 @@ Di pagi harinya, Nuri datang.
 
 Nuri adalah penghubung muda dari asrama Sarang, kurir yang dikirim Wibawa — anggota Dewan baru yang tidak pernah dilihat Dina, tetapi yang namanya terdengar di kampung seperti nama orang baik. Nuri meluncur dari arah selatan, melompat dari akar ke akar dengan cara yang membuat para penjalin kampung menggeleng-gelengkan kepala, dan mendarat di depan gubuk Dina dengan rambut kepang yang berantakan dan wajah yang merah oleh angin.
 
-"Ada kabar dari Sarang," kata Nuri, dan suaranya tenggorokan, seperti ia sudah berlari sepanjang malam. "Empat Titik dipotong talinya tadi malam. Ranting, Karang Kering, Pulau Dua, dan Titik lama di Sarang sendiri. Potongan yang sama. Pisau yang sama."
+"Ada kabar dari Sarang," kata Nuri, dan suaranya serak, seperti ia sudah berlari sepanjang malam. "Empat Titik dipotong talinya tadi malam. Ranting, Karang Kering, Pulau Dua, dan Titik lama di Sarang sendiri. Potongan yang sama. Pisau yang sama."
 
 Kampung itu menjadi sunyi. Dina berdiri di pintu gubuk, dan ia merasa tangan ibunya meremas lengannya dari belakang — ibu yang tidak pernah memeluknya, tetapi yang kini berdiri begitu dekat sehingga Dina bisa merasakan napasnya di belakang telinganya.
 
 "Bukan kebetulan," kata Dina.
 
-"Bukan," kata Nuri. "Wibawa mengutusku kemari. Ia berkata: Ranting jangan menganggap ini kecelakaan. Dan ia mengirim seseorang untuk menjagamu." Nuri menoleh ke belakang, ke arah jalur selatan. "Ia sudah tadi. Tapi ia berjalan lambat. Katanya ia tua."
+"Bukan," kata Nuri. "Wibawa mengutusku kemari. Ia berkata: Ranting jangan menganggap ini kecelakaan. Dan ia mengirim seseorang untuk menjagamu." Nuri menoleh ke belakang, ke arah jalur selatan. "Ia sudah dekat — semalam ia bermalam di pondok penghubung di jalur selatan. Tapi ia berjalan lambat. Katanya ia tua."
 
 Dan dari arah jalur selatan, di antara kabut pagi yang menggantung rendah di atas akar-akar, datang seorang perempuan tua dengan cangkir di tangan, berjalan dengan langkah yang tidak tergesa seperti orang yang tidak pernah punya urusan dengan waktu. Bu Nilam. Kepala asrama penghubung. Perempuan yang membesarkan Jaya, yang menyimpan catatan Rangga, yang berkata kepada setiap muridnya: hal-hal dari Pangkal harus kembali ke Pangkal.
 

@@ -1,12 +1,12 @@
 # Continuity Report: Sang Penganyam
 
-Status: **Complete — 16 bab** (ditulis 2026-08-11).
+Status: **Complete — 16 bab** (ditulis 2026-08-11; audit kontinuitas & perbaikan 2027-01-01).
 
 Laporan ini mencatat keputusan kontinuitas, koreksi kanon, dan jembatan lintas novel dengan `sang-penjalin` & `pangkal` (keduanya tamat, sudah ter-commit).
 
 ## Posisi waktu
 
-Dimulai ~1 bulan setelah akhir `pangkal` bab 16 (akar kedua disambung, Ranting ditarik kembali, Jaya penghubung bebas, Ayu Penjaga Akar Kedua). Dina (15 tahun) terjadwal Upacara Jalin di Titik baru Ranting — janji yang ditetapkan di akhir kedua novel sebelumnya.
+Dimulai ~2 bulan setelah akhir `pangkal` bab 16 (bab-bab menyebut akar kedua disambung dan tali rute Jaya berkibar sejak dua bulan lalu) (akar kedua disambung, Ranting ditarik kembali, Jaya penghubung bebas, Ayu Penjaga Akar Kedua). Dina (15 tahun) terjadwal Upacara Jalin di Titik baru Ranting — janji yang ditetapkan di akhir kedua novel sebelumnya.
 
 ## Kanon yang dipatok dari novel terdahulu
 
@@ -29,7 +29,7 @@ Dimulai ~1 bulan setelah akhir `pangkal` bab 16 (akar kedua disambung, Ranting d
 
 1. **Juru Potong tidak pernah ditangkap** di kedua novel — ia menghilang setelah pisau turun. Novel ini menetapkan: ia mengembara dalam Jalinan, yakin reconnection membuat Jalinan berteriak, dan memulai "pemangkasan terakhir". Tidak bertentangan dengan kanon (tidak ada novel yang menyatakan ia tertangkap).
 2. **Pemangkasan Besar (120 th lalu)** — hanya disebut sekilas di compendium (Pulau Karang Tua dipotong). Novel ini menetapkan bahwa pemangkasan itu juga membunuh pengetahuan tentang **penganyam** (penjalin yang bisa menyambung akar) — catatan Rangga menyebutnya. Ini elemen baru, tidak membantah kanon.
-3. **Ayu bukan anak Mak Inah** — dipertegas di bab 8 (ibunya meninggal saat jembatan lama runtuh). Sesuai sang-penjalin bible.
+3. **Ayu bukan anak Mak Inah** — dipertegas di bab 8. (Catatan lama laporan ini menyebut ibunya meninggal saat jembatan lama runtuh; bab 8 tidak menyatakan itu, jadi klaim tersebut dicabut dari laporan ini.)
 4. **Upacara Jalin berjalan** meski tali Titik dipotong — keputusan Dina + denyut Pak Leman. Bukan pembatalan, konsisten dengan sifat Titik baru.
 5. **Menganyam akar kedua dari Ranting** — aturan baru: sambungan harus dianyam di tempat ingatan "utuh"-nya paling jelas (di mana sambungan pertama dibuat). Tidak membantah aturan yang ada.
 6. **Jembatan Utara hidup lagi** — akar di bawah potongan tidak mati total ("yang dipotong menyimpan"). Konsisten dengan aturan bible: hanya akar mati total yang tidak bisa dianyam.
@@ -51,4 +51,27 @@ Dimulai ~1 bulan setelah akhir `pangkal` bab 16 (akar kedua disambung, Ranting d
 - **bab 12 continuity-report sang-penjalin**: "Jembatan Utara dipotong" dalam outline sang-penjalin bab 12 diinterpretasikan sebagai sambungan kampung — konsisten: di sang-penganyam, Jembatan Utara (bab 2 sang-penjalin) mati dan baru hidup di bab 14.
 - **Denyut Pak Leman sebagai "suara"** — digunakan sebagai otoritas kampung; konsisten dengan "Pohon Manusia bicara lewat denyut" (sang-penjalin bab 14).
 - **Umur Dina**: 14 di kedua novel terdahulu → 15 di novel ini (upacara, waktu berlalu). Dicatat di bible.
+- **Rangga**: menghilang ±20 th lalu (catatan ditulis 3 bulan sebelum menghilang, disimpan Bu Nilam ±20 th) dan dibunuh 12 th lalu di Jembatan Utara — dua peristiwa berbeda, jangan digabung.
 - **Benang akar kedua** — elemen baru (slip hidup dari akar kedua); tidak disebut di novel terdahulu, tidak bertentangan.
+
+## Audit 2027-01-01 — temuan & keputusan kanon
+
+Audit membaca bible/outline/laporan ini/README + 16 bab. Alur besar tidak diubah; yang diperbaiki adalah yang jelas bertentangan, dan kerangka diselaraskan ke isi bab bila bab lebih konsisten.
+
+1. **Atribusi potongan**: Juru Potong tidak memotong Pulau Karang Tua (±120 th lalu, ia memotong ±40 th) dan tidak memotong Jembatan Utara (tangan Mak Inah). Bab 8, 9, 15 diselaraskan: ia mewarisi/menjaga potongan lama dan mengajar tangan yang memotong jembatan.
+2. **Timeline**: bab 2 pagi yang sama dengan kedatangan Nuri/Bu Nilam (bukan keesokan paginya); upacara hari 4; Jaya tiba hari kesembilan (latihan bab 4 butuh hari 5–8); pengumpan keempat dipotong semalam sebelum ditemukan (bukan tiga hari); bab 16 epilog beberapa minggu. Timeline bible ditulis ulang dari penanda waktu di bab.
+3. **Geografi**: Pangkal di selatan Ranting; Jalur Utara membentang ke selatan ("Utara" dari sisi Pangkal); rombongan berbalik ke selatan setelah tunggul Jembatan Utara; rute baru bab 16 memutar lewat pulau-pulau utara.
+4. **Akar kedua**: dikubur di bawah Titik Ranting, dibawa kembali dan disambung di Titik Ranting ±2 bulan lalu; bab 8 yang menyebut dibawa/disambung di Pangkal diselaraskan. Menganyam kembali dari Ranting karena di sanalah ingatan utuhnya.
+5. **Tiga tali**: tali penanda rute Jaya (dipotong bab 1), tali Ayu (upacara, diikat di jembatan bab 16), tali penganyam (bab 15) adalah tiga tali berbeda; bible/README/outline diselaraskan.
+6. **Siapa tahu apa**: guru Mak Inah disebut akhir bab 1 dan diakui bab 2; menelusuri Dina muncul sebelum terjalin (bab 1–2); Mak Inah menyimpulkan penganyam bab 5; Juru Potong tahu bab 7–8. Tabel bible diperbarui.
+7. **Harga Akar Menjalar**: siku di bab 7, siku–jari bab 12, bahu–jari bab 13 — bukan baru sampai siku setelah akar kedua.
+8. **Sidang bab 15**: kesaksian Jaya dan pengakuan Juru Potong yang kacau/salah atribusi diperbaiki; vonis Mak Inah diringankan kini dinyatakan eksplisit sesuai outline; Bu Nilam pulang di akhir bab 15 dan sembuh bab 16.
+9. **Typo & fragmen**: cerming→cermin, menahanku→menahanmu, iajarkan→diajarkan, kuajarkan→kau ajarkan, suara tenggorokan→serak, jembatan "hidup selama dua belas tahun"→mati, register aku/kau, dan sejenisnya.
+10. **Klaim absolut dilunakkan**: yang dianyam "tidak akan mudah dipotong lagi", bukan mustahil — bab 8 membuktikan sambungan bisa dipotong.
+
+### Sisa catatan (belum diputuskan, tidak menghalangi)
+
+- Aturan "dua penganyam saling meniadakan" ada di bible tetapi belum pernah diuji di bab mana pun.
+- Belut Kabut hanya disebut bab 1; Benih tidak muncul di novel ini. Keduanya warisan universe, bukan janji bab.
+- Jarak Sarang–Ranting hanya konsisten bila penghubung menempuhnya semalam dan Bu Nilam sudah dekat Ranting sebelum pagi hari 2 (kini dinyatakan di bab 1).
+- Nama Pak Wiryo ada di bible (teman Wibawa) tetapi tidak muncul di 16 bab ini.

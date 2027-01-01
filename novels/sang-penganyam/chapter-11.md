@@ -33,7 +33,7 @@ Ia memotongnya untuk menghentikan mereka di sini.
 
 Juru Potong menatapnya. Untuk sesaat, di mata tua itu, ada sesuatu yang berkedip — pengakuan, seperti orang yang bertemu musuh lama di tempat yang tidak terduga.
 
-"Bu Nilam," katanya. "Kepala asrama. Perempuan yang menyembunyikan catatan Rangga selama dua puluh tahun. Aku menahanku di asrama itu, dua puluh tahun lalu, dan aku berkata: kau tidak akan bicara. Dan kau tidak bicara. Kau tahu mengapa aku tidak memotongmu waktu itu?"
+"Bu Nilam," katanya. "Kepala asrama. Perempuan yang menyembunyikan catatan Rangga selama dua puluh tahun. Aku menahanmu di asrama itu, dua puluh tahun lalu, dan aku berkata: kau tidak akan bicara. Dan kau tidak bicara. Kau tahu mengapa aku tidak memotongmu waktu itu?"
 
 "Karena kau tidak perlu," kata Bu Nilam. "Karena aku tidak mengancammu. Karena aku hanyalah seorang perempuan tua dengan cangkir di tangannya, dan kau tidak melihatku."
 
@@ -55,7 +55,7 @@ Ia berhenti. Bu Nilam bergerak. Perempuan tua itu, dengan darah yang mengalir da
 
 Dan di mata Juru Potong, untuk pertama kalinya, Dina melihat sesuatu yang tidak pernah ia lihat sebelumnya — bukan kemarahan, bukan keyakinan, bukan kelelahan. Ketakutan. Bukan takut pada Dina. Takut pada apa yang ia lihat di Bu Nilam: perempuan yang telah dipotong, yang masih menunjuk ke arah rumahnya, yang tidak berhenti berbicara bahkan setelah dipotong. Pemangkas yang memotong selama empat puluh tahun tahu bahwa yang dipotong bisa diam. Bu Nilam tidak diam.
 
-Di belakang Juru Potong, Mak Inah berdiri. Ia tidak berlari, tidak menyerang, tidak berteriak — ia berdiri di antara gurunya dan anaknya, dengan lengan yang terluka, dan ia berkata, dengan suara yang tidak bergetar: "Kau memotongku dua kali, Guru. Sekali dua puluh tahun lalu, ketika kau mengajariku memotong. Sekali lagi tadi malam. Tidak akan ada yang ketiga." Ia tidak menatap pisau itu. Ia menatap mata gurunya. "Kau tidak akan menyentuh anakku lagi."
+Di belakang Juru Potong, Mak Inah berdiri. Ia tidak berlari, tidak menyerang, tidak berteriak — ia berdiri di antara gurunya dan anaknya, dengan lengan yang terluka, dan ia berkata, dengan suara yang tidak bergetar: "Kau memotongku dua kali, Guru. Sekali dua puluh tahun lalu, ketika kau mengajariku memotong. Sekali lagi semalam di Pangkal. Tidak akan ada yang ketiga." Ia tidak menatap pisau itu. Ia menatap mata gurunya. "Kau tidak akan menyentuh anakku lagi."
 
 "Aku tidak akan berhenti," kata Dina, dan suaranya tidak bergetar. "Aku tidak akan pernah berhenti."
 

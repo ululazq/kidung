@@ -19,7 +19,7 @@ Dina berlutut di pangkal akar kedua itu, menekan telapak tangannya ke luka itu, 
 
 "Seratus dua puluh tahun lalu," kata Ayu. "Dan kali ini, tidak ada yang akan mengetahuinya sampai semuanya hilang."
 
-Di kejauhan, di ujung akar yang terbuka itu, Juru Potong berdiri. Ia tidak pergi. Ia telah memotong, dan ia tidak melarikan diri — ia berdiri di sana, di antara dua denyut yang pincang, dengan pisau melengkung yang masih meneteskan getah, dan ia menatap mereka dengan mata yang tenang, seperti orang yang telah menyelesaikan pekerjaan yang benar dan menunggu orang lain melihatnya.
+Di kejauhan, di ujung akar yang terbuka itu, Juru Potong berdiri. Ia tidak pergi jauh. Ia telah memotong, dan ia tidak melarikan diri — ia berdiri di sana, di antara dua denyut yang pincang, dengan pisau melengkung yang masih meneteskan getah, dan ia menatap mereka dengan mata yang tenang, seperti orang yang telah menyelesaikan pekerjaan yang benar dan menunggu orang lain melihatnya.
 
 Mak Inah melangkah maju.
 
@@ -29,7 +29,7 @@ Mak Inah melangkah maju.
 
 Juru Potong menatapnya. "Murid," katanya. "Aku sudah menunggumu. Aku tahu kau akan datang — bukan untuk menghentikanku. Kau tidak akan pernah bisa. Kau datang untuk melihat."
 
-"Aku datang untuk bertanya," kata Mak Inah. "Dua puluh tahun kau mengajariku. Kau mengajariku memotong, mengajariku simpul, mengajariku bahwa potongan yang bersih lebih baik daripada teriakan yang panjang. Aku percaya itu. Aku memotong jembatan di bawah kaki orang karena aku percaya itu. Aku mengubur mayatnya karena aku percaya itu. Dan selama dua belas tahun, aku menyimpan potongan itu di dalam diriku, dan aku mendengarkannya, dan aku bertanya: apakah ini yang kau ajarkan? Apakah ini potongan yang bersih?"
+"Aku datang untuk bertanya," kata Mak Inah. "Sejak dua puluh tahun lalu kau mengajariku. Kau mengajariku memotong, mengajariku simpul, mengajariku bahwa potongan yang bersih lebih baik daripada teriakan yang panjang. Aku percaya itu. Aku memotong jembatan di bawah kaki orang karena aku percaya itu. Aku mengubur mayatnya karena aku percaya itu. Dan selama dua belas tahun, aku menyimpan potongan itu di dalam diriku, dan aku mendengarkannya, dan aku bertanya: apakah ini yang kau ajarkan? Apakah ini potongan yang bersih?"
 
 Juru Potong tidak menjawab segera. Ia menatap muridnya — perempuan yang telah ia bentuk dengan simpul dan pisau, yang telah ia kirim untuk memotong jembatan atas perintah Widura, yang telah berdiri di depan sidang dan membuka kebenaran yang ia habiskan empat puluh tahun untuk menutup.
 
@@ -37,13 +37,13 @@ Juru Potong tidak menjawab segera. Ia menatap muridnya — perempuan yang telah 
 
 "Dan kau?"
 
-"Aku memotong karena aku percaya." Suara Juru Potong tidak berubah, tetapi di dalamnya, untuk sesaat, Dina mendengar sesuatu yang tidak pernah ia duga: kesedihan. "Aku memotong Pulau Karang Tua ketika aku seusiamu, dan aku melihat Jalinan tenang setelahnya. Aku memotong di bawah Titik Ranting, dan aku melihat rahasia terkubur dengan bersih. Aku memotong selama empat puluh tahun, dan setiap kali, Jalinan berhenti berteriak. Kau tidak pernah bertanya mengapa aku memotong, Inah. Kau hanya bertanya bagaimana. Sekarang dengarkan jawabannya: aku memotong karena tidak ada yang lain yang bisa menghentikan teriakan itu. Dan ketika kalian menyambung akar kedua ini, aku mendengarnya — seluruh Jalinan mendengarnya — dan teriakan itu kembali. Lebih keras dari sebelumnya. Kalian membuka luka yang telah kami tutup selama seratus dua puluh tahun, dan sekarang luka itu berteriak di seluruh dunia."
+"Aku memotong karena aku percaya." Suara Juru Potong tidak berubah, tetapi di dalamnya, untuk sesaat, Dina mendengar sesuatu yang tidak pernah ia duga: kesedihan. "Pemangkas sebelumku memotong Pulau Karang Tua, dan Jalinan tenang setelahnya — begitu yang diajarkan kepadaku. Aku menjaga potongan di bawah Titik Ranting, dan aku melihat rahasia terkubur dengan bersih. Aku memotong selama empat puluh tahun, dan setiap kali, Jalinan berhenti berteriak. Kau tidak pernah bertanya mengapa aku memotong, Inah. Kau hanya bertanya bagaimana. Sekarang dengarkan jawabannya: aku memotong karena tidak ada yang lain yang bisa menghentikan teriakan itu. Dan ketika kalian menyambung akar kedua ini, aku mendengarnya — seluruh Jalinan mendengarnya — dan teriakan itu kembali. Lebih keras dari sebelumnya. Kalian membuka luka yang telah kami tutup selama seratus dua puluh tahun, dan sekarang luka itu berteriak di seluruh dunia."
 
 "Jadi kau memotongnya lagi," kata Mak Inah. "Untuk menutupnya."
 
 "Untuk menutupnya," kata Juru Potong. "Aku bukan pembunuh, Inah. Aku tukang kebun. Aku memotong yang sakit supaya yang lain bisa hidup."
 
-Mak Inah menatap gurunya lama. Lalu ia berkata: "Aku juga pernah berpikir begitu. Aku memotong Jembatan Utara supaya kampungku bisa hidup. Tiga ratus nyawa, satu jembatan — itulah hitungan yang kuajarkan kepadaku. Dan aku percaya itu selama dua belas tahun. Tetapi kemudian anakku berdiri di depan Titik itu, dan ia tidak memotong apa pun, dan Titik itu menerimanya. Dan aku mengerti bahwa ada hitungan yang lain: satu anak yang tidak memotong apa pun lebih berharga daripada tiga ratus nyawa yang diselamatkan oleh satu potongan."
+Mak Inah menatap gurunya lama. Lalu ia berkata: "Aku juga pernah berpikir begitu. Aku memotong Jembatan Utara supaya kampungku bisa hidup. Tiga ratus nyawa, satu jembatan — itulah hitungan yang kau ajarkan kepadaku. Dan aku percaya itu selama dua belas tahun. Tetapi kemudian anakku berdiri di depan Titik itu, dan ia tidak memotong apa pun, dan Titik itu menerimanya. Dan aku mengerti bahwa ada hitungan yang lain: satu anak yang tidak memotong apa pun lebih berharga daripada tiga ratus nyawa yang diselamatkan oleh satu potongan."
 
 Juru Potong menatapnya. Dan untuk sesaat, di mata pemangkas tua itu, Dina melihat sesuatu yang bergerak — bukan kemarahan, bukan keyakinan, tetapi sesuatu yang lebih rapuh: pertanyaan. Pertanyaan yang telah ia kubur selama empat puluh tahun, yang baru saja dibuka kembali oleh muridnya.
 
@@ -53,7 +53,7 @@ Juru Potong menatapnya. Dan untuk sesaat, di mata pemangkas tua itu, Dina meliha
 
 "Sudah cukup."
 
-Pisau itu bergerak lebih cepat dari mata. Dina tidak melihatnya — ia hanya melihat kilau, dan kemudian Mak Inah terhuyung, dan darah keluar dari lengannya, dari tempat yang sama dengan bekas luka Dina, dari lengan kiri yang telah ia angkat untuk menutup anaknya.
+Pisau itu bergerak lebih cepat dari mata. Dina tidak melihatnya — ia hanya melihat kilau, dan kemudian Mak Inah terhuyung, dan darah keluar dari lengannya, dari tempat yang sama dengan bekas luka Dina, dari lengan kiri yang telah ia angkat di depan gurunya.
 
 "Jangan," kata Juru Potong, dan untuk pertama kalinya, suaranya meninggi — bukan marah, tetapi sesuatu yang lain, sesuatu yang terdengar seperti kesakitan. "Jangan ajari aku tentang potongan. Aku yang memotong. Aku yang tahu apa yang terjadi pada yang dipotong. Dan yang kupotong —" Ia menatap Dina, dan matanya yang tenang itu sekarang terbakar. "— akan terus kupotong. Selama kau menyambung, aku memotong. Sampai salah satu dari kita berhenti. Dan aku tidak akan berhenti, anak Mak Inah, karena kalau aku berhenti, maka empat puluh tahun hidupku adalah dusta."
 

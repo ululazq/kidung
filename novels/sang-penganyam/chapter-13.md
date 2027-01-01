@@ -75,7 +75,7 @@ Mak Inah menoleh ke Titik — Titik yang telah goyah selama berhari-hari, yang t
 
 Di tepi Titik, Juru Potong berdiri di atas pisau yang telah ia jatuhkan, dan ia menatap anak yang telah menyambung apa yang ia potong, dan ia tidak berkata apa-apa. Ia tidak bisa. Di dalam dirinya, empat puluh tahun keyakinan telah menjadi debu, dan yang tersisa hanyalah satu pertanyaan yang tidak pernah ia berani tanyakan, dan yang kini tidak perlu lagi ia tanyakan, karena jawabannya telah dianyam di depannya, serat demi serat, oleh tangan seorang anak.
 
-"Empat puluh tahun," katanya akhirnya, dan suaranya hanyalah bisikan. "Empat puluh tahun aku memotong. Dan kau —" Ia menatap lengan Dina yang telah menjadi akar, dan untuk sesaat, di mata tua itu, lewat sesuatu yang tidak bisa dibaca siapa pun: kehilangan. "— kau menyambung dalam satu malam apa yang tidak bisa kupotong dalam seumur hidup. Aku bukan pemangkas, anak Mak Inah. Aku hanya orang tua yang tidak pernah berhenti memotong karena ia takut berhenti."
+"Empat puluh tahun," katanya akhirnya, dan suaranya hanyalah bisikan. "Empat puluh tahun aku memotong. Dan kau —" Ia menatap lengan Dina yang telah menjadi akar, dan untuk sesaat, di mata tua itu, lewat sesuatu yang tidak bisa dibaca siapa pun: kehilangan. "— kau menyambung dalam satu pagi apa yang tidak bisa kupotong dalam seumur hidup. Aku bukan pemangkas, anak Mak Inah. Aku hanya orang tua yang tidak pernah berhenti memotong karena ia takut berhenti."
 
 Ia menunduk. Untuk pertama kalinya dalam empat puluh tahun, Juru Potong menunduk — di depan kampung yang pernah ia takuti, di depan murid yang pernah ia ajari memotong, di depan anak yang membuktikan bahwa ia salah.
 

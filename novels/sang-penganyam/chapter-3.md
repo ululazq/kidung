@@ -7,7 +7,7 @@ Pagi upacara itu, Dina memakai tali serat Ayu.
 
 Tali itu tua dan lembut, dianyam dari serat akar yang dikeringkan selama bertahun-tahun, dan ia telah dipegang oleh tangan-tangan yang tidak bisa Dina sebutkan jumlahnya: tangan Ayu ketika ia berdiri di upacara yang gagal, tangan Ayu ketika ia menyimpan tali itu selama dua tahun tanpa berani memakainya, tangan Ayu ketika ia menyerahkannya kepada Dina di pinggir jalur Pangkal, dengan berkata: pakailah ini. Titik tidak peduli tali siapa. Titik peduli tangan yang mengikatnya.
 
-Dina berdiri di depan cerming pecahan yang disandarkan di gubuknya, mengikat tali itu di pinggangnya, dan menatap bayangannya. Anak perempuan lima belas tahun dengan rambut yang dikepang ibunya semalam — kepang yang ketat, rapi, seperti segala sesuatu yang dilakukan Mak Inah ketika ia tidak ingin bicara. Di belakangnya, di ambang pintu, Mak Inah berdiri dengan tangan kosong, tidak memegang apa-apa, tidak berkata apa-apa.
+Dina berdiri di depan cermin pecah yang disandarkan di gubuknya, mengikat tali itu di pinggangnya, dan menatap bayangannya. Anak perempuan lima belas tahun dengan rambut yang dikepang ibunya semalam — kepang yang ketat, rapi, seperti segala sesuatu yang dilakukan Mak Inah ketika ia tidak ingin bicara. Di belakangnya, di ambang pintu, Mak Inah berdiri dengan tangan kosong, tidak memegang apa-apa, tidak berkata apa-apa.
 
 "Ayu memakai ini di upacaranya," kata Dina, tanpa menoleh. "Dan upacaranya gagal."
 
@@ -79,7 +79,7 @@ Dina menatap peta itu. Tujuh belas titik kecil di antara dua jantung. Dan di ant
 
 "Kita harus pergi ke Pangkal," kata Dina.
 
-"Kita?" kata Bu Nilam. "Kau baru saja terjalin kemarin."
+"Kita?" kata Bu Nilam. "Kau baru saja terjalin tadi pagi."
 
 "Dan aku sudah mendengar ia memotong hari ini." Dina menatap Bu Nilam. "Kau bilang aku menelusuri. Kalau aku bisa menelusuri, aku bisa menemukannya. Dan kalau aku bisa menemukannya, aku bisa menghentikannya sebelum ia memotong ketujuh belas pengumpan itu."
 

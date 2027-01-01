@@ -3,7 +3,7 @@ chapter: 5
 title: "Kabar dari Pangkal"
 ---
 
-Jaya tiba pada hari keenam, meluncur dari arah selatan seperti batu yang dilempar, dan ia mendarat di depan Titik dengan cara yang membuat para penjalin kampung menggeleng-gelengkan kepala: lutut menekuk, satu tangan menyentuh akar, tubuhnya tidak berhenti — hanya berpindah dari gerak menjadi diam dalam satu napas. Ia membawa tabung di pinggangnya — tabung tua yang telah dikembalikan kepadanya oleh Ayu, di kaki Pangkal, beberapa minggu lalu — dan wajahnya merah oleh angin dan sesuatu yang lain.
+Jaya tiba pada hari kesembilan, meluncur dari arah selatan seperti batu yang dilempar, dan ia mendarat di depan Titik dengan cara yang membuat para penjalin kampung menggeleng-gelengkan kepala: lutut menekuk, satu tangan menyentuh akar, tubuhnya tidak berhenti — hanya berpindah dari gerak menjadi diam dalam satu napas. Ia membawa tabung di pinggangnya — tabung tua yang telah dikembalikan kepadanya oleh Ayu, di kaki Pangkal, beberapa minggu lalu — dan wajahnya merah oleh angin dan sesuatu yang lain.
 
 "Dina," katanya, dan ia tersenyum, tetapi senyum itu tidak sampai ke matanya. "Kau sudah besar. Dan kau sudah terjalin."
 
@@ -69,4 +69,4 @@ Bu Nilam dan Mak Inah menunggunya di sana, di bawah tunggul jembatan itu, dengan
 
 "Kau pikir aku tidak tahu kau akan lari tengah malam?" kata Bu Nilam. "Aku sudah tua, Dina. Tapi aku tidak bodoh."
 
-Mereka berjalan ke selatan sepanjang malam, tiga orang, di bawah Jalinan yang berdenyut pelan, dan di belakang mereka, denyut Titik Ranting berdenyut dengan irama yang sama dengan benang hijau di lengan Dina — seperti dua jantung yang belajar berdetak bersama, dan salah satunya sedang diincar pisau.
+Mereka berbalik ke selatan dan berjalan sepanjang malam, tiga orang, di bawah Jalinan yang berdenyut pelan, dan di belakang mereka, denyut Titik Ranting berdenyut dengan irama yang sama dengan benang hijau di lengan Dina — seperti dua jantung yang belajar berdetak bersama, dan salah satunya sedang diincar pisau.

@@ -15,15 +15,15 @@ completed: "2026-08-11"
 
 # Sang Penganyam
 
-**Anak Mak Inah berdiri di hadapan Titik dengan dua tali — satu dari upacara yang gagal, satu dari masa depan yang belum pernah ada — dan pemangkas yang memotong jembatan ibunya kembali untuk membuktikan bahwa yang dipotong tidak bisa disambung.**
+**Anak Mak Inah berdiri di hadapan Titik dengan tali dari upacara yang gagal di pinggangnya — dan pemangkas yang mengajar ibunya memotong kembali untuk membuktikan bahwa yang dipotong tidak bisa disambung.**
 
 ## Sinopsis
 
 Di Kampung Ranting, semuanya mulai pulih: akar kedua telah disambung ke Pangkal, racun surut, dan Dina — anak Mak Inah, perempuan yang memotong Jembatan Utara dua belas tahun lalu — terjadwal untuk Upacara Jalin di Titik baru yang dijaga Pak Leman. Dina tumbuh sebagai anak yang menyimpan rahasia ibunya, dan ia hanya ingin menjadi biasa: terjalin dengan benar, dan tidak pernah membuat siapa pun takut.
 
-Tiga malam sebelum upacara, tali di Titik terpotong — potongan pemangkas, halus dan pasti, pola yang sama dengan Jembatan Utara. Juru Potong, guru Mak Inah yang telah memotong selama empat puluh tahun dan meletakkan pisaunya di kuburan Rangga, telah kembali. Ia percaya Jalinan berteriak karena disambung, bukan karena terluka, dan ia akan memotong yang terakhir kalinya: akar kedua di Pangkal, yang membuat Ranting hanyut dan Pangkal mati kembali.
+Tiga hari sebelum upacara, tali penanda rute di Titik terpotong — potongan pemangkas, halus dan pasti, pola yang sama dengan Jembatan Utara. Juru Potong, guru Mak Inah yang telah memotong selama empat puluh tahun dan meletakkan pisaunya di kuburan Rangga, telah kembali. Ia percaya Jalinan berteriak karena disambung, bukan karena terluka, dan ia akan memotong yang terakhir kalinya: akar kedua di Pangkal, yang membuat Ranting hanyut dan Pangkal mati kembali.
 
-Upacara itu mengubah segalanya: Dina terjalin, dan jalinnya membawa bakat yang tidak diajarkan siapa pun — ia bisa menyimak jejak tangan yang memotong, dan ia bisa menganyam kembali yang dipotong. Penganyam, peran yang telah hilang sejak Pemangkasan Besar seratus dua puluh tahun lalu. Kini Dina harus mengejar pemangkas tuanya ke Pangkal, menyelamatkan sambungan yang ibunya potong dua belas tahun lalu, dan membuktikan bahwa potongan tidak harus abadi — dengan harga: setiap sambungan yang ia anyam, lengan kirinya menjadi akar.
+Upacara itu mengubah segalanya: Dina terjalin, dan jalinnya membawa bakat yang tidak diajarkan siapa pun — ia bisa menyimak jejak tangan yang memotong, dan ia bisa menganyam kembali yang dipotong. Penganyam, peran yang telah hilang sejak Pemangkasan Besar seratus dua puluh tahun lalu. Kini Dina harus mengejar pemangkas tua itu ke Pangkal, menyelamatkan akar kedua yang pernah dikubur ibunya dua belas tahun lalu, dan membuktikan bahwa potongan tidak harus abadi — dengan harga: setiap sambungan yang ia anyam, lengan kirinya menjadi akar.
 
 ## Karakter
 
