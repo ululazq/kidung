@@ -31,7 +31,7 @@ Para Warden itu — yang telah bertarung sendirian, yang telah jatuh satu per sa
 
 Pertempuran itu berlangsung selama sisa hari itu.
 
-Para Warden Order bertarung dengan cara yang baru — bukan sendirian, tetapi dalam barisan, dengan perisai yang saling mengunci dan pedang yang bergerak dalam pola yang terlatih. Mirek menghilang di antara bayang-bayang menara, dan satu per satu, Chosen yang mencoba menerobos dari sayap jatuh dengan pisau di leher mereka. Lorin berdiri di belakang Elira, dengan tangan yang terentang, memperkuat kubah perak itu dengan pemahaman Sil'vael yang telah ia kumpulkan selama delapan abad.
+Para Warden Order bertarung dengan cara yang baru — bukan sendirian, tetapi dalam barisan, dengan perisai yang saling mengunci dan pedang yang bergerak dalam pola yang terlatih. Mirek menghilang di antara bayang-bayang menara, dan satu per satu, Chosen yang mencoba menerobos dari sayap jatuh dengan pisau di leher mereka. Lorin berdiri di belakang Elira, Ward-nya sendiri menopang tepi kubah perak itu, meringankan beban yang ditanggung Sanctuary.
 
 Dan Elira berdiri di tengah semuanya — dengan tangan yang terentang, dengan Sanctuary yang menyebar dari telapak kakinya, dengan Scepter of the Deep yang menggantung di punggungnya — dan untuk pertama kalinya dalam empat ratus tahun, ia bertarung bukan untuk menahan, tetapi untuk *menang*.
 
@@ -77,7 +77,7 @@ Mereka berkumpul di ruang komando, dengan peta Heart of the World yang terbentan
 
 Elira menatapnya lama. Di dalam dadanya, sesuatu yang telah diam selama empat ratus tahun bergerak — hangat, pelan, seperti api yang mendapat kayu.
 
-"Ada yang harus kau tahu," katanya, akhirnya. "Tahanan Cult yang kami tangkap di Coldreach — ia berbicara sebelum ia mati. Ia berkata bahwa Ilara akan menuju Heart saat kedua bulan sejajar. Dua bulan itu —" ia menatap langit di luar jendela, di mana Lunara dan Vessia menggantung rendah di cakrawala, "— akan sejajar dalam tiga malam."
+"Ada yang harus kau tahu," katanya, akhirnya. "Kabar yang didengar Mirek di lorong-lorong Coldreach: Ilara akan menuju Heart saat kedua bulan sejajar. Dua bulan itu —" ia menatap langit di luar jendela, di mana Lunara dan Vessia menggantung rendah di cakrawala, "— akan sejajar dalam tiga malam."
 
 Keheningan mengisi ruangan itu.
 
@@ -89,7 +89,7 @@ Keheningan mengisi ruangan itu.
 
 Setelah pertempuran itu, Kael menemukan Elira di ruang penyimpanan benteng, di antara senjata dan perisai yang telah melayani Warden yang tidak akan pernah memakainya lagi.
 
-"Aku baru saja menghitung," katanya, duduk di peti yang kosong. "Seratus dua belas Warden menjaga benteng ini. Tiga puluh tujuh yang tersisa. Dan dari tiga puluh tujuh itu, dua belas yang baru saja bertarung di sampingku tidak akan pernah bertarung lagi — karena Chosen mengambil Hearth mereka sebelum kita tiba."
+"Aku baru saja menghitung," katanya, duduk di peti yang kosong. "Seratus dua belas Warden menjaga benteng ini. Tiga puluh tujuh yang tersisa — dan sebagian dari mereka kehilangan Hearth sebelum kita tiba." Ia menatap tangannya. "Silver tiga puluh, kata sistem. Mirek Gold tiga puluh sembilan. Level naik, dan orang-orang tetap jatuh."
 
 Elira tidak menjawab. Ia menunggu.
 

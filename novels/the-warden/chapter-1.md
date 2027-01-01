@@ -7,7 +7,7 @@ Watchtower of the Deep berdiri di ujung dunia — di atas gletser yang tidak per
 
 Elira menghitung hari di dinding tangga.
 
-Itu ritual paginya: naik ke puncak menara, satu takik untuk setiap hari yang sudah lewat, dan ketika takik itu mencapai angka seratus empat puluh enam ribu, ia menambahkan satu garis lagi dengan ujung kukunya. Seratus empat puluh enam ribu seratus lima hari. Empat ratus tahun, dihitung satu per satu, oleh seorang wanita yang tidak bisa melupakan satu hari pun — karena itulah harga dari Hearth yang bermimpi: kau memahami semuanya, dan kau tidak bisa melupakan apa pun.
+Itu ritual paginya: naik ke puncak menara, satu takik untuk setiap hari yang sudah lewat, dan ia menambahkan satu garis lagi dengan ujung kukunya. Seratus empat puluh enam ribu seratus lima hari telah lewat; hari ini adalah hari berikutnya. Empat ratus tahun, dihitung satu per satu, oleh seorang wanita yang tidak bisa melupakan satu hari pun — karena itulah harga dari Hearth yang bermimpi: kau memahami semuanya, dan kau tidak bisa melupakan apa pun.
 
 Karena Sil'vael tidak bisa melupakan. Itu bagian dari kutukan mereka — atau berkah mereka, tergantung siapa yang bertanya. Manusia melupakan. Durn melupakan. Bahkan Vael, yang menciptakan dunia ini, konon melupakan hal-hal yang tidak penting. Tetapi Sil'vael mengingat segalanya: setiap wajah, setiap nama, setiap hari yang dilewati tanpa menyentuh seseorang.
 
@@ -27,7 +27,7 @@ Di bawah menara, salju membentang sejauh mata memandang — dataran putih yang t
 
 Empat ratus tahun, dan salju tidak pernah menulis cerita yang berbeda.
 
-Elira menutup jendela, menggulung selimut bulu yang sudah ia pakai sejak sebelum ia lahir — peninggalan Alden, yang ia warisi bersama menara ini — dan menuruni tangga untuk memeriksa persediaan. Tepung, garam, kayu bakar, dan satu kotak kecil berisi tanah dari Golden Canopy, tempat ia dilahirkan, yang tidak pernah ia buka.
+Elira menutup jendela, menggulung selimut bulu yang sudah ada di menara ini sebelum ia menjadi Keeper — peninggalan Alden, yang ia warisi bersama menara ini — dan menuruni tangga untuk memeriksa persediaan. Tepung, garam, kayu bakar, dan satu kotak kecil berisi tanah dari Golden Canopy, tempat ia dilahirkan, yang tidak pernah ia buka.
 
 Ia tidak pernah membukanya. Empat ratus tahun, dan ia tidak pernah membukanya.
 
@@ -45,7 +45,7 @@ Ia tidak pernah mengucapkannya dengan suara keras. Keeper tidak mengeluh. Keeper
 
 ---
 
-Keeper terakhir sebelum Elira adalah seorang Sil'vael bernama Alden, dan ia telah menjaga menara ini selama tiga ratus tahun sebelum Elira lahir. Ketika waktunya tiba, ia tidak memanggil Elira untuk mengajarinya cara menjaga — ia memanggilnya untuk satu percakapan, di lantai batu yang sama tempat Elira sekarang duduk.
+Keeper terakhir sebelum Elira adalah seorang Sil'vael bernama Alden, dan ia telah menjaga menara ini selama tiga ratus tahun sebelum Elira menggantikannya. Ketika waktunya tiba, ia tidak memanggil Elira untuk mengajarinya cara menjaga — ia memanggilnya untuk satu percakapan, di lantai batu yang sama tempat Elira sekarang duduk.
 
 "Kau tahu kenapa kau dipilih?" tanya Alden. Ia sudah sangat tua bahkan menurut ukuran Sil'vael, dan matanya — mata abu-abu yang telah melihat enam ratus musim dingin — menatap Elira seperti membaca buku.
 
@@ -85,7 +85,7 @@ Scepter itu berdenyut, sekali — seperti jantung yang menjawab.
 
 ---
 
-Sore itu, sesuatu berubah.
+Sore berikutnya, sesuatu berubah.
 
 Elira sedang duduk di lantai batu kamar atas, mengasah pisau yang tidak pernah ia pakai untuk bertarung, ketika Scepter of the Deep bernyanyi lagi. Bukan nyanyian pelan yang biasa ia dengar. Nyanyian itu membentur dinding-dinding menara seperti gelombang, dan sembilan sinar peraknya menyala sekaligus — terang, tajam, seperti sembilan mata yang membuka diri.
 

@@ -5,7 +5,7 @@ chapter: 8
 
 Ilara datang pada malam ketika dua bulan mulai sejajar.
 
-Mereka berkemah di lembah beku di antara dua bukit, dengan Sanctuary Elira yang menyebar di sekeliling mereka dan api yang menyala di tengah. Elira sedang duduk dengan Scepter di pangkuannya, Kael tidur dengan pedang di dekat tangannya, Mirek duduk di tepi kubah dengan pisau di pangkuannya, dan Lorin membaca sesuatu di dekat api — ketika udara berubah.
+Mereka berkemah di lembah beku di antara dua bukit, dengan Sanctuary Elira yang menyebar di sekeliling mereka dan api yang menyala di tengah. Elira sedang duduk dengan Scepter di punggungnya, Kael tidur dengan pedang di dekat tangannya, Mirek duduk di tepi kubah dengan pisau di pangkuannya, dan Lorin membaca sesuatu di dekat api — ketika udara berubah.
 
 Bukan berubah seperti angin berubah. Berubah seperti air berubah ketika sesuatu yang besar berjalan di dalamnya. Sanctuary itu — kubah perak yang tidak pernah goyah, yang telah menahan Chosen dan enforcer dan segala sesuatu yang mencoba menembusnya — mulai bergetar.
 
@@ -27,7 +27,7 @@ Elira berdiri di hadapannya, dengan tangan yang kosong dan tenang, dengan Scepte
 
 "Kau datang untuk mengambil Scepter," kata Elira.
 
-"Aku datang untuk berbicara denganmu." Ilara melangkah mendekat, dan Mirek bergerak — tetapi Elira mengangkat tangannya, menghentikannya. "Aku datang untuk menawarkanmu satu kesempatan terakhir, seperti yang pernah kuberikan padamu, dua abad yang lalu, di Golden Canopy. Kau ingat?"
+"Aku datang untuk berbicara denganmu." Ilara melangkah mendekat, dan Mirek bergerak — tetapi Elira mengangkat tangannya, menghentikannya. "Aku datang untuk menawarkanmu satu kesempatan terakhir, seperti yang pernah kuajukan padamu, dua abad yang lalu, di menara itu. Kau ingat?"
 
 "Aku ingat," kata Elira. "Kau bertanya padaku apakah aku akan mengubah sistem yang kutahu tidak adil, atau membelanya karena aku sudah terbiasa menderita di dalamnya. Dan aku tidak menjawab."
 
@@ -49,7 +49,7 @@ Ilara duduk di dekat api — di dalam Sanctuary, di antara mereka, dengan tenang
 
 "Aku menyebutnya sistem," kata Elira. "Dan sistem tidak bisa dibohongi."
 
-"Sistem bisa diubah." Ilara menatap Scepter of the Deep. "Dan kau memegang kuncinya."
+"Sistem bisa diubah." Ilara menatap Scepter of the Deep. "Dan kau memegang kuncinya. Bantu aku membukanya, Elira. Hollow King akan menulis ulang sistem — waktu akan dihargai, bukan hanya tindakan. Sil'vael akhirnya akan setara."
 
 ---
 

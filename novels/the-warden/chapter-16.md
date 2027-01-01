@@ -11,7 +11,7 @@ Elira berjalan di antara mereka semua, dengan Scepter of the Deep di punggungnya
 
 Rumah-rumah kayu telah berdiri di kaki Heart of the World, dengan cerobong yang berasap dan taman-taman kecil yang ditanam di antara bebatuan. Jalan-jalan yang dulunya sunyi sekarang ramai — Warden yang berlatih di lapangan, Wraithborn yang bekerja di bengkel, anak-anak yang berlari di antara orang dewasa, dan pedagang yang datang dari selatan dengan gerobak yang penuh barang dagangan.
 
-"Kau tahu," kata Tobin — tidak, bukan Tobin; Tobin ada di Rimbor — kata seorang pedagang Hearthkin yang datang seminggu sekali, "ketika aku mendengar bahwa ada garnisun di Heart of the World, aku pikir aku akan menemukan tentara yang muram dan penjaga yang pemarah. Ternyata aku menemukan — kota." Ia menatap anak-anak yang berlari. "Kota dengan anak-anak. Itu tidak pernah kulihat di utara."
+"Kau tahu," kata seorang pedagang Hearthkin yang datang seminggu sekali, "ketika aku mendengar bahwa ada garnisun di Heart of the World, aku pikir aku akan menemukan tentara yang muram dan penjaga yang pemarah. Ternyata aku menemukan — kota." Ia menatap anak-anak yang berlari. "Kota dengan anak-anak. Itu tidak pernah kulihat di utara."
 
 "Itu yang terjadi ketika pintu akhirnya bernapas," kata Elira, yang berdiri di sampingnya. "Kota tumbuh di tempat yang aman."
 
@@ -131,10 +131,8 @@ Dan Elira of the Deep — Keeper terakhir, penjaga yang memilih — menggenggam 
 
 Ia hanya berada di sana.
 
-Di kejauhan, di bawah dua bulan yang menggantung rendah di langit, Heart Garrison mulai bangun — api menyala di cerobong-cerobong, pintu-pintu terbuka, dan suara-suara orang yang mulai hari mereka memenuhi udara pagi. Dan di tengah semua itu, seorang Sil'vael dengan telinga panjang dan rambut perak berdiri di tepi rongga, dengan kunci pintu dunia di punggungnya, dan mendengarkan suara yang paling indah yang pernah ia dengar: suara kota yang hidup, suara pintu yang bernapas, suara orang-orang yang telah ia pilih untuk berdiri di sampingnya.
+Menjelang fajar, Heart Garrison mulai bangun — api menyala di cerobong-cerobong, pintu-pintu terbuka, dan suara-suara orang yang mulai hari mereka memenuhi udara pagi.
 
-Empat ratus tahun menunggu.
+Empat ratus tahun menunggu. Dan sekarang, untuk pertama kalinya, Elira tidak menunggu apa-apa.
 
-Dan sekarang — sekarang, untuk pertama kalinya — Elira tidak menunggu apa-apa. Ia hanya berada di sana, dengan kunci di tangan, dengan rumah di sekelilingnya, dengan seseorang yang membuatnya ingin menghitung hari-hari yang akan datang.
-
-Dan itu, bagi seorang Keeper yang telah menghabiskan empat ratus tahun menghitung hari-hari yang telah lewat, adalah kebebasan yang paling besar.
+Bagi seorang Keeper yang telah menghabiskan empat ratus tahun menghitung hari-hari yang telah lewat, itu adalah kebebasan yang paling besar.

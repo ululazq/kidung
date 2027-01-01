@@ -11,17 +11,17 @@ Elira berdiri di hadapannya dengan Scepter di punggungnya, dan untuk sesaat, ia 
 
 "Council mengirim utusan," kata Elira, dan suaranya terdengar aneh di telinganya sendiri. "Setelah empat ratus tahun, Council mengirim utusan."
 
-"Council tidak pernah berhenti mengirim utusan," kata Lorin, dan untuk sesaat, ada sesuatu yang rumit di wajahnya. "Kami mengirim satu setiap sepuluh tahun. Mereka semua tidak pernah kembali."
+"Council tidak pernah berhenti mengirim utusan," kata Lorin, dan untuk sesaat, ada sesuatu yang rumit di wajahnya. "Kami mengirim satu setiap sepuluh tahun. Tak satu pun yang sampai. Gletser, badai, dan belakangan ini Cult — mereka semua berbalik, atau hilang, sebelum melihat menaranya."
 
-Elira menatapnya. "Aku tidak pernah menerima utusan."
+Elira menatapnya. "Aku tidak pernah menerima utusan. Aku hanya menerima satu kalimat setiap seratus tahun: segel masih utuh."
 
-"Kau tidak pernah *melihat* mereka," koreksi Lorin, dengan suara yang pelan. "Mereka datang, berdiri di kaki menara, dan menunggu. Mereka menunggu selama berminggu-minggu — dan kemudian mereka pergi, karena tidak ada yang menjawab pintu. Kami pikir kau tidak ingin ditemui. Kami pikir —" ia berhenti, "— kami pikir kau mungkin sudah pergi, dan menara itu hanya dihuni oleh Scepter itu sendiri."
+"Kalimat itu dikirim lewat jalur lain," kata Lorin pelan. "Dan karena tak ada utusan yang pernah sampai, Council mengira kau tidak ingin ditemui. Kami pikir —" ia berhenti, "— kami pikir kau mungkin sudah pergi, dan menara itu hanya dihuni oleh Scepter itu sendiri."
 
-Elira menatapnya lama. Empat ratus tahun — dan selama itu, orang-orang dari rumahnya telah berdiri di kaki menaranya, menunggu pintu yang tidak pernah ia buka. Ia telah menghitung hari-hari itu sebagai hari-hari kesepian. Ia tidak pernah tahu bahwa kesepian itu tidak pernah benar-benar sendirian.
+Elira menatapnya lama. Empat ratus tahun — dan selama itu, orang-orang dari rumahnya telah mencoba mencapainya dan gagal di jalan. Ia telah menghitung hari-hari itu sebagai hari-hari kesepian, tanpa tahu bahwa kesepian itu pernah dicoba untuk diakhiri.
 
 "Menara itu sudah tidak ada lagi," kata Elira, akhirnya. "Ia terbakar. Kultus membakarnya."
 
-"Aku tahu." Lorin menatapnya. "Itu sebabnya aku di sini. Council kehilangan kontak dengan utara — dan ketika kami mendengar bahwa Watchtower of the Deep telah jatuh, kami mengirim satu-satunya utusan yang tersisa untuk mencari Keeper terakhir."
+"Aku tahu." Lorin menatapnya. "Council kehilangan kontak dengan utara berminggu-minggu lalu dan mengirimku mencari Keeper terakhir. Kabar menaranya terbakar baru sampai padaku di jalan."
 
 "Dan menemukannya di jalan," kata Mirek, dari tepi, dengan mata yang gelap dan tidak ramah. "Waktu yang beruntung. Terlalu beruntung."
 
@@ -39,13 +39,13 @@ Ia bercerita tentang Golden Canopy — tentang hutan raksasa yang masih berdiri,
 
 Elira menatap api. "Kau tahu tentang Ilara."
 
-"Semua orang di Golden Canopy tahu tentang Ilara." Lorin menatapnya. "Dua abad lalu, ia pergi dari Canopy dengan tuduhan yang membuat Council terbelah. Ia berkata bahwa sistem ini ditulis untuk merugikan ras kami — bahwa Sil'vael dikutuk untuk naik level perlahan, bahwa kami akan selamanya berada di bawah ras-ras yang bertindak cepat. Ia berkata bahwa satu-satunya cara membebaskan ras kami adalah menghancurkan sistem itu sendiri."
+"Semua orang di Golden Canopy tahu tentang Ilara." Lorin menatapnya. "Dua abad lalu, ia meninggalkan menaramu, datang ke Canopy, dan pergi lagi dengan tuduhan yang membuat Council terbelah. Ia berkata bahwa sistem ini ditulis untuk merugikan ras kami — bahwa Sil'vael dikutuk untuk naik level perlahan, bahwa kami akan selamanya berada di bawah ras-ras yang bertindak cepat. Ia berkata bahwa satu-satunya cara membebaskan ras kami adalah menghancurkan sistem itu sendiri."
 
 "Aku tahu," kata Elira. "Aku yang mengajarinya cara berpikir seperti itu."
 
 Lorin menatapnya, dan untuk sesaat, tidak ada yang berkata apa-apa.
 
-"Ilara adalah muridku," kata Elira, dengan suara yang pelan. "Dua ratus tahun yang lalu, sebelum aku menjadi Keeper terakhir, aku adalah Warden muda di Golden Canopy. Aku mengajar kelas tentang Warden — tentang Ward, tentang Aegis, tentang arti melindungi. Ilara adalah murid terbaikku. Ia memahami segalanya lebih cepat daripada siapa pun yang pernah kuajar. Ia memahami — dan kemudian ia mulai bertanya."
+"Ilara adalah muridku," kata Elira, dengan suara yang pelan. "Dua ratus tahun yang lalu, Council mengirimnya ke menara — calon pengganti, katanya, untuk berbagi penjagaan. Aku mengajarinya di sana, di lantai batu yang sama: tentang Ward, tentang Aegis, tentang arti melindungi. Ilara adalah murid terbaikku. Ia memahami segalanya lebih cepat daripada siapa pun yang pernah kuajar. Ia memahami — dan kemudian ia mulai bertanya."
 
 "Aku pernah bertemu dengannya," kata Lorin, dengan suara yang pelan. "Sebelum ia pergi. Ia pernah berdiri di hadapan Council, dan aku ingat cara ia berbicara. Ia tidak berteriak. Ia tidak menuduh. Ia hanya berdiri di sana, dan menjelaskan — dengan tenang, dengan sabar — mengapa sistem ini tidak adil bagi kami. Dan aku ingat bahwa ketika ia selesai, tidak ada satu pun dari kami yang bisa menjawab."
 
@@ -63,13 +63,7 @@ Elira menatap api lama. "Aku bilang padanya: sistem ini tidak adil bagi siapa pu
 
 "Aku tidak menjawab." Elira menatap api. "Dan itu — keheningan itu — yang membuatnya pergi. Bukan kemarahan. Bukan ketidakadilan. Keheninganku. Aku tidak bisa memberinya alasan untuk tetap percaya, jadi ia pergi mencari alasan untuk tidak percaya. Dan ia menemukannya."
 
-"Bertanya apa?"
-
-"Bertanya kenapa." Elira menatap api. "Kenapa kami naik level begitu lambat. Kenapa manusia bisa menyalip kami dalam tiga dekade. Kenapa sistem menghadiahi tindakan dan bukan pemahaman. Aku menjawab seperti aku selalu menjawab: karena itulah cara kerja sistem. Sistem tidak tidak adil — sistem hanya berbeda."
-
-"Dan Ilara tidak menerima jawaban itu."
-
-"Ilara tidak menerima jawaban apa pun." Elira menatap api. "Ia pergi dari Canopy dua abad lalu, dan aku tidak pernah melihatnya lagi. Aku tidak tahu ke mana ia pergi. Aku tidak tahu apa yang terjadi padanya. Aku hanya tahu bahwa ia pergi dengan kemarahan yang tidak bisa ia letakkan — dan kemarahan yang tidak bisa diletakkan akan selalu menemukan tempat untuk berlabuh."
+"Ia pergi dari Canopy dua abad lalu," kata Elira, "dan aku tidak pernah melihatnya lagi. Aku tidak tahu ke mana ia pergi. Aku hanya tahu bahwa ia pergi dengan kemarahan yang tidak bisa ia letakkan — dan kemarahan yang tidak bisa diletakkan akan selalu menemukan tempat untuk berlabuh."
 
 Api berderak di antara mereka. Di kejauhan, di tepi hutan beku, dua bulan mulai naik — dan untuk sesaat, Lorin menatapnya dengan ekspresi yang tidak bisa Elira baca.
 
@@ -87,7 +81,7 @@ Elira menatapnya lama. Di dalam dadanya, sesuatu yang telah diam selama empat ra
 
 "Dan ia berlabuh di Hollow Cult," kata Lorin, dengan suara yang pelan.
 
-"Itu yang dikatakan Ghar." Elira menatap api. "Ghar bilang Ilara mengirim salamnya. Ghar bilang ia akan mengerti. Dan sekarang kau datang, dan kau bilang Ilara adalah Voice of the North — pemimpin Cult di utara."
+"Mirek sudah memberitahuku," kata Elira. "Ghar menyebut nama Ilara di menara, dan Mirek mengonfirmasinya di jalan: Ilara adalah Voice of the North — pemimpin Cult di utara."
 
 "Bukan hanya di utara." Lorin menatapnya. "Ilara adalah salah satu dari tiga Voice regional Cult. Ia memimpin seluruh sayap utara Cult — dan ia telah melakukannya selama seratus tahun, tanpa pernah diketahui oleh siapa pun di Canopy. Kami baru tahu ketika pasukannya mulai bergerak ke selatan."
 

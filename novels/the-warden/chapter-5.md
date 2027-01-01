@@ -29,7 +29,7 @@ Elira menatapnya lama. Di dalam dada Wraithborn itu, ia bisa melihatnya — deng
 
 "Chosen tidak bisa mencuri dariku," kata Mirek, "tapi mereka bisa menusukku. Ternyata itu masih bisa sakit."
 
-"Masuk." Elira membuka Scepter itu — dan Sanctuary-nya menyebar, dingin dan perak, menutupi ruang di sekitar batu itu. "Di dalam zona ini, mereka tidak bisa mencuri darimu — atau dari siapa pun. Kau aman di sini."
+"Masuk." Elira membuka Sanctuary-nya — dan kubah perak itu menyebar, dingin dan perak, menutupi ruang di sekitar batu itu. "Di dalam zona ini, mereka tidak bisa mencuri darimu — atau dari siapa pun. Kau aman di sini."
 
 Mirek menatap kubah perak itu dengan mata yang gelap dan tidak percaya. "Apa ini?"
 
@@ -69,11 +69,11 @@ Mirek menatapnya lama, lalu menggeleng pelan — sesuatu yang bisa menjadi kekag
 
 "Artinya ia tidak akan berhenti mengejar." Mirek tertawa pelan, tawa yang kering dan pahit. "Tapi kau sudah tahu itu, bukan? Kau sudah tahu sejak menara itu terbakar."
 
-"Aku sudah tahu sejak empat ratus tahun lalu," kata Elira. "Aku hanya tidak pernah punya alasan untuk berhenti berlari sampai sekarang."
+"Aku sudah tahu sejak empat ratus tahun lalu," kata Elira. "Aku hanya tidak pernah punya alasan untuk berhenti menunggu sampai sekarang."
 
 ---
 
-Mereka berkemah di dalam Sanctuary malam itu.
+Malam berikutnya, mereka berkemah lagi di dalam Sanctuary.
 
 Mirek tidak banyak berbicara — tidak pada awalnya. Ia duduk di tepi kubah, dengan pisau di pangkuannya, dan menatap kegelapan di luar seperti orang yang tidak bisa mempercayai keamanan. Tetapi ketika Kael membagikan roti, ia menerimanya. Ketika Elira menuangkan teh — teh terakhir dari Golden Canopy — ia meminumnya, dan untuk sesaat, matanya yang gelap itu berhenti.
 
@@ -108,6 +108,8 @@ Di dalam dadanya, sesuatu berdenyut — pelan, hangat, seperti api yang mendapat
 "Kau naik level lagi," kata Mirek, dari tepi kubah, tanpa menoleh. "Gold 40. Empat ratus tahun untuk mencapai angka yang akan dicapai manusia dalam tiga puluh. Aku bisa merasakannya, kau tahu. Wraithborn tidak bisa melihat level seperti Seer, tapi kami bisa merasakan perubahan. Seperti merasakan air yang berubah hangat."
 
 "Itu bukan prestasi," kata Elira. "Itu waktu."
+
+Di seberang api, Kael mengangkat kepalanya. "Aku juga naik," katanya pelan. "Silver dua puluh empat. Melindungi orang yang diburu, rupanya, juga deeds."
 
 "Waktu yang dihabiskan untuk sesuatu," kata Mirek, dan untuk pertama kalinya, suaranya tidak pahit — hanya pelan. "Aku sudah empat puluh tahun berlari. Aku tidak tahu bagaimana rasanya berdiri diam. Mungkin itulah kenapa aku tidak bisa berhenti mengikutimu — kau berdiri seperti orang yang tahu cara berdiri."
 

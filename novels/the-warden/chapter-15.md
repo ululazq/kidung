@@ -17,7 +17,7 @@ Pasukan Ilara telah bubar. Chosen yang tersisa — yang Hearth curiannya mulai m
 
 Elira menatapnya lama. "Kau berubah, Kael."
 
-"Kau yang mengubahku." Kael tersenyum — senyum yang lelah, senyum yang tulus. "Dua minggu yang lalu, aku datang ke menaramu untuk memeriksa Scepter. Sekarang aku berdiri di kaki pintu dunia, merencanakan masa depan untuk orang-orang yang tidak pernah kukenal. Itu bukan sesuatu yang bisa kulakukan sebelum bertemu denganmu."
+"Kau yang mengubahku." Kael tersenyum — senyum yang lelah, senyum yang tulus. "Tiga minggu lebih yang lalu, aku datang ke menaramu untuk memeriksa Scepter. Sekarang aku berdiri di kaki pintu dunia, merencanakan masa depan untuk orang-orang yang tidak pernah kukenal. Itu bukan sesuatu yang bisa kulakukan sebelum bertemu denganmu."
 
 "Itu sesuatu yang selalu bisa kau lakukan," kata Elira. "Kau hanya belum punya alasan untuk melakukannya."
 
@@ -27,15 +27,15 @@ Kael menatapnya lama, dan di bawah dua bulan yang mulai menjauh, tidak ada yang 
 
 Heart Garrison didirikan seminggu kemudian.
 
-Bukan keputusan yang dibuat oleh siapa pun — keputusan yang dibuat oleh keadaan. Rongga itu perlu dijaga. Pintu yang telah ditutup dengan cara yang benar perlu diawasi — bukan untuk dikunci, tetapi untuk dipastikan bahwa ia tidak akan pernah ditutup dengan cara yang salah. Dan tiga puluh tujuh Warden yang tersisa dari benteng itu tidak punya tempat untuk kembali — benteng mereka telah dihancurkan, dan Heart of the World adalah satu-satunya rumah yang tersisa.
+Bukan keputusan yang dibuat oleh siapa pun — keputusan yang dibuat oleh keadaan. Rongga itu perlu dijaga. Pintu yang telah ditutup dengan cara yang benar perlu diawasi — bukan untuk dikunci, tetapi untuk dipastikan bahwa ia tidak akan pernah ditutup dengan cara yang salah. Dan tiga puluh tujuh Warden yang tersisa dari benteng itu tidak punya tempat untuk kembali — benteng mereka rusak dan terlalu jauh dari pintu yang kini harus diawasi, dan Heart of the World adalah satu-satunya rumah yang tersisa.
 
-Mereka membangunnya dengan tangan mereka sendiri — bukan dengan sihir, tetapi dengan batu, kayu, dan kerja keras. Ryk, Warden tua yang telah menjaga perbatasan selama tiga puluh tahun, mengawasi pembangunan tembok. Lorin, yang telah memutuskan untuk tinggal, mengajar kelas-kelas kecil di malam hari — tentang sistem, tentang segel, tentang hal-hal yang telah ia pelajari selama delapan abad. Dan para Wraithborn, yang tidak pernah diizinkan tinggal di mana pun, membangun rumah mereka sendiri untuk pertama kalinya.
+Mereka membangunnya dengan tangan mereka sendiri — bukan dengan sihir, tetapi dengan batu, kayu, dan kerja keras. Ryk, Warden tua yang telah menjaga perbatasan selama tiga puluh tahun, mengawasi pembangunan tembok — palu pembuat batu pemberian kafilah Durn akhirnya menemukan pekerjaannya di tangannya, memecah batu fondasi seperti memecah roti. Lorin, yang telah memutuskan untuk tinggal, mengajar kelas-kelas kecil di malam hari — tentang sistem, tentang segel, tentang hal-hal yang telah ia pelajari selama delapan abad. Dan para Wraithborn, yang tidak pernah diizinkan tinggal di mana pun, membangun rumah mereka sendiri untuk pertama kalinya.
 
 "Aku tidak pernah berpikir aku akan membangun sesuatu," kata Mirek, berdiri di samping Elira pada hari pertama pembangunan, menatap tembok yang baru mulai berdiri. "Empat puluh tahun, dan aku hanya merusak sesuatu. Sekarang aku — aku membangun."
 
 "Itu yang terjadi ketika kau berhenti berlari," kata Elira. "Kau mulai membangun."
 
-"Order pusat telah menyetujui," kata Kael, meletakkan gulungan di atas meja kayu di ruang komando yang baru. "Heart Garrison diakui sebagai pos terdepan Order yang resmi. Aku diangkat sebagai komandan pertamanya."
+"Order pusat telah menyetujui," kata Kael, meletakkan gulungan di atas meja kayu di ruang komando yang baru. "Heart Garrison diakui sebagai pos terdepan Order yang resmi. Aku diangkat sebagai komandan pertamanya." Ia menggeleng, masih tidak percaya. "Gold tiga puluh empat, kata sistem. Dua level sejak pertempuran."
 
 "Selamat," kata Elira, dari dekat jendela. "Kau layak mendapatkannya."
 
@@ -79,9 +79,9 @@ Surat dari King Aldred tiba di Heart Garrison — gulungan panjang yang ditandat
 
 Elira berdiri di dekat jendela, mendengarkan, dan di dalam dadanya, sesuatu yang telah diam selama empat ratus tahun bergerak — pelan, hangat, seperti air yang akhirnya menemukan jalan ke sungai.
 
-Level 52. Sapphire.
+Level 52. Sapphire — melewati lima puluh satu, ambang Sapphire, dalam denyut yang sama.
 
-Empat ratus tahun untuk Gold 38 — dan beberapa pekan untuk empat belas. Melindungi Chosen yang berjalan ke selatan. Melindungi Wraithborn yang akhirnya punya tempat. Melindungi rasnya sendiri — untuk pertama kalinya, tidak seorang diri.
+Empat ratus tahun untuk Gold 38 — dan beberapa pekan untuk empat belas level berikutnya. Melindungi Chosen yang berjalan ke selatan. Melindungi Wraithborn yang akhirnya punya tempat. Melindungi rasnya sendiri — untuk pertama kalinya, tidak seorang diri.
 
 "Kau tahu," katanya, ketika Kael selesai membaca, "ketika aku mulai perjalanan ini, aku berpikir bahwa aku sedang membawa kunci ke pintu. Aku tidak tahu bahwa aku sedang membawa sesuatu yang lain — sesuatu yang akan mengubah dunia."
 

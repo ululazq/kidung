@@ -41,7 +41,7 @@ Malam itu, sebelum perang, mereka berkumpul.
 
 Tiga puluh tujuh Warden Order dari benteng itu — yang tersisa. Mereka berdiri dalam lingkaran di sekitar api, dengan pedang yang telah mereka asah dan perisai yang telah mereka perbaiki, dan ketika Elira berjalan ke tengah lingkaran itu, mereka menoleh kepadanya — tidak seperti orang yang menatap pemimpin, tetapi seperti orang yang menatap harapan.
 
-Warden tua yang berbicara di benteng itu — namanya Ryk, dan ia telah bertarung di bawah tiga komandan dalam tiga puluh tahun — berdiri dan menatap Elira dengan mata yang lelah tetapi jujur.
+Warden tua yang berbicara di benteng itu — namanya Ryk, seorang Durn yang telah bertarung di bawah tiga komandan dalam tiga puluh tahun — berdiri dan menatap Elira dengan mata yang lelah tetapi jujur.
 
 "Kau tahu," katanya, "aku telah menghabiskan tiga puluh tahun menjaga perbatasan ini. Aku telah melihat Chosen, enforcer, dan segalanya di antaranya. Aku tidak pernah berpikir aku akan melihat hari di mana aku berdiri di samping Keeper of the Deep." Ia berhenti. "Dan aku tidak pernah berpikir aku akan mati dengan perasaan bahwa aku sedang mati untuk sesuatu yang benar."
 
@@ -51,7 +51,7 @@ Warden tua yang berbicara di benteng itu — namanya Ryk, dan ia telah bertarung
 
 Mereka berkumpul dalam lingkaran itu — tiga puluh tujuh Warden, sepuluh Wraithborn, seorang Sil'vael tua dari Canopy, seorang manusia muda yang telah menjadi komandan, dan seorang Keeper yang telah menjaga selama empat ratus tahun. Dan untuk sesaat, sebelum perang, mereka hanya berdiri di sana — orang-orang yang telah memilih untuk berdiri di pintu yang menakutkan, bersama-sama.
 
-"Mereka datang," kata Mirek, berdiri di samping Elira. "Aku bilang pada mereka bahwa ada Sanctuary di sini — zona di mana tidak ada yang bisa dicuri. Aku bilang pada mereka bahwa Keeper of the Deep membutuhkan orang-orang yang tidak bisa dicuri. Mereka tidak percaya. Tapi mereka datang."
+"Mereka datang," kata Mirek, berdiri di samping Elira. "Aku meninggalkan tanda-tanda lama kami di jalan sejak Coldreach — tanda yang hanya dibaca Wraithborn. Aku bilang pada mereka bahwa ada Sanctuary di sini — zona di mana tidak ada yang bisa dicuri. Aku bilang pada mereka bahwa Keeper of the Deep membutuhkan orang-orang yang tidak bisa dicuri. Mereka tidak percaya. Tapi mereka datang."
 
 "Kenapa?" tanya Elira.
 
@@ -62,6 +62,8 @@ Elira menatap sepuluh Wraithborn itu — sepuluh bayangan yang berdiri di tepi c
 "Kau tahu," kata salah satu Wraithborn — seorang wanita dengan rambut hitam yang panjang dan mata yang gelap seperti sumur — "kami tidak pernah punya alasan untuk bertarung untuk dunia yang memburu kami. Tapi malam ini — malam ini, dunia itu sedang berjuang untuk bertahan. Dan kami menyadari bahwa kami lebih suka bertarung untuk dunia yang bisa berubah daripada bersembunyi dari dunia yang tidak mau berubah."
 
 "Kalau begitu," kata Elira, "berdiri di sampingku. Dan kita akan berubah bersama."
+
+Menjelang tengah malam, kafilah Durn yang mereka temui di tanah mati tiba dengan gerobak senjata tambahan, dan pedagang Hearthkin itu muncul di belakang mereka, mengaku keberuntungannya menuntunnya ke jalan yang sama. Bala bantuan kecil — tetapi bala bantuan.
 
 ---
 

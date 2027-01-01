@@ -71,7 +71,7 @@ Elira menatapnya lama. Lalu ia menutup kotak itu, meletakkannya kembali di rak, 
 
 "Ke selatan?" Kael berdiri. "Ke mana?"
 
-"Ke Heart of the World." Elira menggenggam Scepter of the Deep yang menggantung di punggungnya. "Ia berbicara. Ia bilang segel itu sekarat. Ia bilang aku harus membawanya ke tempat ia diciptakan — sebelum Cult menemukannya lebih dulu."
+"Ke Heart of the World." Elira menggenggam Scepter of the Deep yang bersandar di sampingnya. "Ia berbicara. Ia bilang segel itu sekarat. Ia bilang aku harus membawanya ke tempat ia diciptakan — sebelum Cult menemukannya lebih dulu."
 
 "Kau percaya padanya?"
 
@@ -95,7 +95,7 @@ Elira menatapnya. Di dalam dadanya, sesuatu yang telah diam selama empat ratus t
 
 Pagi itu, Elira melakukan hal yang belum pernah ia lakukan dalam hidupnya: ia meninggalkan Watchtower of the Deep.
 
-Ia menuliskan namanya di bawah nama-nama Keeper sebelumnya — Alden, dan dua belas nama lain yang telah menjaga menara ini sebelum dia, yang namanya ia hafal karena Sil'vael tidak bisa melupakan. Lalu ia mengambil Scepter of the Deep, kotak tanah dari Golden Canopy, dan satu kantong teh yang tersisa.
+Ia menuliskan namanya di bawah nama-nama Keeper sebelumnya — Alden, dan nama-nama lain yang telah menjaga menara ini sebelum dia, yang namanya ia hafal karena Sil'vael tidak bisa melupakan. Lalu ia mengambil Scepter of the Deep, kotak tanah dari Golden Canopy, dan satu kantong teh yang tersisa.
 
 "Kau tidak membawa selimut?" tanya Kael, dari pintu.
 
@@ -121,19 +121,15 @@ Kael menatap titik-titik hitam itu lama. Lalu ia berbalik dan berjalan mengejar 
 
 "Kau tahu," katanya, dengan suara yang mencoba ringan, "ketika aku bergabung dengan Order, aku membayangkan petualangan yang lebih — tenang. Lebih banyak teh. Lebih sedikit orang yang mengejar kita."
 
-"Kau bisa kembali ke menara," kata Elira. "Pasti masih ada teh di sana."
-
-"Menara itu terbakar."
-
-"Ah. Benar." Dan untuk sesaat — hanya sesaat — sudut mulut Elira terangkat, hampir menjadi senyum.
+"Teh terakhir sudah kubawa," kata Elira. Dan untuk sesaat — hanya sesaat — sudut mulutnya terangkat, hampir menjadi senyum.
 
 Mereka berjalan sepanjang hari, melewati gletser yang sama yang telah Elira pandangi selama empat ratus tahun — tetapi sekarang, gletser itu terasa berbeda. Ia terasa seperti jalan, bukan seperti batas. Ia terasa seperti awal, bukan seperti akhir.
 
-Dan ketika matahari kutub mulai tenggelam, dan dua bulan mulai naik di langit yang gelap, Elira Ash — tidak, Elira of the Deep, Keeper yang akhirnya pergi — melihat sesuatu yang belum pernah ia lihat dalam empat ratus tahun: cahaya di cakrawala selatan. Cahaya dari dunia yang telah bergerak tanpa dia. Cahaya dari dunia yang sedang menunggunya.
+Dan ketika matahari kutub mulai tenggelam, dan dua bulan mulai naik di langit yang gelap, Elira of the Deep, Keeper yang akhirnya pergi, melihat sesuatu yang belum pernah ia lihat dalam empat ratus tahun: cahaya di cakrawala selatan. Cahaya dari dunia yang telah bergerak tanpa dia. Cahaya dari dunia yang sedang menunggunya.
 
-Di belakangnya, titik-titik hitam terus mengikuti — diam, sabar, seperti bayangan yang menunggu malam.
+Di belakang mereka, titik-titik hitam terus mengikuti — diam, sabar, seperti bayangan yang menunggu malam.
 
-Tapi di kejauhan, ketika mereka hampir kehilangan menara itu dari pandangan, Kael berhenti dan menoleh — dan ia melihat sesuatu yang membuatnya membeku.
+Tapi di kejauhan, ketika menara itu hampir hilang dari pandangan, Kael berhenti dan menoleh — dan ia melihat sesuatu yang membuatnya membeku.
 
 "Elira," katanya, dengan suara yang pelan. "Lihat."
 

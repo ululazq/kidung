@@ -67,7 +67,7 @@ Elira menatapnya. Manusia itu — anak manusia ini, yang belum berumur tiga pulu
 
 "Kau tidak tahu apa-apa tentang penjagaanku," kata Elira.
 
-"Aku tahu kau tidak punya siapa-siapa di sini." Kael menatap ruangan itu: satu cangkir, satu selimut, satu pisau yang tidak pernah digunakan. "Aku tahu Order tidak pernah mengirim pesan lain selain 'segel masih utuh'. Aku tahu Council berhenti mengirim orang ke sini sebelum kau lahir, dan tidak pernah memberitahumu mengapa." Ia berhenti. "Aku tahu apa artinya menjadi satu-satunya orang di dunia, dan memiliki hanya satu percakapan dalam tiga puluh tahun."
+"Aku tahu kau tidak punya siapa-siapa di sini." Kael menatap ruangan itu: satu cangkir, satu selimut, satu pisau yang tidak pernah digunakan. "Aku tahu Order tidak pernah mengirim pesan lain selain 'segel masih utuh'. Aku tahu Council berhenti datang ke sini, dan tidak pernah memberitahumu mengapa." Ia berhenti. "Aku tahu apa artinya menjadi satu-satunya orang di dunia, dan hanya memiliki Scepter untuk diajak bicara."
 
 Elira berdiri. "Kau bicara terlalu banyak untuk seseorang yang baru datang."
 
@@ -79,11 +79,11 @@ Elira berdiri. "Kau bicara terlalu banyak untuk seseorang yang baru datang."
 
 Elira berhenti. Dari semua pertanyaan yang ia duga — tentang segel, tentang kultus, tentang Scepter — pertanyaan ini tidak pernah ia duga.
 
-"Karena kami memahami," katanya, akhirnya. "Kalian bertindak dulu, dan tindakan memberi kalian level. Kami memahami dulu, dan pemahaman datang perlahan. Manusia yang lahir seratus tahun setelahku bisa menyalipku dalam tiga dekade." Ia menatap Kael. "Seperti kau, mungkin. Silver dua puluh dua — pada usiamu. Berapa lama kau butuh untuk mencapai Silver?"
+"Karena kami memahami," katanya, akhirnya. "Kalian bertindak dulu, dan tindakan memberi kalian level. Kami memahami dulu, dan pemahaman datang perlahan. Manusia yang lahir seratus tahun setelahku bisa menyalipku dalam tiga dekade." Ia menatap Kael. "Seperti kau, mungkin. Silver dua puluh dua — pada usiamu. Kapan kau mencapai Silver?"
 
-"Tiga tahun," kata Kael, dengan nada yang hampir malu.
+"Tiga tahun lalu," kata Kael, dengan nada yang hampir malu. "Pada usia dua puluh satu."
 
-"Tiga tahun." Elira mengangguk, tanpa pahit — hanya faktual. "Aku butuh tiga ratus untuk mencapai Gold. Dan aku tidak menyalahkan sistem untuk itu. Sistem tidak menulis kecepatan. Sistem menulis kebenaran: level naik dari apa yang kau lakukan dan pahami. Kalian bertindak. Kami memahami. Itu bukan ketidakadilan. Itu perbedaan."
+"Dua puluh satu." Elira mengangguk, tanpa pahit — hanya faktual. "Aku butuh tiga ratus untuk mencapai Gold. Dan aku tidak menyalahkan sistem untuk itu. Sistem tidak menulis kecepatan. Sistem menulis kebenaran: level naik dari apa yang kau lakukan dan pahami. Kalian bertindak. Kami memahami. Itu bukan ketidakadilan. Itu perbedaan."
 
 "Dan itu tidak membuatmu marah?" tanya Kael, dengan sungguh-sungguh.
 
@@ -93,7 +93,7 @@ Elira menatapnya lama. "Malam-malam di utara panjang, Kael. Panjang dan sunyi. A
 
 Malam itu, ketika Kael tidur di lantai bawah, Elira duduk di kamar atas dengan Scepter of the Deep di pangkuannya.
 
-Ia tidak bisa tidur. Bukan karena Scepter itu — tidak hanya karena Scepter itu. Tetapi karena, untuk pertama kalinya dalam tiga puluh tahun, ada orang lain yang bernapas di dalam menara ini. Ada suara lain selain suaranya sendiri. Ada jejak lain di salju di luar.
+Ia tidak bisa tidur. Bukan karena Scepter itu — tidak hanya karena Scepter itu. Tetapi karena, untuk pertama kalinya dalam puluhan tahun, ada orang lain yang bernapas di dalam menara ini. Ada suara lain selain suaranya sendiri. Ada jejak lain di salju di luar.
 
 Sil'vael tidak bisa melupakan. Dan malam itu, Elira menyadari bahwa ia juga tidak bisa tidak memperhatikan: manusia muda itu membawa kehangatan ke dalam ruangan yang dingin ini. Bukan kehangatan api — tetapi kehangatan kehadiran, kehangatan suara, kehangatan orang yang percaya pada sesuatu.
 

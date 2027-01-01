@@ -53,7 +53,7 @@ Ia membuka Sanctuary-nya — kubah perak yang menyebar dari telapak kakinya, mel
 
 "Sanctuary adalah warisan Keeper," kata Elira. "Ia bukan kekuatanku — ia adalah warisan. Ia bisa berdiri tanpa aku. Aku hanya perlu memilih di mana ia berdiri." Ia menatap desa yang sunyi itu. "Dan desa ini — desa ini membutuhkan tempat untuk berdiri."
 
-Ia menutup matanya, dan Sanctuary itu mengeras — menjadi kubah yang tidak bergantung pada kehadirannya, yang berdiri sendiri di tengah desa yang kosong, yang akan menahan pencurian selama berhari-hari, berminggu-minggu, sampai ia memudar dengan sendirinya.
+Ia menutup matanya, dan Sanctuary itu mengeras — menjadi kubah yang tidak bergantung pada kehadirannya, yang berdiri sendiri di tengah desa yang kosong, yang akan menahan pencurian selama beberapa hari, sampai ia memudar dengan sendirinya.
 
 "Kita pergi," kata Elira, dan ia berbalik, dan berjalan keluar dari desa itu — meninggalkan kubah perak yang bersinar di belakangnya, satu-satunya penjaga yang tersisa untuk orang-orang yang tidak bisa menjaga diri mereka sendiri.
 
@@ -77,7 +77,7 @@ Durn tua itu menatapnya lama. Lalu matanya berhenti di Scepter of the Deep yang 
 
 Elira menatapnya. "Aku tidak ingat pernah meninggalkan Sanctuary di desa Durn."
 
-"Bukan kau," kata Durn tua itu, dengan senyum yang pelan. "Keeper sebelum kau. Alden — kau tahu namanya? Ia melewati tanah kami, bertahun-tahun yang lalu, dan ia meninggalkan sesuatu yang tidak pernah ia ceritakan kepada siapa pun." Ia menatap Elira. "Kami Durn tidak melupakan hal-hal yang menyelamatkan kami. Dan kami membayar utang kami."
+"Bukan kau," kata Durn tua itu, dengan senyum yang pelan. "Keeper sebelum kau. Alden — kau tahu namanya? Ia melewati tanah kami dalam perjalanan menuju menara utara, bertahun-tahun yang lalu, dan ia meninggalkan sesuatu yang tidak pernah ia ceritakan kepada siapa pun." Ia menatap Elira. "Kami Durn tidak melupakan hal-hal yang menyelamatkan kami. Dan kami membayar utang kami."
 
 Ia berbalik dan memberi perintah dalam bahasa Durn yang kasar, dan para pengemudi itu mulai memindahkan muatan dari gerobak: senjata — pedang, perisai, dan sesuatu yang lebih berat, yang terbungkus kain tebal.
 
@@ -134,5 +134,11 @@ Kael menatapnya lama. "Kau tahu, kau berbicara seperti orang yang telah hidup se
 Kael tersenyum — senyum yang pelan, senyum yang tidak bisa ia tahan. "Kalau begitu, aku senang aku ada di sini untuk melihatmu mengerti."
 
 Elira tidak menjawab. Tetapi di dalam dadanya, sesuatu yang telah diam selama empat ratus tahun bergerak — pelan, hangat, seperti api yang mendapat kayu.
+
+"Kau takut mati, Elira?" tanya Kael tiba-tiba.
+
+"Aku tidak takut mati, Kael," kata Elira. "Aku takut mati sebelum memahami mengapa aku menjaga."
+
+Di dalam dadanya, sesuatu berdenyut pelan. Emerald 43 — satu level sejak Coldreach. Di seberang api, Mirek merasakan denyutnya sendiri dan menggerutu, "Gold tiga puluh tujuh." Kael tertawa kecil. "Silver dua puluh delapan. Kita semua naik di tanah mati ini."
 
 Di kejauhan, di selatan, gunung Heart of the World berdiri di cakrawala — dan di puncaknya, sesuatu yang gelap terus berputar, seperti awan yang menunggu.

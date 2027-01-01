@@ -83,7 +83,7 @@ Dan ia mengayunkan tangannya — tangan yang tiba-tiba bersinar dengan warna-war
 
 Pertempuran itu tidak berlangsung lama, tetapi terasa seperti berlangsung seumur hidup.
 
-Ghar menghantam Sanctuary berulang kali — setiap hantaman memecah dinding peraknya, dan setiap retakan itu Elira rasakan di dalam tubuhnya sendiri, seperti orang yang menahan hantaman dengan tulangnya. Ward bukanlah kekuatan yang menyerang; Ward adalah kekuatan yang menahan. Dan Ghar, dengan level yang diisi ulang dari seribu korban, menahan lebih lama daripada yang seharusnya.
+Ghar menghantam Sanctuary berulang kali — setiap hantaman memecah dinding peraknya, dan setiap retakan itu Elira rasakan di dalam tubuhnya sendiri, seperti orang yang menahan hantaman dengan tulangnya. Ward bukanlah kekuatan yang menyerang; Ward adalah kekuatan yang menahan. Dan Ghar, dengan level yang diisi ulang dari korban-korban yang tak terhitung, menahan lebih lama daripada yang seharusnya.
 
 "Elira!" Kael melompat ke depan, dengan pedang yang akhirnya terhunus — dan Ghar menangkap bilah itu dengan tangannya yang telanjang, tanpa berkedip. Darah mengalir — tetapi darah yang mengalir dari telapak tangan Durn itu gelap, hampir hitam, dan tidak membeku di udara dingin.
 
@@ -101,9 +101,9 @@ Ghar berbalik — dan untuk sesaat, hanya sesaat, sesuatu berubah di matanya yan
 
 Lalu warna-warna asing itu kembali, membanjiri matanya, dan Ghar mengayunkan tangannya — dan Kael terbang ke dinding dengan suara yang membuat Elira merasakan tulang-tulangnya sendiri bergetar.
 
-"Kael!" Elira melompat maju, dan Ward-nya melebar — bukan untuk menahan, tetapi untuk *memeluk*: Sanctuary menyebar ke seluruh ruangan, menutupi Kael yang jatuh, menutupi dinding yang retak, menutupi Ghar yang berdiri di tengahnya dengan tangan yang masih bersinar.
+"Kael!" Elira melompat maju — Aegis-nya menyerap hantaman susulan yang seharusnya menghantam Kael yang jatuh — dan Ward-nya melebar — bukan untuk menahan, tetapi untuk *memeluk*: Sanctuary menyebar ke seluruh ruangan, menutupi Kael yang jatuh, menutupi dinding yang retak, menutupi Ghar yang berdiri di tengahnya dengan tangan yang masih bersinar.
 
-"Kau masih di sana," kata Elira, berdiri di hadapan Ghar, dengan suara yang pelan. "Di dalam lubang itu. Aku bisa melihatmu, Ghar. Aku bisa melihat Hearth yang dicuri dari seribu orang, dan aku bisa melihat sisamu yang masih ada di dasar lubang itu — sekecil apa pun."
+"Kau masih di sana," kata Elira, berdiri di hadapan Ghar, dengan suara yang pelan. "Di dalam lubang itu. Aku bisa melihatmu, Ghar. Aku bisa melihat Hearth yang dicuri dari orang-orang yang tak terhitung, dan aku bisa melihat sisamu yang masih ada di dasar lubang itu — sekecil apa pun."
 
 Ghar berhenti.
 
@@ -138,6 +138,8 @@ Level 39.
 "Kau naik level," kata Kael, dengan mata yang melebar. "Gold 39. Melindungi menara itu — melindungi—" ia berhenti.
 
 "Melindungi apa yang menjadi milikku," selesaikan Elira, dengan suara yang pelan. "Itu deeds, Kael. Itu cara kerja sistem. Bukan menyerang. Melindungi."
+
+Kael terdiam. Di dalam dadanya sendiri, sesuatu berdenyut — pelan, hangat. Silver 23. Ia menatap tangannya yang gemetar, lalu tertawa kecil, tidak percaya. "Aku juga," katanya. "Silver dua puluh tiga."
 
 Kael menatapnya lama. Lalu ia berkata, dengan suara yang tiba-tiba lebih kecil: "Siapa Ilara?"
 

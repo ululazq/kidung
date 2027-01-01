@@ -15,13 +15,13 @@ language: "Indonesian"
 
 # The Warden
 
-> **Status: Complete** — 16 bab · ±30.500 kata
+> **Status: Complete** — 16 bab · ±30.700 kata
 
 ## Sinopsis
 
 Setelah peristiwa **The Prism**, segel **Hollow King** di **Heart of the World** melemah — dan bisikan-nya mulai terdengar di utara. Di sana, di **Watchtower of the Deep**, berdiri **Elira**: Sil'vael **Warden** Gold 38 yang telah menjaga **Scepter of the Deep** selama 400 tahun.
 
-Sil'vael dikutuk oleh sistem yang ia jaga: Hearth mereka naik level dari *pemahaman* — lambat, dalam, dan kalah oleh manusia yang bertindak cepat. Dalam tiga dekade, seorang pencuri level seperti Vance Marlowe menyalip penjagaan empat abad Elira. Dan mantan muridnya, **Ilara** — kini **Voice of the North** Hollow Cult — percaya bahwa satu-satunya cara membebaskan rasnya adalah menghancurkan sistem itu sendiri.
+Sil'vael dikutuk oleh sistem yang ia jaga: Hearth mereka naik level dari *pemahaman* — lambat, dalam, dan kalah oleh manusia yang bertindak cepat. Dalam tiga dekade, seorang pencuri level seperti Vance Marlowe — yang naik dari Silver ke Gold dalam sebulan dengan level curian — menyalip penjagaan empat abad Elira. Dan mantan muridnya, **Ilara** — kini **Voice of the North** Hollow Cult — percaya bahwa satu-satunya cara membebaskan rasnya adalah menghancurkan sistem itu sendiri.
 
 **The Warden** adalah novel kedua universe Auren: kisah tentang penjaga yang akhirnya meninggalkan penjagaannya, tentang waktu yang tidak adil, dan tentang keputusan paling sulit seorang Warden — apakah sistem yang mengutukmu masih layak kau lindungi, atau layak kau biarkan terbakar. Bersama Kael (Warden muda Order), Mirek (Wraithborn yang tak bisa dicuri), dan jutaan Hearth di ujung segel, Elira harus memilih.
 

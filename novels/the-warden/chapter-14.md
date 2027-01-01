@@ -177,7 +177,7 @@ Ilara berdiri di kaki pintu itu, dengan air mata yang telah kering di wajahnya. 
 
 "Tapi aku bisa melakukan satu hal." Ilara menatap mahkota yang tergeletak di tanah itu. "Aku bisa membawa ini jauh dari sini — dan memastikan bahwa tidak ada yang akan pernah menemukannya lagi. Bukan untuk Hollow King. Bukan untuk Cult. Untuk —" ia berhenti, dan untuk pertama kalinya, ada sesuatu yang mirip senyum di wajahnya, "— untuk sistem yang telah kupelajari untuk dipercaya kembali."
 
-Elira menatapnya lama. Dengan bagian dari dirinya yang melihat Hearth, ia melihat nyala api di dada Ilara — nyala yang telah dikelilingi warna-warna asing selama dua abad, tetapi yang sekarang terbakar dengan warna yang bersih.
+Elira menatapnya lama. Dengan bagian dari dirinya yang melihat Hearth, ia melihat nyala api di dada Ilara — nyala yang telah dikelilingi warna-warna asing selama dua abad, yang kini memudar sebagian, seolah sebagian level curian itu telah ia lepaskan bersama mahkotanya. Belum bersih. Tetapi mulai.
 
 "Aku akan mengingatmu," kata Elira. "Aku akan mengingat bahwa kau pernah menjadi muridku. Aku akan mengingat bahwa kau pernah percaya pada sesuatu. Dan ketika sistem ini akhirnya belajar bahwa waktu juga merupakan deeds — aku akan mengingat bahwa kau adalah orang yang pertama kali menanyakannya."
 

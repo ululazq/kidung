@@ -3,7 +3,7 @@ title: "Bab 13: The Storm"
 chapter: 13
 ---
 
-Pertempuran Heart of the World dimulai ketika matahari berada tepat di atas gunung, dan dua bulan mulai bergeser — pelan, tak terelakkan, menuju titik sejajar.
+Pertempuran Heart of the World dimulai ketika matahari mulai tenggelam di balik gunung, dan dua bulan mulai bergeser — pelan, tak terelakkan, menuju titik sejajar.
 
 Ilara tidak menunggu. Ia mengangkat tiga bagian mahkota Hollow King ke udara, dan cahaya merahnya menyebar seperti darah yang mengalir di atas es — dan Chosen-nya menyerang.
 
@@ -11,17 +11,19 @@ Mereka datang seperti gelombang: Chosen yang tidak bisa mati dengan mudah, enfor
 
 "Warden, bentuk barisan!" teriak Kael, dan tiga puluh tujuh Warden itu bergerak seperti satu tubuh — perisai yang mengunci perisai, pedang yang bergerak dalam pola yang terlatih. "Jangan biarkan mereka memisahkan kita! Sanctuary ini adalah rumah kita — dan kita tidak akan meninggalkan rumah ini!"
 
-Mereka bertarung selama berjam-jam — atau mungkin hanya beberapa menit; waktu menjadi tidak berarti di dalam badai itu. Chosen jatuh, tetapi yang lain menggantikan mereka. Warden terluka, tetapi yang lain mengisi celah. Sanctuary bergetar, tetapi Lorin memperbaikinya dengan pemahaman yang telah ia kumpulkan selama delapan abad.
+Mereka bertarung selama berjam-jam — atau mungkin hanya beberapa menit; waktu menjadi tidak berarti di dalam badai itu. Chosen jatuh, tetapi yang lain menggantikan mereka. Warden terluka, tetapi yang lain mengisi celah. Sanctuary bergetar, tetapi Ward Lorin menopang tepinya setiap kali kubah itu retak.
 
 Di bayangan-bayangan, Mirek dan sepuluh Wraithborn bergerak — pisau yang terbang dari kegelapan, Chosen yang jatuh tanpa suara, satu per satu. Wraithborn tidak bisa dicuri, dan di dalam Sanctuary, mereka tidak bisa disentuh oleh pencurian — mereka hanya bisa diserang dengan kekuatan kasar, dan kekuatan kasar selalu meninggalkan celah.
 
 Dan di tengah semuanya, Elira berdiri dengan Scepter of the Deep di tangannya dan Sanctuary yang menyebar dari telapak kakinya — dan untuk pertama kalinya dalam empat ratus tahun, ia merasakan sesuatu yang belum pernah ia rasakan: bahwa ia tidak sendirian.
 
-Di dalam dadanya, sesuatu berdenyut — pelan, hangat, seperti air yang akhirnya menemukan jalan ke sungai. Level 47. Emerald 47. Melindungi orang-orang yang berdiri di sampingnya — di tengah bahaya, di hadapan pintu dunia — adalah deeds yang lebih besar daripada apa pun yang pernah ia lakukan di menara.
+Di dalam dadanya, sesuatu berdenyut — pelan, hangat, seperti air yang akhirnya menemukan jalan ke sungai. Level 47. Emerald 47 — melewati empat puluh enam di denyut yang sama. Melindungi orang-orang yang berdiri di sampingnya — di tengah bahaya, di hadapan pintu dunia — adalah deeds yang lebih besar daripada apa pun yang pernah ia lakukan di menara.
 
-"Kau naik level di tengah pertempuran," kata Lorin, dari belakangnya, dengan suara yang hampir kagum. "Emerald 47. Empat ratus tahun untuk tiga puluh delapan — dan satu bulan untuk sembilan."
+"Kau naik level di tengah pertempuran," kata Lorin, dari belakangnya, dengan suara yang hampir kagum. "Emerald 47. Empat ratus tahun untuk tiga puluh delapan — dan tiga minggu lebih untuk sembilan."
 
-"Karena empat ratus tahun aku menjaga pintu," kata Elira, tanpa menoleh. "Dan bulan ini, aku menjaga orang-orang."
+"Karena empat ratus tahun aku menjaga pintu," kata Elira, tanpa menoleh. "Dan minggu-minggu ini, aku menjaga orang-orang."
+
+Di garis depan, Kael merasakan denyut yang sama dan berteriak, hampir tertawa, "Gold tiga puluh dua!" Dari bayangan, Mirek menyahut, "Gold empat puluh. Jangan mati sekarang, bocah."
 
 ---
 
@@ -55,7 +57,7 @@ Dan untuk sesaat — hanya sesaat — sesuatu berubah di matanya yang kosong itu
 
 Kael mengayunkan pedangnya — dan Ghar menangkap bilah itu dengan tangannya yang telanjang, tanpa berkedip. Darah mengalir — darah yang gelap, hampir hitam, yang tidak membeku di udara dingin — dan Ghar mengangkat tangan yang lain, bersinar dengan warna-warna asing, dan menghantam.
 
-Kael terbang ke dinding rongga, dengan suara yang membuat tulang-tulangnya sendiri bergetar.
+Kael terbang ke dinding batu di kaki gunung, dengan suara yang membuat tulang-tulangnya sendiri bergetar.
 
 "Kael!" Elira melompat maju — tetapi Ghar sudah di hadapannya, dengan tangan yang bersinar dan mata yang kosong.
 
@@ -65,7 +67,7 @@ Kael terbang ke dinding rongga, dengan suara yang membuat tulang-tulangnya sendi
 
 "Kalau begitu," kata Ghar, "kau akan menonton mereka jatuh."
 
-Dan ia mengayunkan tangannya — dan Elira mengangkat Aegis.
+Dan ia mengayunkan tangannya ke arah Kael yang masih bangkit — dan Elira melangkah di antara mereka dan mengangkat Aegis.
 
 Aegis adalah skill kedua yang dipelajari setiap Warden — kemampuan untuk menyerap satu hantaman ke dalam tubuh sendiri, untuk mengambil pukulan yang ditujukan kepada orang lain. Elira telah melatihnya selama empat ratus tahun, dan ketika Ghar menghantam, ia tidak menghindar.
 
@@ -73,7 +75,7 @@ Ia menyerap.
 
 Hantaman itu masuk ke dalam tubuhnya seperti api yang masuk ke dalam kayu kering. Tulang rusuknya retak. Napasnya hilang sejenak. Tetapi di belakangnya, Kael — yang sedang bangkit dengan darah di sudut mulutnya — tidak terluka.
 
-"Kau masih di sana," kata Elira, berdiri di hadapan Ghar, dengan darah yang mengalir dari sudut mulutnya dan mata yang tenang dan tua. "Di dalam lubang itu. Aku bisa melihatmu, Ghar. Aku bisa melihat Hearth yang dicuri dari seribu orang — dan aku bisa melihat sisamu yang masih ada di dasar lubang itu, sekecil apa pun."
+"Kau masih di sana," kata Elira, berdiri di hadapan Ghar, dengan darah yang mengalir dari sudut mulutnya dan mata yang tenang dan tua. "Di dalam lubang itu. Aku bisa melihatmu, Ghar. Aku bisa melihat Hearth yang dicuri dari orang-orang yang tak terhitung — dan aku bisa melihat sisamu yang masih ada di dasar lubang itu, sekecil apa pun."
 
 Ghar berhenti.
 

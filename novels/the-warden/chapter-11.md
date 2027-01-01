@@ -65,7 +65,7 @@ Ia bercerita tentang Age of Ashes — tentang Hearth War, tentang Eryx Valmor ya
 
 "Kenapa?" tanya Elira. "Kenapa kunci yang tidak bergerak membuat pintu melemah?"
 
-"Karena pintu ini bukan pintu biasa." Seren menatap lingkaran cahaya di sekelilingnya. "Ia adalah pintu yang hidup — dan pintu yang hidup perlu dibuka dan ditutup. Dibuka untuk memeriksa apa yang ada di dalam. Ditutup untuk memastikan ia tetap terkunci. Sama seperti jantung yang perlu berdetak, pintu ini perlu bernapas. Dan selama seribu tahun — kecuali empat ratus tahun yang lalu, ketika aku masih kuat — pintu ini tidak bernapas sama sekali. Ia hanya menahan napas, dan menunggu."
+"Karena pintu ini bukan pintu biasa." Seren menatap lingkaran cahaya di sekelilingnya. "Ia adalah pintu yang hidup — dan pintu yang hidup perlu dibuka dan ditutup. Dibuka untuk memeriksa apa yang ada di dalam. Ditutup untuk memastikan ia tetap terkunci. Sama seperti jantung yang perlu berdetak, pintu ini perlu bernapas. Dan selama seribu tahun pintu ini tidak bernapas sama sekali — apalagi empat ratus tahun terakhir, sejak kunci itu berhenti bergerak di utara. Ia hanya menahan napas, dan menunggu."
 
 "Dan sekarang?" tanya Lorin, dengan suara yang pelan.
 
@@ -131,4 +131,4 @@ Seren tersenyum dari dalam cahaya perak itu — senyum yang pelan, senyum yang t
 
 Elira menatap pintu itu — lingkaran cahaya perak yang berputar perlahan, yang telah dijaganya selama empat ratus tahun, yang telah menunggu selama seribu tahun. Dan di dalam dadanya, untuk pertama kalinya dalam empat ratus tahun, sesuatu yang telah diam mulai berbicara.
 
-"Kita buka," katanya. "Sekarang. Dengan caraku."
+"Kita buka," katanya. "Dengan caraku — sebelum bulan-bulan itu sejajar, dan sebelum Ilara memaksanya dengan mahkota."
