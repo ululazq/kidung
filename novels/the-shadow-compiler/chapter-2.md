@@ -101,7 +101,7 @@ Arisya mengepalkan tangan. "Maka aku akan berhenti memakainya begitu Vance berhe
 
 "Kau tidak akan berhenti," kata Rendra tenang. "Aku mengenal orang-orang seperti Vance. Selama ada satu warga yang tersambung ke rig itu, kau akan terus memakainya. Dan kau akan terus membayar, sampai tidak ada lagi yang tersisa untuk dibayar."
 
-Ia melangkah ke lemari besi di dinding dan mengeluarkan kartu baja berlekuk itu — kartu yang sama yang ia berikan kepada Arisya di terowongan. "Aku tidak memberimu kartu ini untuk melewati gerbang," katanya. "Aku memberikannya karena ia membuka tempat ini."
+Ia mengulurkan tangan, dan Arisya menyerahkan kartu baja berlekuk itu — kartu yang sama yang ia berikan kepadanya di terowongan dan yang baru saja membuka gerbang. Rendra menyelipkannya ke celah lemari besi di dinding. "Aku tidak memberimu kartu ini hanya untuk melewati gerbang," katanya. "Ia juga membuka tempat ini."
 
 Lemari besi itu terbuka dengan bunyi klik. Di dalamnya: sebuah slate data berlapis pelat timbal, dan sebuah unit Terminal Memori tua yang sudah dimodifikasi.
 

@@ -69,7 +69,7 @@ Gelombang kejut medan listrik bayangan menyapu radius sepuluh meter, meretas dan
 
 Rendra Kael yang berhasil menahan gelombang kejut dengan perisai manualnya, menatap Arisya dengan raut wajah penuh keterkejutan dan pemahaman baru. Pria itu tidak menembak, melainkan menurunkan senjatanya.
 
-"Lari lewat saluran palka bawah tanah, Arisya Sola!" bisik Rendra Kael pelan melalui saluran radio terenkripsi. "Sirkuit itu akan membakar ingatanku jika kamu bertahan lebih lama di sini. Pergi sekarang!"
+"Lari lewat saluran palka bawah tanah, Arisya Sola!" bisik Rendra Kael pelan melalui saluran radio terenkripsi. "Sirkuit itu akan membakar ingatanmu jika kau bertahan lebih lama di sini. Pergi sekarang!"
 
 Arisya menatap Rendra sejenak dengan terkejut, lalu mengambil modul tabung memori ayahnya dan melompat turun menembus pintu palka bawah tanah Sektor 4.
 
@@ -95,11 +95,11 @@ Pendaran garis-garis sirkuit di lengan kirinya perlahan meredup, menyerap masuk 
 
 Langkah kaki tegap dari balik kabut uap terowongan membuyarkan lamunan Arisya. Dari kegelapan lorong, Rendra Kael muncul sendirian tanpa zirah pengawalnya, mengenakan mantel taktis kelabu dan memegangi pistol kejutan pneumatiknya dengan tenang.
 
-"Aku tahu kamu akan menuju terowongan ini, Arisya," kata Rendra pelan, suaranya jernih di tengah desisan uap.
+"Aku tahu kau akan menuju terowongan ini, Arisya," kata Rendra pelan, suaranya jernih di tengah desisan uap.
 
-Arisya mengacungkan kunci pas perunggunya dengan sigap. "Kenapa kamu melepaskanku di brankas tadi, Perwira Kael? Kamu bekerja untuk Konsorsium Lupa Corp."
+Arisya mengacungkan kunci pas perunggunya dengan sigap. "Kenapa kau melepaskanku di brankas tadi, Perwira Kael? Kau bekerja untuk Konsorsium Lupa Corp."
 
-Rendra melepaskan gogel pemindainya, menatap Arisya dengan pandangan jernih dan tulus. "Aku bekerja untuk Lupa Corp sampai sepuluh tahun lalu, ketika aku menyaksikan apa yang Gubernur Jenderal Vance lakukan pada ayahmu dan para penempa Bawah-Batavia. Aku bertahan di dalam sistem mereka hanya untuk menunggu seseorang yang sanggup membongkar konspirasi memori ini. Dan kamu... adalah *Shadow Compiler* yang telah ditunggu oleh seluruh warga Bawah-Batavia sejak lama demi keselamatan bersama seluruh rakyat."
+Rendra melepaskan gogel pemindainya, menatap Arisya dengan pandangan jernih dan tulus. "Kesetiaanku pada Lupa Corp berakhir sepuluh tahun lalu, ketika aku menyaksikan apa yang Gubernur Jenderal Vance lakukan pada ayahmu dan para penempa Bawah-Batavia. Aku bertahan di dalam sistem mereka hanya untuk menunggu seseorang yang sanggup membongkar konspirasi memori ini. Dan kau... adalah *Shadow Compiler* yang telah ditunggu oleh seluruh warga Bawah-Batavia sejak lama demi keselamatan bersama seluruh rakyat."
 
 Arisya menatap Rendra dengan mata terbelalak. Kejadian pemicu di brankas Lupa Corp malam ini tidak hanya mengubah fisiknya, tetapi juga membuka gerbang perlawanan terbesar melawan pimpinan tertinggi Neo-Batavia.
 

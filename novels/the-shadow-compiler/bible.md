@@ -11,14 +11,14 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Nama baku | Peran | Catatan |
 |---|---|---|
 | Arisya Sola | protagonis, peretas memori & mekanik | 24 tahun. Pemegang Sirkuit Bayangan Kuno di jaringan sarafnya. **Bab 12: jantung mengambil irama palu — Arisya kehilangan wajah, suara, dan irama ayahnya. Bab 13: penerimaan — ia berhenti mencoba mengingat dan mulai memberi; harmoni sirkuit penuh (Shadow Compiler sejati: sirkuit + jantung menyatu)**. |
-| Rendra Kael | pendukung, pengawal perisai | 28 tahun. Mantan perwira Lupa Corp pembangkang. **Terluka & ditangkap tim zirah di kanal (bab 11–12); ditawan Vance — ancaman digiling jadi bahan bakar sebelum fajar (ultimatum bab 12)**. |
+| Rendra Kael | pendukung, pengawal perisai | 28 tahun. Perwira Lupa Corp yang kesetiaannya berakhir 10 tahun lalu; bertahan menyamar di dalam sistem sebagai pembangkang tersembunyi sampai bab 1 (keputusan audit 2027-01-02). **Terluka & ditangkap tim zirah di kanal (bab 11–12); ditawan Vance — ancaman digiling jadi bahan bakar sebelum fajar (ultimatum bab 12)**. |
 | Gubernur Jenderal Vance | antagonis, pimpinan Lupa Corp (tumbang) | 50 tahun. Bab 14: Iron Monarch padam permanen, Vance dilumpuhkan. **Bab 15: vonis — ia harus mengembalikan ribuan tabung yang belum diklaim, satu per satu, berjalan kaki tanpa mesin** (pekerjaan seumur hidup). |
 | Laras | teman masa kecil Arisya | Wajahnya terkikis di bab 2; namanya terungkap di bab 3. |
 | Sena | kepala sel Penjaga Bayangan Bawah-Batavia | Tua, bertongkat, pengenal tanda tempa ayah Arisya; mantan rekannya. **Bukan pendiri — penerus kepala sel; orde berusia dua abad, bukan umur Sena (keputusan audit akhir 2026-08-09)**. Bab 8–12: ditawan. Bab 13–14: bebas, membuka belenggu Rendra dengan kunci tembaga. Bab 15: mengawasi stasiun memori di bengkel tempa tua. |
 | Rangga | ayah Arisya, almarhum | Anggota Penjaga Bayangan; pandai besi sirkuit. Nama terungkap di bab 9 (memori tabung). Tewas di meja pengujian ekstraksi Lupa Corp saat Arisya berusia 10 tahun. |
 | Kiran | peretas muda Penjaga Bayangan | Skeptis terhadap orang luar; bertopi kain, rambut dikepang ketat. Bab 12: terluka di lambung; lolos. **Bab 14: meretas godframe cadangan di ruang mesin. Bab 15: pencatat titipan di stasiun memori (tanpa mesin)**. |
 | Tama | operatif termuda Penjaga Bayangan | Bekas luka di alis, tangan kiri terbalut; menitipkan ingatannya di bab 5; **gugur di bab 6** (pengadangan Sektor 2). |
-| Komandan Alda | komandan divisi ekstraksi Lupa Corp (mantan) | Perempuan, suara tenang. **Bab 14: setelah Iron Monarch padam, ia menurunkan helm — "Kita berhenti, dan kita membuka pintunya" — Lupa Corp menyerah**. |
+| Komandan Alda | komandan divisi ekstraksi Lupa Corp (mantan) | Perempuan, suara tenang. **Bab 14: setelah Iron Monarch padam, ia menurunkan helm — "Kita berhenti, dan kita membuka pintunya" — Lupa Corp menyerah. Bab 15: membuka pintu tahanan dan menyerahkan daftar perintah ekstraksi kepada warga; pertanggungjawabannya berjalan di depan warga, bukan pengampunan (keputusan audit 2027-01-02)**. |
 
 ### Tempat
 | Nama baku | Catatan |
@@ -36,6 +36,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Fondasi Kuno Menara | lorong era Penjaga Bayangan di bawah menara, dua arah ke sisi Sektor 4 (bengkel tempa); pintu tua dibuka kunci tembaga Sena; **terungkap bab 8 — Vance membaca jalurnya lewat reaktor** |
 | Cache Sektor Satu | persembunyian kedua di balik toko roti terbengkalai (Sektor 1) |
 | Ruang bawah kanal Sektor Dua | persembunyian ketiga di bawah kanal (bab 9); jalan masuk lewat palka di balik tumpukan kayu lapuk |
+| Sektor Tiga & Sektor Lima | sektor Bawah-Batavia lain; Sektor Lima sumber pengintai Kiran (bab 9) |
 | Jalan Abu | poros rahasia Penjaga Bayangan dari kanal Sektor Dua ke kolam pendingin (perut mesin) Menara; dikunci pola roda gigi (sama dengan pintu tungku bengkel); dipakai untuk menyelundupkan ingatan keluar benteng; tidak pernah ditemukan Lupa Corp. Ditemukan bab 10 lewat memori Rangga. |
 
 ### Faksi
@@ -85,7 +86,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Keputusan kanon (audit)**: titipan ingatan Tama hidup di dalam sirkuit Arisya (bukan tabung arsip); pintu tungku dibangun ayah ~20 tahun lalu (masa Penjaga Bayangan, sebelum penangkapan ~15 tahun lalu); sejak bab 3 kartu baja dipegang Rendra.
 - **Aritmetika tahun baku (audit akhir 2026-08-09)**: penyitaan berkas ayah oleh Lupa Corp = **15 tahun lalu** (bab 1; awal era Lupa Corp — jendela Menara tertutup, toko tutup); **wafat Rangga = 14 tahun lalu** (Arisya berusia 10; bab 8 "empat belas tahun, sejak ia mati", bab 3 tanda tempa 14 tahun, bab 6 irama palu 10 tahun); pembangunan reaktor Vance dimulai dari penyitaan (15 tahun); Rendra keluar dari Lupa Corp 10 tahun lalu.
 - **Thread pemindai Alda (audit akhir 2026-08-09)**: tanda tangan sirkuit yang dikunci pemindai Alda (bab 6) **sengaja tidak ditembakkan** — Vance beralih ke pelacakan lewat reaktor (bab 7–8) yang lebih langsung; pemindai tetap dorman dan dicadangkan untuk sekuel.
-- **Tenggat fajar (audit akhir 2026-08-09)**: tenggat "sebelum fajar berikutnya" (bab 9–10, fajar Hari 7) meleset karena jantung berhenti (bab 11) — mesin tak bisa menggiling selama jantungnya berhenti; Vance lalu menahan penggilingan sebagai umpan (kapel + Rendra) dan menetapkan tenggat baru "sebelum fajar" (fajar Hari 8) — ditegaskan di bab 12.
+- **Tenggat fajar (dikoreksi audit 2027-01-02)**: tenggat "sebelum fajar berikutnya" (bab 9–10) adalah fajar Hari 7 yang sama dengan infiltrasi bab 11 dan klimaks bab 13–14 — teks bab 12 tegas menyebut fajar kurang dari satu jam lagi, jadi tidak ada lompatan ke Hari 8. Jantung yang berhenti (bab 11) membuat mesin tak bisa menggiling, dan Vance menahan penggilingan sebagai umpan (kapel + Rendra) sampai fajar itu; ultimatum bab 12 menegaskan tenggat yang sama, bukan tenggat baru.
 - **"Veyr" (audit akhir 2026-08-09)**: istilah "kunci darah Veyr" dihapus dari baris tempat (bab novel tidak pernah memakai "Veyr"); kunci darah tetap kanon. Istilah "Veyr" dicadangkan untuk sekuel bila penulis ingin memakainya.
 - **Refrain gaya (audit akhir 2026-08-09)**: kepadatan motif yang tersisa di novel adalah refrain sadar, bukan tic — (1) irama palu "dua ketuk pendek, satu ketuk panjang" ±34× (motif pusat); (2) "tidak menggenggam" 7× hanya di momen kunci pelajaran/penerimaan; (3) "yang tersisa" 16× sebagai benang tematik (arc Kiran bab 12, gema Vance bab 13–14, vonis bab 15). Jangan diangkat lagi di audit berikutnya.
 
@@ -104,12 +105,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | 9 | Malam 6 (darurat militer) | Cache Sektor Satu (toko roti) → ruang bawah kanal Sektor Dua | Arisya Sola, Rendra Kael, Kiran; patroli Lupa Corp |
 | 10 | Malam 6 → menjelang fajar Hari 7 (tenggat penggilingan) | Ruang bawah kanal Sektor Dua → mulut Jalan Abu | Arisya Sola, Rendra Kael, Kiran; tim zirah berat mendekat (akhir bab) |
 | 11 | Fajar Hari 7 (tenggat) | Poros Jalan Abu → perut mesin (lantai bawah Menara), di samping Jantung | Arisya Sola, Sena; Rendra & Kiran di kanal (pertarungan tim zirah); Alda (via pengeras suara) |
-| 12 | Pagi Hari 7 → menjelang fajar Hari 8 | Perut mesin (lantai bawah Menara) — disegel Alda | Arisya Sola, Sena, Kiran; Rendra ditawan di atas; Vance (Iron Monarch turun); Alda (via pengeras suara) |
-| 13 | Menjelang fajar Hari 8 (tenggat ultimatum) | Perut mesin — Iron Monarch turun, pertarungan dimulai | Arisya Sola, Sena, Kiran, Rendra (dilepaskan ke lantai); Vance (Iron Monarch); Alda (godframe cadangan) |
-| 14 | Fajar Hari 8 | Perut mesin → Menara dibuka; Lupa Corp runtuh | Arisya Sola, Rendra, Sena, Kiran; Vance (Iron Monarch padam, dilumpuhkan); Alda (menyerah); godframe (ingat kembali) |
-| 15 | Minggu-minggu setelah Hari 8 | Bengkel Tempa Tua → Stasiun Memori Bawah-Batavia | Arisya Sola, Rendra, Sena, Kiran; ibu Tama + putra Tama (usia 10); mantan operator godframe; Vance (vonis) |
+| 12 | Menjelang fajar Hari 7 (kurang dari satu jam) | Perut mesin (lantai bawah Menara) — disegel Alda | Arisya Sola, Sena, Kiran; Rendra ditawan di atas; Vance (Iron Monarch turun); Alda (via pengeras suara) |
+| 13 | Menjelang fajar Hari 7 (tenggat ultimatum) | Perut mesin — Iron Monarch turun, pertarungan dimulai | Arisya Sola, Sena, Kiran, Rendra (dilepaskan ke lantai); Vance (Iron Monarch); Alda (godframe cadangan) |
+| 14 | Fajar Hari 7 | Perut mesin → Menara dibuka; Lupa Corp runtuh | Arisya Sola, Rendra, Sena, Kiran; Vance (Iron Monarch padam, dilumpuhkan); Alda (menyerah); godframe (ingat kembali) |
+| 15 | Minggu-minggu setelah Hari 7 | Bengkel Tempa Tua → Stasiun Memori Bawah-Batavia | Arisya Sola, Rendra, Sena, Kiran; ibu Tama + putra Tama (usia 10); mantan operator godframe; Vance (vonis) |
 
-Penomoran hari mengikuti **Audit timeline harian (2026-08-09)**: rentang Malam 1 → Fajar 8. Koreksi dari versi lama (yang memakai penomoran relatif "hari 2"/"hari 3" di bab 11–14): bab 11 = **Fajar Hari 7**; bab 12 = **Hari 7 → menjelang fajar Hari 8**; bab 13–14 = **Fajar Hari 8**.
+Penomoran hari: rentang Malam 1 → Fajar Hari 7. Koreksi audit 2027-01-02 atas versi 2026-08-09: bab 11–14 berlangsung pada fajar yang sama (bab 12: "kurang dari satu jam" menuju fajar), bukan membentang ke Hari 8.
 
 Jarak tempuh antar lokasi: Terowongan Sektor 4 → gerbang perlintasan → lorong kargo Sektor 2 → rumah aman Gang Kuningan (Sektor 4).
 

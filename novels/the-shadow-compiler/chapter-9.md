@@ -9,7 +9,7 @@ Cache itu bau tepung tua dan debu, dan satu-satunya cahaya berasal dari lampu mi
 
 "Maka aku harus selesai sebelum mereka datang," jawab Arisya.
 
-"Arisya." Rendra menatapnya. "Kau baru saja berhadapan dengan Iron Monarch kemarin. Lengannya masih—"
+"Arisya." Rendra menatapnya. "Kau baru saja berhadapan dengan Iron Monarch kemarin. Lenganmu masih—"
 
 "Aku tahu." Arisya menatap tabung itu. "Tapi kalau aku tidak membukanya sekarang, aku mungkin tidak akan pernah punya kesempatan lagi."
 
@@ -45,7 +45,7 @@ Dan untuk pertama kalinya, Arisya melihat wajah ayahnya — bukan dari ingatanny
 
 "Ayah," bisik Arisya.
 
-Serpihan itu menyentuh lingkaran kosong itu — dan untuk sesaat, Arisya merasa seolah-olah ada dua orang di dalam tubuhnya, dan salah satunya sedang tersenyum. Di lengannya, garis-garis emas itu meredup, tidak membakar. Untuk pertama kalinya, arah masuk tidak menuntut apa pun — ayahnya sudah membayar di muka, jauh sebelum ia lahir.
+Serpihan itu menyentuh lingkaran kosong itu — dan untuk sesaat, Arisya merasa seolah-olah ada dua orang di dalam tubuhnya, dan salah satunya sedang tersenyum. Di lengannya, garis-garis emas itu meredup, tidak membakar. Untuk pertama kalinya, arah masuk tidak menuntut apa pun — ayahnya sudah membayar di muka, jauh sebelum malam ini.
 
 "Diam," kata Kiran dari pintu, tajam. "Arisya. Patroli. Mereka berhenti di ujung gang."
 
@@ -97,6 +97,6 @@ Arisya tidak menjawab. Ia menekan sisi tabung itu — dua ketuk pendek, satu ket
 
 "Jangan bayar semuanya sekaligus, Nak. Mesin itu memaafkan cicilan."
 
-Kiran berkedip. "Apa maksudnya?"
+Arisya mengulanginya dengan suara keras. Kiran berkedip. "Apa maksudnya?"
 
 "Aku belum tahu," kata Arisya. "Tapi ia menyimpan jawabannya di dalam sini." Ia menekan sisi tabung itu lagi, dan segelnya menyala sebagai jawaban. "Dan malam ini, untuk pertama kalinya, aku punya waktu untuk bertanya."

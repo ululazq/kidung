@@ -89,7 +89,7 @@ Arisya menatap lengannya, lalu ke arah tabung-tabung memori yang berderet di rak
 
 "Kau membuka pintu yang tidak bisa dibuka siapa pun selama dua puluh tahun, Nak," lanjut Sena. "Pintu itu dibuat ayahmu, dan ia membuatnya untuk darahnya sendiri."
 
-Perempuan muda dengan pisau itu — Kiran, Arisya mendengar Sena menyebutnya — menurunkan senjatanya, tetapi tidak menyimpannya. "Kau mau menyimpan bocah ini di sini?" Kiran menurunkan pisau itu, tetapi tidak menyimpannya. "Ia membawa perhatian Lupa Corp ke pintu kita. Satu kebocoran, dan dua abad persembunyian kita habis. Kita tidak selamat selama ini dengan membuka pintu untuk orang asing."
+Perempuan muda dengan pisau itu — Kiran, Arisya mendengar Sena menyebutnya — menurunkan pisaunya, tetapi tidak menyimpannya. "Kau mau menyimpan bocah ini di sini?" "Ia membawa perhatian Lupa Corp ke pintu kita. Satu kebocoran, dan dua abad persembunyian kita habis. Kita tidak selamat selama ini dengan membuka pintu untuk orang asing."
 
 "Ia membawa karya ayahnya," kata Sena. "Karya salah satu dari kita. Dan kau melihat apa yang baru saja ia lakukan di tungku itu. Kita tidak menyembunyikan orang asing, Kiran. Kita menjaga milik kita."
 

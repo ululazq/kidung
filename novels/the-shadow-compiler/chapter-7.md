@@ -31,7 +31,7 @@ Ia mengangkat kunci tembaga kecil dari lehernya — kunci yang selama ini mengga
 
 "Kalau lorong itu terungkap," kata Rendra, "kapel ini ikut terungkap. Kita kehilangan dua abad persembunyian dalam satu malam."
 
-"Maka jangan biarkan lorong itu terungkap," kata Sena. "Pintu tua ditutup dari dalam. Selama kunci ini tidak berpindah tangan, tidak ada yang bisa membukanya dari sisi menara."
+"Maka jangan biarkan lorong itu terungkap," kata Sena. "Pintu tua ditutup dari dalam. Selama kunci ini tidak jatuh ke tangan mereka, tidak ada yang bisa membukanya dari sisi menara."
 
 Kiran mengambil kunci itu dari tangan Sena. "Kami pergi malam ini."
 

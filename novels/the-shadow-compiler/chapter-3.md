@@ -69,7 +69,7 @@ Arisya duduk bersila di lantai pelat timbal, lengan kiri terulur di atas meja. R
 
 "Aku hanya perlu menarik satu," kata Arisya. "Cukup untuk membuktikan bahwa ia bisa kembali. Setelah itu aku berhenti."
 
-"Kau bilang itu kemarin," kata Rendra. "Sebelum kau memakai denyut itu di tangga."
+"Kau bilang itu tadi pagi," kata Rendra. "Sebelum kau memakai denyut itu di tangga."
 
 "Dan aku membayarnya." Arisya menutup mata. "Sekarang aku tahu ke mana ia pergi. Itu berbeda."
 

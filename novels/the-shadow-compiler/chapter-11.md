@@ -29,9 +29,9 @@ Suara Rendra. Bukan perintah, bukan teriakan — suara tumpul, seperti tubuh yan
 
 Kemudian keheningan. Panjang. Di atasnya, godframe-godframe itu berhenti — Arisya bisa mendengar servonya berdengung di tempat, seperti hewan yang mencium sesuatu.
 
-Dan kemudian sebuah suara, dingin dan jelas, dari pengeras suara salah satu zirah: "Komandan. Pintu yang mereka jaga — di bawah papan kanal. Temukan."
+Dan kemudian sebuah suara, dingin dan jelas, dari pengeras suara salah satu zirah, melapor kepada komandannya: "Komandan. Pintu yang mereka jaga — di bawah papan kanal. Temukan."
 
-Suara Alda. Arisya menggenggam tepi bata itu, dan untuk sesaat ia ingin berteriak. Mereka menemukannya. Mereka tahu ada poros di bawah kanal, dan Rendra terluka, dan Kiran sendirian, dan tidak ada satu pun dari mereka yang bisa masuk ke dalam poros untuk mengejarnya — tetapi mereka bisa menunggu di mulutnya.
+Perintah Alda yang membuatnya melapor. Arisya menggenggam tepi bata itu, dan untuk sesaat ia ingin berteriak. Mereka menemukannya. Mereka tahu ada poros di bawah kanal, dan Rendra terluka, dan Kiran sendirian, dan tidak ada satu pun dari mereka yang bisa masuk ke dalam poros untuk mengejarnya — tetapi mereka bisa menunggu di mulutnya.
 
 Ia menggantung di poros itu, di kegelapan, dan untuk sesaat yang panjang ia mendengar detak jantungnya sendiri. Naik berarti membantu — tetapi naik berarti membuka pintu yang mereka jaga dengan luka mereka. Turun berarti mempercayai bahwa mereka bisa menjaga pintu itu lebih lama dari yang bisa mereka tahan. Ia tidak tahu mana yang lebih kejam.
 

@@ -13,7 +13,7 @@ Ia menebas lagi — dan kali ini sasarannya adalah Arisya, bukan jantung. Arisya
 
 "Aku tidak menunda," kata Arisya. "Aku menghitung."
 
-Ia menghitung tabung. Tujuh puluh tiga — tujuh puluh empat — tujuh puluh lima. Setiap kali jantung itu berputar, tabung lain menyala, dan setiap tabung yang menyala adalah sebuah nama yang pulang ke rumahnya. Ia menggenggam angka itu seperti orang menggenggam tali — selama angka itu terus bertambah, ia belum kalah.
+Ia menghitung tabung yang baru menyala sejak tebasan terakhir. Tujuh puluh tiga — tujuh puluh empat — tujuh puluh lima. Setiap kali jantung itu berputar, tabung lain menyala, dan setiap tabung yang menyala adalah sebuah nama yang pulang ke rumahnya. Ia menggenggam angka itu seperti orang menggenggam tali — selama angka itu terus bertambah, ia belum kalah.
 
 Di belakangnya, di tepi kolam, godframe cadangan mulai turun ke ruang mesin — dan Kiran berdiri di antara mereka dan kolam itu, tangannya menempel ke lantai batu, dan godframe pertama berhenti di tengah langkah, servonya mendengung, lalu menembak godframe di belakangnya sendiri. Yang kedua berbalik, bingung, dan menembak yang ketiga. Di sela-sela tembakan itu, Kiran berteriak — bukan kata-kata, tetapi angka-angka, kode-kode singkat yang hanya ia dan mesin-mesin itu yang mengerti.
 
@@ -23,7 +23,7 @@ Di belakangnya, di tepi kolam, godframe cadangan mulai turun ke ruang mesin — 
 
 "Kau punya dua."
 
-Arisya menggenggam angka itu lebih erat. Dua menit berarti seratus dua puluh tabung lagi, kalau jantung itu terus berputar. Di kakinya, otot-ototnya gemetar karena sudah berjam-jam berdiri di air dan kuningan yang panas, tetapi ia tidak berhenti — selama angka itu terus bertambah, ia belum kalah. Di dekat peti-peti arsip, Sena berdiri dengan kunci tembaga di tangannya — bukan untuk membuka pintu kali ini, tetapi untuk menahan siapa pun yang mencoba menyentuh tabung-tabung itu.
+Arisya menggenggam angka itu lebih erat. Dua menit berarti seratus dua puluh tabung lagi, kalau jantung itu terus berputar. Di kakinya, otot-ototnya gemetar karena terlalu lama berdiri di air dan kuningan yang panas, tetapi ia tidak berhenti — selama angka itu terus bertambah, ia belum kalah. Di dekat peti-peti arsip, Sena berdiri dengan kunci tembaga di tangannya — bukan untuk membuka pintu kali ini, tetapi untuk menahan siapa pun yang mencoba menyentuh tabung-tabung itu.
 
 ---
 

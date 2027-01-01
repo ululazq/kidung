@@ -85,7 +85,7 @@ Arisya menggeleng. "Aku ingat kau menceritakannya. Aku tidak ingat rasanya."
 
 "Di mana?"
 
-"Di tempat yang kau berikan, bukan yang ia ambil." Jeda. "Tapi itu pelajaran untuk besok pagi. Kalau kita masih hidup sampai besok pagi."
+"Di tempat yang kau berikan, bukan yang ia ambil." Jeda. "Tapi itu pelajaran untuk setelah fajar. Kalau kita masih hidup sampai fajar."
 
 "Kalau kau menyerah," kata Sena dari sangkarnya, "Rendra tidak akan membiarkanmu. Ia tidak menahan lima godframe itu supaya kau bisa menyerahkan diri. Ia menahannya supaya kau bisa sampai ke mesin ini. Kalau kau menyerah sekarang, semua yang ia bayar dengan tubuhnya itu sia-sia."
 

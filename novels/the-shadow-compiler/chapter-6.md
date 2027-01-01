@@ -55,7 +55,7 @@ Di bawah dermaga kanal yang terbengkalai, di sebuah ruangan sempit yang bau air 
 
 "Ia ada di dalam diriku," kata Arisya.
 
-"Aku tidak menelan sapuan kedua itu," lanjut Arisya setelah jeda. "Kalau aku bergerak lebih cepat—"
+"Aku tidak menelan sapuan ketiga itu," lanjut Arisya setelah jeda. "Kalau aku bergerak lebih cepat—"
 
 "Kau menyelamatkan rumah-rumah itu." Rendra duduk di seberangnya, suaranya berat. "Itu yang kau lakukan. Sisanya bukan salahmu — sisanya adalah harga yang dibayar Alda untuk menangkapmu."
 

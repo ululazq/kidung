@@ -23,7 +23,7 @@ Di lengannya, garis-garis emas itu tidak lagi membara. Sirkuit itu masih ada —
 
 "Terserah kau."
 
-Arisya menatap rak-rak kosong di dinding — rak yang dulu menjadi kapel Penjaga Bayangan, sebelum Lupa Corp merampasnya. "Orang-orang butuh tempat untuk menitipkan ingatan mereka," katanya. "Bukan tempat yang mengambil. Tempat yang menyimpan. Di sini."
+Arisya menatap rak-rak kosong di dinding bengkel — di atas kapel Penjaga Bayangan yang pernah dirampas Lupa Corp. "Orang-orang butuh tempat untuk menitipkan ingatan mereka," katanya. "Bukan tempat yang mengambil. Tempat yang menyimpan. Di sini."
 
 "Stasiun memori," kata Kiran dari atas tangga, menyeka jelaga dari dahinya. "Bawah-Batavia butuh itu. Orang-orang sudah mulai takut lagi — takut kalau tanpa Lupa Corp, tidak ada yang menjaga ingatan mereka, dan ingatan itu akan hilang dengan sendirinya."
 
@@ -61,11 +61,13 @@ Di antara para relawan yang membantu hari itu ada seorang lelaki muda yang perna
 
 Menjelang siang, Kiran datang dari Menara dengan kabar: persidangan Vance selesai — ia dijatuhi hukuman mengembalikan apa yang tersisa, pekerjaan yang tidak akan selesai seumur hidupnya. "Mengembalikan apa?" tanya Arisya. "Yang tersisa," kata Kiran. "Tabung-tabung yang belum diklaim. Ada ribuan — orang-orang yang sudah tidak bisa datang sendiri. Vance yang harus mencari mereka, satu per satu, tanpa mesin, tanpa godframe, berjalan kaki ke setiap sektor sampai setiap tabung menemukan pemiliknya." Arisya menatapnya. "Itu hukuman yang bagus," katanya. "Ia tidak akan pernah selesai. Dan ia akan selalu ingat mengapa."
 
+Alda tidak datang ke stasiun itu. Kabar terakhir dari Menara menyebutnya membuka pintu-pintu tahanan dan menyerahkan daftar perintah ekstraksi kepada warga yang berkumpul — bukan pengampunan, melainkan awal pertanggungjawaban yang harus ia jalani di depan mereka.
+
 Setelah itu, seorang perempuan tua berjalan masuk, menuntun seorang anak laki-laki berusia sepuluh tahun. Ia menatap Arisya lama, lalu berkata, "Kau yang membawa pulang suara putraku."
 
-Arisya tidak mengerti. Lalu ia ingat. Titipan Tama — ingatan yang Tama titipkan di dalam sirkuitnya pada malam sebelum pengadangan Sektor Dua, yang ia bawa selama berminggu-minggu tanpa berani menyentuhnya. Ia mengambilnya dari dalam sirkuitnya — tidak menggenggam, membiarkannya datang — dan meletakkannya di tangan perempuan tua itu.
+Arisya tidak mengerti. Lalu ia ingat. Titipan Tama — ingatan yang Tama titipkan di dalam sirkuitnya pada malam sebelum pengadangan Sektor Dua, yang ia bawa selama berminggu-minggu tanpa berani menyentuhnya. Ia mengambilnya dari dalam sirkuitnya — tidak menggenggam, membiarkannya datang — dan memindahkannya ke sebuah tabung kuningan kosong, lalu meletakkannya di tangan perempuan tua itu.
 
-"Ia berkata," kata Arisya, "ia titipkan ini supaya tidak hilang. Dan ia bilang, kalau suatu hari kau bertanya mengapa ia pergi, katakan padanya: ia pergi supaya tidak ada lagi yang kehilangan cara pulang."
+"Ia menitipkan ini supaya tidak hilang," kata Arisya. "Kata-kata berikutnya bukan kata-katanya, melainkan yang kupelajari darinya: ia pergi supaya tidak ada lagi yang kehilangan cara pulang."
 
 Perempuan itu tidak menjawab. Ia menggenggam tabung kecil itu dan menekannya ke dadanya, dan di belakangnya, anak laki-laki itu menatap Arisya dengan mata yang tahu. Ia tidak menangis — tidak seperti ibunya — tetapi ia menggenggam tangan Arisya sebentar, erat, seperti orang yang berterima kasih dalam bahasa yang belum bisa ia ucapkan.
 

@@ -75,7 +75,7 @@ Rak-rak tembaga itu masih berdiri, tetapi tabung-tabungnya tidak ada. Ratusan ta
 
 "Sena," bisik Kiran, dan suaranya pecah. "Mereka membawanya. Mereka membawa semuanya."
 
-Arisya berdiri di tengah kapel itu, dan kata-katanya habis. Ia mengenali beberapa rak — rak tempat ia meletakkan tabung-tabung yang ia bantu selamatkan dari konvoi-konvoi yang gagal, tempat ingatan Tama seharusnya berdenyut jika ia tidak membawanya di dalam sirkuitnya. Semua kosong. Semua pergi. Di belakangnya, Rendra bersandar di dinding, lengan kirinya menggantung, darah merembes di antara jari-jarinya.
+Arisya berdiri di tengah kapel itu, dan kata-katanya habis. Ia mengenali beberapa rak — rak-rak yang baru ia kenal dua malam, tempat ingatan Tama seharusnya berdenyut jika ia tidak membawanya di dalam sirkuitnya. Semua kosong. Semua pergi. Di belakangnya, Rendra bersandar di dinding, lengan kirinya menggantung, darah merembes di antara jari-jarinya.
 
 "Mereka tidak menemukan lorong ini secara kebetulan," kata Rendra pelan. "Semalam, ketika reaktor itu membaca sirkuitmu, ia membaca jalur yang sama. Vance tidak butuh kita untuk membuka pintunya, Arisya. Ia butuh kita untuk menunjukkan jalannya. Serangan ke reaktor itu — ia membiarkannya terjadi. Ia hanya ingin kau sibuk sementara pasukannya masuk dari sisi lain."
 

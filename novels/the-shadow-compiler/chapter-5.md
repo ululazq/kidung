@@ -103,7 +103,7 @@ Dari balik pintu kapel, Kiran masuk tanpa mengetuk. "Konvoi Sektor Dua bergerak 
 
 "Kami menyimpan ingatan," potong Arisya. "Dan besok subuh, Lupa Corp akan mengambil ribuan lagi. Menyimpan tidak ada artinya kalau tidak ada yang tersisa untuk disimpan."
 
-"Rig itu punya pelacak balik," kata Rendra pelan. "Kau tahu itu. Kita hampir mati karenanya di lorong kargo."
+Rendra masuk menyusul Kiran. "Rig itu punya pelacak balik," katanya pelan. "Kau tahu itu. Kita hampir mati karenanya di lorong kargo."
 
 "Sekarang aku tahu cara menelannya," jawab Arisya. "Itu perbedaannya."
 
