@@ -23,11 +23,11 @@ Ia mendengarnya sebelum melihatnya: getaran di rel. Bukan kereta — terlalu ber
 
 Pintu masuk utama Stasiun 13 terbuka dengan bunyi besi yang mengerang, dan cahaya pagi membanjiri peron. Di belakang tiga kendaraan lapis baja, sebuah sosok melangkah masuk — sosok yang lebih besar dari manusia, berpelat baja putih perak yang menyala redup oleh garis-garis sirkuit di permukaannya. Aetherium Exoskeleton. Dan di dalam kokpitnya, di balik kaca helm yang gelap, berdiri Direktur Lazuardi.
 
-"Teknisi Arya Pradipta," kata suara Lazuardi, diperbesar oleh pengeras suara zirahnya. "Kau menyabotase reaktor Sektor Satu. Kau menghancurkan tiga kendaraan Lupa Corp. Kau pikir itu perlawanan. Sebenarnya itu hanya cara kau memberitahuku di mana kau berada."
+"Teknisi Arya Pradipta," kata suara Lazuardi, diperbesar oleh pengeras suara zirahnya. "Kau menyabotase reaktor Sektor Satu. Kau menghentikan tiga kendaraan Lupa Corp. Kau pikir itu perlawanan. Sebenarnya itu hanya cara kau memberitahuku di mana kau berada."
 
 Arya melangkah maju ke tengah peron. "Aku di sini, Lazuardi. Dan aku tidak sendirian."
 
-"Kau membawa seorang peneliti dan seorang penempa tua." Lazuardi tertawa — suara yang disaring, tanpa emosi. "Aku membawa satu batalion dan hak untuk membersihkan sektor ini. Hitung sendiri."
+"Kau membawa seorang peneliti dan seorang penempa tua." Lazuardi tertawa — suara yang disaring, tanpa emosi. "Aku membawa pasukan dan hak untuk membersihkan sektor ini. Hitung sendiri."
 
 Zirah itu mengangkat tangannya, dan ketiga kendaraan lapis baja mulai bergerak maju. Di belakang Arya, dari ceruk-ceruk di bawah peron, ratusan mata mengawasi — dan untuk sesaat, Arya merasakan beban itu: bukan beban perisai, tetapi beban kepercayaan.
 

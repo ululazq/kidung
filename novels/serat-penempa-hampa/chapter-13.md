@@ -93,7 +93,7 @@ Ia berhenti, menatap satu per satu wajah di hadapannya — Pak Yanto, para pedag
 
 Arya mengangkat lengan kanannya, dan untuk pertama kalinya, kubah Void Shield terbentang di atas palka — bukan kubah kecil yang menahan tembakan, tetapi kubah yang luas dan tenang, seperti langit yang melindungi semua orang di bawahnya.
 
-"Besok fajar, Lupa Corp memasang Converter final di akar Tower. Mereka pikir mereka memanen kota ini. Mereka tidak tahu bahwa kota ini bukan mesin — ia adalah kalian. Dan kalian tidak bisa dipanen."
+"Fajar ini, Lupa Corp memasang Converter final di akar Tower. Mereka pikir mereka memanen kota ini. Mereka tidak tahu bahwa kota ini bukan mesin — ia adalah kalian. Dan kalian tidak bisa dipanen."
 
 Ia menurunkan lengannya, dan kubah itu memudar perlahan.
 
@@ -104,8 +104,6 @@ Keheningan menggantung di palka itu. Lalu, dari ujung lingkaran, Pak Yanto terta
 "Itu sumpah yang bagus, Nak," katanya. "Sekarang pergilah. Dan kalau kau butuh kami — kami akan mendengar."
 
 Arya tersenyum — senyum pertama yang sepenuhnya tulus dalam empat tahun. Ia menunduk, mengambil selempang tembaga Empu Suroto, dan menyilangkannya di dadanya.
-
-Lalu ia berbalik, dan bersama Tari, berjalan menuju fajar — menuju akar Tower, tempat semua ini dimulai, dan tempat semua ini akan berakhir.
 
 Di tepi palka, sebelum mereka berpisah dari warga, Pak Yanto berjalan mendekat dan meletakkan sesuatu di tangan Arya: sebuah kunci pas perunggu tua, usang, dengan gagang yang telah digosok hingga halus oleh tangan yang tak terhitung jumlahnya.
 

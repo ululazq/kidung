@@ -13,7 +13,7 @@ Namun sebelum Arya sempat mendekati meja itu, Tari berhenti di depan sebuah lema
 
 Tari membuka map itu dengan tangan yang bergetar. Di dalamnya, di bawah foto seorang lelaki muda yang tersenyum canggung di depan kamera — wajah yang ia kenal lebih baik daripada wajahnya sendiri — terdapat tiga baris catatan:
 
-*1. Subjek menemukan ruang akses tersembunyi di bawah Stasiun 13. 2. Subjek mengucapkan sumpah ordo terlarang (Penempa Sangha). 3. Subjek dipindahkan ke proyek Tower. Status: dikonversi — sumber daya."
+*1. Subjek menemukan ruang akses tersembunyi di bawah Stasiun 13. 2. Subjek mengucapkan sumpah ordo terlarang (Penempa Sangha). 3. Subjek dipindahkan ke proyek Tower. Status: dikonversi — sumber daya.*
 
 "Tiga tahun," bisik Tari. "Tiga tahun aku mencari tahu apa yang terjadi padanya. Dan jawabannya ada di sini, di lemari yang bahkan tidak terkunci." Ia menutup map itu, dan suaranya berubah — menjadi suara yang lebih pelan, lebih tenang, dan karena itu lebih berbahaya. "Ia tidak hilang, Arya. Ia diambil. Karena ia menemukan akar itu — dan karena ia bersumpah untuk menjaga kota ini."
 
@@ -23,7 +23,7 @@ Arya tidak tahu harus berkata apa. Ia hanya berdiri di sana, di laboratorium yan
 
 "Converter final," bisik Tari, dan suaranya bergetar. "Ini dia. Cetak biru aslinya."
 
-Mereka turun dari ventilasi dan berjalan ke meja itu. Cetak biru itu lebih besar dari yang mereka bayangkan — selebar meja — dan di sepanjang permukaannya, garis-garis tinta mengalir seperti sungai di peta, berbelok dan bercabang dan bertemu kembali di satu titik pusat: sebuah lingkaran yang ditandai dengan simbol yang sama dengan yang ada di lengan Arya.
+Cetak biru itu lebih besar dari yang mereka bayangkan — selebar meja — dan di sepanjang permukaannya, garis-garis tinta mengalir seperti sungai di peta, berbelok dan bercabang dan bertemu kembali di satu titik pusat: sebuah lingkaran yang ditandai dengan simbol yang sama dengan yang ada di lengan Arya.
 
 "Lihat di sini," kata Tari, menunjuk sebuah catatan kecil di sudut cetak biru itu, ditulis dengan tangan yang berbeda — tangan Lazuardi. "'Converter final bukan penyerap. Ia adalah kunci. Kunci untuk membuka akar.'"
 

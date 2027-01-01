@@ -65,11 +65,11 @@ Tari menatapnya lama. "Kau tahu, aku menemukan sesuatu minggu lalu. Di arsip Lup
 
 "Apa isinya?"
 
-"*'Murid terbaikku. Aku harap kau menemukan jalan pulang.'*" Tari menatap Arya. "Itu tulisan Empu Suroto."
+"*'Anak yang berani. Aku harap kau menemukan jalan pulang.'*" Tari menatap Arya. "Itu tulisan Empu Suroto."
 
 Arya menatapnya. Di dadanya, sesuatu yang hangat mulai tumbuh — bukan duka, tetapi pengertian.
 
-"Ia tidak pernah berhenti mencarinya," kata Arya pelan. "Selama dua puluh tahun, ia tidak pernah berhenti mencari murid-muridnya. Dan ia tidak pernah berhenti percaya bahwa mereka bisa kembali."
+"Ia tidak pernah berhenti mencarinya," kata Arya pelan. "Ia tidak pernah berhenti mencari orang-orang yang hilang dari kota ini. Dan ia tidak pernah berhenti percaya bahwa mereka bisa kembali."
 
 "Dan sekarang," kata Tari, "aula ini — ia akan menjadi tempat orang-orang menemukan jalan pulang."
 
@@ -83,7 +83,7 @@ Mereka duduk di tepi peron itu sampai malam tiba. Di bawah mereka, kota berdenyu
 
 Di lengannya, kuningan itu berdenyut — pelan, hangat, dan mantap. Arya menatapnya, lalu menatap kota di bawahnya, dan untuk pertama kalinya dalam hidupnya, ia tidak merasa bahwa ia harus menahannya sendirian.
 
-"Besok," katanya, "ada teknisi muda yang datang untuk belajar. Yang pertama."
+"Besok," katanya, "teknisi muda itu kembali. Ia bilang akan membawa temannya."
 
 "Dan kau akan mengajarinya apa?" tanya Tari.
 

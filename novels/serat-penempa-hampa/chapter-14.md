@@ -3,7 +3,7 @@ title: "Bab 14: Fajar di Akar Tower"
 chapter: 14
 ---
 
-Mereka turun menembus palka baja itu tepat ketika fajar pertama mulai menyentuh permukaan. Tangga yang beberapa hari lalu mereka buka dengan kunci Kuno kini diterangi oleh cahaya merah berkelap-kelip — cahaya alarm, cahaya yang telah menyala sejak malam mereka membuka palka ini. Di bawah, di dalam katedral terbalik yang menjulang itu, mesin yang kemarin masih berupa rangka baja kini telah berdiri utuh: Aetherium Converter final, terpasang di jantung akar Tower, dengan kabel-kabel yang menjalar ke segala arah seperti akar-akar yang mencari tanah.
+Mereka turun menembus palka baja itu tepat ketika fajar pertama mulai menyentuh permukaan. Tangga yang beberapa hari lalu mereka buka dengan kunci Kuno kini diterangi oleh cahaya merah berkelap-kelip — cahaya alarm, cahaya yang telah menyala sejak malam mereka membuka palka ini. Di bawah, di dalam katedral terbalik yang menjulang itu, mesin yang dua malam lalu masih berupa rangka baja kini telah berdiri utuh: Aetherium Converter final, terpasang di jantung akar Tower, dengan kabel-kabel yang menjalar ke segala arah seperti akar-akar yang mencari tanah.
 
 Dan di depan mesin itu, berdiri Aetherium Exoskeleton.
 
@@ -93,7 +93,7 @@ Kota itu berdenyut. Dan untuk pertama kalinya, ia mendengar dirinya sendiri di d
 
 Tari berjalan mendekat dan berdiri di sampingnya, dengan tablet yang menampilkan rekaman suara kakaknya — rekaman yang sekarang tidak lagi menjadi pertanyaan, tetapi menjadi jawaban.
 
-"Kau tahu," kata Tari, "ia merekam denyut itu untuk Lupa Corp. Malam sebelum ia diambil. Ia pikir ia sedang membantu mereka memahami kota ini. Ia tidak tahu bahwa ia sedang meninggalkan kunci untuk orang yang akan datang setelahnya."
+"Kau tahu," kata Tari, "ia merekam denyut itu malam sebelum ia diambil. Ia tidak tahu bahwa ia sedang meninggalkan kunci untuk orang yang akan datang setelahnya."
 
 "Ia meninggalkan lebih dari itu," kata Arya. "Ia meninggalkan sumpah. Dan kita menepatinya."
 

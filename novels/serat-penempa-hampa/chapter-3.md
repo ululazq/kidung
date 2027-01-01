@@ -43,7 +43,7 @@ Arya diam lama. Dan kemudian, entah bagaimana, ia mendengarnya: bukan suara, tet
 
 "Perisai yang mendengar," ulang Arya. "Kedengarannya seperti dongeng."
 
-"Kidungverse penuh dengan dongeng yang ternyata cetak biru," kata Empu Suroto dari ambang pintu. Ia membawa tiga cangkir teh besi yang mengepul dan meletakkannya di meja dengan hati-hati, seperti orang yang tidak ingin mengganggu keseimbangan apa pun. "Void Echo bukan dongeng. Ia hanya tidak bisa dipelajari seperti dua modul lainnya. Dua modul itu bisa dilatih — mereka butuh otot dan kemauan. Void Echo butuh sesuatu yang lain."
+"Kota bawah ini penuh dengan dongeng yang ternyata cetak biru," kata Empu Suroto dari ambang pintu. Ia membawa tiga cangkir teh besi yang mengepul dan meletakkannya di meja dengan hati-hati, seperti orang yang tidak ingin mengganggu keseimbangan apa pun. "Void Echo bukan dongeng. Ia hanya tidak bisa dipelajari seperti dua modul lainnya. Dua modul itu bisa dilatih — mereka butuh otot dan kemauan. Void Echo butuh sesuatu yang lain."
 
 "Apa?"
 

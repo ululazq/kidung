@@ -1,49 +1,32 @@
 # Continuity Report — Serat Penempa Hampa
 
-Audit akhir: 15/15 bab selesai (2026-08-09). Semua bab dalam band 1.500–2.500 kata (terendah 1.503, tertinggi 1.696).
+Audit ulang penuh: 15/15 bab dibaca terhadap bible/outline (2027-01-02). Laporan lama (2026-08-09) mengklaim nol drift; klaim itu tidak terbukti — audit ini menemukan dan memperbaiki beberapa inkonsistensi nyata di bawah. Alur besar tidak diubah.
 
 ## Status
 
-- **Novel**: Complete 15 bab.
-- **Build**: hijau, 15/15 bab ter-render.
-- **Bible**: diperbarui ke bab 15 (timeline Hari 1–11 + 3 minggu, karakter baru, keputusan kanon).
-- **Outline**: semua bab `selesai` + catatan audit.
-- **README**: `Complete` (2026-08-09).
+- **Novel**: Complete 15 bab (frontmatter README terverifikasi `status: "Complete"`).
+- **Bible**: timeline dikoreksi (bab 13 malam Hari 9, bab 14 fajar Hari 10) + keputusan kanon audit ulang dicatat.
+- **Outline**: struktur bab 1–15 sesuai teks; tidak diubah.
 
-## Perbaikan pra-tulis (kebocoran entitas, sebelum bab 2–15)
+## Temuan & perbaikan audit ulang
 
-| Bocoran | Sumber (pemilik sah) | Ganti jadi |
-|---|---|---|
-| Empu Baskara (mentor) | Baskara Aji, protagonis pustaka-kabut-senja | **Empu Suroto** |
-| Pak Broto (pedagang) | Pak Broto, karakter the-aegis-of-aether | **Pak Yanto** |
-| Faksi "Sangha Network" | Sangha Network = ordo yang sudah bubar (clockwork-astra) / jaringan arsip (the-host) — bukan ordo penempa hidup | disatukan ke **Penempa Sangha** |
+1. **Void Echo terbuka terlalu dini (bab 7)** — Arya menyebut kemampuannya di reaktor "Void Echo", padahal kanon bible: modul ketiga hanya terbuka bab 13 setelah penerimaan diri. Diubah menjadi "belum Void Echo, baru bayangannya".
+2. **Hitungan zirah bab 11 tidak klop** — dari sembilan zirah tempa, teks hanya menumbangkan enam sebelum Tari berteriak "empat lagi". Ditambah adegan singkat tiga zirah tumbang (kedua, keempat, kelima) sehingga tersisa empat, sesuai hitungan berikutnya dan bible.
+3. **Timeline selisih sehari** — radio Lazuardi bab 12 mengumumkan "besok fajar", tetapi bible menaruh bab 13 di malam Hari 10 dan klimaks fajar Hari 11. Dimampatkan: bab 13 malam Hari 9 yang sama, bab 14 fajar Hari 10. Ucapan Arya bab 13 "besok fajar" menjadi "fajar ini"; rangka Converter bab 14 "kemarin" menjadi "dua malam lalu".
+4. **Paragraf keberangkatan ganda (bab 13)** — Arya & Tari "berjalan menuju fajar" dua kali, dengan pemberian kunci pas Arga di antaranya. Kemunculan pertama dihapus.
+5. **"Murid terbaikku" bab 15** — catatan Empu Suroto untuk kakak Tari bentrok dengan bab 9 (murid terbaik = Lazuardi) dan klaim "dua puluh tahun mencari murid-muridnya" tidak cocok untuk orang yang hilang tiga tahun lalu. Diubah menjadi "anak yang berani" dan pencarian tanpa durasi dua puluh tahun. Kakak Tari bukan murid Suroto.
+6. **Rekaman kakak Tari (bab 14)** — klaim baru "ia merekam denyut itu untuk Lupa Corp" bertentangan dengan sumpah Sangha yang ia ucapkan (bab 4/10). Dihapus; rekaman tetap kunci yang ditinggalkan.
+7. **Selip kecil**: "Kidungverse" dalam dialog bab 3 (istilah meta) diganti "kota bawah ini"; "seminggu latihan" bab 6 padahal baru berlatih sejak kemarin; kawat Pak Yanto "ke tengah malam" padahal adegan siang; kompresor Pak Yanto menjadi mesin pembagi daya sesuai bab 1; hitungan Void Pulse bab 7 (sekali, bukan dua kali); Lazuardi bab 8 "menghancurkan tiga kendaraan/satu batalion" menjadi "menghentikan/pasukan"; "empat hari lalu" bab 9 menjadi lima hari; "tiga tahun aku berlatih mendengarkan" bab 12 menjadi "seminggu ini aku belajar mendengarkan"; urutan turun ventilasi bab 10 yang terbalik dan kutip nyasar di map T-117 diperbaiki; teknisi muda bab 15 yang sudah diajar tidak lagi disebut "yang pertama" besok.
 
-Tetap dipertahankan (terverifikasi unik): Arya Pradipta (bentrok dengan the-shadow-forger sudah diselesaikan dari sisi shadow-forger → Galang Pradipta), Tari (diselesaikan dari sisi the-copper-relic → Ratih), Direktur Lazuardi, Aetherium Exoskeleton, Stasiun 13, Void Shield/Pulse/Echo, Aetherium Tower/Converter.
+## Yang terverifikasi konsisten
 
-## Audit kontinuitas bab 1–15
+- Nama kanon (Arya Pradipta, Tari, Direktur Lazuardi, Empu Suroto, Arga, Pak Yanto, Lupa Corp, Penempa Sangha, Stasiun 13, Gang Kuningan, Aula Resonansi, Laboratorium Benteng Kuno, Akar Tower, Aetherium Tower, Galangan Kapal Utara, Void Shield/Pulse/Echo, Aetherium Converter/Exoskeleton, Resonansi Hampa) tanpa drift ejaan; tidak ada kebocoran nama protagonis novel templat lain (Elian/Reza/Arka tidak muncul).
+- Rantai Wound: rasa bersalah atas Arga (bab 1/4) → kebenaran penggalian Lupa Corp (bab 13) → Void Echo terbuka → payoff bab 14–15. Refrain "dengarkan dulu, baru menahan" konsisten Arga → Suroto → Arya.
+- Harga relik (tuli frekuensi) naik bab 2 → 7 → 11 → total saat Suroto gugur bab 12 → relik menolak dipaksa → pulih bab 13.
+- Siapa tahu apa: Tari tahu kakaknya diambil sejak awal, tetapi status "dikonversi" baru bab 10; Arya tahu penyebab pilar runtuh baru bab 13; Lazuardi tidak tahu pintu dua arah sampai bab 14.
 
-- **Nama kanon**: semua nama proper di bab 1–15 ada di bible — Arya Pradipta, Tari, Direktur Lazuardi, Empu Suroto, Arga, Pak Yanto, Lupa Corp, Penempa Sangha, Stasiun 13, Gang Kuningan, Aula Resonansi, Laboratorium Benteng Kuno, Akar Tower, Aetherium Tower, Galangan Kapal Utara, Serat Penempa Hampa, Resonator Kuningan, Void Shield, Void Pulse, Void Echo, Modul Void Pulse utama, Aetherium Converter, Aetherium Exoskeleton, Resonansi Hampa. Nol drift ejaan.
-- **Rantai emosional Wound**: rasa bersalah atas kematian kakak Arga (4 tahun lalu, bab 1/4/13) → Lie "menahan sendirian" (bab 4, 12) → kebenaran: pilar runtuh karena penggalian Lupa Corp, Arga memilih menahan (bab 13) → Need "jaringan manusia" (bab 13) → harmoni penuh & Void Echo terbuka (bab 13) → payoff (bab 14: membuka pintu Tower bersama warga; bab 15: mengajar teknisi muda). Rasa bersalah tidak pernah diklaim sirna sebelum bab 13 — klaim absolut di bab 1 dilunakkan saat audit.
-- **Motif & refrain**: "dengarkan dulu, baru menahan" (Arga → Empu Suroto bab 4 → Arya bab 13/15); "perisai yang mendengar lebih kuat daripada perisai yang menolak" (Empu Aether, bab 3/10). Harga relik: tuli frekuensi sementara — crescendo bab 2 → bab 11 → total saat Empu Suroto wafat (bab 12), pulih bab 13.
-- **Siapa tahu apa**: Tari tidak tahu kakaknya dikonversi ke proyek Tower sampai bab 10 (map laboratorium); Arya tidak tahu penyebab pilar runtuh sampai bab 13; Lazuardi tidak tahu pintu dua arah Tower sampai bab 14; warga tidak tahu rencana penyerbuan sampai bab 13–14.
-- **Timeline**: Hari 1 (bab 1–2) → Hari 2 (bab 3–4) → Hari 3 (bab 5–6) → Hari 4 (bab 7) → Hari 5 (bab 8) → Hari 6 (bab 9) → Hari 7 (bab 10) → Hari 8 (bab 11) → Hari 9 (bab 12) → Hari 10 (bab 13) → Hari 11 fajar (bab 14) → +3 minggu (bab 15). Konsisten; referensi lintas bab diverifikasi.
+## Sisa (bukan drift, dicatat apa adanya)
 
-## Perbaikan selama audit akhir
-
-1. **Selip waktu bab 12** — kawat Pak Yanto disebut "dua malam yang lalu" padahal pertama kali dibawa di bab 6 (Malam Hari 3) dan bab 12 terjadi Hari 9. Diubah menjadi "malam pertama ia datang ke bengkel, seminggu yang lalu".
-2. **Selip waktu bab 13** — "sesuatu yang tidak kuceritakan padamu kemarin" (map kakak ditemukan di bab 10, bukan kemarin). Diubah menjadi "sesuatu yang tidak sempat kuceritakan padamu".
-3. **Selip waktu bab 14** — "tangga yang kemarin mereka buka" (palka dibuka bab 11, Hari 8; bab 14 = Hari 11) → "beberapa hari lalu"; "cahaya alarm sejak malam pengadangan" → "sejak malam mereka membuka palka ini".
-4. **Baris verbatim lintas novel** — satu baris template bab 1 ("Pintu palka kayu bengkel terdorong buka secara kasar...") identik di serat, the-copper-relic, the-resonance-blade, dan sang-pembawa-pelita. Ditulis ulang dengan frasa berbeda di keempat novel. Nol baris verbatim tersisa (≥40 karakter) vs semua novel.
-5. **Prosa sektor** — bible "Sektor 1 hingga 5" → "Sektor Satu hingga Lima" (bab memakai ejaan kata; tabel timeline tetap numerik, sesuai pola novel lain).
-
-## Cek kualitas
-
-- Register Arya = "aku/kamu" (bible); satu-satunya "saya" = register korporat Lazuardi dalam siaran (sengaja).
-- Nol escape quotes artefak; frontmatter 15 bab valid (`chapter: N`).
-- Nol kalimat verbatim lintas novel (ambang 40 karakter).
-- "Lupa Corp" dipakai sebagai entitas bersama (bukan klaim baru yang bentrok dengan tabung memori/tiket antrean novel asal).
-
-## Sisa yang bisa dieksplorasi (opsional, bukan drift)
-
-- Bab 1 keempat novel template (serat, copper, resonance, shadow-forger) masih berbagi struktur adegan yang sama (peti → relik menyatu → serangan) meski kalimatnya sudah berbeda; jika ingin diferensiasi lebih dalam, buka bab 1 dengan adegan pembuka yang berbeda per novel.
-- Stasiun 13 juga dipakai the-iron-karma sebagai nama lokasi (stasiun kereta) — nama generik, bukan entitas unik; dicatat di compendium.
+- Struktur bab 1 masih berbagi kerangka adegan dengan novel templat sejenis (peti → relik menyatu → serangan); kalimatnya berbeda. Diferensiasi lebih dalam butuh keputusan plain, bukan audit.
+- Nasib kakak Tari setelah "dikonversi" tidak pernah ditutup di teks; dibiarkan terbuka sebagai benang sekuel, bukan lubang kontinuitas.
+- Lazuardi dibiarkan hidup dan menghilang setelah fajar bab 14 — konsisten dengan bible, tetapi tanpa penutup hukum/korporat selain kontrak Lupa Corp dibekukan (bab 15).

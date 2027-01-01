@@ -45,7 +45,7 @@ Arya menarik napas panjang. Di lengannya, kuningan itu berdenyut — bukan denga
 
 "Kau yakin?"
 
-"Void Echo," kata Arya, dan untuk pertama kalinya, kata itu terasa seperti sesuatu yang nyata di mulutnya. "Aku tidak perlu masuk ke dalam. Aku hanya perlu mendengar titik lemahnya dan memukulnya dari luar."
+"Belum Void Echo," kata Arya. "Baru bayangannya. Tapi cukup: aku tidak perlu masuk ke dalam. Aku hanya perlu mendengar titik lemahnya dan memukulnya dari luar."
 
 Ia mengangkat lengan kanannya. Kuningan itu berdenyut, dan untuk sesaat, Arya merasa seolah-olah ia dan reaktor itu sedang bernapas bersama — satu frekuensi, satu denyut, satu jantung.
 
@@ -75,7 +75,7 @@ Ia mencapai pintu servis pada saat yang sama dengan regu ketiga yang masuk dari 
 
 "Teknisi Arya Pradipta," kata salah satu dari mereka, suara sintetisnya datar. "Atas nama Direktur Lazuardi—"
 
-Arya tidak mendengar sisanya. Di telinganya, dengung tuli frekuensi mulai naik — harga dari dua Void Pulse dalam satu jam. Ia membentangkan Void Shield untuk yang ketiga kalinya, dan kubah itu terbentang lebih lemah dari sebelumnya, bergetar di tepinya.
+Arya tidak mendengar sisanya. Di telinganya, dengung tuli frekuensi mulai naik — harga dari Void Pulse dan tiga Void Shield dalam satu jam. Ia membentangkan Void Shield untuk yang ketiga kalinya, dan kubah itu terbentang lebih lemah dari sebelumnya, bergetar di tepinya.
 
 Tiga semburan kinetik menghantam kubah itu serentak. Arya merasakan setiap tumbukan di dadanya, dan kubah itu retak — tetapi cukup lama. Dari ceruk di atas pintu servis, Tari melemparkan tiga bom asap yang ia rakit dari bahan-bahan bengkel, dan lorong itu berubah menjadi kabut putih yang pekat.
 
@@ -83,7 +83,7 @@ Tiga semburan kinetik menghantam kubah itu serentak. Arya merasakan setiap tumbu
 
 Mereka berlari menembus kabut itu, keluar dari kompleks reaktor, menyusuri lorong kanal yang gelap sampai alarm itu hanya menjadi dengung yang jauh di belakang mereka. Baru ketika mereka mencapai palka persembunyian Gang Kuningan, Arya membiarkan dirinya berhenti — dan jatuh berlutut, dengan telinga yang berdengung dan lengan yang gemetar.
 
-"Kau memakai Void Pulse dua kali dan Void Shield tiga kali dalam satu jam," kata Tari, berlutut di sampingnya. "Itu terlalu banyak."
+"Kau memakai Void Pulse sekali dan Void Shield tiga kali dalam satu jam," kata Tari, berlutut di sampingnya. "Itu terlalu banyak."
 
 "Aku tahu." Arya menekan jari-jarinya ke pelipis. "Tapi aku mendengar sesuatu di sana, Tari. Converter itu — ia dibuat dari cetak biru yang sama dengan relikku. Dan Tower itu sudah menyala. Ini bukan operasi yang baru dimulai. Ini operasi yang sudah berjalan setengah jalan, dan kita baru saja melihat ujungnya."
 

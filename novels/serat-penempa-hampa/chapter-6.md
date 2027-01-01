@@ -81,7 +81,7 @@ Tari menatap chip itu sekali lagi. "Ada satu masalah. Reaktor energi Sektor Satu
 
 ---
 
-Kembali di bengkel Gang Kuningan, sebelum fajar, Arya duduk di tepi kolam Aula Resonansi dan menekan jari-jarinya ke pelipis. Telinganya berdengung — bukan tuli penuh, tetapi batasnya, seperti suara yang baru saja lewat dan meninggalkan gema. Ia memakai Void Pulse lebih banyak dalam satu malam daripada yang pernah ia gunakan dalam seminggu latihan.
+Kembali di bengkel Gang Kuningan, sebelum fajar, Arya duduk di tepi kolam Aula Resonansi dan menekan jari-jarinya ke pelipis. Telinganya berdengung — bukan tuli penuh, tetapi batasnya, seperti suara yang baru saja lewat dan meninggalkan gema. Ia memakai Void Pulse lebih banyak dalam satu malam daripada yang pernah ia gunakan sejak mulai berlatih kemarin.
 
 "Kau memaksanya terlalu keras," kata Tari, duduk di sampingnya. "Empu Suroto bilang harga relik itu naik setiap kali kau menggunakannya dalam keadaan takut."
 
@@ -103,7 +103,7 @@ Arya menatapnya. "Apa maksudmu?"
 
 ---
 
-Siang harinya, bengkel Gang Kuningan menerima tamu yang tidak diundang. Arya mengenal langkah kaki itu sebelum pintu terbuka — berat, tidak sabar, dengan suara kayu yang mengikuti setiap gerakan. Pak Yanto, pedagang kapal kargo yang kompresornya ia perbaiki di Stasiun 13, malam sebelum semuanya dimulai.
+Siang harinya, bengkel Gang Kuningan menerima tamu yang tidak diundang. Arya mengenal langkah kaki itu sebelum pintu terbuka — berat, tidak sabar, dengan suara kayu yang mengikuti setiap gerakan. Pak Yanto, pedagang kapal kargo yang mesin pembagi dayanya ia perbaiki di Stasiun 13, malam sebelum semuanya dimulai.
 
 "Aku tahu kau di sini," kata Pak Yanto begitu pintu tertutup. "Separuh kota bawah tahu kau di sini. Mereka tidak akan mengatakannya pada Lupa Corp, tapi mereka tahu."
 
@@ -115,11 +115,11 @@ Arya menatapnya. "Pak Yanto, kau tidak seharusnya—"
 
 "Karena kau satu-satunya teknisi di kota ini yang memperbaiki mesin orang tanpa meminta bayaran," kata Pak Yanto. "Dan karena kau satu-satunya yang kuliat berlari ke terowongan kanal malam itu, dengan kuningan di lengannya yang menyala." Ia mendorong kawat itu ke arah Arya. "Ini kawat tembaga dari kapalku. Bukan banyak, tapi bisa kau pakai untuk apa pun yang kau rencanakan. Dan kalau kau butuh tempat bersembunyi, dermagaku selalu terbuka."
 
-Arya menatap kawat itu lama. Empat tahun ia bekerja di Stasiun 13 tanpa pernah benar-benar mengenal tetangganya — dan sekarang, seorang pedagang tua yang kompresornya ia perbaiki membawa kawat tembaga ke tengah malam untuknya.
+Arya menatap kawat itu lama. Empat tahun ia bekerja di Stasiun 13 tanpa pernah benar-benar mengenal tetangganya — dan sekarang, seorang pedagang tua yang mesinnya ia perbaiki membawa kawat tembaga siang-siang untuknya.
 
 "Terima kasih, Pak," katanya.
 
-Pak Yanto mengangguk. "Jangan berterima kasih. Balaslah dengan menjaga kota ini tetap hidup. Kalau tidak, siapa yang akan memperbaiki kompresorku setelah kau pergi?"
+Pak Yanto mengangguk. "Jangan berterima kasih. Balaslah dengan menjaga kota ini tetap hidup. Kalau tidak, siapa yang akan memperbaiki mesin pembagi dayaku setelah kau pergi?"
 
 Ia tertawa — tawa tua yang serak — lalu berbalik dan pergi, meninggalkan kawat tembaga itu di meja seperti sebuah janji.
 

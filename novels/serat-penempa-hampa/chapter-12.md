@@ -35,7 +35,7 @@ Pendengaran Arya kembali perlahan — bukan sepenuhnya, tetapi cukup untuk mende
 
 "Kau bisa mendengar," kata Tari. "Kau baru saja mendengarnya."
 
-"Aku tidak bisa." Arya mengepalkan tangannya. "Aku tidak bisa mendengar apa pun ketika ia berbicara. Tiga tahun aku berlatih mendengarkan — dan pada saat yang paling penting, telingaku mati."
+"Aku tidak bisa." Arya mengepalkan tangannya. "Aku tidak bisa mendengar apa pun ketika ia berbicara. Seminggu ini aku belajar mendengarkan — dan pada saat yang paling penting, telingaku mati."
 
 Ia berdiri, dan untuk pertama kalinya, ada sesuatu di wajahnya yang tidak pernah Tari lihat sebelumnya: bukan duka, bukan kemarahan, tetapi keputusan yang dingin.
 

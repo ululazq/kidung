@@ -17,7 +17,7 @@ Ia membuka kotak itu. Di dalamnya, di atas alas beludru hitam, terbaring sebuah 
 
 Arya mengulurkan tangan kirinya untuk mengambilnya — lalu berhenti. "Kenapa kau tidak memberikannya lebih awal?"
 
-"Karena aku tidak tahu apakah kau layak menerimanya." Empu Suroto menatapnya. "Bukan karena kau lemah. Karena kau salah memahami sesuatu. Kau pikir kekuatan datang dari relik. Kau pikir modul ini akan membuatmu lebih kuat. Itu salah. Modul ini tidak membuatmu lebih kuat — ia membuatmu lebih terhubung. Dan kau belum siap untuk terhubung dengan apa pun, empat hari lalu."
+"Karena aku tidak tahu apakah kau layak menerimanya." Empu Suroto menatapnya. "Bukan karena kau lemah. Karena kau salah memahami sesuatu. Kau pikir kekuatan datang dari relik. Kau pikir modul ini akan membuatmu lebih kuat. Itu salah. Modul ini tidak membuatmu lebih kuat — ia membuatmu lebih terhubung. Dan kau belum siap untuk terhubung dengan apa pun, lima hari lalu."
 
 "Aku masih belum siap," kata Arya jujur.
 

@@ -43,11 +43,13 @@ Gelombang itu meluncur dan menghantam sambungan itu. Zirah pertama terhuyung, lu
 
 Zirah kedua dan ketiga maju dari dua sisi. Arya membentangkan Void Shield untuk menahan pukulan zirah kedua, dan pada saat yang sama melepaskan Void Pulse ke arah zirah ketiga — sambungan di dadanya, satu nada, satu target. Zirah ketiga jatuh sebelum pukulannya tiba.
 
-"Empat," bisik Arya, menghitung yang tersisa. Telinganya mulai berdengung, tetapi ia masih bisa mendengar. "Lima. Enam—"
+Telinganya mulai berdengung, tetapi ia masih bisa mendengar. Enam zirah lagi.
 
 Zirah keenam muncul dari balik kolam, di luar jangkauan pandangannya. Arya merasakannya sebelum mendengarnya — getaran di lantai — dan ia berguling ke samping tepat ketika tinju zirah itu menghantam tempat ia berdiri. Ia melepaskan Void Pulse dari posisi yang tidak seimbang, dan gelombang itu meleset, menghantam dinding di belakang zirah itu.
 
 "Kau kehilangan fokus," kata suara sintetis itu. "Direktur Lazuardi memperkirakan ini. Ia berkata: 'Setiap perisai punya batas. Temukan batasnya, dan perisai itu akan runtuh sendiri.'"
+
+Zirah kedua yang tadi tertahan kubahnya kini maju lagi, disusul zirah keempat dan kelima dari dua sisi kolam. Arya berputar, melepaskan Void Pulse tiga kali beruntun — sambungan dada, sambungan lutut, sambungan bahu — dan ketiganya tumbang satu per satu, menyisakan empat zirah yang masih berdiri, termasuk yang keenam yang baru saja ia lewatkan.
 
 Arya ingin menjawab — ingin mengatakan bahwa ia tidak kehilangan fokus, bahwa ia hanya kelelahan, bahwa ia bisa menyelesaikan ini sendirian seperti yang selalu ia lakukan. Tetapi kata-kata itu tercekat di tenggorokannya, karena ia tahu itu bohong. Empat tahun ia menahan sendirian, dan empat tahun itu tidak pernah cukup. Malam ini, di depan sembilan zirah, menahan sendirian berarti mati.
 

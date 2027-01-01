@@ -87,8 +87,8 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | 10 | Hari 7 | Laboratorium Benteng Kuno | Arya, Tari, Penjaga Lupa Corp |
 | 11 | Hari 8 | Akar Tower (akses dibuka) | Arya, Tari, Sembilan zirah tempa |
 | 12 | Hari 9 (galangan dibakar fajar) | Galangan Kapal Utara | Arya, Tari, Empu Suroto (gugur), Pak Yanto |
-| 13 | Malam Hari 10 | Palka kanal selatan | Arya, Tari, Warga Stasiun 13 |
-| 14 | Fajar Hari 11 | Akar Tower / Stasiun 13 | Arya, Tari, Warga, Lazuardi (dilumpuhkan) |
+| 13 | Malam Hari 9 (malam sebelum fajar terakhir) | Palka kanal selatan | Arya, Tari, Warga Stasiun 13 |
+| 14 | Fajar Hari 10 | Akar Tower / Stasiun 13 | Arya, Tari, Warga, Lazuardi (dilumpuhkan) |
 | 15 | +3 minggu | Aula Tempa Stasiun 13 | Arya, Tari, Pak Yanto, Warga, Teknisi muda |
 
 ## Keputusan kanon (audit 2026-08-09)
@@ -99,3 +99,10 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Kematian Arga**: pilar Sektor 2 runtuh karena penggalian bawah tanah Lupa Corp (bab 13) — bukan kegagalan katup Arya. Arya menyalahkan diri sendiri selama 4 tahun (Wound).
 - **Harga relik**: tuli frekuensi sementara; relik menolak dipaksa (bab 12) dan pulih setelah penerimaan (bab 13).
 - **Lupa Corp**: entitas bersama Kidungverse; klaim spesifik novel ini (Aetherium Tower, Converter) unik serat-penempa-hampa.
+
+## Keputusan kanon (audit ulang 2027-01-02)
+
+- **Timeline dimampatkan satu hari**: radio Lazuardi bab 12 ("besok fajar") adalah patokan — bab 13 terjadi malam Hari 9 yang sama, klimaks bab 14 fajar Hari 10 (sebelumnya bible menulis Hari 10/11, selisih sehari dari teks).
+- **Void Echo belum terbuka di bab 7**: yang Arya pakai di reaktor hanya bayangan/pendengaran sambungan; pembukaan penuh tetap bab 13 setelah penerimaan diri.
+- **Sembilan zirah bab 11**: semuanya tumbang di teks (tiga tumbang tambahan ditulis eksplisit agar hitungan "empat lagi" klop).
+- **Kakak Tari bukan murid Empu Suroto**: catatan Suroto di bab 15 berbunyi "anak yang berani"; "murid terbaik" tetap Lazuardi (bab 9).
