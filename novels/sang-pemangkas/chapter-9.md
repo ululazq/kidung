@@ -67,7 +67,7 @@ Kala duduk di tepi akar, di samping Selasih, dan untuk sesaat mereka hanya duduk
 
 "Kisma akan memotong pulau ini," kata Kala akhirnya. "Pemangkasan Besar. Di depan seluruh dunia. Untuk membuktikan bahwa pemangkasan menyembuhkan."
 
-"Aku tahu," kata Selasih. "Aku sudah mendengar kabarnya — kabar berjalan lebih cepat dari pisau." Ia menatap Kala. "Dan kau — kau yang akan memimpinnya."
+"Aku tahu," kata Selasih. "Penghubung yang singgah tiga hari lalu membawa kabarnya — Dewan membanggakan Pemangkasan Besar itu ke mana-mana, seolah sudah menang. Kabar berjalan lebih cepat dari pisau." Ia menatap Kala. "Dan kau — kau yang akan memimpinnya."
 
 "Aku bisa menolak," kata Kala. "Aku bisa meletakkan pisau—"
 
@@ -75,7 +75,7 @@ Kala duduk di tepi akar, di samping Selasih, dan untuk sesaat mereka hanya duduk
 
 Kala menatap tangannya. Tangan yang telah memotong. Tangan yang telah menyelamatkan. Tangan yang, dalam beberapa hari, akan diminta dunia untuk memotong pulau yang tidak mati.
 
-"Kau tahu apa yang paling menyakitkan?" kata Kala, dan suaranya pelan. "Aku tidak tahu lagi mana yang benar. Aku memotong Pulau Selatan, dan aku menyelamatkannya. Aku memotong tujuh belas pulau, dan karatnya kembali. Aku menyentuh anyamanmu, dan aku tahu itu bisa bekerja — tetapi aku tidak tahu apakah itu bisa bekerja cepat. Dan dunia sedang sekarat, Selasih. Dunia tidak punya waktu untuk ragu."
+"Kau tahu apa yang paling menyakitkan?" kata Kala, dan suaranya pelan. "Aku tidak tahu lagi mana yang benar. Aku memotong Pulau Selatan, dan aku menyelamatkannya. Aku memimpin pemotongan tujuh belas pulau, dan karatnya kembali. Aku menyentuh anyamanmu, dan aku tahu itu bisa bekerja — tetapi aku tidak tahu apakah itu bisa bekerja cepat. Dan dunia sedang sekarat, Selasih. Dunia tidak punya waktu untuk ragu."
 
 "Dan itulah yang Kisma andalkan," kata Selasih. "Ketakutanmu akan waktu. Kau memilih pisau bukan karena pisau benar — tetapi karena pisau cepat. Dan yang cepat, Kala, jarang yang benar."
 

@@ -7,15 +7,13 @@ Perburuan itu berlangsung selama satu musim — dan satu per satu, penganyam dit
 
 Yang pertama ditangkap di Pulau Timur. Seorang perempuan tua, enam puluh tahun, yang telah menganyam sepanjang hidupnya. Para pemangkas menemukannya di rumahnya, di antara anyaman-anyaman yang setengah jadi, dan mereka membawanya ke Sarang. Kisma tidak mengadilinya. Kisma duduk di hadapannya, dan ia berkata: "Kau bisa menganyam. Itu tidak berguna lagi. Yang dipotong tetap terpotong — mulai hari ini, dan selamanya." Dan di depan penganyam itu, Kisma memotong semua anyamannya — tali-tali yang setengah jadi, alat-alat tenun, jemari yang telah menganyam sepanjang hidupnya — dan kemudian, dengan pisau yang sama, ia memotong sesuatu yang lain: jari-jari perempuan tua itu, satu per satu, supaya ia tidak akan pernah bisa menganyam lagi.
 
-Kala tidak hadir pada hari itu. Ia mendengar kabarnya — dari Gana, yang menceritakannya dengan suara yang datar, seperti menceritakan cuaca — dan ia duduk di kamarnya sampai malam, dan ia tidak bisa keluar.
+Kala tidak hadir pada hari itu. Ia mendengar kabarnya — dari Gana, yang menceritakannya dengan suara yang datar, seperti menceritakan cuaca — dan ia duduk di kamarnya sampai malam, dan ia tidak bisa keluar. Kebijakan itu telah bergeser tanpa pernah diumumkan: yang dulu dijanjikan Kisma di sidang sebagai mengumpulkan dan mengajarkan — tidak membunuh siapa pun — kini menjadi memotong jemari, dan tidak ada sidang yang pernah menyetujuinya dengan kata-kata itu.
 
 Yang kedua ditangkap di utara. Seorang lelaki muda, tiga puluh tahun, yang telah menyambung akar-akar di pulau-pulau yang sakit. Ia melawan — para pemangkas harus menahannya berempat — dan ketika ia akhirnya diam, Gana yang memotong jemarinya. Gana melakukannya dengan tenang, dengan mata yang tidak berkedip, dan setelah itu ia berkata kepada Kala: "Ia tidak akan menganyam lagi, Guru. Pemangkasan adalah belas kasih."
 
 Kala menatap Gana — murid yang dulu bertanya *apa yang kita cari*, yang kini berbicara tentang belas kasih dengan mata seorang algojo — dan ia ingin berteriak. Ia ingin berkata: *kau baru saja memotong tangan seorang penyembuh. Itu bukan belas kasih. Itu pembunuhan yang diberi nama.* Tetapi ia tidak bisa, karena kata-kata itu — kata-kata yang ia ajarkan sendiri — kini hidup di dalam mulut muridnya, dan ia tidak bisa menariknya kembali.
 
 Di malam-malam setelah itu, Kala berhenti tidur. Ia berjalan di Sarang seperti hantu, menyimak Jalinan untuk mencari denyut yang tidak ia ingin dengar, dan setiap kabar penangkapan baru membuatnya semakin kecil. Ia mulai membenci pisaunya — tetapi ia tidak bisa melepasnya, karena tanpa pisau ia tidak tahu siapa dirinya.
-
-Kala menatap muridnya — lelaki muda yang kini berbicara tentang belas kasih dengan mata seorang algojo — dan untuk sesaat ia ingin berteriak. Tetapi ia tidak bisa, karena ia sendiri yang mengajarkan kata-kata itu.
 
 Yang ketiga — yang ketiga adalah yang membuat Kala tahu ia harus bertindak.
 
@@ -41,15 +39,11 @@ Ketika ia tiba di rumah tua itu, ia menemukan Selasih duduk di tepi akar, mengha
 
 "Aku tidak membiarkan," ulangnya, lebih pelan. "Itu yang sedang kucoba — tidak membiarkan."
 
-"Aku tahu," kata Kala.
-
-"Dan kau tetap membiarkannya?"
-
 Kala tidak menjawab. Di bawahnya, Jalinan berdenyut — dan di dalam dirinya, dua nama bertarung: nama yang telah ia buang, dan nama yang telah ia pakai.
 
 "Kau bisa menghentikan ini," kata Selasih. "Kau Juru Pangkas. Mereka mendengarkanmu. Kau bisa berdiri di depan Dewan dan berkata: ini salah. Kau bisa berkata: ada jalan lain. Kau bisa—"
 
-"Aku sudah mencoba," kata Kala, dan suaranya pecah. "Aku sudah mencoba di sidang itu — aku menyebut penganyam, aku menyebut anyaman — dan Kisma berkata: pilih. Dunia yang disembuhkan oleh tangan yang percaya, atau dunia yang diselamatkan oleh pisau yang pasti. Aku tidak bisa—"
+"Aku pernah menyebut penganyam di depan Dewan," kata Kala, dan suaranya pecah. "Waktu pertama kali aku ke Sarang, aku menyebut anyaman — dan Kisma menolaknya mentah-mentah. Lalu ketika perburuan diputuskan, aku diam. Itu yang kulakukan, Selasih. Aku diam. Aku tidak bisa—"
 
 "Kau tidak bisa memilih jalan yang tidak pasti," kata Selasih, "ketika dunia sedang menunggu jawaban. Itu yang kumengerti, Kala. Kau bukan orang jahat. Kau hanya orang yang takut — dan orang yang takut memilih jalan yang tidak pernah salah, karena jalan yang tidak pernah salah tidak pernah juga benar." "Dan ketakutan membuat pisau terasa lebih aman, karena pisau tidak ragu." Ia berdiri. "Dengar, Kala. Aku tidak akan melarikan diri. Aku akan pergi ke utara — ke Karang Tua. Ada akar-akar di sana yang sedang sakit, dan aku bisa menyambungnya. Kalau aku harus mati, aku akan mati dengan tangan yang sedang menganyam — bukan dengan tangan yang menunggu pisau."
 

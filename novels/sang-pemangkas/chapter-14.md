@@ -11,15 +11,11 @@ Kala tidak hadir di hari pertama. Ia tidak hadir di hari kedua. Ia duduk di gubu
 
 Ia mendengar bisikan itu setiap malam. Ia mendengarnya ketika dunia bersorak, ketika para pedagang menjual pisau, ketika anak-anak bermain pemangkas di halaman. Dan setiap malam, ia duduk di gubuknya, dengan tangan di lantai yang berdenyut, dan ia menyimak — sampai denyut itu menjadi bagian dari denyutnya sendiri, sampai ia tidak bisa lagi memisahkan jantung Karang Tua dari jantungnya.
 
-Pada hari keempat, Kala mulai keluar. Ia berjalan di Sarang seperti hantu — tidak berbicara, tidak berhenti, tidak menatap siapa pun. Orang-orang menatapnya dengan hormat, menyebutnya Juru Pangkas, menceritakan kepadanya bagaimana dunia lebih aman sekarang. Kala mendengarkan, dan ia mengangguk, dan ia terus berjalan — dan di dalam dirinya, denyut itu berdenyut, menunggu. Di luar, dunia bersorak: Pemangkasan Besar telah membuktikan bahwa pisau itu benar. Karat telah dipotong dari Jalinan. Pulau Karang Tua — pulau yang sakit, pulau yang tidak bisa diselamatkan — telah hanyut, dan dunia lebih aman tanpanya.
-
 Pada hari ketiga, Gana datang menemuinya. Muridnya berdiri di ambang pintu, dengan pisau di pinggangnya, dengan wajah yang tidak bisa dibaca.
 
 "Guru," kata Gana. "Dunia sedang merayakan. Kisma ingin kau hadir — kau Juru Pangkas, kau yang memulai semua ini. Kau harus—"
 
-"Aku tidak harus apa-apa," kata Kala, dan kata-kata itu keluar seperti air yang telah lama tertahan. "Dunia tidak merayakan apa yang kulakukan. Dunia merayakan apa yang ia percaya. Dan yang dunia percaya — bahwa memotong menyembuhkan — adalah kebohongan yang telah kita bangun bersama."
-
-"Aku tidak harus apa-apa," kata Kala. "Kau memotongnya, Gana. Kau yang menyelesaikan pemangkasan itu. Biarkan dunia merayakanmu."
+"Aku tidak harus apa-apa," kata Kala, dan kata-kata itu keluar seperti air yang telah lama tertahan. "Dunia tidak merayakan apa yang kulakukan. Dunia merayakan apa yang ia percaya. Dan yang dunia percaya — bahwa memotong menyembuhkan — adalah kebohongan yang telah kita bangun bersama. Kau yang menyelesaikan pemangkasan itu, Gana. Biarkan dunia merayakanmu."
 
 Gana menatapnya lama. "Guru. Aku memotong akar. Itu tugasku. Aku tidak tahu—"
 
@@ -35,11 +31,13 @@ Kala menatap muridnya — lelaki muda yang telah menjadi algojo dengan mata yang
 
 Gana menatapnya lama. Lalu ia mengangguk, dan ia pergi — dan Kala tahu, dengan kepastian yang dingin, bahwa Gana akan terus memotong. Bahwa ordo itu akan tumbuh. Bahwa dunia akan belajar bahwa pemangkasan adalah belas kasih. Dan bahwa semua itu — semua itu adalah hasil dari apa yang telah ia mulai.
 
-Pada hari kelima, Kala keluar dari gubuknya. Ia berjalan ke tepi Sarang, ke tempat akar-akar yang dipotong — akar-akar Karang Tua yang telah dipisahkan — dan ia meletakkan tangannya di atas luka itu, dan ia menyimak.
+Pada hari keempat, Kala mulai keluar. Ia berjalan di Sarang seperti hantu — tidak berbicara, tidak berhenti, tidak menatap siapa pun. Orang-orang menatapnya dengan hormat, menyebutnya Juru Pangkas, menceritakan kepadanya bagaimana dunia lebih aman sekarang. Kala mendengarkan, dan ia mengangguk, dan ia terus berjalan — dan di dalam dirinya, denyut itu berdenyut, menunggu. Di luar, dunia bersorak: Pemangkasan Besar telah membuktikan bahwa pisau itu benar. Karat telah dipotong dari Jalinan. Pulau Karang Tua — pulau yang sakit, pulau yang tidak bisa diselamatkan — telah hanyut, dan dunia lebih aman tanpanya.
+
+Pada hari kelima, Kala berjalan ke tepi Sarang, ke akar terluar yang menghadap utara, dan ia meletakkan tangannya di atas akar itu dan menyimak ke arah luka yang ditinggalkan Karang Tua jauh di utara — luka di Jalinan, bukan di Sarang.
 
 Di sekelilingnya, dunia terus berjalan. Para pedagang menjual pisau. Anak-anak bermain pemangkas. Seorang perempuan bertanya kepadanya: "Juru Pangkas, apakah karat sudah berhenti?" dan Kala menatapnya, dan ia tidak bisa menjawab, karena menjawab berarti berbohong atau menghancurkan.
 
-Ia menunduk, dan ia menyimak luka itu — dan ia mendengar denyut yang sama, denyut yang tidak pernah berhenti, denyut yang berbisik: *aku mengingat.*
+Ia menunduk, dan ia menyimak ke arah luka itu — dan ia mendengar denyut yang sama, denyut yang tidak pernah berhenti, denyut yang berbisik: *aku mengingat.*
 
 Di dalam, denyut itu masih ada. Denyut Karang Tua — pelan, samar, tetapi ada — seperti jantung yang dipisahkan dari tubuhnya dan menolak untuk berhenti. Ia menyimak lebih dalam, dan apa yang ia dengar membuatnya duduk di lantai:
 
@@ -51,7 +49,7 @@ Pada hari ketujuh, Kala berdiri di depan Kisma — untuk pertama kalinya sejak P
 
 "Karat itu masih ada," katanya. "Aku menyimaknya. Di semua pulau yang kita potong — termasuk Karang Tua. Pemangkasan tidak menyembuhkan. Ia hanya—"
 
-Ia berhenti. Ia ingin berkata: *ia hanya mengajari Jalinan bahwa luka itu abadi.* Tetapi kata-kata itu terasa seperti pengakuan — pengakuan bahwa semua yang ia lakukan selama bertahun-tahun sia-sia, bahwa semua yang ia ajarkan salah, bahwa dunia yang telah ia bangun berdiri di atas potongan yang tidak pernah mati.
+Ia berhenti. Ia ingin berkata: *ia hanya mengajari Jalinan bahwa luka itu abadi.* Tetapi kata-kata itu terasa seperti pengakuan — pengakuan bahwa semua yang ia lakukan selama ini sia-sia, bahwa semua yang ia ajarkan salah, bahwa dunia yang telah ia bangun berdiri di atas potongan yang tidak pernah mati.
 
 "Karang Tua sudah hanyut," kata Kisma, dengan tenang. "Dunia sudah melihat. Pemangkasan Besar telah selesai, dan dunia lebih aman. Itu fakta, Kala — bukan perasaan. Fakta yang telah disaksikan seluruh dunia."
 
@@ -82,5 +80,3 @@ Kala menatap Kisma lama — lelaki tua yang telah membangun dunia di atas kepast
 Kala pulang malam itu, dan untuk pertama kalinya sejak Pemangkasan Besar, ia tidak bisa tidur bukan karena suara denyut — tetapi karena kata-kata Kisma: *orang itu tidak pernah menemukan jawabannya.* Ia duduk di gubuknya, dan ia memikirkan catatan-catatan yang akan dibakar, dan ia memikirkan Selasih, dan ia memikirkan dunia yang telah ia bantu bangun — dan ia tahu, dengan kepastian yang dingin, bahwa ia tidak akan membiarkan itu terjadi.
 
 Ia tidak tahu bagaimana. Ia hanya tahu bahwa ia harus — bahwa di suatu tempat, di balik semua pisau dan kebijakan, ada sesuatu yang tersisa dari Kala yang dulu percaya: dan hal itu menolak untuk mati.
-
-Kisma menatapnya lama. "Maka pastikan," katanya, "bahwa orang itu tidak pernah menemukan jawabannya."

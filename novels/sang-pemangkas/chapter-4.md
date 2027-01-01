@@ -11,7 +11,7 @@ Pulau Karang adalah pulau kecil di tenggara Sarang, pulau yang karatnya sudah me
 
 "Kalau begitu potong," katanya. "Potong yang mati. Kami tidak takut pada pisau. Kami takut pada karat."
 
-Kala berjalan ke tepi pulau, ke tempat akar yang hitam bertemu dengan akar yang hidup. Di belakangnya, Gana mengikuti — murid yang dikirim Kisma, yang telah belajar tiga minggu dan tidak pernah berhenti bertanya. Ia membawa pisaunya sendiri, pisau yang baru ia tempa, dan matanya menyala seperti mata orang yang akan membuktikan sesuatu.
+Kala berjalan ke tepi pulau, ke tempat akar yang hitam bertemu dengan akar yang hidup. Di belakangnya, Gana mengikuti — penjalin muda berusia dua puluh tahun yang dikirim Kisma kepadanya tiga minggu lalu, dan sejak itu belajar menyimak garis potongan di Sarang sebagai peserta pelatihan pemangkasan Dewan. Ia tidak pernah berhenti bertanya. Ia membawa pisaunya sendiri, pisau yang baru ia tempa, dan matanya menyala seperti mata orang yang akan membuktikan sesuatu.
 
 "Kau belum siap," kata Kala.
 
@@ -33,15 +33,15 @@ Satu tebasan. Bersih. Akar yang hitam terpotong di garis itu, dan untuk sesaat t
 
 Tetapi sebelum Kala sempat merasa lega, ia merasakan sesuatu yang lain — sesuatu yang membuatnya membeku. Di dalam akar yang ia potong, di ujung yang terpisah, denyut itu masih ada. Pelan. Samar. Tetapi ada — denyut akar yang hitam, yang seharusnya mati, yang ternyata masih hidup, berdenyut sendirian di sisi lain potongan itu, seperti jantung yang dipisahkan dari tubuhnya dan menolak untuk berhenti.
 
-Kala menatap ujung akar itu lama. Tidak ada yang bisa melihat denyut itu kecuali ia — penjalin yang menyimak. Dan untuk sesaat, ia ingin berkata: *jangan. Ia masih hidup.* Tetapi rakyat Pulau Karang sudah berlutut, dan Kisma sudah tersenyum, dan dunia sudah memutuskan bahwa pisau itu penyembuhan.
+Kala menatap ujung akar itu lama. Tidak ada yang bisa melihat denyut itu kecuali ia — penjalin yang menyimak. Dan untuk sesaat, ia ingin berkata: *jangan. Ia masih hidup.* Tetapi rakyat Pulau Karang sudah berlutut, dan utusan Dewan sudah mencatatnya sebagai kemenangan, dan dunia sudah memutuskan bahwa pisau itu penyembuhan.
 
 Tidak ada yang berteriak. Tidak ada yang bergerak. Kemudian, satu per satu, rakyat Pulau Karang berlutut — dan Kala berdiri di tengah mereka, dengan pisau di tangan, dan ia merasa seperti sedang berdiri di tengah sesuatu yang lebih besar dari dirinya. Di belakangnya, Gana mencatat semuanya — di mana garis potongan itu, bagaimana Kala memegang pisau, bagaimana ia menyimak sebelum memotong. Murid itu tidak bertanya. Ia hanya mengamati, dan menyerap, dan Kala tahu: apa yang ia lakukan hari ini sedang menjadi pelajaran yang akan diwariskan.
 
 Malam itu, Sarang merayakan. Kisma mengangkat gelas, menyebut nama Kala, menyebut kata *penyembuhan*, dan ruangan itu bersorak. Para penjalin muda mendekati Kala, bertanya bagaimana cara memotong, di mana garis yang tepat, bagaimana membaca akar yang hitam. Kala menjawab — ia mengajar, ia menjelaskan, ia menunjukkan — dan untuk sesaat ia merasa, untuk pertama kalinya sejak Darma, bahwa ia melakukan hal yang benar.
 
-Di tengah keramaian, Gana mendekatinya — murid muda yang dikirim Kisma untuk belajar, lelaki berusia dua puluh tahun dengan mata yang menyala.
+Di tengah keramaian, Gana mendekatinya, dengan mata yang menyala.
 
-"Ajari aku," kata Gana. "Ajari aku cara memotong seperti kau."
+"Ajari aku memotong sungguhan," kata Gana. "Bukan hanya menonton. Ajari aku cara memotong seperti kau."
 
 "Memotong bukan cara," kata Kala. "Memotong adalah... keputusan."
 
@@ -51,7 +51,7 @@ Kemudian, tiga hari kemudian, Selasih datang menemuinya.
 
 "Dengar," kata Selasih, tanpa pembuka. "Kau harus melihat sesuatu."
 
-Ia membawa Kala ke tepi Sarang, ke tempat akar-akar yang dipotong tiga hari lalu — potongan Pulau Karang yang pertama. Kala tidak mengerti mengapa Selasih membawanya ke sana, sampai ia melihat.
+Ia membawa Kala meluncur ke Pulau Karang, ke tepi pulau itu, ke tempat akar yang dipotong tiga hari lalu — potongan resmi yang pertama. Kala tidak mengerti mengapa Selasih membawanya ke sana, sampai ia melihat.
 
 Di atas potongan itu, ada anyaman. Halus, rapat, hampir tidak terlihat — anyaman yang menyambung dua ujung akar yang terpotong, yang menyatukan mereka kembali, yang membuat potongan itu tampak seperti tidak pernah ada. Dan di dalam anyaman itu, getah mengalir — dari akar yang hidup, melewati sambungan, ke akar yang tadinya hitam.
 
@@ -91,7 +91,7 @@ Kala berdiri di sana sampai malam. Ia menyentuh anyaman itu — pelan, dengan uj
 
 "Kalau aku memberitahu Dewan," katanya, kepada dirinya sendiri, kepada anyaman yang tidak bisa menjawab, "Kisma akan menyebutmu ancaman. Laksana akan menyebutmu harapan. Dan aku — aku tidak tahu apa yang akan kusebutmu."
 
-Dan ketika ia akhirnya berjalan kembali ke Sarang, pisau di pinggangnya terasa lebih berat dari sebelumnya — seolah anyaman itu, yang tidak bisa ia sentuh, yang tidak bisa ia akui, telah menempel di kulitnya dan menunggu.
+Dan ketika ia akhirnya meluncur kembali ke Sarang, pisau di pinggangnya terasa lebih berat dari sebelumnya — seolah anyaman itu, yang tidak bisa ia sentuh, yang tidak bisa ia akui, telah menempel di kulitnya dan menunggu.
 
 Tiga hari kemudian, kabar datang dari Kisma: Dewan telah mendengar tentang penganyam. Tentang tangan-tangan yang menyambung tanpa izin. Tentang jalan lain yang tidak mereka kendalikan.
 

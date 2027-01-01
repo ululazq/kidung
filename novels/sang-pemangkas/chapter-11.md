@@ -11,7 +11,7 @@ Tidak ada pisau di antara mereka, karena Kala telah meletakkannya di gubuknya, j
 
 "Aku ingat," kata Kala. "Kau bilang: kalau kau bisa mendengar Pangkal, maka kau bisa mendengar apa pun. Kau bilang aku akan menjadi penjalin terbaik yang pernah hidup."
 
-"Dan kau," kata Selasih, dengan senyum yang pelan, "menjadi hal lain." Tidak ada pisau di antara mereka, karena malam ini mereka adalah dua orang tua yang pernah muda bersama — dua penjalin yang pernah percaya bahwa dunia bisa disembuhkan. Tetapi di kejauhan, di tepi selatan pulau, obor-obor para pemangkas menyala — Gana dan dua puluh orang lainnya, yang telah tiba sore ini, yang telah mendirikan kemah dan menajamkan pisau mereka — dan cahaya obor itu jatuh ke pantai, seperti bayangan dari apa yang akan terjadi.
+"Dan kau," kata Selasih, dengan senyum yang pelan, "menjadi hal lain." Tidak ada pisau di antara mereka, karena malam ini mereka adalah dua orang tua yang pernah muda bersama — dua penjalin yang pernah percaya bahwa dunia bisa disembuhkan. Tetapi di kejauhan, di tepi selatan pulau, obor-obor para pemangkas menyala — Gana dan dua puluh orang lainnya, yang telah berkemah di sana sejak sore kemarin dan menajamkan pisau mereka — dan cahaya obor itu jatuh ke pantai, seperti bayangan dari apa yang akan terjadi.
 
 "Besok," kata Selasih.
 
@@ -23,21 +23,17 @@ Mereka duduk dalam keheningan untuk waktu yang lama. Di bawah mereka, denyut Kar
 
 "Dan kau akan diadili," kata Selasih, dengan tenang. "Kau akan dijuluki pengkhianat. Ordo akan memotongmu dari ingatan mereka, seperti mereka memotong penganyam. Dan dunia akan tetap memotong pulau ini — karena Gana akan mengambil alih, dan Gana akan memotong dengan bersih, dan tidak akan ada yang tersisa untuk diingat." Ia menatap Kala. "Kalau kau ingin menghentikan ini, Kala, kau harus menghentikannya dengan cara yang membuat dunia melihat — bukan dengan cara yang membuat dunia menutup mata."
 
-"Dan apa yang akan terjadi?" tanya Selasih, dengan tenang.
-
-"Gana akan mengambil alih. Ia akan memotong — dengan tangan yang tidak ragu, dengan hati yang percaya — dan ia akan melakukannya dengan cara yang lebih bersih, lebih cepat, lebih sempurna daripada yang bisa kulakukan. Dan dunia akan melihat Gana, bukan aku — dan dunia akan belajar bahwa pisau itu bisa digantikan." Kala menatap tangannya. "Aku bisa menghentikannya, Selasih. Tapi satu-satunya cara aku bisa menghentikannya adalah dengan memotong sendiri — pelan, canggung, dengan tangan yang ragu — supaya Gana tidak bisa. Itulah satu-satunya cara aku bisa menunda."
-
 "Maka kau akan memotong," kata Selasih, dan suaranya tidak bergetar, "untuk menyelamatkan. Kau akan melakukan hal yang paling kau benci, supaya hal yang lebih buruk tidak terjadi. Itu... itu sangat seperti kau, Kala."
 
 "Apakah itu membuatku benar?" tanya Kala. "Memotong pulau yang tidak mati — memotong sahabatku — supaya Gana tidak memotongnya dengan cara yang lebih kejam. Apakah itu membuatku penyelamat atau algojo?"
 
 "Itu membuatmu manusia," kata Selasih. "Dan manusia tidak pernah benar. Manusia hanya memilih — dan kemudian hidup dengan pilihannya, sampai mati." Ia menatap Kala. "Aku tidak bisa memberitahumu apakah kau benar, Kala. Aku hanya bisa memberitahumu satu hal: apa pun yang kau pilih besok, pilihlah dengan mata terbuka. Jangan memilih dengan mata tertutup, seperti Gana. Jangan memilih karena takut, seperti Kisma. Pilih karena kau melihat — dan kau memilih untuk tetap melihat."
 
-Kala menatap laut. "Selama bertahun-tahun, aku berpikir bahwa memotong adalah cara menyelamatkan. Sekarang aku tahu: memotong tidak pernah menyelamatkan — ia hanya memilih apa yang mati lebih dulu." Ia menatap Selasih. "Tapi aku tidak tahu cara lain. Aku tidak bisa menyambung seperti kau. Aku hanya bisa memotong — dan memotong dengan tangan yang ragu, supaya dunia melihat bahwa pisau itu tidak pernah pasti."
+Kala menatap laut. "Selama ini, aku berpikir bahwa memotong adalah cara menyelamatkan. Sekarang aku tahu: memotong tidak pernah menyelamatkan — ia hanya memilih apa yang mati lebih dulu." Ia menatap Selasih. "Tapi aku tidak tahu cara lain. Aku tidak bisa menyambung seperti kau. Aku hanya bisa memotong — dan memotong dengan tangan yang ragu, supaya dunia melihat bahwa pisau itu tidak pernah pasti."
 
 Selasih menatapnya lama. Lalu ia berdiri, dan ia berjalan ke tepi air, dan untuk sesaat ia hanya berdiri di sana, menghadap laut, dengan rambutnya yang tertiup angin.
 
-"Kalau begitu, dengar," katanya. "Besok, aku tidak akan berdiri di depan pisaumu. Aku tidak akan mengemis. Aku tidak akan menangis. Aku akan berada di jantung pulau ini — di Titik itu — dan aku akan menganyam. Aku akan menganyam seperti aku menganyam sepanjang hidupku: dengan tangan yang percaya, dengan hati yang tidak takut, dengan keyakinan bahwa dua ujung yang saling mengingat selalu bisa bertemu lagi." Aku akan menganyam sekuat yang bisa kulakukan, secepat yang bisa kulakukan, dan aku akan mencoba menyambung apa pun yang kau potong." Ia menoleh ke arah Kala. "Dan kalau pisaumu sampai ke jantung itu — kalau kau sampai ke Titik — maka kau akan memotong aku juga. Karena aku tidak akan berhenti menganyam."
+"Kalau begitu, dengar," katanya. "Besok, aku tidak akan berdiri di depan pisaumu. Aku tidak akan mengemis. Aku tidak akan menangis. Aku akan berada di jantung pulau ini — di Titik itu — dan aku akan menganyam. Aku akan menganyam seperti aku menganyam sepanjang hidupku: dengan tangan yang percaya, dengan hati yang tidak takut, dengan keyakinan bahwa dua ujung yang saling mengingat selalu bisa bertemu lagi. Aku akan menganyam sekuat yang bisa kulakukan, secepat yang bisa kulakukan, dan aku akan mencoba menyambung apa pun yang kau potong." Ia menoleh ke arah Kala. "Dan kalau pisaumu sampai ke jantung itu — kalau kau sampai ke Titik — maka kau akan memotong aku juga. Karena aku tidak akan berhenti menganyam."
 
 "Selasih—"
 

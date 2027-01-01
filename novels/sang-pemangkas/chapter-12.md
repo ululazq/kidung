@@ -61,7 +61,7 @@ Kala menatap muridnya — lelaki muda yang berdiri di bawah obor, dengan pisau d
 
 Tetapi yang ia katakan adalah: "Aku memimpin pemangkasan ini, Gana. Dan aku akan memimpinnya dengan caraku."
 
-"Caramu menyakiti pulau ini," kata Gana. "Dan kau menyakiti dirimu sendiri. Aku bisa melihatnya — aku bisa melihatmu berdarah di dalam. Setiap kali pisaumu menyentuh akar, kau menyentuh dirimu sendiri. Guru, aku tidak tahu apa yang terjadi padamu. Tapi aku tahu satu hal: pemangkas tidak boleh memotong dengan rasa sakit." "Dan kau menyakiti dirimu sendiri." Ia menatap Kala lama. "Guru. Aku tidak tahu apa yang terjadi padamu. Tapi aku tahu satu hal: pisau tidak boleh gemetar. Dan pisaumu sudah gemetar sejak pagi."
+"Caramu menyakiti pulau ini," kata Gana. "Dan kau menyakiti dirimu sendiri. Aku bisa melihatnya — setiap kali pisaumu menyentuh akar, kau menyentuh dirimu sendiri." Ia menatap Kala lama. "Guru. Aku tidak tahu apa yang terjadi padamu. Tapi aku tahu satu hal: pisau tidak boleh gemetar. Dan pisaumu sudah gemetar sejak pagi."
 
 Kala berdiri di bawah obor, dan untuk sesaat dunia terasa seperti berhenti. Di belakang Gana, dua puluh pemangkas menunggu. Di kejauhan, rakyat Karang Tua menonton. Di jantung pulau itu, Selasih menganyam — dan Kala bisa merasakan denyutnya, denyut yang lelah tetapi tidak menyerah, denyut yang berkata: *teruslah. Teruslah memotong pelan.*
 

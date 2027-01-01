@@ -19,7 +19,7 @@ Laksana tidak menjawab. Dan di ruangan itu, tidak ada yang membelanya — tidak 
 
 Kala mendengar kata-kata itu, dan untuk sesaat ia ingin berkata: *tetapi aku bisa menyambung.* Bukan dengan tangan — dengan keyakinan. Ia telah melihat Selasih menyambung. Ia telah menyentuh anyaman yang getahnya mengalir melewati sambungan. Ia tahu — dengan cara yang tidak bisa ia buktikan, tetapi tidak bisa ia lupakan — bahwa dunia yang Kisma sedang bangun berdiri di atas kebohongan.
 
-Dan ia tidak berkata apa-apa. Karena ia Juru Pangkas. Karena Juru Pangkas tidak ragu. Karena Juru Pangkas tidak menyambung.
+Dan ia tidak berkata apa-apa. Karena ia sudah memilih pisau di depan Dewan. Karena orang yang memilih pisau tidak boleh terlihat ragu. Karena ia tidak berani menyambung.
 
 Kala menatap tangannya sendiri. Tangan yang telah memotong. Tangan yang telah menyelamatkan. Tangan yang sekarang — ia tahu, sebelum Kisma mengatakannya — akan diminta untuk memotong lagi.
 
@@ -35,13 +35,13 @@ Kala merasakan dunia menjadi sempit. Di dalam dadanya, nama itu berdenyut sepert
 
 "Kau memotong," kata Kisma. "Dan sekarang kau akan memotong yang lebih besar." Ia menatap Kala lama. "Kau tahu, Kala, ada satu hal yang membuatmu sempurna untuk tugas ini — lebih dari siapa pun. Kau mengenal mereka. Kau bisa duduk di depan mereka, dan mereka akan mendengarkanmu, karena mereka ingat kau adalah penyembuh. Dan ketika mereka mendengarkanmu — ketika mereka melihat pisau di tanganmu — mereka akan tahu bahwa dunia telah berubah. Dan mereka akan menyerah lebih cepat."
 
-Kala menatap tangannya sendiri. Di telapaknya, garis-garis akar itu semakin jelas — Akar Menjalar, harga yang ia bayar setiap kali ia menyentuh Jalinan terlalu dalam. Ia belum pernah berpikir bahwa harga itu bisa berbentuk lain — bahwa ada harga yang tidak terlihat: harga berupa kepercayaan yang ia korbankan, harga berupa sahabat yang ia serahkan, harga berupa nama yang sudah ia buang.
+Kala menatap tangannya sendiri. Di telapaknya, garis-garis akar itu semakin jelas — Akar Menjalar, harga yang ia bayar setiap kali ia menyentuh Jalinan terlalu dalam. Ia belum pernah berpikir bahwa harga itu bisa berbentuk lain — bahwa ada harga yang tidak terlihat: harga berupa kepercayaan yang ia korbankan, harga berupa sahabat yang ia serahkan, harga berupa dirinya yang dulu.
 
 "Kalau aku memimpin," kata Kala, "aku melakukannya dengan caraku. Tanpa kekerasan. Aku akan berbicara dengan mereka. Aku akan meyakinkan mereka."
 
 "Tentu," kata Kisma, dengan senyum yang tidak sampai ke matanya. "Lakukan dengan caramu, Kala. Selama hasilnya sama."
 
-Kala pulang malam itu dengan perasaan seperti orang yang berjalan di atas air yang akan pecah. Ia berjalan melewati pasar yang masih ramai, melewati orang-orang yang tersenyum padanya — Juru Pangkas, penyelamat — dan setiap senyum itu terasa seperti pisau. Ia ingin berteriak: *kalian tidak tahu apa yang baru saja diputuskan.* Tetapi ia hanya berjalan, dan mengangguk, dan tersenyum kembali.
+Kala pulang malam itu dengan perasaan seperti orang yang berjalan di atas air yang akan pecah. Ia berjalan melewati pasar yang masih ramai, melewati orang-orang yang tersenyum padanya — penyelamat, kata mereka — dan setiap senyum itu terasa seperti pisau. Ia ingin berteriak: *kalian tidak tahu apa yang baru saja diputuskan.* Tetapi ia hanya berjalan, dan mengangguk, dan tersenyum kembali.
 
 Di gubuknya, yang dingin dan kosong, ia menemukan selembar kulit kayu di bawah tikar — tulisan Selasih, satu kalimat:
 
@@ -53,7 +53,7 @@ Ia tidak tahu apa yang akan ia lakukan. Itulah yang paling menakutkan.
 
 Di pagi harinya, Kala berdiri di depan gubuk Selasih — gubuk yang kosong, dengan pintu yang tidak dikunci, dengan lantai yang masih hangat. Di dalamnya, di atas tikar, ada seutas tali anyaman yang setengah jadi — tali yang ditinggalkan dengan sengaja, seperti tanda. Kala mengambilnya, dan untuk sesaat ia hanya berdiri, memegang tali itu, mendengarkan denyut Jalinan yang tenang di bawah kakinya.
 
-Di belakangnya, Gana muncul — murid yang telah belajar tiga bulan, yang kini membawa pisau di pinggangnya, dengan mata yang menyala seperti mata orang yang akan membuktikan sesuatu.
+Di belakangnya, Gana muncul — kini tiga bulan belajar di bawah Kala, membawa pisau pelatihan di pinggangnya, dengan mata yang menyala seperti mata orang yang akan membuktikan sesuatu.
 
 "Guru," kata Gana. "Apakah kita mencarinya?"
 
@@ -75,14 +75,14 @@ Kisma menatapnya lama. "Kau yakin?"
 
 "Aku menyimak sejauh yang bisa kujangkau," kata Kala, dengan suara yang tidak bergetar. "Tidak ada jejak penganyam di Pulau Kala. Mungkin ia sudah mendengar kabar perburuan. Mungkin ia sudah pergi lebih jauh."
 
-"Mungkin," kata Kisma, dengan nada yang tidak bisa dibaca. "Atau mungkin kau tidak menyimak cukup dalam." Ia menatap Kala lama. "Tidak apa-apa, Juru Pangkas. Perburuan ini baru mulai. Penganyam tidak bisa bersembunyi selamanya — Jalinan mengingat segalanya, dan Jalinan tidak bisa berbohong."
+"Mungkin," kata Kisma, dengan nada yang tidak bisa dibaca. "Atau mungkin kau tidak menyimak cukup dalam." Ia menatap Kala lama. "Tidak apa-apa, Kala. Perburuan ini baru mulai. Penganyam tidak bisa bersembunyi selamanya — Jalinan mengingat segalanya, dan Jalinan tidak bisa berbohong."
 
-Dan di utara, di rumah tua tempat mereka dulu belajar menyimak, Selasih menunggu — dan menunggu — sampai ia mengerti bahwa tidak ada yang datang.
+Kala membayangkan Selasih menunggu di rumah tua tempat mereka dulu belajar menyimak — menunggu sampai mengerti bahwa tidak ada yang datang. Ia tidak pernah tahu pasti; yang sampai kepadanya hanya kabar sesudahnya.
 
-Ia meninggalkan Pulau Kala minggu itu juga. Kabar itu datang dari seorang nelayan, yang melihat seorang perempuan meluncur ke utara, sendirian, tanpa membawa apa pun kecuali seikat tali anyaman — dan untuk sesaat Kala ingin mengikuti jejaknya, ingin meninggalkan pisau dan ordo dan kebijakan, ingin menjadi Kala lagi dan menyusul sahabatnya ke tempat yang tidak bisa dijangkau pisau.
+Selasih meninggalkan Pulau Kala minggu itu juga. Kabar itu datang dari seorang nelayan, yang melihat seorang perempuan meluncur ke utara, sendirian, tanpa membawa apa pun kecuali seikat tali anyaman — dan untuk sesaat Kala ingin mengikuti jejaknya, ingin meninggalkan pisau dan kebijakan itu, ingin menjadi Kala lagi dan menyusul sahabatnya ke tempat yang tidak bisa dijangkau pisau.
 
 Ia berdiri di tepi pulau, menghadap utara, dan ia tidak bergerak. Ia berdiri begitu lama sehingga matahari terbenam dan naik lagi. Dan ketika ia akhirnya berjalan kembali ke Sarang, langkahnya berat, dan di dalam dirinya, sesuatu yang penting — sesuatu yang selama ini menahannya tetap utuh — telah pergi bersama Selasih, dan tidak akan pernah kembali. Ketika Kala mendengar kabar itu, ia duduk di tepi pulau sampai malam, dan ia tidak bisa menangis, karena ia tidak tahu apa yang harus ia tangisi: kehilangan sahabatnya, atau dirinya sendiri.
 
 Di balik bajunya, tali anyaman yang setengah jadi — tali yang ditinggalkan Selasih — terasa seperti luka. Kala menyentuhnya, dan untuk sesaat ia berpikir ia bisa menyelesaikannya — ia bisa menganyam, ia bisa belajar, ia bisa mengikuti Selasih ke utara dan memulai kembali.
 
-Tetapi ia tidak bisa. Ia Juru Pangkas. Dan Juru Pangkas tidak bisa menganyam.
+Tetapi ia tidak bisa. Ia sudah memilih pisau. Dan tangan yang memilih pisau, pikirnya, tidak bisa menganyam.

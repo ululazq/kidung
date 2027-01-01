@@ -15,7 +15,7 @@ Karat. Di dalam akar, di bawah kulit, di tempat yang dulu ia potong — karat it
 
 Kala menyimak lebih dalam. Dan apa yang ia dengar membuat dunianya miring.
 
-Bukan hanya Pulau Karang. Di tujuh pulau yang ia potong — di semuanya — karat itu tumbuh kembali. Dan yang lebih buruk: ia tumbuh lebih cepat dari sebelumnya. Seperti potongan-potongan itu — potongan yang ia puji sebagai penyembuhan — telah mengajar karat itu cara yang lebih cepat untuk menyebar. Seperti pisau itu, yang seharusnya memotong yang mati, telah membangunkan yang mati.
+Bukan hanya Pulau Karang. Di delapan pulau yang ia periksa sendiri — di semuanya — karat itu tumbuh kembali, dan kabar dari pulau-pulau lain yang dipotong ordo berkata hal yang sama. Dan yang lebih buruk: ia tumbuh lebih cepat dari sebelumnya. Seperti potongan-potongan itu — potongan yang ia puji sebagai penyembuhan — telah mengajar karat itu cara yang lebih cepat untuk menyebar. Seperti pisau itu, yang seharusnya memotong yang mati, telah membangunkan yang mati.
 
 Kala berdiri di tepi Pulau Karang, dan untuk sesaat ia tidak bisa bernapas.
 
@@ -31,7 +31,7 @@ Karat itu tidak berhenti. Karat itu menyebar — lebih cepat, lebih dalam, lebih
 
 Di pagi harinya, Kala berdiri di depan Kisma. Ia tidak tidur selama tiga malam — ia menyimak, ia memeriksa, ia membuktikan — dan sekarang ia berdiri di depan Ketua Dewan dengan bukti yang tidak bisa ia bantah.
 
-"Karat itu kembali," katanya. "Di semua pulau yang kita potong. Potongan kita tidak menyembuhkan — potongan kita mempercepat. Aku sudah memeriksa tujuh pulau. Aku sudah menyimak sampai ke jantung. Tidak ada satu pun yang bersih. Karat itu bersembunyi di dalam, dan ia tumbuh lebih cepat setiap kali kita memotong."
+"Karat itu kembali," katanya. "Di semua pulau yang kita potong. Potongan kita tidak menyembuhkan — potongan kita mempercepat. Aku sudah memeriksa delapan pulau sendiri, dari tujuh belas yang dipotong ordo. Aku sudah menyimak sampai ke jantung. Tidak ada satu pun yang bersih. Karat itu bersembunyi di dalam, dan ia tumbuh lebih cepat setiap kali kita memotong."
 
 Kisma menatapnya lama. Di wajahnya yang tenang, tidak ada yang berubah — tidak ada keterkejutan, tidak ada kemarahan. Hanya keheningan, seperti orang yang sudah tahu dan memilih untuk tidak tahu.
 
@@ -67,7 +67,7 @@ Dan kini pulau itu akan menjadi tempat Jalinan pertama kali belajar bahwa potong
 
 Kala berdiri di depan Kisma, dan untuk sesaat dunia terasa seperti berhenti berputar.
 
-Kala pulang dari Karang Tua dalam keadaan yang tidak bisa ia jelaskan. Ia telah menyimak pulau itu dari kejauhan — denyutnya, jantungnya, karatnya — dan ia tahu: pulau itu sakit, tetapi tidak mati. Jantungnya masih berdenyut. Dan di dalam denyut itu, ada denyut lain — denyut yang ia kenal, denyut yang telah ia cari sejak muda. Selasih. Selasih benar-benar ada di sana.
+Kala belum pernah menginjak Karang Tua. Tetapi dari ruangan itu ia menyimak ke utara, sejauh yang bisa ia jangkau — denyut pulau itu samar, jantungnya, karatnya — dan ia tahu: pulau itu sakit, tetapi tidak mati. Jantungnya masih berdenyut. Dan di dalam denyut itu, ada denyut lain — denyut yang ia kenal sejak muda. Selasih. Selasih benar-benar ada di sana.
 
 "Kau melakukan ini untuk membunuh Selasih," katanya.
 
@@ -83,11 +83,9 @@ Kala menatap Kisma, dan untuk sesaat ia melihat apa yang ada di balik wajah tena
 
 Perbedaannya hanya satu: Kisma tidak pernah tahu ada jalan lain. Kala tahu. Kala pernah menyentuh anyaman Selasih. Kala pernah melihat luka yang sembuh tanpa pisau. Dan Kala tetap memilih pisau.
 
-"Kalau begitu," kata Kala, dan suaranya tidak seperti suaranya sendiri, "aku yang memotong. Bukan Gana. Aku."
+"Kalau begitu," kata Kala, dan suaranya tidak seperti suaranya sendiri, "aku yang memotong. Bukan Gana. Aku." Tetapi bahkan ketika mengatakannya, ia tahu ia tidak sanggup — dan Kisma melihatnya.
 
-"Aku tidak bisa," katanya.
-
-"Kau bisa," kata Kisma. "Dan kau akan. Karena kalau tidak — kalau dunia tahu bahwa pisaumu gagal, bahwa karat masih menyebar, bahwa semua potonganmu sia-sia — maka dunia akan jatuh, dan jatuhnya dunia akan ditimpakan padamu, dan penganyam itu — penganyam yang kau lindungi — akan menjadi algojomu."
+"Kau akan melakukannya," kata Kisma. Karena kalau tidak — kalau dunia tahu bahwa pisaumu gagal, bahwa karat masih menyebar, bahwa semua potonganmu sia-sia — maka dunia akan jatuh, dan jatuhnya dunia akan ditimpakan padamu, dan penganyam itu — penganyam yang kau lindungi — akan menjadi algojomu."
 
 Kala pulang malam itu dengan perasaan seperti orang yang berjalan di dalam tubuh orang lain. Di balik bajunya, tali anyaman Selasih masih ia simpan — tali yang setengah jadi, tali yang ditinggalkan dengan sengaja, tali yang tidak pernah ia selesaikan. Ia duduk di kamarnya, memegang tali itu, dan untuk pertama kalinya ia mencoba menganyam — mencoba menyelesaikan apa yang Selasih mulai — dan jemarinya kaku, dan tangannya gemetar, dan tali itu jatuh ke lantai, dan Kala duduk di atas lantai, di antara tali yang tidak bisa ia selesaikan dan pisau yang tidak bisa ia lepaskan, dan untuk sesaat ia tidak tahu siapa dirinya.
 

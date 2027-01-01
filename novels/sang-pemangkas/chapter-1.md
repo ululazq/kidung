@@ -15,7 +15,7 @@ Kala menoleh. "Kau datang dari Pulau Timur? Aku kira kau masih di sana."
 
 "Aku pulang semalam," kata Selasih. "Ada yang harus kau lihat." Ia duduk, dan untuk sesaat wajahnya serius. "Di Pulau Timur, tiga akar sudah hitam. Aku menyimaknya. Penyakit yang sama — tumbuh dari dalam, menyebar lewat sentuhan. Dan di Pulau Timur mereka sudah mulai menyalahkan satu sama lain. Nelayan menyalahkan petani jamur. Petani jamur menyalahkan orang yang menebang akar untuk kayu bakar. Tidak ada yang tahu apa-apa, tetapi semua orang takut — dan ketakutan selalu mencari nama untuk disalahkan."
 
-Selasih datang tanpa suara, seperti biasa. Ia duduk di samping Kala, dan tanpa bertanya, ia meletakkan kedua tangannya di atas akar yang sama — tetapi tidak seperti Kala. Kala menyimak dengan telapak, mendengarkan. Selasih menyimak dengan jemari, dan jemarinya bergerak, seperti menelusuri sesuatu yang tidak bisa dilihat siapa pun. Itu cara penganyam: mereka tidak hanya mendengar ingatan akar — mereka merasakan jahitannya, di mana akar itu kuat, di mana ia robek, di mana ia bisa disambung.
+Tanpa bertanya, Selasih meletakkan kedua tangannya di atas akar yang sama — tetapi tidak seperti Kala. Kala menyimak dengan telapak, mendengarkan. Selasih menyimak dengan jemari, dan jemarinya bergerak, seperti menelusuri sesuatu yang tidak bisa dilihat siapa pun. Itu cara penganyam: mereka tidak hanya mendengar ingatan akar — mereka merasakan jahitannya, di mana akar itu kuat, di mana ia robek, di mana ia bisa disambung.
 
 "Di dalam," kata Selasih pelan. "Di bawah kulit akar. Ada yang hitam." Ia menatap tangannya sendiri, yang baru saja menyentuh akar itu. "Aku pernah melihat yang seperti ini sekali — di Pulau Timur, waktu aku masih muda. Hanya satu akar, dan aku pikir itu kebetulan. Aku menyambungnya, dan aku pikir itu selesai. Sekarang aku bertanya-tanya: apakah aku hanya menyembunyikannya?"
 
@@ -67,9 +67,9 @@ Kala menatap sahabatnya — lelaki yang dulu berjanji akan menjadi penjalin terb
 
 "Kalau kau butuh aku, kirim kabar. Aku akan datang."
 
-"Kau akan datang," ulang Darma, dengan senyum yang aneh. "Ya. Aku tahu kau akan datang." Ia menatap utara, ke arah Pulau Selatan. "Tapi aku tidak tahu apakah aku akan bisa menunggumu."
+"Kau akan datang," ulang Darma, dengan senyum yang aneh. "Ya. Aku tahu kau akan datang." Ia menatap selatan, ke arah Pulau Selatan. "Tapi aku tidak tahu apakah aku akan bisa menunggumu."
 
-Sebelum pergi, Darma berdiri di tepi pulau, menatap utara — ke arah Pulau Selatan — dan untuk sesaat ia tampak seperti orang yang sedang mengucapkan selamat tinggal pada sesuatu yang belum ia tinggalkan.
+Sebelum pergi, Darma berdiri di tepi pulau, menatap selatan — ke arah Pulau Selatan — dan untuk sesaat ia tampak seperti orang yang sedang mengucapkan selamat tinggal pada sesuatu yang belum ia tinggalkan.
 
 "Ingat waktu kita kecil, Kala?" katanya. "Kita berjanji akan menyelamatkan dunia. Kau ingin menjadi penjalin yang paling hebat, dan aku ingin menjadi penjalin yang paling setia. Kau akan menyembuhkan semuanya, dan aku akan tinggal di tempat yang paling membutuhkan." Ia tertawa pelan. "Ternyata kau yang menyembuhkan, dan aku yang tinggal."
 

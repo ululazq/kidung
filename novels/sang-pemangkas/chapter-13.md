@@ -3,11 +3,11 @@ chapter: 13
 title: "Bab 13: Yang Terakhir Dipotong"
 ---
 
-Gana memotong selama tiga hari.
+Gana memotong selama dua hari berikutnya.
 
-Kala tidak bisa menghentikannya. Ia mencoba — ia berdiri di depan Gana, dengan pisau yang masih tergenggam, dan ia berkata: *tunggu. Aku belum selesai. Biarkan aku memotong dengan caraku.* Tetapi Gana hanya menatapnya, dengan mata yang tenang, dan berkata: "Guru, kau sudah memotong selama tiga hari dan kau belum memotong apa-apa. Dunia sedang menonton. Biarkan aku menyelesaikan ini."
+Kala tidak bisa menghentikannya. Ia mencoba — ia berdiri di depan Gana, dengan pisau yang masih tergenggam, dan ia berkata: *tunggu. Aku belum selesai. Biarkan aku memotong dengan caraku.* Tetapi Gana hanya menatapnya, dengan mata yang tenang, dan berkata: "Guru, kau sudah memotong seharian dan kau belum memotong apa-apa. Dunia sedang menonton. Biarkan aku menyelesaikan ini."
 
-Dan Gana memotong. Satu tebasan, bersih, sempurna — dan akar yang kedua putus. Satu tebasan lagi — dan akar yang ketiga. Gana memotong seperti ia telah berlatih sepanjang hidupnya — karena ia memang telah berlatih sepanjang hidupnya — dan di jantung pulau itu, denyut Karang Tua mulai bergetar.
+Dan Gana memotong. Satu tebasan, bersih, sempurna — dan akar berikutnya putus, akar yang tidak sempat disambung Selasih kembali. Satu tebasan lagi — dan akar berikutnya lagi. Gana memotong seperti ia telah berlatih sepanjang hidupnya — karena ia memang telah berlatih sepanjang hidupnya — dan di jantung pulau itu, denyut Karang Tua mulai bergetar.
 
 Selasih masih menganyam. Kala bisa merasakannya — denyut yang lelah, denyut yang menolak untuk berhenti — anyaman demi anyaman, sambungan demi sambungan, melawan pisau yang tidak pernah lelah. Tetapi Gana memotong lebih cepat daripada Selasih bisa menyambung. Setiap potongan Gana, dua anyaman Selasih tidak cukup. Setiap jam, pulau itu semakin lepas.
 
@@ -71,18 +71,20 @@ Kala menoleh ke Selasih. Ia mengangkat tangan sahabatnya — tangan yang telah m
 
 Dan denyut itu berhenti.
 
-Kala duduk di jantung pulau itu, memegang tangan sahabatnya yang telah pergi, dan di sekelilingnya, dunia terus berjalan: para pemangkas menyelesaikan pemangkasan, rakyat Karang Tua menangis, Gana berdiri dengan pisau yang gemetar. Dan Kala tidak bergerak. Ia duduk di sana sampai malam, dan ketika malam tiba, denyut Karang Tua — denyut yang telah berdenyut sejak Jalinan pertama kali belajar mengingat — mulai melemah.
+Kala duduk di jantung pulau itu, memegang tangan sahabatnya yang telah pergi, dan di sekelilingnya, dunia terus berjalan: para pemangkas menyelesaikan pemangkasan, rakyat Karang Tua menangis, Gana berdiri dengan pisau yang gemetar. Dan Kala tidak bergerak — sampai Gana menariknya berdiri, karena akar penghubung terakhir sudah hampir putus dan siapa pun yang masih ingin menyeberang harus menyeberang sekarang.
 
-Pada malam itu, pulau yang terakhir kali dilepas dari Jalinan hanyut — dan Kala duduk di pantai, menatapnya, dengan tangan yang kosong dan nama yang telah ia buang, dan untuk sesaat ia tidak tahu siapa dirinya.
+Rakyat Karang Tua tidak menyeberang. Werdi berdiri di depan gubuknya, dikelilingi rakyatnya, dan berkata kepada Kala untuk terakhir kalinya: "Kami tinggal. Pulau ini rumah kami, sakit atau tidak. Kalau ia hanyut, kami hanyut bersamanya — hidup, dan mengingat." Maka Kala, Gana, para pemangkas, dan para utusan menyeberang ke pulau tetangga terdekat sebelum akar terakhir lepas, dan dari tepi pulau itulah mereka menonton.
 
-Di dalam Jalinan, di tempat yang paling dalam, denyut Karang Tua tidak berhenti sepenuhnya. Ia berubah — dari denyut pulau menjadi denyut ingatan — dan ia berbisik, dalam bahasa yang hanya bisa didengar penjalin:
+Pada malam itu, Karang Tua lepas dari Jalinan dan hanyut — bersama Werdi dan rakyatnya yang memilih tinggal di atasnya. Lampu dapur umumnya masih menyala ketika pulau itu menjauh, dan nyanyian rakyatnya terdengar makin pelan di atas air: mereka hidup, dan mereka menunggu bersama pulaunya. Kala menonton dari pantai pulau tetangga, dengan tangan yang kosong dan nama yang telah ia buang, dan untuk sesaat ia tidak tahu siapa dirinya.
+
+Kala menyimak dari tepi itu, dan di dalam Jalinan, di tempat yang paling dalam, denyut Karang Tua tidak berhenti sepenuhnya. Ia berubah — dari denyut pulau menjadi denyut ingatan — dan ia berbisik, dalam bahasa yang hanya bisa didengar penjalin yang menyimak:
 
 *Aku mengingat. Aku mengingat tangan yang memotongku. Dan aku menunggu.*
 
-Kala duduk di pantai sampai matahari naik. Di kejauhan, di atas air, Karang Tua sudah menjadi titik yang semakin kecil — pulau yang hanyut, pulau yang telah ia potong, pulau yang masih berdenyut di dalam ingatan Jalinan. Di sampingnya, Gana berdiri — dengan pisau yang telah selesai bekerja, dengan mata yang kosong — dan untuk sesaat, dua pemangkas itu berdiri di pantai, menatap apa yang telah mereka lakukan.
+Kala duduk di pantai pulau tetangga itu sampai matahari naik. Di kejauhan, di atas air, Karang Tua sudah menjadi titik yang semakin kecil — pulau yang hanyut bersama rakyatnya, pulau yang telah ia potong, pulau yang masih berdenyut di dalam ingatan Jalinan. Di sampingnya, Gana berdiri — dengan pisau yang telah selesai bekerja, dengan mata yang kosong — dan untuk sesaat, dua pemangkas itu berdiri di pantai, menatap apa yang telah mereka lakukan.
 
 "Guru," kata Gana, pelan. "Apa yang kita lakukan?"
 
 Kala menatap muridnya. "Kita memotong," katanya. "Itu yang selalu kita lakukan. Kita memotong — dan kita menyebutnya belas kasih."
 
-Seratus dua puluh tahun kemudian, seorang penjalin muda bernama Dina akan mendengar bisikan itu — dan ia akan menganyam.
+Suatu hari, jauh sesudah semua yang hidup hari itu tiada, seorang penjalin muda akan mendengar bisikan itu — dan ia akan menganyam.

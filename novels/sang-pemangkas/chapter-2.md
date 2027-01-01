@@ -17,7 +17,7 @@ Akar-akar di bawahnya hitam. Bukan abu-abu, bukan layu — hitam, seperti arang,
 
 "Tangannya," kata Kala.
 
-"Karat," kata Darma, sederhana. "Ia menyebar lewat sentuhan. Aku menyimak terlalu lama — aku menyentuh akar yang sedang mati, dan ia masuk lewat telapakku." Ia mengangkat tangannya, memeriksanya seperti memeriksa sesuatu yang bukan miliknya. "Jangan kau sentuh."
+"Bekas karat," kata Darma, sederhana. "Karat menyebar dari akar ke akar, bukan ke manusia — ia tidak menular kepadaku. Tetapi aku menyimak terlalu lama, menyentuh akar yang sedang mati malam demi malam, dan hitamnya membakar kulitku sampai ke siku. Tanganku mati rasa." Ia mengangkat tangannya, memeriksanya seperti memeriksa sesuatu yang bukan miliknya. "Jangan kau sentuh akar itu terlalu lama."
 
 "Kita pergi dari sini," kata Kala. "Sekarang. Pulau ini sudah mati—"
 
@@ -25,7 +25,7 @@ Akar-akar di bawahnya hitam. Bukan abu-abu, bukan layu — hitam, seperti arang,
 
 "Kau tidak bisa menyelamatkannya sendirian," kata Kala. "Kau tidak bisa menyelamatkannya sama sekali. Karat menyebar lewat sentuhan — akar yang menyentuh akar. Ia akan memakan jantung ini juga, dan kemudian ia akan menyebar ke pulau-pulau lain, ke seluruh Jalinan—"
 
-"Kau pikir aku tidak tahu itu?" kata Darma, dan untuk pertama kalinya suaranya pecah. "Aku tahu. Aku menyimaknya setiap malam. Aku mendengar ia makan. Dan aku tidak bisa berhenti — karena kalau aku pergi, siapa yang akan tinggal untuk mendengarkan? Siapa yang akan tahu kapan ia sampai ke jantung?" Ia menatap Kala. "Aku lahir di pulau ini, Kala. Akar-akar ini mengingatku. Aku tidak bisa meninggalkan mereka untuk mati sendirian." Ia berhenti, dan untuk sesaat suaranya berubah — lebih pelan, lebih tua. "Kau tahu, waktu karat mulai masuk, aku menyimak setiap malam. Aku mendengar akar-akar itu berubah — dari hangat menjadi dingin, dari berdenyut menjadi diam. Dan yang paling aneh: mereka tidak berteriak. Mereka tidak mengeluh. Mereka hanya... berhenti. Seperti orang yang menyerah tanpa pernah berkata apa-apa."
+"Kau pikir aku tidak tahu itu?" kata Darma, dan untuk pertama kalinya suaranya pecah. "Aku tahu. Aku menyimaknya setiap malam. Aku mendengar ia makan. Dan aku tidak bisa berhenti — karena kalau aku pergi, siapa yang akan tinggal untuk mendengarkan? Siapa yang akan tahu kapan ia sampai ke jantung?" Ia menatap Kala. "Aku lahir di pulau ini, Kala. Akar-akar ini mengingatku. Aku tidak bisa meninggalkan mereka untuk mati sendirian." Ia berhenti, dan untuk sesaat suaranya berubah — lebih pelan, lebih tua. "Kau tahu, waktu karat mulai menyebar, aku menyimak setiap malam. Aku mendengar akar-akar itu berubah — dari hangat menjadi dingin, dari berdenyut menjadi diam. Dan yang paling aneh: mereka tidak berteriak. Mereka tidak mengeluh. Mereka hanya... berhenti. Seperti orang yang menyerah tanpa pernah berkata apa-apa."
 
 Kala menatap tangan Darma yang hitam. "Dan tanganmu?"
 
@@ -61,7 +61,7 @@ Dan Kala duduk di tepi pulau, mendengarkan lagu itu, dan untuk sesaat — untuk 
 
 "Aku memotongnya," kata Kala. "Aku tidak tahu apakah itu menyelamatkan."
 
-"Kau memotong yang mati," kata Darma, "dan yang hidup terus hidup. Itu... itu menyelamatkan." Ia menatap tangannya yang hitam — tangan yang tidak bisa ia gunakan lagi. "Kalau aku tahu caranya, aku akan melakukannya lebih awal. Mungkin aku bisa menyelamatkan lebih banyak."
+"Kau memotong yang mati," kata Darma, "dan yang hidup terus hidup. Itu... itu menyelamatkan." Ia menatap tangannya yang hitam — tangan yang mati rasa dan tidak bisa lagi menyimak. "Kalau aku tahu caranya, aku akan melakukannya lebih awal. Mungkin aku bisa menyelamatkan lebih banyak."
 
 Kala menatap pisau di tangannya. Di bawahnya, Jalinan berdenyut — dan di kejauhan, di arah Pulau Kala, ia bisa mendengar sesuatu yang lain: denyut yang cepat, denyut yang datang dari arah Sarang. Seseorang telah melihat. Seseorang sedang datang.
 
@@ -77,7 +77,7 @@ Di pagi harinya, Darma berdiri di tepi pulau, menatap tangannya yang hitam.
 
 "Kau bisa datang ke Pulau Kala," kata Kala. "Selasih akan—"
 
-"Selasih tidak bisa menyembuhkan karat," kata Darma, pelan. "Tidak ada yang bisa menyembuhkan tangan yang sudah dimakan. Dan aku tidak ingin menjadi beban. Aku lahir di pulau ini, dan aku akan mati di pulau ini — itu bukan tragedi, Kala. Itu ketenangan."
+"Selasih tidak bisa mengembalikan rasa di tangan yang sudah terbakar hitam ini," kata Darma, pelan. "Dan aku tidak ingin menjadi beban. Aku lahir di pulau ini, dan aku akan tinggal di pulau ini — menjaga Titiknya, selama ia masih berdenyut. Itu bukan tragedi, Kala. Itu ketenangan."
 
 Di malam ketiga, karat itu berhenti di garis potongan — dan tidak menyebar lagi. Titik Pulau Selatan berdenyut, lemah tetapi stabil, seperti jantung yang mulai belajar berdetak lagi. Kala duduk di tepi pulau, menatap garis potongan itu, dan ia menyimak: di sisi yang dipotong, denyut yang hitam itu masih ada — pelan, samar, tetapi ada. Ia tidak menyebar, tetapi ia juga tidak mati. Ia menunggu — seperti sesuatu yang tertidur, bukan sesuatu yang sudah selesai.
 

@@ -10,7 +10,7 @@ Kala ingin menyelamatkan Jalinan yang sakit, tetapi untuk menyelamatkan ia harus
 
 | Titik | Bab | Isi |
 |---|---|---|
-| Kejadian pemicu | 1–2 | Karat akar; Darma mati; Kala menemukan pisau menyelamatkan satu pulau |
+| Kejadian pemicu | 1–2 | Karat akar; Darma tinggal di Pulau Selatan yang sakit; Kala menemukan pisau menyelamatkan satu pulau |
 | Akhir Babak I | 4–5 | Pemangkasan jadi kebijakan Dewan; perburuan penganyam dimulai; Kala retak dengan Selasih |
 | Titik tengah | 8 | Karat kembali setelah dipangkas; Dewan butuh "bukti" — menunjuk Pulau Karang Tua |
 | Titik terendah | 10–11 | Kala diperintah memotong; ia dan Selasih berhadapan malam sebelum |
@@ -46,7 +46,7 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | Bab | POV | Adegan | Perubahan status | Status |
 |---|---|---|---|---|
 | 1 | Kala | 3 (Pulau Kala, karat, Darma) | Kala penyembuh → tahu Jalinan sakit | selesai |
-| 2 | Kala | 3 (Pulau Selatan, pisau dapur, penemuan) | Kala penyimak → penemu pisau | selesai |
+| 2 | Kala | 3 (Pulau Selatan, Darma hidup tinggal, pisau dapur, penemuan) | Kala penyimak → penemu pisau | selesai |
 | 3 | Kala | 3 (Sarang, Dewan, Kisma) | Kala penjalin → alat Dewan | selesai |
 | 4 | Kala | 3 (pemangkasan pertama, anyaman, retak) | Kala pahlawan → ragu (Selasih menyambung) | selesai |
 | 5 | Kala | 3 (perburuan, gubuk kosong, kabur) | Kala penyembuh → pemimpin perburuan | selesai |
@@ -57,9 +57,9 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 10 | Kala | 3 (surat, Gana, Werdi) | Juru Pangkas ragu → terjebak | selesai |
 | 11 | Kala | 3 (pantai, Selasih, rencana) | Juru Pangkas → memilih memotong pelan | selesai |
 | 12 | Kala | 3 (hari potong, obor, Gana bergabung) | Juru Pangkas ragu → Gana mengambil alih | selesai |
-| 13 | Kala | 3 (tiga hari, Selasih mati, hanyut) | Juru Pangkas → algojo yang menangis | selesai |
+| 13 | Kala | 3 (dua hari Gana menyelesaikan, Selasih mati pagi hari ketiga, pulau hanyut bersama rakyatnya) | Juru Pangkas → algojo yang menangis | selesai |
 | 14 | Kala | 3 (perayaan, Kisma, diam) | Juru Pangkas → penyimpan rahasia | selesai |
-| 15 | Kala | 3 (pembakaran, catatan, Gana pergi) | Juru Pangkas → penggali kubur ilmu yang menyembunyikan satu | selesai |
+| 15 | Kala | 3 (pembakaran catatan sitaan, catatan Selasih disembunyikan, pisau diambil Gana) | Juru Pangkas → penggali kubur ilmu yang menyembunyikan satu | selesai |
 | 16 | Kala | 3 (perjalanan, penantian, akhir) | Juru Pangkas → penjaga yang menunggu | selesai |
 
 ## Target kata per bab

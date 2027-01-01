@@ -5,7 +5,7 @@ title: "Bab 3: Dewan"
 
 Sarang tidak berubah selama seratus tahun, dan tidak akan berubah selama seratus tahun lagi.
 
-Kala berjalan melewati pasar-pasar akar, melewati rumah-rumah yang tumbuh dari jalinan, melewati Titik besar di tengah kota yang berdenyut seperti jantung raksasa. Ia belum pernah ke Sarang — belum pernah berdiri di kota yang oleh semua orang disebut pusat dunia — dan untuk sesaat ia merasa kecil, seperti akar yang tersesat di hutan yang terlalu besar.
+Kala berjalan melewati pasar-pasar akar, melewati rumah-rumah yang tumbuh dari jalinan, melewati arsip lama Dewan — bangunan akar yang gelap dan berdebu, tempat catatan kulit kayu bertumpuk dan tidak pernah dibaca siapa pun — melewati Titik besar di tengah kota yang berdenyut seperti jantung raksasa. Ia belum pernah ke Sarang — belum pernah berdiri di kota yang oleh semua orang disebut pusat dunia — dan untuk sesaat ia merasa kecil, seperti akar yang tersesat di hutan yang terlalu besar.
 
 Dewan Jalin bersidang di ruang yang tumbuh dari akar terbesar di Sarang — ruang tanpa dinding, dengan tiang-tiang yang hidup dan lantai yang berdenyut. Di tengahnya, di kursi yang lebih tinggi dari yang lain, duduk Kisma — Ketua Dewan, lelaki tua dengan wajah yang tenang dan mata yang tidak pernah diam.
 
@@ -41,9 +41,7 @@ Beberapa anggota Dewan bergumam. Seorang lelaki tua menggeleng dengan keras: "Pe
 
 "Atau lebih liar," kata Kisma. "Dan dunia yang liar adalah dunia yang mati. Jalinan butuh penjaga. Dan penjaga butuh otoritas." Ia berbalik ke arah Kala. "Kau melihatnya sendiri, Kala. Kau memotong, dan pulau itu selamat. Itu bukan kebetulan. Itu hukum: yang mati dipisahkan dari yang hidup, dan yang hidup terus hidup. Penganyam menolak hukum itu — mereka menyambung yang mati kembali ke yang hidup, dan penyakit itu ikut menyambung."
 
-Kisma menoleh pelan. "Penganyam, Laksana? Itu dongeng. Cerita nenek-nenek untuk menakut-nakuti anak-anak."
-
-"Itu bukan dongeng," kata Laksana. "Aku pernah melihatnya — di Pulau Timur, waktu aku masih muda. Seorang penjalin menyambung dua akar yang putus, dan akar itu hidup kembali, seolah tidak pernah putus. Kalau ada yang bisa menyembuhkan karat dengan cara itu—"
+"Aku pernah melihatnya sendiri," kata Laksana. "Di Pulau Timur, waktu aku masih muda. Seorang penjalin menyambung dua akar yang putus, dan akar itu hidup kembali, seolah tidak pernah putus. Kalau ada yang bisa menyembuhkan karat dengan cara itu—"
 
 "Dan butuh berapa lama?" kata Kisma. "Satu sambungan, berapa hari? Berapa tangan? Karat menyebar lebih cepat dari sambungan mana pun. Menyambung adalah harapan. Memotong adalah kepastian." Ia menatap Kala. "Dewan memilih kepastian."
 
@@ -51,7 +49,7 @@ Kala berdiri di ruang yang tumbuh dari akar, dan di bawahnya, Jalinan berdenyut 
 
 "Aku pernah melihat penganyam bekerja, Ketua," kata Kala, dan suaranya sendiri mengejutkannya. "Di Pulau Kala. Mereka tidak menyebarkan penyakit — mereka menyembuhkan. Kalau kita mengajak mereka bekerja sama—"
 
-"Kita sudah mencoba," kata Kisma, dengan nada yang tidak bisa dibantah. "Dewan mengundang penganyam lima tahun lalu, ketika karat pertama kali dilaporkan. Mereka menolak. Mereka bilang Dewan terlalu kasar, terlalu cepat memotong, terlalu... " Ia tersenyum tipis. "Terlalu berkuasa. Mereka tidak ingin bekerja sama dengan kita, Kala. Mereka ingin menggantikan kita."
+"Kita sudah mencoba," kata Kisma, dengan nada yang tidak bisa dibantah. "Dewan mengundang penganyam lima tahun lalu, ketika akar hitam pertama kali dilaporkan di Timur — waktu itu karat masih sporadis, satu-dua akar dalam setahun, belum meledak seperti sekarang. Mereka menolak. Mereka bilang Dewan terlalu kasar, terlalu cepat memotong, terlalu... " Ia tersenyum tipis. "Terlalu berkuasa. Mereka tidak ingin bekerja sama dengan kita, Kala. Mereka ingin menggantikan kita."
 
 "Aku perlu berpikir," kata Kala. "Aku perlu pulang."
 
@@ -73,7 +71,7 @@ Di gubuk Selasih, lampu masih menyala — dan di dalamnya, Kala melihat dua oran
 
 "Kau bisa menyelamatkan Pulau Selatan?" tanya Kala.
 
-Selasih menatapnya lama. "Pulau Selatan sudah lewat," katanya. "Kau memotongnya. Tapi pulau-pulau lain — tujuh belas pulau yang sedang sakit — aku bisa menyelamatkan mereka. Kalau kau membiarkanku mencoba." Ia menatap Kala. "Kalau kau tidak membiarkan Dewan mengubah pisau dapur menjadi kebijakan."
+Selasih menatapnya lama. "Pulau Selatan sudah kau potong," katanya. "Sambungannya, kalau masih bisa, harus diam-diam dan pelan — jangan kau tanyakan sekarang. Tapi pulau-pulau lain — tujuh belas pulau yang melapor sakit — aku bisa menyelamatkan mereka. Kalau kau membiarkanku mencoba." Ia menatap Kala. "Kalau kau tidak membiarkan Dewan mengubah pisau dapur menjadi kebijakan."
 
 Kala menatap tangannya — tangan yang telah memotong, tangan yang telah menyelamatkan, tangan yang sekarang diminta dunia untuk memotong lagi. Di telapak tangannya, ia melihat sesuatu yang tidak ia lihat sebelumnya: garis-garis halus, seperti akar-akar kecil, mulai tumbuh dari pangkal jarinya — awal dari Akar Menjalar, harga yang dibayar setiap penjalin yang terlalu dekat dengan Jalinan. Ia belum pernah menyentuh Jalinan sejauh ini; ia belum pernah memotong; dan sekarang, untuk pertama kalinya, ia melihat harga itu mulai terbayar.
 

@@ -11,11 +11,11 @@ Kala membaca surat itu tiga kali, dan setiap kali, kata-kata itu terasa seperti 
 
 Tetapi ia tidak bisa. Ia Juru Pangkas — dan Juru Pangkas tidak menolak perintah. Juru Pangkas bekerja. Juru Pangkas memotong. Itulah yang telah ia pelajari untuk menjadi, dan itulah yang dunia harapkan darinya.
 
-Di hari-hari berikutnya, Kala berjalan di Karang Tua seperti hantu. Ia berjalan ke dapur umum, dan ia makan bersama rakyat pulau — makan jamur yang direbus, mendengarkan mereka bercerita tentang panen, tentang anak-anak, tentang lagu-lagu tua yang dinyanyikan ketika Jalinan pertama kali belajar mengingat. Ia berjalan ke rumah-rumah, dan ia menyimak akar-akar di bawah lantai, dan ia mendengar denyut yang sama di mana-mana: denyut yang sakit, tetapi yang tidak menyerah.
+Dalam enam hari berikutnya, Kala berjalan di Karang Tua seperti hantu. Ia berjalan ke dapur umum, dan ia makan bersama rakyat pulau — makan jamur yang direbus, mendengarkan mereka bercerita tentang panen, tentang anak-anak, tentang lagu-lagu tua yang dinyanyikan ketika Jalinan pertama kali belajar mengingat. Ia berjalan ke rumah-rumah, dan ia menyimak akar-akar di bawah lantai, dan ia mendengar denyut yang sama di mana-mana: denyut yang sakit, tetapi yang tidak menyerah.
 
-Dan setiap malam, ia kembali ke gubuknya, dan ia menatap surat Kisma, dan ia berpikir: tujuh hari. Tujuh hari lagi, aku akan memotong pulau ini — atau aku akan membiarkan Gana memotongnya dengan cara yang lebih kejam.
+Dan setiap malam, ia kembali ke gubuknya, dan ia menatap surat Kisma, dan ia menghitung mundur: enam hari, lima, empat — sampai tinggal besok. Besok, aku akan memotong pulau ini — atau aku akan membiarkan Gana memotongnya dengan cara yang lebih kejam.
 
-Tetapi di belakangnya, Gana sedang berlatih di tepi pulau — memotong akar-akar yang sudah mati, dengan mata yang menyala, dengan keyakinan yang tidak bisa digoyahkan. Gana dan dua puluh pemangkas lainnya tiba sore itu, dari Sarang, dengan obor dan pisau dan peta-peta yang telah dipelajari. Mereka tidak berbicara dengan rakyat Karang Tua. Mereka mendirikan kemah di tepi selatan, dan mereka menajamkan pisau mereka, dan mereka menunggu — seperti orang yang sedang menunggu pekerjaan yang akan mereka lakukan.
+Tetapi di belakangnya, Gana sedang berlatih di tepi pulau — memotong akar-akar yang sudah mati, dengan mata yang menyala, dengan keyakinan yang tidak bisa digoyahkan. Gana dan dua puluh pemangkas lainnya tiba sore hari keenam itu — sehari sebelum pelaksanaan — dari Sarang, dengan obor dan pisau dan peta-peta yang telah dipelajari. Mereka tidak berbicara dengan rakyat Karang Tua. Mereka mendirikan kemah di tepi selatan, dan mereka menajamkan pisau mereka, dan mereka menunggu — seperti orang yang sedang menunggu pekerjaan yang akan mereka lakukan.
 
 Dan Kala tahu: jika ia menolak, Gana yang akan memotong. Dan Gana akan memotong dengan bersih, tanpa ragu, tanpa menyisakan apa pun.
 
@@ -43,8 +43,6 @@ Kala menatap muridnya — lelaki muda yang telah menyerap ajarannya dengan sempu
 
 Gana pergi — tetapi sebelum pergi, ia berbalik, dan ia berkata, dengan suara yang tidak bisa Kala lupakan:
 
-Kala berdiri di tepi pulau, dan untuk sesaat ia merasa seperti berdiri di atas jurang. Di belakangnya, dua puluh pemangkas sedang menajamkan pisau. Di depannya, rakyat Karang Tua sedang menyanyikan lagu-lagu tua. Dan di jantung pulau itu, Selasih sedang menganyam — dan ia tidak tahu bahwa pisau sudah diarahkan ke jantungnya.
-
 "Guru. Ada satu hal yang ingin kutanyakan. Kau mengajariku bahwa pemangkasan adalah belas kasih. Kau mengajariku bahwa yang mati harus dipotong supaya yang hidup selamat. Tapi belakangan ini — setiap kali kita berbicara tentang Karang Tua — kau terlihat seperti orang yang sedang memotong dirinya sendiri. Apa yang kau takutkan, Guru?"
 
 Kala menatap muridnya. Di bawah obor, wajah Gana tampak seperti wajah orang yang benar-benar ingin tahu — bukan menuduh, bukan menantang, hanya bertanya. Dan itu membuat pertanyaan itu lebih menyakitkan.
@@ -55,11 +53,7 @@ Kala menatap muridnya. Di bawah obor, wajah Gana tampak seperti wajah orang yang
 
 Kala berdiri di tepi pulau, dan untuk sesaat ia tidak bisa menjawab. Karena pertanyaan Gana — pertanyaan yang sederhana, yang jujur — menyentuh sesuatu yang telah ia kubur begitu dalam sehingga ia lupa ia memilikinya.
 
-Ia menatap muridnya, dan untuk sesaat ia melihat bukan Gana — tetapi dirinya sendiri, lima tahun lalu, berdiri di depan Kisma dengan mata yang sama: mata yang percaya, mata yang belum pernah tahu bahwa akar yang hitam masih bisa berdenyut. Dan untuk sesaat, ia ingin melindungi Gana — bukan dari karat, bukan dari pisau — tetapi dari kebenaran yang akan menghancurkannya: kebenaran bahwa dunia yang ia percaya dibangun di atas potongan yang tidak pernah mati. Gana tidak bersalah. Gana hanyalah apa yang telah Kala bentuk. Dan itu — itulah yang paling menyakitkan: bukan bahwa Gana salah, tetapi bahwa Kala yang membuatnya salah, dan Kala tidak bisa menariknya kembali.
-
-Ia menatap muridnya — lelaki muda yang telah menyerap ajarannya dengan sempurna, yang telah menjadi cermin dari segala yang ia ajarkan. Dan untuk sesaat, ia melihat dirinya sendiri: dirinya yang dulu, sebelum Pulau Selatan, sebelum pisau, sebelum ia tahu bahwa akar yang hitam masih bisa berdenyut. Gana adalah apa yang ia dulu — sebelum dunia mengajarinya untuk takut.
-
-"Aku tidak takut," kata Kala akhirnya. "Aku hanya... berpikir."
+Ia menatap muridnya, dan untuk sesaat ia melihat bukan Gana — tetapi dirinya sendiri, setahun lalu, berdiri di depan Kisma dengan mata yang sama: mata yang percaya, mata yang belum pernah tahu bahwa akar yang hitam masih bisa berdenyut. Dan untuk sesaat, ia ingin melindungi Gana — bukan dari karat, bukan dari pisau — tetapi dari kebenaran yang akan menghancurkannya: kebenaran bahwa dunia yang ia percaya dibangun di atas potongan yang tidak pernah mati. Gana tidak bersalah. Gana hanyalah apa yang telah Kala bentuk. Dan itu — itulah yang paling menyakitkan: bukan bahwa Gana salah, tetapi bahwa Kala yang membuatnya salah, dan Kala tidak bisa menariknya kembali.
 
 Gana menatapnya lama. Lalu ia mengangguk, dan ia pergi — dan Kala tahu, dengan kepastian yang dingin, bahwa muridnya tidak percaya padanya. Gana percaya pada pisau. Gana percaya pada ajaran. Gana tidak percaya pada guru yang mulai goyah.
 
@@ -69,9 +63,11 @@ Malam itu, Werdi datang menemuinya — tetua Karang Tua, yang berdiri di ambang 
 
 "Kau sudah menerima surat itu," kata Werdi. Bukan pertanyaan.
 
-"Ya," kata Kala.
+"Dari mana kau tahu?" kata Kala.
 
-"Dan kau akan memotong kami," kata Werdi. "Tujuh hari lagi. Di depan dunia." Ia menatap Kala lama. "Aku tidak akan mengemis, Juru Pangkas. Aku tidak akan berlutut. Aku hanya ingin kau tahu satu hal, sebelum kau memutuskan: pulau ini mengingat. Jalinan mengingat segalanya — dan ia mengingat pulau ini lebih dari pulau mana pun, karena pulau ini adalah tempat Jalinan pertama kali belajar mengingat. Kalau kau memotongnya, Jalinan tidak akan melupakanmu. Ia akan mengingatmu — selama-lamanya — sebagai tangan yang memotong tempat kelahirannya."
+"Utusan Dewan mengumumkannya di tepi selatan sore ini," kata Werdi. "Besok, di depan dunia, kata mereka. Suratmu hanya mengunci apa yang sudah diumumkan."
+
+"Dan kau akan memotong kami," kata Werdi. "Besok. Di depan dunia." Ia menatap Kala lama. "Aku tidak akan mengemis, Juru Pangkas. Aku tidak akan berlutut. Aku hanya ingin kau tahu satu hal, sebelum kau memutuskan: pulau ini mengingat. Jalinan mengingat segalanya — dan ia mengingat pulau ini lebih dari pulau mana pun, karena pulau ini adalah tempat Jalinan pertama kali belajar mengingat. Kalau kau memotongnya, Jalinan tidak akan melupakanmu. Ia akan mengingatmu — selama-lamanya — sebagai tangan yang memotong tempat kelahirannya."
 
 Kala menatap Werdi. Lelaki tua itu tidak marah. Tidak menangis. Ia hanya berdiri, dengan martabat yang tenang, dan menyampaikan kebenaran yang tidak bisa dibantah.
 

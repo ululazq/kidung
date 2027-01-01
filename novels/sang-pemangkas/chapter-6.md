@@ -7,7 +7,7 @@ Ordo Pemangkas lahir di musim itu — dan ia lahir dari sebuah nama yang dibuang
 
 Kisma yang mengusulkan upacara itu. "Kau tidak bisa mengajari dunia memotong dengan nama seorang penjalin," katanya. "Penjalin menyembuhkan. Pemangkas memutuskan. Dunia harus tahu bahwa ini bukan lagi penyembuhan — ini keputusan. Dan keputusan tidak punya nama." Ia menatap Kala. "Dunia harus tahu bahwa pisau itu tidak punya nama pribadi. Ia hanya pisau. Ia hanya melakukan apa yang harus dilakukan."
 
-Kala berdiri di depan seluruh Sarang — di depan Dewan, di depan rakyat, di depan Gana dan murid-murid yang telah ia latih — dan untuk sesaat ia ingin lari. Ia ingin kembali ke Pulau Kala, ke tepi akar, ke tempat ia dulu menyimak dan menyembuhkan. Ia ingin menjadi Kala lagi — penjalin yang tidak punya pisau, yang tidak punya nama yang dibuang, yang tidak pernah mendengar kata *kebijakan*.
+Kala berdiri di depan seluruh Sarang — di depan Dewan, di depan rakyat, di depan Gana dan para peserta pelatihan pemangkasan Dewan yang telah ia latih — dan untuk sesaat ia ingin lari. Ia ingin kembali ke Pulau Kala, ke tepi akar, ke tempat ia dulu menyimak dan menyembuhkan. Ia ingin menjadi Kala lagi — penjalin yang tidak punya pisau, yang tidak punya nama yang dibuang, yang tidak pernah mendengar kata *kebijakan*.
 
 Di kerumunan itu, seorang anak kecil melambaikan tangan padanya. Kala tidak mengenal anak itu — tetapi anak itu tersenyum, seperti orang yang melihat pahlawan. Dan Kala menyadari: inilah yang telah ia bangun. Dunia yang percaya bahwa pisau menyembuhkan. Dunia yang memanggilnya penyelamat. Dunia yang tidak tahu bahwa di dalam akar yang hitam, denyut masih berdetak. Tetapi di bawahnya, Jalinan berdenyut — dan di kejauhan, di tujuh belas pulau, karat sedang makan — dan tidak ada yang tersenyum di sana.
 
@@ -19,7 +19,7 @@ Dan Kisma berdiri, dan mengambil pisau itu — pisau panjang, lurus, yang telah 
 
 Kala menerima pisau itu. Ia merasakan beratnya — berat yang berbeda dari pisau dapur Darma, berat yang terasa seperti keputusan yang telah diambil untuknya. Ia merasakan gagangnya di telapak tangannya, dan untuk sesaat, di dalam pikirannya, ia melihat Darma — sahabatnya, yang memberikan pisau dapur pertamanya — dan ia melihat Selasih — sahabatnya, yang mengajarinya bahwa tidak ada luka yang harus abadi — dan ia melihat dirinya sendiri, yang telah memilih jalan ini.
 
-Dan ketika ia mengangkat pisau itu ke hadapan rakyat Sarang, Kisma mengucapkan kata-kata yang akan menjadi hukum selama seratus dua puluh tahun:
+Dan ketika ia mengangkat pisau itu ke hadapan rakyat Sarang, Kisma mengucapkan kata-kata yang akan menjadi hukum jauh lebih lama daripada mereka semua:
 
 "Dunia akan mengenalmu sebagai Juru Pangkas. Dan kau — kau tidak akan pernah memakai nama lamamu lagi. Nama adalah untuk orang yang menyembuhkan. Kau — kau menyelamatkan."
 
@@ -37,7 +37,7 @@ Tidak ada yang akan memanggilnya Kala lagi. Mulai besok, dunia akan memanggilnya
 
 Gana datang menemui malam itu juga. Muridnya berdiri di ambang pintu, dengan pisau di pinggangnya, dan matanya menyala.
 
-"Guru," katanya. "Aku ingin bergabung dengan ordo. Aku ingin belajar memotong seperti kau. Aku ingin menjadi pemangkas."
+"Guru," katanya. "Aku ingin bergabung dengan ordo. Bukan sekadar peserta pelatihan lagi — aku ingin menjadi pemangkas sepertimu."
 
 Kala menatap muridnya — lelaki muda dengan mata yang percaya penuh, yang belum pernah melihat akar yang hitam masih berdenyut, yang belum pernah menyimak luka yang menolak untuk mati. Dan untuk sesaat, ia ingin berkata: *jangan. Jangan jadi ini. Ini bukan penyembuhan — ini keputusan, dan keputusan memakan orang yang mengambilnya.*
 
@@ -45,11 +45,11 @@ Tetapi yang ia katakan adalah: "Memotong bukanlah hadiah, Gana. Memotong adalah 
 
 "Aku yakin," kata Gana. "Dunia sedang sakit, dan pisau bisa menyelamatkannya. Aku ingin menjadi bagian dari penyelamatan itu."
 
-Kala menatap muridnya — lelaki muda yang belum pernah melihat karat, yang belum pernah menyimak akar yang hitam masih berdenyut, yang belum pernah berdiri di depan anyaman yang menyembuhkan tanpa pisau. Ia ingin berkata: *kau belum tahu apa yang kau minta.* Tetapi ia tahu itu tidak akan menghentikan Gana — karena Gana percaya, dan kepercayaan tidak bisa dihentikan dengan peringatan.
+Kala menatap muridnya — lelaki muda yang belum pernah menyimak dari dekat akar yang hitam masih berdenyut, yang belum pernah berdiri di depan anyaman yang menyembuhkan tanpa pisau. Ia ingin berkata: *kau belum tahu apa yang kau minta.* Tetapi ia tahu itu tidak akan menghentikan Gana — karena Gana percaya, dan kepercayaan tidak bisa dihentikan dengan peringatan.
 
 Kala menutup matanya. Di dalam dirinya, nama lamanya berdenyut — sekali — seperti jantung yang terakhir kali. Lalu ia membuka mata, dan ia berkata:
 
-"Kalau begitu, besok kau mulai belajar." Kala berhenti. Kata-kata itu — kata-kata Kisma, kata-kata yang telah ia pelajari untuk diucapkan — menggantung di udara, dan untuk sesaat ia ingin menelannya kembali. Tetapi Gana menunggu, dengan mata yang menyala, dan Kala tahu: ia sudah terlalu jauh untuk berbalik.
+"Kalau begitu, besok kau mulai — bukan belajar memotong, itu sudah kau pelajari berbulan-bulan ini; belajar menanggungnya." Kala berhenti. Kata-kata itu — kata-kata Kisma, kata-kata yang telah ia pelajari untuk diucapkan — menggantung di udara, dan untuk sesaat ia ingin menelannya kembali. Tetapi Gana menunggu, dengan mata yang menyala, dan Kala tahu: ia sudah terlalu jauh untuk berbalik.
 
 "Dan ingat satu hal, Gana: pemangkasan adalah belas kasih. Kau memotong yang mati supaya yang hidup bisa hidup. Kau tidak membenci yang kau potong — kau menyelamatkannya. Kalau kau lupa itu, pisaumu menjadi pembunuhan, bukan penyembuhan."
 

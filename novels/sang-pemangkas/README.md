@@ -19,11 +19,11 @@ Seratus dua puluh tahun sebelum Dina: ketika Jalinan sakit, seorang penjalin men
 
 ## Sinopsis
 
-Kala adalah penjalin yang percaya bahwa Jalinan bisa disembuhkan. Ia menyimak akar, mendengar keluhannya, dan merawat pulau-pulau yang sakit — sampai sahabatnya, Darma, mati karena karat akar yang tidak bisa ia hentikan. Di pulau yang mati itu, Kala menemukan jawaban yang mengerikan: karat bisa dihentikan jika bagian yang mati dipotong. Dan dunia, yang takut, menyambut pisau itu.
+Kala adalah penjalin yang percaya bahwa Jalinan bisa disembuhkan. Ia menyimak akar, mendengar keluhannya, dan merawat pulau-pulau yang sakit — sampai sahabatnya, Darma, tinggal di Pulau Selatan yang sakit dengan tangan hitam mati rasa karena kontak akar yang mati. Di pulau itu, Kala menemukan jawaban yang mengerikan: karat bisa dihentikan jika bagian yang mati dipotong. Dan dunia, yang takut, menyambut pisau itu.
 
-Dewan Jalin di bawah Kisma menjadikan pemangkasan sebagai kebijakan: ordo Pemangkas lahir, Kala membuang namanya menjadi Juru Pangkas, dan "pemangkasan adalah belas kasih" menyebar ke seluruh Jalinan. Tapi ada yang tahu yang lain: Selasih, penganyam — yang bisa menyambung apa yang dipotong. Kisma melihat penganyam sebagai ancaman: yang bisa menyambung bisa juga memilih apa yang hidup. Perburuan dimulai, rumah anyaman dibakar, dan penganyam terakhir dikejar sampai ke Pulau Karang Tua — pulau besar utara yang "sakit tapi tidak mati", yang Kisma tunjuk sebagai Pemangkasan Besar: bukti bahwa pisau menyelamatkan dunia.
+Dewan Jalin di bawah Kisma menjadikan pemangkasan sebagai kebijakan: ordo Pemangkas lahir, Kala membuang namanya menjadi Juru Pangkas, dan "pemangkasan adalah belas kasih" menyebar ke seluruh Jalinan. Tapi ada yang tahu yang lain: Selasih, penganyam — yang bisa menyambung apa yang dipotong. Kisma melihat penganyam sebagai ancaman: yang bisa menyambung bisa juga memilih apa yang hidup. Perburuan dimulai, catatan penganyam disita dan kelak dibakar, dan penganyam terakhir dikejar sampai ke Pulau Karang Tua — pulau besar utara yang "sakit tapi tidak mati", yang Kisma tunjuk sebagai Pemangkasan Besar: bukti bahwa pisau menyelamatkan dunia.
 
-Kala memotong Karang Tua — dan menyadari kebenaran yang terlalu telat: yang ia potong tidak mati. Ia hanyut, dan Jalinan mengingatnya. Selasih, yang diam-diam ada di pulau itu, mati menganyam di luka — dan dengan matinya, ilmunya dibawa mati. Seratus dua puluh tahun kemudian Jalinan masih mengingat Karang Tua, ordo yang ia lahirkan masih memegang pisau, dan di arsip Sarang tersembunyi catatan yang ia tinggalkan — menunggu ditemukan oleh seorang penjalin yang mau menganyam.
+Kala memotong Karang Tua — dan menyadari kebenaran yang terlalu telat: yang ia potong tidak mati. Pulau itu hanyut bersama rakyatnya yang memilih tinggal, dan Jalinan mengingatnya. Selasih, yang diam-diam ada di pulau itu, mati menganyam di luka — dan dengan matinya, ilmunya dibawa mati. Seratus dua puluh tahun kemudian Jalinan masih mengingat Karang Tua, ordo yang ia lahirkan masih memegang pisau, dan di arsip Sarang tersembunyi catatan yang ia tinggalkan — menunggu ditemukan oleh seorang penjalin yang mau menganyam.
 
 ## Karakter
 
@@ -31,8 +31,8 @@ Kala memotong Karang Tua — dan menyadari kebenaran yang terlalu telat: yang ia
 - **Selasih (30)**: penganyam, sahabat Kala; bisa menyambung akar yang dipotong; "yang terakhir dipotong, ilmunya dibawa mati."
 - **Kisma (60)**: Ketua Dewan Jalin; menetapkan pemangkasan sebagai kebijakan dan perburuan penganyam; bukan penjahat murni — ia takut.
 - **Gana (20)**: murid pertama Kala; percaya penuh pada pemangkasan; melanjutkan ordo setelah Kala berhenti.
-- **Darma**: sahabat Kala; mati karena karat akar; pemicu penemuan pisau.
-- **Werdi (70)**: tetua Pulau Karang Tua; tahu pulau sakit tapi tidak mati.
+- **Darma**: sahabat Kala; hidup dan tinggal di Pulau Selatan menjaga Titiknya, tangannya hitam mati rasa karena kontak akar mati (karat tidak menular ke manusia); pemicu penemuan pisau.
+- **Werdi (70)**: tetua Pulau Karang Tua; tahu pulau sakit tapi tidak mati; ikut hanyut bersama rakyatnya.
 - **Laksana**: anggota Dewan; penentang lemah — bukti Dewan tidak bulat.
 
 ## Sistem Jalin (spesifik novel)

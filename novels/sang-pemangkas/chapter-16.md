@@ -5,7 +5,7 @@ title: "Bab 16: Tepi Jalinan"
 
 Kala meninggalkan Sarang pada musim berikutnya — dan ia tidak pernah kembali.
 
-Ia berjalan ke utara, melewati pulau-pulau yang telah ia potong, melewati akar-akar yang karatnya masih menyebar, melewati gubuk-gubuk yang ditinggalkan. Di Pulau Karang, tempat pemangkasan resmi pertama dilakukan, ia melihat bekas potongan itu — luka yang telah ia buat bertahun-tahun lalu, yang kini ditumbuhi anyaman liar, seperti sesuatu yang mencoba menyembuhkan dirinya sendiri tanpa bantuan siapa pun. Ia berlutut, dan ia menyentuh anyaman itu, dan untuk sesaat ia merasakan sesuatu yang tidak ia rasakan sejak lama: harapan.
+Ia berjalan ke utara, melewati pulau-pulau yang telah ia potong, melewati akar-akar yang karatnya masih menyebar, melewati gubuk-gubuk yang ditinggalkan. Di Pulau Karang, tempat pemangkasan resmi pertama dilakukan, ia melihat bekas potongan itu — luka yang telah ia buat hampir setahun lalu, yang kini ditumbuhi anyaman liar, seperti sesuatu yang mencoba menyembuhkan dirinya sendiri tanpa bantuan siapa pun. Ia berlutut, dan ia menyentuh anyaman itu, dan untuk sesaat ia merasakan sesuatu yang tidak ia rasakan sejak lama: harapan.
 
 Ia tidak membawa pisau. Ia tidak membawa nama. Ia hanya berjalan, dan menyimak, dan mendengarkan denyut Jalinan yang berbisik di bawah kakinya — dan di setiap pulau yang ia lewati, ia mendengar denyut yang sama: denyut yang dipotong, denyut yang menunggu, denyut yang tidak pernah berhenti.
 
@@ -31,7 +31,7 @@ Ia menangis sampai air matanya habis. Dan ketika air matanya habis, Kala duduk d
 
 Dan Kala duduk di tepi akar, dan ia menunggu.
 
-Ia menunggu selama bertahun-tahun. Tahun-tahun itu panjang dan sunyi, dan tidak ada yang menemaninya kecuali denyut Jalinan dan ingatan tentang dua sahabat yang telah ia kehilangan. Kadang, para penghubung lewat di dekat tepi itu — dan mereka melihat lelaki tua yang duduk di akar, dan mereka bertanya apakah ia membutuhkan sesuatu, dan Kala selalu menjawab: *tidak. Aku hanya menunggu.* Dan mereka pergi, tidak mengerti apa yang ia tunggu.
+Ia menunggu selama bertahun-tahun. Tahun-tahun itu panjang dan sunyi, dan tidak ada yang menemaninya kecuali denyut Jalinan dan ingatan tentang Selasih yang telah pergi, dan tentang Darma yang tetap tinggal menjaga Pulau Selatan dengan tangan yang mati rasa. Kadang, para penghubung lewat di dekat tepi itu — dan mereka melihat lelaki tua yang duduk di akar, dan mereka bertanya apakah ia membutuhkan sesuatu, dan Kala selalu menjawab: *tidak. Aku hanya menunggu.* Dan mereka pergi, tidak mengerti apa yang ia tunggu.
 
 Ia menyaksikan ordo yang ia ciptakan tumbuh — Gana memimpin dengan tangan yang tenang, memotong pulau demi pulau, menyebarkan doktrin *pemangkasan adalah belas kasih* ke seluruh Jalinan, sampai tidak ada lagi penganyam yang berani menunjukkan dirinya di siang hari. Ia menyaksikan dunia belajar untuk takut pada apa yang bisa menyambung, untuk percaya bahwa luka itu abadi. Ia menyaksikan karat itu menyebar dan menyusut dan menyebar lagi, dan tidak pernah benar-benar berhenti — dan tidak ada yang berani bertanya mengapa, karena pertanyaan adalah hal yang paling berbahaya di dunia yang telah ia bangun.
 
@@ -57,19 +57,17 @@ Dan untuk sesaat — hanya untuk sesaat — Kala merasa seperti ia mendengar sua
 
 Kala menutup matanya. Di bawahnya, Jalinan berdenyut — pelan, dalam, seperti jantung yang tidur — dan di dalam denyut itu, denyut Karang Tua berdenyut, menunggu, dan Kala tahu: ia akan menunggu selamanya.
 
-Ia tidak tahu bahwa dalam beberapa tahun lagi, dunia akan mulai sakit dengan cara yang baru — bahwa Pangkal akan diracun, bahwa Widura akan memerintah, bahwa Mak Inah akan memotong Jembatan Utara atas perintah yang salah, bahwa Juru Potong akan meletakkan pisaunya di depan sebuah lubang di Ranting. Ia tidak tahu bahwa semua itu — semua potongan, semua luka, semua tangan yang memotong tanpa bertanya — adalah bayangan dari apa yang ia mulai, di tepi Karang Tua, seratus dua puluh tahun yang lalu.
-
-Dan ia tidak tahu bahwa di antara bayangan-bayangan itu, akan ada tangan-tangan lain: tangan Juru Potong yang gemetar di depan lubang; tangan Juru Tebas yang akhirnya meletakkan pisaunya di depan Titik yang menyala; tangan Dina yang menganyam kembali akar kedua; tangan Nuri yang membawa rute pulang. Semua itu — semua peletakan pisau, semua rute yang pulang — adalah jawaban dari dunia terhadap pertanyaan yang ia mulai seratus dua puluh tahun yang lalu: *kenapa kita memotong?*
+Ia tidak tahu bahwa dunia akan mulai sakit dengan cara yang baru — bahwa akan ada racun, perintah yang salah, dan tangan-tangan lain yang memotong tanpa bertanya, bayangan dari apa yang ia mulai di Karang Tua. Ia juga tidak tahu bahwa di antara bayangan-bayangan itu akan ada tangan-tangan lain: tangan pemangkas yang gemetar dan akhirnya meletakkan pisaunya; tangan yang menganyam kembali akar yang terpotong; tangan yang membawa pulang yang hanyut. Semua itu akan menjadi jawaban dunia terhadap pertanyaan yang ia mulai: *kenapa kita memotong?*
 
 Tetapi ia tidak perlu tahu. Ia hanya perlu menunggu — dan ia telah menunggu dengan baik. Ia telah menunggu lebih lama daripada siapa pun yang pernah hidup di Jalinan, dan ia tidak akan berhenti sekarang.
 
 Ia hanya tahu satu hal: denyut itu masih ada. Denyut itu masih menunggu. Dan selama ia menunggu, dunia belum benar-benar mati.
 
-Seratus dua puluh tahun kemudian, seorang penjalin muda bernama Dina akan meletakkan tangannya di atas akar yang terpotong, dan ia akan mendengar bisikan itu — bisikan yang telah menunggu selama seratus dua puluh tahun — dan ia akan menganyam. Ia tidak akan tahu nama orang yang memotong, dan tidak akan tahu nama orang yang menunggu. Ia hanya akan tahu: yang dipotong bisa dianyam kembali, dan yang dianyam bisa memotong.
+Hampir seratus dua puluh tahun sesudah Pemangkasan Besar — lama sesudah Kala sendiri tiada — seorang penjalin muda akan meletakkan tangannya di atas akar yang terpotong, dan ia akan mendengar bisikan itu, dan ia akan menganyam. Ia tidak akan tahu nama orang yang memotong, dan tidak akan tahu nama orang yang menunggu. Ia hanya akan tahu: yang dipotong bisa dianyam kembali.
 
 Dan di dalam anyaman itu, di antara dua ujung yang saling mengingat — ujung Karang Tua yang hanyut, dan ujung Kala yang menunggu — semuanya akan bertemu, dan Kala akan akhirnya pulang.
 
-Di tepi Jalinan, di tempat Kala duduk dan menunggu selama bertahun-tahun, tidak ada yang tersisa — tidak ada pisau, tidak ada nama, tidak ada tanda. Tetapi di dalam Jalinan itu sendiri, di tempat yang paling dalam, ada dua denyut yang berdenyut berdampingan: denyut Karang Tua, yang menunggu selama seratus dua puluh tahun — dan denyut seorang penjalin, yang memilih untuk menunggu bersamanya sampai akhir.
+Di tepi Jalinan, di tempat Kala duduk dan menunggu selama bertahun-tahun, tidak ada yang tersisa — tidak ada pisau, tidak ada nama, tidak ada tanda. Tetapi di dalam Jalinan itu sendiri, di tempat yang paling dalam, ada dua denyut yang berdenyut berdampingan: denyut Karang Tua, yang akan menunggu jauh lebih lama daripada umur manusia — dan denyut seorang penjalin, yang memilih untuk menunggu bersamanya sampai akhir.
 
 Jalinan mengingat keduanya — pisau yang memotong, dan tangan yang menunggu.
 

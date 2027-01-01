@@ -12,12 +12,12 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 ### Karakter
 | Nama baku | Peran | Catatan |
 |---|---|---|
-| Kala | protagonis, penjalin | ~35 tahun; menyimak akar, menyembuhkan; menemukan pemangkasan; menjadi **Juru Pangkas** (membuang namanya bab 6); meletakkan pisau di akhir |
+| Kala | protagonis, penjalin | ~35 tahun; menyimak akar, menyembuhkan; menemukan pemangkasan; menjadi **Juru Pangkas** (membuang namanya bab 6); menyerahkan pisau resmi kepada Gana dan tidak memegangnya lagi (bab 15) |
 | Selasih | penganyam, sahabat Kala | ~30 tahun; bisa menyambung akar yang dipotong; "yang terakhir dipotong, ilmunya dibawa mati" (kanon sang-penganyam bab 4); mati di potongan Karang Tua (bab 13) |
 | Kisma | Ketua Dewan Jalin | ~60 tahun; menetapkan pemangkasan sebagai kebijakan; memerintahkan perburuan penganyam; menunjuk Karang Tua sebagai "Pemangkasan Besar" |
-| Gana | murid pertama Kala | ~20 tahun; percaya penuh pada pemangkasan; melanjutkan ordo setelah Kala meletakkan pisau; cikal doktrin "pemangkasan = belas kasih" |
-| Darma | penjalin sahabat Kala | mati bab 2 karena karat akar; kematiannya yang mendorong Kala menemukan pisau |
-| Werdi | tetua Pulau Karang Tua | ~70 tahun; pulau yang dipotong; tahu pulau "sakit tapi tidak mati" |
+| Gana | murid pertama Kala | ~20 tahun; peserta pelatihan pemangkasan Dewan sejak bab 4 (ordo belum lahir), anggota ordo sejak bab 6; percaya penuh pada pemangkasan; mengambil pisau resmi dan memimpin ordo setelah Kala berhenti (bab 15); cikal doktrin "pemangkasan = belas kasih" |
+| Darma | penjalin sahabat Kala | **hidup**; tinggal di Pulau Selatan menjaga Titiknya (bab 2); tangannya hitam dan mati rasa karena kontak lama dengan akar yang mati — karat tidak menular ke manusia; keadaannya yang mendorong Kala menemukan pisau |
+| Werdi | tetua Pulau Karang Tua | ~70 tahun; pulau yang dipotong; tahu pulau "sakit tapi tidak mati"; memilih tinggal dan ikut hanyut bersama rakyatnya — hidup (bab 13) |
 | Laksana | anggota Dewan | penentang lemah; bukti Dewan tidak bulat |
 
 ### Tempat
@@ -25,8 +25,8 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 |---|---|
 | Pulau Kala | pulau kecil tempat Kala lahir; karat pertama muncul di sekitarnya |
 | Sarang | kota Dewan; arsip lama tempat Kala menyembunyikan catatan (bab 15) |
-| Pulau Karang Tua | pulau besar utara; **Pemangkasan Besar** — dipotong dari Jalinan dan hanyut (bab 12–13); Jalinan masih mengingatnya 120 tahun kemudian (sang-penganyam bab 5) |
-| Rumah anyaman | tempat Selasih mengajar penganyam muda; dibakar (bab 8) |
+| Pulau Karang Tua | pulau besar utara; **Pemangkasan Besar** — dipotong dari Jalinan dan hanyut bersama Werdi dan rakyatnya yang memilih tinggal, hidup di atasnya (bab 12–13); Jalinan masih mengingatnya ~120 tahun kemudian (sang-penganyam bab 5) |
+| Gubuk/rumah tua Selasih | di Pulau Kala; tempat ia mengajar dan tempat Kala–Selasih belajar menyimak; ditinggalkan kosong saat perburuan (bab 5), catatannya disita pemangkas ke arsip Sarang dan dibakar bersama catatan sitaan penganyam lain (bab 15) — rumahnya sendiri tidak dibakar |
 
 ### Faksi
 | Nama baku | Tujuan | Cara mengenali |
@@ -38,12 +38,12 @@ Kanon universe: `novels/lautan-akar/bible.md` — baca dulu. Bible ini hanya men
 ### Item & istilah
 | Istilah | Arti | Catatan |
 |---|---|---|
-| karat akar | penyakit Jalinan: akar menghitam, mati, menyebar lewat sentuhan | musuh awal novel; tidak sama dengan racun Pangkal Layu (40 th lalu) |
+| karat akar | penyakit Jalinan: akar menghitam, mati, menyebar dari akar ke akar lewat sentuhan; **tidak menular ke manusia** — tangan manusia yang lama menyentuh akar mati bisa menghitam dan mati rasa karena kontak (Darma, bab 2), bukan infeksi | musuh awal novel; tidak sama dengan racun Pangkal Layu (40 th lalu) |
 | pemangkasan / Juru Pangkas | memotong akar yang sakit; nama ordo dari "pangkas" | lahir di novel ini; kanon: Pemangkas tanpa nama pribadi |
 | penganyam / menganyam kembali | menyambung akar yang dipotong | kanon sang-penganyam bab 4: hilang sejak Pemangkasan Besar |
 | potong, disambung | cara penganyam melawan pemangkasan | kanon sang-penganyam bab 4 |
 | Pemangkasan Besar | potongan Pulau Karang Tua | kanon timeline: ~120 th lalu |
-| pisau Juru Pangkas | pisau lurus pertama; diwariskan ke ordo | lambang; dilepas Kala di akhir |
+| pisau Juru Pangkas | pisau lurus pertama; diwariskan ke ordo | lambang; diambil Gana bab 15, Kala tidak memegang pisau lagi sesudahnya (bab 16 tanpa pisau) |
 
 ## Protagonis
 
@@ -63,7 +63,7 @@ Lies: "pemangkasan menyembuhkan." Need: memenangkan — tapi dengan mengorbankan
 |---|---|---|---|
 | Selasih | hati nurani | tenang, teguh | tangan yang selalu menganyam |
 | Gana | murid/antagonis kecil | bersemangat, percaya | mata yang menyala |
-| Darma | pemicu | lembut, keras kepala | tinggal di pulau yang mati |
+| Darma | pemicu | lembut, keras kepala | tinggal di Pulau Selatan yang sakit, tangan hitam mati rasa |
 | Werdi | korban | bermartabat | tahu pulau tidak mati |
 
 ## Relasi
@@ -80,38 +80,40 @@ Tidak ada aturan baru — novel ini menunjukkan sisi lama Jalin:
 1. **Menyimak** — membaca ingatan akar; Kala ahli; bisa mendengar akar "menjerit" atau "diam".
 2. **Menganyam** — menyambung akar yang dipotong; butuh dua ujung yang masih hidup dan mengingat; sudah ada sejak sebelum Pemangkasan Besar.
 3. **Pemangkasan** — memotong akar yang sakit; cara kerja: mencegah karat menyebar dengan membuang bagian yang mati; harga: potongan mengajarkan akar bahwa luka itu abadi (jauh lebih sulit disambung setelahnya — alasan penganyam membenci pisau).
-4. **Karat akar** — penyakit: akar menghitam dari dalam, mati, menyebar lewat sentuhan langsung; tidak menular ke manusia; menyebar cepat di pulau yang akarnya rapat.
+4. **Karat akar** — penyakit: akar menghitam dari dalam, mati, menyebar antar-akar lewat sentuhan langsung; tidak menular ke manusia (kontak lama dengan akar mati menghitamkan dan mematirasakan tangan — Darma); menyebar cepat di pulau yang akarnya rapat. Akar hitam pertama dilaporkan sporadis di Timur ~5 tahun sebelum bab 1, lalu meledak pada musim bab 1.
 
 Harga Jalin (Akar Menjalar) berlaku. Kala membayar: setiap potongan yang ia buat, sedikit demi sedikit, lengannya menjadi akar — dan yang lebih berat: namanya.
 
 ## Timeline
 
-| Bab | Hari/waktu | Lokasi akhir | Siapa hadir |
+Skala waktu mengikuti prosa (musim/bulan), bukan hitungan hari. Rentang bab 1–15 kira-kira setahun lebih; bab 16 bertahun-tahun sesudahnya.
+
+| Bab | Waktu (prosa) | Lokasi akhir | Siapa hadir |
 |---|---|---|---|
-| 1 | hari 1 | Pulau Kala | Kala, Selasih, Darma, kampung |
-| 2 | hari 3–7 | Pulau Darma (mati) | Kala, Darma; penemuan pisau |
-| 3 | hari 8–12 | Sarang, Dewan | Kala, Kisma, Laksana, Dewan |
-| 4 | hari 13–20 | Sarang, pemangkasan pertama | Kala, Kisma, Gana, rakyat; Selasih (diam-diam) |
-| 5 | hari 21–30 | Sarang → persembunyian penganyam | Kala, Kisma, Selasih (disebut), perburuan dimulai |
-| 6 | hari 31–40 | Sarang, ordo lahir | Kala → Juru Pangkas; Gana; pisau diambil |
-| 7 | hari 41–60 | utara, persembunyian | Kala, Selasih (peringatan rahasia); penganyam ditangkap |
-| 8 | hari 61–90 | Sarang | Kala, Kisma, Gana; karat kembali; rumah anyaman dibakar |
-| 9 | hari 91–100 | Pulau Karang Tua | Kala, Werdi, rakyat; Selasih (ada di sana) |
-| 10 | hari 101–110 | Karang Tua, hari keputusan | Kala, Kisma (surat), Gana, Werdi |
-| 11 | malam hari 110 | Karang Tua, pantai | Kala, Selasih; konfrontasi |
-| 12 | hari 111 pagi | Karang Tua, potongan dimulai | Kala, Gana, Pemangkas, rakyat; Werdi |
-| 13 | hari 111 sore | Karang Tua, potongan selesai | Kala, Gana; Selasih mati di luka |
-| 14 | hari 112–120 | Sarang, kemenangan Dewan | Kala, Kisma, Dewan; iman hancur |
-| 15 | hari 121–130 | arsip Sarang | Kala; catatan disembunyikan; perpisahan Gana |
-| 16 | hari 131 | tepi Jalinan, bayangan Karang Tua | Kala; pisau dilepas; Jalinan mengingat |
+| 1 | musim hujan tidak datang; pengamatan beberapa hari, malam keempat akar menghitam | Pulau Kala | Kala, Selasih, Darma (singgah dari Selatan) |
+| 2 | tujuh hari kemudian kabar Darma; tiga malam di Pulau Selatan; tiga hari kabar menyebar sampai surat Dewan | Pulau Selatan | Kala, Darma (hidup, tinggal menjaga Titik), 12 rakyat yang tinggal; penemuan pisau dapur |
+| 3 | sidang Dewan di Sarang (17 pulau melapor sakit); pulang; tiga hari kemudian kembali ke Sarang membawa pisau | Sarang, Dewan | Kala, Kisma, Laksana, Dewan; Selasih di Pulau Kala |
+| 4 | tiga minggu kemudian pemangkasan resmi pertama di Pulau Karang (Gana sudah 3 minggu pelatihan); tiga hari kemudian anyaman Selasih di potongan Karang; tiga hari lagi kabar Dewan mendengar penganyam | Pulau Karang, lalu Sarang | Kala, Gana, rakyat Karang; Selasih (diam-diam menyambung Karang/Timur/Selatan) |
+| 5 | ~tiga bulan sejak Gana mulai belajar; sidang perburuan diputuskan | Sarang; gubuk kosong Selasih di Pulau Kala | Kala, Kisma, Laksana, Gana; Selasih pergi ke utara |
+| 6 | musim yang sama; ordo lahir, nama Kala dibuang; minggu-minggu berikutnya murid ordo berdatangan | Sarang, ordo lahir | Kala → Juru Pangkas; Gana bergabung ordo |
+| 7 | perburuan berlangsung satu musim (kebijakan bergeser: kumpulkan-ajarkan → potong jemari) | utara, rumah tua | Kala memperingatkan Selasih; Selasih pergi ke Karang Tua |
+| 8 | musim berikutnya; Pulau Karang delapan bulan sesudah dipotong; Kala memeriksa 8 pulau, ordo total telah memotong 17 pulau dan karat kembali di semuanya | Sarang | Kala, Kisma, Gana; Pemangkasan Besar diputuskan: Karang Tua |
+| 9 | perjalanan tiga hari ke utara | Pulau Karang Tua | Kala, Werdi, rakyat; Selasih di sana |
+| 10 | hari ketiga di pulau surat Kisma: pelaksanaan tujuh hari lagi; enam hari berikutnya; Gana + 20 pemangkas tiba sore hari keenam | Karang Tua | Kala, Gana, Werdi (tahu dari pengumuman utusan Dewan) |
+| 11 | malam sebelum pelaksanaan | pantai utara Karang Tua | Kala, Selasih; konfrontasi |
+| 12 | hari pelaksanaan pertama: Kala memotong pelan (tiga akar), malamnya Gana bergabung memotong bersih | Karang Tua, potongan dimulai | Kala, Gana, 20 pemangkas, utusan, rakyat; Werdi |
+| 13 | dua hari berikutnya Gana menyelesaikan; pagi hari ketiga Selasih mati di Titik; malamnya pulau lepas dan hanyut bersama Werdi + rakyat yang memilih tinggal (hidup) | Karang Tua hanyut; Kala/Gana/pemangkas/utusan menonton dari pulau tetangga | Selasih mati; rakyat + Werdi ikut hanyut |
+| 14 | tujuh hari perayaan Sarang; hari ketiga Gana datang, hari keempat Kala mulai keluar, hari kelima menyimak ke utara, hari ketujuh menghadap Kisma | Sarang, kemenangan Dewan | Kala, Kisma, Gana, Dewan; iman hancur |
+| 15 | minggu berikutnya catatan sitaan penganyam dibakar; catatan Selasih (disita dari gubuk kosongnya) disembunyikan Kala di arsip; pisau resmi diambil Gana, perpisahan | arsip Sarang | Kala, Gana |
+| 16 | musim berikutnya Kala meninggalkan Sarang; bertahun-tahun menunggu di tepi utara sampai tua | tepi Jalinan menghadap arah Karang Tua | Kala tanpa pisau; Jalinan mengingat |
 
 ## Chekhov's Gun
 
 | Senjata | Muncul | Ditembakkan |
 |---|---|---|
-| pisau pertama | bab 2 (pisau dapur Darma) | bab 6 (pisau resmi Juru Pangkas) → bab 16 (dilepas) |
+| pisau pertama | bab 2 (pisau dapur Darma) | bab 6 (pisau resmi Juru Pangkas) → bab 15 (diambil Gana; Kala tidak memegangnya lagi) |
 | nama Kala | bab 1 | bab 6 (dibuang) → bab 16 (dipanggil Selasih dalam ingatan) |
-| catatan arsip | bab 3 (arsip Dewan) | bab 15 (catatan penganyam disembunyikan) → ditemukan Rangga 120 th kemudian (kanon) |
+| catatan arsip | bab 3 (arsip lama Dewan dilewati Kala) + bab 5 (gubuk kosong Selasih) | bab 15 (catatan Selasih yang disita disembunyikan di balik panel arsip) → tersembunyi sampai era trilogi ~120 th kemudian (kanon) |
 | "Jalinan mengingat" | bab 1 | bab 13 (Karang Tua diingat) → bab 16 (menunggu) |
 | karat akar | bab 1 | bab 8 (kembali) → bab 14 (tidak berhenti setelah dipangkas) |
 | tangan Selasih yang menganyam | bab 1 | bab 13 (mati menganyam di luka) |
@@ -124,9 +126,24 @@ Harga Jalin (Akar Menjalar) berlaku. Kala membayar: setiap potongan yang ia buat
 | Karang Tua tidak mati — sakit tapi bisa disambung | Werdi, Selasih; (Kala menemukan) | bab 9–10 |
 | Pemangkasan tidak menghentikan karat | Kala (menyimak), Kisma (menolak tahu) | bab 8, 14 |
 | Kala memperingatkan Selasih | Kala, Selasih | bab 7 |
-| Catatan penganyam disembunyikan di arsip | hanya Kala | bab 15 |
+| Catatan Selasih disembunyikan di arsip | hanya Kala | bab 15 (asal: disita pemangkas dari gubuk kosong Selasih, bab 5) |
+| Rakyat Karang Tua + Werdi ikut hanyut dan hidup | Kala, Gana, pemangkas, utusan yang menonton | bab 13 |
+| Darma hidup di Pulau Selatan | Kala, rakyat Selatan | bab 2 |
 | Kala ragu memotong Karang Tua | Kala, Selasih | bab 10–11 |
 
 ## Suara & Gaya Novel
 
 Present tense, bahasa Indonesia, kalimat pendek — tetapi lebih berat, lebih sunyi daripada novel lain: ini tragedi. Narasi Kala: tenang, menyimak, semakin lama semakin pecah. Tema: pisau yang lahir dari rasa takut; yang dipotong tidak mati — ia menunggu. Jangan pakai istilah universe lain (Mark, level, relik). Jangan menyebut tokoh trilogi (belum lahir) — kecuali nama institusi yang sudah ada.
+
+## Keputusan kanon audit kontinuitas (16 bab)
+
+Ditetapkan mengikuti prosa dan kerangka novel ini; alur besar tidak diubah:
+
+1. **Skala waktu prosa menang.** Tabel timeline lama hari 1–131 diganti skala musim/bulan prosa (lihat Timeline). Bab 1–15 ± setahun lebih, bab 16 bertahun-tahun sesudahnya.
+2. **Darma hidup** dan tinggal di Pulau Selatan (bab 2). Bible/README/continuity lama yang menyebutnya mati bab 2 dikoreksi. Tangan hitamnya kerusakan kontak akar mati, bukan infeksi — karat tidak menular ke manusia.
+3. **Nama Juru Pangkas lahir bab 6.** Sebutan Juru Pangkas/nama terbuang/ordo di bab 5 dibersihkan agar pembuangan nama utuh. Gana peserta pelatihan Dewan sejak bab 4, anggota ordo sejak bab 6 — satu garis, tidak diperkenalkan berulang.
+4. **Prolepsis bab 13/16 generik.** Nama tokoh trilogi dihapus dari prosa sesuai aturan "jangan menyebut tokoh trilogi — belum lahir"; ~120 tahun dihitung dari Pemangkasan Besar, bukan dari kematian Kala.
+5. **Rakyat Karang Tua + Werdi ikut hanyut, hidup** di atas pulaunya (bab 13); Kala/Gana/pemangkas/utusan menyeberang ke pulau tetangga sebelum akar terakhir lepas.
+6. **Rumah anyaman tidak dibakar.** Yang terjadi di prosa: gubuk Selasih ditinggalkan kosong (bab 5), catatan sitaannya dibakar (bab 15). Bible/README disesuaikan ke prosa, bukan sebaliknya.
+7. **Pisau resmi diambil Gana bab 15**; Kala meletakkannya dalam arti tidak memegangnya lagi. Bible lama "dilepas bab 16" disamakan.
+8. **Hitungan dipatok:** 17 pulau melapor sakit (bab 3) → Selatan + Karang + tujuh lain terbukti (bab 5) → ordo total memotong 17 pulau, Kala memeriksa 8 sendiri (bab 8). Pemangkasan Besar: hari pertama Kala, dua hari berikutnya Gana, Selasih mati pagi hari ketiga (bab 12–13).
