@@ -85,7 +85,7 @@ Bara menatapnya, lalu menatap cincin di jarinya, dan mengangguk pelan. "Kalau be
 
 Di bawah mereka, kota itu berdenyut dalam dua irama — dan untuk pertama kalinya, Bara tidak mendengar keduanya sebagai sesuatu yang memperebutkan dirinya. Ia mendengarnya sebagai dua nada yang akan ia mainkan.
 
-Maya menatapnya cukup lama. "Kalau begitu," katanya, "kita punya satu malam sebelum tanggal itu tiba. Dan aku punya satu rencana untuk masuk ke Menara Sanjaya."
+Maya menatapnya cukup lama. "Kalau begitu," katanya, "besok malam tanggal itu tiba — purnama. Kita punya malam ini untuk bersiap, dan aku punya satu rencana untuk masuk ke Menara Sanjaya."
 
 "Bukan Menara Sanjaya."
 

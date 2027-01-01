@@ -21,7 +21,7 @@ Ia mencobanya di halaman belakang bengkel, di bawah hujan yang tidak kunjung ber
 
 "Lebih dari itu." Ki Sancaka berdiri di ambang pintu, mengamati garis di dinding itu. "Ia memotong niat. Dinding itu tidak terluka — yang terluka adalah keinginan dinding itu untuk tetap utuh. Itulah senjata para Empu Kuno, Nak: mereka tidak pernah berperang melawan besi. Mereka berperang melawan kehendak."
 
-Bara menatap keris itu dengan cara yang baru. Selama ini ia mengira kekuatan cincin adalah senjata terbesarnya. Sekarang ia mengerti: cincin hanyalah kunci. Keris ini adalah kunci yang sama, dalam bentuk yang lebih tajam — dan di tangan yang tepat, ia bisa membuka apa pun, termasuk pintu yang sedang dibangun Vance di bawah Monas Sub-Drive.
+Bara menatap keris itu dengan cara yang baru. Selama ini ia mengira kekuatan cincin adalah senjata terbesarnya. Sekarang ia mengerti: cincin hanyalah kunci. Keris ini adalah kunci yang sama, dalam bentuk yang lebih tajam — dan di tangan yang tepat, ia bisa membuka apa pun, termasuk Segel Pamungkas — gerbang tua di bawah Menara Sangha, bukan di bawah Monas Sub-Drive.
 
 ---
 
@@ -55,7 +55,7 @@ Di atap Monas Sub-Drive, kubah energi itu menyala putih — bukan emas, bukan me
 
 "Bara," bisik Maya, suaranya tidak bergetar tapi tangannya bergetar, "mereka baru saja menyelesaikan sesuatu. Dan aku tidak tahu apa itu."
 
-Di dalam kepalanya, suara tua itu berbicara — dan kali ini, suaranya tidak tenang: *"Mereka telah membangunkan gerbangnya, pewaris. Bukan membukanya — hanya membangunkan. Dan sekarang, semua orang di kota ini bisa mendengarnya bernapas."*
+Di dalam kepalanya, suara tua itu berbicara — dan kali ini, suaranya tidak tenang: *"Mereka telah membangunkan gerbangnya, pewaris — gerbang di bawah Menara Sangha, yang denyutnya mereka salurkan lewat simpul Monas ini. Bukan membukanya — hanya membangunkan. Dan sekarang, semua orang di kota ini bisa mendengarnya bernapas."*
 
 Bara menatap kota yang gelap di bawahnya. Ribuan jendela yang tadinya menyala kini menjadi lubang hitam — dan di suatu tempat di antara lubang-lubang itu, orang-orang bangun dalam kegelapan, bertanya-tanya apa yang baru saja terjadi.
 

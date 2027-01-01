@@ -81,13 +81,13 @@ Ia meletakkan prasasti itu di samping tungku, lalu mengambil tangan Bara dan men
 
 ---
 
-Di Menara Sanjaya, di lantai yang tidak tercatat di denah gedung mana pun, ruang rapat Sanjaya Syndicate dipenuhi hologram — investor-investor asing yang wajahnya bersinar biru di udara, duduk di kursi-kursi yang sebenarnya kosong. Di ujung meja, Vance Sanjaya berdiri di depan layar raksasa yang menampilkan satu gambar: Godframe. Zirah setinggi tiga meter, hitam seperti obsidian, dengan rongga di dadanya yang kosong.
+Di Menara Sanjaya, di lantai 99, ruang rapat Sanjaya Syndicate — yang tidak tercatat di denah publik gedung mana pun — dipenuhi hologram — investor-investor asing yang wajahnya bersinar biru di udara, duduk di kursi-kursi yang sebenarnya kosong. Di ujung meja, Vance Sanjaya berdiri di depan layar raksasa yang menampilkan satu gambar: Godframe. Zirah setinggi tiga meter, hitam seperti obsidian, dengan rongga di dadanya yang kosong.
 
 "Kita telah mencapai tahap yang paling penting," kata Vance, suaranya halus seperti orang yang sedang menceritakan dongeng. "Gerbangnya sudah bangun. Ia menunggu. Dan yang ia butuhkan hanyalah satu hal: wadah yang tepat untuk membukanya."
 
 "Kau sudah menyebut wadah ini sejak awal," kata salah satu hologram, suaranya terdistorsi. "Kapan kita bisa melihatnya bekerja?"
 
-"Kau akan melihatnya bekerja besok." Vance tersenyum. "Besok adalah tanggal yang sudah kita tunggu — dan kurir muda kita, yang tidak pernah tahu bahwa seluruh hidupnya telah disiapkan untuk hari ini, akan berdiri di depan gerbang itu. Dan ketika ia berdiri di sana, ia akan membukanya — dengan darahnya sendiri, tanpa perlu tahu bahwa itulah yang ia lakukan."
+"Kau akan melihatnya bekerja dua malam lagi." Vance tersenyum. "Dua malam lagi adalah tanggal yang sudah kita tunggu — dan kurir muda kita, yang tidak pernah tahu bahwa seluruh hidupnya telah disiapkan untuk hari ini, akan berdiri di depan gerbang itu. Dan ketika ia berdiri di sana, ia akan membukanya — dengan darahnya sendiri, tanpa perlu tahu bahwa itulah yang ia lakukan."
 
 "Dan kalau pilihan pertama gagal?" tanya hologram yang lain.
 

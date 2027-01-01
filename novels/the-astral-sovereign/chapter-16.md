@@ -9,7 +9,7 @@ chapter: 16
 
 "Dan kau menunjukkan kepadanya gerbang itu."
 
-"Dan aku menunjukkan kepadanya gerbang itu." Respati mengangguk. "Karena gerbang itu, Nak, adalah satu-satunya cara untuk mengakhiri siklus ini. Selama ia masih ada, akan selalu ada Vance berikutnya — akan selalu ada orang yang ingin membukanya, dan akan selalu ada wadah yang harus mengorbankan dirinya untuk menutupnya. Aku sudah melihatnya terjadi tiga kali dalam hidupku. Aku tidak ingin melihatnya terjadi lagi."
+"Dan aku menunjukkan kepadanya gerbang itu." Respati mengangguk. "Karena gerbang itu, Nak, adalah satu-satunya cara untuk mengakhiri siklus ini. Selama ia masih ada, akan selalu ada Vance berikutnya — akan selalu ada orang yang ingin membukanya, dan akan selalu ada wadah yang harus mengorbankan dirinya untuk menutupnya. Aku sudah membaca catatan Dewan tentangnya — siklus itu tercatat terjadi tiga kali sebelum kita. Aku tidak ingin melihatnya terjadi lagi."
 
 "Jadi rencanamu?" tanya Maya, suaranya tajam. "Membiarkan Vance membuka gerbangnya, supaya kau bisa—"
 
@@ -67,7 +67,7 @@ Garudaya berhenti. Hanya sesaat — tetapi cukup.
 
 "Apa kau bilang?"
 
-"Pilihan kedua." Bara menatapnya. "Aku mendengar rekaman itu, Pandu. 'Kalau pilihan pertama gagal, kita butuh pilihan kedua.' Itu kau. Vance tidak membangunmu menjadi panglima — ia membangunmu menjadi cadangan. Ia memecahkan tubuhmu, mengisinya dengan mesin, dan memberimu nama yang bukan namamu, supaya kau tidak pernah ingat siapa dirimu sebenarnya."
+"Pilihan kedua." Bara menatapnya. "Aku sudah mendengar namamu sejak malam di gang itu, Pandu — Empu Wardaya menyebutnya sebelum ia gugur. 'Kalau pilihan pertama gagal, kita butuh pilihan kedua.' Itu kau. Vance tidak membangunmu menjadi panglima — ia membangunmu menjadi cadangan. Ia memecahkan tubuhmu, mengisinya dengan mesin, dan memberimu nama yang bukan namamu, supaya kau tidak pernah ingat siapa dirimu sebenarnya."
 
 "Berhenti." Suara Garudaya berubah — bukan lagi suara mesin, tetapi suara yang retak. "Kau tidak tahu apa-apa."
 
@@ -103,4 +103,4 @@ Pandu menatap titik-titik cahaya itu, lalu menatap Bara. Dan untuk pertama kalin
 
 Ia melompat dari puncak menara itu, menghadapi titik-titik cahaya yang datang — dan di tangannya, dua bilah plasma itu menyala lebih terang dari sebelumnya, seperti dua mata yang akhirnya terbuka.
 
-Bara menatap kepergiannya cukup lama. Lalu ia berlari — ke bawah, ke pintu obsidian itu, dengan dua nada yang bernyanyi di dalam dadanya dan satu nama yang ia bawa: *Pandu.* Nama yang telah ia pelajari malam ini, dan yang tidak akan pernah ia lupakan.
+Bara menatap kepergiannya cukup lama. Lalu ia berlari — ke bawah, ke pintu obsidian itu, dengan dua nada yang bernyanyi di dalam dadanya dan satu nama yang ia bawa: *Pandu.* Nama yang pertama kali ia dengar dari Empu Wardaya di gang itu, dan yang tidak akan pernah ia lupakan.

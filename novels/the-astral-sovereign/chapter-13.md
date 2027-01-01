@@ -47,7 +47,7 @@ Mereka menyebut diri mereka Bayangan — bukan nama yang mereka pilih, tetapi na
 
 Vance tidak mengirim drone malam itu. Ia mengirim pasukan — dua puluh kendaraan, tiga unit eksoskeleton, dan satu barisan infanteri yang berbaris di sepanjang tepi sungai Ciliwung Sub-5, menyapu setiap gang yang mereka lewati. Dan untuk pertama kalinya, mereka tidak menemukan kota yang kosong.
 
-Bara memimpin dari atap, dengan keris itu di tangannya dan prasasti Wali yang berdenyut di dadanya. Ia tidak bertarung sendirian — di belakangnya, di balik setiap jendela, di balik setiap tumpukan kontainer, orang-orang Bayangan bergerak seperti air: muncul, menyerang, menghilang. Roni dan anak-anak gudang melempar bom molotov dari atap. Mak Tini mengunci pintu-pintu gang di belakang pasukan itu, memotong jalan mundur mereka. Dan ketika petir menyambar di atas Ciliwung, menerangi sungai yang berkilauan merah, Bara turun dari atap dan berjalan menuju barisan eksoskeleton itu.
+Bara memimpin dari atap, dengan keris itu di tangannya dan prasasti Wali yang nadanya berdenyut di dadanya. Ia tidak bertarung sendirian — di belakangnya, di balik setiap jendela, di balik setiap tumpukan kontainer, orang-orang Bayangan bergerak seperti air: muncul, menyerang, menghilang. Roni dan anak-anak gudang melempar bom molotov dari atap. Mak Tini mengunci pintu-pintu gang di belakang pasukan itu, memotong jalan mundur mereka. Dan ketika petir menyambar di atas Ciliwung, menerangi sungai yang berkilauan merah, Bara turun dari atap dan berjalan menuju barisan eksoskeleton itu.
 
 "Aku Bara Pratama," katanya, suaranya terdengar di atas deru badai. "Kurir. Wadah. Dan pemilik pintu yang sedang kalian coba buka. Vance mengirim kalian untuk menangkapku — tapi ia lupa memberitahu kalian satu hal: kota ini tidak akan menyerahkanku."
 
@@ -83,7 +83,7 @@ Bara menatap api perak itu. "Dan kau tetap menjaganya selama lima puluh tahun. M
 
 ---
 
-Keesokan harinya, Maya membuka laptopnya yang retak dan memutar satu pesan yang berhasil ia sadap dari Menara Sangha.
+Menjelang siang, Maya membuka laptopnya yang retak dan memutar satu pesan yang berhasil ia sadap dari Menara Sangha.
 
 "Respati mengunci diri di Menara Sangha," katanya. "Ada pertemuan Dewan — pertemuan rahasia, tanpa catatan. Dan di dalam pesan itu, ada satu kalimat yang tidak bisa kuterjemahkan sepenuhnya: *gerbang dibuka saat purnama tiba.*"
 

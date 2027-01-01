@@ -47,7 +47,7 @@ Ia menyerang.
 
 ---
 
-Duel di atas konvoi itu berlangsung dalam hujan merah yang membuat segalanya tampak seperti lukisan yang sedang terbakar. Bara menangkis, menghindar, membalas — setiap gerakannya adalah gerakan jalanan yang ia pelajari di lorong-lorong Sub-5, dipercepat oleh kekuatan yang tidak ia pahami sepenuhnya. Garudaya bergerak seperti mesin yang tidak pernah lelah: setiap tebasan bilah plamanya menghancurkan beton, setiap tendangannya merobek baja.
+Duel di atas konvoi itu berlangsung dalam hujan merah yang membuat segalanya tampak seperti lukisan yang sedang terbakar. Bara menangkis, menghindar, membalas — setiap gerakannya adalah gerakan jalanan yang ia pelajari di lorong-lorong Sub-5, dipercepat oleh kekuatan yang tidak ia pahami sepenuhnya. Garudaya bergerak seperti mesin yang tidak pernah lelah: setiap tebasan bilah plasmanya menghancurkan beton, setiap tendangannya merobek baja.
 
 "Aku bisa melihat kelemahanmu," kata Garudaya, sambil memblok tebasan bayangan Bara dengan lengan eksoskeletonnya. "Setiap kali kau memakai kekuatan itu, kau ragu. Seperti orang yang tidak percaya pada tangannya sendiri."
 

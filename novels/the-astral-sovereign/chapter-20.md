@@ -7,6 +7,8 @@ Gerbang itu tidak menutup dengan mudah. Ia menutup seperti sesuatu yang telah me
 
 Bara merasakannya di dalam garis darahnya: setiap kali gerbang itu menutup satu jengkal, ia merasakan tarikan di dadanya, seperti sesuatu yang sedang mencoba menariknya keluar dari tubuhnya sendiri. Ia terus bernyanyi — dengan irama, dengan nama yang ia genggam, dengan segala sesuatu yang ia ingat — dan setiap nada yang ia keluarkan menutup gerbang itu satu jengkal lagi.
 
+Di luar pintu, Vance akhirnya melangkah masuk ke dalam rongga dada Godframe yang selama ini kosong itu. Zirah itu menutup di sekeliling tubuhnya, sisa-sisa wadah di dalamnya menyala mengelilinginya — dan untuk pertama kalinya, Vance Sanjaya sendiri yang menggerakkan Godframe dari dalam.
+
 Lalu Godframe itu masuk.
 
 Zirah itu melangkah melewati pintu obsidian itu — tidak peduli pada cahaya yang mulai padam, tidak peduli pada irama yang sedang bernyanyi. Di dalam rongga dadanya, sisa-sisa wadah-wadah yang telah dikumpulkan Vance mulai menyala, dan dari dalamnya, suara-suara itu bangun: bukan suara manusia, tetapi suara mesin yang meniru manusia, yang sedang memanggil irama yang sama dengan garis darah Bara.
@@ -71,7 +73,7 @@ Bara membuka matanya — dan untuk sesaat, di dalam cahaya yang sedang padam itu
 
 Dan di dalam penglihatan itu, ia melakukan satu hal terakhir: ia berbicara — bukan dengan suara, tetapi dengan irama, melalui sirkuit yang kini menjadi bagian dari dirinya, ke satu orang yang telah berjanji untuk menyeretnya keluar kalau ia tidak kembali.
 
-Di Menara Sanjaya, di depan layar yang gelap, Maya berhenti menangis. Di layar itu, satu baris teks muncul — diketik oleh sesuatu yang tidak bisa ia beri nama, dengan irama yang ia kenal lebih baik daripada siapa pun:
+Di Menara Sanjaya, di depan layar yang gelap, Maya berhenti menangis. Di layar itu, satu baris teks muncul lagi — gema pesan yang Bara kirim sebelum mereka berpisah, kini diketik oleh sesuatu yang tidak bisa ia beri nama, dengan irama yang ia kenal lebih baik daripada siapa pun:
 
 *"Sampai jumpa di sisi lain."*
 

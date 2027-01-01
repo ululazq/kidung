@@ -7,7 +7,7 @@ genre: "Dark Urban Fantasy / Action Fantasy"
 tone: "Atmospheric, Gritty, High-Stakes, Cinematic"
 language: "Indonesian"
 protagonist: "Bara Pratama — kurir Jakarta Sub-5, wadah garis darah Empu Kuno, Penjaga Segel Pamungkas"
-description: "Bara Pratama, kurir Jakarta Sub-5, menerima kotak berisi cincin Astrakan — kunci segel yang dibangun Empu Kuno untuk menahan gerbang tua di bawah kota. Setiap penggunaan kekuatannya mengikis ingatan dan sel tubuhnya. Di kejar Sanjaya-Tech dan Dewan Sangha yang telah lama dibelokkan, Bara harus memilih: menjadi kunci yang dibelanjakan, atau penjaga yang memilih harganya sendiri."
+description: "Bara Pratama, kurir Jakarta Sub-5, menerima kotak berisi cincin Astrakan — kunci segel yang dibangun Empu Kuno untuk menahan gerbang tua di bawah kota. Setiap penggunaan kekuatannya mengikis ingatan dan sel tubuhnya. Dikejar Sanjaya-Tech dan Dewan Sangha yang telah lama dibelokkan, Bara harus memilih: menjadi kunci yang dibelanjakan, atau penjaga yang memilih harganya sendiri."
 status: "Complete"
 started: "2026-08-03"
 completed: "2026-08-09"
@@ -22,9 +22,9 @@ target: "24 chapters"
 
 Bara Pratama, kurir pengiriman tengah malam di Jakarta Sub-5, menerima kotak berukir prasasti yang tidak boleh ia buka. Ia membukanya. Di dalamnya, cincin **Astrakan** — salah satu dari Tujuh Sigil buatan Empu Kuno — menyatu dengan jarinya dan mulai berbicara. Cincin itu memberinya kekuatan bayangan astral, tetapi setiap penggunaannya mengikis ingatan paling berharga dan sel-sel tubuhnya, meninggalkan garis abu-abu yang merambat di dadanya.
 
-Di kejar **Sanjaya-Tech** dan panglimanya **Garudaya**, Bara berlindung di Kota Senyap bersama Ki Sancaka, penjaga tungku jiwa, dan Maya Renjani, jurnalis-peretas yang memburu Vance Sanjaya. Bersama mereka, Bara membongkar kebenaran yang telah disembunyikan garis darahnya: ia bukan kurir yang kebetulan — ia **wadah**, lahir dari garis darah yang selama berabad-abad disiapkan untuk menjadi segel **Segel Pamungkas**, gerbang tua di bawah Menara Sangha yang sedang dibangunkan Vance dengan energi yang ia hisap dari kota.
+Dikejar **Sanjaya-Tech** dan panglimanya **Garudaya**, Bara berlindung di Kota Senyap bersama Ki Sancaka, penjaga tungku jiwa, dan Maya Renjani, jurnalis-peretas yang memburu Vance Sanjaya. Bersama mereka, Bara membongkar kebenaran yang telah disembunyikan garis darahnya: ia bukan kurir yang kebetulan — ia **wadah**, lahir dari garis darah yang selama berabad-abad disiapkan untuk menjadi segel **Segel Pamungkas**, gerbang tua di bawah Menara Sangha yang sedang dibangunkan Vance dengan energi yang ia hisap dari kota.
 
-Kisahnya bergerak dari pengiriman di Dermaga 7, arsip Sangha, dan ruang dewan tujuh kursi, menuju titik balik: pengkhianatan Penasihat Respati, gugurnya Empu Wardaya, kebenaran cetak biru Sunda Kuno, dan keputusan Bara untuk tidak lagi menjadi alat siapa pun. Puncaknya adalah malam purnama — gerbang yang terbuka, Godframe yang lahir dari sisa-sisa wadah lama, dual udara melawan Garudaya (yang ternyata Pandu, wadah cadangan yang dihancurkan Vance), dan pilihan terakhir: menutup pintu dari dalam dengan namanya sendiri.
+Kisahnya bergerak dari pengiriman di Dermaga 7, arsip Sangha, dan ruang dewan tujuh kursi, menuju titik balik: pengkhianatan Penasihat Respati, gugurnya Empu Wardaya, kebenaran cetak biru Sunda Kuno, dan keputusan Bara untuk tidak lagi menjadi alat siapa pun. Puncaknya adalah malam purnama — gerbang yang terbuka, Godframe yang lahir dari sisa-sisa wadah lama, duel udara melawan Garudaya (yang ternyata Pandu, wadah cadangan yang dihancurkan Vance), dan pilihan terakhir: menutup pintu dari dalam dengan namanya sendiri.
 
 Harganya bukan kemenangan yang dirayakan. Bara menjadi bagian dari sirkuit kota itu sendiri — penjaga yang tidak terlihat, yang menjaga lampu-lampu kota yang tidak pernah tahu namanya. Tiga tahun kemudian, ia masih di sana: Penjaga Segel Pamungkas, pewaris tungku jiwa, dan suara terbaru dari Bisikan Leluhur yang akan memanggil penjaga berikutnya.
 
@@ -34,7 +34,7 @@ Harganya bukan kemenangan yang dirayakan. Bara menjadi bagian dari sirkuit kota 
 >
 > - **70 bab rusak digantikan 24 bab layak.** Naskah lama adalah generasi massal: semua bab 364–398 kata, H1 dobel di body, judul Inggris, dan 2 paragraf boilerplate diulang verbatim di 69 dari 70 bab.
 > - **Peta beat 70 bab lama dikonsolidasi** menjadi 24 bab (2–3 beat per bab), semua judul Indonesia, tanpa boilerplate.
-> - **Semua bab 1.500–2.500 kata** (termurah 1.502), frontmatter valid, tanpa H1 di body.
+> - **Semua bab 1.500–2.500 kata** (tersingkat 1.502), frontmatter valid, tanpa H1 di body.
 > - **Kanon ditetapkan** di `bible.md` (garis darah wadah, tujuh sigil, Segel Pamungkas, sirkuit emas/hitam) dan struktur di `outline.md`.
 > - **Babak & penutup bookend**: bab 1 (kurir yang tidak pernah bertanya) ↔ bab 24 (penjaga yang memilih jawabannya).
 
@@ -43,7 +43,7 @@ Harganya bukan kemenangan yang dirayakan. Bara menjadi bagian dari sirkuit kota 
 - **Jakarta Sub-5** — kota bawah yang tercemar hujan asam; sektor-sektor (2, 4, 6, 9), kanal beracun, Monas Sub-Drive, Jembatan Tiga Belas, Ciliwung Sub-5.
 - **Kota Senyap** — wilayah bawah tanah di utara yang tidak tercatat di peta; rumah aman Ki Sancaka dan markas Bayangan.
 - **Menara Sangha** — markas Dewan; arsip terkunci di bawahnya; di dasar porosnya, **Ruang Obsidian** dan Segel Pamungkas.
-- **Menara Sanjaya** — markas Sanjaya-Tech; lantai 99 dan **Reaktor Inti Kekosongan** (penyedot energi kota).
+- **Menara Sanjaya** — markas Sanjaya-Tech; lantai 99 adalah ruang rapat Sanjaya Syndicate, sedangkan **Reaktor Inti Kekosongan** (penyedot energi kota) berada di lantai minus 12, di bawah tanah.
 - **Ruang Dewan Tujuh Kursi** — ruang pertemuan Empu Kuno di Kota Tua; enam kursi gelap, satu menyala.
 - **Tungku Jiwa** — api perak (kini keemasan) di bengkel Kota Senyap; tempat bilah Leluhur ditempa.
 
@@ -51,7 +51,7 @@ Harganya bukan kemenangan yang dirayakan. Bara menjadi bagian dari sirkuit kota 
 
 - **Bara Pratama** — protagonis. Kurir, anak jalanan, wadah garis darah Empu Kuno, lalu Penjaga Segel Pamungkas.
 - **Maya Renjani** — jurnalis-peretas; editornya dibunuh Sanjaya-Tech; arsiparis baru Kidung Sang Penjaga.
-- **Ki Sancaka** — penjaga tungku jiwa 53 tahun; guru Bara; pensiun setelah menyerahkan cincin pengingat.
+- **Ki Sancaka** — penjaga tungku jiwa (50 tahun saat peristiwa utama, total 53 tahun hingga wafatnya tiga tahun kemudian); guru Bara; menyerahkan cincin pengingat sebelum berpulang.
 - **Empu Wardaya** — tukang cukur Sektor 9, penjaga Sigil Wali; gugur di bab 11 menjaga Bara.
 - **Vance Sanjaya** — antagonis utama; membangun Godframe dan membangkitkan gerbang; ditahan setelah kejatuhannya.
 - **Panglima Garudaya / Pandu** — wadah cadangan yang dihancurkan Vance menjadi panglima; dibebaskan Bara di bab 16.
@@ -63,7 +63,7 @@ Harganya bukan kemenangan yang dirayakan. Bara menjadi bagian dari sirkuit kota 
 1. **Tujuh Sigil** — pusaka Empu Kuno; masing-masing menjaga satu pintu. Astrakan (kunci) dan Wali (penjaga) yang muncul; lima lainnya gelap.
 2. **Harga Kekuatan (Erosi)** — kekuatan astral mengikis ingatan paling berharga dan sel tubuh; bisa dinegosiasi dengan "memilih" memori yang dilepas.
 3. **Prinsip Wadah** — gerbang tidak dibuka oleh kekuatan, tetapi oleh keselarasan; wadah dari garis darah tertentu adalah kunci sekaligus segelnya.
-4. **Sirkuit Emas / Hitam** — sirkuit gaib kota mengalir emas (hidup); Vance membangun sirkuit hitam (penyedot) yang bermuara di Menara Sangha.
+4. **Sirkuit Emas / Hitam** — sirkuit gaib kota mengalir emas (hidup); sirkuit hitam bermuara ke gerbang di bawah Menara Sangha, dan reaktor Sanjaya di lantai minus 12 adalah penyedot yang menarik energi kota masuk ke sirkuit itu.
 5. **Bilah Leluhur** — keris yang ditempa dari tungku jiwa; bentuk penuhnya keemasan (bab 16), memotong niat, bukan besi.
 
 ## Struktur Babak

@@ -39,7 +39,7 @@ Ia tidak bisa menebas sembarangan — setiap tebasan yang memantul dari baja itu
 
 "Aku tidak bisa — pintunya tertutup!" Maya mendorong pintu besi itu. "Kita terjebak!"
 
-Bara menatap sentry itu, lalu menatap prasasti Wali di dadanya. Dua nada itu berdenyut bersamaan — dan untuk pertama kalinya, Bara mendengar apa yang selama ini disembunyikan dari keduanya: bukan dua nada yang saling mencari, tetapi dua nada yang saling *melengkapi*, seperti dua bagian dari satu lagu yang telah dipotong menjadi dua.
+Bara menatap sentry itu, lalu menatap prasasti Wali di tangannya, yang nadanya berdenyut di dadanya. Dua nada itu berdenyut bersamaan — dan untuk pertama kalinya, Bara mendengar apa yang selama ini disembunyikan dari keduanya: bukan dua nada yang saling mencari, tetapi dua nada yang saling *melengkapi*, seperti dua bagian dari satu lagu yang telah dipotong menjadi dua.
 
 "Aku tahu caranya," katanya pelan. "Bukan untuk mengalahkannya. Untuk menghentikannya."
 
@@ -87,7 +87,7 @@ Bara tidak bisa menjawab. Karena untuk pertama kalinya, ia mendengar kota itu �
 
 Ia menarik keris itu dari lubangnya. Prasasti-prasasti itu padam, satu per satu, seperti kata-kata yang kembali tertidur — tetapi apa yang Bara dengar tidak bisa ia lupakan.
 
-"Kita harus pergi," katanya. "Ada satu hal lagi yang harus kita lakukan sebelum malam tiba."
+"Kita harus pergi," katanya. "Ada satu hal lagi yang harus kita lakukan sebelum besok malam tiba."
 
 ---
 
@@ -105,7 +105,7 @@ Bara menarik napas. "Namaku Bara Pratama," katanya — dan suaranya menggema di 
 
 Ia menatap kamera yang menyala merah.
 
-"Vance Sanjaya menyebut ini pembersihan. Ia menyebut kalian bahan bakar. Ia pikir kalau ia mematikan semua layar, semua suara, semua harapan, kalian akan menyerah. Tapi ia lupa satu hal: ia tidak bisa mematikan kota yang sudah memilih untuk hidup." Bara menatap kamera itu. "Malam ini, gerbang di bawah Menara Sangha akan dibuka. Dan malam ini, aku akan berdiri di depannya — bukan untuk Vance, bukan untuk Dewan, tetapi untuk kalian. Untuk Mak Tini, untuk Roni, untuk semua orang yang tidak pernah berhenti menyalakan lampu di tengah pemadaman."
+"Vance Sanjaya menyebut ini pembersihan. Ia menyebut kalian bahan bakar. Ia pikir kalau ia mematikan semua layar, semua suara, semua harapan, kalian akan menyerah. Tapi ia lupa satu hal: ia tidak bisa mematikan kota yang sudah memilih untuk hidup." Bara menatap kamera itu. "Besok malam, gerbang di bawah Menara Sangha akan dibuka. Dan besok malam, aku akan berdiri di depannya — bukan untuk Vance, bukan untuk Dewan, tetapi untuk kalian. Untuk Mak Tini, untuk Roni, untuk semua orang yang tidak pernah berhenti menyalakan lampu di tengah pemadaman."
 
 Ia berhenti, dan untuk sesaat, yang terdengar hanyalah desisan udara di ruang siaran itu.
 

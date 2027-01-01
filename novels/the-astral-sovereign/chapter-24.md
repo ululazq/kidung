@@ -49,9 +49,9 @@ Ki Sancaka tidak menjawab. Tetapi di dalam api itu, untuk sesaat, bayangan seora
 
 ---
 
-Tiga tahun setelah itu, pada suatu pagi, Bara Pratama berdiri di tepi atap gedung yang sama dengan tempat ia dulu berdiri ketika ia masih menjadi kurir — menatap kota Jakarta Sub-5 yang terbentang di bawahnya. Kota itu telah berubah: kanal-kanalnya jernih, pasar-pasarnya ramai, dan di langit di atasnya, tidak ada lagi asap yang menutupi matahari.
+Beberapa waktu setelah itu, pada suatu pagi, Bara Pratama berdiri di tepi atap gedung yang sama dengan tempat ia dulu berdiri ketika ia masih menjadi kurir — menatap kota Jakarta Sub-5 yang terbentang di bawahnya. Kota itu telah berubah: kanal-kanalnya jernih, pasar-pasarnya ramai, dan di langit di atasnya, tidak ada lagi asap yang menutupi matahari.
 
-Di tangannya, ia memegang cincin perunggu-obsidian yang telah ia simpan selama tiga tahun — cincin yang tidak memilih pemiliknya, yang menunggu untuk dipilih. Ia belum pernah memakainya. Ia belum pernah membutuhkannya. Tetapi ia membawanya ke mana pun ia pergi, di dalam saku yang sama dengan prasasti Wali, seperti orang yang membawa janji yang belum diucapkan. Ia menatapnya cukup lama, lalu menatap kota itu, lalu menatap cincin itu lagi.
+Di tangannya, ia memegang cincin perunggu-obsidian yang telah ia simpan sejak Ki Sancaka menyerahkannya kepadanya — cincin yang tidak memilih pemiliknya, yang menunggu untuk dipilih. Ia belum pernah memakainya. Ia belum pernah membutuhkannya. Tetapi ia membawanya ke mana pun ia pergi, di dalam saku yang sama dengan prasasti Wali, seperti orang yang membawa janji yang belum diucapkan. Ia menatapnya cukup lama, lalu menatap kota itu, lalu menatap cincin itu lagi.
 
 "Aku tidak akan memakainya," katanya, kepada cincin itu. "Aku tidak butuh cincin untuk menjaga. Tapi aku akan menyimpannya — untuk suatu hari nanti, ketika ada orang yang datang dengan pertanyaan yang sama seperti pertanyaanku dulu, dan yang tidak pernah bertanya siapa yang menjaganya."
 

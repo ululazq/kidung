@@ -31,7 +31,7 @@ Di tengah perjalanan, mereka berhenti di sebuah persimpangan yang tidak tercatat
 
 Bara mengulurkan tangannya ke arah medan itu — dan cincinnya, yang selama ini selalu berdenyut, tiba-tiba *diam*. Untuk pertama kalinya sejak ia mengenakannya, Bara tidak bisa merasakan denyut itu. Seperti sesuatu di dalam dirinya yang telah dimatikan.
 
-"Api,\" katanya pelan, mengingat kata yang tidak pernah ia dengar dari siapa pun. \"Mereka membuat ruang kosong. Sesuatu yang bisa memadamkan api astral.\"
+"Api," katanya pelan, mengingat kata yang tidak pernah ia dengar dari siapa pun. "Mereka membuat ruang kosong. Sesuatu yang bisa memadamkan api astral."
 
 "Kalau cincinmu tidak bisa bekerja di dalamnya—"
 
@@ -41,7 +41,7 @@ Ia melangkah ke dalam kehampaan itu.
 
 ---
 
-Di dalam medan itu, dunia menjadi sunyi. Bara tidak bisa mendengar langkahnya sendiri, tidak bisa merasakan lantai di bawah kakinya, tidak bisa melihat apa pun kecuali kegelapan yang tampaknya hidup. Cincin di jarinya terasa seperti logam mati — dingin, berat, dan tidak berguna. Keris di punggungnya tidak berdenyut. Prasasti Wali di dadanya tidak bernyanyi.
+Di dalam medan itu, dunia menjadi sunyi. Bara tidak bisa mendengar langkahnya sendiri, tidak bisa merasakan lantai di bawah kakinya, tidak bisa melihat apa pun kecuali kegelapan yang tampaknya hidup. Cincin di jarinya terasa seperti logam mati — dingin, berat, dan tidak berguna. Keris di punggungnya tidak berdenyut. Nada prasasti Wali di dadanya tidak bernyanyi.
 
 Untuk pertama kalinya sejak malam di Dermaga 7, Bara berdiri tanpa kekuatan — dan untuk pertama kalinya, ia menyadari betapa ia telah bergantung padanya.
 
@@ -95,7 +95,7 @@ Memanjat Menara Sangha di tengah badai bukanlah sesuatu yang pernah dibayangkan 
 
 Di lantai arsip, Bara berhenti di balik pintu kaca yang gelap. Di dalam, di ujung ruangan yang panjang, seorang lelaki tua duduk di kursi kayu di depan sebuah meja yang penuh dokumen — sendirian, tanpa pengawal, seolah-olah ia telah menunggu.
 
-"Masuklah," kata suara itu, tanpa menoleh. "Aku sudah menghitung hari. Aku tahu kau akan datang sebelum purnama — karena aku juga tahu bahwa garis darahmu tidak pernah terlambat."
+"Masuklah," kata suara itu, tanpa menoleh. "Aku sudah menghitung hari. Aku tahu kau akan datang pada malam purnama ini — karena aku juga tahu bahwa garis darahmu tidak pernah terlambat."
 
 Bara mendorong pintu itu. Di belakangnya, Maya mengikuti, dengan tangan di atas senjatanya.
 

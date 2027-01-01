@@ -3,6 +3,8 @@ title: "Bab 19: Kebangkitan"
 chapter: 19
 ---
 
+Prasasti Wali yang fisik tertinggal di ambang pintu obsidian ketika Bara melangkah masuk — terjatuh di lantai ruang obsidian dan tidak ikut bersamanya. Yang ikut hanyalah nadanya, yang telah menyatu di dada Bara dan kini bernyanyi bersama nada cincin.
+
 Di balik pintu obsidian itu, tidak ada ruangan. Tidak ada dinding, tidak ada lantai, tidak ada langit-langit. Yang ada hanyalah cahaya — cahaya yang tidak bisa Bara beri nama, yang datang dari segala arah sekaligus, dan di tengah cahaya itu, sesuatu yang telah lama tidur sedang menunggu.
 
 Bara tidak bisa melihatnya. Ia tidak bisa mendengarnya. Tetapi ia bisa merasakannya — di dalam garis darahnya, di dalam dua nada yang kini bernyanyi di dadanya, di dalam nama yang ia genggam erat di dalam pikirannya. Sesuatu itu sedang menunggu untuk dibangunkan. Sesuatu itu telah menunggu selama sembilan ratus tahun.

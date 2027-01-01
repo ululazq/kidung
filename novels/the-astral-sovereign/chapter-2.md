@@ -35,7 +35,7 @@ Ki Sancaka menunjuk kursi besi di tengah bengkel. "Duduk. Dan ceritakan dari awa
 
 Bara menceritakannya: pesan tanpa nama, kotak di Dermaga 7, cincin yang menyatu, suara yang berbicara, tebasan bayangan yang membelah drone. Ketika ia selesai, Ki Sancaka tidak berkata apa-apa selama hampir satu menit. Ia hanya duduk, menatap cincin di jari Bara, dengan ekspresi yang tidak bisa dibaca.
 
-"Astra Astrakan," kata Ki Sancaka akhirnya, dan kata itu terasa seperti nama yang sudah lama tidak diucapkan. "Cincin para Empu Kuno. Aku sudah mendengar ceritanya sejak aku seumur kau — dan aku tidak pernah percaya bahwa ia benar-benar ada. Sampai sekarang."
+"Astrakan," kata Ki Sancaka akhirnya, dan kata itu terasa seperti nama yang sudah lama tidak diucapkan. "Cincin para Empu Kuno. Aku sudah mendengar ceritanya sejak aku seumur kau — dan aku tidak pernah percaya bahwa ia benar-benar ada. Sampai sekarang."
 
 "Empu Kuno? Maksudnya tukang tempa zaman dulu?"
 

@@ -77,13 +77,13 @@ Ia mendorong pintu itu.
 
 Di dalam ruang reaktor, jantung itu berdenyut.
 
-Maya, yang telah turun melalui jalur yang sama, berdiri di depan konsol pusat dengan laptopnya yang retak dan tangannya yang tidak pernah berhenti mengetik. Di hadapannya, di balik dinding kaca yang tebal, reaktor itu berdenyut seperti jantung raksasa — bola energi merah yang berputar perlahan, dengan ribuan kabel yang menjulur darinya seperti urat nadi, mengalir ke segala arah, memberi makan gerbang di bawah Menara Sangha.
+Maya, yang telah meninggalkan ruang kontrol Sektor 4 dan turun menyusul Mak Tini melalui jalur yang sama ke lantai minus dua belas, berdiri di depan konsol pusat dengan laptopnya yang retak dan tangannya yang tidak pernah berhenti mengetik. Di hadapannya, di balik dinding kaca yang tebal, reaktor itu berdenyut seperti jantung raksasa — bola energi merah yang berputar perlahan, dengan ribuan kabel yang menjulur darinya seperti urat nadi, mengalir ke segala arah, memberi makan gerbang di bawah Menara Sangha.
 
 "Aku bisa mematikannya," kata Maya, menatap layar yang menampilkan kode demi kode. "Tapi tidak sepenuhnya. Reaktor ini terhubung ke gerbang itu — kalau aku mematikannya terlalu cepat, energi yang tersimpan akan meledak. Aku harus mengurasnya perlahan — dan untuk itu, aku butuh waktu."
 
 "Berapa lama?" tanya Mak Tini.
 
-"Sepuluh menit. Mungkin lima belas." Maya menatap layar yang menampilkan sesuatu yang lain — sebuah pesan yang baru saja tiba dari bawah Menara Sangha, dikirim oleh Bara sebelum ia melangkah ke dalam cahaya itu: *"Matikan jantungnya. Aku akan menahan pintunya. Sampai jumpa di sisi lain."*
+"Sepuluh menit. Mungkin lima belas." Maya menatap layar yang menampilkan sesuatu yang lain — pesan yang dikirim Bara dari poros Menara Sangha sebelum mereka berpisah malam itu: *"Matikan jantungnya. Aku akan menahan pintunya. Sampai jumpa di sisi lain."*
 
 Maya membaca pesan itu dua kali. Lalu ia menatap reaktor itu, menekan tombol pertama, dan mulai menguras jantung raksasa itu — perlahan, hati-hati, seperti orang yang mencabut duri dari tubuh orang yang dicintainya.
 

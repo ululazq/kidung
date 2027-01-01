@@ -121,7 +121,7 @@ Malam itu Bara tidak bisa tidur. Ia duduk di tepi jendela ruangan itu, menatap h
 
 Bara berpikir lama. "Aku kurir. Aku anak jalanan. Aku orang yang tidak punya apa-apa — dan tidak akan kehilangan apa-apa." Ia tertawa pahit. "Ternyata aku salah. Aku punya ingatan. Aku baru tahu harganya sekarang."
 
-"Ki Sancaka bilang padaku," kata Maya pelan, "bahwa cincin ini mengambil ingatan yang paling berharga lebih dulu. Bukan yang paling baru — yang paling berharga. Ia seperti pencuri yang tahu persis di mana letak hartamu."
+"Dari catatan yang kubaca," kata Maya pelan, "cincin ini mengambil ingatan yang paling berharga lebih dulu. Bukan yang paling baru — yang paling berharga. Ia seperti pencuri yang tahu persis di mana letak hartamu."
 
 "Lalu bagaimana aku menghentikannya?"
 

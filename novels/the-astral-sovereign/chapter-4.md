@@ -19,7 +19,7 @@ Di dalam arsip, udara terasa seperti udara dari abad yang berbeda — kering, di
 
 Maya menarik sebuah kotak arsip lain dan membuka tutupnya. Di dalamnya, bukan manuskrip — melainkan berkas-berkas bertanda *Rahasia Dewan* dengan segel lilin yang sudah retak. Ia membuka satu, membaca beberapa baris, lalu berhenti.
 
-"Ada yang aneh," katanya. "Semua berkas di kotak ini ditandatangani oleh nama yang sama — penasihat Dewan Sangha yang bertugas dari tahun 1920 sampai 1945. Tapi tanda tangan di berkas-berkas terakhir ini... sedikit berbeda. Hampir sama, tapi tidak sama. Seperti orang yang meniru tulisan tangan yang sudah ia hafal."
+"Ada yang aneh," katanya. "Kotak ini lama, dan berkas-berkas awalnya ditandatangani penasihat Dewan Sangha yang bertugas dari tahun 1920 sampai 1945. Tapi berkas-berkas terakhir ini kertasnya lebih baru — berkas baru yang disisipkan ke kotak lama. Tanda tangannya meniru tanda tangan pendahulu itu. Hampir sama, tapi tidak sama. Seperti orang yang memalsukan tulisan tangan yang sudah ia hafal."
 
 "Mungkin sekretarisnya."
 
@@ -42,6 +42,8 @@ Bara diam. Di dalam kepalanya, suara tua itu berbisik — tidak dengan kata-kata
 Ia menoleh ke arah Bara. "Tanggalnya minggu depan."
 
 ---
+
+Maya menyelipkan manuskrip daun lontar itu — masih dalam pelindung kacanya — ke dalam tasnya, di samping berkas yang sudah ia bawa. "Ini ikut kita," katanya. "Kalau ditinggal, kita tidak akan pernah membacanya lagi."
 
 Dari luar, suara logam beradu mulai terdengar — bukan alarm, tapi sesuatu yang lebih tua: gerbang besi yang sedang ditutup secara manual, lapis demi lapis, seperti orang yang mengunci peti mati. Bara dan Maya berlari menembus koridor arsip, melewati rak-rak yang bergoyang oleh getaran, sampai mereka tiba di gerbang utama — dan menemukan dua belas orang berseragam menunggu di sisi lain.
 
@@ -77,8 +79,6 @@ Bara menarik napas panjang, mencoba menenangkan denyut itu. Perlahan — sangat 
 
 "Itu baru permulaan," kata Ki Sancaka. "Ayo. Kita bicarakan apa yang kalian temukan di arsip itu — dan apa artinya tanggal minggu depan."
 
-Ia tidak bisa.
-
 "Aku kehilangan sesuatu," katanya, suaranya serak. "Tadi. Saat aku membuka gerbang itu."
 
 Maya duduk di sampingnya. "Apa yang kau ingat terakhir?"
@@ -89,11 +89,7 @@ Maya duduk di sampingnya. "Apa yang kau ingat terakhir?"
 
 "Dan di mana aku belajar?"
 
-"Di sana." Maya menunjuk ke arah Menara Sangha yang menjulang di balik hujan merah. "Di dalam arsip itu, ada lebih banyak prasasti daripada yang kita bawa. Dan minggu depan — sebelum tanggal di manuskrip itu tiba — kita harus kembali ke sana dan membaca semuanya."
-
 Bara menatap cincin di jarinya. Denyutnya kini terasa seperti detak jantung yang kelelahan — dan untuk pertama kalinya, ia bertanya-tanya, siapa sebenarnya yang memakai siapa.
-
-"Kalau begitu," katanya, "kita kembali minggu depan."
 
 Di langit, hujan merah itu tidak berhenti — dan di suatu tempat di atas kota, di dalam Menara Sanjaya, seseorang sedang menonton rekaman gerbang yang terbelah itu, berulang-ulang, dengan senyum yang tidak pernah sampai ke mata.
 

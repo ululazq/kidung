@@ -39,7 +39,7 @@ Bara menyesap kopinya agar tangannya tidak gemetar. "Cincin seperti apa?"
 
 "Bagus." Mak Tini mengangguk. "Karena masalah itu, kalau sudah menempel, susah dilepasnya."
 
-Bara meletakkan uang di meja dan berdiri. Di dalam sakunya, kotak kayu itu terasa lebih berat dari sebelumnya — dan di dalam dadanya, getaran itu tidak mau pergi.
+Bara meletakkan uang di meja dan berdiri. Di dalam sakunya, ponsel itu terasa lebih berat dari sebelumnya — dan di dalam dadanya, getaran itu tidak mau pergi. Kotak yang menunggu di Dermaga 7 belum ia lihat, apalagi ia bawa.
 
 ---
 

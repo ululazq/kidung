@@ -7,7 +7,7 @@ Bukti itu datang dalam bentuk sebuah rekaman suara — dan rekaman suara, sepert
 
 Maya memutarnya di bengkel Ki Sancaka, tiga kali, sebelum membiarkan kata-kata itu mengendap: suara dua orang, satu di antaranya tua dan berwibawa, membicarakan *penjadwalan pengiriman peti* dan *ketersediaan wadah*. Suara tua itu tidak pernah menyebut namanya sendiri — tapi Maya sudah mencocokkannya dengan sampel suara dari arsip Sangha.
 
-"Penasihat Dewan," kata Maya. "Anggota tertua. Orang yang sama dengan tanda tangan yang kutemukan di berkas-berkas itu."
+"Penasihat Dewan," kata Maya. "Anggota tertua. Orang yang memalsukan tanda tangan pendahulunya pada berkas-berkas baru di kotak lama itu — tanda tangan yang kutemukan di arsip."
 
 "Dan ia menjual apa?" tanya Bara.
 
@@ -51,7 +51,7 @@ Kata-kata itu menggantung di udara bengkel seperti asap. Di dalam kepalanya, Bar
 
 ---
 
-Rekaman itu membawa mereka ke tungku — tetapi sebelum mereka pergi ke mana pun, Ki Sancaka memutuskan untuk menunjukkan kepada Bara sesuatu yang belum pernah ia tunjukkan kepada siapa pun: ruangan di balik lemari besi bengkelnya, yang ternyata bukan ruang penyimpanan, melainkan tungku penempaan yang sudah menyala selama lima puluh tahun tanpa pernah padam. Api di dalamnya tidak berwarna merah. Ia berwarna perak — dan di dalamnya, tergantung sebatang bilah yang belum selesai.
+Rekaman itu membawa mereka ke tungku — tetapi sebelum mereka pergi ke mana pun, Ki Sancaka memutuskan untuk menunjukkan kepada Bara sesuatu yang belum pernah ia tunjukkan kepada siapa pun: ruangan di balik lemari besi bengkelnya, yang ternyata bukan ruang penyimpanan, melainkan tungku penempaan yang sudah menyala selama lima puluh tahun tanpa pernah padam. Api di dalamnya tidak berwarna merah. Ia berwarna perak — dan di dalamnya, tergantung sebatang bilah yang belum selesai: bilah perak yang sama yang pernah diserahkan Ki Sancaka kepadanya pada malam penyergapan di bengkel, lalu digantungkan kembali ke tungku ini untuk menunggu diselesaikan.
 
 "Tungku jiwa," kata Ki Sancaka. "Para Empu Kuno menamakannya begitu — karena di tungku inilah sigil-sigil itu ditempa, dan di tungku inilah mereka dirawat. Api ini tidak membakar besi. Ia membakar niat — dan ia hanya menyala selama masih ada orang yang menjaganya."
 

@@ -27,7 +27,7 @@ Di kursi itu, tidak ada yang berani duduk. Ia menjadi kursi yang dikhususkan —
 
 ---
 
-Di bengkel Kota Senyap, yang telah dibangun kembali dari reruntuhan, Ki Sancaka duduk di depan tungku jiwa — api perak yang kini telah berubah warna menjadi keemasan, seperti matahari yang tidak pernah padam. Ia tidak lagi memperbaiki mesin. Ia tidak lagi menjaga apa pun. Ia hanya duduk, menatap api itu, dengan prasasti Wali di pangkuannya dan tangan yang tidak lagi bergetar.
+Di bengkel Kota Senyap, yang telah dibangun kembali dari reruntuhan, Ki Sancaka duduk di depan tungku jiwa — api perak yang kini telah berubah warna menjadi keemasan, seperti matahari yang tidak pernah padam. Ia tidak lagi memperbaiki mesin. Ia tidak lagi menjaga apa pun. Ia hanya duduk, menatap api itu, dengan prasasti Wali di pangkuannya — prasasti fisik yang ia ambil dari ambang pintu obsidian setelah malam purnama dan ia simpan sejak itu — dan tangan yang tidak lagi bergetar.
 
 "Lima puluh tahun," katanya, kepada api itu. "Aku menjaga api ini selama lima puluh tahun, menunggu orang yang akan membawa cincin yang cocok dengan bilahnya. Aku tidak pernah membayangkan bahwa orang itu akan mengajarkan sesuatu kepadaku — bahwa aku akan belajar darinya apa artinya menjadi penjaga."
 

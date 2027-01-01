@@ -23,7 +23,7 @@ Gelombang bayangan astral melesat dari tangannya — lebih cepat dari sebelumnya
 
 "Bagus." Ki Sancaka mengangguk. "Itu langkah pertama. Sekarang — siapa yang berbicara kepadamu?"
 
-Bara berpikir. "Aku tidak tahu namanya. Ia tua. Ia bilang ia sudah menunggu lebih lama daripada yang bisa ku ingat."
+Bara berpikir. "Aku tidak tahu namanya. Ia tua. Ia bilang ia sudah menunggu lebih lama daripada yang bisa kuingat."
 
 "Dan apa yang ia minta?"
 
@@ -57,7 +57,7 @@ Maya memperbesar peta. Ujung semua garis merah itu bertemu di satu titik di teng
 
 "Kalau Vance sedang membangun pintu," kata Bara pelan, "maka sirkuit hitam ini adalah pipa-pipanya."
 
-"Dan Menara Sangha adalah kerannya." Maya menutup laptop. "Tapi ada yang lebih aneh. Sirkuit-sirkuit ini tidak baru. Mereka sudah ada sejak sebelum Sanjaya-Tech berdiri — sejak zaman pendudukan, kalau arsip itu tidak bohong. Artinya, seseorang sudah menyiapkan pipa-pipa ini jauh sebelum Vance lahir."
+"Dan Menara Sangha adalah kerannya — sirkuit hitam ini bermuara ke gerbang di bawah Menara Sangha, sedangkan reaktor Sanjaya di bawah tanah adalah penyedot yang menarik energi kota masuk ke sirkuit itu." Maya menutup laptop. "Tapi ada yang lebih aneh. Sirkuit-sirkuit ini tidak baru. Mereka sudah ada sejak sebelum Sanjaya-Tech berdiri — sejak zaman pendudukan, kalau arsip itu tidak bohong. Artinya, seseorang sudah menyiapkan pipa-pipa ini jauh sebelum Vance lahir."
 
 "Atau," kata Bara, "Vance tidak sedang membangun pintu. Ia sedang menyelesaikan pintu yang sudah setengah jadi — dan yang sudah menunggu selama puluhan tahun."
 

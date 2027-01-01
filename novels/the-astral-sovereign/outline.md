@@ -25,7 +25,7 @@ Struktur resmi 24 bab hasil rekonstruksi dari 70 beat lama (2026-08-09). Satu ba
 
 | Bab | Judul | Perubahan status | Status |
 |---|---|---|---|
-| 9 | Bilah Hantu | Keris lahir; gerbang dibangunkan di Monas; protokol Obsidian (3 hari) | selesai |
+| 9 | Bilah Hantu | Keris lahir; ritual di simpul Monas membangunkan gerbang Segel Pamungkas di bawah Menara Sangha; protokol Obsidian (3 hari) | selesai |
 | 10 | Resonansi | Jembatan 13; dua nada bertemu; Wali di Sektor 9 ditemukan | selesai |
 | 11 | Penjaga yang Gugur | Empu Wardaya gugur; prasasti Wali jatuh ke Bara; Vance mengungkap "pilihan kedua" | selesai |
 | 12 | Wadah Sejati | Cetak biru: Bara = garis darah wadah; keputusan "hidupku milikku"; bengkel dihancurkan roket | selesai |
@@ -54,6 +54,6 @@ Struktur resmi 24 bab hasil rekonstruksi dari 70 beat lama (2026-08-09). Satu ba
 ## Catatan revisi
 
 - **2026-08-09 — Rekonstruksi penuh.** Folder dipulihkan dari git `292403f` (70 bab rusak). Peta beat diekstrak: 70 judul Inggris + paragraf unik; 2 paragraf boilerplate diulang di 69 bab. Konsolidasi 2–3 beat/bab → 24 bab; semua judul Indonesia; semua bab ditulis ulang 1.500–2.500 kata; H1 dobel dan boilerplate dihapus.
-- **Kanon baru yang ditetapkan:** garis darah wadah, tujuh sigil (Astrakan + Wali), Segel Pamungkas di bawah Menara Sangha, Godframe, Reaktor Inti di Menara Sanjaya, sirkuit emas/hitam, Bisikan Leluhur.
+- **Kanon baru yang ditetapkan:** garis darah wadah, tujuh sigil (Astrakan + Wali), Segel Pamungkas di bawah Menara Sangha, Godframe, Reaktor Inti di lantai minus 12 Menara Sanjaya (lantai 99 = ruang rapat Sanjaya Syndicate), sirkuit emas/hitam, Bisikan Leluhur.
 - **Perubahan karakter dari naskah lama:** Bara = kurir (bukan peretas silat); Garudaya = Pandu, wadah cadangan; Respati = pengkhianat dengan motif abu-abu; Vance ditahan (tidak mati).
 - **Bookend disengaja:** "Akhirnya, kau datang" (bab 1 ↔ bab 24); "kota yang tidak pernah tahu" (bab 1 ↔ bab 23–24).

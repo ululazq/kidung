@@ -13,7 +13,7 @@ Maya menoleh — dan wajahnya berubah. "Bara, lehermu."
 
 Bara menoleh ke cermin pecah yang tergantung di dinding poros itu. Di lehernya, tepat di bawah rahang, garis-garis abu-abu telah merambat — tidak lagi hanya di dadanya, tetapi naik, seperti akar pohon yang sedang mencari cahaya. Ia menyentuhnya: dingin, mati rasa, seperti bagian dari dirinya yang sudah berhenti bernapas.
 
-"Gerbangnya," katanya pelan. "Semakin dekat aku, semakin cepat ia mengikisku. Suara di kepalaku bilang begitu — dan aku baru sekarang percaya."
+"Gerbangnya," katanya pelan. "Erosi yang berhenti merambat sejak kehampaan itu kini merambat lagi karena aku semakin dekat dengan gerbangnya. Semakin dekat aku, semakin cepat ia mengikisku. Suara di kepalaku bilang begitu — dan aku baru sekarang percaya."
 
 "Kita bisa kembali. Kita bisa—"
 
@@ -36,6 +36,8 @@ Bara menatap titik-titik cahaya itu cukup lama. Di dalam dadanya, dua nada itu b
 Bara menatapnya — dan untuk sesaat, di tengah poros yang gelap itu, dengan badai di atas mereka dan gerbang di bawah mereka, ia ingin mengatakan banyak hal. Yang keluar hanya satu: "Jaga dirimu, Maya."
 
 "Jaga dirimu juga," jawab Maya. "Dan kalau kau tidak keluar dari sana — aku akan masuk ke sana dan menyeretmu keluar sendiri."
+
+Lalu Maya berbalik dan pergi — menaiki poros itu kembali ke permukaan, menuju ruang kontrol Sektor 4 yang telah direbut Bayangan. Dari sanalah ia akan membutakan Menara Sanjaya dan, bersama Mak Tini serta anak-anak gudang, turun ke reaktor di lantai minus dua belas untuk menguras jantung yang memberi makan gerbang ini. Bara menatap kepergiannya sampai cahaya senternya hilang, lalu mengirim satu pesan terakhir ke ponselnya: *"Matikan jantungnya. Aku akan menahan pintunya. Sampai jumpa di sisi lain."*
 
 ---
 
@@ -91,7 +93,7 @@ Di atas mereka, di permukaan, badai itu mencapai puncaknya. Purnama naik di bali
 
 Dan di puncak Menara Sangha, di tengah badai itu, Pandu berdiri — dengan dua bilah plasma di tangannya, menghadapi gelombang demi gelombang pasukan yang datang untuk mengamankan wadah itu. Ia tidak bisa mengalahkan mereka semua. Ia tahu itu. Tapi setiap menit yang ia beli adalah satu menit yang tidak bisa Vance gunakan — dan untuk seorang lelaki yang telah menghabiskan bertahun-tahun menjadi alat, itu sudah lebih dari cukup.
 
-"Kau tahu," katanya, kepada pasukan yang berhenti di hadapannya, dengan hujan yang mengguyur eksoskeletonnya, "selama bertahun-tahun, aku tidak ingat siapa aku. Aku tidak ingat nama yang ku bawa, rumah yang kutinggalkan, atau alasan mengapa aku bertarung. Tapi malam ini, aku ingat satu hal: aku bukan alat."
+"Kau tahu," katanya, kepada pasukan yang berhenti di hadapannya, dengan hujan yang mengguyur eksoskeletonnya, "selama bertahun-tahun, aku tidak ingat siapa aku. Aku tidak ingat nama yang kubawa, rumah yang kutinggalkan, atau alasan mengapa aku bertarung. Tapi malam ini, aku ingat satu hal: aku bukan alat."
 
 Ia mengangkat kedua bilahnya.
 

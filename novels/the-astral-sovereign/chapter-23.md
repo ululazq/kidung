@@ -3,21 +3,21 @@ title: "Bab 23: Sumpah"
 chapter: 23
 ---
 
-Tidak ada yang mengumumkan upacara itu. Tidak ada undangan, tidak ada pengeras suara, tidak ada panitia. Tetapi pada pagi itu, ketika Bara Pratama berjalan menuju puncak Menara Sangha — tempat di mana gerbang itu pernah dibuka, dan tempat di mana ia telah memilih untuk menutupnya — orang-orang sudah berada di sana, berdiri di sepanjang jalan, di atap-atap, di jendela-jendela, menunggu.
+Tidak ada yang mengumumkan upacara itu. Tidak ada undangan, tidak ada pengeras suara, tidak ada panitia. Tetapi pada pagi itu, ketika Bara Pratama berjalan menuju puncak Menara Sangha — menara yang di bawahnya gerbang itu pernah dibuka, dan tempat di mana ia telah memilih untuk menutupnya dari dalam — orang-orang sudah berada di sana, berdiri di sepanjang jalan, di atap-atap, di jendela-jendela, menunggu.
 
 Mereka tidak tahu apa yang akan terjadi. Mereka hanya tahu satu hal: anak kurir itu telah kembali, dan pagi ini, untuk pertama kalinya, ia berjalan di bawah matahari tanpa bersembunyi.
 
-Di puncak menara itu, Ki Sancaka menunggu — dengan prasasti Wali di satu tangan dan bilah emas yang telah lama ia simpan di tangan yang lain. Di belakangnya, berdiri orang-orang yang telah berjalan bersama Bara sepanjang jalan ini: Mak Tini dengan ceret kopinya, Roni dengan anak-anak gudangnya, Pandu dengan tangan kosongnya yang kini tidak lagi menyatu dengan mesin. Tidak ada yang mengatur mereka di sana. Mereka hanya datang — karena mereka tahu bahwa pagi ini, salah satu dari mereka sedang menjadi sesuatu yang lebih besar.
+Di puncak menara itu, Ki Sancaka menunggu — dengan prasasti Wali di tangannya. Bilah emas tidak ia bawa; bilah itu telah ditinggalkan Bara di tungku jiwa, dan di sanalah ia tetap tinggal. Di belakangnya, berdiri orang-orang yang telah berjalan bersama Bara sepanjang jalan ini: Mak Tini dengan ceret kopinya, Roni dengan anak-anak gudangnya, Pandu dengan tangan kosongnya yang kini tidak lagi menyatu dengan mesin. Tidak ada yang mengatur mereka di sana. Mereka hanya datang — karena mereka tahu bahwa pagi ini, salah satu dari mereka sedang menjadi sesuatu yang lebih besar.
 
 Ketika Bara tiba, lelaki tua itu tidak berbicara selama hampir satu menit. Ia hanya menatapnya — murid yang telah melampaui gurunya, wadah yang telah memilih untuk menjadi penjaga — dan kemudian ia mengulurkan kedua tangannya.
 
 "Para Empu Kuno memiliki satu sumpah," kata Ki Sancaka, suaranya terdengar di atas angin pagi. "Sumpah yang diucapkan oleh setiap orang yang menerima tugas ini, sejak sembilan ratus tahun lalu, tanpa berubah: *Aku menjaga apa yang tidak bisa kulihat. Aku menahan apa yang tidak bisa kupahami. Dan ketika pintu itu memanggil, aku tidak akan berpaling.*"
 
-Bara menatap prasasti Wali dan bilah emas itu. "Aku tidak pernah mengucapkan sumpah itu."
+Bara menatap prasasti Wali itu. "Aku tidak pernah mengucapkan sumpah itu."
 
 "Kau tidak perlu mengucapkannya." Ki Sancaka menatapnya. "Kau telah menjalaninya. Sejak malam kau menerima kotak di Dermaga 7, sejak kau memilih untuk tidak membukanya dan kemudian memilih untuk membukanya, sejak kau berdiri di depan gerbang itu dan memilih untuk menjadi pintunya sendiri — kau telah menjalani sumpah itu lebih lama daripada siapa pun yang pernah mengucapkannya."
 
-Ia menyerahkan prasasti Wali itu ke tangan Bara. Di permukaannya, ukiran lelaki yang berdiri di dalam pintu itu berdenyut pelan — keemasan, hangat, seperti jantung yang telah lama menunggu untuk kembali ke pemiliknya.
+Ia menyerahkan kembali prasasti Wali itu ke tangan Bara — prasasti fisik yang tertinggal di ambang pintu obsidian pada malam purnama, yang kemudian Ki Sancaka ambil dan simpan, sementara nadanya saja yang menyatu dan tinggal di dada Bara. Di permukaannya, ukiran lelaki yang berdiri di dalam pintu itu berdenyut pelan — keemasan, hangat, seperti jantung yang telah lama menunggu untuk kembali ke pemiliknya.
 
 "Tapi sumpah membutuhkan kata-kata," lanjut Ki Sancaka, "supaya ada yang bisa diingat. Jadi ucapkanlah, Nak — dengan kata-katamu sendiri. Bukan kata-kata para Empu Kuno. Kata-katamu."
 
@@ -43,7 +43,7 @@ Bara berdiri di ambang warung itu cukup lama. Mak Tini, yang sedang menuang kopi
 
 "Kursi itu," kata Mak Tini, tanpa menoleh, "sudah lama tidak diduduki."
 
-"Aku tahu." Bara berjalan masuk, dan untuk pertama kalinya dalam tiga tahun, ia duduk di kursi itu. "Maaf, Mak. Aku baru bisa kembali sekarang."
+"Aku tahu." Bara berjalan masuk, dan ia duduk di kursi itu. "Maaf, Mak. Aku baru bisa kembali sekarang."
 
 Mak Tini akhirnya menoleh. Ia menatap Bara cukup lama — dengan mata yang telah melihat terlalu banyak, yang kini sedang melihat sesuatu yang tidak pernah ia duga akan ia lihat lagi — dan kemudian ia menuang secangkir kopi, meletakkannya di depan Bara, dan duduk di seberangnya.
 
@@ -51,7 +51,7 @@ Mak Tini akhirnya menoleh. Ia menatap Bara cukup lama — dengan mata yang telah
 
 "Aku pulang, Mak." Bara menyesap kopinya. "Dan kali ini, aku tidak akan pergi jauh-jauh."
 
-Di Kota Senyap, yang kini tidak lagi senyap, kehidupan tumbuh seperti tanaman setelah hujan. Warung Mak Tini menjadi pasar yang sesungguhnya, dengan kursi kosong di sudutnya yang tidak pernah diisi siapa pun — tetapi yang selalu disiapkan. Roni, yang kini berusia delapan belas tahun, memimpin anak-anak gudang yang telah menjadi semacam pasukan penjaga sipil — mereka menyebut diri mereka Bayangan, dan mereka menjaga lorong-lorong itu dengan obor dan pipa besi yang tidak pernah lagi mereka gunakan untuk bertarung. Pandu, yang telah melepaskan eksoskeletonnya untuk selamanya, melatih para penjaga baru dengan tangan kosong — dan di antara murid-muridnya, tidak ada yang tahu bahwa lelaki tua yang sabar itu adalah Panglima Garudaya yang pernah ditakuti seluruh kota.
+Di Kota Senyap, yang kini tidak lagi senyap, kehidupan tumbuh seperti tanaman setelah hujan. Warung Mak Tini menjadi pasar yang sesungguhnya, dengan kursi kosong di sudutnya yang tidak pernah diisi siapa pun — tetapi yang selalu disiapkan. Roni, yang kini berusia tujuh belas tahun, memimpin anak-anak gudang yang telah menjadi semacam pasukan penjaga sipil — mereka menyebut diri mereka Bayangan, dan mereka menjaga lorong-lorong itu dengan obor dan pipa besi yang tidak pernah lagi mereka gunakan untuk bertarung. Pandu, yang telah melepaskan eksoskeletonnya untuk selamanya, melatih para penjaga baru dengan tangan kosong — dan di antara murid-muridnya, tidak ada yang tahu bahwa lelaki tua yang sabar itu adalah Panglima Garudaya yang pernah ditakuti seluruh kota.
 
 Pada malam-malam tertentu, ketika kota itu sudah tidur dan lampu-lampu mulai meredup, Bara berjalan menyusuri sirkuit itu — bukan di permukaan, tetapi di bawah tanah, di sepanjang terowongan-terowongan yang dulu hanya ia lewati untuk melarikan diri. Ia tidak membawa obor. Ia tidak membutuhkannya. Di dalam dadanya, irama itu bernyanyi, dan di sepanjang terowongan itu, garis-garis emas menyala mengikuti langkahnya, seperti sungai yang sedang menunjukkan jalannya.
 

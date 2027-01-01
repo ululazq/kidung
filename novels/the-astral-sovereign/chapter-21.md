@@ -13,7 +13,7 @@ Vance menatap anak itu cukup lama. Lalu, untuk pertama kalinya dalam hidupnya, i
 
 Ia tidak melawan ketika mereka menahannya. Ia tidak berbicara ketika mereka membawanya keluar dari Menara Sangha, melewati koridor-koridor yang dulu ia kendalikan, menuju kendaraan lapis baja yang kini tidak lagi menaatinya. Ia hanya menatap pintu itu sampai pintu itu menghilang dari pandangannya — dan kemudian, untuk pertama kalinya dalam puluhan tahun, Vance Sanjaya menutup matanya, dan tidak membukanya lagi.
 
-"Protokol Obsidian dicabut," kata Maya, berdiri di depan layar yang menampilkan kota itu dari atas. "Pasukan Sanjaya-Tech menyerah dalam satu jam terakhir — tanpa pemimpin, tanpa perintah, tanpa apa pun yang bisa mereka perjuangkan. Dewan Sangha membubarkan diri. Respati menyerahkan diri kepada pengadilan baru — ia meminta diadili atas semua yang telah ia lakukan, termasuk menjual garis darahmu."
+"Protokol Obsidian dicabut," kata Maya kepada Mak Tini dan Roni yang berdiri bersamanya di ruang itu, di depan layar yang menampilkan kota itu dari atas. "Pasukan Sanjaya-Tech menyerah dalam satu jam terakhir — tanpa pemimpin, tanpa perintah, tanpa apa pun yang bisa mereka perjuangkan. Dewan Sangha membubarkan diri. Respati menyerahkan diri kepada pengadilan baru — ia meminta diadili atas semua yang telah ia lakukan, termasuk menjual garis darah Bara."
 
 Bara tidak ada di sana untuk mendengarnya. Tetapi kata-kata itu menggema di seluruh kota, dari pengeras suara yang kembali berfungsi, dari layar-layar yang kembali menyala, dari mulut ke mulut — dan di setiap tempat, orang-orang mendengarnya dengan cara yang berbeda: ada yang menangis, ada yang tertawa, ada yang hanya berdiri diam, menatap langit yang tidak lagi merah.
 
