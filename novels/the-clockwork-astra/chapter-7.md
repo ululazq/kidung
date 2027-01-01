@@ -25,7 +25,7 @@ Edward menyiapkan diri — tetapi yang masuk bukan prajurit, bukan Malakor. Clar
 
 Whitmore tidak berbicara. Ia mendorong kursi rodanya mendekat, menatap lengan Edward, dan untuk sesaat wajah tuanya itu — wajah yang telah melihat banyak hal, wajah yang tidak mudah terkejut — kehilangan semua warnanya.
 
-"Astra," katanya pelan. "Kau sudah menghabiskan enam Strike dalam satu malam."
+"Astra," katanya pelan. "Lima Strike dalam satu malam. Enam, kalau dihitung sejak semalam."
 
 "Enam," kata Edward. "Aku menghitungnya juga."
 
@@ -33,7 +33,7 @@ Whitmore tidak berbicara. Ia mendorong kursi rodanya mendekat, menatap lengan Ed
 
 "Aku menghancurkan delapan tahun kerjanya," kata Edward. "Delapan puluh empat tabung. Itu yang bisa kulakukan sebelum ia memukulku pingsan."
 
-Whitmore menatapnya lama. Lalu ia mendorong kursinya ke samping, membuka tas yang dibawa Clara, dan mengeluarkan sesuatu yang membuat Edward menahan napas: Aether Regulator — modul kuarsa yang mereka rakit semalaman, dengan tiga pin tembaga yang berkilau di bawah cahaya lampu darurat.
+Whitmore menatapnya lama. Lalu ia mendorong kursinya ke samping, membuka tas yang dibawa Clara, dan mengeluarkan sesuatu yang membuat Edward menahan napas: Aether Regulator — modul kuarsa yang mereka rakit semalaman, dengan tiga pin tembaga yang berkilau di bawah cahaya lampu darurat. Sebelum memasangnya, Whitmore menanamkan kristal kuarsa dari laboratorium inti ke rongga penyangga modul itu — jantung kecil yang ia simpan dua puluh tahun hanya cukup untuk merakitnya; kristal inilah yang membuatnya sanggup menahan guncangan — lalu mengoleskan Serum Aether-Anti dari wadah kecil yang ikut diambil Edward ke kulit bahunya.
 
 "Kita pasang sekarang," kata Whitmore. "Tidak ada waktu untuk menunggu. Es itu sudah naik ke sikumu — kalau sampai ke bahu, jantungmu berikutnya."
 
@@ -49,7 +49,7 @@ Ketika selesai, Whitmore menghela napas panjang dan menyandarkan diri di kursi r
 
 "Berapa lama?" tanya Edward.
 
-"Empat belas hari. Mungkin kurang." Whitmore menatapnya. "Dan kau tidak akan punya cukup Strike untuk menyelesaikan apa pun, kalau kau terus menggunakannya. Enam Strike dalam satu malam — kau sudah membakar hampir sepertiga dari yang kau miliki."
+"Empat belas hari. Mungkin kurang." Whitmore menatapnya. "Dan kau tidak akan punya cukup Strike untuk menyelesaikan apa pun, kalau kau terus menggunakannya. Lima Strike dalam satu malam — total enam — kau sudah membakar lebih dari sepertiga dari yang kau miliki."
 
 Edward diam. Ia menatap lengan kanannya — masih biru sampai siku, masih terasa seperti bukan miliknya, tetapi sekarang, dengan Regulator yang berdenyut di bahunya, ada sesuatu yang lain di sana: rasa yang samar, seperti jari yang tertidur dan mulai bangun.
 
@@ -107,7 +107,7 @@ Clara tidak bergerak. Ia berdiri di ambang pintu laboratorium, menatap Whitmore 
 
 Whitmore tidak menjawab. Ia menatap Clara, lalu menatap lantai, dan untuk pertama kalinya malam itu, Edward melihat sesuatu di wajah tuanya yang tidak pernah ia lihat sebelumnya: bukan penyesalan — sesuatu yang lebih tua dari penyesalan, sesuatu yang telah tinggal di sana begitu lama sehingga menjadi bagian dari wajah itu sendiri.
 
-Mereka turun dari menara itu melalui tangga darurat timur, dalam keheningan yang tidak nyaman. Clara berjalan di depan, tas berisi kristal kuarsa itu digendong di punggungnya; Whitmore mendorong kursi rodanya sendiri, menolak bantuan; dan Edward berjalan di belakang, dengan tongkat di satu tangan dan lengan kanan yang mati menggantung di sisi tubuh — dan di dalam kepalanya, tiga hal berputar seperti roda gigi yang tidak sinkron: kata-kata Malakor, pengakuan Whitmore, dan pertanyaan yang tidak bisa ia tanyakan kepada siapa pun: siapa yang bisa ia percaya, di kota yang telah berbohong kepadanya sejak hari ia menandatangani spesifikasi itu?
+Mereka turun dari menara itu melalui tangga darurat timur, dalam keheningan yang tidak nyaman. Clara berjalan di depan, tas berisi wadah serum yang kini kosong digendong di punggungnya; Whitmore mendorong kursi rodanya sendiri, menolak bantuan; dan Edward berjalan di belakang, dengan tongkat di satu tangan dan lengan kanan yang mati menggantung di sisi tubuh — dan di dalam kepalanya, tiga hal berputar seperti roda gigi yang tidak sinkron: kata-kata Malakor, pengakuan Whitmore, dan pertanyaan yang tidak bisa ia tanyakan kepada siapa pun: siapa yang bisa ia percaya, di kota yang telah berbohong kepadanya sejak hari ia menandatangani spesifikasi itu?
 
 Hujan mulai turun lagi ketika mereka mencapai bengkel Whitmore. Clara membuka pintu, dan Edward masuk — dan berhenti.
 

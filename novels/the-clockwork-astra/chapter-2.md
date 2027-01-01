@@ -107,7 +107,7 @@ Ia menutup buku catatannya, memasukkan pensil ke saku, dan mulai mengikuti jejak
 
 "Ada cerita di sini," bisiknya. "Dan aku tidak akan kehilangan cerita yang membuat Ministry panik."
 
-Dua tahun lalu, Clara Ravenscroft telah menulis cerita tentang Depo Material Kerajaan — lima belas paragraf tentang pendaftar relokasi yang tidak pernah kembali, dengan dua sumber yang berbicara kepadanya hanya setelah ia berjanji tidak menyebut nama mereka. Editor majalah itu memotong ceritanya menjadi lima paragraf, mengganti judulnya menjadi *Ministry Mengumumkan Program Kesejahteraan Pekerja*, dan tidak pernah menayangkan sisanya. Seminggu setelah itu, salah satu sumbernya — seorang pria dermaga bernama Tomas — tidak pernah muncul lagi di tempat biasanya. Seminggu setelah itu, Clara berhenti menulis cerita tentang Ministry. Ia mulai menulis catatan yang tidak pernah ia tunjukkan kepada siapa pun.
+Dua tahun lalu, Clara Ravenscroft telah menulis cerita tentang Depo Material Kerajaan — lima belas paragraf tentang pendaftar relokasi yang tidak pernah kembali, dengan dua sumber yang berbicara kepadanya hanya setelah ia berjanji tidak menyebut nama mereka. Editor majalah itu memotong ceritanya menjadi lima paragraf, mengganti judulnya menjadi *Ministry Mengumumkan Program Kesejahteraan Pekerja*, dan tidak pernah menayangkan sisanya. Seminggu setelah itu, salah satu sumbernya — seorang pria dermaga — tidak pernah muncul lagi di tempat biasanya. Seminggu setelah itu, Clara berhenti menulis cerita tentang Ministry. Ia mulai menulis catatan yang tidak pernah ia tunjukkan kepada siapa pun.
 
 Malam ini, untuk pertama kalinya, catatan itu memiliki nama baru di dalamnya: Edward Vance. Dan Clara tahu, dengan naluri yang sama yang membuatnya bisa menulis lima belas paragraf yang tidak pernah diterbitkan, bahwa nama itu akan membuat catatan-catatannya yang lain terbaca suatu hari nanti.
 
@@ -117,4 +117,4 @@ Di kota Atas, di dalam gedung tanpa jendela, pria setengah-logam itu menatap pet
 
 Ia mengangkat tangannya — tangan logam, sendi-sendinya berputar seperti jam — dan mengetuk meja tiga kali, lambat, seperti orang menandai waktu.
 
-"Lima hari lagi," katanya. "Jam Besar akan cukup lapar. Dan kita akan punya Edward Vance untuk mengisinya."
+"Dua hari lagi," katanya. "Jam Besar akan cukup lapar. Dan kita akan punya Edward Vance untuk mengisinya."

@@ -1,33 +1,26 @@
 # Laporan Kontinuitas: The Clockwork Astra
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–10 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Tanggal audit: 2027-01-02
+Cakupan: bab 1–10 (status Complete terverifikasi dari frontmatter README) terhadap `bible.md` dan `outline.md`.
+Laporan ini menggantikan laporan 2026-08-10 yang menyatakan tidak ada perubahan bab yang perlu. Audit ulang menemukan beberapa kontradiksi hitungan dan dokumen yang tidak sesuai prosa; semuanya diperbaiki di bawah. Panjang bab mentah 1.881–2.066 kata (target outline 1.800–2.200), nol H1.
 
-## Ringkasan
+## Temuan dan perbaikan yang diterapkan
 
-Sepuluh bab diperiksa: nama kanon, rantai timeline Kamis→Minggu, sistem Horologium (harga pembekuan), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; twist Vessel Principle (bab 6) dan resolusi Melepas di Puncak (bab 8–9) konsisten. Satu koreksi kecil diterapkan pada `bible.md` (header TUNTAS sudah benar; tidak ada perubahan bab).
+1. **Hitung mundur Malakor salah**: bab 2 (Jumat dini hari) Malakor berkata Jam Besar cukup lapar "lima hari lagi", padahal klimaks terjadi Minggu malam (bab 9), dua hari kemudian. Dikoreksi menjadi "dua hari lagi".
+2. **Aritmetika lonceng bab 1**: lonceng berbunyi sebelas kali saat "sepuluh lewat dua puluh tujuh" tetapi disebut sebelas menit lebih cepat (seharusnya 33 menit). Dikoreksi menjadi sepuluh lewat empat puluh sembilan.
+3. **Tomas bentrok**: bab 2 menyebut Tomas sebagai sumber dermaga Clara yang hilang dua tahun lalu, sedangkan bab 4/8 menegaskan Tomas adik Clara yang terdaftar relokasi tiga tahun lalu dan rekan laboratorium Edward. Nama sumber di bab 2 dihapus; Tomas ditambahkan ke tabel kanon bible (sebelumnya tidak ada).
+4. **Kristal kuarsa dan Serum Aether-Anti menggantung**: dicuri bab 5, dibawa Clara bab 6–7, lalu tidak pernah dipakai; Regulator justru sudah dirakit bab 4 padahal Whitmore bilang butuh kristal laboratorium. Bab 7 kini menegaskan kristal laboratorium ditanamkan sebagai penyangga modul dan serum dioleskan saat pemasangan; tas Clara di akhir bab 7 berisi wadah serum kosong.
+5. **Hitungan Strike**: Strike pertama bab 2, lalu lima Strike bab 6 (total enam). Frasa "enam Strike dalam satu malam" (bab 7, 2×) dan "tiga Strike dalam lima menit" (bab 6) dikoreksi ke hitungan kumulatif yang benar.
+6. **Dokumen tidak sesuai prosa**: bible/outline menyebut Regulator dipasang bab 4/8 dan rahasia Melepas di Puncak diungkap bab 8 — prosa memasangnya bab 7 dan mengungkap rahasianya bab 7. Jadwal sistem, beat outline, dan siapa-tahu-apa diselaraskan. Chekhov jam saku ("Whitmore memperbaikinya; Edward memberikannya pada Clara") dan Dorian (bab 6) dikoreksi sesuai prosa (Clara menyelamatkan jam, Edward memperbaikinya, jam tetap miliknya; Dorian Hale terungkap bab 5). Timeline bible dilengkapi bab 10. Kepala bible yang diawali `---` liar dan typo berulang "ditenbak" dibersihkan.
 
 ## Konsistensi terkonfirmasi
 
-- **Nama kanon**: Edward Vance, Clara Ravenscroft, Master Whitmore, Lord Malakor (= Dorian Hale), Tomas (adik Clara), Sangha Network, Obsidian Ministry, Aether-London, Dermaga Thames Bawah, Menara Big Ben, Sektor 9, Bengkel Whitmore, The Foundry, Jam Besar, Astra Horologium, Aether Regulator, Steam-Godframe, Serum Aether-Anti, Vessel Principle. Nol drift.
-- **Sistem Horologium**: akselerasi/freeze waktu lokal + Strike; harga = pembekuan pembuluh darah dari pergelangan naik; tidak bisa dilepas selama hidup; Aether Regulator menyerap ±70% (bukan penawar); **Melepas di Puncak** (relik paling lapar = paling lemah, bab 8) → bab 9 Edward memilih melepas dengan pilihannya sendiri. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: kaki Edward (bab 1 → bab 9, tidak sembuh — keputusan, bukan kekuatan); jam saku ayah (bab 1 → bab 8 diperbaiki + dititipkan ke Clara); "relik lapar" (bab 2 → bab 8–9); adik Clara "tidak mati, hilang" (bab 3 → bab 9 Tomas ditemukan hidup di Foundry); cetak biru Regulator "hilang" (bab 4 → bab 8 Whitmore yang menyembunyikannya); lonceng Big Ben 11 menit lebih awal (bab 5 → bab 9 Jam Besar ditarik dayanya); nama "Dorian" (bab 6 → bab 9 Malakor = Dorian Hale); peti tembaga sigil roda gigi (bab 1 → bab 8 retakan = spesifikasi yang ditandatangani Edward).
-- **Siapa tahu apa**: Edward mantan insinyur proyek Godframe (Malakor bab 1, Edward ingat bab 6); peti dikirim Malakor (bab 6); Astra = wadah yang dimatangkan (bab 6); cara melepas (Whitmore, bab 8). Konsisten — twist Whitmore (pengatur ledakan 3 tahun lalu) diungkap bab 6 (Malakor) dan dikonfirmasi bab 7 (Whitmore) tanpa kontradiksi.
-- **Timeline**: Kamis malam (bab 1) → Jumat dini hari (bab 2–3) → Jumat (bab 4) → Sabtu malam (bab 5–6) → Sabtu–Minggu (bab 7) → Minggu (bab 8) → Minggu malam (bab 9) → 3 minggu kemudian (bab 10). Rantai malam/siang tidak putus; lokasi akhir tiap bab menyambung pembukaan bab berikutnya.
-- **Panjang bab**: 10/10 dalam band 1.500–2.500 (min 1.813, maks 2.019). Nol duplikasi per-bab maupun lintas bab.
+- Timeline Kamis malam → Minggu malam → epilog tiga minggu menyambung; harga pembekuan, Regulator ±70% bukan penawar, dan Melepas di Puncak konsisten.
+- Setup→payoff utama tuntas: kaki Edward tidak sembuh, jam saku ayah, relik lapar, Tomas hidup di Foundry, cetak biru yang disembunyikan Whitmore, lonceng yang makin cepat, peti kiriman Malakor.
+- Nama kanon tidak drift setelah Tomas dimasukkan ke bible.
 
-## Perbaikan yang diterapkan
+## Sisa (bukan blokir)
 
-Tidak ada perubahan bab — `bible.md` sudah akurat (header "Terakhir diperbarui: bab 10 (TUNTAS)" terverifikasi). Nama gema "Lord Malakor" vs "Malcor" (sang-pemangku-fajar) dicatat di bawah sebagai pola nama gema, bukan drift.
-
-## Potensi masalah (untuk penulis, bukan vonis)
-
-1. **The Vestry** (dewan dalam Obsidian Ministry) tercatat di bible sebagai "Belum muncul di prosa" — novel selesai dan dewan tidak pernah tampil. Keputusan sadar atau celah: bila direvisi, satu penyebutan di bab 9–10 bisa menutupnya.
-2. **Nasib Malakor** — menghilang di bab 10 tanpa kepastian mati. Ini hook sekuel yang disengaja (konsisten dengan pola sister novel the-neon-cipher).
-3. **Harga permanen** — tangan kanan Edward "pembuluh darah beku selamanya" (bab 10) konsisten dengan sistem; tidak ada penyembuhan ajaib. Didokumentasikan sebagai keputusan desain.
-
-## Catatan lintas novel
-
-- **Sister novel the-neon-cipher**: struktur kembar (relik Sangha merakit diri → twist "wadah yang dimatangkan" → Melepas di Puncak), tetapi mekanik dan harga berbeda total (panas/beku vs erosi ingatan), karakter dan kota berbeda. Nama "Sangha Network" dan "Vessel Principle" dipakai identik di kedua novel — konsisten (istilah kanon Kidungverse, bukan bocoran).
-- **Nama gema**: Lord **Malakor** (novel ini) vs **Malcor** (sang-pemangku-fajar) — dua antagonis Kidungverse dengan nama hampir sama; dicatat sebagai gema, tidak disatukan.
-- **Kanon lintas novel**: tidak ada istilah Auren/Skyroot yang bocor; sistem Horologium unik novel ini.
+- The Vestry tidak pernah tampil; dicatat di bible sebagai keputusan kanon (dewan di balik layar), bukan celah.
+- Nasib Malakor menghilang tanpa kepastian mati — hook sekuel yang disengaja.
+- Tangan kanan Edward cacat permanen; konsisten dengan sistem, bukan penyembuhan ajaib yang hilang.

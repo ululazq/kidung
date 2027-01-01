@@ -67,7 +67,7 @@ Edward menatapnya. "Whitmore?"
 
 "Aku tidak perlu berbohong," kata Malakor. "Kau akan melihatnya sendiri. Kalau kau selamat malam ini, kau akan kembali ke bengkel itu, dan kau akan bertanya kepada Whitmore satu pertanyaan: di mana cetak biru proyek yang meledak tiga tahun lalu? Dan kau akan melihat matanya — dan kau akan tahu bahwa ia tidak pernah berhenti berbohong kepadamu sejak hari pertama."
 
-"Tiga," kata Malakor, menghitung dengan tenang. "Tiga Strike dalam lima menit. Kau sudah kehilangan — " ia menatap tangan Edward yang membiru, " — sekitar seperempat jari-jarimu. Aku tidak perlu melawanmu, Edward. Aku hanya perlu menunggumu memakani dirimu sendiri. Itu yang selalu terjadi pada wadah yang tidak mengerti tempatnya."
+"Tiga," kata Malakor, menghitung dengan tenang. "Tiga Strike sejak sarung itu memilihmu. Kau sudah kehilangan — " ia menatap tangan Edward yang membiru, " — sekitar seperempat jari-jarimu. Aku tidak perlu melawanmu, Edward. Aku hanya perlu menunggumu memakani dirimu sendiri. Itu yang selalu terjadi pada wadah yang tidak mengerti tempatnya."
 
 "Kalau begitu — " Edward menarik napas, merasakan rasa sakit di tulang rusuknya, " — kau tidak keberatan kalau aku mencoba satu hal bodoh dulu."
 

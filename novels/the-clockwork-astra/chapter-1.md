@@ -69,7 +69,7 @@ Edward menoleh. Sigil roda gigi di permukaan peti telah berhenti berputar. Ia be
 
 "Baiklah," kata Edward pelan kepada peti itu. "Kau menunggu. Aku juga."
 
-Ia menarik kursinya, duduk di depan meja, dan menunggu bersama peti itu sampai lonceng Big Ben berbunyi lagi — sebelas kali lagi, pada saat yang seharusnya baru sepuluh lewat dua puluh tujuh.
+Ia menarik kursinya, duduk di depan meja, dan menunggu bersama peti itu sampai lonceng Big Ben berbunyi lagi — sebelas kali lagi, pada saat yang seharusnya baru sepuluh lewat empat puluh sembilan.
 
 Edward membuka jam sakunya sendiri, sebuah jam tua dengan gelas retak yang telah ia warisi dari ayahnya, dan membandingkannya dengan dentang di kejauhan. Jam sakunya tepat. Lonceng itu yang salah — sebelas menit lebih cepat, dan terus bertambah.
 

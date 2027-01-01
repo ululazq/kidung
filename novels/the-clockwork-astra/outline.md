@@ -32,10 +32,10 @@ Edward Vance, pengerajin jam di Aether-London Bawah, menerima peti tembaga beris
 | Bab | Yang dicapai sistem |
 |---|---|
 | 2 | Astra menyatu, Strike pertama |
-| 4 | Diagnosis + Regulator darurat |
+| 4 | Diagnosis + Regulator dirakit (belum dipasang) |
 | 6 | Malakor mengungkap Vessel Principle |
 | 7 | Tangan mati; kalah |
-| 8 | Regulator penuh; rahasia Melepas di Puncak |
+| 8 | Keputusan masuk Foundry (Regulator terpasang bab 7; rahasia Melepas di Puncak bab 7) |
 | 9 | Edward melepas Astra |
 
 ## Beat per bab
@@ -48,7 +48,7 @@ Edward Vance, pengerajin jam di Aether-London Bawah, menerima peti tembaga beris
 | 4 | Diagnosis Whitmore; harga; Regulator darurat; rencana Big Ben; Clara: adikku hilang | ED (GCD) | 1.900–2.100 | selesai |
 | 5 | Infiltrasi lantai 50; kristal kuarsa + serum; alarm; Malakor muncul | PD (RDD) | 1.900–2.100 | selesai |
 | 6 | Malakor mengungkap: peti dikirimnya; Vessel Principle; Edward = wadah; pertarungan, Edward kalah/terlempar | ED (GCD, TDD) | 2.000–2.200 | selesai |
-| 7 | Selamat oleh Clara & Whitmore; tangan mati; Regulator penuh dipasang | ED (GCD) | 1.800–2.000 | selesai |
-| 8 | Pulih; Whitmore: rahasia Melepas di Puncak; jam saku ayah; keputusan | ED (GCD) | 1.900–2.100 | selesai |
+| 7 | Selamat oleh Clara & Whitmore; tangan mati; Regulator dipasang (kristal lab + serum); rahasia Melepas di Puncak | ED (GCD) | 1.800–2.000 | selesai |
+| 8 | Pulih; jam saku ayah; Tomas terungkap; keputusan masuk Foundry | ED (GCD) | 1.900–2.100 | selesai |
 | 9 | Foundry: adik Clara ditemukan hidup; konfrontasi Malakor; Edward melepas Astra di puncak | PD (RDD) | 2.000–2.200 | selesai |
 | 10 | Fajar; menara disegel; bengkel jadi rumah aman; tanpa relik; pesanan baru | ED (GCD, RDD) | 1.800–2.000 | selesai |
