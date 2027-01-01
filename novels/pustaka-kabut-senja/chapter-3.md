@@ -15,7 +15,7 @@ Baskara mengembuskan napas panjang, merasakan kehangatan herbal meresap perlahan
 
 "Itu karena kamu mengaktifkan Tinta Aetheric secara spontan tanpa memahami struktur sirkuit biologinya," sahut Tandani seraya menyalakan alat pemindai dekripsi digital portable-nya. "Kamu memperlakukan tinta ghaib ini seperti meriam tempur, bukan seperti lembaran ingatan yang hidup."
 
-Tandani meletakkan lensa kristal pemindai di atas permukaan lembaran *Pustaka Kabut*. Sinar laser inframerah frekuensi rendah menyapu barisan aksara Jawa kuno dan ukiran Tinta Aetheric keemasan, memproyeksikan denah sirkuit tiga dimensi yang rumit ke atas layar tablet Kuno Tandani.
+Tandani meletakkan lensa kristal pemindai di atas permukaan lembaran *Pustaka Kabut*. Sinar laser inframerah frekuensi rendah menyapu barisan aksara Jawa kuno dan ukiran Tinta Aetheric keemasan, memproyeksikan denah sirkuit tiga dimensi yang rumit ke atas layar tablet kuno Tandani.
 
 ---
 
@@ -33,7 +33,7 @@ Baskara menatap jemari tangan kanannya yang masih menyisakan memar kebiruan tipi
 
 ---
 
-Saat mereka bertiga sedang mengamati skematik tiga modul tersebut, pendaran Tinta Aetheric di atas lembaran *Pustaka Kabut* mendadak memancar terang. Garis-garis tinta keemasan di atas kulit kambing itu terangkat naik, membentuk wujud proyeksi transparan sesosok pemuda berbusana tradisional Jawa kuno dengan keris tinta di pinggangnya.
+Saat mereka berdua sedang mengamati skematik tiga modul tersebut, pendaran Tinta Aetheric di atas lembaran *Pustaka Kabut* mendadak memancar terang. Garis-garis tinta keemasan di atas kulit kambing itu terangkat naik, membentuk wujud proyeksi transparan sesosok pemuda berbusana tradisional Jawa kuno dengan keris tinta di pinggangnya.
 
 "Ranggawuni..." bisik Tandani terperanjat pelan.
 

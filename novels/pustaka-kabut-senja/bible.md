@@ -83,3 +83,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | 13 | Dini Hari 8 (sebelum fajar) | Sektor 4 Bawah-Batavia | Baskara Aji, teknisi tua, Ranggawuni |
 | 14 | Fajar Hari 8 | Server Utama Lupa Corp | Baskara Aji, Tandani, warga Kotatua, Hendrakusuma |
 | 15 | +3 minggu setelah Hari 8 | Pustaka Kabut Senja (Kotatua) | Baskara Aji, Tandani, warga Kotatua, Ranggawuni (beristirahat) |
+
+
+## Keputusan kanon audit 2 Jan 2027
+
+- Pena yang dipakai Baskara bab 1–2 adalah pena perunggu biasa warisan ibunya; Pena Perunggu Sangha baru diberikan Ranggawuni pada sumpah bab 4.
+- Ibu Baskara menyembunyikan Pustaka Kabut di brankas Gedung Pustaka Tua dan meninggalkan petunjuk di catatan harian restorasi; ia tidak membawanya ke liang kubur.
+- Mata kanan Baskara buta total sejak bab 12 dan tidak pulih di epilog; Harmonizer meredakan harga, bukan menghapusnya.
+- Pak Marto adalah teknisi veteran berjanggut perak yang menyambut mereka bab 2; namanya baru disebut bab 6.
+- Garis waktu cerita sekitar delapan hari (Malam 1 sampai fajar Hari 8) + epilog tiga minggu kemudian; ucapan "tiga minggu lalu" di bab 11/15 diluruskan menjadi seminggu/sebulan.

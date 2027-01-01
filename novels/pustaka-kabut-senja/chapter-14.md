@@ -7,7 +7,7 @@ Fajar merekah merah di atas Kotatua Jakarta, membiaskan cahaya keemasan pada jen
 
 "Warga Kotatua!" seru Baskara dengan suara yang jernih dan bergema. "Hari ini Lupa Corp akan menyalakan mesin yang mencetak sejarah palsu untuk kota kita. Tapi sejarah tidak bisa dicetak oleh mesin! Sejarah hidup di dada setiap orang yang mengingatnya!"
 
-"Tiga puluh tahun aku bekerja di terowongan ini," lanjut Baskara, dan kerumunan itu diam mendengarkan. "Aku menyelamatkan naskah-naskah yang katanya sudah hangus, memulihkan huruf-huruf yang katanya sudah tidak terbaca. Dan aku belajar satu hal: tidak ada api, tidak ada mesin, tidak ada perusahaan yang bisa menghapus nama seseorang dari dunia ini—selama masih ada satu orang pun yang memanggil nama itu."
+"Lima tahun aku merawat naskah-naskah di gedung ini," lanjut Baskara, dan kerumunan itu diam mendengarkan. "Aku menyelamatkan naskah-naskah yang katanya sudah hangus, memulihkan huruf-huruf yang katanya sudah tidak terbaca. Dan aku belajar satu hal: tidak ada api, tidak ada mesin, tidak ada perusahaan yang bisa menghapus nama seseorang dari dunia ini—selama masih ada satu orang pun yang memanggil nama itu."
 
 "KAMI INGAT!" sahut kerumunan warga serentak, suara mereka membahana memecah fajar.
 
@@ -43,9 +43,9 @@ Hendrakusuma menoleh perlahan, tersenyum tipis di balik kacamata hitamnya. "Kau 
 
 Hendrakusuma tertawa pendek, mengangkat lengan jasnya yang menyembunyikan laras *Incinerator-Pulse* genggam. "Lihat sekelilingmu, Anak Muda. Delapan prajurit elitku menjaga setiap sudut ruangan ini. Dan mesin ini sudah mulai mencetak. Bahkan jika kau melumpuhkanku, sejarah palsu itu akan tetap beredar."
 
-"Tidak akan," kata Baskara. "Karena aku tidak datang untuk melumpuhkanmu. Aku datang untuk mematikan mesin itu—dan mesin itu sudah kumati-kan."
+"Tidak akan," kata Baskara. "Karena aku tidak datang untuk melumpuhkanmu. Aku datang untuk mematikan mesin itu—dan kuncinya sudah ada di tanganku."
 
-Hendrakusuma mengerutkan kening, menoleh ke arah konsol yang telah diikat benang tinta keemasan. "Kau pikir mengunci roda geraknya cukup? Mesin ini punya tiga sistem cadangan. Dalam sepuluh menit, roda itu akan terbuka kembali dan pencetakan akan berlanjut."
+Hendrakusuma mengerutkan kening, menoleh ke arah konsol mesinnya. "Kau pikir mengunci roda geraknya cukup? Mesin ini punya tiga sistem cadangan. Dalam sepuluh menit, roda itu akan terbuka kembali dan pencetakan akan berlanjut."
 
 "Maka sepuluh menit itu cukup," jawab Baskara. "Cukup untuk menyelesaikan apa yang harus kuselesaikan."
 

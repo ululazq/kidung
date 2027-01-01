@@ -109,9 +109,9 @@ Baskara tidak menjawab. Ia berdiri di tengah aula, menatap mesin stempel raksasa
 
 "Kalau memang harus terkunci di sini," kata Baskara pelan, "maka biarlah kita terkunci bersama mesin ini."
 
-Tandani menatapnya sejenak, lalu tersenyum tipis. "Kau tahu, untuk seorang pemulih naskah yang tiga minggu lalu hanya khawatir soal tinta yang luntur, kau sudah berubah banyak."
+Tandani menatapnya sejenak, lalu tersenyum tipis. "Kau tahu, untuk seorang pemulih naskah yang seminggu lalu hanya khawatir soal tinta yang luntur, kau sudah berubah banyak."
 
-"Tiga minggu lalu aku belum tahu sejarah kota ini bisa dicetak ulang," jawab Baskara. "Sekarang aku tahu. Dan aku tidak akan membiarkannya terjadi lagi."
+"Seminggu lalu aku belum tahu sejarah kota ini bisa dicetak ulang," jawab Baskara. "Sekarang aku tahu. Dan aku tidak akan membiarkannya terjadi lagi."
 
 Dari balik bayang-bayang rak server, sebuah suara tenang yang dingin bergema memenuhi aula.
 

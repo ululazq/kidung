@@ -7,7 +7,7 @@ Pagi hari menyingsing samar di dalam ceruk batu berlapis timbal Sektor 4 Bawah-B
 
 Baskara Aji berdiri tegak di tengah arena latihan batu, memegangi *Pena Perunggu Sangha* di tangan kanannya. Di pergelangan tangannya, sirkuit *Aetheric Harmonizer* bergetar tenang, menyiarkan gelombang kehangatan yang merambat seirama dengan detak nadinya. Rasa nyeri menusuk dan pandangan ganda di mata kanannya nyaris tidak muncul saat ia melukis dengan tenang; penglihatannya jernih di bawah bimbingan modul ketiga. Namun ia tahu tarikan itu menunggu di balik setiap pertempuran—harga Tinta Aetheric yang tidak pernah dihapus, hanya ditunda. Pendaran garis kuningan di pergelangan tangannya bersinar halus, menyatu dengan jaringan otot jiwanya.
 
-Di samping meja pemindai digital, Tandani mengamati indikator grafik kestabilan saraf pada tablet Kuno-nya. "Amplitudo frekuensi Tinta Aetheric di pergelangan tanganmu berada di kurva hijau stabil, Baskara. Efisiensi *Aetheric Harmonizer* bekerja sembilan puluh persen sempurna. Suhu permukaan kulit tangan kananmu berada di angka normal tiga puluh enam derajat."
+Di samping meja pemindai digital, Tandani mengamati indikator grafik kestabilan saraf pada tablet kuno-nya. "Amplitudo frekuensi Tinta Aetheric di pergelangan tanganmu berada di kurva hijau stabil, Baskara. Efisiensi *Aetheric Harmonizer* bekerja sembilan puluh persen sempurna. Suhu permukaan kulit tangan kananmu berada di angka normal tiga puluh enam derajat."
 
 Wujud proyeksi transparan Ranggawuni mengambang dua meter di hadapan Baskara seraya menggenggam keris tinta keemasan.
 
@@ -87,7 +87,7 @@ Tandani mengoperasikan alat pengacak sinyal elektromagnetik buatan Bawah-Batavia
 
 "Pengacak sinyal aktif, Baskara," bisik Tandani seraya memberikan sinyal jempol. "Sistem radar otomatis dan kamera inframerah pada kendaraan Lupa Corp terganggu dalam radius seratus meter. Komunikasi radio Hendrakusuma terputus total dari markas pusat Lupa Corp."
 
-Baskara menarik kacamata pemindainya turun ke mata, memperhatikan dua kendaraan *Incinerator-Pulse* yang meluncur perlahan memasuki lorong sempit. Di atas kendaraan depan, lima prajurit berjas kelabu siap membakar pintu kayu gudang arsip.
+Baskara menyipitkan mata di balik kacamatanya, memperhatikan dua kendaraan *Incinerator-Pulse* yang meluncur perlahan memasuki lorong sempit. Di atas kendaraan depan, lima prajurit berjas kelabu siap membakar pintu kayu gudang arsip.
 
 "Lihat pipa uap bypass di atas atap seng gudang itu, Tandani," kata Baskara pelan, matanya mengamati getaran pipa uap bertekanan tinggi. "Jika tembakan awal api mereka kita balikkan menggunakan *Aetheric Ink Projection* tepat ke katup pembuangan uap itu, dorongan uap panasnya akan melumpuhkan sistem pembakaran kendaraan mereka tanpa merusak naskah-naskah kertas di dalam gudang."
 

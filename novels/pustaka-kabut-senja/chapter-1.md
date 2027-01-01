@@ -99,7 +99,7 @@ Baskara mengangguk pelan dengan senyuman mantap dan penuh keyakinan. Langkah kak
 
 ---
 
-Gema langkah kaki mereka berdua beriringan dengan gemericik air yang jatuh dari saluran pipa uap Bawah-Batavia. Di sepanjang dinding terowongan tua, ukiran-ukiran prasasti Kuno peninggalan era awal Batavia membias cahaya keemasan lembut saat kitab *Pustaka Kabut* melintas di sampingnya.
+Gema langkah kaki mereka berdua beriringan dengan gemericik air yang jatuh dari saluran pipa uap Bawah-Batavia. Di sepanjang dinding terowongan tua, ukiran-ukiran prasasti kuno peninggalan era awal Batavia membias cahaya keemasan lembut saat kitab *Pustaka Kabut* melintas di sampingnya.
 
 "Lorong Tembakau berada dua ratus meter lagi di depan, Baskara," bisik Tandani seraya mengamati indikator kacamata pemindainya. "Di sana ada ruang tempa rahasia tempat Ranggawuni menyimpan modul pena Aetheric cadangan."
 

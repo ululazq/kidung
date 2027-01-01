@@ -11,7 +11,7 @@ Baskara menggenggam *Pena Perunggu Sangha* dengan jemarinya yang gemetar, menata
 
 "Di mana Tandani?" tanya Baskara, berusaha menjaga suaranya tetap tenang.
 
-"Temanmu? Dia aman, untuk sekarang," jawab Hendrakusuma. "Jala elektromagnetik itu tidak membunuh—hanya membuatnya tidak bisa bergerak dan tidak bisa bicara. Dia akan tetap seperti itu sampai kau memutuskan sesuatu." Di belakangnya, Tandani diam-diam melangkah ke balik konsol, jemarinya bergerak cepat di atas tabletnya.
+"Temanmu? Dia aman, untuk sekarang," jawab Hendrakusuma. "Dia akan tetap aman sampai kau memutuskan sesuatu." Di belakangnya, Tandani diam-diam melangkah ke balik konsol, jemarinya bergerak cepat di atas tabletnya.
 
 "Kau tahu berapa lama aku menunggu malam ini, Anak Muda?" lanjut Hendrakusuma, melangkah perlahan mengelilingi mesin stempel. "Sepuluh tahun. Sepuluh tahun membangun Lupa Corp dari nol—membeli satu per satu arsip kota, mempekerjakan teknisi yang tidak bertanya, dan menyaksikan generasi demi generasi warga menerima sejarah yang kucetak untuk mereka. Dan kemudian kau datang, dengan kitab tua di tanganmu, mengira kau bisa membatalkan semuanya dalam beberapa minggu."
 
@@ -41,7 +41,7 @@ Baskara melompat maju untuk membentangkan tamengnya, namun semburan api plasma d
 
 Baskara menggeretakkan giginya. "Kau tidak tahu apa-apa tentang kitab ini."
 
-"Aku tahu lebih banyak dari yang kau kira," kata Hendrakusuma. "Aku tahu kitab itu memilih pemiliknya. Aku tahu ibumu pernah memegangnya. Dan aku tahu ia membawanya ke liang kubur—karena ia memilih menyembunyikannya daripada menyerahkannya kepadaku."
+"Aku tahu lebih banyak dari yang kau kira," kata Hendrakusuma. "Aku tahu kitab itu memilih pemiliknya. Aku tahu ibumu pernah memegangnya. Dan aku tahu ia menyembunyikannya di brankas itu—karena ia memilih menyembunyikannya daripada menyerahkannya kepadaku."
 
 "Kau tidak bisa menyelamatkannya, Anak Muda," kata Hendrakusuma seraya melangkah mendekati Tandani yang terkapar. "Tapi aku akan memberimu kesempatan. Bawalah *Pustaka Kabut* ke sini sendirian besok fajar, saat mesin stempel utama mulai beroperasi. Serahkan kitab itu, dan kau boleh membawa temanmu pulang."
 
@@ -69,7 +69,7 @@ Baskara menarik napas dalam-dalam, memejamkan mata kanannya yang gelap dan menga
 
 *BRZZZZZZZT-CLICK!*
 
-Benang tinta keemasan meluncur meretas lantai, mengunci roda gerak dua kendaraan tempur Lupa Corp di sudut aula dan memicu ledakan kecil yang menimbulkan kepulan asap. Para prajurit terpaksa mundur melindungi Hendrakusuma dari puing yang berjatuhan.
+Benang tinta keemasan meluncur meretas lantai, mengunci kaki zirah dua prajurit Lupa Corp di sudut aula dan memicu ledakan kecil yang menimbulkan kepulan asap. Para prajurit terpaksa mundur melindungi Hendrakusuma dari puing yang berjatuhan.
 
 Baskara melirik sekali lagi ke arah Tandani—masih terkapar, masih terikat jala, tetapi matanya terbuka dan menatapnya. Ada satu pesan di mata itu, pesan yang tidak perlu diucapkan: *pergi. bawa kitab itu pergi.* Baskara mengangguk pelan, lalu berbalik dan melompat ke saluran udara.
 

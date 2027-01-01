@@ -3,13 +3,13 @@ title: "Bab 4: Sumpah Sang Pengarsip"
 chapter: 4
 ---
 
-Dini hari yang sunyi merayap di dalam ceruk batu berlapis timbal persembunyian rahasia Sektor 4 Bawah-Batavia. Hawa dingin terowongan batu berbaur dengan uap hangat minyak kasturi herbal dan aroma lembut wewangian kayu jati tua. Di atas meja tempaan perunggu, pendaran keemasan dari kitab kulit kambing *Pustaka Kabut* memancarkan sinar yang tenang, membiaskan bayangan pipa-pipa uap di dinding batu. Tetesan air belerang yang jatuh berdesis pelan di sepanjang saluran air limbah tua menambah kekhusyukan malam. Di sekeliling ruangan, ratusan naskah Kuno dan botol-botol formula Tinta Aetheric buatan abad ke-18 tersusun rapi di atas rak-rak kayu yang kokoh. Bau kertas tua bercampur cengkeh dan minyak pelumas perunggu menciptakan suasana pengarsipan yang khusyuk, tenang, damai, dan hangat.
+Dini hari yang sunyi merayap di dalam ceruk batu berlapis timbal persembunyian rahasia Sektor 4 Bawah-Batavia. Hawa dingin terowongan batu berbaur dengan uap hangat minyak kasturi herbal dan aroma lembut wewangian kayu jati tua. Di atas meja tempaan perunggu, pendaran keemasan dari kitab kulit kambing *Pustaka Kabut* memancarkan sinar yang tenang, membiaskan bayangan pipa-pipa uap di dinding batu. Tetesan air belerang yang jatuh berdesis pelan di sepanjang saluran air limbah tua menambah kekhusyukan malam. Di sekeliling ruangan, ratusan naskah kuno dan botol-botol formula Tinta Aetheric buatan abad ke-18 tersusun rapi di atas rak-rak kayu yang kokoh. Bau kertas tua bercampur cengkeh dan minyak pelumas perunggu menciptakan suasana pengarsipan yang khusyuk, tenang, damai, dan hangat.
 
 Baskara Aji berdiri di samping meja tempa, menatap pergelangan tangan kanannya. Sirkuit kuningan *Aetheric Harmonizer* yang baru saja terintegrasi di bawah kulitnya kini bergetar halus dan stabil. Rasa perih menusuk yang membakar jaringan saraf mata kanannya mereda, berganti kehangatan yang mengalir lancar seirama dengan detak nadinya. Denyut pening yang dulu mengaburkan pandangannya saat ia menatap deretan naskah tua kini menipis menjadi tarikan samar di pelipisnya—harga yang tidak pernah benar-benar lunas, hanya tertunda. Di bawah sinar lampu perunggu, penglihatannya terasa jernih kembali, tetapi ia tahu: tinta itu masih mencatat setiap goresan yang ia bayar.
 
 Di hadapannya, wujud proyeksi transparan Ranggawuni—roh penjaga naskah *Pustaka Kabut* berbusana tradisional Jawa kuno dengan keris tinta di pinggangnya—berdiri tegak di atas pelat baja. Di tangan kanan Ranggawuni, mengambang sebuah kotak beludru hitam berukir simbol lingkaran Sangha yang berisi sebuah Pena Perunggu Sangha berlapis tinta emas murni dan lembaran perkamen ikrar kuno.
 
-"Dua ratus tahun lalu, Baskara," kata Ranggawuni dengan suara bergema jernih yang memenuhi ceruk batu. "Saat penguasa kolonial mencoba memusnahkan catatan sejarah dan identitas rakyat kecil Batavia, Kyai Tinta dan para pengarsip Kuno berkumpul di terowongan ini. Mereka mengukir *Tinta Aetheric* bukan untuk senjata pemusnah, melainkan untuk merekam jeritan, harapan, dan ingatan fisik warga yang sengaja dihapus dari lembaran resmi."
+"Dua ratus tahun lalu, Baskara," kata Ranggawuni dengan suara bergema jernih yang memenuhi ceruk batu. "Saat penguasa kolonial mencoba memusnahkan catatan sejarah dan identitas rakyat kecil Batavia, Kyai Tinta dan para pengarsip kuno berkumpul di terowongan ini. Mereka mengukir *Tinta Aetheric* bukan untuk senjata pemusnah, melainkan untuk merekam jeritan, harapan, dan ingatan fisik warga yang sengaja dihapus dari lembaran resmi."
 
 Tandani mengamati lembaran perkamen ikrar itu dengan kacamata pemindainya, menyusuri deretan aksara Jawa kuno yang diukir dengan tinta keemasan murni. "Naskah arsip Sangha mencatat bahwa setiap pengarsip yang memegang *Pustaka Kabut* wajib memikul tanggung jawab moral untuk menjaga keberlanjutan ingatan rakyat Bawah-Batavia dari pemusnahan."
 
@@ -31,7 +31,7 @@ Namun, sebelum rasa lega itu mereda, guncangan keras mendadak menghantam dinding
 
 *BOOOOOOOOOOM!*
 
-Semburan gelombang panas meriam *Incinerator-Pulse* merobohkan pelat timbal pintu palka! Asap hitam berbau belerang membumbung tinggi, menyemburkan percikan api plasma yang meremukkan rak-rak perkakas Kuno!
+Semburan gelombang panas meriam *Incinerator-Pulse* merobohkan pelat timbal pintu palka! Asap hitam berbau belerang membumbung tinggi, menyemburkan percikan api plasma yang meremukkan rak-rak perkakas kuno!
 
 Empat prajurit penilai Lupa Corp berjas kelabu dan dua komando zirah berat menerobos masuk dengan mengacungkan senjata pelontar kabel api!
 
@@ -59,7 +59,7 @@ Tanpa memberi kesempatan pada prajurit Lupa Corp untuk mengisi ulang amunisi api
 
 Gelombang kejutan Tinta Aetheric menyambar kabel-kabel kompresor zirah prajurit Lupa Corp, memicu hubungan pendek yang memadamkan meriam *Incinerator-Pulse* dan mengunci pintu palka baja musuh secara permanen!
 
-Komandan Lupa Corp terbelalak kaget di balik topengnya. "Bagaimana mungkin sirkuit api kita dilumpuhkan oleh tinta Kuno?!"
+Komandan Lupa Corp terbelalak kaget di balik topengnya. "Bagaimana mungkin sirkuit api kita dilumpuhkan oleh tinta kuno?!"
 
 "Ingatan Bawah-Batavia tidak bisa dibakar oleh siapa pun!" pangkas Baskara dingin seraya menarik lengan Tandani.
 

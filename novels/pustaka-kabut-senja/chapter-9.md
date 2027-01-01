@@ -5,7 +5,7 @@ chapter: 9
 
 Malam berlalu tanpa henti, dan ketika fajar pertama merembes melalui celah-celah dinding timbal ceruk persembunyian Sektor 4, Baskara Aji masih duduk di tempat yang sama. Jasad Pak Marto telah dibaringkan di peraduan sederhana, dijaga bergiliran oleh para teknisi tua yang dulu bekerja bersamanya. Lilin-lilin perunggu menyala di kaki peraduan itu, dan di atasnya, sehelai kain putih menutupi dada teknisi tua yang telah menyerahkan nyawanya di Ruang Restorasi.
 
-Setelah prosesi penghormatan terakhir selesai dan para warga kembali ke ceruk-ceruk mereka, Baskara dan Tandani duduk di meja besi persembunyian. Di atas meja itu terbentang seluruh dokumen yang berhasil mereka selamatkan dari kobaran api: manifest sitaan yang digenggam Pak Marto, berkas-berkas berkop Lupa Corp yang ditemukan di lorong, dan gulungan naskah kunci yang diambil dari Ruang Restorasi sebelum gedung runtuh. Tandani memindai setiap lembar dengan kacamata pemindainya, menyusun potongan-potongan informasi di layar tablet Kuno yang menyala redup di tengah meja.
+Setelah prosesi penghormatan terakhir selesai dan para warga kembali ke ceruk-ceruk mereka, Baskara dan Tandani duduk di meja besi persembunyian. Di atas meja itu terbentang seluruh dokumen yang berhasil mereka selamatkan dari kobaran api: manifest sitaan dari gudang Lorong Tembakau, berkas-berkas berkop Lupa Corp yang ditemukan di lorong, dan gulungan naskah kunci yang diambil dari Ruang Restorasi sebelum gedung runtuh. Tandani memindai setiap lembar dengan kacamata pemindainya, menyusun potongan-potongan informasi di layar tablet kuno yang menyala redup di tengah meja.
 
 Baskara mengamati dokumen-dokumen itu tanpa banyak bicara. Jemarinya masih membekas jelaga, dan di balik setiap lembar yang ia buka, ia melihat wajah Pak Marto. Tangan teknisi tua itu yang tiga puluh tahun menjaga pipa-pipa kota, tangan yang kemarin memegang bahunya dan berkata "hati-hati, Nak".
 
@@ -49,7 +49,7 @@ Baskara dan Tandani bertukar pandang. Ranggawuni mengangkat kerisnya, melukiskan
 
 "Berarti penyusupan ke Server Utama harus dilakukan langsung oleh seseorang yang membawa *Pustaka Kabut*," simpul Baskara.
 
-"Benar," sahut Ranggawuni. "Hanya Tinta Aetheric asli dari kitab ini yang bisa meretas segel Kuno stempel utama. Namun perjalanan menembus dua belas pos penjaga akan menguras penglihatan mata kananmu hingga batasnya, Baskara. Kau harus bersiap membayar harga itu."
+"Benar," sahut Ranggawuni. "Hanya Tinta Aetheric asli dari kitab ini yang bisa meretas segel kuno stempel utama. Namun perjalanan menembus dua belas pos penjaga akan menguras penglihatan mata kananmu hingga batasnya, Baskara. Kau harus bersiap membayar harga itu."
 
 "Aku sudah membayar harganya," jawab Baskara pelan. "Malam di Ruang Restorasi sudah menagih apa pun yang seharusnya kutakutkan."
 

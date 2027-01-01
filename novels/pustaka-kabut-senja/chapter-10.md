@@ -17,7 +17,7 @@ Tandani menurunkan lensa pemindainya, menggeser pandangan ke arah koridor di bel
 
 Di ujung laboratorium, berdiri sebuah brankas tembaga besar berlapis pelat timbal kedap sinyal. Di dalamnya, menurut blueprint yang mereka selamatkan, tersimpan cetakan kunci sirkuit utama—komponen yang terhubung langsung dengan mesin stempel di Server Utama. Brankas itu tampak seperti kubus perunggu yang tidak berkilau, dingin dan berat, duduk di atas lantai beton seolah telah ada di sana sejak gedung ini dibangun.
 
-"Brankas itu dijaga sistem pengunci Kuno tiga lapis," bisik Tandani seraya menunjuk lima lampu indikator merah di permukaan brankas. "Sinyal radar dan sensor termalnya tidak bisa ditembus alat peretas biasa. Hanya Tinta Aetheric asli yang bisa menetralkannya tanpa memicu alarm."
+"Brankas itu dijaga sistem pengunci kuno tiga lapis," bisik Tandani seraya menunjuk tiga lampu indikator merah di permukaan brankas. "Sinyal radar dan sensor termalnya tidak bisa ditembus alat peretas biasa. Hanya Tinta Aetheric asli yang bisa menetralkannya tanpa memicu alarm."
 
 Baskara mengangguk, mengeluarkan *Pena Perunggu Sangha* dari sabuknya dan kitab *Pustaka Kabut* dari tas kulitnya. Ia melukiskan garis tinta keemasan di udara, merasakan denyut *Aetheric Harmonizer* menyelaraskan aliran tinta dengan napasnya. Garis itu menggantung di udara selama sekejap—lebih stabil dari kemarin, meski masih belum sepenuhnya mantap.
 
@@ -35,7 +35,7 @@ Lampu indikator pertama berubah merah menjadi hijau. Garis tinta merembes menemb
 
 *CLICK! CLICK! CLICK! CLICK!*
 
-Empat lampu indikator sisanya berubah hijau berurutan. Pintu brankas tembaga berderak terbuka, memperlihatkan sebuah cetakan kunci sirkuit berlapis tembaga emas murni—kunci utama yang menghubungkan seluruh jaringan cetak Lupa Corp. Di atas permukaannya, garis-garis sirkuit halus berkilau seperti urat daun yang dipahat dengan presisi yang tidak manusiawi.
+Dua lampu indikator sisanya berubah hijau berurutan. Pintu brankas tembaga berderak terbuka, memperlihatkan sebuah cetakan kunci sirkuit berlapis tembaga emas murni—kunci utama yang menghubungkan seluruh jaringan cetak Lupa Corp. Di atas permukaannya, garis-garis sirkuit halus berkilau seperti urat daun yang dipahat dengan presisi yang tidak manusiawi.
 
 "Berhasil, Baskara!" bisik Tandani seraya memasukkan cetakan kunci itu ke dalam tas kedap sinyalnya. "Ini dia. Kunci menuju Server Utama."
 
@@ -101,4 +101,4 @@ Baskara menggenggam lembaran itu erat, menyimpannya kembali di balik celemek kul
 
 "Maka sekarang giliranmu yang menjaganya," jawab Tandani. "Dan kali ini, kau tidak menjaganya sendirian."
 
-Tandani tidak menjawab, hanya meletakkan tangannya di bahu Baskara. Di kejauhan, sirine Lupa Corp menderu memecah malam Kotatua, namun dua pengarsip perlawanan itu telah melangkah menembus lorong gelap Bawah-Batavia dengan kunci kemenangan di tangan mereka. Di atas permukaan, hujan gerimis masih membasahi atap-atap Kotatua, dan di dalam lorong-lorong Bawah-Batavia, obor-obor kecil menyala di ceruk-ceruk yang tidak akan pernah padam.
+Tandani meletakkan tangannya di bahu Baskara. Di kejauhan, sirine Lupa Corp menderu memecah malam Kotatua, namun dua pengarsip perlawanan itu telah melangkah menembus lorong gelap Bawah-Batavia dengan kunci kemenangan di tangan mereka. Di atas permukaan, hujan gerimis masih membasahi atap-atap Kotatua, dan di dalam lorong-lorong Bawah-Batavia, obor-obor kecil menyala di ceruk-ceruk yang tidak akan pernah padam.

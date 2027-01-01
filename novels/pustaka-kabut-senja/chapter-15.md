@@ -23,9 +23,9 @@ Di samping mereka, Tandani menutup tabletnya, tersenyum. "Kalau begitu, mari kit
 
 ---
 
-Di pelataran depan Pustaka Kabut Senja, Baskara mengumpulkan seluruh warga yang membantu pembangunan. Tandani berdiri di sampingnya dengan tablet Kuno di tangannya, dan di udara, wujud transparan Ranggawuni melayang dengan keris tinta yang kini menyala redup namun tenang.
+Di pelataran depan Pustaka Kabut Senja, Baskara mengumpulkan seluruh warga yang membantu pembangunan. Tandani berdiri di sampingnya dengan tablet kuno di tangannya, dan di udara, wujud transparan Ranggawuni melayang dengan keris tinta yang kini menyala redup namun tenang.
 
-"Warga Kotatua," kata Baskara dengan suara yang jernih, "tiga minggu lalu, kita kehilangan Gedung Pustaka Tua. Kita kehilangan Pak Marto. Kita kehilangan ribuan dokumen yang tidak bisa diganti. Tapi kita tidak kehilangan hal yang paling penting: ingatan."
+"Warga Kotatua," kata Baskara dengan suara yang jernih, "sebulan lalu, kita kehilangan Gedung Pustaka Tua. Kita kehilangan Pak Marto. Kita kehilangan ribuan dokumen yang tidak bisa diganti. Tapi kita tidak kehilangan hal yang paling penting: ingatan."
 
 Ia berhenti sejenak, menatap kerumunan itu satu per satu—wajah-wajah yang ia kenal dari lorong-lorong terowongan, dari ceruk-ceruk Sektor 4, dari malam-malam ketika mereka membawa lampu perunggu ke peraduan Pak Marto. "Pak Marto pernah bilang, arsip bisa diganti, nyawa tidak. Malam ini aku ingin menambahkan satu hal: selama kita mengingat, tidak ada yang benar-benar diganti dan tidak ada yang benar-benar hilang."
 
@@ -33,7 +33,7 @@ Baskara membuka kitab *Pustaka Kabut* di hadapan kerumunan. Pendaran keemasan me
 
 "Sejak hari ini, Pustaka Kabut Senja tidak hanya menyimpan kertas," lanjut Baskara. "Kita juga menyimpan ingatan. Setiap warga yang ingin menceritakan sejarah keluarganya, lagu daerahnya, atau nama-nama tetangganya yang pernah dihapus dari catatan resmi, silakan datang ke sini. Tandani dan para pengarsip muda akan menuliskannya dengan Tinta Aetheric, dan ingatan itu akan dijaga selama-lamanya."
 
-"Kami juga menyimpan sesuatu yang lain," sambung Tandani, melangkah maju dengan tablet Kuno di tangannya. "Manifest sitaan yang diselamatkan Pak Marto—daftar 'warga tanpa sejarah' yang disusun Lupa Corp. Kami sudah mulai mencocokkannya dengan catatan-catatan yang terselamatkan. Satu per satu, nama-nama itu akan kami pulihkan, sampai tidak ada satu pun yang tersisa di daftar itu."
+"Kami juga menyimpan sesuatu yang lain," sambung Tandani, melangkah maju dengan tablet kuno di tangannya. "Manifest sitaan dari gudang Lorong Tembakau—daftar 'warga tanpa sejarah' yang disusun Lupa Corp. Kami sudah mulai mencocokkannya dengan catatan-catatan yang terselamatkan. Satu per satu, nama-nama itu akan kami pulihkan, sampai tidak ada satu pun yang tersisa di daftar itu."
 
 Sorak-sorai membahana di pelataran. Seorang teknisi tua mengangkat lampu perunggunya tinggi-tinggi, dan di belakangnya, lampu-lampu lain ikut terangkat, membentuk lautan cahaya yang bergetar di bawah langit senja.
 
@@ -59,7 +59,7 @@ Tandani melangkah mendekat, menyodorkan dua cangkir teh melati hangat. "Bagaiman
 
 Baskara menerima cangkir itu, membiarkan uapnya membasahi wajahnya. Di pelipis kanannya, di balik kain yang menutup matanya, tidak ada lagi kabut—hanya keheningan yang tenang. "Sepuluh tahun aku mencari jawaban atas kebakaran yang mengambil ibuku. Aku pikir jawabannya ada di arsip, di dokumen, di catatan yang tersisa. Ternyata jawabannya ada di sini—di orang-orang yang memilih untuk tetap mengingat."
 
-Baskara menerima cangkir teh itu, menatap gedung baru yang berdiri kokoh di bawah langit senja. "Sepuluh tahun lalu, aku menyalahkan diriku sendiri karena tidak bisa menyelamatkan arsip ibuku. Aku pikir jika aku menyimpan semuanya sendirian, tidak ada lagi yang akan terbakar. Tapi sekarang aku tahu—aku tidak pernah sendirian. Ibu, Pak Marto, kau, para warga... kita semua menjaga ingatan ini bersama."
+Baskara menatap gedung baru yang berdiri kokoh di bawah langit senja. "Sepuluh tahun lalu, aku menyalahkan diriku sendiri karena tidak bisa menyelamatkan arsip ibuku. Aku pikir jika aku menyimpan semuanya sendirian, tidak ada lagi yang akan terbakar. Tapi sekarang aku tahu—aku tidak pernah sendirian. Ibu, Pak Marto, kau, para warga... kita semua menjaga ingatan ini bersama."
 
 "Pak Marto pernah bilang, arsip bisa diganti, nyawa tidak," kata Tandani pelan. "Tapi aku pikir ia salah tentang satu hal. Ada yang tidak bisa diganti dan tidak bisa mati: orang-orang yang kita ingat. Dan selama kita mengingat Pak Marto, ia tidak pernah benar-benar pergi."
 
@@ -77,11 +77,11 @@ Baskara melangkah keluar dari altar, berdiri di ambang pintu Pustaka Kabut Senja
 
 "Besok kita mulai mendata cerita warga sektor satu sampai lima," kata Tandani seraya membuka tabletnya. "Kau siap, Penjaga Pustaka?"
 
-Baskara menatap langit senja Kotatua yang mulai memerah, merasakan *Pustaka Kabut* berdetak tenang di dadanya. Sepuluh tahun lalu, seorang pemulih naskah muda kehilangan ibunya dalam kobaran api. Malam ini, api itu telah berubah menjadi cahaya—cahaya yang akan menjaga ingatan ribuan warga selama bertahun-tahun mendatang.
+Baskara menatap langit senja Kotatua yang mulai memerah, merasakan kehangatan *Pustaka Kabut* dari altar di belakangnya. Sepuluh tahun lalu, seorang pemulih naskah muda kehilangan ibunya dalam kobaran api. Malam ini, api itu telah berubah menjadi cahaya—cahaya yang akan menjaga ingatan ribuan warga selama bertahun-tahun mendatang.
 
 "Aku siap," jawab Baskara dengan senyuman yang tenang dan mantap. "Kita mulai besok pagi."
 
-Tandani menutup tabletnya, menatap Baskara. "Kau tahu, tiga minggu lalu aku hanya seorang teknisi yang menyelamatkan kabel-kabel dari kobaran api. Sekarang aku ikut membangun rumah ingatan kota. Kalau ada yang bertanya, aku akan bilang aku hanya menolong seorang pemulih naskah yang menemukan kitab tua."
+Tandani menutup tabletnya, menatap Baskara. "Kau tahu, sebulan lalu aku hanya seorang peneliti arsip yang menyelamatkan dokumen dari kobaran api. Sekarang aku ikut membangun rumah ingatan kota. Kalau ada yang bertanya, aku akan bilang aku hanya menolong seorang pemulih naskah yang menemukan kitab tua."
 
 "Dan kitab tua itu," jawab Baskara, "menemukan seluruh kotanya."
 

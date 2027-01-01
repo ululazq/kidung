@@ -19,7 +19,7 @@ Sebuah semburan gelombang plasma dari meriam *Incinerator-Pulse* menghantam pint
 
 "Serahkan *Pustaka Kabut* itu, Baskara!" raung komandan pasukan Lupa Corp dari balik topeng pemindainya! "Arsip tua itu milik Lupa Corp!"
 
-Tanpa berpikir panjang, Baskara mencabut Pena Perunggu Sangha dari saku celemeknya. Ia memoleskan sisa Tinta Aetheric ke pelat baja palka lantai, lalu menarik garis sirkuit melengkung di udara dengan ketelitian tinggi!
+Tanpa berpikir panjang, Baskara mencabut pena perunggu biasa dari saku celemeknya. Ia memoleskan sisa Tinta Aetheric ke pelat baja palka lantai, lalu menarik garis sirkuit melengkung di udara dengan ketelitian tinggi!
 
 "Aetheric Ink Projection!" jerit Baskara!
 
@@ -67,7 +67,7 @@ Sirkuit katup uap terbuka lebar!
 
 Semburan uap panas bertekanan tinggi menyembur hebat dari pipa tembaga, membungkus seluruh lorong terowongan dengan asap tebal yang panas! Dua drone pemindai Lupa Corp yang melayang masuk seketika kehilangan arah, berputar liar sebelum menghantam dinding batu dan meledak hancur!
 
-Baskara melangkah maju di tengah kepulan asap uap. Ia menggoreskan Pena Perunggu Sangha ke pelat pintu gerbang penyekat Sektor 4, melukiskan simpul sirkuit pengunci ganda.
+Baskara melangkah maju di tengah kepulan asap uap. Ia menggoreskan pena perunggunya ke pelat pintu gerbang penyekat Sektor 4, melukiskan simpul sirkuit pengunci ganda.
 
 "Aetheric Binding!" raung Baskara!
 
