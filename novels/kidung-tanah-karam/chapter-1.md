@@ -55,7 +55,7 @@ Sekar berjongkok di sisi kasur. Papan di bawah lututnya dingin dan sedikit melen
 
 "Kamu nggak pandai bohong. Ibumu juga nggak."
 
-Air merembes ke sela-sela papan lantai di dekat dinding utara, tempat kayunya sudah lama menyerah. Sekar melihatnya naik, satu senti setiap beberapa menit, tanpa suara sama sekali. Yang bersuara justru dinding luar, tempat air menampar tiang dengan irama yang sudah delapan tahun ini dia dengar setiap malam.
+Air merembes ke sela-sela papan lantai di dekat dinding utara, tempat kayunya sudah lama menyerah. Sekar melihatnya naik, satu senti setiap beberapa menit, tanpa suara sama sekali. Yang bersuara justru dinding luar, tempat air menampar tiang dengan irama yang sudah sebelas tahun ini dia dengar setiap malam.
 
 "Sekar."
 
@@ -81,7 +81,7 @@ Air merembes ke sela-sela papan lantai di dekat dinding utara, tempat kayunya su
 
 Air sudah sampai ke tepi papan lantai. Sekar melihat garis hitamnya merambat masuk, menggelapkan kayu selebar telapak tangan, lalu selebar dua telapak.
 
-"Nyai punya sembilan tahun untuk ngajarin aku," katanya. "Sembilan tahun sejak Rob Besar. Nyai ngajarin dua belas."
+"Nyai punya sebelas tahun untuk ngajarin aku," katanya. "Sebelas tahun sejak Rob Besar. Nyai ngajarin dua belas."
 
 "Iya."
 
@@ -93,7 +93,7 @@ Sekar tertawa satu kali, pendek, tanpa ada yang lucu di dalamnya. "Aku marah."
 
 "Kelihatan dari dulu."
 
-"Nyai berdiri di situ." Dia menunjuk pintu dengan dagu, ke arah yang delapan tahun lalu bukan pintu melainkan tangga rumah yang sekarang sudah tidak ada. "Air setinggi dadaku. Ibu nyangkut di bawah tangga dan aku pegang rahang Nyai dan aku buka paksa mulut Nyai. Aku teriak *nyanyi*. Aku ingat mulut Nyai terbuka. Aku ingat nggak ada apa-apa di dalamnya."
+"Nyai berdiri di situ." Dia menunjuk pintu dengan dagu, ke arah yang sebelas tahun lalu bukan pintu melainkan tangga rumah yang sekarang sudah tidak ada. "Air setinggi dadaku. Ibu nyangkut di bawah tangga dan aku pegang rahang Nyai dan aku buka paksa mulut Nyai. Aku teriak *nyanyi*. Aku ingat mulut Nyai terbuka. Aku ingat nggak ada apa-apa di dalamnya."
 
 Neneknya tidak memalingkan wajah. Itu yang paling sulit dimaafkan darinya, dulu dan sekarang: dia tidak pernah memalingkan wajah dan dia tidak pernah minta maaf.
 
@@ -119,7 +119,7 @@ Bait pertama merambat keluar dari papan lantai dan Sekar merasakan tekanan di be
 
 Bukan surut. Berhenti. Permukaannya membentuk garis lurus tiga jari di bawah tepi papan lantai dan di garis itu air berdiri seperti ada dinding kaca yang tidak kelihatan, sementara di luar dinding langgar rob terus naik dan terus menampar tiang. Riaknya berlanjut sampai batas itu, lalu tidak.
 
-Bait keempat menutup lingkarannya. Sekar menahan nada terakhir selama tiga hitungan seperti yang diajarkan padanya di ruangan ini juga, sembilan tahun lalu, dengan telapak tangan neneknya menekan tulang dadanya supaya dia tahu dari mana bunyi itu harus keluar.
+Bait keempat menutup lingkarannya. Sekar menahan nada terakhir selama tiga hitungan seperti yang diajarkan padanya di ruangan ini juga, sebelas tahun lalu, dengan telapak tangan neneknya menekan tulang dadanya supaya dia tahu dari mana bunyi itu harus keluar.
 
 Lalu selesai.
 

@@ -5,7 +5,7 @@ chapter: 19
 
 Galah itu masih berdiri di tengah lumpur. Warsono menancapkannya enam hari lalu, tegak seperti orang yang menunggu panggilan yang sudah batal, dan tidak ada satu orang pun yang mencabutnya sejak itu. Sekar berhenti di depannya pagi ini dan tidak mencabutnya juga. Mencabutnya berarti mengakui bahwa pencarian sudah selesai, dan dia belum tahu apa yang akan dia akui.
 
-Perahu Lek Parjo datang dari arah tambatan, pelan, dan berhenti di papan itu tanpa dayungnya menyentuh apa-apa. Sekar tidak menoleh. Dia mengenal bunyi itu sejak Hari 20, sejak tali di pinggangnya dipegang orang lain dan ditarik pada angka empat puluh tanpa menunggu, dan sejak itu Lek Parjo tidak pernah bertanya ke mana dia minta diantar.
+Perahu Lek Parjo datang dari arah tambatan, pelan, dan berhenti di papan itu tanpa dayungnya menyentuh apa-apa. Sekar tidak menoleh. Dia mengenal bunyi itu sejak seminggu lalu, sejak tali di pinggangnya dipegang orang lain dan ditarik pada angka empat puluh tanpa menunggu, dan sejak itu Lek Parjo tidak pernah bertanya ke mana dia minta diantar.
 
 "Mbak," katanya, dari perahu.
 
@@ -23,9 +23,9 @@ Perahu Lek Parjo datang dari arah tambatan, pelan, dan berhenti di papan itu tan
 
 Dia tidak bertanya kenapa Sekar masih datang ke tempat yang tidak mengembalikan apa pun. Lek Parjo tidak pernah bertanya dua kali — dia pernah memegang tali yang menahan Sekar di atas Segara Sepi, menariknya pada hitungan keempat puluh tanpa menunggu, dan mengembalikannya utuh ke papan ini. Sejak itu dia mengantar ke mana pun Sekar minta, dan tidak pernah menanyakan apa yang Sekar dapat.
 
-Air di jebolan rendah dan tenang. Tidak ada yang datang kemarin. Tidak ada yang datang pagi ini. Delapan hari deret ketiga menyeret di sini sejak Minggu itu, lalu berhenti tanpa keputusan, dan lumpur sudah mulai menutup jejak kaki mereka. Galah-galah yang tersisa berdiri sendiri-sendiri di antara batu bata yang diikat tali, dan di ujung talinya tidak ada orang.
+Air di jebolan rendah dan tenang. Tidak ada yang datang kemarin. Tidak ada yang datang pagi ini. Delapan hari deret ketiga menyeret di sini sejak Jumat itu, lalu berhenti tanpa keputusan, dan lumpur sudah mulai menutup jejak kaki mereka. Galah-galah yang tersisa berdiri sendiri-sendiri di antara batu bata yang diikat tali, dan di ujung talinya tidak ada orang.
 
-Sekar duduk di papan yang sama tempat dia duduk Hari 21, dan menghitung dengan jempol di ruas jari, seperti semua hitungannya sekarang. Enam. Lampor Wengi, yang mulutnya masih dibagi dengan Tegar yang sudah tidak ada di pesisir ini. Tanggul Wangi. Rara Tanjung. Segara Wuta. Bandhung Lumpur. Panjang Ilang. Enam dari dua belas, dan salah satunya — Rara Tanjung — adalah satu-satunya barang di seluruh naskah yang belum ada di bawah sana.
+Sekar duduk di papan yang sama tempat dia duduk enam hari lalu, dan menghitung dengan jempol di ruas jari, seperti semua hitungannya sekarang. Enam. Lampor Wengi, yang mulutnya masih dibagi dengan Tegar yang sudah tidak ada di pesisir ini. Tanggul Wangi. Rara Tanjung. Segara Wuta. Bandhung Lumpur. Panjang Ilang. Enam dari dua belas, dan salah satunya — Rara Tanjung — adalah satu-satunya barang di seluruh naskah yang belum ada di bawah sana.
 
 Dia menyebutnya sekali, pelan, ke arah air, cuma untuk merasakan bentuknya di mulut. Rara Tanjung, untuk menidurkan yang mati yang belum dikidungkan. Buat Yatmi dan Sarju. Buat ibunya — tidak, bukan buat Wulansih; Wulansih belum mati dalam arti yang bisa ditidurkan, Wulansih menyanyi pada tarikan napas di bawah papan tempat Sekar tidur dua meter di atasnya, dan sejak dua malam lalu Sekar tidak bisa memejamkan mata tanpa mendengar ke arah mana napas itu pergi. Rara Tanjung butuh jasad di depannya. Jasad Yatmi dan Sarju sudah tidak nyangkut — Lek Parjo bilang arusnya berbalik dua kali sejak Kamis itu, jadi kalau pun masih ada, sekarang mereka sudah lewat ke tempat yang tidak punya nama. Kidung yang tidak bisa dipakai karena badannya tidak ada. Kidung yang tidak bisa dipakai karena dibawa pergi arus. Dua-duanya, dan dua-duanya berdiri di sini bersamanya di bawah matahari yang sama.
 
@@ -63,7 +63,7 @@ Sekar menunggu. Marno tidak menunggu — dia yang mulai:
 
 "Ki Danu."
 
-"Bulan delapan belas." Marno mengatakannya seperti orang menyebutkan harga yang sudah lama tidak berubah. "Pasang purnama. Tanggal yang sama sebelas tahun lalu, waktu isterinya nggak balik."
+"Tanggal delapan belas Agustus." Marno mengatakannya seperti orang menyebutkan harga yang sudah lama tidak berubah. "Pasang purnama. Tanggal yang sama sebelas tahun lalu, waktu isterinya nggak balik."
 
 "Dia nggak pernah bilang ke siapa-siapa."
 

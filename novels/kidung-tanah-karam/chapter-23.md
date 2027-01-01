@@ -58,7 +58,7 @@ Aku di sini."
 
 Dia menyanyikannya sekali, rendah, di para-para itu — dan mendengarkan. Tidak ada yang bergerak di air di bawahnya. Tidak ada tarikan, tidak ada jawaban, tidak ada kolong yang berbunyi — dan dia tidak tahu apakah itu karena arsipnya masih tersedak, atau karena yang di bawah sana tidak bisa memegang apa yang belum pernah ada. Lalu dia memeriksa mulutnya, seperti orang memeriksa barang yang baru diselamatkan, dan semua katanya masih ada. Tidak ada satu pun yang pindah.
 
-Dia mengingat perempuan pencuci piring di kamp, lagu yang dipelajarinya dari pengeras suara — sembilan lagu kerja mati karena direkam, lagu dari radio itu keluar utuh. Yang bisa direbut hanya lagu yang pernah hidup di mulut orang. Lagu yang lahir di pita tidak bisa dibunuh oleh pita.
+Dia mengingat perempuan pencuci piring di warung Pasar Uwur, lagu yang dipelajarinya dari pengeras suara — sembilan lagu kerja mati karena direkam, lagu dari radio itu keluar utuh. Yang bisa direbut hanya lagu yang pernah hidup di mulut orang. Lagu yang lahir di pita tidak bisa dibunuh oleh pita.
 
 Kidung ini lahir di sini, malam ini — belum pernah hidup di mulut siapa pun. Yang di bawah sana mengumpulkan yang pernah hidup; untuk yang belum pernah ada, tidak ada tempat. Dia menuliskannya, supaya lahirnya di kertas, bukan di mulut — sama seperti lagu radio yang lahir di pita.
 
@@ -146,7 +146,7 @@ Sekar duduk di perahu Lek Parjo dengan Serat di pangkuannya, dan Lek Parjo menda
 
 ---
 
-Dia tidak membuka Serat di perahu. Dia membukanya malam itu, di langgar, dengan air setinggi dada di lantai bawah dan tidak ada yang bernapas di kolong — dia membalik ke halaman terakhir, ke halaman yang tidak punya notasi, dan menatap satu kata bolpoin biru yang sudah dia tatap lima malam berturut-turut bertahun-tahun lalu.
+Dia tidak membuka Serat di perahu. Dia membukanya malam itu, di langgar, dengan air setinggi dada di lantai bawah dan tidak ada yang bernapas di kolong — dia membalik ke halaman terakhir, ke halaman yang tidak punya notasi, dan menatap satu kata bolpoin biru yang lima malam berturut-turut dia tatap waktu pertama membuka Serat.
 
 *gawe.*
 

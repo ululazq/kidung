@@ -93,7 +93,7 @@ Sekar merasakan sesuatu turun dari tenggorokannya ke perutnya, dingin, dan berhe
 
 "Iya. Nggak bagus sih. Tapi nadanya kena."
 
-Di kepala Sekar tidak ada satu angka pun yang berubah malam itu, dan itulah yang membuatnya harus memegang tiang terpal. Tujuh belas mulut di sisi timur, sudah genap sejak hari perahu terbalik. Tiga belas mulut satu laras di kamp ini, dibuat Tegar dalam dua hari. Naskah yang berisi empat puluh satu kidung, termasuk yang keempat puluh satu.
+Di kepala Sekar tidak ada satu angka pun yang berubah siang itu, dan itulah yang membuatnya harus memegang tiang terpal. Tujuh belas mulut di sisi timur, sudah genap sejak hari perahu terbalik. Tiga belas mulut satu laras di kamp ini, dibuat Tegar dalam dua hari. Naskah yang berisi empat puluh satu kidung, termasuk yang keempat puluh satu.
 
 Selama hampir empat minggu dia menghitung ketiganya seperti orang menghitung tiga tumpukan yang berjauhan.
 
@@ -109,7 +109,7 @@ Darmin menegakkan badannya. "Apa, Mbak."
 
 Sebelas orang tidak ada di situ dan tetap saja Sekar merasa sedang berbicara di depan sebelas orang.
 
-"Minggu kemarin Mbak nggak mau ngajarin kami yang buat nahan air," kata Darmin. Nadanya belum marah. Nadanya justru sabar, dan itu lebih buruk. "Waktu aku nanya, Mbak jawab nggak dikasih. Aku terima. Aku nggak nanya lagi sejak itu, tanya Bu Ngatiyem."
+"Hari Minggu kemarin Mbak nggak mau ngajarin kami yang buat nahan air," kata Darmin. Nadanya belum marah. Nadanya justru sabar, dan itu lebih buruk. "Waktu aku nanya, Mbak jawab nggak dikasih. Aku terima. Aku nggak nanya lagi sejak itu, tanya Bu Ngatiyem."
 
 "Betul."
 
@@ -153,7 +153,7 @@ Dia punya utang perahu yang tidak bernomor di catatan Lek Parjo, dan dia tidak p
 
 Lek Parjo menurunkannya di tiang tambatan Langgar Kandas menjelang magrib, waktu air baru mulai naik lagi dan langitnya jadi warna kaleng.
 
-"Deret ketiga berhenti nyeret pagi ini," katanya, tanpa ditanya. "Delapan hari. Arusnya sudah balik dua kali sejak Kamis itu, jadi kalaupun nyangkut, sekarang sudah nggak di situ."
+"Deret ketiga berhenti nyeret sesudah pagi ini," katanya, tanpa ditanya. "Delapan hari. Arusnya sudah balik dua kali sejak Kamis itu, jadi kalaupun nyangkut, sekarang sudah nggak di situ."
 
 "Siapa yang mutusin berhenti?"
 
@@ -227,7 +227,7 @@ Dia berjongkok dan meletakkan telapak tangannya di papan yang tengah.
 
 Dingin naik lewat kayu itu, dari bawah, jenis dingin yang tidak dimiliki lantai yang cuma kena rob.
 
-Sebelas tahun orang menyeret alur di sisi utara selama tujuh hari dan menaikkan dua puluh empat orang, dan lima belas gundukan tanpa huruf dibuat di punggung tanggul Stasiun 13 dalam satu minggu untuk orang-orang yang tidak pernah dinaikkan siapa pun. Nomor lima belas namanya Wulansih. Lima hari yang lalu Sekar mencarinya di antara empat belas suara basah di bawah Segara Sepi sampai dadanya memukul dari dalam, dan tidak ada.
+Sebelas tahun orang menyeret alur di sisi utara selama tujuh hari dan menaikkan sembilan belas orang, dan lima belas gundukan tanpa huruf dibuat di punggung tanggul Stasiun 13 dalam satu minggu untuk orang-orang yang tidak pernah dinaikkan siapa pun. Nomor lima belas namanya Wulansih. Lima hari yang lalu Sekar mencarinya di antara empat belas suara basah di bawah Segara Sepi sampai dadanya memukul dari dalam, dan tidak ada.
 
 Ibunya tidak pernah ikut keluar. Ibunya tidak pernah sampai ke laut. Sekar tidur di para-para dua meter di atas papan ini setiap malam sejak dia berumur sebelas tahun, dan mendengar sesuatu di kolong, dan menyebutnya air.
 

@@ -189,7 +189,7 @@ Dia mencoba lagi dan berhenti di satu lagi, dan pada percobaan ketiga dia menger
 
 "Napas dulu." Dia tidak mengendurkan talinya. "Nggak usah dua kali kerja. Sekali turun yang benar itu lebih murah daripada empat kali turun yang gagal."
 
-Sekar bernapas sampai lehernya berhenti berdenyut di telinganya, dan sementara dia bernapas dia memikirkan seorang perempuan tua di kios deret ketiga yang menghitung sebelas tahun di ruas jarinya dengan jempol, tanpa kertas, tanpa suara, tanpa satu pun tarikan napas yang dipakai untuk itu.
+Sekar bernapas sampai lehernya berhenti berdenyut di telinganya, dan sementara dia bernapas dia memikirkan seorang perempuan tua di kios deret ketiga yang menghitung sebelas kidung di ruas jarinya dengan jempol, tanpa kertas, tanpa suara, tanpa satu pun tarikan napas yang dipakai untuk itu.
 
 Dia mengangkat tangan kirinya dan meletakkan jempolnya di ruas paling bawah telunjuk.
 
@@ -197,7 +197,7 @@ Dia mengangkat tangan kirinya dan meletakkan jempolnya di ruas paling bawah telu
 
 Kali ini dia tidak menunggu dadanya. Dia memindahkan jempolnya satu ruas setiap kali satu kidung lewat, dan ruas jari tidak butuh udara.
 
-Satu. Empat kidungnya sendiri lewat lebih dulu, seperti tuan rumah yang membukakan pintu: Randhu Sumurup yang membunuh neneknya sampai kering, Talun Garing, Uwur Wengi, Kandhang Angin. Empat ruas.
+Satu. Empat kidungnya sendiri lewat lebih dulu, seperti tuan rumah yang membukakan pintu: Randhu Sumurup yang menahan air di ambang supaya neneknya mati kering, Talun Garing, Uwur Wengi, Kandhang Angin. Empat ruas.
 
 Lalu sebelas dengan suara kering. Lima belas.
 
@@ -219,13 +219,13 @@ Tidak ada.
 
 Bukan tersembunyi di antara yang lain, bukan lebih pelan. Tidak ada, dengan cara yang sama seperti tidak ada ikan di petak ini.
 
-Dan sambil menggantung di air hijau yang tidak punya dasar itu, Sekar akhirnya mendengar neneknya bicara untuk pertama kalinya sejak malam Hari 1.
+Dan sambil menggantung di air hijau yang tidak punya dasar itu, Sekar akhirnya mendengar neneknya bicara untuk pertama kalinya sejak malam neneknya mati.
 
 Sebelas dibelanjakan dan turun ke sini. Dua belas diajarkan lisan ke satu mulut yang bisa dia awasi. Delapan belas dibunuh supaya tidak pernah bisa turun ke mana pun. Sebelas tambah dua belas tambah delapan belas adalah empat puluh satu, dan empat puluh satu adalah jumlah halaman bernotasi di Serat Kidung Pasang, dan tidak ada satu pun yang tersisa tanpa diputuskan.
 
 Perempuan itu tidak pelit. Perempuan itu sedang melakukan pembukuan, sendirian, selama enam puluh tahun, melawan sesuatu yang tidak pernah dia sebutkan kepada siapa pun.
 
-Dan rekaman bukan kecelakaan yang menimpanya — rekaman adalah satu-satunya senjata yang pernah dia temukan, dan dia mati lima hari sebelum senjata itu sempat ditembakkan. Pita tidak pernah sampai; delapan belas itu mati di lantai langgar, tanpa pita, tanpa izin siapa pun, dan tidak pindah ke mana-mana. Kalau pita itu sampai, mereka justru akan ada di sini — seperti Lampor Wengi yang turun lewat rekaman. Yang menyelamatkan mereka bukan senjata neneknya. Kematian yang datang lima hari lebih dulu.
+Dan rekaman bukan kecelakaan yang menimpanya — rekaman adalah satu-satunya senjata yang pernah dia temukan, dan jadwalnya jatuh lima hari sesudah kematiannya. Ayu sampai sehari sesudah dia mati, tapi delapan belas itu tetap mati di lantai langgar, tanpa sempat direkam, tanpa izin siapa pun, dan tidak pindah ke mana-mana. Kalau jadwal itu sempat jalan, mereka justru akan ada di sini — seperti Lampor Wengi yang turun lewat rekaman. Yang menyelamatkan mereka bukan senjata neneknya. Kematian yang datang sebelum jadwalnya.
 
 Sekar memindahkan jempolnya kembali ke ruas pertama dan mendengarkan yang bukan kidung.
 

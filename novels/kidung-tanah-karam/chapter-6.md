@@ -69,7 +69,7 @@ Bahasanya tua. Bukan tua seperti tembang hajatan; tua seperti prasasti. Tapi ben
 
 Yang dia tidak kenal adalah objeknya.
 
-Sepuluh kidung yang tersisa di mulutnya berbicara kepada air. Yang ini tidak. Yang ini berbicara kepada tanah, dan menyuruh tanah itu ingat berapa tinggi dia dulu.
+Sembilan dari sepuluh kidung yang tersisa di mulutnya berbicara kepada air. Yang satu lagi, Kandhang Angin, berbicara kepada kayu — kepada kasau dan atap yang ditahannya. Yang ini tidak ke air, tidak ke kayu. Yang ini berbicara kepada tanah, dan menyuruh tanah itu ingat berapa tinggi dia dulu.
 
 "Tanda tanyanya kenapa?" tanya Sekar.
 
@@ -81,7 +81,7 @@ Sepuluh kidung yang tersisa di mulutnya berbicara kepada air. Yang ini tidak. Ya
 
 Nama itu masuk ke pendapa dan duduk di lantai kayu yang kering.
 
-"Ibumu nggak ada di antara yang seratus di Petak Nisan," kata Ki Danu. "Ibumu nggak ada di nisan kosong di tanggul, karena kamu dan mbahmu nggak pernah mau bikinkan. Ibumu ada di dalam lumpur di suatu tempat antara rumah kalian yang lama dan Segara Sepi, sebelas tahun, belum dikidungkan, belum tidur. Kamu tahu itu lebih baik dari aku."
+"Ibumu nggak ada di antara yang seratus di Petak Nisan," kata Ki Danu. "Nisannya ada di tanggul — nomor lima belas dari lima belas nisan kosong itu — tapi kamu tahu di bawah batu itu nggak ada apa-apa. Ibumu ada di dalam lumpur di suatu tempat antara rumah kalian yang lama dan Segara Sepi, sebelas tahun, belum dikidungkan, belum tidur. Kamu tahu itu lebih baik dari aku."
 
 "Bapak nggak tahu apa-apa soal ibu saya."
 

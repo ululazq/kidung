@@ -103,7 +103,7 @@ Air sudah sampai bantalan kedua waktu Sekar berlutut di sisi hulu gundukan yang 
 
 Kidung Weling Biyung tujuh bait. Neneknya mengajarkannya di musim kemarau waktu Sekar umur lima belas, di para-para, dua kali sehari selama sembilan hari, dan tidak pernah sekali pun menjelaskan untuk apa. Yang dia katakan cuma: *ini yang paling gampang dihafal dan paling susah dipakai.*
 
-Sekar mengerti kalimat itu sekarang, terlambat dua puluh dua hari.
+Sekar mengerti kalimat itu sekarang, terlambat dua puluh satu hari.
 
 Dia mulai pada tarikan napas keluar, seperti orang hidup, dan larasnya turun sejak bait pertama karena kidung ini memang tidak pernah naik. Tanah di bawah lututnya dingin walau matahari sudah tinggi. Rob menyentuh punggung tanggul di sisi kirinya dan berhenti di situ, tidak naik lagi, dan Sekar tahu itu bukan karena kidungnya — kidung ini tidak berbicara ke air sama sekali. Bait ketiga. Bait keempat. Di bait kelima garam mulai naik ke tenggorokannya dan dia meneruskan, karena berhenti di tengah berarti membuangnya tanpa dipakai.
 
@@ -157,7 +157,7 @@ Marno melihat ke tanah di antara mereka berdua, lalu ke gundukan yang keenam bel
 
 "Nggak ada, Mbak. Bukan saya nggak merhatiin. Saya berdiri di situ dari tadi." Dia mengetukkan sekopnya pelan ke tanah, satu kali, seperti orang memastikan lantai. "Yang saya denger cuma Mbak."
 
-Sekar mengangguk dan tidak menjelaskan, karena penjelasannya butuh saksi kedua dan sudah lima hari dia tahu tidak akan pernah ada saksi kedua sampai ada yang ikut turun ke bawah air bersamanya.
+Sekar mengangguk dan tidak menjelaskan, karena penjelasannya butuh saksi kedua dan sudah dua hari dia tahu tidak akan pernah ada saksi kedua sampai ada yang ikut turun ke bawah air bersamanya.
 
 Delapan jadi tujuh. Dia membiarkan angka itu lewat tanpa ditahan.
 
@@ -169,7 +169,7 @@ Dan yang kedua, yang cuma dia yang tahu: Weling Biyung sudah turun. Kidung yang 
 
 "Bapak nggak nanya kenapa aku nggak dapet namanya."
 
-"Nggak usah dinanyain." Marno menancapkan sekopnya dan bersandar padanya. "Saya sudah tiga bulan nggali. Saya tahu bentuk orang yang nggak dapet."
+"Nggak usah ditanyain." Marno menancapkan sekopnya dan bersandar padanya. "Saya sudah tiga bulan nggali. Saya tahu bentuk orang yang nggak dapet."
 
 Air menyentuh bantalan ketiga di bawah mereka, dan kali ini bunyinya lebih penuh, karena sudah ada bantalan di bawahnya yang basah.
 

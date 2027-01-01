@@ -29,25 +29,25 @@ Ayu berhenti melipat. "Masih di Jakarta," katanya. "Antre dipanggang dua tahun. 
 
 "Enggak." Ayu menatap perekam kuningan di atas meja. "Saya yang pegang suratnya. Saya nggak akan nyalain."
 
-Sekar duduk di kursi dekat pintu. "Saya bikin kidung," katanya.
+Sekar duduk di kursi dekat pintu. "Aku bikin kidung," katanya.
 
-Ayu menoleh. "Kamu bikin."
+Ayu menoleh. "Anda bikin."
 
 "Buat ibuku. Buat yang belum tidur. Dan nggak boleh direkam."
 
-Ayu memandangnya cukup lama, lalu memandang perekamnya. "Kalau direkam, dia turun," katanya pelan. "Kayak yang lain. Mesin nggak bisa megang laras yang salah — tapi jangan dicoba. Larasmu bukan salah. Larasmu cuma nggak dikenal."
+Ayu memandangnya cukup lama, lalu memandang perekamnya. "Kalau direkam, dia turun," katanya pelan. "Kayak yang lain. Mesin nggak bisa megang laras yang salah — tapi jangan dicoba. Laras Anda bukan salah. Laras Anda cuma tidak dikenal."
 
 "Enggak akan," kata Sekar. "Dia hidup di mulut. Cuma di situ."
 
 Ayu mengangguk. Dia tidak berkata apa-apa lagi tentang pita itu, dan Sekar tidak bertanya.
 
-Waktu Sekar sudah di pintu, Ayu berkata, "Kalau nanti kamu butuh mesin apa pun — jangan."
+Waktu Sekar sudah di pintu, Ayu berkata, "Kalau nanti Anda butuh mesin apa pun — jangan."
 
 Sekar menoleh. Ayu masih duduk di samping kopernya, dengan perekam kuningan di pangkuannya.
 
-"Nggak akan," kata Sekar. "Kamu juga."
+"Nggak akan," kata Sekar. "Mbak juga jangan."
 
-"Enggak," kata Ayu. "Saya udah berhenti."
+"Enggak," kata Ayu. "Saya sudah berhenti."
 
 Di tambatan, Lek Parjo sedang mengencangkan tali di tiang. "Warsono," kata Sekar. "Malam ini di langgar. Bisa?"
 
@@ -100,7 +100,7 @@ Sekar mengangguk, dan malam itu dia tidur di para-para dengan telapak tangan yan
 
 ---
 
-Air sudah naik ke anak tangga keempat waktu Tegar menepikan perahunya ke tiang Langgar Kandas. Perahu itu bukan perahunya — perahunya sudah lama dijual — tapi cara dia menahannya di tiang dengan telapak tangan tidak berubah.
+Senin pagi, air sudah naik ke anak tangga keempat waktu Tegar menepikan perahunya ke tiang Langgar Kandas. Perahu itu bukan perahunya — perahunya sudah lama dijual — tapi cara dia menahannya di tiang dengan telapak tangan tidak berubah.
 
 Sekar sedang duduk di tangga itu dengan Serat di pangkuannya.
 

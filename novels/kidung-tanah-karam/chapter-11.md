@@ -5,7 +5,7 @@ chapter: 11
 
 Kalimat yang sudah dia susun ulang enam kali tidak dia pakai.
 
-Sekar sampai di terpal biru pukul sembilan pagi, sesudah tukang perahu itu mengantarnya dengan dua lembar lima ribu yang pinggirnya sudah kering, dan yang duduk di terpal cuma Ngatiyem. Yang tiga sedang mengangkat karung ke deret depan. Terpalnya basah di satu sudut dan Ngatiyem duduk di sudut yang tidak basah dengan panci di pangkuannya, memisahkan beras dari kutunya dengan cara yang sama seperti perempuan di tenda ketiga sepuluh hari lalu.
+Sekar sampai di terpal biru pukul sembilan pagi, sesudah tukang perahu itu mengantarnya dengan dua lembar lima ribu yang pinggirnya sudah kering, dan yang duduk di terpal cuma Ngatiyem. Yang tiga sedang mengangkat karung ke deret depan. Terpalnya basah di satu sudut dan Ngatiyem duduk di sudut yang tidak basah dengan panci di pangkuannya, memisahkan beras dari kutunya dengan cara yang sama seperti perempuan di tenda ketiga dua hari lalu.
 
 Kalimat yang sudah disusun Sekar dimulai dengan *berhenti*.
 
@@ -175,7 +175,7 @@ Dia duduk di tepi ranjang.
 
 "Empat kilometer. Lebih." Ayu mengangkat wajahnya. "Kenapa Kamp Pindah Wetan?"
 
-"Karena yang di kamp direkam sama mesin yang Mbak pegang sendiri, hari Rabu, dari empat puluh meter, dan Mbak bilang Mbak nggak sadar sampai pakai headphone dua menit sesudahnya." Sekar menghitung di kepalanya untuk terakhir kali dan angkanya sudah tidak bisa diubah. "Hari Rabu itu hari kedua belas. Sekarang hari keenam belas."
+"Karena yang di kamp direkam sama mesin yang Mbak pegang sendiri, hari Sabtu, dari empat puluh meter, dan Mbak bilang Mbak nggak sadar sampai pakai headphone dua menit sesudahnya." Sekar menghitung di kepalanya untuk terakhir kali dan angkanya sudah tidak bisa diubah. "Hari Sabtu itu hari kedua belas. Sekarang hari keenam belas."
 
 Ayu melihat jam di pergelangan tangannya, lalu ke perekam kuningan di meja, lalu tidak ke mana-mana.
 
@@ -189,9 +189,9 @@ Ayu melihat jam di pergelangan tangannya, lalu ke perekam kuningan di meja, lalu
 
 Dua perempuan itu diam di kamar yang busanya sudah dilepas, dan kamar itu memantulkan setiap bunyi kecil dari warung di bawah — kursi digeser, gelas ditaruh, seseorang menawar harga tempe — karena tidak ada lagi yang meredamnya.
 
-"Pita hari Rabu itu masih di sini?" tanya Sekar.
+"Pita hari Sabtu itu masih di sini?" tanya Sekar.
 
-"Sudah dikirim." Ayu berkata itu ke lantai. "Jumat pagi. Bersama tujuh pita lain dan salinan formulirnya."
+"Sudah dikirim." Ayu berkata itu ke lantai. "Senin pagi. Bersama tujuh pita lain dan salinan formulirnya."
 
 "Tarik."
 
@@ -219,7 +219,7 @@ Dia naik ke para-para, duduk di papan, menarik napas dari perut seperti yang dia
 
 Bunyinya keluar. Utuh, di larasnya, persis seperti yang diajarkan neneknya waktu dia umur enam belas.
 
-Sekar menutup bait itu dan duduk diam, dan yang datang bukan lega, karena dia sudah menghitung siapa saja yang tidak sedang menyanyi di dekat api hari Rabu itu, dan hasilnya dua.
+Sekar menutup bait itu dan duduk diam, dan yang datang bukan lega, karena dia sudah menghitung siapa saja yang tidak sedang menyanyi di dekat api hari Sabtu itu, dan hasilnya dua.
 
 Dia dan Tegar.
 

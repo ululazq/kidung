@@ -171,11 +171,11 @@ Sekar tidak menjawab. Dia berdiri, dan lantai langgar miring seperti biasa, dan 
 
 "Ya."
 
-"Bapak Bapak masih hidup?"
+"Bapak Mbak masih hidup?"
 
 Ayu mengerjap. "Masih."
 
-"Kalau Bapak Mbak meninggal, terus tiga hari kemudian Mbak dengar dia nyanyi di kolong rumah Mbak — Mbak bakal bilang itu apa?"
+"Kalau bapaknya Mbak meninggal, terus tiga hari kemudian Mbak dengar dia nyanyi di kolong rumah Mbak — Mbak bakal bilang itu apa?"
 
 "Saya akan bilang saya sedang berduka dan otak manusia melakukan hal-hal seperti itu."
 

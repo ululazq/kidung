@@ -39,7 +39,7 @@ Sekar merasakan papan di bawah kakinya dengan cara yang baru.
 
 Dia benar.
 
-Sekar mencari lubang di kalimat itu dengan cara yang dia pakai untuk mencari lubang di notasi, baris demi baris, dan tidak menemukannya. Empat mulut kamp sudah menyetorkan Lampor Wengi ke bawah pada Hari 16 pukul setengah dua belas. Yang tersetor kidungnya, bukan mulutnya. Sebelas mulut baru tidak menambah satu baris pun ke daftar di bawah papan.
+Sekar mencari lubang di kalimat itu dengan cara yang dia pakai untuk mencari lubang di notasi, baris demi baris, dan tidak menemukannya. Empat mulut kamp sudah menyetorkan Lampor Wengi ke bawah tiga hari lalu pukul setengah dua belas. Yang tersetor kidungnya, bukan mulutnya. Sebelas mulut baru tidak menambah satu baris pun ke daftar di bawah papan.
 
 Dan justru karena dia benar, hal yang sebenarnya jadi kelihatan.
 
@@ -119,7 +119,7 @@ Dia mencoba menyusunnya jadi dua kolom, pergi dan tinggal, cara orang menimbang.
 
 Kalau dia pergi: bus jam tujuh, tiga jam, Neo-Batavia sebelum gelap. Tegar sampai. Tiga belas mulut ditinggal tanpa siapa-siapa yang tahu untuk apa mereka dipakai, empat kilometer dari orang yang tahu persis untuk apa. Tanggal delapan belas datang tanpa satu orang pun di pesisir ini yang mengerti apa yang sedang dinaikkan.
 
-Kalau dia tinggal: Tegar pergi sendiri, dan Lampor Wengi tinggal di satu mulut, dan mulut itu miliknya, dan dia sudah membuktikan pada Hari 17 bahwa mulutnya bisa diam sampai orang mati.
+Kalau dia tinggal: Tegar pergi sendiri, dan Lampor Wengi tinggal di satu mulut, dan mulut itu miliknya, dan dia sudah membuktikan dua hari lalu bahwa mulutnya bisa diam sampai orang mati.
 
 Tidak ada kolom yang lebih pendek. Yang ada cuma satu kolom yang dia sanggup tanggung dan satu lagi yang tidak, dan sesudah tiga jam berbaring dia mengaku pada dirinya bahwa dia sudah tahu yang mana sejak Tegar menyebut jam empat.
 

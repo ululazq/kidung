@@ -97,13 +97,13 @@ Bu Rukmi mencabut sesuatu dari sela giginya dengan ujung kuku. Giginya merah dar
 
 Sekar duduk lebih tegak. "Bu Rukmi ada di situ?"
 
-"Aku umur dua belas dan aku pegangin ember." Ludahan lagi. "Sesudahnya orang kota itu putar pitanya buat kami. Ada suaranya Mbah Warsiti di situ, jelas, bagus. Cuma suara. Nggak ada apa-apa di belakangnya. Angin nggak dengar."
+"Aku umur empat belas dan aku pegangin ember." Ludahan lagi. "Sesudahnya orang kota itu putar pitanya buat kami. Ada suaranya Mbah Warsiti di situ, jelas, bagus. Cuma suara. Nggak ada apa-apa di belakangnya. Angin nggak dengar."
 
 "Itu cerita."
 
 "Iya."
 
-"Bu Rukmi umur dua belas."
+"Bu Rukmi umur empat belas."
 
 "Iya." Perempuan tua itu tidak tersinggung sama sekali, dan itu justru lebih buruk. "Terserah kamu percaya apa nggak. Aku cuma jualan ikan. Tapi kalau nanti ada orang datang bawa alat dan bawa uang, kamu ingat aku pernah cerita, dan kamu ingat aku nggak minta apa-apa waktu cerita."
 

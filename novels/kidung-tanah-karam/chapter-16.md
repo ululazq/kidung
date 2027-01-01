@@ -27,7 +27,7 @@ Mereka duduk di papan. Seseorang membagi ubi rebus dari besek. Sekar mengambil s
 
 Sembilan orang berhenti mengunyah.
 
-Sekar meletakkan ubinya di papan. Ada cara menjawab yang benar dan cara menjawab yang enak, dan dia sudah berhenti memilih yang enak sejak subuh Hari 20 di atas terpal biru.
+Sekar meletakkan ubinya di papan. Ada cara menjawab yang benar dan cara menjawab yang enak, dan dia sudah berhenti memilih yang enak sejak kemarin pagi di atas terpal biru.
 
 "Ada kidung buat itu," katanya. "Namanya Kidung Rara Tanjung. Buat nidurin orang mati yang belum dikidungkan, dan Bu Yatmi sama Pak Sarju belum."
 
@@ -81,7 +81,7 @@ Dia berhenti di tepi papan, melihat sembilan orang, melihat galah yang ditinggal
 
 "Sudah, Bu."
 
-"Ibumu tujuh hari." Bu Rukmi menyandarkan tangganya ke tiang, tidak menaikinya, cuma menyandarkannya, seperti orang yang butuh tangannya kosong untuk mengatakan sesuatu. "Habis Rob Besar. Tujuh hari orang nyeret di alur yang sama ini dan yang naik dua puluh empat, dan yang nggak naik lima belas, dan yang nomor lima belas namanya Wulansih."
+"Ibumu tujuh hari." Bu Rukmi menyandarkan tangganya ke tiang, tidak menaikinya, cuma menyandarkannya, seperti orang yang butuh tangannya kosong untuk mengatakan sesuatu. "Habis Rob Besar. Tujuh hari orang nyeret di alur yang sama ini dan yang naik sembilan belas, dan yang nggak naik lima belas, dan yang nomor lima belas namanya Wulansih."
 
 Sekar sudah tahu angkanya. Dia belum pernah mendengar hari-harinya.
 
@@ -95,7 +95,7 @@ Sekar sudah tahu angkanya. Dia belum pernah mendengar hari-harinya.
 
 "Ke mana."
 
-"Ke kios. Kamu nanya sesuatu tiga hari lalu."
+"Ke kios. Kamu nanya sesuatu empat hari lalu."
 
 Sekar berdiri.
 
@@ -111,7 +111,7 @@ Sekar berdiri.
 
 Di kios deret ketiga, Bu Rukmi menurunkan kain penutup dagangan padahal hari masih pagi, dan itu yang pertama kali membuat Sekar mengerti bahwa percakapan ini akan panjang.
 
-Perempuan itu duduk di dipan dan menepuk papan di sebelahnya. Sekar duduk. Dalam empat belas hari terakhir dia berdiri di kios ini enam kali dan tidak sekali pun ditawari duduk.
+Perempuan itu duduk di dipan dan menepuk papan di sebelahnya. Sekar duduk. Sejak neneknya mati dia berdiri di kios ini enam kali dan tidak sekali pun ditawari duduk.
 
 "Dua ribu empat," kata Bu Rukmi. "Bulan November. Hujan sudah mulai tapi robnya belum yang besar."
 
@@ -151,7 +151,7 @@ Berarti yang neneknya nyanyikan di ruangan kering bulan November 2004 adalah kid
 
 "Nggak." Bu Rukmi mengangkat tangan kirinya, dan jempolnya sudah di ruas paling bawah telunjuk sebelum dia sadar dia melakukannya. "Itu yang paling aneh dari barang kalian, Nduk. Aku ingat aku berdiri di pintu. Aku ingat mulutnya gerak lama sekali. Aku ingat aku mikir, kok panjang amat. Bunyinya nggak ada. Nggak pernah ada, sejak hari itu juga."
 
-Empat malam yang lalu, di lantai Langgar Kandas dengan air setinggi pinggang, sebelas suara kering menyanyi satu per satu dari bawah papan dan Sekar mendengarkan semuanya sampai habis tanpa mengenali satu pun.
+Lima malam yang lalu, di lantai Langgar Kandas dengan air setinggi pinggang, sebelas suara kering menyanyi satu per satu dari bawah papan dan Sekar mendengarkan semuanya sampai habis tanpa mengenali satu pun.
 
 Salah satu dari sebelas itu adalah alasan dia bernapas.
 
@@ -175,7 +175,7 @@ Sekar melihat tangannya sendiri di pangkuannya dan tidak mengenalinya.
 
 "Aku nggak ngerti aturan barang itu, Nduk, dan nggak mau ngerti." Bu Rukmi mengibaskan tangannya. "Aku cuma bisa hitung yang aku lihat. Sebelas kali dia buka mulut buat kampung ini. Sepuluh buat orang banyak. Satu buat satu bayi yang bukan siapa-siapa."
 
-Di kepala Sekar ada empat angka yang sudah dia lacak sejak Hari 20, dan tidak satu pun dari keempatnya bergerak, dan tetap saja seluruh susunannya berubah artinya. Sisa delapan. Tujuh belas mulut Ki Danu. Tiga belas mulut satu laras di kamp. Dan satu yang kurang di bawah sana.
+Di kepala Sekar ada empat angka yang sudah dia lacak sejak kemarin, dan tidak satu pun dari keempatnya bergerak, dan tetap saja seluruh susunannya berubah artinya. Sisa delapan. Tujuh belas mulut Ki Danu. Tiga belas mulut satu laras di kamp. Dan satu yang kurang di bawah sana.
 
 Yang berubah bukan angkanya. Yang berubah adalah dari mana dia mulai berhitung.
 

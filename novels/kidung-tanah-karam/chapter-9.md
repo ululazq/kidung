@@ -11,11 +11,11 @@ Sekar berdiri di haluan dengan lembaran itu di tangan selama hampir satu menit s
 
 Kamp itu berbau seperti kain yang tidak pernah benar-benar kering.
 
-Waktu Sekar lewat sini sepuluh hari lalu, tendanya tiga puluh tiga. Sekarang dia berhenti menghitung di empat puluh dua karena baris paling belakang tidak lagi berbentuk baris. Terpal disambung ke terpal, tali dijemur di antara tiang, dan di bawahnya tanah urukan yang dikeraskan dengan pecahan genting dan tetap becek di jam sebelas pagi karena air tanah di sini naik dari bawah, bukan dari laut.
+Waktu Sekar lewat sini delapan hari lalu, tendanya tiga puluh tiga. Sekarang dia berhenti menghitung di empat puluh dua karena baris paling belakang tidak lagi berbentuk baris. Terpal disambung ke terpal, tali dijemur di antara tiang, dan di bawahnya tanah urukan yang dikeraskan dengan pecahan genting dan tetap becek di jam sebelas pagi karena air tanah di sini naik dari bawah, bukan dari laut.
 
 Dia mencari Lek Parjo.
 
-Itu saja alasannya datang, dan alasan itu terdengar bodoh setiap kali dia mengucapkannya di dalam kepala. Dia ingin melihat apakah laki-laki yang naik ke tangga penginapan hari Selasa masih berjalan seperti orang biasa. Dia ingin tahu apakah ada yang tertinggal di dalam orang itu.
+Itu saja alasannya datang, dan alasan itu terdengar bodoh setiap kali dia mengucapkannya di dalam kepala. Dia ingin melihat apakah laki-laki yang naik ke tangga penginapan hari Senin masih berjalan seperti orang biasa. Dia ingin tahu apakah ada yang tertinggal di dalam orang itu.
 
 Dia bertanya di tiga tenda. Di tenda ketiga, seorang perempuan yang sedang memisahkan beras dari kutunya menunjuk dengan dagu ke ujung barat.
 
@@ -215,11 +215,11 @@ Sekar menemukan Ayu di dekat jalan turun, sedang menggulung kabel mikrofon melin
 
 Ayu selesai menggulung kabelnya sebelum menjawab.
 
-"Pasal enam," katanya. "Materi yang sudah masuk arsip tidak bisa dihapus. Saya bacakan ke Anda hari Selasa dan Anda tanda tangan di bawahnya."
+"Pasal enam," katanya. "Materi yang sudah masuk arsip tidak bisa dihapus. Saya bacakan ke Anda hari Senin dan Anda tanda tangan di bawahnya."
 
 "Itu buat suara aku."
 
-"Itu buat semua yang masuk ke mesin ini." Ayu memasukkan gulungan kabel ke tas. "Saya tidak sedang bertahan, saya sedang memberi tahu. Kalau saya mau, saya juga tidak bisa. Pita ini dikirim hari Jumat dan yang membuka bukan saya."
+"Itu buat semua yang masuk ke mesin ini." Ayu memasukkan gulungan kabel ke tas. "Saya tidak sedang bertahan, saya sedang memberi tahu. Kalau saya mau, saya juga tidak bisa. Pita ini dikirim hari Senin dan yang membuka bukan saya."
 
 "Di dalamnya ada empat orang nyanyi kidung."
 

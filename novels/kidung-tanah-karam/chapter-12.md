@@ -17,7 +17,7 @@ Kidung Randhu Sumurup.
 
 Dia mengenalinya bukan dengan ingatan. Ingatannya sudah kosong sejak malam pertama, dan dia sudah mencoba menggumamkannya berkali-kali di sepuluh hari pertama sampai berhenti mencoba. Dia mengenalinya karena tangannya masih memegang Serat, dan dia membalik halamannya sampai halaman satu, dan yang dinyanyikan di bawah papan lantai jatuh di atas notasi halaman satu seperti air jatuh ke dalam bentuk kaleng.
 
-Kidung yang dia belanjakan untuk membuat neneknya mati kering.
+Kidung yang dia belanjakan untuk menahan air supaya neneknya bisa mati kering.
 
 Ada di bawah lantainya, dua puluh sentimeter dari telapak kakinya, dinyanyikan dengan benar oleh mulut yang bukan mulutnya.
 
@@ -101,7 +101,7 @@ Sekar duduk di tangga teratas dengan Serat di pangkuannya, masih dalam kain biru
 
 "Keluar." Suaranya pecah di kata itu. "Tujuh bait, Bos. Utuh. Punyaku masih ada dan punya mereka nggak ada, dan aku yang ngajarin mereka."
 
-"Kamu nggak di deket api hari Rabu itu."
+"Kamu nggak di deket api hari Sabtu itu."
 
 "Apa?"
 
@@ -161,7 +161,7 @@ Sekar sudah menghitungnya tiga jam dan angkanya tidak berubah walau dia mengulan
 
 Tegar mengangkat wajahnya.
 
-"Ki Danu butuh tujuh belas mulut buat Kidung Pamungkas," kata Sekar. "Dia baru punya tiga belas dan dia kesusahan, dan dia bakar tenda supaya orang nggak lupa, dan dia kirim Marno buat ngintip aku." Dia menutup kain biru itu di atas Serat. "Yang di bawah lantai ini nggak butuh mulut. Mereka nyanyi barengan tadi malam berempat, satu laras, tanpa latihan."
+"Ki Danu butuh tujuh belas mulut buat Kidung Pamungkas," kata Sekar. "Dia baru punya tiga belas dan dia kesusahan, dan orang-orangnya bakar tenda supaya orang nggak lupa, dan Marno sudah berhenti kerja buat dia." Dia menutup kain biru itu di atas Serat. "Yang di bawah lantai ini nggak butuh mulut. Mereka nyanyi barengan tadi malam berempat, satu laras, tanpa latihan."
 
 Perahu Tegar menabrak tiang tambatan sekali.
 

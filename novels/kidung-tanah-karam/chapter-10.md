@@ -145,7 +145,7 @@ Sekar mengambil gelas yang ditaruh orang tadi. Airnya hangat dan berbau kaporit 
 
 Sekar tidak menjawab, dan tidak menjawab sudah cukup.
 
-"Itu yang dulu ilang dari mulut Mbah Warsiti." Suara Bu Rukmi tidak berubah, dan justru karena tidak berubah maka kalimat berikutnya lebih berat. "Tahun tujuh puluh delapan. Aku umur dua belas dan aku pegangin embernya. Angin gede, atapnya mau lepas, dan dia nyanyi dan nggak ada yang keluar."
+"Itu yang dulu ilang dari mulut Mbah Warsiti." Suara Bu Rukmi tidak berubah, dan justru karena tidak berubah maka kalimat berikutnya lebih berat. "Tahun tujuh puluh delapan. Aku umur empat belas dan aku pegangin embernya. Angin gede, atapnya mau lepas, dan dia nyanyi dan nggak ada yang keluar."
 
 Sekar merasakan dingin naik dari papan ke punggungnya, dan dingin itu tidak ada hubungannya dengan angin.
 
@@ -165,7 +165,7 @@ Delapan.
 
 Dia mencari Kandhang Angin di dadanya untuk memastikan, seperti orang meraba saku untuk memastikan kuncinya masih ada, dan yang dia temukan adalah bentuknya — lima bait, jeda di tempat yang dia hafal, naik di suku kata keenam bait ketiga — dan di dalam bentuk itu tidak ada bunyi sama sekali.
 
-Empat belas tahun dia memegangnya. Dari empat belas sampai dua puluh dua. Neneknya mengajarkannya di bawah atap bocor sambil menunjuk kasau, dan Sekar sekarang tidak bisa mengingat nada pertamanya lebih dari dia bisa mengingat warna suara ibunya.
+Delapan tahun dia memegangnya. Dari empat belas sampai dua puluh dua. Neneknya mengajarkannya di bawah atap bocor sambil menunjuk kasau, dan Sekar sekarang tidak bisa mengingat nada pertamanya lebih dari dia bisa mengingat warna suara ibunya.
 
 "Delapan," katanya.
 

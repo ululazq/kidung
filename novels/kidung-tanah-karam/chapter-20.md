@@ -11,7 +11,7 @@ Ayu Prameswari duduk di kursi dekat meja dengan perekam kuningan di pangkuannya 
 
 "Yang mana."
 
-"Yang take pertama. Hari Selasa. Yang larasnya masuk ketinggian."
+"Yang take pertama. Hari Senin. Yang larasnya masuk ketinggian."
 
 Ayu menatapnya cukup lama. "Saya simpan yang gagal," katanya akhirnya. "Yang gagal lebih menarik daripada yang berhasil. Buat orang yang kerjaannya nyimpen."
 
@@ -39,9 +39,9 @@ Mesin tidak bisa memegangnya. Mesin yang menangkap pasar, yang menangkap suara o
 
 Neneknya pernah bilang, dulu, sambil menahan pelajaran: suaranya masih ingin bagus. Sekar tidak pernah mengerti kalimat itu — dia mengiranya celaan, dan membawanya ke sekolah karawitan yang menolaknya, dan ke segala tempat yang dia datangi sambil berharap suaranya berubah. Malam ini, di kursi ini, dia mulai mengerti. Bagus itu yang bisa diambil. Dan suaranya — yang tidak pernah mau bagus, yang tidak pernah bisa dipegang — adalah satu-satunya barang yang tidak bisa diambil siapa-siapa.
 
-Di bawah Segara Sepi ada arsip yang lewat empat puluh dan tidak berujung, dan di dalamnya ada satu tempat kosong yang berulang tertib seperti undakan yang hilang di tengah tangga. Tempat kosong itu menunggu Kidung Rara Tanjung. Yang lain — enam yang masih ada di mulutnya — akan pergi ke bawah kalau dia nyanyikan dengan benar, seperti empat yang sudah pergi. Kalau dia nyanyikan salah, mesin di bawah sana tidak akan bisa memegangnya juga.
+Di bawah Segara Sepi ada arsip yang lewat empat puluh dan tidak berujung, dan di dalamnya ada satu tempat kosong yang berulang tertib seperti undakan yang hilang di tengah tangga. Tempat kosong itu menunggu Kidung Rara Tanjung. Yang lain — lima yang lain yang masih ada di mulutnya — akan pergi ke bawah kalau dia nyanyikan dengan benar, seperti empat yang sudah pergi. Kalau dia nyanyikan salah, mesin di bawah sana tidak akan bisa memegangnya juga.
 
-Dia menghitung dengan jempol di ruas jari, tanpa sadar. Enam. Dan yang ketujuh — Rara Tanjung — adalah satu-satunya yang bentuknya pas ke tempat kosong itu, satu-satunya yang tidak bisa dia selamatkan dengan cara ini, karena kalau dia nyanyikan yang itu salah, yang itu tidak akan pernah bisa dipakai buat nenidurin orang mati.
+Dia menghitung dengan jempol di ruas jari, tanpa sadar. Enam. Dan salah satunya — Rara Tanjung — adalah satu-satunya yang bentuknya pas ke tempat kosong itu, satu-satunya yang tidak bisa dia selamatkan dengan cara ini, karena kalau dia nyanyikan yang itu salah, yang itu tidak akan pernah bisa dipakai buat menidurkan orang mati.
 
 "Mbak masih mau rekam yang enam itu?" kata Sekar.
 
@@ -63,15 +63,15 @@ Sekar tidak menjawab. Di bawah, lewat lantai papan, terdengar Bu Rukmi menutup k
 
 "Delapan belas itu," kata Sekar. "Yang di surat. Mbak sempat rekam?"
 
-Ayu menunduk. "Saya sampai lima hari terlambat. Waktu saya sampai, yang punya delapan belas itu sudah dikubur, dan delapan belas itu mati tanpa saya, dan tanpa pita saya."
+Ayu menunduk. "Jadwal rekaman saya jatuh lima hari sesudah beliau meninggal. Saya sampai sehari sesudahnya, dan yang punya delapan belas itu sudah tidak ada, dan delapan belas itu mati tanpa saya, dan tanpa pita saya."
 
-"Delapan belas itu mati," kata Sekar. "Mbak nggak sempat merekam — Mbak telat lima hari, dan nenekku keburu mati. Jadi mereka mati di lantai langgar, di mulut yang nyimpen mereka, dan nggak pindah ke mana-mana. Nggak ada di bawah sana. Nggak bisa dinyanyiin siapa-siapa. Nggak bisa diambil siapa-siapa."
+"Delapan belas itu mati," kata Sekar. "Mbak nggak sempat merekam — jadwal Mbak jatuh lima hari sesudah nenekku mati, dan Mbak sampai sehari sesudahnya pun tetap terlambat. Jadi mereka mati di lantai langgar, di mulut yang nyimpen mereka, dan nggak pindah ke mana-mana. Nggak ada di bawah sana. Nggak bisa dinyanyiin siapa-siapa. Nggak bisa diambil siapa-siapa."
 
 "Anda yakin?"
 
 Sekar tidak menjawab. Dia tidak bisa yakin — dia tidak pernah punya saksi, dia tidak pernah bisa membuktikan apa pun — tapi neneknya sudah menghitung lebih dulu, dan angkanya tidak pernah salah.
 
-"Sebelas dibelanjakan, masuk ke bawah, dan yang bayar nenekku," katanya. "Dua belas diajarkan ke satu mulut yang bisa dia awasi. Delapan belas dibunuh. Sebelas tambah dua belas tambah delapan belas empat puluh satu, dan tidak ada satu pun yang tersisa tanpa diputuskan. Orang bilang nenekku pelit. Nenekku bukan pelit. Nenekku lagi nyelesaiin, dan dia kehabisan waktu lima hari sebelum Mbak dateng."
+"Sebelas dibelanjakan, masuk ke bawah, dan yang bayar nenekku," katanya. "Dua belas diajarkan ke satu mulut yang bisa dia awasi. Delapan belas dibunuh. Sebelas tambah dua belas tambah delapan belas empat puluh satu, dan tidak ada satu pun yang tersisa tanpa diputuskan. Orang bilang nenekku pelit. Nenekku bukan pelit. Nenekku lagi nyelesaiin, dan dia kehabisan waktu sebelum jadwal rekaman Mbak tiba."
 
 Ayu menatapnya cukup lama, lalu menggeser pandangannya ke perekam kuningan di meja, lalu kembali ke Sekar.
 
@@ -91,7 +91,7 @@ Ayu duduk di kursi itu dan memandang tangannya sendiri, dan untuk waktu yang lam
 
 "Sampai nggak ada yang mau ngambil." Sekar berjalan ke pintu, dan di ambangnya dia berhenti, tanpa menoleh. "Mbak tau kenapa pita itu kosong?"
 
-"Larasnya salah."
+"Laras Anda salah."
 
 "Itu yang Mbak lihat. Yang sebenarnya: suara aku emang nggak bisa masuk ke mana-mana. Mesin nggak bisa megang, yang di bawah nggak bisa megang. Cuma satu tempat yang bisa megang suara aku: mulut aku sendiri."
 
@@ -125,7 +125,7 @@ Kalimat yang sama yang pernah dia langgar dengan diam, enam jam sesudah dia ucap
 
 "Kalau yang di bawah nyuruh Mbak tinggal, itu bukan Mbak yang mikir. Orang yang tahu juga tetap ikut."
 
-Itu kalimatnya dari Hari 20 — kalimat yang dia ucapkan di atas Segara Sepi sebelum Sekar turun, dengan tali di pinggangnya dan hitungan di tangan orang lain. Sekar mengangguk.
+Itu kalimatnya seminggu lalu — kalimat yang dia ucapkan di atas Segara Sepi sebelum Sekar turun, dengan tali di pinggangnya dan hitungan di tangan orang lain. Sekar mengangguk.
 
 "Sekarang?" kata Lek Parjo.
 
@@ -159,7 +159,7 @@ Kidung itu masih di dalam kepalanya — utuh, salah, miliknya sendiri. Tidak bek
 
 Dia duduk di para-para itu cukup lama, dan di bawahnya ibunya bernapas, dan di kejauhan air sedang menyiapkan tanggal yang sama untuk semua orang.
 
-Tanggal delapan belas. Pasang purnama tertinggi. Ki Danu bakal nyanyi di Segara Sepi dengan tujuh belas mulut, dan dia bakal ada di situ, di atas perahu Lek Parjo, dengan enam kidung yang salah di mulutnya — enam yang tidak bisa diambil siapa-siapa — dan satu yang dia simpan.
+Tanggal delapan belas. Pasang purnama tertinggi. Ki Danu bakal nyanyi di Segara Sepi dengan tujuh belas mulut, dan dia bakal ada di situ, di atas perahu Lek Parjo, dengan lima kidung yang bisa dia buat salah di mulutnya — lima yang tidak bisa diambil siapa-siapa — dan satu, Rara Tanjung, yang dia simpan.
 
 Bukan cacat.
 

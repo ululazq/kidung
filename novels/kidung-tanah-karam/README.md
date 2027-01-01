@@ -29,11 +29,11 @@ Ki Danu Sasangka sudah menghitung lebih lama. Dalang terakhir di pesisir itu men
 
 - **Sekar Ratri (22)**: Juru Kidung baru. Menghitung sesuatu setiap kali takut, dan sekarang yang dihitungnya adalah sisa umur warisannya.
 - **Nyai Larasati (78)**: Juru Kidung sebelumnya. Mati dengan paru-paru penuh air laut di ruangan yang kering.
-- **Bu Rukmi (60-an)**: pedagang ikan asin di Pasar Uwur, dulu saingan menyanyi Nyai Larasati. Tahu satu hal tentang Sekar yang tidak diketahui Sekar.
+- **Bu Rukmi (63)**: pedagang ikan asin di Pasar Uwur, dulu saingan menyanyi Nyai Larasati. Tahu satu hal tentang Sekar yang tidak diketahui Sekar.
 - **Tegar (24)**: tukang perahu yang mau ikut ke mana saja asal bukan di sini.
 - **Ayu Prameswari (30-an)**: arsiparis Sangha Network, datang merekam kidung sebelum habis. Belum tahu perekamnya ikut membunuh.
 - **Ki Danu Sasangka (60-an)**: dalang terakhir pesisir. Tidak ingin menang. Ingin membatalkan.
-- **Lek Parjo**: tukang ojek Tambaklarang, satu-satunya yang mau mengantar ke Segara Sepi dengan tarif biasa. Syaratnya cuma satu: bilang dulu. Yang membawa kabar tanggal delapan belas.
+- **Lek Parjo**: tukang ojek Tambaklarang, satu-satunya yang mau mengantar ke Segara Sepi dengan tarif biasa. Syaratnya cuma satu: bilang dulu.
 
 ## Sistem Kidung
 

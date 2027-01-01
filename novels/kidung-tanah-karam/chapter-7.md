@@ -125,7 +125,7 @@ Tegar duduk dengan bungkusan masih di tangan. "Aku nggak bisa nyanyi, Bos. Seriu
 
 "Ngajarin apa?"
 
-"Kidung Lampor Wengi." Sekar membuka bungkus nasinya dan tidak memakannya. "Nomor dua. Buat nenangin yang di bawah, sebentar. Nyai ngajarin aku umur lima belas."
+"Kidung Lampor Wengi." Sekar membuka bungkus nasinya dan tidak memakannya. "Nomor dua. Buat nenangin yang di bawah, sebentar. Nyai ngajarin aku umur enam belas."
 
 Tegar meletakkan bungkusnya di papan, pelan, seperti orang meletakkan sesuatu yang bisa pecah.
 
@@ -187,7 +187,7 @@ Sekar menunggu.
 
 Tegar menarik napas. Dia menyanyikannya dengan suara yang datar dan sedikit sengau dan sama sekali tidak indah, dan di bait keempat air di bawah papan lantai Langgar Kandas berhenti berbunyi.
 
-Bukan berhenti bergerak. Berhenti *berbunyi*. Bunyi rendah dan rata yang sejak bab pertama hidup Sekar duduk di bawah bunyi air, yang menguat waktu ditarik dan bukan waktu diembus, yang sudah tidak bisa lagi tidak dia dengar sejak neneknya melarangnya mendengarkan — bunyi itu berhenti.
+Bukan berhenti bergerak. Berhenti *berbunyi*. Bunyi rendah dan rata yang sejak dia kecil duduk di bawah bunyi air, yang menguat waktu ditarik dan bukan waktu diembus, yang sudah tidak bisa lagi tidak dia dengar sejak neneknya melarangnya mendengarkan — bunyi itu berhenti.
 
 Untuk pertama kalinya sejak Nyai Larasati mati, kolong Langgar Kandas diam.
 

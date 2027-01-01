@@ -37,7 +37,7 @@ Perahu bergeser sedikit ke kiri walaupun tidak ada arus dan tidak ada angin. Sek
 
 Dia meletakkan dayung melintang di lambung, dan itu memakan waktu lebih lama daripada meletakkan dayung.
 
-"Hari Selasa itu," katanya. "Yang di penginapan atas warung."
+"Hari Senin itu," katanya. "Yang di penginapan atas warung."
 
 Sekar tidak menjawab. Dia sudah tahu tanggalnya, jamnya, dan berapa harga yang dia terima untuk itu.
 

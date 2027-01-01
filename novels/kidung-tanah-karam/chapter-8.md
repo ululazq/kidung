@@ -212,7 +212,7 @@ Pada hari keempat, sore, waktu rob sedang naik dan dia duduk sendirian di para-p
 
 Sekar meletakkan dua lembar itu di lantai para-para dan duduk memandangi papan di antara kedua lututnya.
 
-Bulan Maret. Surat itu ditulis bulan Maret dan dijawab bulan Juli dan Ayu Prameswari sampai di Tambaklarang lima hari terlambat.
+Bulan Maret. Surat itu ditulis bulan Maret dan dijawab bulan Juli. Jadwal rekamannya jatuh lima hari sesudah neneknya mati, dan Ayu Prameswari sampai di Tambaklarang sehari sesudah kematian itu — tetap terlambat untuk merekam delapan belas itu.
 
 Delapan belas kidung mati di lantai Langgar Kandas pada malam rob bersama perempuan yang menabungnya, bukan karena dia menabung, tapi karena dia sedang berusaha membuangnya dan kehabisan waktu.
 
@@ -248,9 +248,9 @@ Dia menutup mulutnya dan membukanya lagi. Air di kolong naik satu papan dan berb
 
 Tegar berhenti. Sekar melihat dia mengerti dalam dua tahap — yang pertama di dahinya, yang kedua di bahunya, yang turun — dan kemudian matanya bergeser ke tas kain di sebelah lutut Sekar, ke sudut amplop cokelat yang mencuat dari mulut tas, dan tinggal di situ.
 
-"Kamu ke Pasar Uwur hari Selasa."
+"Kamu ke Pasar Uwur hari Senin."
 
-"Iya, Selasa."
+"Iya, Senin."
 
 "Sama mesinnya mbak-mbak itu."
 
@@ -272,7 +272,7 @@ Dia tidak melawak. Itu yang membuat Sekar berdiri dan berjalan ke ujung para-par
 
 "Aku nggak nanya."
 
-"Aku cuma—" Papan berdecit; dia ikut berdiri. "Kemarin empat jam, Bos. Empat jam kamu ngajarin aku satu lagu sampai aku muntah garam, dan kamu nggak minta apa-apa. Terus hari Selasa ada orang naruh amplop di meja dan kamu kasih." Jeda. "Aku nggak marah. Aku cuma nggak ngerti aturannya."
+"Aku cuma—" Papan berdecit; dia ikut berdiri. "Kemarin empat jam, Bos. Empat jam kamu ngajarin aku satu lagu sampai aku muntah garam, dan kamu nggak minta apa-apa. Terus hari Senin ada orang naruh amplop di meja dan kamu kasih." Jeda. "Aku nggak marah. Aku cuma nggak ngerti aturannya."
 
 "Aturannya nggak ada."
 

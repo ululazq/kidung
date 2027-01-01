@@ -119,7 +119,7 @@ Dia menghitung. Tiga orang, dua puluh meter, air setinggi pinggang dan naik.
 
 Dan dia berhenti menghitung, karena tidak ada gunanya menghitung sesuatu yang jawabannya sudah jelas.
 
-Kidung Tanggul Wangi tidak berguna sekarang. Tanggulnya sudah bukan retak; tanggulnya sudah lubang selebar rumah. Yang dia butuhkan adalah menahan air di satu garis selama satu menit, dan yang bisa melakukan itu sudah dia belanjakan dua malam lalu untuk membuat neneknya mati kering.
+Kidung Tanggul Wangi tidak berguna sekarang. Tanggulnya sudah bukan retak; tanggulnya sudah lubang selebar rumah. Yang dia butuhkan adalah menahan air di satu garis selama satu menit, dan yang bisa melakukan itu sudah dia belanjakan dua malam lalu untuk menahan air supaya neneknya bisa mati kering.
 
 Kidung Iber Toya bisa membelah air jadi jalan setapak, dan Sekar tidak akan sanggup menahan belahan itu selama tiga orang berjalan dua puluh meter. Neneknya pernah bilang Iber Toya minta seluruh isi dada, dan isi dada Sekar sekarang setengah garam.
 

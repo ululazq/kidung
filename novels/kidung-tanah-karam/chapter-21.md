@@ -7,13 +7,13 @@ Sejak Marno menyebut tanggal delapan belas, air naik lebih tinggi dari papan yan
 
 Dia sudah berdiri di tambatan sejak subuh, sebelum ada cahaya, dan yang dia dengar lebih dulu bukan burung. Air. Air yang datang terlalu cepat untuk waktunya, naik dua jam sebelum waktunya naik, dan tidak ada satu nelayan pun yang memandang rob seperti itu sebagai kabar baik. Rob yang datang duluan adalah rob yang sedang menimbang-nimbang, dan di muara, di antara dua tanjung, lima perahu sudah berjejer sejak semalam tanpa menurunkan jaring dan tanpa menurunkan ember, dengan bangku tambahan yang diminta khusus.
 
-Sekar menghitungnya tanpa sadar. Lima. Sama dengan yang dibeli tunai di muka hampir sebulan lalu lewat perantara yang tidak pernah menyebut nama pembelinya, dan perantara itu sekarang sedang menarik perahunya ke papan tempat Sekar berdiri.
+Sekar menghitungnya tanpa sadar. Lima. Sama dengan yang dibeli tunai di muka hampir sebulan lalu lewat perantara yang tidak pernah menyebut nama pembelinya — perahu Tegar yang keempat di antaranya — dan perantara itu sekarang sedang menarik perahunya ke papan tempat Sekar berdiri.
 
 "Tanggal delapan belas," kata Lek Parjo. "Subuh. Saya jemput."
 
 "Sampai ketemu."
 
-Dia tidak bertanya kenapa Sekar membawa tas kecil, dan Sekar tidak menjelaskan. Lek Parjo sudah pernah memegang tali yang menahan dia di atas Segara Sepi dan menariknya pada hitungan keempat puluh tanpa menunggu; sejak itu dia mengantar ke mana pun Sekar minta dan tidak pernah menanyakan apa yang Sekar dapat. Pagi ini dia mengikatkan seutas tali ke pinggang Sekar sebelum perahunya lepas dari papan, dua putaran dan satu dorongan ke dalam, simpul yang sama dari Hari 20.
+Dia tidak bertanya kenapa Sekar membawa tas kecil, dan Sekar tidak menjelaskan. Lek Parjo sudah pernah memegang tali yang menahan dia di atas Segara Sepi dan menariknya pada hitungan keempat puluh tanpa menunggu; sejak itu dia mengantar ke mana pun Sekar minta dan tidak pernah menanyakan apa yang Sekar dapat. Pagi ini dia mengikatkan seutas tali ke pinggang Sekar sebelum perahunya lepas dari papan, dua putaran dan satu dorongan ke dalam, simpul yang sama seperti waktu dia menyelam hampir sebulan lalu.
 
 "Buat jaga-jaga," katanya. "Airnya aneh."
 
@@ -27,7 +27,7 @@ Mereka berangkat dalam gelap yang mulai memutih. Alur itu berair penuh dan tidak
 
 Dia tidak berkata apa-apa lagi, dan Sekar tidak bertanya siapa yang menyuruhnya membeli, dan dia menghitung dengan jempol di ruas jari supaya tidak memikirkan itu.
 
-Enam. Lampor Wengi, yang mulutnya masih dibagi dengan Tegar yang sudah tidak ada di pesisir ini. Tanggul Wangi. Rara Tanjung. Segara Wuta. Bandhung Lumpur. Panjang Ilang. Enam, semuanya bisa dia buat salah, enam yang tidak bisa diambil siapa-siapa — dan satu yang dia simpan, yang harus tetap bisa dipakai.
+Enam. Lampor Wengi, yang mulutnya masih dibagi dengan Tegar yang sudah tidak ada di pesisir ini. Tanggul Wangi. Rara Tanjung. Segara Wuta. Bandhung Lumpur. Panjang Ilang. Lima di antaranya bisa dia buat salah, lima yang tidak bisa diambil siapa-siapa — dan satu, Rara Tanjung, yang dia simpan, yang harus tetap bisa dipakai.
 
 Lalu bumi mengeluarkan bunyi yang tidak pernah Sekar dengar sebelumnya, dan yang dia tahu dia tidak akan bisa melupakan.
 
@@ -65,7 +65,7 @@ Mereka menyusuri alur yang sekarang menjadi jalan air yang salah arah — semua 
 
 ---
 
-Perahu Lek Parjo berhenti di tepi petak, dan untuk pertama kalinya sejak Hari 20 Lek Parjo tidak tahu harus mengantar ke mana.
+Perahu Lek Parjo berhenti di tepi petak, dan untuk pertama kalinya sejak dia mengantar Sekar menyelam, Lek Parjo tidak tahu harus mengantar ke mana.
 
 "Berhenti di sini," kata Sekar.
 
@@ -79,13 +79,13 @@ Di perahu paling depan, Ki Danu Sasangka duduk bersila dengan buku tulis sampul 
 
 Tangan kanannya. Yang berhenti dua puluh derajat sebelum lurus.
 
-Sekar sudah melihat tangan itu sekali, di pendapa, waktu Ki Danu membersihkan tangan kirinya jari per jari dan membiarkan tangan kanannya tidak dipakai. Dia tidak pernah tahu kenapa tangan itu bengkok. Pagi ini dia tidak perlu tahu — yang dia lihat adalah tangan yang menahan tujuh belas mulut, dan dia melihat mulut-mulut itu menunggu tangan itu, dan dia mengerti apa artinya dipegang orang yang tahu larasnya.
+Sekar sudah melihat tangan itu sejak di tanggul Stasiun 13, waktu Ki Danu mengangkatnya dan bercerita sebelas tahun dia mencoba meluruskannya tiap pagi dan tidak bisa. Di pendapa dia melihatnya lagi, waktu Ki Danu membersihkan tangan kirinya jari per jari dan membiarkan tangan kanannya tidak dipakai. Pagi ini yang dia lihat adalah tangan yang menahan tujuh belas mulut, dan dia melihat mulut-mulut itu menunggu tangan itu, dan dia mengerti apa artinya dipegang orang yang tahu larasnya.
 
 Ki Danu tidak menoleh ke arah perahu Sekar. Dia membalik satu halaman buku kuning itu, dan mengangkat tangannya lebih tinggi — dan tangan itu berhenti, dua puluh derajat sebelum lurus, dan tidak ada satu mulut pun yang menunggu lebih lama.
 
 Mereka menyanyi.
 
-Bait pertama Kidung Pamungkas keluar dari tujuh belas mulut dalam satu laras, mulai yang lebih rapi daripada apa pun yang pernah Sekar dengar di kamp — satu laras, tidak ada yang menyalip, tidak ada yang mengejar — dan Sekar mengenali laras itu sebelum dia sempat memikirkan apa pun, karena laras itu bukan laras asing. Laras itu laras dari terpal Ngatiyem, laras yang Tegar ajarkan selama dua hari di Kamp Pindah Wetan, laras yang keluar dari kamp jam sembilan pagi Hari 25 bersama orang yang duduk sejam di papan depan terpal dan pergi dengan nadanya di kepala.
+Bait pertama Kidung Pamungkas keluar dari tujuh belas mulut dalam satu laras, mulai yang lebih rapi daripada apa pun yang pernah Sekar dengar di kamp — satu laras, tidak ada yang menyalip, tidak ada yang mengejar — dan Sekar mengenali laras itu sebelum dia sempat memikirkan apa pun, karena laras itu bukan laras asing. Laras itu laras dari terpal Ngatiyem, laras yang Tegar ajarkan selama dua hari di Kamp Pindah Wetan, laras yang keluar dari kamp jam sembilan pagi tiga minggu lalu bersama orang yang duduk sejam di papan depan terpal dan pergi dengan nadanya di kepala.
 
 Laras halaman dua puluh tujuh.
 
@@ -133,7 +133,7 @@ Sekar masih tidak menjawab.
 
 Ki Danu memandangnya cukup lama, dan di wajahnya tidak ada kemenangan — ada hal yang sama yang ada di wajah Warsono, hal yang sama yang ada di wajah Sekar sendiri: orang yang sudah lama berdiri dan tahu cara berdiri lebih lama. "Aku pernah berdiri lebih lama," katanya. Lalu dia mengangkat tangan kanannya lagi, dan tangan itu berhenti dua puluh derajat sebelum lurus, dan tujuh belas mulut menarik napas untuk bait keenam.
 
-Bait keenam naik dari tujuh belas mulut, dan di bawahnya kota menjawab, dan Sekar menghitung sekali — enam, semuanya bisa dia buat salah, enam yang tidak bisa diambil siapa-siapa, dan satu yang dia simpan untuk dinyanyikan benar — dan berhenti menghitung, karena yang tersisa bukan angka.
+Bait keenam naik dari tujuh belas mulut, dan di bawahnya kota menjawab, dan Sekar menghitung sekali — enam, lima di antaranya bisa dia buat salah, lima yang tidak bisa diambil siapa-siapa, dan satu yang dia simpan untuk dinyanyikan benar — dan berhenti menghitung, karena yang tersisa bukan angka.
 
 "Perahu ini jangan kamu gerakin," katanya ke Lek Parjo.
 

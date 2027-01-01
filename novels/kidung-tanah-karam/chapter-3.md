@@ -113,7 +113,7 @@ Dan di situ Sekar berhenti, karena dia baru sadar dia sedang memegang satu-satun
 
 Ki Danu memandangnya lama. Kemudian dia mengangguk, seolah baru saja diberi sesuatu yang berharga, dan mungkin memang begitu.
 
-"Purnama ketiga dari sekarang," katanya. "Tanggal delapan belas. Pasangnya yang tertinggi tahun ini, dan itu tanggal yang sama dengan Rob Besar. Aku sudah punya sebelas orang yang mau menyanyi. Aku butuh tujuh belas, dan aku butuh satu orang yang tahu larasnya."
+"Purnama kedua dari sekarang," katanya. "Tanggal delapan belas. Pasangnya yang tertinggi tahun ini, dan itu tanggal yang sama dengan Rob Besar. Aku sudah punya sebelas orang yang mau menyanyi. Aku butuh tujuh belas, dan aku butuh satu orang yang tahu larasnya."
 
 "Saya nggak—"
 
