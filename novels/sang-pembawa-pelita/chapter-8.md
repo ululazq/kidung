@@ -53,7 +53,7 @@ Pak Raga menatap Gandra dengan mata yang berbinar—campuran terkejut dan bangga
 
 "Aku kembali," jawab Gandra. "Dan kali ini, kita bertarung bersama."
 
-Namun sebelum mereka sempat bergerak, salah satu *Boiler-Godframe* itu mengangkat lengannya yang besar. Meriam kinetik di lengan itu berputar, mengunci target pada Gandra, dan melepaskan semburan gelombang yang jauh lebih besar dari apa pun yang pernah ia hadapi.
+Boiler-Godframe kedua mundur ke mulut lorong pelataran — badannya terlalu besar untuk bermanuver di antara peti dan derek, dan Kaelen memerintahkannya menjaga jalan keluar. Yang pertama mengangkat lengannya yang besar. Meriam kinetik di lengan itu berputar, mengunci target pada Gandra, dan melepaskan semburan gelombang yang jauh lebih besar dari apa pun yang pernah ia hadapi.
 
 *BOOOOOM!*
 

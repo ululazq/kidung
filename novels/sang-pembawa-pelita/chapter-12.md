@@ -61,7 +61,7 @@ Pak Raga menarik napas terakhirnya, dan untuk sesaat, seluruh dunia Gandra berhe
 
 Mangku muncul di sampingnya, berlumuran jelaga. "Gandra... kita harus pergi. Mereka membawa bala bantuan."
 
-Gandra tidak menjawab. Ia mengangkat tubuh Pak Raga dengan hati-hati, membawanya ke dalam bengkel yang masih utuh, dan membaringkannya di atas meja kerja. Ia menutup mata Pak Raga dengan tangannya sendiri, lalu berdiri di sana, menatap wajah pria yang telah menjadi ayah kedua baginya.
+Gandra tidak menjawab. Ia mengangkat tubuh Pak Raga dengan hati-hati, membawanya ke dalam bengkel yang atapnya terbakar tetapi ruang dalamnya masih berdiri, dan membaringkannya di atas meja kerja. Ia menutup mata Pak Raga dengan tangannya sendiri, lalu berdiri di sana, menatap wajah pria yang telah menjadi ayah kedua baginya.
 
 "Aku akan kembali, Pak," bisik Gandra. "Aku akan menyelesaikan apa yang kau mulai. Aku janji."
 
@@ -69,7 +69,7 @@ Gandra tidak menjawab. Ia mengangkat tubuh Pak Raga dengan hati-hati, membawanya
 
 Malam itu, di ceruk persembunyian Sektor 4, Gandra duduk sendirian di sudut, menatap kunci kecil berkarat di telapak tangannya. Di sampingnya, *Pelita Jiwa* terbaring redup, pendaran keemasan di kisi-kisinya nyaris tidak terlihat.
 
-"Gandra," kata Tara pelan, duduk di sampingnya. "Kau tidak makan sejak kemarin. Kau harus—"
+"Gandra," kata Tara pelan, duduk di sampingnya. "Kau belum makan sejak siang. Kau harus—"
 
 "Aku tidak bisa, Tara," potong Gandra, suaranya pecah. "Setiap kali aku menutup mata, aku melihat Pak Raga. Setiap kali aku memegang pelita ini, aku ingat bahwa aku tidak bisa melindungi siapa pun. Ayahku. Pak Raga. Semua orang yang dekat denganku selalu pergi."
 
@@ -87,7 +87,7 @@ Tara menatap Gandra lama, lalu meletakkan tangannya di bahunya. "Kau tidak bisa 
 
 Di dalam pelita di sampingnya, pendaran keemasan itu berkedip sekali, lalu meredup hampir padam. Gandra menatapnya, dan untuk pertama kalinya, ia merasa pelita itu juga telah meninggalkannya.
 
-"Aku mencoba memanggilnya tadi," bisik Gandra. "Ketika aku berdiri di depan pintu bengkel, aku mencoba membentangkan perisai. Tapi pelita itu tidak merespons. Ia seperti... mati."
+"Aku terlambat tadi," bisik Gandra. "Ketika aku berlari ke pintu bengkel, perisaiku muncul — tetapi tidak cukup cepat untuk menahan tembakan pertama. Dan sekarang pelita itu nyaris tidak merespons. Ia seperti... mati."
 
 "Ia tidak mati," kata Tara pelan. "Ia menunggu. Pelita Jiwa membaca hatimu, Gandra. Dan malam ini, hatimu sedang diliputi keputusasaan. Ia tidak bisa menyala untuk seseorang yang tidak percaya pada dirinya sendiri."
 
@@ -95,19 +95,19 @@ Gandra menatap pelita itu, lalu menatap kunci kecil di tangannya. "Kalau begitu,
 
 "Mungkin," kata Tara, "kau tidak perlu membuatnya menyala. Mungkin kau hanya perlu menemukan kembali alasan mengapa kau ingin menyala."
 
-Gandra menatap kunci kecil itu lama. "Besok, aku akan membuka bengkel rahasia ayahku. Dan apa pun yang kutunggu di sana, aku akan menghadapinya."
+Gandra menatap kunci kecil itu lama. "Dini hari ini juga, aku akan membuka bengkel rahasia ayahku. Dan apa pun yang kutunggu di sana, aku akan menghadapinya."
 
 "Dan aku akan ada di sampingmu," kata Tara. "Seperti biasa."
 
 Untuk pertama kalinya malam itu, sesuatu yang hampir mirip senyum menyentuh bibir Gandra. "Terima kasih, Tara."
 
-"Jangan berterima kasih dulu," jawab Tara. "Besok, kau yang akan membuktikannya."
+"Jangan berterima kasih dulu," jawab Tara. "Dini hari ini, kau yang akan membuktikannya."
 
 "Mungkin... mungkin ini yang seharusnya terjadi," bisik Gandra. "Mungkin aku bukan pembawa pelita. Mungkin aku hanya orang yang membawa kehancuran ke mana pun aku pergi."
 
 Di luar ceruk, hujan gerimis turun tanpa henti, dan di kejauhan, api di Dermaga 3 masih menyala—menerangi langit Bawah-Batavia seperti peringatan yang tidak bisa diabaikan.
 
-Keesokan paginya, Empu Bramantyo datang ke ceruk itu, duduk di hadapan Gandra tanpa berkata-kata. Ia membiarkan keheningan itu berdiri selama beberapa menit sebelum akhirnya berbicara.
+Beberapa jam kemudian, menjelang dini hari, Empu Bramantyo datang ke ceruk itu, duduk di hadapan Gandra tanpa berkata-kata. Ia membiarkan keheningan itu berdiri selama beberapa menit sebelum akhirnya berbicara.
 
 "Aku tahu rasa kehilangan itu, Anak Muda," kata Empu Bramantyo. "Aku kehilangan guruku tiga puluh tahun lalu, dengan cara yang sama. Dan selama bertahun-tahun, aku menyalahkan diriku sendiri—sampai aku menyadari bahwa rasa bersalah tidak pernah membawa siapa pun kembali."
 

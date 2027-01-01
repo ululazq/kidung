@@ -2,6 +2,7 @@
 title: "Bab 11: Ujian di Lantai Dua Belas"
 chapter: 11
 ---
+Di pintu servis, Wulan tetap berjaga seperti diperintahkan — menahan lorong agar jalan keluar mereka tidak tertutup, dan baru akan kembali ke Gang Kuningan bila dua jam berlalu tanpa kabar.
 
 Kaelen mengangkat tangannya, dan delapan prajurit zirah hitam itu bergerak serentak. Mereka bukan prajurit biasa—masing-masing membawa pelontar kabel api dan meriam kinetik genggam, dan dari cara mereka bergerak, Gandra tahu mereka adalah pasukan elit yang telah dilatih khusus untuk menghadapi pembawa relik.
 
@@ -123,7 +124,7 @@ Gandra menggeretakkan giginya, menahan perisai itu dengan seluruh sisa tenaganya
 
 "Mangku!" teriak Gandra. "Sekarang!"
 
-Mangku, yang telah bersiap di sisi kiri ruangan, melepaskan ranjau uap terakhirnya tepat di bawah kaki *Boiler-Godframe* itu. Ledakan itu tidak besar, tetapi cukup untuk membuat mesin raksasa itu kehilangan keseimbangan—dan cukup untuk memberi Gandra celah yang ia butuhkan.
+Mangku, yang telah bersiap di sisi kiri ruangan, melepaskan ranjau uap pamungkasnya tepat di bawah kaki *Boiler-Godframe* itu. Ledakan itu tidak besar, tetapi cukup untuk membuat mesin raksasa itu kehilangan keseimbangan—dan cukup untuk memberi Gandra celah yang ia butuhkan.
 
 "SEKARANG!" teriak Tara.
 

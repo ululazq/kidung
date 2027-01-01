@@ -53,7 +53,7 @@ Tara membaca surat itu dengan cepat, dan wajahnya berubah pucat. "Gandra... kau 
 
 Gandra menghampiri, dan Tara menyerahkan surat itu. Di dalamnya, tertulis instruksi dari Divisi Energi Lupa Corp kepada komandan operasi di Bawah-Batavia: *"Sita komponen cadangan dari terowongan reaktor Sektor 1. Jika terjadi hambatan, pastikan tidak ada saksi yang tersisa. Operasi ini dirahasiakan dari semua pihak kecuali komandan tertinggi."*
 
-Di bawah instruksi itu, ada tanda tangan, dan di sebelahnya, sebuah catatan kecil: *"Katup pengaman telah diatur ulang. Ledakan akan ditutup sebagai kecelakaan industri."*
+Di bawah instruksi itu, ada tanda tangan Perwira Kaelen, dan di sebelahnya, sebuah catatan kecil: *"Katup pengaman telah diatur ulang. Ledakan akan ditutup sebagai kecelakaan industri."*
 
 Gandra menatap surat itu, dan di dalam dadanya, sesuatu yang telah lama membeku mulai retak. Sepuluh tahun. Sepuluh tahun ia mengira ayahnya mati karena kebocoran katup biasa. Ternyata ia mati karena ia melihat operasi penyitaan Lupa Corp—dan menjadi saksi yang harus dihilangkan.
 
@@ -95,7 +95,7 @@ Di lantai dua belas, mereka mencapai pintu ruang kendali utama. Di balik pintu b
 
 Gandra menarik napas panjang—empat hitungan, tahan empat, hembus delapan—dan mendorong pintu itu.
 
-Di dalam, ruang kendali utama membentang luas. Di tengahnya, sebuah konsol besar berdiri dengan deretan layar yang menampilkan grafik daya perisai Bawah-Batavia. Dan di samping konsol itu, berdiri perangkat yang mereka cari: pemutus perisai yang dicuri dari Pintu Air Dua, kini terpasang dan menyala dengan lampu indikator merah yang berkedip pelan.
+Di dalam, ruang kendali utama membentang luas. Di tengahnya, sebuah konsol besar berdiri dengan deretan layar yang menampilkan grafik daya perisai Bawah-Batavia. Dan di samping konsol itu, berdiri perangkat yang mereka cari: pemutus perisai kedua Divisi Energi — cadangan pengganti cakram Pintu Air Dua yang telah dihancurkan — kini terpasang dan menyala dengan lampu indikator merah yang berkedip pelan.
 
 Gandra melangkah masuk, mengamati ruangan itu dengan hati-hati. Di balik deretan layar, ia bisa melihat jendela besar yang menghadap ke arah Bawah-Batavia—kota bawah tanah yang terbentang di bawah menara, dengan lampu-lampu sektor yang menyala redup di kejauhan. Untuk sesaat, ia berhenti, menatap pemandangan itu.
 

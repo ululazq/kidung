@@ -113,9 +113,9 @@ Gandra mengurut kisi perunggu di lenteranya yang kini terasa hangat kembali di g
 
 Tara mengencangkan tali tas selempangnya, lalu menunjuk ke arah terowongan uap tua di bawah lantai galangan.
 
-"Kita harus menuju markas rahasia Penempa Sangha di Sektor 1," jawab Tara mantap. "Di sana ada peralatan peretas sirkuit dan tempat berlindung yang kedap radar pemindai Kuno. Kita akan mempelajari cara mengendalikan kekuatan pelita ini secara utuh bersama."
+"Kita harus menuju markas rahasia Penempa Sangha di Gang Kuningan, lewat lorong Sektor 1," jawab Tara mantap. "Di sana ada peralatan peretas sirkuit dan tempat berlindung yang kedap radar pemindai Kuno. Kita akan mempelajari cara mengendalikan kekuatan pelita ini secara utuh bersama."
 
 Gandra memungut kunci pas perunggu dan tas perkakasnya dari balik puing-puing, menatap papan nama bengkel galangan kapal tua Dermaga 3 yang kini hangus berjelaga. Rasa duka atas kegagalan masa lalu masih mengendap di dadanya, tetapi kini berpadu dengan kehendak murni untuk melindungi temannya dan warga Bawah-Batavia dari cengkeraman Lupa Corp.
 
-"Ayo berangkat, Tara," kata Gandra dingin seraya melangkah turun menembus pintu palka terowongan uap bersama Tara dan Pak Raga di tengah kegelapan malam Neo-Batavia. Langkah kaki mereka mantap menyongsong pertarungan baru di kota perunggu ini demi kebebasan bersama seluruh rakyat Bawah-Batavia dari penindasan korporasi. Fajar perjuangan baru telah menyala abadi, menerangi jalan mereka di kegelapan terowongan bawah tanah.
+Pak Raga mengantar mereka sampai pintu palka, lalu berpisah: ia kembali menjaga galangan Dermaga 3 agar serangan malam itu tidak menyeret warga kanal, sementara Gandra dan Tara turun menembus pintu palka terowongan uap di tengah kegelapan malam Neo-Batavia. Langkah kaki mereka mantap menyongsong pertarungan baru di kota perunggu ini demi kebebasan bersama seluruh rakyat Bawah-Batavia dari penindasan korporasi. Fajar perjuangan baru telah menyala abadi, menerangi jalan mereka di kegelapan terowongan bawah tanah.
 ---

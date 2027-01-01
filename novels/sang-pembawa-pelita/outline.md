@@ -12,9 +12,9 @@ Gandra (24), kurir malam di Bawah-Batavia, secara tak sengaja menerima relik *Pe
 |---|---|---|
 | Kejadian pemicu | 1 | Kotak Kuno terbuka; Pelita Jiwa menyatu dengan lentera Gandra |
 | Akhir Babak I | 4 | Gandra bergabung dengan barisan perlawanan Penempa Sangha |
-| Titik tengah | 8 | Pertempuran Reaktor Sektor 1; Gandra menemukan konspirasi Lupa Corp |
+| Titik tengah | 8 | Pertempuran Dermaga 3; Gandra menemukan konspirasi Lupa Corp |
 | Titik terendah | 12 | Dermaga 3 diserang; Pak Raga gugur melindungi reaktor |
-| Klimaks | 14 | Penyerbuan Menara Reaktor Aether; Gandra menguasai Aether Flare |
+| Klimaks | 14 | Jantung jaringan di bawah Menara Reaktor; penyatuan Pelita Jiwa dan kunci kedua (Aether Flare dikuasai bab 9) |
 | Resolusi | 15 | Lupa Corp terusir; Gandra & Tara meresmikan stasiun pelita baru |
 
 ## Catatan Audit (2026-08-09)

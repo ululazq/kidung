@@ -37,15 +37,15 @@ Empu Bramantyo mengayunkan tongkatnya, dan sepuluh lonceng itu bergetar serentak
 
 Gandra mengangkat *Pelita Jiwa*, menarik napas panjang, dan membayangkan dirinya menahan energi perisai di dalam kisi perunggu itu. Ia bisa merasakan panas yang terkumpul, berdenyut, menunggu. Lalu ia menghembuskan napas—dan melepaskan semuanya.
 
-"Jangan kencang-kencang," peringat Empu Bramantyo, melihat jemari Gandra yang mulai membeku. "Flare bukan kekuatan yang kau paksakan. Ia adalah pelepasan yang kau izinkan. Kalau kau memaksanya, ia akan menyedotmu lebih cepat dari yang bisa kau bayangkan."
-
-Gandra menarik napas, menenangkan dirinya, dan mencoba lagi. Kali ini, ia tidak memaksakan apa pun. Ia hanya menahan energi itu di dalam kisi perunggu, membiarkannya berdenyut, lalu melepaskannya seperti menghembuskan napas panjang. Gelombang keemasan itu meledak lebih terkendali—masih kuat, tetapi tidak lagi menguras seluruh panas tubuhnya.
-
 *BRZZZZZZZZZT-FLASH!*
 
 Gelombang cahaya keemasan meledak keluar dari pelita itu, menghantam sepuluh lonceng sekaligus. Lonceng-lonceng itu bergetar hebat, lalu jatuh dari dinding satu per satu dengan dentang yang bergema.
 
 Gandra tersungkur berlutut, jemarinya membeku dingin dan napasnya berembus es. Namun di balik rasa sakit itu, ada sesuatu yang baru: perasaan bahwa ia tidak lagi hanya bisa bertahan. Ia bisa melawan.
+
+"Jangan kencang-kencang," peringat Empu Bramantyo, melihat jemari Gandra yang membeku. "Flare bukan kekuatan yang kau paksakan. Ia adalah pelepasan yang kau izinkan. Kalau kau memaksanya, ia akan menyedotmu lebih cepat dari yang bisa kau bayangkan. Coba lagi — lebih pelan."
+
+Gandra menarik napas, menenangkan dirinya, dan mencoba lagi. Kali ini, ia tidak memaksakan apa pun. Ia hanya menahan energi itu di dalam kisi perunggu, membiarkannya berdenyut, lalu melepaskannya seperti menghembuskan napas panjang. Gelombang keemasan kedua itu meledak lebih terkendali—masih kuat, tetapi tidak lagi menguras seluruh panas tubuhnya.
 
 Tara berlari menghampiri, membalut pergelangan tangannya dengan kain peredam dingin. "Kau gila, Gandra. Kau hampir menghabiskan seluruh panas tubuhmu."
 
@@ -57,7 +57,7 @@ Empu Bramantyo mengangguk, dan untuk pertama kalinya, senyumnya penuh. "Itulah A
 
 ---
 
-Namun kabar buruk datang malam itu juga. Jaringan radio warga memancarkan laporan yang membuat seluruh Gang Kuningan terdiam: Lupa Corp telah mengumumkan "audit keamanan" Menara Reaktor Aether, dan pasukan mereka mulai menduduki setiap lantai gedung itu. Di dalamnya, menurut pengintai Penempa Sangha, perangkat pemutus perisai yang dicuri dari Pintu Air Dua telah dipasang di ruang kendali utama.
+Namun kabar buruk datang malam itu juga. Jaringan radio warga memancarkan laporan yang membuat seluruh Gang Kuningan terdiam: Lupa Corp telah mengumumkan "audit keamanan" Menara Reaktor Aether, dan pasukan mereka mulai menduduki setiap lantai gedung itu. Di dalamnya, menurut pengintai Penempa Sangha, perangkat pemutus perisai kedua — cadangan Divisi Energi, pengganti cakram yang dihancurkan di Pintu Air Dua — telah dipasang di ruang kendali utama.
 
 "Kaelen bergerak lebih cepat dari perkiraan kita," kata Mangku, wajahnya tegang. "Kalau perangkat itu diaktifkan..."
 
@@ -69,7 +69,7 @@ Gandra berdiri di tengah ruang tempa, memegang *Pelita Jiwa* di satu tangan dan 
 
 Gandra mencondongkan badannya. "Apa isinya?"
 
-"Ia menulis bahwa Pelita Jiwa dan kunci kedua tidak boleh dipisahkan terlalu lama," jawab Empu Bramantyo. "Setiap kali keduanya berjauhan, jaringan perisai melemah sedikit demi sedikit. Dan jika keduanya dipisahkan terlalu lama, jaringan itu akan mulai memadamkan dirinya sendiri—seperti lentera yang kehabisan minyak."
+"Ia menulis bahwa Pelita Jiwa dan kunci kedua tidak boleh dipisahkan terlalu lama," jawab Empu Bramantyo. "Keduanya memang terpisah bertahun-tahun dan perisai kota tetap berjalan dalam mode cadangan Menara Reaktor — tetapi melemah perlahan, sedikit demi sedikit. Penyatuan keduanya di jantung jaringan memperbarui dan menguatkan perisai itu, bukan menciptakannya dari nol."
 
 Tara menatap tabletnya dengan mata yang melebar. "Itu menjelaskan sesuatu. Dalam tiga bulan terakhir, aku mencatat penurunan daya perisai yang tidak bisa kujelaskan. Sekarang aku tahu kenapa."
 

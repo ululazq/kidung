@@ -5,7 +5,7 @@ chapter: 2
 
 Bunyi gemericik air limbah kanal dan desisan uap bertekanan tinggi bergema bersahutan di sepanjang lorong terowongan tua Sektor 1 Bawah-Batavia. Dinding-dinding bata merah peninggalan abad ke-17 yang berlapis jelaga batu bara menahan gemuruh kereta uap yang melintas di jalur rel permukaan jauh di atas kepala mereka. Pipa-pipa tembaga berdiameter raksasa yang membentang di sepanjang langit-langit terowongan memancarkan hawa panas yang membakar kulit. Tetesan air berbau belerang jatuh teratur dari sela-sela semen yang retak, menciptakan genangan air keruh berminyak di lantai jalan setapak batu. Lampu-lampu perunggu gantung membiaskan pendaran temaram yang bergoyang tertiup angin terowongan.
 
-Gandra melangkah dengan napas terengah-engah di kegelapan lorong, menggenggam erat tangkai perunggu *Pelita Jiwa* di tangan kanannya. Berbeda dengan hawa panas menyengat yang berhembus di terowongan uap, telapak dan jemari tangan kanan Gandra terasa sangat dingin, membeku hingga memucat kebiruan. Setiap kali pendaran keemasan *Pelita Jiwa* bergetar pelan di dalam kisi tembaganya, rasa dingin merayap menembus jaringan saraf lengan tangannya, menyedot kalori panas tubuhnya secara drastis hingga napasnya berembus membentuk kabut es tipis di udara malam.
+Gandra melangkah dengan napas terengah-engah di kegelapan lorong. Di tengah jalan ia memindahkan *Pelita Jiwa* dari tangan kirinya yang gemetar ke tangan kanannya, menggenggam erat tangkai perunggunya. Berbeda dengan hawa panas menyengat yang berhembus di terowongan uap, telapak dan jemari tangan kanan Gandra terasa sangat dingin, membeku hingga memucat kebiruan. Setiap kali pendaran keemasan *Pelita Jiwa* bergetar pelan di dalam kisi tembaganya, rasa dingin merayap menembus jaringan saraf lengan tangannya, menyedot kalori panas tubuhnya secara drastis hingga napasnya berembus membentuk kabut es tipis di udara malam.
 
 "Tahan sebentar lagi, Gandra," bisik Tara Kirana seraya membimbing Gandra melintasi celah tanggul semen yang licin. "Kita sudah memasuki jaringan terowongan uap Sektor 1. Pengacak sinyal magnetik di dinding lorong ini bisa menyamarkan jejak kita dari radar pemindai pasukan Lupa Corp untuk sementara."
 
@@ -79,7 +79,7 @@ Di dalam lorong palka rahasia Sektor 1 yang remang-remang, penjaga tua itu menye
 
 Gandra meminum teh jahe hangat tersebut, merasakan kehangatan yang perlahan-lahan mengusir rasa beku dari jemari tangan kanannya. "Terima kasih, Pak. Kami akan melintasi lorong pembuangan tua itu."
 
-Tara merapikan naskah skematik Kuno ke dalam tasnya, menatap Gandra dengan pandangan matanya yang penuh keyakinan. "Begitu kita tiba di ruang tempa Gang Kuningan, Empu Bramantyo dan para penempa Sangha bisa membantu menyelaraskan modul *Aether Flare* pada pelitamu. Dengan begitu, kamu bisa membalikkan tembakan kinetik tanpa harus mengorbankan suhu tubuhmu."
+Tara merapikan naskah skematik Kuno ke dalam tasnya, menatap Gandra dengan pandangan matanya yang penuh keyakinan. "Begitu kita tiba di ruang tempa Gang Kuningan, Empu Bramantyo dan para penempa Sangha bisa membantu menyelaraskan modul *Aether Flare* pada pelitamu. Dengan begitu, kamu bisa membalikkan tembakan kinetik dengan harga suhu tubuh yang lebih terkendali — bukan tanpa harga sama sekali."
 
 Gandra mengepalkan tangan kanannya yang kini terasa hangat. "Aku siap, Tara. Mari kita selesaikan perjalanan ini demi keselamatan Bawah-Batavia."
 

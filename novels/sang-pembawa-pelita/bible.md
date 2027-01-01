@@ -12,12 +12,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 |---|---|---|
 | Gandra | protagonis, kurir malam & penjaga pelita | 24 tahun. Pemegang relik Pelita Jiwa. |
 | Tara Kirana | pendukung, peretas sirkuit | 22 tahun. Peneliti jaringan perisai energi Bawah-Batavia. |
-| Perwira Kaelen | antagonis, komandan Lupa Corp | 38 tahun. Komandan pasukan zirah uap hitam. Gugur dilumpuhkan di Bab 14. |
+| Perwira Kaelen | antagonis, komandan Lupa Corp | 38 tahun. Komandan pasukan zirah uap hitam. Dilumpuhkan dan ditahan di Bab 14 (bab 15 menyebut penahanannya). |
 | Pak Raga | mentor/senior, teknisi kompresor | 58 tahun. Teknisi senior galangan Dermaga 3. Gugur melindungi bengkel di Bab 12. |
 | Empu Bramantyo | mentor, kepala penempa Penempa Sangha Gang Kuningan | 60+ tahun. Mengajarkan napas & Aether Flare kepada Gandra. |
 | Mangku | penempa Sangha, rekan | Paruh baya. Spesialis ranjau uap; ikut pengadangan & penyerbuan. |
 | Wulan | penempa Sangha, rekan | Muda, berambut pendek. Penjaga pintu & pengalih perhatian. |
-| Ayah Gandra | penjaga katup terowongan reaktor Sektor 1 | Hilang sepuluh tahun lalu akibat ledakan yang direkayasa Lupa Corp; meninggalkan bengkel rahasia + kunci kedua. |
+| Ayah Gandra | penjaga katup terowongan reaktor Sektor 1 | Hilang sepuluh tahun lalu akibat ledakan yang direkayasa Lupa Corp; meninggalkan bengkel rahasia (kuncinya dititipkan kepada Pak Raga) dan menyembunyikan kunci kedua di bawah lantai/meja kerja Dermaga 3 sekitar sebelas tahun lalu; Pak Raga tidak tahu isi sembunyian itu. |
 
 ### Tempat
 | Nama baku | Catatan |
@@ -32,7 +32,8 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Menara Reaktor Aether | pusat pengolahan daya perisai permukaan |
 | Dermaga 3 | galangan kapal tempat Gandra bekerja; hangus dibakar Lupa Corp di Bab 12, dibangun ulang sebagai Stasiun Pelita di Bab 15 |
 | Jantung Jaringan Perisai | ruang rahasia di bawah Menara Reaktor; tempat menyatukan Pelita Jiwa + kunci kedua (Bab 14) |
-| Ruang Pelita Kedua | ruang cadangan di bawah Sektor 5; sudah dikosongkan Lupa Corp (kunci asli dipindahkan ayah Gandra) |
+| Ruang Pelita Kedua | ruang cadangan di bawah Sektor 5; sudah kosong sejak ayah Gandra memindahkan kunci asli bertahun-tahun lalu — bukan dikosongkan Lupa Corp; jejak Divisi Energi hanya pemeriksaan/pencarian. Klaim Kaelen bahwa kunci sedang dalam perjalanan ke Menara adalah gertakan/kesalahpahaman. |
+| Sektor 4 | ceruk persembunyian di dekat Dermaga 3 (bab 12) |
 | Bengkel Rahasia Ayah Gandra | di bawah galangan Dermaga 3; berisi catatan & peta jaringan perisai (dibuka Bab 13) |
 
 ### Faksi
@@ -48,8 +49,8 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Aether Lantern Shield | kubah perisai cahaya hampa pembalik kinetik |
 | Aether Flare | gelombang kejutan cahaya panas pemutus sirkuit |
 | Boiler-Godframe | zirah berat bermotor pneumatik buatan Lupa Corp; model khas novel ini (jangan dipinjam ke novel lain) |
-| Kunci Kedua Pelita | lentera perunggu kecil, kunci cadangan jaringan perisai; diwariskan ayah Gandra → Pak Raga → Gandra |
-| Proyek Pelita Padam | rencana rahasia Lupa Corp memutus jaringan perisai; dipicu oleh perangkat pemutus di Menara Reaktor |
+| Kunci Kedua Pelita | lentera perunggu kecil, kunci cadangan jaringan perisai; disembunyikan ayah Gandra di Dermaga 3, ditemukan Gandra — Pak Raga tidak pernah memegangnya. Yang dititipkan ayah kepada Pak Raga adalah kunci kecil bengkel rahasia, diberikan saat Pak Raga sekarat (bab 12). |
+| Proyek Pelita Padam | rencana rahasia Lupa Corp memutus jaringan perisai; perangkat pemutus di Menara Reaktor adalah perangkat kedua/cadangan Divisi Energi — cakram di Pintu Air Dua benar-benar dihancurkan di bab 6. |
 | Senjata Pemutus Sirkuit Kaelen | laras berukir sirkuit tiga lapis; tembakan memutus sirkuit; dihancurkan Aether Flare di Bab 14 |
 | Hound-Drones | mesin pemindai melayang bermata laser inframerah buatan Lupa Corp |
 
@@ -72,7 +73,6 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 
 | Bab | Hari/waktu | Lokasi akhir | Siapa hadir |
 |---|---|---|---|
-| Bab | Hari/waktu | Lokasi akhir | Siapa hadir |
 |---|---|---|---|
 | 1 | Malam 1 (21:00 WIB) | Galangan Kapal Dermaga 3 | Gandra, Tara Kirana, Pak Raga, Perwira Kaelen |
 | 2 | Malam 1 (23:00 WIB) | Ruang Tempa Bawah Tanah Gang Kuningan | Gandra, Tara Kirana, Penjaga Pintu Kanal Tua |
@@ -89,3 +89,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | 13 | Hari 11 (dini hari) | Bengkel Rahasia Ayah Gandra | Gandra, Tara Kirana, Empu Bramantyo |
 | 14 | Fajar Hari 11 (lanjutan dini hari bab 13) | Jantung Jaringan Perisai (bawah Menara Reaktor) | Gandra, Tara Kirana, Mangku, Wulan, Empu Bramantyo, Perwira Kaelen |
 | 15 | +3 minggu setelah Hari 11 | Stasiun Pelita Bawah-Batavia | Gandra, Tara Kirana, Empu Bramantyo, Mangku, Wulan, warga |
+
+## Keputusan kanon audit 2027-01-02
+
+- Pak Raga berpisah di pintu palka bab 1 dan kembali menjaga galangan; ia tahu serangan malam pertama, belum tahu rencana Sangha/konvoi sampai dihubungi lewat jaringan pipa.
+- Markas Penempa Sangha di Gang Kuningan, dicapai lewat lorong Sektor 1 (bukan markas di Sektor 1).
+- Kunci kedua disembunyikan ayah Gandra di Dermaga 3; kunci bengkel rahasia yang dititipkan kepada Pak Raga. Ruang Pelita Kedua kosong sejak ayah memindahkan kunci asli.
+- Perangkat pemutus di Menara Reaktor adalah perangkat kedua/cadangan Divisi Energi.
+- Jaringan perisai berjalan dalam mode cadangan Menara Reaktor selama Pelita Jiwa dan kunci kedua terpisah bertahun-tahun, melemah perlahan; penyatuan di jantung jaringan memperbarui/menguatkan, bukan menciptakannya dari nol.
+- Timeline akhir dikompres jujur: bab 12 malam Hari 10–11, bab 13 dini Hari 11, bab 14 fajar Hari 11.

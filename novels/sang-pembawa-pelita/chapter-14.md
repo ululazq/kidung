@@ -27,7 +27,7 @@ Gandra mengangguk, merasakan kehangatan di dadanya yang tidak datang dari pelita
 
 "Maka kita harus selesai sebelum itu terjadi," sambung Gandra. "Tara, bagaimana cara menggabungkan Pelita Jiwa dan kunci kedua di jantung jaringan ini?"
 
-Tara membuka buku catatan ayah Gandra, membaca diagram yang digambarnya dengan saksama. "Menurut catatan ayahmu, kita harus menempatkan kunci kedua di dasar pilar, lalu mengarahkan Pelita Jiwa ke permukaan kristalnya. Cahaya dari kedua lentera itu akan menyatu di dalam pilar, dan jaringan perisai akan menyala kembali."
+Tara membuka buku catatan ayah Gandra, membaca diagram yang digambarnya dengan saksama. "Menurut catatan ayahmu, kita harus menempatkan kunci kedua di dasar pilar, lalu mengarahkan Pelita Jiwa ke permukaan kristalnya. Cahaya dari kedua lentera itu akan menyatu di dalam pilar, dan jaringan perisai yang melemah akan diperbarui dan dikuatkan menyala kembali."
 
 "Kalau begitu, mari kita mulai," kata Gandra.
 
@@ -37,7 +37,7 @@ Namun sebelum mereka sempat bergerak, getaran keras mengguncang ruangan. Dari ba
 
 "Mereka menemukan kita," kata Mangku, wajahnya tegang. "Lebih cepat dari perkiraan."
 
-Pintu besi itu terbuka dengan dentuman, dan Perwira Kaelen melangkah masuk, diikuti oleh belasan prajurit zirah hitam. Di belakang mereka, dua *Boiler-Godframe* berdiri di lorong, reaktor mereka menyala oranye.
+Pintu besi itu terbuka dengan dentuman, dan Perwira Kaelen melangkah masuk, diikuti oleh belasan prajurit zirah hitam. Di belakang mereka, dua *Boiler-Godframe* berdiri di lorong, reaktor mereka menyala oranye — tetapi lorong dan pintu ruangan terlalu sempit bagi badan mereka; keduanya tertahan di luar, hanya bisa menjaga jalan keluar.
 
 "Kau pikir kau bisa bersembunyi di bawah Menara Reaktor milikku, Anak Muda?" kata Kaelen, suaranya dingin. "Aku tahu setiap inci dari gedung ini—termasuk ruangan yang tidak tercatat di peta mana pun."
 
@@ -107,11 +107,11 @@ Gandra menunduk, merasakan kehangatan kata-kata itu. "Terima kasih, Empu. Tapi a
 
 "Itulah yang membuatmu layak," kata Empu Bramantyo. "Orang-orang yang bisa melakukannya sendirian tidak pernah benar-benar melindungi apa pun. Mereka hanya melindungi diri mereka sendiri."
 
-Di belakangnya, Tara menyelesaikan pekerjaannya. Kunci kedua itu menyala di dasar pilar kristal, dan cahaya keemasan dari jantung jaringan perisai itu membubung ke atas, menerangi seluruh ruangan. Di seluruh Bawah-Batavia, lampu-lampu sektor mulai menyala lebih terang, dan di permukaan, para warga yang sedang menunggu fajar melihat sesuatu yang belum pernah mereka lihat selama bertahun-tahun: perisai Bawah-Batavia, menyala kembali.
+Di belakangnya, Tara menyelesaikan pekerjaannya. Kunci kedua itu menyala di dasar pilar kristal, dan cahaya keemasan dari jantung jaringan perisai itu membubung ke atas, menerangi seluruh ruangan. Di seluruh Bawah-Batavia, lampu-lampu sektor mulai menyala lebih terang, dan di permukaan, para warga yang sedang menunggu fajar melihat sesuatu yang belum pernah mereka lihat selama bertahun-tahun: perisai Bawah-Batavia, diperbarui menyala kembali dengan kekuatan penuh.
 
-"Perisainya menyala," bisik Tara, air mata mengalir di pipinya. "Gandra... perisai Bawah-Batavia menyala kembali."
+"Perisainya menyala," bisik Tara, air mata mengalir di pipinya. "Gandra... perisai Bawah-Batavia diperbarui menyala kembali."
 
-Gandra berdiri di tengah ruangan, memegang *Pelita Jiwa* yang menyala terang di satu tangan dan kunci kedua di tangan yang lain. Di sekelilingnya, para prajurit Lupa Corp yang tersisa mulai menurunkan senjata mereka, dan Kaelen terkapar di lantai, tidak berdaya.
+Gandra berdiri di tengah ruangan, memegang *Pelita Jiwa* yang menyala terang di satu tangan dan kunci kedua — yang baru ia ambil kembali dari dasar pilar setelah penyatuan selesai — di tangan yang lain. Di sekelilingnya, para prajurit Lupa Corp yang tersisa mulai menurunkan senjata mereka, dan Kaelen terkapar di lantai, tidak berdaya.
 
 "Kita menang," bisik Gandra. "Bawah-Batavia aman."
 
@@ -123,4 +123,4 @@ Di sekelilingnya, para prajurit Lupa Corp yang tersisa mulai meletakkan senjata 
 
 Tara menutup buku catatan ayah Gandra dengan hati-hati, menyimpannya di dalam tasnya. "Buku ini akan kita simpan di Gang Kuningan, sebagai bagian dari arsip Penempa Sangha. Generasi berikutnya akan membaca kisah tentang penjaga katup yang menyembunyikan kunci, teknisi tua yang menjaganya, dan pembawa pelita yang menyelesaikan semuanya."
 
-Gandra menatap pilar kristal yang kini menyala terang, dan untuk sesaat, ia merasakan kehadiran dua orang yang tidak bisa lagi berdiri di sampingnya. "Ayah," bisiknya, "Pak Raga. Kalian bisa beristirahat sekarang. Perisai ini menyala kembali—dan kali ini, ia akan tetap menyala."
+Gandra menatap pilar kristal yang kini menyala terang, dan untuk sesaat, ia merasakan kehadiran dua orang yang tidak bisa lagi berdiri di sampingnya. "Ayah," bisiknya, "Pak Raga. Kalian bisa beristirahat sekarang. Perisai ini diperbarui menyala kembali—dan kali ini, ia akan tetap menyala."

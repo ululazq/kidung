@@ -99,18 +99,16 @@ Udara di ruang tempa itu terasa dingin seketika. Gandra menggenggam pelita di pi
 
 "Kalau begitu," kata Gandra, "kita tidak boleh membiarkan konvoi itu sampai ke Menara Reaktor."
 
-Empu Bramantyo menatapnya lama, lalu mengangguk. "Besok malam, kau akan bertarung sebagai Penempa Sangha untuk pertama kalinya. Ada satu malam tersisa—gunakan untuk berlatih, dan ingat sumpahmu, Gandra. Perisai ini bukan milikmu—ia milik seluruh Bawah-Batavia."
+Empu Bramantyo menatapnya lama, lalu mengangguk. "Malam ini juga, kau akan bertarung sebagai Penempa Sangha untuk pertama kalinya. Sisa hari ini gunakan untuk berlatih, dan ingat sumpahmu, Gandra. Perisai ini bukan milikmu—ia milik seluruh Bawah-Batavia."
 
-"Ada satu hal lagi," kata Tara seraya menutup tabletnya. "Pak Raga di Dermaga 3 belum tahu apa-apa tentang semua ini. Kalau konvoi itu melewati Pintu Air Dua, jalur terpendek menuju Menara Reaktor melintasi dekat galangan. Mungkin kita harus memberi tahu dia."
+"Ada satu hal lagi," kata Tara seraya menutup tabletnya. "Pak Raga di Dermaga 3 tahu serangan malam pertama, tetapi belum tahu apa-apa tentang konvoi dan rencana Sangha ini. Kalau konvoi itu melewati Pintu Air Dua, jalur terpendek menuju Menara Reaktor melintasi dekat galangan. Mungkin kita harus memberi tahu dia."
 
 Gandra mengangguk. Sejak kecil, Pak Raga adalah orang yang mengajarinya membaca skematik, mengenali bunyi katup yang mulai aus, dan menepati janji. "Aku akan kirim kabar lewat jaringan pipa. Pak Raga kenal setiap lorong di sekitar Dermaga 3 lebih baik dari siapa pun. Kalau ada yang bisa menyiapkan rute aman, dialah orangnya."
 
-"Dan setelah malam ini," kata Tara, "mungkin kita juga bisa bertanya kepadanya tentang terowongan reaktor itu. Sepuluh tahun lalu, Pak Raga masih bekerja di galangan—mungkin ia ingat sesuatu tentang ledakan itu."
+"Dan setelah pengadangan malam ini," kata Tara, "mungkin kita juga bisa bertanya kepadanya tentang terowongan reaktor itu. Sepuluh tahun lalu, Pak Raga masih bekerja di galangan—mungkin ia ingat sesuatu tentang ledakan itu."
 
 Gandra menatap pelita di pinggangnya. "Mungkin. Tapi malam ini, fokus kita satu: menghentikan konvoi itu."
 
 Malam turun di atas Gang Kuningan, dan di dalam ruang tempa, Empu Bramantyo menyerahkan kepada Gandra sebatang sabuk kulit tempat pelita itu bisa digantung dengan aman di pinggang. "Bawa ini," katanya. "Pelita itu bagian dari tubuhmu sekarang. Jaga ia seperti kau menjaga nyawamu sendiri—karena mulai malam ini, ia dan kau tidak bisa dipisahkan."
 
 Gandra mengenakan sabuk itu, merasakan bobot pelita yang hangat di pinggangnya. Di luar, hujan gerimis kembali turun, membasahi atap-atap Gang Kuningan, dan di kejauhan, lampu-lampu Pintu Air Dua menyala redup—menunggu kedatangan konvoi yang akan segera lewat, dan bersama mereka, pertarungan pertama seorang penjaga pelita.
-
-Gandra mengangguk. "Aku kirim pesan melalui jaringan pipa. Pak Raga kenal setiap katup dan lorong di sekitar Dermaga 3—kalau ada sesuatu yang tidak beres, dialah orang pertama yang akan tahu."

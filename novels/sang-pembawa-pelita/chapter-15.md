@@ -7,7 +7,7 @@ Tiga minggu setelah runtuhnya Proyek Pelita Padam dan penahanan Perwira Kaelen, 
 
 Di ambang pintu, sebuah papan nama baru terpasang dengan ukiran huruf keemasan: *STASIUN PELITA BAWAH-BATAVIA*.
 
-Seorang perempuan tua—ibu dari salah satu teknisi yang dulu bekerja bersama Pak Raga—melangkah mendekat, menggenggam tangan Gandra. "Nak, tiga minggu lalu aku bilang kau bisa menghentikan mereka. Kau melakukannya. Sekarang kau membangun rumah untuk cahaya kita. Kalau Pak Raga bisa melihat ini... ia pasti tersenyum."
+Seorang perempuan tua—ibu dari salah satu teknisi yang dulu bekerja bersama Pak Raga—melangkah mendekat, menggenggam tangan Gandra. "Nak, sejak dulu aku percaya kau bisa menghentikan mereka. Kau melakukannya. Sekarang kau membangun rumah untuk cahaya kita. Kalau Pak Raga bisa melihat ini... ia pasti tersenyum."
 
 Gandra menunduk sebentar, lalu mengangkat wajahnya dengan senyum yang hangat. "Terima kasih, Bu. Tapi ini bukan rumahku—ini rumah kita semua."
 
@@ -81,13 +81,13 @@ Di udara di samping mereka, untuk sesaat, Gandra merasa melihat dua bayangan—a
 
 Gandra melangkah keluar dari altar, berdiri di ambang pintu Stasiun Pelita Bawah-Batavia. Di pelataran, para warga mulai menyalakan lampu-lampu perunggu, dan anak-anak berlarian membawa buku-buku sumbangan ke rak-rak baru. Tara berdiri di sampingnya, dan di belakang mereka, papan nama kayu jati berukir huruf keemasan menyala redup diterpa cahaya senja.
 
-"Besok kita mulai mendata cerita warga sektor satu sampai lima," kata Tara seraya membuka tabletnya. "Kau siap, Penjaga Pelita?"
+"Besok kita mulai mendata cerita warga Sektor 1 sampai 5," kata Tara seraya membuka tabletnya. "Kau siap, Penjaga Pelita?"
 
 Gandra menatap tablet itu, lalu menatap pelataran yang mulai sepi. "Ada satu hal lagi yang ingin kulakukan sebelum besok. Aku ingin mengunjungi makam Pak Raga—dan membawakan sesuatu untuknya."
 
 "Aku ikut," kata Tara. "Kita bisa berangkat sekarang, sebelum senja benar-benar hilang."
 
-Makam Pak Raga terletak di bukit kecil di tepi Sektor 1, tempat ia dilahirkan dan dibesarkan. Gandra berlutut di depan batu nisan sederhana itu, meletakkan kunci pas tua Pak Raga—kunci pas yang ia bawa sejak malam Dermaga 3—di atas tanah di depannya.
+Makam Pak Raga terletak di bukit kecil di tepi Sektor 1, tempat ia dilahirkan dan dibesarkan. Gandra berlutut di depan batu nisan sederhana itu, meletakkan kunci pas tua Pak Raga—kunci pas yang ia bawa sejak malam Dermaga 3—di atas tanah di depannya untuk sesaat, lalu memungutnya kembali: kunci itu akan disimpan di altar Stasiun Pelita, bukan ditinggalkan di makam.
 
 "Aku membawa ini kembali, Pak," bisik Gandra. "Bukan untuk dikubur, tetapi untuk dijaga—seperti kau menjaganya selama ini. Stasiun Pelita akan menyimpannya di altar, supaya semua orang tahu bahwa penjaga pertama cahaya ini adalah seorang teknisi tua yang tidak pernah menyerah."
 

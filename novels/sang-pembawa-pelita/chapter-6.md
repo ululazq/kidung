@@ -113,9 +113,7 @@ Wulan menatapnya sejenak, lalu mengangguk. "Kalau begitu, jangan sampai perisai 
 
 "Ia tidak akan jatuh," jawab Gandra. "Aku berjanji."
 
-Gandra menatap cakram tembaga itu, lalu menatap rekan-rekannya. Ia menarik napas panjang, dan mengambil keputusan. "Tara, foto semua yang bisa kau foto. Nomor seri, simbol, struktur internalnya. Lalu kita hancurkan cakram ini—tapi kita simpan satu potongannya sebagai bukti."
-
-"Aku sudah merekam semuanya sejak kita membuka kotaknya," kata Tara, mengangkat tabletnya. "Termasuk nomor seri dan simbol matahari terbelah itu. Kalau kita butuh bukti untuk warga, kita punya lebih dari cukup."
+"Aku sudah merekam semuanya sejak kita membuka kotaknya," kata Tara, mengangkat tabletnya. "Termasuk nomor seri dan simbol matahari terbelah itu. Kalau kita butuh bukti untuk warga, kita punya lebih dari cukup — dan kita simpan satu potongannya."
 
 "Bagus," kata Gandra. "Sekarang, mari kita hancurkan pemutus perisai ini sebelum ia sempat dipasang di mana pun."
 

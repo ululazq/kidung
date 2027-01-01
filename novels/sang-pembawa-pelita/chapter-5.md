@@ -33,12 +33,6 @@ Gandra memejamkan mata, membayangkan pelita itu menyala di telapak tangannya sep
 
 "Bagus," kata Empu Bramantyo. "Sekarang, pertahankan bentuk itu sambil kau bergerak."
 
-"Kecilkan," perintah Empu Bramantyo. "Bayangkan perisai itu seukuran telapak tanganmu. Tidak lebih."
-
-Gandra memejamkan mata, membayangkan pelita itu menyala di telapak tangannya seperti lentera kecil. Ia menghembuskan napas, dan kubah itu menyusut—perlahan, sentimeter demi sentimeter, hingga hanya menyelimuti genggamannya seperti sarung tangan cahaya.
-
-"Bagus," kata Empu Bramantyo. "Sekarang, pertahankan bentuk itu sambil kau bergerak."
-
 Selama satu jam berikutnya, Gandra berlatih bergerak di sekitar arena dengan perisai kecil yang menyala di tangannya—melangkah, membungkuk, berputar—sambil mempertahankan bentuk perisai itu tetap utuh. Beberapa kali kubah itu melebar lagi saat ia terkejut oleh suara lonceng yang berdentang, dan beberapa kali ia harus berhenti untuk mengatur napas.
 
 "Kau masih terlalu kaku," kata Empu Bramantyo dari pinggir arena. "Perisai kecil itu bukan tameng yang kau bawa—ia kulit kedua. Jangan pikirkan bentuknya. Biarkan ia mengikuti gerakanmu."
@@ -95,13 +89,13 @@ Tara mengetuk pintu, masuk membawa dua cangkir teh jahe. "Masih terjaga? Aku jug
 
 "Setuju," kata Tara. "Tapi ada satu masalah. Jaringan pengintai melaporkan bahwa pasukan Lupa Corp mulai berpatroli di sekitar Sektor 5 sejak kemarin malam. Mereka mungkin sudah mencium sesuatu."
 
-"Kalau begitu," kata Gandra, "kita tidak punya banyak waktu. Besok, kita cari jalan ke Sektor 5."
+"Kalau begitu," kata Gandra, "kita tidak punya banyak waktu. Malam ini kita adang konvoi di Pintu Air Dua dulu; sesudah itu, kita cari jalan ke Sektor 5."
 
 "Dan kita tidak akan pergi sendirian," tambah Tara. "Empu Bramantyo sudah menghubungi dua penempa lain dari Sangha—mereka akan bergabung dengan kita di persimpangan terowongan timur. Untuk pertama kalinya, kita akan bergerak sebagai satu barisan."
 
 Gandra menatap pelita di pangkuannya, merasakan denyut keemasan yang berdetak pelan. "Untuk pertama kalinya," ulangnya. "Bagus. Karena kalau tebakan Tara benar dan Lupa Corp sedang bersiap di Sektor 5, kita akan butuh setiap tangan yang bisa kita dapatkan."
 
-"Besok," bisik Gandra ke dalam keheningan, "kita mulai mencari jawaban."
+"Malam ini," bisik Gandra ke dalam keheningan, "kita mulai mencari jawaban."
 
 Ia meletakkan pelita itu di samping bantalnya, membiarkan pendaran keemasan itu menyinari langit-langit kamar. Sebelum memejamkan mata, ia menggosok kisi perunggu lentera itu dengan ibu jarinya—kebiasaan yang kini terasa seperti bagian dari dirinya. "Ayah," bisiknya, "kalau kau masih bisa mendengar dari mana pun kau berada, aku janji. Kali ini aku tidak akan berhenti sebelum menemukan kebenarannya."
 

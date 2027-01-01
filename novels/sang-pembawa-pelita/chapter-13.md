@@ -99,6 +99,6 @@ Empu Bramantyo mengangguk, dan untuk pertama kalinya, senyumnya penuh. "Itulah h
 
 Gandra berdiri, menyematkan *Pelita Jiwa* di pinggangnya dan menyimpan kunci kedua di balik mantelnya. Ia menatap bengkel rahasia ayahnya sekali lagi, lalu menoleh kepada Tara dan Empu Bramantyo.
 
-"Besok," kata Gandra, "kita pergi ke jantung jaringan perisai. Dan kali ini, kita tidak akan berhenti sampai Bawah-Batavia aman."
+"Fajar ini," kata Gandra, "kita pergi ke jantung jaringan perisai. Dan kali ini, kita tidak akan berhenti sampai Bawah-Batavia aman."
 
 Di luar, fajar mulai menyingsing di atas Dermaga 3 yang hangus, dan di kejauhan, lampu-lampu Menara Reaktor Aether masih menyala—menunggu pertarungan terakhir antara api pemusnah dan cahaya yang tidak pernah benar-benar padam.

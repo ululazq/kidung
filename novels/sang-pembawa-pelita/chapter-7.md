@@ -83,7 +83,7 @@ Di dalam, ruangan bundar itu kosong. Di tengahnya, sebuah alas batu kosong, dan 
 
 "Terlambat," bisik Tara. "Mereka sudah mengambilnya."
 
-Gandra berdiri di tengah ruangan kosong itu, merasakan kehampaan yang tidak hanya datang dari alas batu itu, tetapi juga dari dalam dirinya. Sepuluh tahun lalu, ayahnya meninggal di terowongan ini untuk melindungi sesuatu. Dan sekarang, sesuatu itu telah diambil oleh orang-orang yang sama.
+Gandra berdiri di tengah ruangan kosong itu, merasakan kehampaan yang tidak hanya datang dari alas batu itu, tetapi juga dari dalam dirinya. Sepuluh tahun lalu, ayahnya meninggal di terowongan ini untuk melindungi sesuatu. Namun jejak debu dan ukiran di ruangan itu tua — ruangan ini sudah kosong bertahun-tahun, sejak ayahnya sendiri memindahkan kunci asli dari sini. Divisi Energi baru-baru ini hanya memeriksa dan mencari, belum menemukan apa pun.
 
 Tara berjalan mengelilingi ruangan itu, menyorotkan senternya ke dinding-dinding. "Ada sesuatu di sini," katanya, berhenti di depan sebuah panel batu yang nyaris tak terlihat. "Ukiran. Ini aksara Kuno—sama dengan yang ada di ruang tempa Gang Kuningan."
 
