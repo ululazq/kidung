@@ -35,7 +35,7 @@ Wira menatap Pak Karjo. Di dalam dadanya, dunia berputar — lima tahun rasa ber
 
 "Kau tahu ini sejak kapan?" bisik Wira.
 
-"Sejak tiga hari yang lalu." Pak Karjo akhirnya menatapnya. "Ketika aku melihat pemotong katup di gerobak ketiga — umpan Raksa — aku mengenalinya. Aku pernah melihat alat itu, lima tahun lalu, di galangan itu. Aku tidak tahu bagaimana mengatakannya padamu. Aku tidak tahu apakah kau siap mendengarnya."
+"Sejak enam hari yang lalu." Pak Karjo akhirnya menatapnya. "Ketika kabar pengadangan pipa utara sampai padaku — kotak umpan Raksa yang disebut-sebut berisi pemotong katup — aku mengenalinya dari namanya. Aku pernah melihat alat itu, lima tahun lalu, di galangan itu. Aku tidak tahu bagaimana mengatakannya padamu. Aku tidak tahu apakah kau siap mendengarnya."
 
 Wira duduk di lantai batu — perlahan, seperti orang yang kakinya tidak lagi menopangnya. Ia menatap pipa kuningan yang patah di tangannya, dan untuk waktu yang lama, ia tidak berbicara.
 
@@ -55,11 +55,11 @@ Ia menutup matanya. Di dalam dadanya, sesuatu yang telah membeku selama lima tah
 
 Dan di lengannya yang mati, untuk pertama kalinya sejak galangan itu, ia merasakan sesuatu.
 
-Bukan panas. Bukan dingin. Tetapi denyut — denyut yang samar, seperti jantung yang baru saja mulai berdetak setelah lama berhenti. Sarung tembaga itu, yang selama dua hari tergantung mati di sisinya, mulai menyala — redup, ragu-ragu, seperti lampu yang mencoba menyala kembali.
+Bukan panas. Bukan dingin. Tetapi denyut — denyut yang samar, seperti jantung yang baru saja mulai berdetak setelah lama berhenti. Sarung tembaga itu, yang sejak semalam tergantung mati di sisinya, mulai menyala — redup, ragu-ragu, seperti lampu yang mencoba menyala kembali.
 
 Wira membuka matanya. Ia menatap lengannya — dan ia mengerti.
 
-Thermal Freeze menyerap karena ia takut kehilangan. Steam Barrier menahan karena ia takut ditinggalkan. Dua lapisan, dua cara menanggapi rasa takut yang sama — rasa takut yang telah ia bawa selama lima tahun, yang telah membuatnya menahan semuanya sendirian.
+Kata-kata Empu Tirto di laboratorium itu kembali kepadanya: Thermal Freeze menyerap karena takut kehilangan; Steam Barrier menahan karena takut ditinggalkan. Dua lapisan, dua cara menanggapi rasa takut yang sama — rasa takut yang telah ia bawa selama lima tahun, yang telah membuatnya menahan semuanya sendirian.
 
 Tetapi malam ini, ia telah melihat kebenarannya: ia tidak pernah sendirian. Joko tidak meninggalkannya — Joko tewas di sampingnya, ketika Wira memegang katup itu dengan tangan kosong. Empu Tirto tidak meninggalkannya — Empu Tirto mati untuk memberinya waktu. Dan di belakangnya, di Kamar Kunci itu, enam penempa Sangha, Pak Karjo, Giyo, dan Ratih — mereka semua berdiri, menunggu, siap menahan bersamanya.
 

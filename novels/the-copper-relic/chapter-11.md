@@ -123,7 +123,7 @@ Wira menatap lelaki tua itu lama. Lalu ia mengangguk.
 
 "Kalau begitu," katanya, "kita bergerak malam ini."
 
-Malam itu, ketika mereka bersiap di bawah Kamar Kunci, Wira mendengar sesuatu yang tidak ia dengar sebelumnya: Empu Tirto, yang sedang berbicara pelan kepada pipa kuningan tua di tangannya — pipa sumpah yang sama yang ia berikan kepada Wira seminggu yang lalu.
+Malam itu, ketika mereka bersiap di bawah Kamar Kunci, Wira mendengar sesuatu yang tidak ia dengar sebelumnya: Empu Tirto, yang sedang berbicara pelan kepada pipa kuningan tua di tangannya — pipa sumpahnya sendiri, pasangan dari pipa yang ia berikan kepada Wira seminggu yang lalu.
 
 "Aku sudah menunggu dua puluh tahun untuk memperbaiki kesalahanku, Vorak," gumam lelaki tua itu. "Dan malam ini, aku akan melakukannya — dengan cara yang tidak akan pernah kau duga."
 

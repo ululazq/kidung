@@ -97,7 +97,7 @@ Ia menoleh ke arah pintu air utama — tempat Pak Karjo berdiri di ambang pintu,
 
 Malam itu, galangan kapal raya — benteng Iron Coven, tempat uji coba pemotong katup pertama, tempat Joko tewas lima tahun lalu — jatuh. Vorak dilumpuhkan, Raksa ditangkap oleh warga yang ia teror, dan di jantung Bawah-Batavia, katup sentral berdetak — tidak seperti jantung yang sakit, tetapi seperti jantung yang telah dibebaskan.
 
-Ketika uap itu akhirnya mereda, Wira berdiri di depan katup sentral yang terbuka, dengan Ratih di sampingnya dan pipa kuningan yang patah di tangannya. Ia menatap jari-jari tangan kanannya — dua di antaranya tetap putih, tetap kaku, tetap tidak bisa digerakkan. Harga yang tidak bisa dibayar dua kali, kata Vorak. Wira telah membayarnya dua kali — dan dua jari itu adalah sisa dari harga itu, yang akan ia bawa selamanya.
+Ketika uap itu akhirnya mereda, Wira berdiri di depan katup sentral yang terbuka, dengan Ratih di sampingnya dan pipa kuningan yang patah di tangannya. Ia menatap jari-jari tangan kanannya — dua di antaranya tetap putih, tetap kaku, tetap tidak bisa digerakkan. Harga yang tidak bisa dibayar dua kali, kata Vorak. Wira telah membayarnya tiga kali — dan dua jari itu adalah sisa dari harga itu, yang akan ia bawa selamanya.
 
 "Kau menyesalinya?" tanya Ratih pelan.
 

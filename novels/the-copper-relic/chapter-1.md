@@ -17,7 +17,7 @@ Pedagang tua itu menepuk bahu Wira dengan wajah lega, mengembuskan asap pipa tem
 
 Wira tersenyum tipis. "Simpan saja uangmu untuk persediaan suku cadang bulan depan, Pak Karjo. Kami para pekerja kanal harus saling menjaga."
 
-Namun saat matanya menatap serpihan logam katup yang retak di atas meja kerja, bayangan kenangan kelam lima tahun lalu mendadak berkelebat di benaknya — bayangan kebocoran uap di galangan kapal raya yang merenggut nyawa saudaranya karena tangannya yang terbakar tidak sempat memutar katup pengaman tepat waktu. Wira mengepalkan jemarinya yang bernoda bekas luka di sekitar tangkai kunci pas tembaga, meresapi rasa bersalah yang masih mengendap dingin di dadanya. Kegagalan masa lalu itu telah membuatnya bersumpah untuk tidak membiarkan satu pun sistem keamanan mekanis di sekitarnya runtuh lagi.
+Namun saat matanya menatap serpihan logam katup yang retak di atas meja kerja, bayangan kenangan kelam lima tahun lalu mendadak berkelebat di benaknya — bayangan kebocoran uap di galangan kapal raya yang merenggut nyawa saudaranya karena tangannya yang terbakar tidak sempat memutar katup pengaman tepat waktu. Wira mengepalkan jemarinya yang bernoda bekas luka di sekitar tangkai kunci pas tembaga, meresapi rasa bersalah yang masih mengendap dingin di dadanya. Sejak malam itu, setiap katup pengaman yang ia sentuh ia periksa dua kali — seolah pemeriksaan kedua bisa menebus yang pertama.
 
 Sebelum Wira sempat merapikan perkakas kerjanya di atas rak besi, pintu palka kayu bengkel terbanting terbuka. Seorang gadis muda menyerbu masuk — jaket parasutnya basah oleh hujan, tas selempangnya penuh gulungan naskah kuno — dan berbalik untuk menutup pintu di belakangnya dengan napas yang memburu.
 
@@ -25,7 +25,7 @@ Sebelum Wira sempat merapikan perkakas kerjanya di atas rak besi, pintu palka ka
 
 "Ratih?" Wira melepaskan kacamata gogelnya. "Ada apa malam-malam begini? Kenapa kau berlari seperti dikejar—"
 
-"Aku dikejar agen paramiliter *The Iron Coven*, Wira!" Ratih mengunci selak pintu palka rapat-rapat, lalu meletakkan sebuah peti kayu berbalut pelat tembaga tebal berukir simbol-simbol geometris tua di atas meja kerja. "Aku menemukan peti ini di dalam lorong laboratorium rahasia reruntuhan benteng Kuno di Sektor Tiga. Kunci elektromagnetik dan paku pasak mekanisnya terkunci rapat. Hanya montir dengan intuisi sirkuit sepertimu yang bisa membukanya!"
+"Aku dikejar agen paramiliter *The Iron Coven*, Wira!" Ratih mengunci selak pintu palka rapat-rapat, lalu meletakkan sebuah peti kayu berbalut pelat tembaga tebal berukir simbol-simbol geometris tua di atas meja kerja. "Peti ini kuambil dari lorong laboratorium Kuno di bawah reruntuhan benteng Sektor Tiga. Kunci elektromagnetik dan paku pasak mekanisnya terkunci rapat. Hanya montir dengan intuisi sirkuit sepertimu yang bisa membukanya!"
 
 Wira mengamati peti tembaga itu. Ukiran roda gigi melingkar dan jalur kuningan halus di permukaannya memancarkan daya tarik teknologi masa lalu buatan Empu Aether yang sangat langka.
 

@@ -103,7 +103,7 @@ Wira menatap pipa yang patah itu. Ia ingin marah — pada Vorak, pada dirinya se
 
 "Lenganmu," kata Ratih pelan, duduk di sampingnya. "Wira, kita harus—"
 
-"Tidak ada yang bisa dilakukan." Wira menatap lengannya — putih, kaku, seperti lilin yang tidak pernah meleleh. "Aku menguras semuanya. Vorak bilang aku tidak bisa membayar harga itu dua kali. Ia benar. Aku sudah membayarnya — dua kali. Dan sekarang, tidak ada yang tersisa."
+"Tidak ada yang bisa dilakukan." Wira menatap lengannya — putih, kaku, seperti lilin yang tidak pernah meleleh. "Aku menguras semuanya. Vorak bilang aku tidak bisa membayar harga itu dua kali. Ia benar. Aku sudah membayarnya — tiga kali. Dan sekarang, tidak ada yang tersisa."
 
 Radio tua di sudut ruangan berderak — dan suara yang mereka kenal memenuhi Kamar Kunci: suara Vorak, yang diperbesar oleh pengeras suara galangan.
 

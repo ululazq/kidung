@@ -1,46 +1,26 @@
-# Continuity Report: The Copper Relic
+# Laporan Kontinuitas: The Copper Relic
 
-Tanggal: 2026-08-09
-Audit setelah novel tuntas 15/15 bab.
+Tanggal audit: 2027-01-02
+Cakupan: bab 1–15 (status Complete terverifikasi dari frontmatter README) terhadap `bible.md` dan `outline.md`.
+Laporan ini menggantikan laporan 2026-08-09. Klaim lama "nol baris verbatim antara the-copper-relic dan semua novel lain" tidak terbukti: bab 1 berbagi dua kalimat verbatim dengan bab 1 *The Cinder Relic*. Panjang bab mentah 1.555–1.862 kata (target 1.500–2.500), nol H1.
 
-## Status
+## Temuan dan perbaikan yang diterapkan
 
-**Selesai — 15/15 bab ditulis, diaudit, dan diverifikasi.**
-Build hijau, situs merender 15 bab (ch1 = 1.841 kata, ch15 = 1.541, semuanya dalam band 1.500–2.500).
+1. **Verbatim lintas novel**: kalimat sumpah wound dan kalimat penemuan peti di bab 1 identik dengan *The Cinder Relic* bab 1. Keduanya ditulis ulang versi copper.
+2. **Pak Karjo mustahil tahu**: bab 13 ia mengaku tahu sejak "tiga hari yang lalu" ketika "melihat pemotong katup di gerobak ketiga" — padahal ia tidak hadir di pengadangan bab 6 (Hari 5, enam hari sebelum bab 13) dan kotak gerobak ketiga ternyata hanya berisi batu bara dan radio (umpan). Dikoreksi: ia mengenalinya enam hari lalu dari kabar pengadangan yang menyebut kotak umpan itu berisi pemotong katup.
+3. **Hitungan overdraw**: harga dibayar di bab 8, 11, dan 12 (tiga kali), tetapi bab 12/14 dan bible menyebut dua kali. Prosa dan bible diselaraskan menjadi tiga kali; dua jari mati permanen tetap sisa harganya.
+4. **Dua pipa sumpah tertukar**: bab 11 Empu Tirto berbicara kepada "pipa yang sama yang ia berikan kepada Wira" sementara Wira menggenggam pipa di pinggangnya di adegan yang sama; bab 12 Empu memakai pipa 40 tahunnya sendiri. Ditegaskan sebagai sepasang pipa: milik Wira (sumpah bab 4) dan milik Empu Tirto (menjebak bor bab 12, patah, jadi kunci bab 14); dicatat di bible.
+5. **Lengan mati "dua hari"** (bab 13) padahal lengan mati total malam sebelumnya (bab 12, Hari 10 → Hari 11). Dikoreksi menjadi "sejak semalam".
+6. **Duplikasi bab 10/13**: kalimat Thermal Freeze/Steam Barrier di bab 13 kini ditandai eksplisit sebagai ingatan kata-kata Empu Tirto, bukan pengulangan narasi.
+7. **Bible**: register dikoreksi aku/kamu → aku/kau (prosa konsisten kau); Empu Aether ditambahkan ke tabel kanon (sebelumnya dipakai tetapi tidak terdaftar).
 
-## Yang dikerjakan
+## Konsistensi terkonfirmasi
 
-**1. Perbaikan pra-tulis:** bab 1 ditulis ulang total (struktur baru: Ratih ditawan → peti dibuka di persembunyian → Thermal Freeze pertama untuk menyelamatkan). Tidak ada lagi alur "peti → relik menyatu → serangan" yang berbagi dengan novel saudara.
+- Timeline Hari 1–11 + epilog tiga minggu menyambung; "sembilan hari" bab 4 dan ultimatum tujuh/lima hari Vorak/Raksa konsisten sebagai tenggat yang dipersingkat bor yang selesai lebih awal.
+- Arc wound Joko (katup disabotase, bukan kegagalan Wira), konduit salah arah, modul pengunci, dan harmoni dua lapisan tuntas tanpa mengubah alur besar.
+- Nama pendukung (Raksa, Joko Pradana, Sardjono, Mbok Ranti, Pak Sumo, Giyo) tidak bentrok di dalam novel ini.
 
-**2. Novel dituntaskan (bab 2–15 ditulis penuh):**
-- 2: Pelarian ke perahu Pak Karjo; harga regulator pertama (jari mulai kaku)
-- 3: Pemetaan sirkuit (dua lapisan: Thermal Freeze + Steam Barrier); debut Steam Barrier
-- 4: Pertemuan dengan Empu Tirto; Vorak = mantan murid; sumpah Penempa Sangha
-- 5: Latihan presisi (13 katup + barrier endurance); radang beku mulai
-- 6: Pengadangan konvoi — ternyata umpan; Kapten Raksa debut; rencana reaktor
-- 7: Sabotase reaktor Sektor 6; ancaman lokal → ancaman kota (Vorak ultimatum + serangan balik Dermaga Barat)
-- 8: Titik tengah — Pertempuran Pintu Air Tujuh vs Copper-Godframe; Wira overdraw; Vorak mengungkap bor konduit
-- 9: Modul pengunci menyatu → kunci katup sentral lengkap; sumpah Sangha dinner
-- 10: Infiltrasi Laboratorium Uap Kuno; cetak biru katup sentral + pengaman kedua + konduit salah arah
-- 11: Sembilan zirah tempa; barrier crack + warga menyerbu; keputusan malam menyerang galangan
-- 12: Titik terendah — bentrokan galangan; Empu Tirto gugur; lengan Wira mati total
-- 13: Penerimaan diri — katup Joko disabotase Iron Coven (bukan kegagalan Wira); harmoni penuh dua lapisan
-- 14: Klimaks — penyerbuan Markas Vorak; Vorak dilumpuhkan (konduit salah arah membanjiri galangan)
-- 15: Resolusi — Stasiun Tempa Tirto diresmikan; Giyo murid pertama; Wira pelindung malam
+## Sisa (bukan blokir)
 
-**3. Audit total bab 1–15 + perbaikan:**
-- **Register**: ch1 "kamu" → "kau" (3 instance, selaras ch2–15 yang konsisten "aku/kau").
-- **Sektor**: ch1 "Sektor Enam" → "Sektor 6" (6 instance; seluruh novel kini konsisten angka).
-- **Klaim absolut motif**: ch1 "berganti menjadi kehendak murni" → "berpadu dengan kehendak untuk melindungi" (arsip akhir cinder-copy, karena bukti ch12–13 Wira masih bergulat rasa bersalah).
-- **Timestamp**: ch4 "tiga hari yang lalu" → "kemarin" (selaras timeline Hari 0 → Hari 2).
-
-**4. Timeline konsisten (Hari 1–11 + 3 minggu epilog):**
-Hari 1 (malam): ch1–2 — ch4 "sembilan hari" (dari Malam Hari 2 ke Malam Hari 11) → diverifikasi akurat.
-Referensi "tujuh hari" dari Vorak (Malam Hari 5) hingga katup jatuh (Malam Hari 11) = 6 hari → deviasi wajar (karakter salah perkiraan).
-Bor Vorak selesai lebih awal dari jadwal Raksa → dijelaskan via indra regulator Wira.
-
-**5. Nol baris verbatim (≥40 karakter)** antara the-copper-relic dan semua novel lain.
-
-**6. Dokumen disinkronkan:** bible → bab 15 (6 karakter baru + 6 tempat + 8 item + timeline Hari 1–15 + keputusan kanon), outline semua "selesai" + catatan audit, README → Complete.
-
-**7. Nama karakter pendukung terverifikasi nol bentrok:** Kapten Raksa, Joko Pradana, Empu Sardjono, Mbok Ranti, Pak Sumo, Giyo — semuanya unik di Kidungverse.
+- Ejaan "Dermaga Enam"/"Sektor Tiga" berdampingan dengan "Dermaga 6"/"Sektor 6" di judul dan dialog; diperlakukan sebagai variasi lisan, bukan drift nama.
+- Nasib Raksa ditangkap warga (bab 14) hanya dilaporkan singkat.

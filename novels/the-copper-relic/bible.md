@@ -16,6 +16,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Kapten Raksa | antagonis sekunder, ajudan Vorak | Pemimpin pasukan zirah tempa; berulang kali mengejek Wira ("sampai jumpa di galangan"). Ditangkap warga di bab 14. |
 | Empu Tirto | mentor, veteran penempa pipa Kuno | 62 tahun. Pemilik Bengkel Pintu Air Tujuh. Penyimpan modul pengunci. Gugur di bab 12. |
 | Empu Sardjono | ayah Ratih, penjaga Laboratorium Uap Kuno | Penempa Sangha. Menyembunyikan peti Regulator & meninggalkan jejak untuk Ratih; menghilang 10 tahun lalu. |
+| Empu Aether | tokoh legendaris, penempa Regulator & katup sentral dua abad lalu | Namanya dipakai sebagai penanda era. |
 | Joko Pradana | kakak Wira | Wafat 5 tahun lalu dalam kebocoran uap galangan kapal raya — sebenarnya korban uji coba pemotong katup pertama Iron Coven. Nama lengkap terungkap di plakat bab 15. |
 | Pak Karjo | warga, pedagang kanal | Pemilik perahu dagang; menyembunyikan Wira & Ratih (bab 2); memimpin warga Dermaga 6 dan galangan (bab 11, 14). |
 | Mbok Ranti | penempa Sangha | Membalut luka; kata-kata pemakaman (bab 12). |
@@ -49,7 +50,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Steam Barrier | kubah perisai penahan tekanan uap ekstrim |
 | Modul Pengunci | lempengan kuningan penyempurna regulator (bab 9); kunci katup sentral baru lengkap setelah menyatu |
 | Cetak Biru Katup Sentral | dokumen lengkap Empu Aether (ruang arsip Laboratorium Uap Kuno); mengungkap pengaman kedua & jalur konduit Vorak yang salah |
-| Pipa Sumpah | pipa kuningan berukir simbol Kuno; diserahkan Empu Tirto saat sumpah (bab 4), dipakainya menjebak bor (bab 12), ditancapkan Wira ke katup sentral (bab 14) |
+| Pipa Sumpah | sepasang pipa kuningan berukir simbol Kuno (keputusan kanon audit 2027-01-02): pipa Wira diserahkan Empu Tirto saat sumpah (bab 4); pipa Empu Tirto sendiri yang ia pakai menjebak bor (bab 12), patah, lalu ditancapkan Wira ke katup sentral (bab 14) |
 | Copper-Godframe | zirah berat bermotor pneumatik buatan Iron Coven; Vorak memakai yang berbasis cetak biru regulator |
 | Bor Konduit | bor raksasa penghubung katup sentral ke ruang Vorak; dihentikan Empu Tirto (bab 12), konduitnya salah arah → membanjiri galangan (bab 14) |
 | Katup Sentral | lihat Tempat |
@@ -60,7 +61,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Lie**: "Aku harus mengontrol semua tekanan mesin dan bahaya sendirian tanpa membiarkan siapa pun mendekat."
 - **Want**: Mengamankan bengkel mesin kanal tua dan menjaga pasokan uap warga Bawah-Batavia dari pemerasan Iron Coven.
 - **Need**: Mempercayai kawan-kawannya dan menyadari bahwa keberanian sejati lahir dari kebersamaan, bukan isolasi diri.
-- **Suara**: Ringkas, tegas, mengandalkan istilah mekanik uap dan tekanan. Register "aku/kamu". Kebiasaan: memutar engkol kunci pas tembaga saat berpikir; sejak bab 3 bisa "mendengar" mesin & katup dari jauh (indra regulator).
+- **Suara**: Ringkas, tegas, mengandalkan istilah mekanik uap dan tekanan. Register "aku/kau". Kebiasaan: memutar engkol kunci pas tembaga saat berpikir; sejak bab 3 bisa "mendengar" mesin & katup dari jauh (indra regulator).
 
 ## Antagonis: Komandan Vorak
 
@@ -72,7 +73,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 ## Sistem Kekuatan: Regulator Kuningan Sejati
 
 - **Bisa**: Membekukan energi termal (Thermal Freeze), menahan ledakan tekanan uap ekstrim (Steam Barrier), membalikkan dorongan kinetik uap panas; sejak bab 9 (modul menyatu) = kunci katup sentral yang bisa mengunci & membuka; harmoni dua lapisan (bab 13) = membuka katup sentral dari sisi yang benar.
-- **Harga**: Menyedot suhu panas tubuh Wira, membekukan pembuluh darah & jaringan otot lengan kanan secara bertahap; overdraw dua kali → dua jari tangan kanan mati permanen (bab 14–15).
+- **Harga**: Menyedot suhu panas tubuh Wira, membekukan pembuluh darah & jaringan otot lengan kanan secara bertahap; overdraw tiga kali (bab 8, 11, 12) → lengan mati total bab 12; harmoni memulihkannya kecuali dua jari tangan kanan yang mati permanen (bab 14–15).
 - **Tidak bisa**: Tidak bisa digunakan terus-menerus tanpa henti; tidak bisa menyembuhkan luka fisik; zirah berbasis cetak biru yang sama (Copper-Godframe) kebal pembekuan (bab 8) sampai harmoni penuh (bab 14).
 - **Sudah didemonstrasikan di bab**: 1 (Thermal Freeze), 3 (Steam Barrier pertama), 5 (presisi katup + ketahanan barrier), 8 (overdraw vs Copper-Godframe), 9 (kunci penuh), 13 (harmoni dua lapisan), 14 (membuka katup sentral).
 
@@ -101,5 +102,5 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - Regulator Kuningan Sejati = kunci katup sentral; dua bagian (regulator + modul pengunci) baru menjadi kunci lengkap setelah menyatu (bab 9); kunci hanya terbuka dengan harmoni dua lapisan (bab 13–14).
 - Konduit Vorak dibangun di jalur yang salah (cetak biru separuh); saat katup dibuka dari sisi yang benar, aliran membalik dan membanjiri ruangannya sendiri.
 - Joko (kakak Wira) wafat bukan karena kegagalan Wira — katupnya disabotase Iron Coven; terungkap bab 13, dihormati plakat bab 15.
-- Harga permanen: dua jari tangan kanan Wira mati; harga tidak bisa dibayar dua kali (foreshadow Vorak bab 8).
+- Harga permanen: dua jari tangan kanan Wira mati; overdraw terjadi tiga kali (bab 8, 11, 12) meski Vorak memperingatkan harga itu tidak bisa dibayar dua kali (bab 8) — harmoni bab 13 yang menyelamatkan sisanya (audit 2027-01-02).
 - "Vorak" tidak dibunuh — dilumpuhkan & diserahkan ke warga (selaras pola novel saudara).
