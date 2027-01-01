@@ -7,7 +7,7 @@ Nadia membaca buku catatan neneknya sampai halaman terakhir. Itu memakan waktu d
 
 Buku itu tebal — lebih tebal dari yang terlihat. Sampul kulitnya lusuh, jahitannya lepas di beberapa tempat, dan halaman-halamannya menguning seperti daun yang gugur terlalu cepat. Setiap kali Nadia membalik halaman, terdengar bunyi kertas yang kering seperti sayap capung tua. Ia bisa mencium bau buku itu dari jarak dekat: debu, tinta lama, kayu manis yang sudah sangat tua. Bau tangan yang sering membalik halamannya.
 
-Buku ini bukan catatan belanja. Bukan novel. Bukan diary.
+Buku ini bukan catatan belanja. Bukan novel. Bukan buku harian.
 
 Ini adalah daftar nama. Ratusan nama. Setiap nama ditulis dengan tulisan tangan yang sama — tinta biru yang sudah pudar, tulisan miring ke kanan — diikuti oleh keterangan yang mengikuti pola tertentu: domain, ritual, tahap, dan catatan kecil di margin.
 > *Dewa Payung Rusak. Domain: payung yang tidak bisa diperbaiki lagi — dan orang-orang yang tetap memegangnya. Ritual: dupa + cerita hujan. Tiga puluh tahun di guci. Masih Faint. Masih bertahan.*
@@ -278,7 +278,7 @@ Nadia duduk. Ayam gorengnya — hangat, gurih, dengan kulit yang renyah dan dagi
 
 Mbok Darmi diam sebentar. Lalu: "Cerita. Tentang hujan, tentang pasar malam, tentang jam tangan yang berhenti, tentang kaus kaki yang hilang. Dia bercerita seperti orang yang sedang mengingat, bukan orang yang sedang mengarang."
 
-"Dewan sebenarnya pernah terlihat?"
+"Dewa-dewa itu sebenarnya pernah terlihat?"
 
 "Dulu, ya. Sekarang sudah sangat sulit. Memudar, seperti yang kau lihat." Mbok Darmi menunjuk Kecil. "Dulu, dewa-dewa ini terlihat di pasar, di halte, di gang-gang. Orang-orang biasa melihat mereka. Mereka menyebutnya 'mbah', 'eyang', 'penjaga'. Sekarang, kalau aku bilang ada dewa di guci ini, orang-orang akan tertawa."
 

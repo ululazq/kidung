@@ -141,7 +141,7 @@ Ia berhenti. Mencoba mengingat apa pun yang lain. Apa pun yang masih tersisa.
 
 "Kau Nadia," kata suara dari pintu. "Kau pemilik Toko Guci Malam. Kau menyelamatkan dewa-dewa yang dilupakan. Dan kau adalah orang yang paling keras kepala yang pernah kutemui."
 
-Nadia menoleh. Di ambang pintu, berdiri Genta — jurnalis dengan memori fotografis itu. Rambutnya berantakan, kemejanya kusut, dan di tangannya ia membawa sebuah buku catatan yang penuh dengan tulisan. Tinta di jarinya sudah mengering. Mataanya merah karena terlalu lama menulis.
+Nadia menoleh. Di ambang pintu, berdiri Genta — jurnalis dengan memori fotografis itu. Rambutnya berantakan, kemejanya kusut, dan di tangannya ia membawa sebuah buku catatan yang penuh dengan tulisan. Tinta di jarinya sudah mengering. Matanya merah karena terlalu lama menulis.
 
 "Genta," kata Nadia. "Kau... kau ingat aku?"
 
@@ -263,7 +263,7 @@ Kecil menggeleng. "Ia hanya bilang: 'Urutan terakhirku sudah selesai. Aku boleh 
 
 Nadia menutup mata. Di dalam kegelapan itu, ia bisa membayangkan dewa tua itu — dengan jasnya yang lusuh, kumisnya yang lebat, dan kesabarannya yang tak pernah habis — berjalan pergi dengan tenang, seperti orang yang akhirnya menyelesaikan pekerjaan terakhirnya.
 
-"Selamat jalan," bisik Nadia. "Terima kasih sudah menjaga antrian kami."
+"Selamat jalan," bisik Nadia. "Terima kasih sudah menjaga antrean kami."
 
 Di rak itu, guci yang padam bergetar pelan — sekali, dua kali — seperti jawaban. Lalu diam selamanya.
 
@@ -327,7 +327,7 @@ Kecil duduk di sampingnya, diam. Dewa Kaus Kaki Hilang — makhluk kecil berbent
 
 "Kita belum kalah," kata Kecil. "Kita masih di sini."
 
-"Kita berdua. Dan satu dewa kaus kaki. Melawan korporasi yang mengendalikan air minum seluruh kota." Nadia tertawa — tawa yang kering, yang hampa. "Itu bukan pertarungan. Itu... eksekusi."
+"Kita berdua. Dan Dewa Kaus Kaki Hilang. Melawan korporasi yang mengendalikan air minum seluruh kota." Nadia tertawa — tawa yang kering, yang hampa. "Itu bukan pertarungan. Itu... eksekusi."
 
 "Kau menyerah?"
 

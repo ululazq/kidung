@@ -47,7 +47,7 @@ Ia membalik ke halaman-halaman sebelumnya — halaman yang ia lewati selama ini,
 
 > *Dewa Telepon Koin. Domainnya: telepon umum di seluruh negeri. Di puncaknya, tahun 1990-an, ia makan dari jutaan koin yang jatuh ke lubang telepon setiap hari — setiap *klik* koin, setiap dering, setiap "Halo?" yang diucapkan seseorang ke gagang yang dingin. Ia bilang padaku, orang-orang tidak berdoa ke telepon. Tapi mereka berharap. Mereka berharap orang yang mereka telepon akan mengangkat. Dan harapan — harapan itu rasa yang sama dengan doa.*
 >
-> *Dewa Koran Pagi. Domainnya: koran yang terlipat di pagi hari, bau tinta yang menempel di jari, suara kertas yang dibalik di meja sarapan. Ia lahir dari ritual yang paling setia di dunia: orang yang bangun sebelum matahari untuk membaca berita dengan secangkir kopi. Setiap halaman yang dibalik adalah satu doa. Setiap headline yang dibaca keras-keras adalah satu liturgi.*
+> *Dewa Koran Pagi. Domainnya: koran yang terlipat di pagi hari, bau tinta yang menempel di jari, suara kertas yang dibalik di meja sarapan. Ia lahir dari ritual yang paling setia di dunia: orang yang bangun sebelum matahari untuk membaca berita dengan secangkir kopi. Setiap halaman yang dibalik adalah satu doa. Setiap judul berita yang dibaca keras-keras adalah satu liturgi.*
 >
 > *Dewa Lampu Jalan. Domainnya: lampu-lampu di jalan-jalan sepi, yang menyala setiap malam tanpa gagal, yang membuat orang merasa tidak sendirian ketika pulang larut. Ia tidak pernah kuat — lampu jalan adalah doa yang tidak disadari, doa yang diucapkan dengan kaki yang melangkah cepat dan jantung yang berdebar. Tapi ia ada. Ia selalu ada, selama masih ada jalan yang gelap dan orang yang takut melewatinya.*
 
@@ -205,7 +205,7 @@ Nadia menggeleng.
 
 Mbok Darmi menaruh cangkirnya. "Itu bukan kegagalan, Nadia. Itu adalah satu-satunya cara yang benar untuk gagal: dengan hati yang utuh."
 
-Nadia menatap Mbok Darmi. Ada sesuatu di dada yang sesak — sesuatu yang sudah lama tidak ia rasakan. Ia ingat neneknya — bukan wajahnya, tapi suaranya, cara neneknya tertawa, cara neneknya menggosok punggung Nadia ketika Nadia kecil menangis karena jatuh dari sepeda. Neneknya adalah orang yang percaya pada hal-hal kecil. Dan Nadia — Nadia adalah orang yang percaya pada aplikasi, pada notifikasi, pada sistem yang bisa di-debug. Ia tidak pernah percaya pada hal-hal yang tidak bisa dijelaskan.
+Nadia menatap Mbok Darmi. Ada sesuatu di dada yang sesak — sesuatu yang sudah lama tidak ia rasakan. Ia ingat neneknya — bukan wajahnya, tapi suaranya, cara neneknya tertawa, cara neneknya menggosok punggung Nadia ketika Nadia kecil menangis karena jatuh dari sepeda. Neneknya adalah orang yang percaya pada hal-hal kecil. Dan Nadia — Nadia adalah orang yang percaya pada aplikasi, pada notifikasi, pada sistem yang bisa diperbaiki. Ia tidak pernah percaya pada hal-hal yang tidak bisa dijelaskan.
 
 Sampai sekarang.
 
@@ -270,7 +270,7 @@ Nadia menatap daftar yang ia tulis sendiri di selembar kertas — daftar yang ti
 
 Nadia membaca daftar itu dan merasakan sesuatu yang aneh: bukan takut. Takut sudah lewat — takut adalah perasaan orang yang masih punya pilihan. Yang ia rasakan sekarang lebih dekat dengan... penerimaan. Seperti orang yang sedang menuruni tangga di tempat gelap: setiap anak tangga yang ia injak hilang di balik kakinya, dan ia tahu suatu saat akan ada anak tangga terakhir, dan setelah itu — lantai. Atau tidak ada apa-apa.
 
-Ia bisa berhenti sekarang. Menjual toko. Menyerahkan guci-guci itu kepada siapa pun yang mau — atau membiarkannya terkunci, membiarkan dewa-dewa itu memudar dalam tidur mereka, seperti neneknya yang memudar dalam tidurnya. Ia bisa kembali ke dunia normal: dunia aplikasi, dunia notifikasi, dunia di mana hal-hal yang hilang bisa di-recover dari backup.
+Ia bisa berhenti sekarang. Menjual toko. Menyerahkan guci-guci itu kepada siapa pun yang mau — atau membiarkannya terkunci, membiarkan dewa-dewa itu memudar dalam tidur mereka, seperti neneknya yang memudar dalam tidurnya. Ia bisa kembali ke dunia normal: dunia aplikasi, dunia notifikasi, dunia di mana hal-hal yang hilang bisa dipulihkan dari cadangan.
 
 Tapi ia sudah tahu jawabannya. Ia sudah tahu sejak malam pertama, ketika Kecil menangis di dalam guci dan Nadia memutuskan untuk membuka tutupnya. Ia sudah tahu sejak pasar malam, ketika ia membacakan nama-nama pedagang di tengah pasar yang menyusut, dan merasakan Dewa Pasar Malam menggenggam setiap nama itu seperti orang yang tenggelam menggenggam tali.
 
@@ -280,7 +280,7 @@ Nadia mengambil guci tanpa label itu. Tanah liatnya dingin di tangannya — ding
 
 "Aku tidak akan mengulangi kesalahan nenek," katanya pelan, kepada guci itu, kepada buku itu, kepada dirinya sendiri. "Nenek menyimpanmu karena dia berharap kau pulang. Aku menyimpanmu karena aku tahu kau akan kembali — dan kali ini, aku yang akan memilih kapan."
 
-Ia meletakkan guci itu kembali di meja. Di rak-rak di sekelilingnya, guci-guci lain bernapas pelan — dengungan kecil seperti kulkas yang menyala di kamar kosong — dan Nadia mendengarkan paduan suara itu seperti orang yang mendengarkan nafas orang-orang yang ia cintai.
+Ia meletakkan guci itu kembali di meja. Di rak-rak di sekelilingnya, guci-guci lain bernapas pelan — dengungan kecil seperti kulkas yang menyala di kamar kosong — dan Nadia mendengarkan paduan suara itu seperti orang yang mendengarkan napas orang-orang yang ia cintai.
 
 Kemudian, di ambang tidur — ketika lampu sudah dimatikan dan toko hanya diterangi cahaya bulan yang masuk melalui celah etalase — Nadia mendengar sesuatu.
 
@@ -308,7 +308,7 @@ Nadia duduk di lantai toko, di antara guci-guci yang bernapas, dan menatap retak
 
 "Dia sudah kembali," bisiknya.
 
-Dan di kejauhan — di menara kaca 40 lantai tanpa satu pun foto di dindingnya — Tuan Lupa membuka matanya di tengah rapat, tersenyum pada ruangan yang kosong, dan berkata pelan, pada seseorang yang tidak ada di sana:
+Dan di kejauhan — di menara kaca empat puluh lantai tanpa satu pun foto di dindingnya — Tuan Lupa membuka matanya di tengah rapat, tersenyum pada ruangan yang kosong, dan berkata pelan, pada seseorang yang tidak ada di sana:
 
 "Rumahku masih ada."
 

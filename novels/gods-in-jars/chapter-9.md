@@ -239,7 +239,7 @@ Genta menatapnya lama. "Kau pernah bilang itu. Di festival. 'Itu amputasi.'"
 
 "Aku masih percaya itu." Nadia mengangguk. "Dan aku percaya satu hal lagi: Tuan Lupa tidak hanya menjual penyembuhan. Ia menjual kematian — kematian dewa-dewa kecil — dan ia menjualnya dengan harga yang masuk akal. Itu yang membuatnya menyeramkan. Bukan karena ia jahat. Tapi karena ia masuk akal."
 
-"Dewi," gumam Genta. "Kau benar-benar bisa merumuskannya."
+"Nadia," gumam Genta. "Kau benar-benar bisa merumuskannya."
 
 "Aku mantan developer. Merumuskan itu pekerjaanku." Nadia tersenyum — senyum yang kering, yang lelah, yang tidak mengandung banyak humor. "Tapi ada satu hal yang tidak bisa kurumuskan."
 
@@ -251,7 +251,7 @@ Kecil mengerutkan kening. "Aku tidak mengerti."
 
 "Kejahatan biasa bisa dikalahkan," kata Nadia. "Kamu lawan, kamu menang, selesai. Tapi orang yang salah dengan cara yang benar... kamu tidak bisa mengalahkannya. Kamu hanya bisa... berdiri di seberangnya dan berharap kamu yang benar."
 
-"Dewi," kata Genta pelan. "Kau bicara seolah-olah kita harus menghadapinya."
+"Nadia," kata Genta pelan. "Kau bicara seolah-olah kita harus menghadapinya."
 
 "Kita harus." Nadia menatapnya. "Aku tidak tahu kapan. Aku tidak tahu bagaimana. Tapi sebelum semua ini selesai, aku harus melihat matanya. Aku harus bertanya langsung: apa yang sebenarnya kau inginkan, Tuan Lupa? Menjadi dewa terakhir — atau membebaskan manusia dari semua dewa? Karena jawabannya mengubah segalanya. Jawabannya menentukan apakah kita melawan monster atau melawan orang yang salah dengan cara yang benar."
 

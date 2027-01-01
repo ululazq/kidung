@@ -25,7 +25,7 @@ Ia juga akan belajar sesuatu yang lain: bahwa dewa tidak pernah mati dengan teri
 
 Nadia pertama kali melihatnya pukul sembilan malam. Ia sedang berjalan dari toko guci menuju sebuah warung kopi di ujung Jalan Pintu Besar — jarak dua ratus meter yang biasanya ia tempuh dalam tiga menit, tapi malam ini ia berjalan lambat, memperhatikan.
 
-Pasar malam itu mulai dari ujung timur Jalan Pintu Besar, di mana seorang tua menjual keripik dengan gerobak kayu yang sudah berusia lebih dari Nadia. Keripik itu digoreng di atas kompor portable, minyaknya berbusa, bau gurihnya memenuhi udara seperti selimut yang tidak bisa dilihat. Di ujung barat, dekat perempatan dengan Jalan Kali Besar, ada stan es teh — gerobak putih dengan payung merah, dan di bawah payung itu, seorang pemuda melayani gelas-gelas dengan es batu yang bertaburan gula merah.
+Pasar malam itu mulai dari ujung timur Jalan Pintu Besar, di mana seorang tua menjual keripik dengan gerobak kayu yang sudah berusia lebih dari Nadia. Keripik itu digoreng di atas kompor jinjing, minyaknya berbusa, bau gurihnya memenuhi udara seperti selimut yang tidak bisa dilihat. Di ujung barat, dekat perempatan dengan Jalan Kali Besar, ada stan es teh — gerobak putih dengan payung merah, dan di bawah payung itu, seorang pemuda melayani gelas-gelas dengan es batu yang bertaburan gula merah.
 
 Nadia berhenti di depan stan es teh itu. Pemuda itu — mahasiswa, berdasarkan kaosnya — sedang melayani pelanggan dengan senyum yang tidak tulus. Dan di belakang pemuda itu, di tempat yang semalam masih ada sebuah stan bakso, tidak ada apa-apa.
 
@@ -71,7 +71,7 @@ Ia tidak bisa melihat wujud dewa itu — bukan karena jarak, tapi karena dewa it
 
 "Pasar malam menyusut. Setiap stan yang hilang — setiap orang yang lupa — itu keyakinan yang hilang. Dan keyakinan itu... itu makanan dia."
 
-Nadia menatap Kecil. Wajah bocah itu di tempat gelap ini terlihat hampir transparan — tepi-tepinya berkedip seperti layar yang error. "Kecil, kau Faint stabil, kan? Terakhir kali kau di toko, kau masih—"
+Nadia menatap Kecil. Wajah bocah itu di tempat gelap ini terlihat hampir transparan — tepi-tepinya berkedip seperti layar yang rusak. "Kecil, kau Faint stabil, kan? Terakhir kali kau di toko, kau masih—"
 
 "Kondisi aku berbeda," potong Kecil. "Aku di toko, di tempat yang kau jaga. Di sini... di sini lebih berat. Pasar ini adalah domainku juga, meskipun aku bukan dewa pasar. Setiap dewa yang memudar di sini... itu menggetar seluruh jaringan."
 
@@ -105,7 +105,7 @@ Ia merasakan getaran di udara. Di kejauhan, di tempat yang dulu berdiri gerobak 
 
 "Dia Faint," lanjut Nadia, suaranya bergetar sedikit. "Dia hampir hilang. Tapi dia tidak sendiri. Kami — aku, dan semua orang yang masih mengingat — kami bisa menopangnya. Bukan dengan doa yang rumit. Bukan dengan ritual yang mahal. Hanya dengan mengingat. Mengingat bahwa pasar malam ini ada. Mengingat bahwa ini tempat yang membuat kita merasa hidup."
 
-Ia menutup mata. Dan ia mulai menulis nama-nama orang yang ia ingat dari pasar malam ini: Pak Tjokro yang sudah meninggal, Mbak Siti yang selalu memberi nasi goreng ekstra kerupuk, anak-anak kecil yang berlari di antara stan dengan tangan penuh es krim, suara gongongan ojek pukul dua pagi ketika pasar sudah sepi tapi belum mati.
+Ia menutup mata. Dan ia mulai menulis nama-nama orang yang ia ingat dari pasar malam ini: Pak Tjokro yang sudah meninggal, Mbak Siti yang selalu memberi nasi goreng ekstra kerupuk, anak-anak kecil yang berlari di antara stan dengan tangan penuh es krim, suara deru ojek pukul dua pagi ketika pasar sudah sepi tapi belum mati.
 
 Setiap nama yang ia sebut, ia merasakan sesuatu bergerak di udara. Seperti tarikan — seperti tali yang ditarik dari jauh. Dan di pusat tarikan itu, sesuatu yang samar mulai menguat.
 

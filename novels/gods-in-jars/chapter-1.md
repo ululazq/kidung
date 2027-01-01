@@ -33,7 +33,7 @@ Sebelum Nadia memasukkannya ke lubang kunci, ia berhenti. Menatap papan nama yan
 
 *Nenek. Aku di sini lagi.*
 
-Flashback itu datang tanpa izin. Bukan mimpi, bukan halusinasi — lebih seperti memori yang terlalu jelas, seperti foto yang dicetak terlalu tajam hingga sudut-sudutnya terasa nyata. Nadia kecil — tujuh tahun, dengan dua kuncir kuda yang tidak rapi dan kaus merah yang berlubang di siku — duduk di lantai toko dengan kaki disilangkan. Gambarnya di buku bekas waktu itu: rumah dengan atap segitiga, dan di atap itu, dua titik besar yang diwarnai biru.
+Kilas balik itu datang tanpa izin. Bukan mimpi, bukan halusinasi — lebih seperti memori yang terlalu jelas, seperti foto yang dicetak terlalu tajam hingga sudut-sudutnya terasa nyata. Nadia kecil — tujuh tahun, dengan dua kuncir kuda yang tidak rapi dan kaus merah yang berlubang di siku — duduk di lantai toko dengan kaki disilangkan. Gambarnya di buku bekas waktu itu: rumah dengan atap segitiga, dan di atap itu, dua titik besar yang diwarnai biru.
 
 "Nenek, ini gambar apa?" tanya Nadia kecil, menunjuk dua titik biru itu.
 
@@ -91,7 +91,7 @@ Nadia berjalan ke meja itu, menyentuh buku catatannya. Sampulnya kulit, tidak ad
 
 Nadia membaca paragraf itu tiga kali. Lalu ia menutup buku itu, meletakkannya kembali, dan tertawa — tawa pendek yang tidak mengandung humor sama sekali.
 
-"Dewi," gumamnya, "nenek, kau benar-benar gila."
+"Demi dewa," gumamnya, "nenek, kau benar-benar gila."
 
 Ia berbalik, berjalan ke pintu, berencana untuk keluar, menelepon bank, dan menjual seluruh isi toko ini besok pagi — ketika sesuatu bergetar.
 

@@ -60,11 +60,11 @@ Nadia tidak tahu dari mana suara itu berasal, tapi ia merasakan arahnya — tida
 
 Lift itu ada — pintunya sudah terbuka, lampu indikatornya menyala hijau. Nadia berjalan masuk. Di dalam, kabin lift itu... putih. Tentu saja putih. Tapi ada satu hal yang tidak putih: di dinding belakang kabin, dengan tinta emas yang nyaris tidak terlihat, ada tulisan kecil.
 
-*PENJAGA ALTAR. KAU MEMBAYAR MAHAL UNTUK KE TEMPAT INI.*
+*ALTAR-KEEPER. KAU MEMBAYAR MAHAL UNTUK KE TEMPAT INI.*
 
-Nadia menatap tulisan itu. Ia tidak ingat kapan terakhir kali seseorang menyebutnya "Penjaga Altar." Neneknya. Mungkin dua bulan lalu. Mungkin dua puluh tahun lalu. Bedanya tidak jelas lagi.
+Nadia menatap tulisan itu. Ia tidak ingat kapan terakhir kali seseorang menyebutnya "Altar-Keeper." Neneknya. Mungkin dua bulan lalu. Mungkin dua puluh tahun lalu. Bedanya tidak jelas lagi.
 
-Tombol lift menyala.  Nadia menekannya.
+Tombol lift menyala. Nadia menekannya.
 
 ---
 
@@ -204,7 +204,7 @@ Suara-suara.
 
 Ribuan suara. Bisikan-bisikan yang saling menimpa, yang saling mengisi, yang membentuk paduan suara yang tidak Nadia kenali. Suara-suara itu berbicara tentang hal-hal yang dilupakan manusia: nama-nama yang tidak lagi diingat, wajah-wajah yang tidak lagi dikenal, perasaan-perasaan yang sudah dibuang.
 
-"Ini yang kulakukan setiap hari," kata Tuan Lupa, berjalan mendekati mesin itu. "Aku mengumpulkan energi pemudaran. Dari klinik-klinikku. Dari festival-festivalku. Dari air minum yang kuistribusikan. Dan aku menggunakannya untuk membantu manusia."
+"Ini yang kulakukan setiap hari," kata Tuan Lupa, berjalan mendekati mesin itu. "Aku mengumpulkan energi pemudaran. Dari klinik-klinikku. Dari festival-festivalku. Dari air minum yang kudistribusikan. Dan aku menggunakannya untuk membantu manusia."
 
 "Membantu mereka melupakan?"
 
@@ -324,7 +324,7 @@ Nadia berhenti. "Jangan sentuh dia."
 
 "Apa urusanmu dengannya?"
 
-"Tidak ada. Aku hanya... penasaran." Tuan Lupa berhenti di depan mesin besar itu, menatap tabung-tabung kaca yang mengalir pelan. "Kau tahu, Nadia, aku sudah bertemu ribuan manusia dalam tiga ratus tahun. Tapi aku jarang bertemu orang seperti Genta. Orang yang ingatannya menjadi kutukan. Orang yang tidak bisa move on — bukan karena ia tidak mau, tapi karena ia tidak bisa."
+"Tidak ada. Aku hanya... penasaran." Tuan Lupa berhenti di depan mesin besar itu, menatap tabung-tabung kaca yang mengalir pelan. "Kau tahu, Nadia, aku sudah bertemu ribuan manusia dalam tiga ratus tahun. Tapi aku jarang bertemu orang seperti Genta. Orang yang ingatannya menjadi kutukan. Orang yang tidak bisa beranjak — bukan karena ia tidak mau, tapi karena ia tidak bisa."
 
 "Genta kuat."
 
@@ -459,7 +459,7 @@ Nadia keluar dari menara Lupa Corp pada pukul dua belas siang.
 
 Cahaya matahari menampar wajahnya — terang, panas, nyaris tidak tertahankan setelah berjam-jam di bawah tanah. Nadia berdiri di trotoar, memejamkan mata, dan mendengar kota: klakson, motor, pedagang, anak-anak, suara-suara normal yang tidak ingat apa yang baru saja terjadi di bawah kaki mereka.
 
-Genta menunggu di bangku taman di seberang jalan. Buka matanya lebar ketika Nadia muncul.
+Genta menunggu di bangku taman di seberang jalan. Ia membuka matanya lebar ketika Nadia muncul.
 
 "Kau kembali!" katanya, berlari mendekat. "Aku hampir masuk. Sudah hampir satu setengah jam. Aku—"
 
@@ -481,13 +481,13 @@ Nadia menatap kota — kota yang berjalan normal, yang tidak menyadari bahwa di 
 
 Nadia tidak menjawab. Ia hanya menatap kota itu — kota yang melupakannya, kota yang akan terus melupakannya, kota yang tidak peduli apakah ia ada atau tidak — dan di dalam dadanya, di antara semua lubang yang ditinggalkan oleh ritual-ritual yang sudah dan akan datang, ada satu hal yang hangat.
 
-Kecil. Gu-cinya. Keyakinan yang masih tersisa.
+Kecil. Gucinya. Keyakinan yang masih tersisa.
 
 Ia berdiri. "Ayo pulang. Masih banyak yang harus dilakukan."
 
 "Apa?"
 
-"Nadia tidak menjawab. Tapi Genta bisa melihat — di sudut matanya, di sudut mulutnya — sesuatu yang belum pernah ia lihat sebelumnya di wajah Nadia.
+Nadia tidak menjawab. Tapi Genta bisa melihat — di sudut matanya, di sudut mulutnya — sesuatu yang belum pernah ia lihat sebelumnya di wajah Nadia.
 
 Bukan kemarahan. Bukan keputusasaan. Tapi... tekad. Tekad yang tenang, yang dingin, yang sudah melewati terlalu banyak untuk tergesa-gesa.
 

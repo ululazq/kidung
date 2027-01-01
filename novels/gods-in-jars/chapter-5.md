@@ -89,11 +89,11 @@ Mereka diantar ke lantai dua.
 
 Koridor di lantai dua lebih panjang dari lobi, dengan pintu-pintu di kedua sisinya. Setiap pintu identik: putih, tanpa nama, tanpa nomor. Satu-satunya perbedaannya adalah lampu kecil di atas masing-masing pintu — hijau, kuning, atau merah. Sebagian besar hijau. Dua kuning. Satu merah, di ujung koridor.
 
-Genta menghitung pintu-pintu itu. "Tigabelas." Suaranya serak. "Tigabelas ruangan. Dan di balik masing-masing, seseorang yang sedang melupakan sesuatu. Atau yang sudah melupakannya."
+Genta menghitung pintu-pintu itu. "Tiga belas." Suaranya serak. "Tiga belas ruangan. Dan di balik masing-masing, seseorang yang sedang melupakan sesuatu. Atau yang sudah melupakannya."
 
 Nadia mengikuti pandangannya. "Bisa juga mereka tidak punya pilihan."
 
-Di belakang mereka, Dr. Annisa berjalan pelan, memegang tas di satu tangan. Suaranya mengungkit di lantai vinyl yang bersih dan dingin — bersih seperti rumah sakit, dingin seperti kalsel. Di lantai pertama, Nadia pernah mencatat bau semerbak antiseptik yang menyengat hidung, tapi di sini, di lantai dua, bau itu berubah: lebih halus, lebih manis, seperti lilin parfum yang sengaja dibasahi terlalu banyak. Menyengat, tapi tidak secara langsung. Melayu. Seperti sesuatu yang ingin disamarkan.
+Di belakang mereka, Dr. Annisa berjalan pelan, memegang tas di satu tangan. Langkahnya berderit di lantai vinil yang bersih dan dingin — bersih seperti rumah sakit, dingin seperti lantai ruang operasi. Di lantai pertama, Nadia pernah mencatat bau semerbak antiseptik yang menyengat hidung, tapi di sini, di lantai dua, bau itu berubah: lebih halus, lebih manis, seperti lilin parfum yang sengaja dibasahi terlalu banyak. Menyengat, tapi tidak secara langsung. Lembut. Seperti sesuatu yang ingin disamarkan.
 
 "Genta," bisik Nadia, "jangan bicarakan hal itu seperti itu. Mereka orang."
 
@@ -103,15 +103,15 @@ Nadia menatapnya. "Buktinya?"
 
 "Karena di rumah sakit, orang sakit. Di sini, orang yang sudah sembuh. Tapi mereka tidak sadar bahwa mereka sakit." Genta menghentikan dirinya. "Atau mungkin mereka sadar. Tapi pilih untuk tidak tahu."
 
-Dr. Annisa berhenti di pintu merah — pintu di ujung koridor, yang paling jauh dari lampu hijau kebahagiaan. Tangannya tidak gemetar ketika ia menginjakkan kuncinya. Tapi Nadia, yang telah melihat cukup banyak orang berusaha menyembunyikan ketakutan, melihatnya: sedikit-sedikit, jari-jemarinya menekan lebih keras pada besi yang dingin.
+Dr. Annisa berhenti di pintu merah — pintu di ujung koridor, yang paling jauh dari lampu hijau kebahagiaan. Tangannya tidak gemetar ketika ia memasukkan kuncinya. Tapi Nadia, yang telah melihat cukup banyak orang berusaha menyembunyikan ketakutan, melihatnya: sedikit-sedikit, jari-jemarinya menekan lebih keras pada besi yang dingin.
 
 "Apa yang di balik pintu merah itu?" tanya Genta, dengan nada orang yang sudah tahu ia tidak akan mendapatkan jawaban.
 
-"Ruang percupaan," kata Dr. Annisa. "Pasien yang membutuhkan observasi lebih lama."
+"Ruang pemulihan," kata Dr. Annisa. "Pasien yang membutuhkan observasi lebih lama."
 
 "Apa observasi untuk apa?"
 
-"Untuk memastikan mereka tidak ingin kembali." Dr. Annisa memiringkan kepalanya. "Melupakan itu seperti operasi. Tubuh harus belajar hidup tanpa bagian yang dipotong.""
+"Untuk memastikan mereka tidak ingin kembali." Dr. Annisa memiringkan kepalanya. "Melupakan itu seperti operasi. Tubuh harus belajar hidup tanpa bagian yang dipotong."
 
 Nadia menatap pintu merah itu. Dari baliknya, tidak ada suara. Tidak ada dengungan. Tidak ada napas. Hanya keheningan yang sama dengan lobi — keheningan yang dipoles sampai mengkilat.
 
@@ -247,7 +247,7 @@ Dewa. Dewa Kaus Kaki Hilang.
 
 Nadia ingat hari itu dengan jelas — lebih jelas dari yang seharusnya. Bau deterjen yang bersih dan tajam. Uap hangat yang keluar dari mesin cuci ketika neneknya membuka pintunya. Kaus kaki merah milik Nadia, yang baru saja ia beli, yang masuk ke mesin cuci sebagai sepasang — dan keluar sebagai satu. Nadia kecil menangis. Neneknya menepuk kepalanya dan berkata, "Jangan sedih. Dia sedang bekerja. Dia menjaga kaus kakimu yang hilang. Dia akan menjaga semua kaus kaki yang hilang di dunia ini."
 
-"Kau dewa kaus kaki," kata Nadia pelan, kembali ke ruangan merah itu. "Kau dewa kaus kaki yang hilang di mesin cuci."
+"Kau Dewa Kaus Kaki Hilang," kata Nadia pelan, kembali ke ruangan merah itu. "Kau Dewa Kaus Kaki Hilang yang hilang di mesin cuci."
 
 Tumpukan biru itu bergetar. "Iya... iya. Itu aku. Aku penjaga kaus kaki. Aku yang memastikan kaus kaki kiri dan kanan selalu bertemu lagi. Tapi... tapi aku tidak bisa mengingat lagi. Aku ingat semuanya pudar."
 
@@ -331,9 +331,9 @@ Genta merasakan bulu kuduknya berdiri. "Apa yang kau lakukan dengan ingatan-inga
 
 Tuan Lupa tidak menjawab. Ia berjalan ke rak stainless itu, menyentuh satu guci dengan ujung jarinya — dengan kelembutan yang aneh, seperti menyentuh pipi anak. "Kau tahu, Nadia, apa yang paling menyedihkan dari guci-guci ini? Bukan isinya. Tapi fakta bahwa isinya bisa diisi ulang. Selama masih ada manusia yang menderita, selama masih ada manusia yang ingin melupakan, guci-guci ini tidak akan pernah kosong. Dan manusia... manusia selalu ingin melupakan."
 
-"Manusia juga ingin mengingat," kata Nadia. "Mereka menyimpan foto. Mereka menulis diary. Mereka membuat museum."
+"Manusia juga ingin mengingat," kata Nadia. "Mereka menyimpan foto. Mereka menulis buku harian. Mereka membuat museum."
 
-"Dan mereka melupakan semua itu dalam tiga generasi." Tuan Lupa menatapnya. "Foto memudar. Diary terbakar. Museum tutup. Pada akhirnya, semua yang tersisa dari manusia adalah jejak yang ditinggalkannya di orang lain. Dan jejak itu... juga memudar. Aku hanya mempercepat apa yang sudah menjadi takdir."
+"Dan mereka melupakan semua itu dalam tiga generasi." Tuan Lupa menatapnya. "Foto memudar. Buku harian terbakar. Museum tutup. Pada akhirnya, semua yang tersisa dari manusia adalah jejak yang ditinggalkannya di orang lain. Dan jejak itu... juga memudar. Aku hanya mempercepat apa yang sudah menjadi takdir."
 
 "Kau menyebutnya takdir supaya kau bisa tidur nyenyak."
 
@@ -403,11 +403,11 @@ Genta melangkah lebih jauh dari Nadia, menoleh sekali ke gedung itu — hanya un
 
 "Genta," bisik Nadia, "jangan tunda. Kita bisa ditangkap."
 
-"Aku tahu." Tapi Genta masih menatap gedung itu. Di lantai empat, ujung kanan — jendela tak seharusnya terbuka. Di baliknya, cahaya kuning belum padam. "Mereka bangawipun. Setiap lantai, setiap ruangan, punya orang yang jagai terus-menerus. Ini bukan klinik biasa. Ini pabrik ingatan. Mereka mengubur hasil panen hari ini, dan besok panen lagi. Akan ada yang bangun untuk mengawasi hasil panen itu."
+"Aku tahu." Tapi Genta masih menatap gedung itu. Di lantai empat, ujung kanan — jendela tak seharusnya terbuka. Di baliknya, cahaya kuning belum padam. "Mereka berjaga. Setiap lantai, setiap ruangan, punya orang yang menjagainya terus-menerus. Ini bukan klinik biasa. Ini pabrik ingatan. Mereka mengubur hasil panen hari ini, dan besok panen lagi. Akan ada yang bangun untuk mengawasi hasil panen itu."
 
-"Mereka tidak perlu tidur. Ingaman tidak tidur."
+"Mereka tidak perlu tidur. Penjaga tidak tidur."
 
-Nadia merasakan benang di pundaknya — Dewa Kaus Kaki yang ingin bicara, tapi masih lemah. Di seberlah jalan, warung kopi Mbok Darmi sudah membuka. Di kafe kekinian di pojok, seseorang sudah dudanya laptop terbuka. Di trotoar, ibu mengantarkan anaknya ke sekolah — anak itu meninggalkan jaketnya, lalu kembali memakainya karena merasa ada yang ingin bilang sesuatu.
+Nadia merasakan benang di pundaknya — Dewa Kaus Kaki yang ingin bicara, tapi masih lemah. Di seberang jalan, warung kopi Mbok Darmi sudah membuka. Di kafe kekinian di pojok, seseorang sudah duduk dengan laptop terbuka. Di trotoar, ibu mengantarkan anaknya ke sekolah — anak itu meninggalkan jaketnya, lalu kembali memakainya karena merasa ada yang ingin bilang sesuatu.
 
 "Apa yang terjadi dengan ibu itu?" tanya Nadia.
 
@@ -425,9 +425,9 @@ Mereka melangkah jauh dari gedung itu, ke jalan sempit, trotoar sepi, tempat kop
 
 "Apa itu?" tanya Genta.
 
-"Itu," kata Nadia, "adalah sesuatu yang bisa kujujutkan."
+"Itu," kata Nadia, "adalah sesuatu yang bisa kujaga."
 
-Di toko, Nadia meletakkan Dewa Kaus Kaki di atas meja. Makhluk kecil itu berguling-guling, menatap sekeliling dengan dua mata yang penuh rasa ingin tahu, lalu melompat ke rak kedua — rak tempat guci tanah liat kecil dengan sigil lingkaran yang pudar berdiri, kosong, menunggu.
+Di toko, Nadia meletakkan Dewa Kaus Kaki di atas meja. Makhluk kecil itu berguling-guling, menatap sekeliling dengan dua mata yang penuh rasa ingin tahu, lalu melompat ke rak kedua — rak tempat guci tanah liat kecil dengan sigil lingkaran utuh berdiri, kosong, menunggu.
 
 "Lima belas guci," kata Nadia pelan. "Lima belas dewa. Tapi Tuan Lupa — dia tahu betapa banyak yang kau simpan. Tapi apakah dia tahu berapa yang sudah hilang?"
 

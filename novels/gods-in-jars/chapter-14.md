@@ -171,7 +171,7 @@ Nadia tidak menjawab.
 
 Nadia membeku. "Jangan sentuh dia."
 
-"Aku tidak menyentuhnya." Tuan Lupa menggeleng. "Aku hanya mengamatinya. Jurnalis dengan memori fotografis — ia mengingat segalanya, setiap detail, setiap wajah, setiap kata yang pernah diucapkan padanya. Dan kau tahu apa yang terjadi pada orang seperti itu, Nadia? Mereka tidak bisa move on. Mereka tidak bisa melupakan. Mereka terjebak di masa lalu, selamanya, karena masa lalu tidak pernah meninggalkan mereka."
+"Aku tidak menyentuhnya." Tuan Lupa menggeleng. "Aku hanya mengamatinya. Jurnalis dengan memori fotografis — ia mengingat segalanya, setiap detail, setiap wajah, setiap kata yang pernah diucapkan padanya. Dan kau tahu apa yang terjadi pada orang seperti itu, Nadia? Mereka tidak bisa beranjak. Mereka tidak bisa melupakan. Mereka terjebak di masa lalu, selamanya, karena masa lalu tidak pernah meninggalkan mereka."
 
 "Aku bukan monster," kata Tuan Lupa lagi, pelan. "Aku adalah obat."
 
@@ -285,7 +285,7 @@ Tuan Lupa menatapnya. Dan untuk pertama kalinya, Nadia melihat sesuatu di mata p
 
 Kosong. Bukan kosong karena melupakan. Tapi kosong karena... takut.
 
-"Aku bukan dewa melupakan," kata Nadia, mengangkat guci itu. "Dan kau bukan dewa melupakan. Kau adalah dewa melepas — dewa yang membantu manusia melepaskan apa yang harus dilepaskan. Melupakan hanyalah caramu bekerja. Tapi melepaskan... melepaskan adalah siapa dirimu."
+"Aku bukan Dewa Melupakan," kata Nadia, mengangkat guci itu. "Dan kau bukan Dewa Melupakan. Kau adalah Dewa Melepas — dewa yang membantu manusia melepaskan apa yang harus dilepaskan. Melupakan hanyalah caramu bekerja. Tapi melepaskan... melepaskan adalah siapa dirimu."
 
 "Kau salah."
 
@@ -297,7 +297,7 @@ Tuan Lupa menatap guci itu. Tangannya — yang selama ini tenang, terkendali —
 
 Ia berhenti. Menelan ludah.
 
-"Sampai suatu hari, manusia belajar melupakan tanpa aku. Mereka menemukan cara-cara baru — alkohol, obat-obatan, kesibukan, hiburan. Mereka tidak lagi membutuhkan dewa melupakan. Dan aku... aku memudar. Aku menjadi Faint. Dim. Ghost. Dan ketika aku sudah nyaris Gone, aku melakukan satu hal yang belum pernah dilakukan dewa mana pun: aku menolak untuk mati."
+"Sampai suatu hari, manusia belajar melupakan tanpa aku. Mereka menemukan cara-cara baru — alkohol, obat-obatan, kesibukan, hiburan. Mereka tidak lagi membutuhkan Dewa Melupakan. Dan aku... aku memudar. Aku menjadi Faint. Dim. Ghost. Dan ketika aku sudah nyaris Gone, aku melakukan satu hal yang belum pernah dilakukan dewa mana pun: aku menolak untuk mati."
 
 "Aku meninggalkan keilahianku," kata Tuan Lupa. "Aku menjadi manusia. Aku membangun perusahaan ini. Aku belajar cara-cara manusia untuk melupakan — dan aku menyempurnakannya. Karena aku tahu: selama manusia masih punya luka, mereka akan selalu membutuhkan obat. Dan aku akan selalu menjadi obat itu."
 
@@ -341,11 +341,11 @@ Ia membuka mata. Menatap Nadia. Dan untuk pertama kalinya, senyumnya tidak lagi 
 
 "Apa?"
 
-"Kau harus mengingatku." Tuan Lupa menatap Nadia. "Bukan sebagai musuh. Bukan sebagai monster. Tapi sebagai... dewa melepas. Kau harus mengingat bahwa aku pernah ada, bahwa aku pernah membantu manusia, bahwa aku pernah menjadi sesuatu yang baik — sebelum aku menjadi sesuatu yang menakutkan. Kau harus mengingatku, supaya aku tidak benar-benar Gone."
+"Kau harus mengingatku." Tuan Lupa menatap Nadia. "Bukan sebagai musuh. Bukan sebagai monster. Tapi sebagai... Dewa Melepas. Kau harus mengingat bahwa aku pernah ada, bahwa aku pernah membantu manusia, bahwa aku pernah menjadi sesuatu yang baik — sebelum aku menjadi sesuatu yang menakutkan. Kau harus mengingatku, supaya aku tidak benar-benar Gone."
 
 Nadia mengangguk. "Aku akan mengingatmu."
 
-Dan Tuan Lupa — dewa melupakan yang menjadi manusia, manusia yang menjadi monster, monster yang menjadi penakut — melangkah maju, dan masuk ke dalam guci itu.
+Dan Tuan Lupa — Dewa Melupakan yang menjadi manusia, manusia yang menjadi monster, monster yang menjadi penakut — melangkah maju, dan masuk ke dalam guci itu.
 
 Tidak ada cahaya. Tidak ada ledakan. Tidak ada gempa.
 
@@ -373,7 +373,7 @@ Di dalam wadah itu, cairan yang berputar melambat. Seperti mendengarkan.
 
 Cairan itu berputar lagi — pelan, seperti gelombang yang menjawab.
 
-Nadia menurunkan tangannya. Ia menatap guci di tangannya — guci yang berisi Wasesa, dewa melepas yang akhirnya belajar untuk dilepaskan — dan untuk pertama kalinya sejak memasuki menara itu, ia tersenyum.
+Nadia menurunkan tangannya. Ia menatap guci di tangannya — guci yang berisi Wasesa, Dewa Melepas yang akhirnya belajar untuk dilepaskan — dan untuk pertama kalinya sejak memasuki menara itu, ia tersenyum.
 
 "Aku akan kembali," katanya pada ruang Panen. "Dengan cara. Dengan orang-orang. Dengan guci-guci baru. Kalian tunggu saja."
 
@@ -393,7 +393,7 @@ Kecil tersenyum — senyum yang lebar, yang retak, yang nyata. "Aku tidak pernah
 
 "Itu sebelum aku tahu kau akan melakukan hal yang bodoh dan berani." Kecil tertawa. "Sekarang aku tahu. Kau memang anak Rukmini."
 
-Nadia menatap guci di tangannya. Di dalamnya, Tuan Lupa — dewa melepas — tidur. Dan untuk pertama kalinya dalam tiga minggu, Nadia merasakan sesuatu yang aneh:
+Nadia menatap guci di tangannya. Di dalamnya, Tuan Lupa — Dewa Melepas — tidur. Dan untuk pertama kalinya dalam tiga minggu, Nadia merasakan sesuatu yang aneh:
 
 Bukan beban. Bukan rasa sakit. Tapi... ringan.
 
@@ -405,7 +405,7 @@ Seperti sesuatu yang berat telah dilepaskan.
 
 Nadia tersenyum. "Dengan sesuatu yang baru. Sesuatu yang belum pernah ada. Dewa untuk hal-hal kecil yang baru dimulai."
 
-Dan di bawah hujan Kota Tua, dua sosok — seorang perempuan yang hampir dilupakan semua orang, dan dewa payung rusak yang akhirnya utuh — berjalan pulang, meninggalkan menara kaca yang mulai kehilangan cahayanya.
+Dan di bawah hujan Kota Tua, dua sosok — seorang perempuan yang hampir dilupakan semua orang, dan Dewa Payung Rusak yang akhirnya utuh — berjalan pulang, meninggalkan menara kaca yang mulai kehilangan cahayanya.
 
 ---
 
@@ -513,7 +513,7 @@ Nadia menatap kalimat itu lama. Lalu ia tersenyum — senyum yang aneh, yang bas
 
 "Dan sekarang guci kosong itu ada di tanganmu," kata Genta. "Bersama dengan dewa yang dulu mengusirnya."
 
-Nadia menatap guci Wasesa. Di dalamnya, dewa melepas itu tidur — di rumah yang sama yang pernah ia tolak tiga puluh tahun lalu.
+Nadia menatap guci Wasesa. Di dalamnya, Dewa Melepas itu tidur — di rumah yang sama yang pernah ia tolak tiga puluh tahun lalu.
 
 "Aku harus membalas pesan Lupa Corp," katanya tiba-tiba.
 

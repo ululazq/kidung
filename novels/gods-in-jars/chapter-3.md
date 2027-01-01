@@ -97,7 +97,7 @@ Ia menceritakan tentang jam tangan pertama yang ia berikan kepada ayahnya, waktu
 
 Kecil mengepul. Tubuhnya menggumpal, menebal, meski tidak sepenuhnya nyata. Ia mulai bercerita juga — tentang waktu yang dilihatnya dari dalam guci, tentang bagaimana tiga puluh tahun berlalu seperti daun yang jatuh perlahan.
 
-Mereka berdua bercerita, dan asap di Gang Lonceng, meski tidak ada dupa, terasa seperti dupa. Bau hujan, bau aspal, bau solar dari truk tetangga — semuanya bercampur menjadi satu aromanya, satu nafasnya, satu ceritanya.
+Mereka berdua bercerita, dan asap di Gang Lonceng, meski tidak ada dupa, terasa seperti dupa. Bau hujan, bau aspal, bau solar dari truk tetangga — semuanya bercampur menjadi satu aromanya, satu napasnya, satu ceritanya.
 
 Jam dinding besar di dalam toko berdetak satu kali.
 
@@ -123,7 +123,7 @@ Pukul 14:47. Enam menit.
 
 Ponsel di tangan orang-orang menunjukkan pukul 14:47. Lalu berhenti. Lalu melompat ke 14:53. Tidak ada proses. Tidak ada jeda animasi. Layar berubah, dan enam menit lenyap.
 
-Tapi Nadia, berdiri di mulut Gang Lonceng dengan Kecil yang menempel di bahunya seperti syal yang terlalu tipis, melihat sesuatu yang tidak dilihat orang lain: kota yang bingung. Bukan panik — panik itu keras, berisik, penuh gerakan. Ini berbeda. Ini keheningan yang aneh. Di café, orang menyesap kopinya dan tidak mengeluh. Di halte, orang menunggu bus dan tidak menggerutu. Di pasar, pedagang menurunkan harga dan tidak tawar. Tidak ada yang tahu kenapa, tapi semua orang merasakan sesuatu yang hilang. Sesuatu yang tidak bisa dinamai. Seperti hari yang selalu terasa lebih pendek, tapi tidak ada yang pernah mengukur.
+Tapi Nadia, berdiri di mulut Gang Lonceng dengan Kecil yang menempel di bahunya seperti syal yang terlalu tipis, melihat sesuatu yang tidak dilihat orang lain: kota yang bingung. Bukan panik — panik itu keras, berisik, penuh gerakan. Ini berbeda. Ini keheningan yang aneh. Di kafe, orang menyesap kopinya dan tidak mengeluh. Di halte, orang menunggu bus dan tidak menggerutu. Di pasar, pedagang menurunkan harga dan tidak tawar. Tidak ada yang tahu kenapa, tapi semua orang merasakan sesuatu yang hilang. Sesuatu yang tidak bisa dinamai. Seperti hari yang selalu terasa lebih pendek, tapi tidak ada yang pernah mengukur.
 
 "Ini dia," bisik Kecil. "Domainnya mati."
 
@@ -271,7 +271,7 @@ Bus itu berhenti di depan mereka. Mereka naik — Dina duluan, Raka di belakangn
 
 ---
 
-Nadia tidak pulang langsung. Ia berjalan menyusuri trotoar, melewati café yang barusan kehilangan enam menitnya, melewati halte yang barusan melahirkan satu janji makan malam. Ia menatap orang-orang — pedagang yang melipat gerobaknya lebih awal, ibu yang menggendong anaknya dengan wajah kosong, anak sekolah yang menatap ponselnya dengan dahi berkerut — dan di setiap wajah itu, Nadia melihat satu versi dari kegagalannya sendiri.
+Nadia tidak pulang langsung. Ia berjalan menyusuri trotoar, melewati kafe yang barusan kehilangan enam menitnya, melewati halte yang barusan melahirkan satu janji makan malam. Ia menatap orang-orang — pedagang yang melipat gerobaknya lebih awal, ibu yang menggendong anaknya dengan wajah kosong, anak sekolah yang menatap ponselnya dengan dahi berkerut — dan di setiap wajah itu, Nadia melihat satu versi dari kegagalannya sendiri.
 
 "Kecil," katanya, tanpa menoleh.
 
@@ -295,7 +295,7 @@ Nadia berhenti di tengah trotoar. Menatap langit yang mulai memerah. "Jadi begit
 
 "Ya." Kecil menatapnya. "Dunia selalu menerima. Itu yang membuat kami takut. Bukan mati. Tapi diterima."
 
-Nadia berdiri di sana, di antara café yang kehilangan enam menit dan halte yang melahirkan satu janji makan malam, dan merasakan sesuatu yang belum pernah ia rasakan sebelumnya: beban. Beban yang tidak bisa ia taruh di lantai, tidak bisa ia gantung di rak, tidak bisa ia jual ke penawar tertinggi. Beban yang hanya bisa ia bawa — atau ia tinggalkan bersama orang yang memuatnya.
+Nadia berdiri di sana, di antara kafe yang kehilangan enam menit dan halte yang melahirkan satu janji makan malam, dan merasakan sesuatu yang belum pernah ia rasakan sebelumnya: beban. Beban yang tidak bisa ia taruh di lantai, tidak bisa ia gantung di rak, tidak bisa ia jual ke penawar tertinggi. Beban yang hanya bisa ia bawa — atau ia tinggalkan bersama orang yang memuatnya.
 
 Ia memilih membawanya.
 
@@ -349,7 +349,7 @@ Pukul 16:10. Depan toko.
 
 Nadia berdiri di ambang pintu, dengan jendela etalase terbuka sedikit. Dari luar, ia melihat kerumunan orang yang berhenti, menonton layar ponsel mereka, mencoba menghitung berapa menit yang hilang. Seorang ibu menggendong anak balitanya, dan anak itu menangis, dan ibunya tidak tahu kenapa, dan keduanya berdiri di trotoar basah, bingung.
 
-Seorang pemuda dengan kacamata hitam, ransel besar, dan notes kecil ada di tangan, muncul di antara kerumunan. Ia melihat Nadia, menatapnya, dan menuliskan sesuatu di notes.
+Seorang pemuda dengan kacamata hitam, ransel besar, dan catatan kecil ada di tangan, muncul di antara kerumunan. Ia melihat Nadia, menatapnya, dan menuliskan sesuatu di catatan.
 
 "Permisi," katanya. "Saya Genta. Jurnalis. Saya meliput fenomena jam berhenti." Suaranya rendah, hati-hati, penuh dengan usaha untuk tidak terlihat sensasional. "Boleh saya bertanya beberapa hal?"
 
@@ -367,7 +367,7 @@ Nadia terdiam. "Apa Anda ingin jawabannya dari saya?"
 
 Nadia menatapnya. "Anda pergi ke dokter?"
 
-"Pergi. Tidak ada yang salah. Hanya ingatan fotografis. Saya satu dari beberapa juta orang di dunia yang punya ini." Genta menuliskan sesuatu di notes. "Saya menulis untuk orang yang tidak ingat. Supaya mereka tahu."
+"Pergi. Tidak ada yang salah. Hanya ingatan fotografis. Saya satu dari beberapa juta orang di dunia yang punya ini." Genta menuliskan sesuatu di catatan. "Saya menulis untuk orang yang tidak ingat. Supaya mereka tahu."
 
 Nadia terdiam. "Apa Anda menulis tentang toko ini?"
 
@@ -395,7 +395,7 @@ Nadia merasakan udara di sekelilingnya berubah. Dingin. Tebal. Seperti kabut yan
 
 Nadia menelan ludah. "Dan Anda pikir saya punya jawabannya?"
 
-"Saya pikir Anda tahu lebih dari yang Anda bilang." Genta menutup notes-nya. "Saya tidak akan menulis tentang toko. Tapi saya akan kembali. Besok. Atau lusa. Karena jam yang berhenti enam menit bukan hal biasa. Dan toko guci di depannya, dengan perempuan yang berdiri dengan cara orang yang kehilangan seseorang, juga bukan hal biasa."
+"Saya pikir Anda tahu lebih dari yang Anda bilang." Genta menutup catatannya. "Saya tidak akan menulis tentang toko. Tapi saya akan kembali. Besok. Atau lusa. Karena jam yang berhenti enam menit bukan hal biasa. Dan toko guci di depannya, dengan perempuan yang berdiri dengan cara orang yang kehilangan seseorang, juga bukan hal biasa."
 
 "Anda tidak akan menemukan apa-apa," kata Nadia.
 

@@ -37,7 +37,7 @@ Mereka bekerja bersama. Ritual hari itu bukan hanya ritual mengingat; ini adalah
 
 Di luar, Stasiun Kota Tua mengirimkan napas panjang. Beberapa stan pasar malam yang sempat memudar malam-malam lalu kini terlihat seperti kembali dari tidurnya—bentuk-bentuk kecilnya muncul kembali, bau rempah kembali menguar. Orang-orang lewat, sebagian berhenti dan menoleh ke arah toko, seperti merasakan ada sesuatu yang hangat di udara tapi tidak tahu apa. Salah satu perempuan menoleh, menatap rak guci, lalu menepuk pipi anaknya: "Lihat itu, ada tokoh kecil di rak." Anak itu menunjuk, lalu tertawa; tawa itu seperti uang kecil yang kembali bergulir di pasar.
 
-Adalah hal kecil—tapi itulah esensi kemenangan mereka. Tidak ada parade, tidak ada upacara, tidak ada pengumuman besar-besaran. Dunia tidak berubah menjadi mitos. Melainkan, retakan yang terjadi saat dewa-dewa mulai Gone perlahan-lahan menumpuh. Ada juga yang tetap hilang—sebuah sudut kota yang dulu punya sebuah telaga kecil kini rata; seusai, orang tidak lagi menanyakan kenapa. Nadia menangis di suatu malam mengetahui itu; kehilangan tetap nyata. Namun di malam ini, ia merasakan jarak yang berubah: sedikit lebih dekat.
+Adalah hal kecil—tapi itulah esensi kemenangan mereka. Tidak ada parade, tidak ada upacara, tidak ada pengumuman besar-besaran. Dunia tidak berubah menjadi mitos. Melainkan, retakan yang terjadi saat dewa-dewa mulai Gone perlahan-lahan menutup. Ada juga yang tetap hilang—sebuah sudut kota yang dulu punya sebuah telaga kecil kini rata; sesudahnya, orang tidak lagi menanyakan kenapa. Nadia menangis di suatu malam mengetahui itu; kehilangan tetap nyata. Namun di malam ini, ia merasakan jarak yang berubah: sedikit lebih dekat.
 
 Di sudut toko, guci tanpa label—yang nenek sembunyikan sejak dulu—bergetar pelan. Nadia mengingat catatan nenek: "Guci untuk yang paling sulit diletakkan kembali." Tuan Lupa, atau siapa pun namanya sekarang, tidak lagi duduk di tahta kekuasaan; ia duduk di dalam guci itu, memilih sendiri untuk terperangkap. Tetapi ada satu momen ketika guci itu menyalakan kilau yang berbeda—seperti ember kecil cahaya yang tidak menuntut keabadian melainkan memberi kesempatan.
 
@@ -57,7 +57,7 @@ Nadia menutup buku catatan nenek. Di dadanya, sesuatu terasa hangat—dapatkah i
 
 "Kalau begitu bantu aku mengingat." Sari duduk di kursi kayu yang disodorkan Genta. "Nenekku meninggal lima tahun lalu. Aku ingat wajahnya. Aku ingat tangannya — tangan yang selalu hangat, yang selalu memegang tanganku ketika menyeberang jalan. Tapi lagunya... lagu yang selalu ia nyanyikan ketika aku takut... aku tidak bisa mengingatnya lagi. Sudah setahun aku mencoba. Semakin keras aku mencoba, semakin jauh lagu itu pergi."
 
-Nadia mengangguk. Ia mengambil dupa, menyalakannya, dan mengamati asapnya. Kecil melompat turun, berdiri tegak, lalu melompat ke bahu wanita itu, menjulurkan tangan seperti anak yang meminta izin. Wanita itu tertawa, airmatanya berubah menjadi senyum. "Dia lucu," katanya. Ia mengulurkan tangan, mengusap kepala Kecil.
+Nadia mengangguk. Ia mengambil dupa, menyalakannya, dan mengamati asapnya. Kecil melompat turun, berdiri tegak, lalu melompat ke bahu wanita itu, menjulurkan tangan seperti anak yang meminta izin. Wanita itu tertawa, air matanya berubah menjadi senyum. "Dia lucu," katanya. Ia mengulurkan tangan, mengusap kepala Kecil.
 
 "Kecil suka orang yang menangis," kata Nadia. "Dia bilang orang yang menangis biasanya orang yang paling jujur."
 
@@ -115,7 +115,7 @@ Kecil menatap mereka dari bahu Nadia, dengan mata biru dan abu-abu yang berkilau
 
 Sari tertawa. Nadia tertawa. Dan di dalam toko itu, untuk sesaat, semua terasa mungkin.
 
-Malam itu, Toko Guci Malam menjadi alamat bagi banyak hal: tempat bertukar cerita, penampungan memori, rumah kecil yang kembali menyala. Beberapa orang datang karena nostalgia; beberapa datang karena mereka terpaksa memilih untuk mengingat; beberapa datang hanya karena bau kemenyan yang mengingatkan mereka pada rumah lama. Genta menulis sesuatu di notepadnya—bukan untuk publikasi kali ini, melainkan untuk dirinya; ia menuliskan detail kecil tentang bagaimana Nadia menaruh sepotong kain di dalam sebuah guci sebelum menutupnya. Catatan kecil itu kelak akan menjadi bukti kecil bahwa suatu malam ada orang yang peduli pada hal-hal kecil.
+Malam itu, Toko Guci Malam menjadi alamat bagi banyak hal: tempat bertukar cerita, penampungan memori, rumah kecil yang kembali menyala. Beberapa orang datang karena nostalgia; beberapa datang karena mereka terpaksa memilih untuk mengingat; beberapa datang hanya karena bau kemenyan yang mengingatkan mereka pada rumah lama. Genta menulis sesuatu di buku catatannya—bukan untuk publikasi kali ini, melainkan untuk dirinya; ia menuliskan detail kecil tentang bagaimana Nadia menaruh sepotong kain di dalam sebuah guci sebelum menutupnya. Catatan kecil itu kelak akan menjadi bukti kecil bahwa suatu malam ada orang yang peduli pada hal-hal kecil.
 
 ---
 
@@ -204,13 +204,13 @@ Nadia mengerti. Ia mendekat, menarik kursi, duduk di samping pria itu. "Kau inga
 
 Nadia menatapnya. "Kau punya kenangan yang tidak ingin hilang. Di sana."
 
-Budi mengangguk, mengeluarkan foto dari tasnya. Di dalamnya, seorang wanita muda — ia tebak Rukmini — berdiri di depi toko guci, dengan senyum yang sama persis seperti Nadia tersenyum sekarang. "Ini... ini toko guci ibu. Atau... guganganku toko guci ibu. Aku... aku dulu... mengawal. Membantu. Menjaga."
+Budi mengangguk, mengeluarkan foto dari tasnya. Di dalamnya, seorang wanita muda — ia tebak Rukmini — berdiri di depan toko guci, dengan senyum yang sama persis seperti Nadia tersenyum sekarang. "Ini... ini toko guci ibu. Atau... gudangku toko guci ibu. Aku... aku dulu... mengawal. Membantu. Menjaga."
 
 "Kau pernah datang ke sini?"
 
 "Sering. Sebelum... sebelum semua berubah. Tapi setelah itu — setelah Lupa Corp mulai, setelah orang-orang mulai lupa — aku tidak kembali. Aku takut. Takut aku akan lupa juga."
 
-Nadia mengangguk pelan. "Lupa adalah rasenya yang paling takutkan manusia. Tapi lupa juga adalah rasenya yang paling jujur."
+Nadia mengangguk pelan. "Lupa adalah rasa yang paling ditakutkan manusia. Tapi lupa juga adalah rasa yang paling jujur."
 
 Budi tertawa — tawa yang serak, seperti kaca yang goyah. "Itu kata Rukmini juga?"
 
@@ -238,7 +238,7 @@ Nadia meletakkan tangan di pangkuannya. "Kau benar."
 
 "Apa aku..."
 
-"Kau Budi. Kamu pernah datang ke sini. Dan kau kembali."
+"Kau Budi. Kau pernah datang ke sini. Dan kau kembali."
 
 Budi mengangguk pelan, lalu menggeleng. "Aku tidak yakin apa yang kuinginkan. Aku datang karena... karena aku tidak ingin lupa. Tapi aku juga tidak tahu apa yang akan kudapatkan kalau aku ingat."
 
@@ -248,11 +248,11 @@ Budi menatapnya lama. Lalu ia tersenyum — senyum yang rapuh, seperti kertas ku
 
 "Takut apa?"
 
-"Takut... jika... aku... benar-benar... ingat, aku akan tahu... betapa... banyak... yang... sudah... kuhilangkan." Budi mengangkat photo itu. "Aku... aku dulu... menulis laporan. Laporan keamanan. Laporan operasional. Ribuan laporan. Dan di setiap laporan... ada nama. Nama orang yang aku... diam-diam... catatkan. Orang yang aku ingat. Orang yang aku..."
+"Takut... jika... aku... benar-benar... ingat, aku akan tahu... betapa... banyak... yang... sudah... kuhilangkan." Budi mengangkat foto itu. "Aku... aku dulu... menulis laporan. Laporan keamanan. Laporan operasional. Ribuan laporan. Dan di setiap laporan... ada nama. Nama orang yang aku... diam-diam... catatkan. Orang yang aku ingat. Orang yang aku..."
 
 "Dengar," kata Nadia pelan. "Kau tidak harus mengungkapkan apa-apa. Tapi di sini — di toko ini — kau bisa memulai dari awal. Dari satu nama. Dari satu ingatan. Dari satu langkah kecil."
 
-Budi menutup mata. Tears-nya — air mata tua yang tidak pernah ia kelonggokan — mengalir. "Satu nama," bisiknya. "Satu nama... di antara ribuan. Aku... aku ingin... mengingatnya."
+Budi menutup mata. Air matanya — air mata tua yang tidak pernah ia keluarkan — mengalir. "Satu nama," bisiknya. "Satu nama... di antara ribuan. Aku... aku ingin... mengingatnya."
 
 Nadia mengangguk. Ia pergi ke rak, mengambil guci kosong — guci yang baru selesai dibakar, dengan sigil lingkaran utuh yang masih bersih. "Ini untukmu."
 

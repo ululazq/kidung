@@ -9,7 +9,7 @@ Ia bukan orang yang percaya kebetulan. Jurnalis investigasi dengan memori fotogr
 
 Dan dalam tiga hari terakhir, kekacauan itu punya nama: fenomena jam berhenti.
 
-Tiga hari lalu, pukul 14.47, semua jam tangan di Kota Tua berhenti. Bukan jam dinding. Bukan jam di ponsel. Hanya jam tangan — arloji, jam tangan digital, jam tangan anak-anak dengan gambar robot. Semua berhenti pada angka yang sama: 14.47. Selama enam menit penuh. Lalu semua berjalan lagi, seperti tidak terjadi apa-apa.
+Tiga hari lalu, pukul 14:47, semua jam tangan di Kota Tua berhenti. Bukan jam dinding. Bukan jam di ponsel. Hanya jam tangan — arloji, jam tangan digital, jam tangan anak-anak dengan gambar robot. Semua berhenti pada angka yang sama: 14:47. Selama enam menit penuh. Lalu semua berjalan lagi, seperti tidak terjadi apa-apa.
 
 Tidak ada penjelasan ilmiah. Tidak ada gangguan magnetik. Tidak ada pemadaman listrik. Hanya... enam menit ketika waktu berhenti untuk arloji.
 
@@ -33,7 +33,7 @@ Dengan guci.
 
 Genta mengeluarkan ponselnya, membuka aplikasi catatan, dan mulai mengetik:
 
-*14.47, hari ke-3. Subjek: perempuan, ±28 tahun, pemilik baru Toko Guci Malam. Perilaku: berbicara dengan guci. Kemungkinan: skizofrenia? Atau... sesuatu yang lain?*
+*14:47, hari ke-3. Subjek: perempuan, ±28 tahun, pemilik baru Toko Guci Malam. Perilaku: berbicara dengan guci. Kemungkinan: skizofrenia? Atau... sesuatu yang lain?*
 
 Ia berhenti mengetik. Menatap toko itu. Sesuatu yang lain. Genta tidak percaya pada "sesuatu yang lain". Ia percaya pada fakta, pada data, pada jejak kaki di lumpur dan sidik jari di kaca. Ia percaya pada hal-hal yang bisa diukur, dicatat, dan dibuktikan.
 
@@ -109,7 +109,7 @@ Genta duduk. Meminum tehnya. Menunggu.
 
 Genta tidak tersenyum. Tidak tertawa. Tidak mencatat. Ia hanya menatap Nadia, dengan mata yang tenang, dan berkata: "Lanjutkan."
 
-"Ada dewa-dewa kecil di dunia ini," kata Nadia. "Dewa-dewa untuk hal-hal kecil. Dewa payung rusak. Dewa jam tangan mati. Dewa kaus kaki hilang. Dewa antrian. Mereka lahir dari hal-hal kecil yang dialami manusia setiap hari — dan mereka hidup dari keyakinan. Selama manusia percaya pada mereka — sadar atau tidak — mereka hidup. Tapi ketika manusia berhenti percaya... mereka memudar. Faint. Dim. Ghost. Lalu Gone."
+"Ada dewa-dewa kecil di dunia ini," kata Nadia. "Dewa-dewa untuk hal-hal kecil. Dewa Payung Rusak. Dewa Jam Tangan Mati. Dewa Kaus Kaki Hilang. Dewa Antrian. Mereka lahir dari hal-hal kecil yang dialami manusia setiap hari — dan mereka hidup dari keyakinan. Selama manusia percaya pada mereka — sadar atau tidak — mereka hidup. Tapi ketika manusia berhenti percaya... mereka memudar. Faint. Dim. Ghost. Lalu Gone."
 
 "Gone?"
 
@@ -231,7 +231,7 @@ Ia berbaring di kamar neneknya — kamar yang masih berbau minyak kayu putih dan
 
 "Tentang Genta," kata Nadia. "Tentang orang yang tidak bisa melupakan."
 
-"Itu menyedihkan," kata Kecil. "Melupakan itu... kadang perlu. Kalau kau mengingat semua, kau tidak bisa move on. Kau terjebak."
+"Itu menyedihkan," kata Kecil. "Melupakan itu... kadang perlu. Kalau kau mengingat semua, kau tidak bisa beranjak. Kau terjebak."
 
 "Kau bilang begitu karena kau dewa. Kau hidup dari keyakinan. Kalau manusia melupakanmu, kau mati."
 
