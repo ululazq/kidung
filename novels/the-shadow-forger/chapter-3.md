@@ -93,7 +93,7 @@ Hanya saja sekarang, untuk pertama kalinya, nada itu terasa seperti sesuatu yang
 
 "Empu Warso," kata Galang pelan. "Kita harus sampai ke tempa gema. Sebelum lapisan ketiga ini membunuhku — atau sebelum aku memanggil sesuatu yang tidak bisa kukendalikan."
 
-Rinjani menatapnya lama, lalu mengangguk. "Besok pagi, sebelum pasar buka. Jalan di bawah kanal, tiga palka ke timur." Ia menggulung naskah itu, menyimpannya ke dalam tas. "Tapi Galang — ada satu hal yang harus kau tahu sebelum kau bertemu Empu Warso."
+Rinjani menatapnya lama, lalu mengangguk. "Menjelang senja, sebelum patroli malam berganti. Jalan di bawah kanal, tiga palka ke timur." Ia menggulung naskah itu, menyimpannya ke dalam tas. "Tapi Galang — ada satu hal yang harus kau tahu sebelum kau bertemu Empu Warso."
 
 "Apa?"
 
@@ -103,7 +103,7 @@ Galang menatapnya. Di dalam sobekan gelap di dinding itu, dengung rendah itu ber
 
 ---
 
-Mereka berangkat sebelum fajar, ketika hujan masih mengguyur dan lampu-lampu merkuri di sepanjang kanal masih menyala redup. Rinjani memimpin dengan peta yang ia hafal di kepalanya — tiga palka ke timur, menyeberangi sungai uap, lalu menyusuri pipa kondensasi sampai ke batas Sektor 6.
+Mereka berangkat menjelang senja, ketika hujan masih mengguyur dan lampu-lampu merkuri di sepanjang kanal mulai menyala redup. Rinjani memimpin dengan peta yang ia hafal di kepalanya — tiga palka ke timur, menyeberangi sungai uap, lalu menyusuri pipa kondensasi sampai ke batas Sektor 6.
 
 Di tengah perjalanan, Galang merasakannya: ujung jari tangan kanannya mati rasa. Bukan dingin yang biasa — mati rasa yang dalam, seperti ia memegang balok es terlalu lama. Ia menggenggam dan melepaskan jari-jarinya, tetapi sarung perunggu itu tidak memberi kehangatan apa pun.
 

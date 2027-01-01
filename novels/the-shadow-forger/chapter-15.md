@@ -31,7 +31,7 @@ Bayu menatap katup itu, lalu menatap Galang. "Dan... dan aku?"
 
 "Dan kau," kata Galang, "mulai hari ini, adalah murid Stasiun Tempa Warso. Kalau kau mau."
 
-Bayu tidak menjawab dengan kata-kata. Ia berlutut, meletakkan katup itu di lantai, dan menundukkan kepalanya — dan di belakangnya, Bowo bertepuk tangan, dan para penempa muda itu mulai bertepuk tangan, dan untuk sesaat, Stasiun Tempa Warso itu bergema oleh sesuatu yang bukan tempaan: tawa.
+Bayu tidak menjawab dengan kata-kata. Ia berlutut, meletakkan katup itu di lantai, dan menundukkan kepalanya — dan di belakangnya, para penempa muda itu mulai bertepuk tangan, dan untuk sesaat, Stasiun Tempa Warso itu bergema oleh sesuatu yang bukan tempaan: tawa.
 
 Di dalam aula itu, seorang anak laki-laki berusia sekitar dua belas tahun berlari ke arah mereka — dengan kacamata gogel ganda yang terlalu besar untuk wajahnya dan tangan yang penuh noda oli.
 
@@ -49,7 +49,9 @@ Bowo menatapnya sebentar, lalu mengangguk dengan serius. "Kalau begitu, aku akan
 
 ---
 
-Tiga minggu itu tidak mudah. Hari-hari pertama dihabiskan untuk membongkar sisa-sisa Benteng — melepaskan bayangan-bayangan yang masih tersimpan di ruang-ruang penampung yang terlupakan, memeriksa setiap lorong yang pernah dijaga Eclipse Forge, mencari jejak yang tersisa. Pak Guno dan para peretasnya memetakan seluruh jaringan reaktor itu, memastikan tidak ada satu pun sirkuit pemanen yang masih hidup. Mbok Sumi memimpin warga yang mengurus keluarga-keluarga yang pernah kehilangan bayangannya — orang-orang yang terbangun tanpa ingatan, yang butuh waktu untuk mengingat siapa mereka, yang butuh tangan untuk menopang mereka sampai mereka bisa berdiri sendiri.
+Tiga minggu itu tidak mudah. Hari-hari pertama dihabiskan untuk membongkar sisa-sisa Benteng — melepaskan bayangan-bayangan yang masih tersimpan di ruang-ruang penampung yang terlupakan, memeriksa setiap lorong yang pernah dijaga Eclipse Forge, mencari jejak yang tersisa. Pak Guno dan para peretasnya memetakan seluruh jaringan reaktor itu, memastikan tidak ada satu pun sirkuit pemanen yang masih hidup. Mbok Sumi memimpin warga yang mengurus keluarga-keluarga yang pernah kehilangan bayangannya — bayangan pemilik yang masih hidup telah pulang ke tubuhnya, tetapi orang-orang itu terbangun tanpa sebagian ingatan, butuh waktu untuk mengingat siapa mereka, dan butuh tangan untuk menopang mereka sampai mereka bisa berdiri sendiri. Bayangan yang pemiliknya telah tiada, seperti Citra, berpulang bersama aliran itu dan tidak kembali ke tubuh mana pun.
+
+Suraja dan Kapten Panca diserahkan kepada majelis warga pasar; keduanya menunggu pengadilan terbuka atas pemanenan bayangan, tanpa zirah dan tanpa reaktor yang bisa mereka perintah.
 
 Galang belajar sesuatu selama tiga minggu itu: bahwa membebaskan seribu bayangan lebih mudah daripada membebaskan satu orang dari ingatan yang hilang. Tetapi ia juga belajar bahwa warga-warga itu tidak pernah berhenti — Pak Tarno membuka kembali toko peraknya pada hari ketiga, Mbok Sumi mulai mengajar menempa pada minggu kedua, dan pada minggu ketiga, ketika Stasiun Tempa Warso diresmikan, seluruh pasar itu hadir.
 
@@ -95,7 +97,7 @@ Galang tersenyum, menurunkan tangannya, dan melanjutkan patrolinya — pelindung
 
 Di ujung lorong, ia berhenti sekali lagi — di depan papan kayu baru yang tergantung di dinding bekas pos jaga Eclipse Forge, papan yang ia pasang sendiri minggu lalu:
 
-*DI SINI, TIGA TAHUN LALU, CITRA PRADIPTA MEMILIH UNTUK MASUK KE DALAM REAKTOR — BUKAN SEBAGAI KORBAN, TETAPI SEBAGAI PENJAGA. IA BUKAN ORANG YANG KALAH. IA ORANG YANG MENUNGGU. DAN ADIKNYA MEMBUKA PINTU TEPAT WAKTU. KOTA INI TIDAK LUPA.*
+*TIGA TAHUN LALU, CITRA PRADIPTA MEMILIH UNTUK MASUK KE DALAM REAKTOR — BUKAN SEBAGAI KORBAN, TETAPI SEBAGAI PENJAGA. IA BUKAN ORANG YANG KALAH. IA ORANG YANG MENUNGGU. DAN ADIKNYA MEMBUKA PINTU TEPAT WAKTU. KOTA INI TIDAK LUPA.*
 
 Galang menatap papan itu lama. Ia tidak lagi merasa bahwa papan itu adalah pengakuan atas kesalahannya — ia merasa bahwa papan itu adalah janji: janji bahwa Citra tidak akan menjadi bayangan yang terlupakan, bahwa namanya akan bernyanyi bersama katup-katup kota, bahwa kota ini akan mengingat harga yang telah ia bayar sebelum kota ini tahu bahwa ada perang.
 

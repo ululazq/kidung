@@ -11,7 +11,7 @@ Lengan kanan Galang terasa seperti dibalut api yang membeku. Sarung perunggu itu
 
 Galang berhenti. Dari atas, melalui celah-celah palka besi di langit-langit terowongan, terdengar derap sepatu bot yang berjalan mondar-mandir — dan suara yang membuat Galang mengepalkan tangan kanannya: suara pengeras suara, yang memerintahkan agar setiap pintu, setiap palka, setiap lorong di Sektor 6 diperiksa.
 
-"...pembuat replika Galang Pradipta dan kriptografer Rinjani. Dianggap bersenjata dan berbahaya. Serahkan relik Kuno yang mereka bawa, dan kalian boleh hidup sebagai saksi. Menyembunyikan mereka, dan kalian digolongkan kaki tangan Eclipse Forge."
+"...pembuat replika Galang Pradipta dan kriptografer Rinjani. Dianggap bersenjata dan berbahaya. Serahkan relik Kuno yang mereka bawa, dan kalian boleh hidup sebagai saksi. Menyembunyikan mereka, dan kalian digolongkan kaki tangan buronan."
 
 Galang menahan napas. Ia mendengar nama kakaknya di ujung kalimat itu — tidak, bukan kakaknya. Pikirannya yang bermain-main. Tiga tahun, dan ia masih mendengar suara Citra di setiap keheningan yang terlalu lama.
 

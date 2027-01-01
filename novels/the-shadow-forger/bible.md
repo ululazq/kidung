@@ -11,12 +11,13 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Nama baku | Peran | Catatan |
 |---|---|---|
 | Galang Pradipta | protagonis, pembuat replika pusaka & peretas bayangan | 26 tahun. Pemegang relik Astra Tempa Bayangan di lengan kanan. Register "aku/kau". Kebiasaan: mengusap klem kunci pas perunggu tua. |
-| Citra Pradipta | kakak Galang (wafat/free) | 3 tahun lalu memilih diserap Reaktor Bayangan dengan sadar; menanam katup di inti reaktor; dibebaskan di bab 14. |
-| Rinjani | pendukung, peretas sinyal Kuno & kriptografer | 24 tahun. Anggota jaringan perlawanan Penempa Sangha. Sahabat Citra; menyimpan surat Citra selama 3 tahun. |
+| Citra Pradipta | kakak Galang (wafat; bayangannya bebas) | 3 tahun lalu memilih diserap Reaktor Bayangan dengan sadar; menanam katup di inti reaktor; bayangannya dibebaskan dan berpulang di bab 14 — tubuhnya tidak hidup kembali (keputusan audit 2027-01-02). |
+| Rinjani ("Rini" bagi Citra) | pendukung, peretas sinyal Kuno & kriptografer | 24 tahun. Anggota jaringan perlawanan Penempa Sangha. Sahabat Citra; menyimpan surat Citra selama 3 tahun. |
 | Empu Warso | mentor, veteran penempa gema | 62 tahun. Pemilik tempa gema rahasia di bawah Pasar Rumput Bawah. Guru pertama Ki Ageng Suraja. Gugur bab 12 (mengorbankan diri menghentikan penguncian Prime). |
-| Ki Ageng Suraja | antagonis, pimpinan Eclipse Forge | 50 tahun. Mantan murid pertama Empu Warso; pencipta teknik pemanenan bayangan. Dilumpuhkan bab 14. |
-| Kapten Panca | letnan Eclipse Forge, tangan kanan Suraja | Debut bernama bab 6; perwira yang menyerbu bengkel Galang di bab 1. |
-| Empu Adiwangsa | utusan Penempa Sangha | Anggota tertua Sangha; membawa peti Astra Tempa Bayangan; wafat bab 1. |
+| Ki Ageng Suraja | antagonis, pimpinan Eclipse Forge | 50 tahun. Mantan murid pertama Empu Warso; pencipta teknik pemanenan bayangan. Dilumpuhkan bab 14; diserahkan ke majelis warga dan menunggu pengadilan terbuka (bab 15, keputusan audit 2027-01-02). |
+| Kapten Panca | letnan Eclipse Forge, tangan kanan Suraja | Debut bernama bab 6; perwira yang menyerbu bengkel Galang di bab 1. Menyerah di gerbang barat bab 14; menunggu pengadilan terbuka bersama Suraja (bab 15). |
+| Empu Adiwangsa | utusan Penempa Sangha | Anggota tertua Sangha; membawa peti Astra Tempa Bayangan; wafat bab 1 — jasadnya disembunyikan Galang/Rinjani di ceruk bengkel malam itu karena tempa gema terlalu dijaga (keputusan audit 2027-01-02). |
+| Empu Aether | pencipta relik kuno (legenda) | Membuat Astra Tempa Bayangan dan modul Shadow Pulse sebagai dua bagian satu kunci. |
 | Pak Tarno | warga, pedagang toko perak | Menjaga pintu tempa gema; memimpin warga di bab 11 & 14. |
 | Mbok Sumi | penempa tembaga Sangha | Menjaga relai-relai Sektor 4 selama 30 tahun; memimpin kelompok warga. |
 | Pak Guno | peretas relai Sangha | Memetakan sirkuit kota & Benteng; meretas lampu di bab 11/14. |
@@ -34,6 +35,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Ruang relai tua | tempat persembunyian pertama di Sektor 5 (bab 2–3) |
 | Benteng Eclipse Forge | laboratorium tempa bayangan raksasa di Sektor 6; reaktor utama; sayap timur = laboratorium |
 | Reaktor penampung | reaktor kecil di tepi Sektor 5 untuk bayangan yang belum diangkut (bab 7) |
+| Terowongan Utara | jalur penyergapan rombongan Empu Adiwangsa (bab 1) |
 | Stasiun Tempa Warso | aula tempa baru di bekas Benteng (bab 15); diresmikan 3 minggu setelah bab 14 |
 
 ### Faksi
@@ -106,3 +108,4 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - Sektor ditulis angka di prosa ("Sektor 6"); judul bab boleh stilistika.
 - Register "aku/kau" konsisten di semua bab.
 - Relik = "Astra Tempa Bayangan"; jangan disebut Void-* apa pun (Void Shield/Pulse/Echo milik serat-penempa-hampa).
+- **Audit 2027-01-02**: (1) Merangkak/mengalir di dalam bayangan (bab 7, 10) adalah penerapan lapisan kedua (membentang) yang diarahkan sebagai lorong, bukan lapisan keempat. (2) Enam puluh bayangan di reaktor penampung bab 7 terbebas mengikuti saluran, tidak musnah bersama reaktor. (3) Bayangan yang dibebaskan bab 14 pulang ke tubuh pemilik yang masih hidup (ingatan pulih bertahap); bayangan pemilik yang telah tiada berpulang dan tidak menempati tubuh lain. (4) Pesan Citra di tepi gulungan perangkap Suraja (bab 10) dibaca sebagai gema yang ia tanam lewat inti reaktor, bukan tulisan fisik baru di kertas Suraja.

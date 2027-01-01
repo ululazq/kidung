@@ -115,7 +115,7 @@ Pak Guno membuka gulungan peta di atas meja — peta Benteng Eclipse yang digamb
 
 Galang menatap surat Citra yang terlipat di sakunya. "Kita berangkat malam ini."
 
-"Kita berangkat besok pagi," kata Empu Warso. "Kau sudah belajar banyak hari ini. Tetapi kau belum belajar satu hal: kapan harus berhenti." Ia menatap Galang. "Dan itu, Nak, adalah pelajaran terakhir yang akan kuberikan kepadamu."
+"Kita berangkat dini hari, pada jendela pergantian jaga itu," kata Empu Warso. "Kau sudah belajar banyak hari ini. Tetapi kau belum belajar satu hal: kapan harus berhenti." Ia menatap Galang. "Dan itu, Nak, adalah pelajaran terakhir yang akan kuberikan kepadamu."
 
 Galang menatap lelaki tua itu. "Kapan harus berhenti?"
 

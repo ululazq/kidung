@@ -9,7 +9,7 @@ Galang mendengarnya dari dalam tempa gema, satu jam sebelum matahari menyentuh k
 
 "Pasukan," kata Empu Warso, yang telah berdiri di ambang pintu dengan palu di tangan. "Lebih banyak dari sebelumnya."
 
-Galang naik ke atap tempa gema. Pasar Rumput Bawah, yang selama dua hari terakhir sepi oleh jam malam, kini penuh dengan zirah uap hitam — berbaris di antara kios-kios, menutup setiap lorong, memeriksa setiap pintu. Dan di tengah pasar itu, berdiri sesuatu yang tidak pernah Galang lihat sebelumnya: sebuah zirah raksasa, setinggi tiga lantai, dengan bahu yang lebar dan helm yang menyala oleh api merah.
+Galang naik ke atap tempa gema. Pasar Rumput Bawah, yang sejak semalam sepi oleh jam malam, kini penuh dengan zirah uap hitam — berbaris di antara kios-kios, menutup setiap lorong, memeriksa setiap pintu. Dan di tengah pasar itu, berdiri sesuatu yang tidak pernah Galang lihat sebelumnya: sebuah zirah raksasa, setinggi tiga lantai, dengan bahu yang lebar dan helm yang menyala oleh api merah.
 
 Shadow-Godframe Prime.
 

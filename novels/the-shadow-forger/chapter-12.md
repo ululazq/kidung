@@ -13,7 +13,7 @@ Galang menutup matanya. Shadow Pulse mengalir dari sarung perunggu itu — bukan
 
 Bukan dengan bunyi. Dengan desahan, seperti orang yang menahan napas terlalu lama.
 
-Pintu itu terbuka. Di baliknya, lorong gelap yang menurun — ruang mesin Benteng, dengan deretan pipa raksasa dan katup- katup yang berdenyut oleh aliran yang tidak terlihat.
+Pintu itu terbuka. Di baliknya, lorong gelap yang menurun — ruang mesin Benteng, dengan deretan pipa raksasa dan katup-katup yang berdenyut oleh aliran yang tidak terlihat.
 
 "Kau melakukannya," bisik Rinjani.
 

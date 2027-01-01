@@ -113,11 +113,11 @@ Pak Tarno menatap palu di tangannya — palu biasa, palu toko perak, bukan palu 
 
 Mbok Sumi mengangguk pelan. "Kami tidak akan membiarkan siapa pun melewati pintu itu, Nak. Selama kami masih bisa berdiri."
 
-Galang menatap mereka — lelaki tua dan perempuan tua dengan palu di tangan, penempa-penempa yang selama dua puluh tahun bersembunyi, warga-warga yang memilih untuk bertahan. Ia ingat kata-kata Pak Tarno, dua malam lalu: orang-orang yang kau lindungi tidak pernah menjadi beban — mereka adalah alasan kau bisa bertahan.
+Galang menatap mereka — lelaki tua dan perempuan tua dengan palu di tangan, penempa-penempa yang selama dua puluh tahun bersembunyi, warga-warga yang memilih untuk bertahan. Ia ingat kata-kata Pak Tarno, pada malam pertama mereka tiba di tempa gema: orang-orang yang kau lindungi tidak pernah menjadi beban — mereka adalah alasan kau bisa bertahan.
 
 "Kalau begitu," katanya, "kita pergi sekarang. Dan kita tidak kembali sampai reaktor itu mati."
 
-Sebelum berangkat, Galang berjalan ke dinding tempa gema, tempat kunci pas perunggu Empu Adiwangsa tergantung — kunci pas yang diberikan Empu Warso kepadanya, dua hari lalu, di aula katup. Ia mengambilnya, menggenggamnya sebentar, lalu menyimpannya di dalam jaketnya, di samping surat kakaknya.
+Sebelum berangkat, Galang berjalan ke dinding tempa gema, tempat kunci pas perunggu Empu Adiwangsa tergantung — kunci pas yang diberikan Empu Warso kepadanya di aula katup, beberapa hari lalu. Ia mengambilnya, menggenggamnya sebentar, lalu menyimpannya di dalam jaketnya, di samping surat kakaknya.
 
 "Kau membawa keduanya," kata Rinjani, yang berdiri di ambang pintu.
 
@@ -129,4 +129,4 @@ Galang menatap kunci pas di dalam jaketnya — lalu menatap sarung perunggu di l
 
 "Maka aku tidak akan mengecewakan mereka," katanya.
 
-Di luar, hujan mulai turun — hujan yang sama yang turun ketika peti itu tiba di bengkelnya, empat malam yang lalu. Galang melangkah keluar dari tempa gema itu, dan di belakangnya, warga-warga itu mengikuti — bukan sebagai pengikut, tetapi sebagai jaringan, sebagai keluarga yang memilih untuk berjalan bersama.
+Di luar, hujan mulai turun — hujan yang sama yang turun ketika peti itu tiba di bengkelnya, sembilan malam yang lalu. Galang melangkah keluar dari tempa gema itu, dan di belakangnya, warga-warga itu mengikuti — bukan sebagai pengikut, tetapi sebagai jaringan, sebagai keluarga yang memilih untuk berjalan bersama.

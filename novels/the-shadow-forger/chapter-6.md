@@ -7,7 +7,7 @@ Jembatan angkat itu membentang di atas kanal utara Sektor 6 — besi tua, papan 
 
 "Empat gerbong," bisik Rinjani, tanpa mengalihkan pandangan. "Dua pengawal zirah di belakang, satu perwira di depan. Itu dia — Kapten Panca."
 
-Galang mengikuti arah pandangannya. Di depan konvoi itu, seorang lelaki berzirah baja hitam berjalan dengan langkah panjang, dengan helm bergerigi yang menyembunyikan wajahnya — lelaki yang sama yang menerobos bengkelnya empat malam lalu, yang mengarahkan meriam kinetik ke dada Empu Adiwangsa. Galang merasakan dingin menjalar di pergelangan tangannya, dan ia mengepalkannya.
+Galang mengikuti arah pandangannya. Di depan konvoi itu, seorang lelaki berzirah baja hitam berjalan dengan langkah panjang, dengan helm bergerigi yang menyembunyikan wajahnya — lelaki yang sama yang menerobos bengkelnya empat malam lalu, yang mengarahkan meriam kinetik ke jasad Empu Adiwangsa dan ke dada Galang. Galang merasakan dingin menjalar di pergelangan tangannya, dan ia mengepalkannya.
 
 "Jangan," bisik Rinjani. "Kita di sini untuk petinya, bukan untuknya."
 

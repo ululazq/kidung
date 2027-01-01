@@ -35,7 +35,7 @@ Zirah raksasa itu berdiri di tengah ruangan, dengan dada yang terbuka dan inti r
 
 "Apa—" Suara Suraja, dari dalam zirah itu, mendadak tidak tenang. "Apa yang kau lakukan? Katup itu—"
 
-"Katup itu ditanam oleh kakakku," kata Galang, yang berdiri di ambang pintu ruang reaktor, dengan sarung perunggu yang menyala oleh tiga lapisan sekaligus. "Tiga tahun yang lalu. Dan malam ini, ia membukanya."
+"Katup itu ditanam oleh kakakku," kata Galang, yang berdiri di ambang pintu ruang reaktor, dengan sarung perunggu yang menyala oleh tiga lapisan sekaligus. "Tiga tahun yang lalu. Dan pagi ini, ia membukanya."
 
 Di dalam inti itu, bayangan Citra menoleh — dan untuk sesaat, ia tersenyum.
 
@@ -61,7 +61,7 @@ Suraja menatap mereka — lalu menatap Galang, yang berdiri di antara mereka, de
 
 "Kau pikir ini berakhir di sini?" Suraja tertawa — tetapi tawanya terdengar pecah, seperti kaca yang retak. "Kau pikir kau bisa—"
 
-"Aku tidak perlu berpikir," kata Galang. "Kakakku sudah menunggu tiga tahun untuk malam ini. Dan aku tidak akan membiarkanmu mengambilnya lagi."
+"Aku tidak perlu berpikir," kata Galang. "Kakakku sudah menunggu tiga tahun untuk pagi ini. Dan aku tidak akan membiarkanmu mengambilnya lagi."
 
 Suraja menembak. Galang tidak menghindar — perisai bayangan itu membentang di depannya, dan tembakan itu menghantamnya seperti hujan yang menghantam atap. Dan ketika meriam Suraja kosong, Galang melangkah maju, dan bilah bayangan itu terbentuk di tangannya — bukan untuk membunuh, tetapi untuk menahan.
 
@@ -71,7 +71,7 @@ Suraja mencoba melepaskan diri — tetapi Shadow Pulse itu berbicara dengan zira
 
 "Kau tidak bisa—" Suraja terbatuk. "Kau tidak bisa menghentikan apa yang sudah dimulai. Teknik ini akan—"
 
-"Teknik ini sudah berakhir." Galang menatapnya. "Di sini, di ruangan ini, malam ini. Kakakku menanam katupnya tiga tahun lalu. Aku membukanya malam ini. Dan teknik yang kau pelajari dari Empu Warso — teknik yang kau ubah menjadi penjara — tidak akan pernah dipakai lagi."
+"Teknik ini sudah berakhir." Galang menatapnya. "Di sini, di ruangan ini, pagi ini. Kakakku menanam katupnya tiga tahun lalu. Aku membukanya pagi ini. Dan teknik yang kau pelajari dari Empu Warso — teknik yang kau ubah menjadi penjara — tidak akan pernah dipakai lagi."
 
 Di ambang pintu, Pak Tarno melangkah maju dengan tali besi di tangan. "Eclipse Forge sudah selesai," katanya. "Kapten Panca dan pasukannya telah menyerah di gerbang barat — mereka tidak punya apa-apa lagi untuk diperjuangkan."
 

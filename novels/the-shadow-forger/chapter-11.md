@@ -1,5 +1,5 @@
 ---
-title: "Bab 11: Sembilan Zirah di Dermaga Satu"
+title: "Bab 11: Sembilan Zirah di Pasar Rumput"
 chapter: 11
 ---
 

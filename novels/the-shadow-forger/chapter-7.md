@@ -73,6 +73,8 @@ Dari sarung perunggu di lengannya, sesuatu yang tidak pernah ia rasakan sebelumn
 
 Kemudian pipa-pipa itu mulai meledak, satu per satu, dari dalam.
 
+Sebelum pipa-pipa itu runtuh, Galang mendengar ketukan di dalamnya berubah — bukan lagi tiga detak yang terkurung, melainkan aliran yang lepas mengikuti saluran pembuangan, menjauh dari reaktor. Bayangan-bayangan itu tidak musnah bersama mesinnya; mereka terbebas.
+
 Galang tidak sempat melihat sisanya. Tangan Rinjani mencengkeram lengannya, menyeretnya keluar dari saluran itu, dan mereka berlari — berlari menembus hujan yang mulai turun, menembus sirene yang memekakkan telinga, menembus puing-puing reaktor yang runtuh di belakang mereka — sampai kota itu kembali gelap dan sunyi, dan satu-satunya suara yang tersisa adalah dengung rendah di telinga Galang, yang kini tidak lagi seperti katup yang menahan tekanan.
 
 Ia seperti jantung yang baru saja mulai berbicara.
@@ -83,7 +85,7 @@ Ketika mereka tiba di tempa gema, Galang jatuh berlutut di lantai batu. Ujung ja
 
 Empu Warso mendengarkan sampai selesai. Lalu ia berdiri, berjalan ke rak naskah, dan mengambil sebuah kotak kayu yang terkunci.
 
-"Shadow Pulse," katanya, "sudah bangun di dalam dirimu." Ia membuka kotak itu. Di dalamnya, di atas alas beludru hitam, terdapat sebuah keping perunggu kecil — bundar, seperti koin, dengan simbol bayangan Kuno di permukaannya dan lubang di tengahnya. "Ini modul utama lapisan ketiga. Aku menyimpannya selama dua puluh tahun, sejak pemegang sebelumnya wafat. Tanpa ini, Shadow Pulse hanya ledakan. Dengan ini, ia menjadi suara."
+"Shadow Pulse," katanya, "sudah bangun di dalam dirimu." Ia membuka kotak itu. Di dalamnya, di atas alas beludru hitam, terdapat sebuah keping perunggu — bundar sebesar telapak tangan, dengan simbol bayangan Kuno di permukaannya dan lubang di tengahnya. "Ini modul utama lapisan ketiga. Aku menyimpannya selama dua puluh tahun, sejak pemegang sebelumnya wafat. Tanpa ini, Shadow Pulse hanya ledakan. Dengan ini, ia menjadi suara."
 
 Galang menatap keping itu. "Dan kau memberikannya padaku sekarang?"
 

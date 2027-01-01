@@ -1,45 +1,42 @@
-# Continuity Report: The Shadow Forger
+# Laporan Kontinuitas: The Shadow Forger
 
-Tanggal: 2026-08-09
-Audit setelah novel tuntas 15/15 bab.
+Tanggal audit: 2027-01-02
+Cakupan: bab 1–15, README, bible, outline (status README terverifikasi: Complete)
+Metode: baca penuh semua bab terhadap bible/outline; laporan lama 2026-08-09 diganti laporan ini.
 
-## Status
+## Ringkasan jujur
 
-**Selesai — 15/15 bab ditulis, diaudit, dan diverifikasi.**
-Build hijau, situs merender 15 bab (terendah 1.503 kata, tertinggi 1.677, semuanya dalam band 1.500–2.500).
+Arc Citra (memilih diserap, menanam katup, menunggu dipercaya), tiga lapisan Astra Tempa Bayangan, dan rantai tenggat Suraja utuh sampai akhir. Tetapi klaim lama yang nyaris "semua bersih" melewatkan beberapa lubang nyata, terutama jasad Empu Adiwangsa yang hilang dari cerita dan beberapa penanda waktu yang meleset bertahun-tahun hari.
 
-## Yang dikerjakan
+## Temuan yang diperbaiki pada audit ini
 
-**1. Perbaikan pra-tulis:** bab 1 ditulis ulang total (struktur baru: lampu pasar padam serentak oleh pemadaman terencana Eclipse Forge → utusan Penempa Sangha (Empu Adiwangsa) wafat di lantai bengkel setelah menitipkan peti → kekuatan pertama lahir di kegelapan total → Rinjani tiba belakangan). Tidak ada lagi alur "peti → relik menyatu → serangan" yang berbagi dengan novel saudara. Dua drift diperbaiki: lokasi mentor disatukan ke bible (tempa gema di bawah Pasar Rumput Bawah, bukan Gang Kuningan) dan "adiknya" → "kakaknya".
+1. **Jasad Empu Adiwangsa hilang (bab 1→2)**: bab 1 berakhir dengan Galang/Rinjani mengangkat jasadnya menuju tempa gema, tetapi bab 2 mereka melarikan diri ke Sektor 5 tanpa jasad dan tanpa penjelasan. Diperbaiki: jasad disembunyikan di ceruk bengkel malam itu karena tempa gema terlalu dijaga; dicatat di bible.
+2. **README**: typo "memadatakn", "menemukan" (harusnya menerima dari utusan), "membalikkan arus listrik" (bukan kemampuan relik), dan ancaman "Bawah-Batavia runtuh terendam air laut" yang tidak pernah ada di novel — semuanya diperbaiki. Empu Aether kini tercatat di bible.
+3. **Bab 2**: pengumuman Eclipse menyebut penyembunyi buronan sebagai "kaki tangan Eclipse Forge" — diperbaiki menjadi kaki tangan buronan.
+4. **Bab 3**: keberangkatan "besok pagi/sebelum fajar" menggeser cerita ke Hari 3 padahal bab 5 tegas dimulai pagi Hari 3 setelah sumpah malam Hari 2 — keberangkatan diubah menjadi menjelang senja Hari 2.
+5. **Bab 6**: Panca disebut mengarahkan meriam ke dada Empu Adiwangsa (yang sudah wafat) — ditegaskan ke jasadnya dan ke dada Galang.
+6. **Bab 7**: nasib enam puluh bayangan di reaktor penampung tidak jelas (terbebas atau musnah bersama ledakan) — ditegaskan terbebas mengikuti saluran. Ukuran modul Shadow Pulse tidak konsisten (keping kecil vs sebesar telapak tangan) — disamakan.
+7. **Bab 8**: pasar "dua hari terakhir sepi oleh jam malam" padahal jam malam baru diumumkan malam sebelumnya — menjadi "sejak semalam".
+8. **Bab 9**: jendela penyusupan pukul 02.00–04.00 bertabrakan dengan "berangkat besok pagi" — menjadi berangkat dini hari pada jendela itu.
+9. **Bab 11**: judul "Sembilan Zirah di Dermaga Satu" tidak cocok dengan isi (pertempuran di Pasar Rumput; dermaga tidak muncul) — judul diganti.
+10. **Bab 12**: typo "katup- katup" diperbaiki.
+11. **Bab 13**: tiga penanda waktu meleset — kata-kata Pak Tarno "dua malam lalu" (seharusnya malam pertama di tempa), kunci pas "dua hari lalu", dan peti tiba "empat malam yang lalu" (seharusnya sembilan malam, Hari 1→10) — diperbaiki.
+12. **Bab 14**: penyerbuan fajar berulang kali disebut "malam ini" — menjadi "pagi ini".
+13. **Bab 15**: Bowo disebut bertepuk tangan sebelum diperkenalkan — urutan diperbaiki. Nasib Suraja/Panca setelah diserahkan ke warga tidak ditutup — ditambahkan menunggu pengadilan terbuka. Ke mana bayangan yang dibebaskan pergi tidak dijelaskan — ditegaskan: pulang ke tubuh pemilik yang masih hidup dengan ingatan pulih bertahap; bayangan pemilik yang telah tiada (Citra) berpulang. Papan memorial "DI SINI, tiga tahun lalu Citra masuk reaktor" salah lokasi — frasa lokasi dihapus.
 
-**2. Novel dituntaskan (bab 2–15 ditulis penuh):**
-- 2: Pelarian ke ruang relai tua Sektor 5; harga pertama (jari membeku); bayangan menutup pintu tanpa sadar
-- 3: Pemetaan sirkuit — tiga lapisan terungkap (Shadow Blade, Shadow Shield, Shadow Pulse); debut Shadow Shield
-- 4: Pertemuan Empu Warso; Suraja = murid pertama yang mengkhianati; sumpah Penempa Sangha
-- 5: Latihan (hari 1: presisi lilin; hari 2: 37 katup + mendengarkan kota); intel konvoi
-- 6: Pengadangan konvoi — ternyata umpan; Kapten Panca debut (bernama); cermin Citra + gulungan "Tujuh hari"
-- 7: Sabotase reaktor penampung; Shadow Pulse pertama (tidak terkendali); suara Citra dari dalam pipa; jam malam Suraja
-- 8: Titik tengah — Pertempuran Pasar Rumput vs Shadow-Godframe Prime; Galang overdraw; aula rahasia Sangha terungkap (Mbok Sumi, Pak Guno, Pak Tugiman)
-- 9: Modul Shadow Pulse utama dari Empu Warso; surat Citra dibuka Rinjani (Citra memilih diserap, menanam katup); fellowship
-- 10: Penyusupan Laboratorium Benteng; skematik Prime tidak lengkap (bagian hilang = pemegang relik); pesan Citra di dalam perangkap Suraja; Shadow Pulse meretas zirah; percobaan jarak jauh gagal
-- 11: Sembilan zirah tempa menyerang Dermaga 1; warga (Pak Tarno) menyerbu dengan palka uap; keputusan menyerbu Benteng
-- 12: Titik terendah — bentrokan ruang mesin; Empu Warso gugur (mengorbankan diri menghentikan penguncian Prime); relik menjadi diam
-- 13: Penerimaan diri — kebenaran: Citra membuka katup pengaman sendiri dan memilih diserap; "menunggu untuk dipercaya"; harmoni penuh tiga lapisan
-- 14: Klimaks — penyerbuan Benteng; katup Citra dibuka dari dalam; reaktor memanen dirinya sendiri; Prime kehilangan jantung; Suraja dilumpuhkan; Citra bebas dan pamit
-- 15: Resolusi — Stasiun Tempa Warso diresmikan; Bowo murid pertama, Bayu murid kedua; patroli malam Galang; plakat Citra + Empu Warso
+## Keputusan kanon dicatat di bible
 
-**3. Audit total bab 1–15 + perbaikan:**
-- **Register**: ch1 "kamu" → "kau" (selaras ch2–15 yang konsisten "aku/kau").
-- **Sektor**: ch1 "Sektor Enam" → "Sektor 6" (ch9 sudah "Sektor 6" sejak penulisan; seluruh novel kini konsisten angka di prosa).
-- **Kontradiksi penemuan peti**: ch9 awalnya menyebut Citra menemukan Astra Tempa Bayangan di reruntuhan — bertentangan dengan ch1 (Empu Adiwangsa). Disatukan: Citra menemukannya dan menitipkan lokasinya pada Rinjani; Adiwangsa yang mengambilnya 3 tahun kemudian.
-- **Kebocoran nama modul**: lapisan ketiga sempat dinamai "Void Echo" di draf ch3 — Void Shield/Pulse/Echo adalah modul unik serat-penempa-hampa; diganti **Shadow Pulse** (sesuai bible).
-- **Timeline**: rantai tenggat divalidasi — ch12 "besok pagi Prime akan berjalan" → ch13 "sampai matahari mencapai kanal" → ch14 "sebelum matahari mencapai kanal" (bukan "tengah malam" yang bertabrakan dengan tenggat pagi). Selip waktu: ch2 "di bengkel tadi malam" → "beberapa jam lalu" (adegan yang sama malam itu); ch6 "dua malam lalu" → "empat malam lalu" (malam Hari 1 → pagi Hari 5); ch13 "semalam" → "kemarin" (pertempuran 9 zirah terjadi kemarin sore). Ancaman Suraja "malam ini aku akan memanen pasar ini" (ch8) dipayoff: warga menahan raid malam itu (ditambah di ch9).
-- **Verbatim**: 1 baris (≥40 karakter) identik dengan the-copper-relic ("Mereka datang saat fajar…") ditulis ulang — hasil akhir **nol baris verbatim** terhadap semua novel.
+- Mengalir/merangkak di dalam bayangan (bab 7, 10) adalah penerapan lapisan kedua sebagai lorong, bukan lapisan keempat.
+- Pesan Citra di tepi gulungan perangkap Suraja (bab 10) adalah gema yang ditanam lewat inti reaktor, bukan tulisan fisik baru.
+- "Rini" adalah panggilan Citra untuk Rinjani; Terowongan Utara tercatat sebagai tempat.
 
-**4. Timeline konsisten (Hari 1–10 + 3 minggu epilog):**
-Hari 1 (malam): ch1–2 — Hari 2: ch3–4 — Hari 3–4: ch5 — Hari 5: ch6 (pagi 09:00) + ch7 (malam: sabotase + jam malam) — Fajar Hari 6: ch8 (Pertempuran Pasar; "suara di radio tadi malam" = siaran ch7 ✓) — Hari 7: ch9 (modul; raid pasar semalam dipayoff) — Hari 8: ch10 (lab; percobaan malam gagal) — Sore Hari 9: ch11 (9 zirah) + Malam Hari 9: ch12 (Warso gugur; "besok pagi Prime berjalan") — Fajar–siang Hari 10: ch13 (penerimaan diri; "sampai matahari mencapai kanal") — Hari 10: ch14 (penyerbuan sebelum tenggat) — +3 minggu: ch15.
-Tenggat "Tujuh hari" (ch6, dari Hari 5) dipercepat dua kali secara eksplisit dinarasikan (ch7 jam malam, ch12 "mempercepat sisanya"); tenggat final = fajar Hari 10 — konsisten dengan rantai ch12→13→14.
+## Konsistensi terkonfirmasi
 
-**5. Nama karakter pendukung terverifikasi nol bentrok:** Citra Pradipta, Kapten Panca, Mbok Sumi, Pak Guno, Pak Tugiman, Bowo, Bayu — semuanya unik di Kidungverse. "Shadow Gauntlet" (glos Inggris sarung tangan) unik; tidak ada kebocoran Void-/Obsidian-.
+- Register aku/kau, sektor ditulis angka, tidak ada kebocoran Void-*, harga dingin sampai siku ditegakkan, dan tenggat "tujuh hari" yang dipercepat dua kali sampai fajar Hari 10 konsisten.
+- Suraja tidak butuh seribu bayangan melainkan pemegang relik — ditanam bab 7, dibayar bab 14.
 
-**6. Dokumen disinkronkan:** bible → bab 15 (timeline Hari 1–10 + 3 minggu, karakter + tempat + item + keputusan kanon), outline semua "selesai" + catatan audit, README → Complete.
+## Sisa / catatan terbuka
+
+- Pengorbanan Empu Warso (bab 12) mekanismenya sengaja samar: "Shadow Pulse bisa dilempar" tidak pernah didemonstrasikan sebelum/sesudahnya; yang terlihat hanya palu menghantam dan penguncian Prime berhenti. Dibiarkan, tetapi ini titik terlemah sistem kekuatan novel.
+- Rencana pengalih Pak Tarno berubah antara bab 12 (gerbang barat), 13 (menjaga pintu kanal), dan 14 (gerbang barat lagi) tanpa penegasan perubahan rencana.
+- Tidak ada kontradiksi kanon terbuka lain yang diketahui setelah perbaikan di atas; bukan klaim nol masalah mutlak.

@@ -95,6 +95,6 @@ Di kejauhan, dari balik puing-puing pasar, barisan zirah itu mulai bergerak kemb
 
 Galang memungut kunci pas perunggu tua dan tas perkakasnya dari balik puing-puing, lalu berlutut sekali lagi di samping jasad utusan itu. Ia menutup kelopak mata lelaki tua itu dengan tangannya sendiri.
 
-"Kita bawa dia," kata Galang pelan. "Kita tidak meninggalkan utusan Sangha di lorong yang gelap."
+"Kita tidak bisa membawanya," kata Rinjani pelan, mendengar derap zirah kembali mendekat. "Dan tempa gema terlalu dijaga malam ini."
 
-Rinjani mengangguk. Bersama-sama, mereka mengangkat jasad Empu Adiwangsa dan membawanya turun melalui palka belakang bengkel, menembus kegelapan Pasar Rumput Bawah — menuju tempa gema rahasia di bawah pasar, dengan dengung yang masih bergema di telinga Galang dan kota yang mulai berdenyut dengan cara yang tidak pernah ia dengar sebelumnya, seperti jantung yang baru saja bangun dan tahu bahwa ada sesuatu yang telah dimulai.
+Galang membenci kalimat itu, tetapi ia tahu Rinjani benar. Bersama-sama mereka menyembunyikan jasad Empu Adiwangsa di ceruk belakang bengkel, di balik tumpukan pelat tembaga, dan Galang berjanji dalam hati akan kembali mengambilnya. Lalu mereka turun melalui palka belakang bengkel, menjauhi pasar yang gelap — dengan dengung yang masih bergema di telinga Galang dan kota yang mulai berdenyut dengan cara yang tidak pernah ia dengar sebelumnya, seperti jantung yang baru saja bangun dan tahu bahwa ada sesuatu yang telah dimulai.
