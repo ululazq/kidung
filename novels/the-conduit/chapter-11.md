@@ -103,15 +103,13 @@ Di tepi hutan, ketika cahaya hutan mulai menipis dan langit Belt Two yang asing 
 
 Tidak ada yang bicara. Bahkan Hugo. Ada sesuatu dalam gerakan itu — tenang, tua, penuh perhitungan — yang terasa seperti pesan yang dikirim dari tempat yang tidak bisa dijawab dengan kata-kata.
 
-"Kau tidak ingin membawanya?" Nell menatap anak kuda itu yang menghilang. "Seperti kau membawa Wisp?"
+"Kau tidak ingin membawanya?" Nell menatap anak kuda itu yang menjauh mengikuti kawanannya. "Seperti kau membawa Wisp?"
 
 "Aku tidak bisa membawa makhluk yang punya kawanan." Kestrel menatap ke arah pendar yang menelan mereka. "Wisp tidak punya siapa-siapa. Itu sebabnya aku membawanya. Anak kuda itu punya tempat pulang."
 
 "Dan kita?" tanya Hugo pelan. "Kita punya tempat pulang?"
 
 Pertanyaan itu menggantung di udara hutan. Kestrel memikirkan Saltwind, gerobak kosong, kontrak yang belum dibayar. "Kita punya satu sama lain," katanya akhirnya. "Itu sudah lebih banyak daripada yang kumiliki sejak umur sebelas."
-
-Kemudian ia pergi. Kawanan itu mengikuti, anak kuda itu menoleh sekali — lalu semuanya menghilang ke dalam pendar hutan seperti mimpi yang memilih untuk bangun.
 
 Kestrel berdiri di tepi hutan, tangan di dadanya, merasakan dua hal sekaligus: buku bersegel yang berdenyut di bawah kain, dan kehangatan moncong Orana yang masih tertinggal di atasnya, seperti tanda yang tidak bisa ia baca.
 

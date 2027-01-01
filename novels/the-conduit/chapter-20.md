@@ -7,7 +7,7 @@ Pengumuman itu datang tiga hari kemudian, dan ia tidak datang dengan surat — i
 
 Kestrel mendengarnya dari pulau berikutnya: trompet, tiga kali, panjang — tanda yang dipakai the Companies untuk pengumuman resmi. Lalu suara orang yang membacakan, yang menggema dari dermaga ke dermaga, dari pulau ke pulau, seperti kabar yang sedang menyebar lewat air:
 
-*"Dengan ini, regu yang menyebut diri the Wild Strays — tujuh orang, dipimpin oleh Kestrel, yang disebut *the Conduit* — dinyatakan buronan *the Companies*. Mereka mencuri milik Spire Company, menghasut rakyat, dan membebaskan makhluk yang dikutuk the Storm-King. Pahala bagi siapa pun yang menyerahkan mereka: 50.000 veth, hidup atau mati. Bagi siapa pun yang menyembunyikan mereka: dicabut *Charter*-nya."*
+*"Dengan ini, rombongan buronan yang disebut the Wild Strays — tujuh orang, dipimpin oleh Kestrel, yang disebut *the Conduit* — dinyatakan buronan *the Companies*. Mereka mencuri milik Spire Company, menghasut rakyat, dan membebaskan makhluk yang dikutuk the Storm-King. Pahala bagi siapa pun yang menyerahkan mereka: 50.000 veth, hidup atau mati. Bagi siapa pun yang menyembunyikan mereka: dicabut *Charter*-nya."*
 
 "Lima puluh ribu," kata Hugo, pelan, dari atap gudang tempat mereka bersembunyi. "Itu lebih dari seluruh Saltwind."
 
@@ -49,17 +49,17 @@ Fenn tidak berkata apa-apa. Ia hanya menatap surat itu, dan Kestrel melihat sesu
 
 Orang itu bernama Corbin.
 
-Ia adalah juru tulis tua yang menjaga buku-buku Saltwind — yang tahu semua angka, semua rute, semua nama — yang tersisa di Saltwind ketika yang lain pergi, yang Dagan percayai seperti mempercayai tangannya sendiri. Kestrel tidak pernah bertemu dengannya secara langsung. Tapi ia tahu namanya, karena Dagan menyebutnya sekali, ketika mereka kembali dari Lumenwood: *"Corbin menjaga buku-buku. Ia tahu lebih banyak tentang Saltwind daripada aku."*
+Ia adalah juru tulis tua yang menjaga buku-buku Saltwind — yang tahu semua angka, semua rute, semua nama — dan yang tetap berada di dalam Saltwind selama regu itu pulang dari Lumenwood, makan di dapur yang sama, mendengar hal-hal yang tidak pernah ditulis di buku mana pun. Kestrel tidak pernah benar-benar memperhatikannya; Tamsin yang menyebut namanya sekarang, dengan wajah seperti orang yang baru sadar siapa yang selama ini duduk di meja sebelah.
 
 "Mata-mata itu bukan salah satu dari kita," kata Cassian, ketika mereka menatap nama itu. "Orun tidak pernah memakai orang dari dalam. Ia memakai orang yang paling dekat dengan korban — orang yang tidak akan pernah dicurigai. Corbin menjaga buku-buku Saltwind. Ia tahu rute kalian. Ia tahu bahwa kalian membawa buku itu. Dan ia tahu satu hal lagi yang tidak pernah kalian ceritakan kepada siapa pun kecuali orang-orang terdekatmu."
 
 "Apa?" tanya Kestrel.
 
-"Bahwa the Conduit membawa Wisp." Cassian menatapnya. "Orun tidak tahu itu dari surat yang ditulis tadi malam. Ia tahu itu dari Corbin — yang mengetahuinya karena ia membaca buku-buku Saltwind, termasuk catatan-catatan yang kalian tinggalkan."
+"Bahwa the Conduit membawa Wisp." Cassian menatapnya. "Orun tidak tahu itu dari surat yang ditulis tadi malam. Ia tahu itu dari Corbin — yang mengetahuinya dari dalam Saltwind sendiri: dari buku-bukunya, dari rute yang ia catat, dan dari hal-hal yang ia dengar selama kalian berada di sana."
 
 Kestrel merasakan denyut ganda di dadanya berhenti. "Bagaimana kau tahu ini?"
 
-"Karena aku sudah mencari tahu sejak aku menemukan surat itu." Cassian menatapnya. "Corbin tidak ada di Saltwind. Ia pergi tiga hari sebelum kalian sampai — ke arah utara, ke arah Charterhall. Ia tidak pernah kembali."
+"Karena aku sudah mencari tahu sejak aku menemukan surat itu." Cassian menatapnya. "Corbin tidak ada lagi di Saltwind. Ia mengkhianati kalian dari dalam, lalu pergi begitu Charter Saltwind dicabut — ke arah utara, ke arah Charterhall. Ia tidak pernah kembali."
 
 "Jadi Orun sudah tahu tentang Wisp sejak lama," kata Tamsin, pelan.
 
@@ -119,7 +119,7 @@ Kestrel menatapnya. "Nell pernah menyelamatkanku ketika aku tidak bisa menyelama
 
 Cassian menatapnya lama. Lalu, pelan, ia berkata: "Itulah yang membuatmu berbeda dari Orun. Ia tidak akan pernah mengorbankan apa pun untuk siapa pun. Kau akan mengorbankan segalanya untuk satu orang." Ia menatap ke arah lautan awan. "Dan itulah yang akan membuatmu menang — atau membuatmu mati."
 
-Di kejauhan, di pulau yang tidak bernama, kabut itu terus bergulung — dan di suatu tempat di dalamnya, Nell — yang tidak pernah bisa melawan, yang selalu menjadi orang yang disembuhkan, yang tidak pernah belajar cara melawan — sedang menunggu, dan di lengannya, Glow-serpent itu melingkar lebih erat, seperti makhluk yang tahu bahwa pemiliknya akan membutuhkannya.
+Di kejauhan, kabut itu terus bergulung. Kestrel membayangkan Nell di suatu tempat di dalamnya — dan membayangkan Glow-serpent di lengannya melingkar lebih erat, seperti makhluk yang tahu pemiliknya akan membutuhkannya. Ia tidak tahu apakah bayangan itu benar. Ia hanya tahu ia harus menemukannya.
 
 ---
 

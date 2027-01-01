@@ -11,7 +11,7 @@ Saltwind Company berdiri di tepi Lumenwood seperti kapal yang kandas: gudang kay
 
 "Aku tahu kau yang menulisnya." Suara Dagan tidak marah — lelah, seperti orang yang sudah terlalu sering membuka pintu untuk harapan palsu. "Itu sebabnya aku menandatanganinya. Bukan karena aku percaya pada kalian. Karena tidak ada yang lain yang mau."
 
-Perbekalan dimuat ke satu gerobak: tali, lentera, peta yang usang, dan tiga kotak obat yang Nell periksa satu per satu. Dagan menunjuk ke timur, ke arah hutan yang gelap walau siang. "Bangkai Vessan itu jatuh tiga hari jalan ke dalam, di tempat yang dulu bernama gerbang utara — sebelum the Old Rupture memakannya. Orang-orang lokal bilang ada *the Lumenfolk* yang menjaga hutan dalam. Jangan bertengkar dengan mereka. Kalau mereka bilang berhenti, kalian berhenti."
+Perbekalan dimuat ke satu gerobak: tali, lentera, peta yang usang, dan tiga kotak obat yang Nell periksa satu per satu. Dagan menunjuk ke timur, ke arah hutan yang gelap walau siang. "Bangkai pos Vessan itu jatuh tiga hari jalan ke dalam, di tempat yang dulu bernama gerbang utara — sebelum the Old Rupture memakannya. Orang-orang lokal bilang ada *the Lumenfolk* yang menjaga hutan dalam. Jangan bertengkar dengan mereka. Kalau mereka bilang berhenti, kalian berhenti."
 
 "Apa yang terjadi kalau kita tidak berhenti?" tanya Fenn.
 
@@ -41,7 +41,7 @@ Kestrel merasakannya sebelum yang lain: hutan ini *bernapas*. Setiap gelombang c
 
 "Tiga hari jalan ke dalam," kata Tamsin, membaca peta yang digambar tangan. "Melalui lembah rusa, di sepanjang sungai yang mengering. Kata peta."
 
-"Peta itu umurnya dua puluh tahun," kata Fenn, yang sedang memeriksa tanah di jalur itu. "Rumah lumutnya sudah pindah."
+"Peta itu umurnya empat puluh tahun," kata Fenn, yang sedang memeriksa tanah di jalur itu. "Rumah lumutnya sudah pindah."
 
 "Rumah lumut?"
 

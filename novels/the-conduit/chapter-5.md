@@ -13,25 +13,27 @@ Registrasi berlangsung seperti jalur pemotongan ternak. Satu meja untuk nama, sa
 
 "Dua puluh empat." Proktor itu akhirnya menatapnya — singkat, tanpa minat. "Kau yang terakhir. Yang tidak dipilih siapa pun."
 
-Kestrel berjalan melewati halaman sambil memegang kertas itu. Di panggung batu, seorang proktor membacakan daftar. "Regu Satu — Cassian, pilih lima."
+Kestrel berjalan melewati halaman sambil memegang kertas itu. Di panggung batu, seorang proktor membacakan daftar. "Regu Satu — Cassian, pilih empat."
 
 Cassian turun dan berjalan menyusuri kerumunan seperti orang memilih buah di pasar. Ia berhenti di depan tiga orang, menatap masing-masing satu detik, lalu mengangguk — dan proktor mencatat nama mereka. Tidak ada protes. Yang dipilih maju; yang tidak dipilih mundur dengan wajah yang berusaha tidak terlihat kecewa.
 
-Ia menyelesaikan pilihannya dengan dua nama terakhir, lalu berhenti di depan seorang gadis yang berdiri di tengah halaman seperti menunggu angin. Cassian menatapnya — dan tidak memilihnya. Seorang proktor yang lebih tua mengangkat tangan: "Eira — Regu Satu. Penempatan langsung."
+Ia menyelesaikan pilihannya dengan nama terakhir, lalu berhenti di depan seorang gadis yang berdiri di tengah halaman seperti menunggu angin. Cassian menatapnya — dan tidak memilihnya. Seorang proktor yang lebih tua mengangkat tangan: "Eira — Regu Satu. Penempatan langsung."
 
 Tidak ada yang bertanya mengapa. Semua orang di halaman itu tahu: beberapa orang tidak dipilih. Mereka dibeli.
 
-Di tengah halaman, di atas panggung batu, seorang pemuda berdiri dengan lima orang di belakangnya — tinggi, bermata pucat, rambut hitam disisir rapi, seragam abu-abu yang terlihat seperti baru keluar dari toko. Ia memandang kerumunan seperti seorang penggembala memandang domba: tenang, sabar, tanpa benci.
+Di tengah halaman, di atas panggung batu, seorang pemuda berdiri dengan empat orang di belakangnya — tinggi, bermata pucat, rambut hitam disisir rapi, seragam abu-abu yang terlihat seperti baru keluar dari toko. Ia memandang kerumunan seperti seorang penggembala memandang domba: tenang, sabar, tanpa benci.
 
 "Cassian," bisik seseorang di sebelah Kestrel. "Nilai Maresh tertinggi dalam sepuluh tahun. Katanya ia dari Kaum Puncak — keluarganya jatuh, tapi darahnya tidak bisa berbohong."
 
-Di samping Cassian, seorang gadis berdiri terpisah setengah langkah — tidak seperti anggota, tapi seperti bilah yang menunggu dipakai. Rambutnya disanggul rapat, wajahnya datar, matanya mengikuti gerak-gerik di halaman seperti mata elang mengikuti angin. Tidak ada satu pun dari enam orang di panggung itu yang menatapnya ketika ia bicara — mereka menunggu ia bicara.
+Di samping Cassian, seorang gadis berdiri terpisah setengah langkah — tidak seperti anggota, tapi seperti bilah yang menunggu dipakai. Rambutnya disanggul rapat, wajahnya datar, matanya mengikuti gerak-gerik di halaman seperti mata elang mengikuti angin. Tidak ada satu pun dari lima orang di panggung itu yang menatapnya ketika ia bicara — mereka menunggu ia bicara.
 
-"Eira," desis orang yang sama. "Mereka bilang ayahnya menjual bakatnya ke akademi sebelum ia lahir. Yang pertama di kelasnya sejak hari pertama."
+"Eira," desis orang yang sama. "Mereka bilang ayahnya menjual bakatnya ke akademi sejak ia masih kecil. Yang pertama di kelasnya sejak hari pertama."
 
 Kestrel menatap Eira lebih lama dari yang seharusnya. Dan untuk satu detik, mata elang itu berhenti di wajahnya — kosong, tanpa penasaran, seperti menatap batu di tepi jalan — lalu pindah.
 
 ---
+
+Di kandang *familiar* di sisi halaman, makhluk-makhluk terikat para murid menunggu pemiliknya — Glow-serpent, Dust-wolf muda, Dewhorse — masing-masing bernapas mengikuti denyut orangnya. Kestrel menekan sarung di dadanya lebih erat; Wisp tidak boleh terlihat di antara mereka.
 
 Asrama utara, lantai dua, kamar paling ujung — ternyata gudang bekas yang dipakai tempat tidur susun. Empat orang sudah ada di sana ketika Kestrel masuk: satu pemuda bertubuh besar dengan bekas luka di rahang yang sedang mengunyah roti, satu gadis berambut panjang yang sedang menulis di punggung tangannya, satu pemuda kurus yang duduk di sudut tanpa menatap siapa pun — dan Nell, yang sudah mengambil tempat tidur di dekat jendela.
 

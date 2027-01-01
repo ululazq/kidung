@@ -177,11 +177,11 @@ Satu napas. Dan denyut ganda itu — yang hampir berhenti — berdetak. Satu-dua
 
 Di sekeliling mereka, dunia itu mulai berubah.
 
-Di bawah puncak the Spire, di semua sabuk, the Weight runtuh — dan untuk sesaat, ketakutan Orun terasa nyata: orang-orang yang telah menahan diri selama dua ratus tahun mulai melepaskan diri mereka — Breath yang melonjak, kekuatan yang tidak lagi dibatasi, kekacauan yang mulai tumbuh di kota-kota yang dulu tertib.
+Kestrel tidak bisa melihat sabuk-sabuk di bawahnya. Tetapi lewat the Accord yang masih menyambungkannya dengan the First Breath, ia *merasakannya*: the Weight runtuh di semua sabuk, dan untuk sesaat, ketakutan Orun terasa nyata — Breath yang melonjak, kekuatan yang tidak lagi dibatasi, kekacauan yang mulai tumbuh di kota-kota yang dulu tertib.
 
-Tapi kemudian, sesuatu yang lain terjadi.
+Tapi kemudian, sesuatu yang lain terjadi, dan denyut-denyut besar itu menjawab dari kejauhan.
 
-Dari arah Belt Five, badai yang diam itu bergerak — dan the Storm-King muncul dari dalamnya, membelah langit, dan berdiri di atas sabuk-sabuk yang mulai kacau. Dari arah Belt Two, kawanan Dewhorses berlari — dan di depan mereka, Orana, King of the Dewhorses, yang berhenti di tengah kota-kota yang mulai panik dan menundukkan kepalanya. Dari arah Belt Two yang lain, Dust-wolves muncul — dan di depan mereka, Gorr, King of the Dust-wolves, yang duduk di tengah pasar yang mulai berteriak dan menatap orang-orang dengan mata yang tidak mengancam, tetapi menunggu. Dan di gerbang the Summit, rantai-rantai yang menancap di tubuh the King of the Cloudwhales berdenyut sekali — dan kemudian, satu per satu, mereka jatuh — bukan karena diputus, tetapi karena tidak ada lagi yang meminum — dan raja langit itu, yang telah dirantai selama dua ratus tahun, mengangkat kepalanya untuk pertama kalinya, dan menarik napas.
+Dari arah Belt Five, denyut the Storm-King bergerak menembus badainya yang diam. Dari arah Belt Two, denyut Orana, King of the Dewhorses, berhenti di tengah kepanikan dan menenangkan kawanan serta kota di sekitarnya. Dari arah yang lain, denyut Gorr, King of the Dust-wolves, duduk menunggu di tengah keributan. Dan di gerbang the Summit, yang bisa Kestrel lihat dengan matanya sendiri: rantai-rantai yang menancap di tubuh the King of the Cloudwhales berdenyut sekali — dan kemudian, satu per satu, mereka jatuh — bukan karena diputus, tetapi karena tidak ada lagi yang meminum — dan raja langit itu, yang telah dirantai selama dua ratus tahun, mengangkat kepalanya untuk pertama kalinya, dan menarik napas.
 
 Para King datang.
 

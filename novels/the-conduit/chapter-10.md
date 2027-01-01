@@ -7,11 +7,11 @@ Bangkai gerbang utara tergeletak di lembah yang pohon-pohonnya tumbuh miring —
 
 "Suar," kata Fenn, setelah memeriksa satu menit. "Suar peringatan yang masih menyala. Dua puluh tahun, dan baterainya tidak habis."
 
-"Mereka membuat suar yang tahan dua puluh tahun?" tanya Hugo.
+"Mereka membuat suar yang tahan empat puluh tahun?" tanya Hugo.
 
-"Mereka membuat segalanya untuk bertahan dua puluh tahun." Fenn menunjuk gerbang yang roboh. "Masuk."
+"Mereka membuat segalanya untuk bertahan empat puluh tahun." Fenn menunjuk gerbang yang roboh. "Masuk."
 
-Di dalam, udara lebih berat — bukan the Weight hutan, tapi sesuatu yang lebih tua: keheningan yang sudah lama tidak disentuh manusia. Debu tebal menutupi segalanya, dan di atas meja-meja yang berjajar, cangkir-cangkir masih berdiri seperti ditinggalkan di tengah sore yang biasa. Nell berhenti di depan satu meja, menatap piring yang masih ada sisa makanan — kering, keras, dua puluh tahun.
+Di dalam, udara lebih berat — bukan the Weight hutan, tapi sesuatu yang lebih tua: keheningan yang sudah lama tidak disentuh manusia. Debu tebal menutupi segalanya, dan di atas meja-meja yang berjajar, cangkir-cangkir masih berdiri seperti ditinggalkan di tengah sore yang biasa. Nell berhenti di depan satu meja, menatap piring yang masih ada sisa makanan — kering, keras, empat puluh tahun.
 
 "Mereka tidak sempat pergi," bisiknya.
 
@@ -25,7 +25,7 @@ Kestrel berjalan ke bagian belakang bangkai itu, tempat cahaya merah paling tera
 
 Buku itu diletakkan di atas tiang kayu, seperti orang yang menaruh benda paling berharganya di tempat paling terlihat. Sampulnya besi, disegel dengan lilin merah yang tidak pernah dibuka — dan di sampulnya, tanpa kata-kata, ada tanda yang membuat Kestrel berhenti: dua denyut, digambar sejajar, seperti dua jantung yang saling tindih.
 
-Ia mengenali tanda itu. Ia melihatnya setiap kali ia menatap tangannya sendiri — dua garis sejajar, dua denyut yang saling tindih. Buku yang disegel dua puluh tahun lalu, di tempat yang jatuh karena "sesuatu di dalam the Weight", membawa tanda yang sama dengan anak kosong dari Shaleport. Itu bukan kebetulan. Kestrel tidak percaya kebetulan — tidak lagi.
+Ia mengenali tanda itu. Ia melihatnya setiap kali ia menatap tangannya sendiri — dua garis sejajar, dua denyut yang saling tindih. Buku yang disegel empat puluh tahun lalu, di tempat yang jatuh karena "sesuatu di dalam the Weight", membawa tanda yang sama dengan anak kosong dari Shaleport. Itu bukan kebetulan. Kestrel tidak percaya kebetulan — tidak lagi.
 
 "Jangan dibuka," kata Tamsin cepat, membaca wajahnya. "Kontrak. Ayahku—"
 
@@ -37,7 +37,7 @@ Di sepanjang jalan pulang, Kestrel merasa diawasi. Bukan oleh the First Squad �
 
 "Atau menjaga kita," kata Fenn pelan. "Atau menilai kita. Sulit dibedakan."
 
-Malam itu, ketika yang lain tidur, Kestrel duduk dengan buku bersegel di pangkuannya. Lilin merahnya utuh — tidak pernah dibuka, dua puluh tahun. Ia bisa merasakan apa yang ada di dalamnya: bukan halaman, tapi sesuatu yang bernapas. Sesuatu yang tahu namanya.
+Malam itu, ketika yang lain tidur, Kestrel duduk dengan buku bersegel di pangkuannya. Lilin merahnya utuh — tidak pernah dibuka, empat puluh tahun. Ia bisa merasakan apa yang ada di dalamnya: bukan halaman, tapi sesuatu yang bernapas. Sesuatu yang tahu namanya.
 
 "Jangan," kata suara Nell dari balik api. Ia tidak tidur — ia tidak pernah tidur ketika Kestrel gelisah. "Kau berjanji."
 
@@ -51,7 +51,7 @@ Mereka baru saja selesai mengikat kotak terakhir ketika suara itu datang dari lu
 
 "Regu Dua Puluh Empat. Atau lebih tepatnya sekarang: regu kontrak Saltwind."
 
-Cassian berdiri di ambang gerbang yang roboh, lima orang di belakangnya — seragam hitam-perak, lencana yang tidak pernah ia lihat di akademi. Ia tersenyum — sama seperti di panggung draft itu: tenang, sabar, tanpa benci.
+Cassian berdiri di ambang gerbang yang roboh, empat orang di belakangnya — lima orang the First Squad seluruhnya — seragam hitam-perak, lencana yang tidak pernah ia lihat di akademi. Ia tersenyum — sama seperti di panggung draft itu: tenang, sabar, tanpa benci.
 
 "the First Squad," kata Hugo pelan, mengenali lencana itu. "Spire Company."
 
@@ -81,7 +81,7 @@ Hugo melangkah maju. "Cukup, Cassian—"
 
 Keheningan yang lebih dalam. Tamsin menatapnya tidak percaya. "Kau membiarkan kami pergi?"
 
-"Kontrak kalian sah — untuk kotak-kotak itu. Buku itu tidak tertulis di kontrak kalian, jadi secara teknis ia bukan milik kalian — tapi ia juga bukan milikku untuk diambil." Cassian tersenyum — dan kali ini, untuk pertama kalinya, senyum itu sampai ke mata. "Lagipula, aku tidak dikirim ke sini untuk muatan. Aku dikirim untuk melihat sesuatu. Dan aku sudah melihatnya."
+"Kontrak kalian sah — tiga kotak besi dan satu buku bersegel, tertulis jelas. Secara teknis muatan itu milik kalian, dan bukan milikku untuk diambil." Cassian tersenyum — dan kali ini, untuk pertama kalinya, senyum itu sampai ke mata. "Lagipula, aku tidak dikirim ke sini untuk muatan. Aku dikirim untuk melihat sesuatu. Dan aku sudah melihatnya."
 
 "Melakukan apa?" tanya Nell.
 
@@ -101,7 +101,7 @@ Kestrel berdiri di tengah bangkai itu sampai langkah-langkah itu tidak terdengar
 
 "Kita harus pergi dari sini," kata Tamsin, suaranya kembali menjadi suara yang menghitung. "Sekarang. Sebelum Spire Company mengirim orang yang tidak membiarkan kita pergi."
 
-Mereka berjalan keluar dari gerbang yang roboh itu, dan di belakang mereka, di dalam keheningan bangkai, suar merah itu terus berdenyut — seperti jantung dari tempat yang sudah dua puluh tahun mati, menunggu sesuatu yang belum datang.
+Mereka berjalan keluar dari gerbang yang roboh itu, dan di belakang mereka, di dalam keheningan bangkai, suar merah itu terus berdenyut — seperti jantung dari tempat yang sudah empat puluh tahun mati, menunggu sesuatu yang belum datang.
 
 ---
 

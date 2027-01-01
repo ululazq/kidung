@@ -25,7 +25,7 @@ Kestrel menatap ke arah yang sama. Di dadanya, denyut ganda itu berdetak — tid
 
 ---
 
-Mereka turun dari the Seat keesokan harinya.
+Mereka mulai turun dari the Seat keesokan harinya — dan perjalanan turun itu memakan berminggu-minggu, bukan beberapa malam. Sabuk demi sabuk mereka lewati dengan berjalan kaki, berhenti di setiap tempat yang sedang belajar bernapas, dan tidak ada jalan pintas menuju Shaleport.
 
 Bukan karena mereka selesai — tetapi karena mereka tidak bisa menyelesaikan apa pun dari puncak. the Weight telah runtuh, *the First Breath* bernapas, tetapi dunia di bawah mereka sedang belajar bernapas sendiri — dan mereka bisa merasakannya, dari kejauhan, seperti merasakan denyut orang yang sedang panik.
 
@@ -35,7 +35,7 @@ Orun turun bersama mereka.
 
 Bukan karena mereka memintanya — tetapi karena ia yang memintanya sendiri, kepada Vesna, ketika Vesna menggiringnya dari sumur itu. "Aku ingin melihat," katanya, "dunia yang tidak akan terbakar." Vesna menatapnya lama sebelum mengangguk. Kini ia berjalan di belakang mereka, dua orang berseragam hitam-perak di sampingnya, Vesna di belakangnya — bukan untuk menjaganya, tetapi untuk memastikan ia melihat.
 
-Di the Ash Steps, tempat orang-orang pernah mati duduk, Orun berhenti.
+Pada pekan pertama perjalanan turun, di the Ash Steps, tempat orang-orang pernah mati duduk, Orun berhenti.
 
 Kestrel tidak menoleh, tetapi ia merasakannya: langkah itu berhenti, dan di belakangnya, keheningan yang aneh. Ketika ia akhirnya menoleh, Orun berdiri di anak tangga yang sama tempat kerangka-kerangka pernah berbaris — tetapi tangga itu kosong sekarang, dan di bawahnya, orang-orang berjalan, bernapas, tanpa ada yang meminum mereka.
 
@@ -47,7 +47,7 @@ Kestrel tidak menoleh, tetapi ia merasakannya: langkah itu berhenti, dan di bela
 
 Dan di setiap sabuk, mereka menemukan hal yang sama: dunia yang sedang belajar bernapas, dan tidak semua orang tahu caranya.
 
-Di Markethold, dua orang berkelahi di pasar — memperebutkan sesuatu yang tidak penting, tetapi dengan Breath yang baru, yang melonjak, yang tidak tahu cara mengendalikan diri. Kestrel tidak turun tangan. Nell yang turun tangan — berjalan ke tengah, menaruh tangannya di bahu kedua orang itu, dan untuk sesaat, tiga denyut itu menjadi satu, dan kemarahan itu mereda.
+Berminggu-minggu kemudian, di Markethold, dua orang berkelahi di pasar — memperebutkan sesuatu yang tidak penting, tetapi dengan Breath yang baru, yang melonjak, yang tidak tahu cara mengendalikan diri. Kestrel tidak turun tangan. Nell yang turun tangan — berjalan ke tengah, menaruh tangannya di bahu kedua orang itu, dan untuk sesaat, tiga denyut itu menjadi satu, dan kemarahan itu mereda.
 
 "Bagaimana kau tahu itu akan berhasil?" tanya Hugo, ketika mereka berjalan menjauh.
 
@@ -55,7 +55,7 @@ Di Markethold, dua orang berkelahi di pasar — memperebutkan sesuatu yang tidak
 
 Di Belt Two, kawanan Dewhorses berlari melintasi ladang-ladang yang selama ini kosong — dan di depan mereka, Orana, yang berhenti di tepi kampung dan menundukkan kepalanya, dan anak-anak yang selama ini takut pada makhluk liar mulai mendekat, pelan, dan menyentuhnya. Di Belt Five, badai yang diam itu tidak lagi menakutkan — ia hanya ada, seperti langit yang sedang bernapas — dan konvoi-konvoi yang dulu harus membayar untuk menyeberang sekarang menyeberang tanpa *Charter*, dan tidak ada yang meminum napas mereka.
 
-Malam ketiga, ketika mereka berkemah di tepi Lumenwood, Orun duduk di sisi lain api.
+Setelah berminggu-minggu turun, pada suatu malam ketika mereka berkemah di tepi Lumenwood, Orun duduk di sisi lain api.
 
 Ia tidak makan. Ia tidak tidur. Ia hanya menatap api itu — dan sesekali, ke arah sabuk-sabuk yang jauh di bawah, tempat lampu-lampu mulai menyala satu per satu, seperti dunia yang sedang bangun.
 
@@ -75,7 +75,7 @@ Keheningan itu panjang — dan kemudian, dari sisi lain api, Orun berbicara.
 
 Di seberang api, Kestrel menatapnya — dan untuk sesaat, sangat singkat, ia melihat sesuatu di wajah tua itu yang belum pernah ia lihat: bukan kemarahan, bukan kelelahan, tetapi sesuatu yang tidak berani ia beri nama.
 
-"Empat puluh tahun lalu," kata Orun, pelan, "aku menyaksikan kakakku mati di Belt Five — dibunuh oleh orang-orang yang melepaskan diri mereka sekaligus. Aku membangun Siphons untuk itu. Dan aku tidak pernah bertanya apakah ada cara lain. Aku tidak pernah membiarkan dunia mencobanya."
+"Empat puluh tahun lalu," kata Orun, pelan, "aku menyaksikan kakakku mati di Belt Five — dibunuh oleh orang-orang yang melepaskan diri mereka sekaligus. Aku memperkuat Siphons untuk itu. Dan aku tidak pernah bertanya apakah ada cara lain. Aku tidak pernah membiarkan dunia mencobanya."
 
 Api itu berderak di antara mereka.
 
@@ -97,7 +97,7 @@ Tidak ada yang menjawab. Di seberang api, Orun menundukkan kepalanya — dan unt
 
 Keesokan paginya, ketika mereka berangkat ke Shaleport, Orun tidak ikut. "Aku ingin melihat lebih banyak," katanya, "sebelum aku tahu apa yang harus kupercaya." Dua orang berseragam hitam-perak tinggal bersamanya.
 
-Di malam keempat, mereka sampai di Shaleport.
+Beberapa hari setelah berpisah dari Orun — berminggu-minggu sejak mereka meninggalkan the Seat — mereka sampai di Shaleport.
 
 Kestrel tidak tahu mengapa ia membawa mereka ke sana — tetapi ia tahu bahwa ia harus. Kampung itu tidak berubah: gudang-gudang garam, kolam-kolam, atap jerami yang dihantam angin — tetapi udaranya berbeda. Untuk pertama kalinya dalam hidupnya, Kestrel berdiri di Shaleport dan bernapas tanpa the Weight menekan paru-parunya.
 

@@ -21,7 +21,7 @@ Kestrel berdiri di tepi dermaga tua pulau tengah, menatap dua bulan itu, dan Wis
 
 "Aku tahu." Kestrel menatap makhluk perak di dadanya. "Tapi aku juga tahu apa artinya kehilangan Nell."
 
-Mereka berdiri diam cukup lama. Di belakang mereka, di antara gudang-gudang tua yang kosong, regu itu menunggu — Tamsin dengan angka-angka yang tidak bisa ia buat menjadi baik, Eira dengan bilah yang tidak bisa ia gunakan untuk menyelamatkan siapa pun, Fenn yang diam di bayangan, Cassian yang berdiri sedikit terpisah, dan tidak ada yang tahu apa yang harus dikatakan.
+Mereka berdiri diam cukup lama. Di belakang mereka, di antara gudang-gudang tua yang kosong, regu itu menunggu — Tamsin dengan angka-angka yang tidak bisa ia buat menjadi baik, Eira dengan bilah yang tidak bisa ia gunakan untuk menyelamatkan siapa pun, Fenn yang diam di bayangan, Vann yang berdiri sedikit terpisah, dan tidak ada yang tahu apa yang harus dikatakan.
 
 "Kalau kau menyerahkan Wisp," kata Eira, pelan, "Orun menang."
 
@@ -33,7 +33,7 @@ Mereka berdiri diam cukup lama. Di belakang mereka, di antara gudang-gudang tua 
 
 Pertukaran itu terjadi di tengah dermaga, di bawah dua bulan yang sejajar.
 
-Orun tidak datang. Tentu saja tidak — Chairman Orun tidak pernah menaruh dirinya di tempat yang bisa dijangkau musuh. Yang datang adalah Vesna — perempuan berambut pendek dengan bekas luka di alis, yang menunggangi kuda di atas dermaga yang kosong, dengan lima orang berseragam di belakangnya, dan di belakang mereka, sebuah gerobak tertutup dengan jeruji besi.
+Orun tidak datang. Tentu saja tidak — Chairman Orun tidak pernah menaruh dirinya di tempat yang bisa dijangkau musuh. Yang datang adalah Vesna — perempuan berambut pendek dengan bekas luka di alis, yang menunggangi kuda di atas dermaga yang kosong, dengan empat orang berseragam di belakangnya — lima orang the First Squad seluruhnya — dan di belakang mereka, sebuah gerobak tertutup dengan jeruji besi.
 
 "Anak kosong," kata Vesna, dari atas kudanya. "Aku tidak menyangka kau akan datang."
 
@@ -69,7 +69,7 @@ Ia menaruh Wisp di atas dermaga.
 
 Lalu semuanya terjadi dalam satu napas.
 
-Vesna melompat dari kudanya — tetapi bukan ke arah Wisp. Ke arah gerobak. Dan di balik gerobak itu, jeruji besi itu terbuka — bukan dari luar, tetapi dari dalam — dan Nell keluar, bukan sebagai tawanan, tetapi sebagai orang yang telah menunggu momen ini, dengan Glow-serpent yang melingkar di lengannya seperti senjata.
+Vesna melompat dari kudanya — tetapi bukan ke arah Wisp. Ke arah gerobak. Dan di balik gerobak itu, jeruji besi itu terbuka — bukan dari luar, tetapi dari dalam: selama ditahan, Nell telah membiarkan Glow-serpent-nya merayap ke kait jeruji dan melonggarkannya sedikit demi sedikit dengan cahaya panasnya, menunggu momen ini. Nell keluar, bukan sebagai tawanan, tetapi sebagai orang yang telah menunggu, dengan Glow-serpent yang melingkar di lengannya seperti senjata. Dalam cahaya pertama yang menyilaukan itu, Kestrel menyambar Wisp kembali dari atas dermaga dan menekan makhluk itu ke dadanya — Wisp tidak jadi diserahkan, dan tidak akan diserahkan.
 
 "Kau pikir aku tidak tahu?" Nell menatap Vesna — dan suaranya, untuk pertama kalinya, tidak lembut. "Aku tahu kalian menculikku supaya Kestrel menyerahkan Wisp. Aku tahu kalian mengira aku lemah karena aku penyembuh. Tapi kau tahu apa yang dipelajari seorang penyembuh di Shaleport?" Ia mengangkat tangannya — dan di tangannya, Glow-serpent itu melepaskan cahaya yang begitu terang sehingga semua orang mengedip. "Ia belajar cara melawan."
 
@@ -137,7 +137,7 @@ Malam itu, di pulau yang tidak bernama, di bawah dua bulan yang mulai berpisah, 
 
 "Kau tidak pernah menjadi beban."
 
-"Kau selalu berkata begitu." Nell menatapnya. "Tapi aku tahu — aku tahu bahwa setiap kali kau menatapku, kau berpikir tentang ibuku, yang mati kena the Weight tanpa Charter. Kau berpikir bahwa kau harus melindungiku karena ibuku tidak bisa dilindungi. Kau berpikir bahwa kau berutang sesuatu padaku." Ia berhenti. "Kau tidak berutang apa pun, Kestrel. Aku memilih untuk ikut. Aku memilih untuk berada di sini. Dan malam ini, aku memilih untuk tidak menjadi tawanan siapa pun."
+"Kau selalu berkata begitu." Nell menatapnya. "Tapi kadang aku takut kau menatapku dan berpikir tentang ibuku, yang mati kena the Weight tanpa Charter — takut kau merasa harus melindungiku karena ibuku tidak bisa dilindungi, seolah kau berutang sesuatu padaku." Ia berhenti. "Kau tidak berutang apa pun, Kestrel. Aku memilih untuk ikut. Aku memilih untuk berada di sini. Dan malam ini, aku memilih untuk tidak menjadi tawanan siapa pun."
 
 Kestrel menatapnya. Di dadanya, denyut ganda itu berdetak — dan untuk pertama kalinya, ia merasakan sesuatu yang tidak bisa ia beri nama: bukan rasa bersalah, bukan tanggung jawab — tetapi sesuatu yang lebih sederhana, yang lebih tua, yang selama ini ia sembunyikan bahkan dari dirinya sendiri.
 

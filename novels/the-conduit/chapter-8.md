@@ -13,7 +13,7 @@ Interogasi digelar di ruang dewan akademi, ruangan yang berbau lilin tua dan kep
 
 Kestrel mengingat kata-kata Vann: orang yang tidak bisa membedakan latihan biasa dan ikatan tidak akan bisa menuduhmu apa-apa. "Kami berlatih selama tiga hari," katanya. "Itu bantuan kami."
 
-Pengawas kedua — seorang perempuan dengan rambut perak tersanggul rapat — mencondongkan badan. "Anak Shaleport yang kosong, tiga hari di akademi, dan tiba-tiba regunya menyeberang the Weight dalam dua belas menit. Dan kau bilang itu latihan?"
+Pengawas kedua — seorang perempuan dengan rambut perak tersanggul rapat — mencondongkan badan. "Anak Shaleport yang kosong, beberapa hari di akademi, dan tiba-tiba regunya menyeberang the Weight dalam dua belas menit. Dan kau bilang itu latihan?"
 
 "Ya."
 
@@ -29,7 +29,7 @@ Di menit keempat puluh, ia akhirnya bicara — suaranya rendah, seperti orang ya
 
 Kestrel tidak menjawab. Ia sudah belajar dari Fenn: orang yang tidak yakin akan terus bicara. Pria itu menatapnya cukup lama, lalu menulis sesuatu — dan untuk pertama kalinya, Kestrel melihat apa yang ia tulis: bukan laporan. Sebuah nama. Nama Kestrel, dengan dua garis di bawahnya.
 
-Interogasi berlangsung satu jam, berputar di pertanyaan yang sama, dan berakhir dengan cara yang sama — Kestrel keluar tanpa menjawab apa pun, dan tiga pengawas itu menatap punggungnya dengan wajah yang tidak bisa dibaca. Di lorong, Eira menunggu, bersandar di dinding batu dengan tangan disilangkan.
+Interogasi berlangsung satu jam, berputar di pertanyaan yang sama, dan berakhir dengan cara yang sama — Kestrel keluar tanpa menjawab apa pun, dan empat pengawas itu menatap punggungnya dengan wajah yang tidak bisa dibaca. Di lorong, Eira menunggu, bersandar di dinding batu dengan tangan disilangkan.
 
 "Mereka bertanya pertanyaan yang salah," katanya.
 
@@ -69,7 +69,7 @@ Veyra membuka buku itu pada halaman yang sudah ditandai. "Seorang vethar yang te
 
 "Dan bangkai Vessan itu?" tanya Hugo. "Kita menyelamatkan muatan apa?"
 
-"Itu yang tidak tertulis di kontrak." Tamsin menurunkan suaranya. "Itulah sebabnya Saltwind hampir bangkrut — biaya Charter menelan semua margin. Satu-satunya cara bertahan adalah mengamankan satu kontrak penyelamatan di Lumenwood: bangkai sebuah Vessan tua yang jatuh di the Old Rupture, dengan muatan yang masih di dalam. Tapi kontrak itu butuh regu — regu terdaftar, regu dengan Rung, regu yang bisa menyeberang the Weight." Ia tersenyum tipis. "Regu yang baru saja menyeberang the Weight dalam dua belas menit."
+"Itu yang tidak tertulis di kontrak." Tamsin menurunkan suaranya. "Itulah sebabnya Saltwind hampir bangkrut — biaya Charter menelan semua margin. Satu-satunya cara bertahan adalah mengamankan satu kontrak penyelamatan di Lumenwood: bangkai pos gerbang utara milik sebuah Vessan tua, yang jatuh di the Old Rupture empat puluh tahun lalu, dengan muatan yang masih di dalam. Tapi kontrak itu butuh regu — regu terdaftar, regu dengan Rung, regu yang bisa menyeberang the Weight." Ia tersenyum tipis. "Regu yang baru saja menyeberang the Weight dalam dua belas menit."
 
 Hugo mengerutkan dahi. "Kita didiskualifikasi."
 
@@ -81,7 +81,7 @@ Mereka semua menatap Kestrel. Di dadanya, denyut ganda berdetak — bukan panik,
 
 "Dan itu lebih aman?" tanya Nell.
 
-"Itu lebih jujur." Kestrel mengambil kontrak itu dari tangan Tamsin. Kertasnya kasar, segelnya retak, tapi tertulis dengan jelas: *Saltwind Company, ekspedisi penyelamatan, Lumenwood, Belt Two*.
+"Itu lebih jujur." Kestrel mengambil kontrak itu dari tangan Tamsin. Kertasnya kasar, segelnya retak, tapi tertulis dengan jelas: *Saltwind Company, ekspedisi penyelamatan, Lumenwood, Belt Two — muatan: tiga kotak besi dan satu buku bersegel*.
 
 "Malam ini," katanya. "Kita tanda tangan malam ini. Besok pagi, sebelum pengawas bangun, kita lewat gerbang belakang."
 
@@ -103,7 +103,7 @@ Kestrel menggenggam kata-kata itu bersama kontrak di sakunya. "Terima kasih, Kee
 
 "Jangan berterima kasih." Veyra mengunci gerbang di belakang mereka. "Aku bukan menolongmu. Aku menutup buku yang sudah dua ratus tahun salah."
 
-Hugo berhenti di lereng pertama dan menoleh ke belakang — menara akademi yang menjulang di kabut pagi. "Tiga tahun aku bermimpi masuk tempat itu," katanya. "Tiga hari aku di dalamnya. Dan aku keluar lebih bahagia daripada masuk."
+Hugo berhenti di lereng pertama dan menoleh ke belakang — menara akademi yang menjulang di kabut pagi. "Tiga tahun aku bermimpi masuk tempat itu," katanya. "Beberapa hari aku di dalamnya. Dan aku keluar lebih bahagia daripada masuk."
 
 "Karena kau keluar dengan regu," kata Nell pelan.
 

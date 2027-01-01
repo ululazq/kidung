@@ -41,7 +41,7 @@ Bukan mata binatang buas. Mata sesuatu yang sedang sekarat — dan yang tahu ia 
 
 "Lari," kata Fenn, pelan.
 
-Mereka lari. Tidak ada yang malu mengakuinya. Tujuh orang dan tujuh familiars berlari menembus badai, dan di belakang mereka, the Storm-King bergerak — bukan mengejar, tetapi *mengikuti*, seperti badai yang tidak bisa berhenti mengikuti mangsanya. Ekornya menyapu tanah, menghancurkan gerobak-gerobak tua, membalik batu-batu sebesar rumah. Rahangnya terbuka, dan dari dalamnya, angin yang begitu kencang sehingga Kestrel merasakan paru-parunya terisi udara yang tidak bisa ia keluarkan.
+Mereka lari. Tidak ada yang malu mengakuinya. Tujuh orang — lima the Strays, Eira, dan Vann — dan enam familiar berlari menembus badai, dan di belakang mereka, the Storm-King bergerak — bukan mengejar, tetapi *mengikuti*, seperti badai yang tidak bisa berhenti mengikuti mangsanya. Ekornya menyapu tanah, menghancurkan gerobak-gerobak tua, membalik batu-batu sebesar rumah. Rahangnya terbuka, dan dari dalamnya, angin yang begitu kencang sehingga Kestrel merasakan paru-parunya terisi udara yang tidak bisa ia keluarkan.
 
 "Aku tidak bisa—" Hugo tersandung, jatuh, dan badai itu datang.
 

@@ -13,7 +13,7 @@ Mereka berjalan di jalan beraspal yang tidak pernah retak, di antara rumah-rumah
 
 "Mereka tidak perlu menanjak," kata Vann, pelan. "Karena mereka sudah dilahirkan di tempat yang tidak perlu ditanjak."
 
-Kestrel menatap rumah-rumah yang tertutup itu. Di dadanya, buku bersegel itu berdenyut — pelan, seperti jantung yang sedang berhemat — dan untuk pertama kalinya sejak meninggalkan the Ash Steps, ia merasakan sesuatu yang aneh: bukan kelelahan, tetapi *kehilangan*. Seperti ada sesuatu yang dulu selalu ada di udara, yang sekarang sudah tidak ada.
+Kestrel menatap rumah-rumah yang tertutup itu. Di dadanya, buku itu berdenyut — pelan, seperti jantung yang sedang berhemat — dan untuk pertama kalinya sejak meninggalkan the Ash Steps, ia merasakan sesuatu yang aneh: bukan kelelahan, tetapi *kehilangan*. Seperti ada sesuatu yang dulu selalu ada di udara, yang sekarang sudah tidak ada.
 
 "Apa yang terjadi pada Breath di sini?" tanyanya, tanpa sadar.
 
@@ -41,7 +41,7 @@ King of the Dewhorses — kuda betina pucat itu — menatapnya dengan mata tua y
 
 "Kenapa ia di sini?" tanya Hugo, pelan.
 
-"Aku tidak tahu." Kestrel berdiri, dan berjalan mendekati Orana — dan kuda betina itu tidak mundur. Ia menundukkan kepalanya, sekali, seperti orang yang sedang memberi salam — dan kemudian, dengan gerakan yang sama seperti di Lumenwood, ia menyentuh dada Kestrel, tepat di tempat buku bersegel itu.
+"Aku tidak tahu." Kestrel berdiri, dan berjalan mendekati Orana — dan kuda betina itu tidak mundur. Ia menundukkan kepalanya, sekali, seperti orang yang sedang memberi salam — dan kemudian, dengan gerakan yang sama seperti di Lumenwood, ia menyentuh dada Kestrel, tepat di tempat buku itu.
 
 Denyut itu menyambung.
 
@@ -51,7 +51,7 @@ Kestrel tidak bisa menjelaskan apa yang terjadi selanjutnya — tetapi ia merasa
 
 "Kenapa?" tanya Tamsin.
 
-Orana menatapnya — dan gambaran itu berubah. Bukan kawanan lagi. Tetapi sesuatu yang lain: sebuah jantung — jantung dunia, yang digambar di buku bersegel itu — tetapi jantung yang sedang sekarat. Berdetak lebih lambat. Berdetak lebih lemah. Dan di sekeliling jantung itu, delapan mulut yang menancap, meminumnya, dan di ujung mulut-mulut itu, delapan pipa yang mengalir ke atas — ke arah yang tidak pernah kembali.
+Orana menatapnya — dan gambaran itu berubah. Bukan kawanan lagi. Tetapi sesuatu yang lain: sebuah jantung — jantung dunia, yang digambar di buku itu — tetapi jantung yang sedang sekarat. Berdetak lebih lambat. Berdetak lebih lemah. Dan di sekeliling jantung itu, delapan mulut yang menancap, meminumnya, dan di ujung mulut-mulut itu, delapan pipa yang mengalir ke atas — ke arah yang tidak pernah kembali.
 
 "*the First Breath*," kata Vann, pelan, dan suaranya hampir tidak terdengar. "Ia sekarat."
 
@@ -83,7 +83,7 @@ Kuda betina itu tidak berjalan di jalan — ia berjalan di sampingnya, melalui l
 
 "Apa?"
 
-Kestrel menatap kuda betina pucat yang berjalan di depan mereka. "Aku tidak tahu. Tetapi aku tahu bahwa sejak kita membawa buku ini, sejak kita memutuskan rantai the Storm-King, dunia mulai bergerak. Para King datang. Orana menuntun. Dan aku tidak bisa menjelaskannya — tetapi aku merasa seperti kita sedang berjalan ke arah sesuatu yang sudah menunggu sejak lama."
+Kestrel menatap kuda betina pucat yang berjalan di depan mereka. "Aku tidak tahu. Tetapi aku tahu bahwa sejak kita membawa buku ini, sejak kita memutus rantai the Storm-King, dunia mulai bergerak. Para King datang. Orana menuntun. Dan aku tidak bisa menjelaskannya — tetapi aku merasa seperti kita sedang berjalan ke arah sesuatu yang sudah menunggu sejak lama."
 
 "Sejak sebelum kita lahir," kata Vann, pelan.
 
@@ -99,7 +99,7 @@ Di sore hari, Orana berhenti — di tepi lembah yang menghadap ke arah yang tida
 
 Orana menundukkan kepalanya — sekali, seperti orang yang sedang memberi salam — dan kemudian, dengan gerakan yang sama seperti di Lumenwood, ia menoleh ke arah Kestrel, menatapnya lama, dan Kestrel merasakan sesuatu yang tidak bisa ia jelaskan: bukan gambaran, bukan kata-kata, tetapi *keyakinan* — keyakinan dari makhluk yang telah hidup lebih lama dari semua tangga, bahwa pemuda yang disebut kosong ini akan melakukan apa yang tidak bisa dilakukan siapa pun.
 
-"Kau tahu," kata Nell, pelan, di malam kedua setelah Orana pergi, "sejak kita memutuskan rantai the Storm-King, dunia terasa berbeda. Seperti ada sesuatu yang sedang bergerak di bawah semua tangga ini — sesuatu yang tidak bisa dilihat, tetapi bisa dirasakan."
+"Kau tahu," kata Nell, pelan, malam itu juga, sebelum Orana pergi, "sejak kita memutuskan rantai the Storm-King, dunia terasa berbeda. Seperti ada sesuatu yang sedang bergerak di bawah semua tangga ini — sesuatu yang tidak bisa dilihat, tetapi bisa dirasakan."
 
 "Aku merasakannya juga," kata Fenn, dari bayangan. "Di jaringan, kami punya cerita tentang para King — bahwa mereka pernah berkumpul sekali, di masa sebelum the Purge, ketika dunia masih bernapas untuk dirinya sendiri. Aku pikir itu dongeng."
 
@@ -115,7 +115,7 @@ Orana menundukkan kepalanya — sekali, seperti orang yang sedang memberi salam 
 
 Ia melangkah maju, dan di belakangnya, satu per satu, regu itu mengikuti — dan di belakang mereka semua, Orana berdiri, menatap mereka pergi, dan untuk sesaat, di mata tua itu, ada sesuatu yang mirip harapan, sebelum ia berbalik dan berlari kembali ke arah kawanannya, ke arah sabuk-sabuk bawah, ke arah dunia yang sedang menunggu.
 
-Mereka menanjak — enam orang, satu buku, satu Wisp yang tumbuh — ke arah cahaya yang redup itu, dan di belakang mereka, di seluruh Syrin, para King bergerak.
+Mereka menanjak — tujuh orang rombongan, enam di antaranya ber-Accord, satu buku, satu Wisp yang tumbuh — ke arah cahaya yang redup itu, dan di belakang mereka, di seluruh Syrin, para King bergerak.
 
 Mereka tidak tahu apa yang menunggu di puncak. Mereka tidak tahu apakah the First Breath bisa diselamatkan. Mereka hanya tahu satu hal: bahwa mereka tidak berjalan sendirian — dan bahwa dunia sedang menunggu mereka.
 

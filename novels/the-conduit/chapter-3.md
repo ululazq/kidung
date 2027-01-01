@@ -47,7 +47,7 @@ Mereka duduk mengelilingi lampu yang hampir padam, dan Vann tidak bicara selama 
 
 "Kenapa dibasmi?" tanya Kestrel.
 
-"Karena Wisp makan the Weight." Vann menatapnya. "Kau sudah tahu itu, bukan? Kemarin sore, di kolam, kau merasakannya makan udara berat itu. Seekor Wisp yang kenyang bisa menyeberangi belt mana pun tanpa *Charter* — tanpa izin, tanpa Vessan, tanpa membayar siapa pun. Benda sekecil ini, dan ia membuat seluruh sistem Piagam menjadi lelucon."
+"Karena Wisp makan the Weight." Vann menatapnya. "Kau sudah tahu itu, bukan? Kemarin sore, di kolam, kau merasakannya makan udara berat itu. Seekor Wisp yang kenyang bisa menyeberangi belt mana pun tanpa *Charter* — tanpa izin, tanpa Vessan, tanpa membayar siapa pun. Benda sekecil ini, dan ia membuat seluruh sistem *Charter* menjadi lelucon. Wisp adalah *familiar* para vethar — makhluk yang terikat denyut dengan orangnya, bukan hewan peliharaan."
 
 Kestrel menatap makhluk di pangkuannya. "Jadi ia diburu karena ia membuat Charter tidak berguna."
 
@@ -67,7 +67,7 @@ Udara di gubuk itu berubah. Nell berhenti bernapas.
 
 Vann menatapnya. "Karena kau tidak bisa menjual tangga kepada orang yang bisa terbang. Selama orang percaya bahwa satu-satunya cara menjadi kuat adalah menanjak — *Rung* demi *Rung*, *Charter* demi *Charter*, membayar Vessan demi Vessan — sistem itu berdiri. Seorang Conduit yang mengajarkan orang lain untuk bernapas serentak tidak butuh tangga itu. Dan sistem yang tidak dibutuhkan adalah sistem yang mati."
 
-"Buluh yang kuberikan kemarin itu." Vann mengeluarkan buluh perak tuanya dari saku — buluh kembar dari yang ia tinggalkan di meja gubuk ini dua malam lalu. "Aku tidak memberikannya karena ia alat pengukur. Aku memberikannya karena ia milik pria itu."
+"Buluh ini." Vann mengeluarkan buluh perak tuanya dari saku — buluh yang sama yang bergetar ganda di pangkuannya saat Screening, satu-satunya yang ia punya. "Aku tidak membawanya karena ia alat pengukur. Aku membawanya karena ia milik pria itu."
 
 Kestrel menatapnya. "Pria yang—"
 
@@ -93,7 +93,7 @@ Vann menghela napas. "Karena aku sudah tua, dan aku tidak mau mati membawa dua n
 
 "Dan kalau the Companies tahu?" tanya Nell.
 
-"Kalau the Companies tahu ada Wisp dan Conduit di kota yang sama, mereka akan membakar seluruh Belt One untuk menemukan kalian." Vann berkata itu dengan datar, seperti membacakan laporan cuaca. "Jadi kita punya tiga minggu. Setelah *Twin Night*, jalan-jalan ke gerbang ditutup sampai musim berganti — dan tiga minggu adalah waktu yang cukup bagi kabar untuk menyebar lebih cepat daripada kaki kita."
+"Kalau the Companies tahu ada Wisp dan Conduit di kota yang sama, mereka akan membakar seluruh Belt One untuk menemukan kalian." Vann berkata itu dengan datar, seperti membacakan laporan cuaca. "Jadi kita tidak punya banyak waktu. *Twin Night* berikutnya kurang dari dua bulan lagi, dan setelah itu jalan-jalan ke gerbang ditutup sampai musim berganti — kurang dari dua bulan adalah waktu yang cukup bagi kabar untuk menyebar lebih cepat daripada kaki kita, dan kita harus sudah jauh sebelum pasang itu datang."
 
 Kestrel memandang makhluk perak di pangkuannya. Lapar yang sama, yang selama delapan tahun tidak tahu nama, kini punya nama. Dan nama itu — Conduit — adalah nama yang membuat orang diburu sampai mati.
 
@@ -119,7 +119,7 @@ Kestrel menggenggam nota itu. Kertasnya tipis, hampir rapuh, seperti delapan tah
 
 Di tepi kampung, Kestrel berhenti. Ia menoleh ke belakang — gubuk-gubuk, kolam-kolam, atap jerami yang dihantam angin garam — lalu ke depan, ke jalan yang menanjak menuju sabuk berikutnya.
 
-Jalan itu menanjak pelan, dan di sisinya berdiri tiang-tiang batu tua setinggi lutut — penanda jalan yang ditanam para Vessan berabad lalu, ditutup lumut. Saat mereka melewati tiang pertama, Kestrel merasakannya: udara di sekeliling tiang itu sedikit lebih berat, seperti berjalan menembus air hangat. Di dadanya, Wisp menggeliat, menoleh ke arah rasa berat itu, lapar.
+Jalan itu menanjak pelan, dan di sisinya berdiri tiang-tiang batu tua setinggi lutut — penanda jalan yang ditanam para Vessani berabad lalu, ditutup lumut. Saat mereka melewati tiang pertama, Kestrel merasakannya: udara di sekeliling tiang itu sedikit lebih berat, seperti berjalan menembus air hangat. Di dadanya, Wisp menggeliat, menoleh ke arah rasa berat itu, lapar.
 
 "Penanda Weight," kata Vann tanpa menoleh. "Di sinilah Belt One berakhir dan jalan menuju gerbang dimulai. Semakin jauh kau melangkah, semakin tebal udara ini."
 

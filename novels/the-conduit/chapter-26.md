@@ -35,7 +35,7 @@ Kesendirian.
 
 Mereka tidak bisa lewat.
 
-Itu yang mereka pelajari selama tiga hari — tiga hari berjalan di sekeliling makhluk itu, mencoba menemukan celah, mencoba menemukan jalan yang tidak dijaga, mencoba menemukan cara menyeberang tanpa menarik perhatian raja langit yang dirantai itu. Tidak ada celah. Tidak ada jalan. The King of the Cloudwhales melingkari puncak the Spire seperti cincin yang tidak pernah terbuka, dan setiap kali mereka mendekat, rantai-rantai itu berdenyut lebih cepat, dan makhluk itu menggerakkan ekornya — sekali, pelan, seperti orang yang sedang mengusir lalat.
+Itu yang mereka pelajari selama tiga hari di the Summit — hari pertama, kedua, dan ketiga berjalan di sekeliling makhluk itu, mencoba menemukan celah, mencoba menemukan jalan yang tidak dijaga, mencoba menemukan cara menyeberang tanpa menarik perhatian raja langit yang dirantai itu. Tidak ada celah. Tidak ada jalan. The King of the Cloudwhales melingkari puncak the Spire seperti cincin yang tidak pernah terbuka, dan setiap kali mereka mendekat, rantai-rantai itu berdenyut lebih cepat, dan makhluk itu menggerakkan ekornya — sekali, pelan, seperti orang yang sedang mengusir lalat.
 
 "Aku tidak bisa membuka ikatannya," kata Kestrel, di malam ketiga, menatap tangannya yang bergetar. "Bukan seperti the Storm-King. Makhluk itu sudah terlalu jauh — rantainya terlalu dalam, dan ia terlalu besar untuk dijangkau Accord-ku."
 
@@ -69,7 +69,7 @@ Ia tidak pernah membukanya — sejak Saltwind, sejak Dagan menyerahkannya dengan
 
 Di dalamnya: roda-roda gigi besi — sama seperti yang mereka temukan di bangkai gerbang utara, sama seperti yang dibawa kotak-kotak lain yang mereka serahkan ke Saltwind — tetapi lebih banyak, lebih rumit, dan di antara roda-roda itu, selembar kulit dengan garis-garis yang tidak seperti peta mana pun. Bukan peta jalan. Bukan peta wilayah. Tetapi sesuatu yang lain: diagram — diagram mesin.
 
-"Mesin," bisik Vann, menatapnya. "Ini diagram mesin. Mesin yang sama dengan yang digambar di buku bersegel — Siphons."
+"Mesin," bisik Vann, menatapnya. "Ini diagram mesin. Mesin yang sama dengan yang digambar di buku itu — Siphons."
 
 "Kotak-kotak dari bangkai itu berisi bagian-bagian Siphon," kata Kestrel, dan pemahaman itu jatuh seperti batu. "Bukan bagian yang dipakai — bagian yang *dicuri*. Seseorang — enam puluh orang di gerbang utara — mencuri bagian-bagian Siphon dan menyembunyikannya supaya tidak bisa dipakai untuk menguras dunia."
 
@@ -103,7 +103,7 @@ Subuh berikutnya, mereka berdiri di hadapan makhluk yang dirantai itu — bukan 
 
 "Kita tidak gagal." Kestrel menatapnya. "Karena kita tidak sendirian."
 
-Mereka membentuk lingkaran di tepi dataran tinggi itu — tujuh orang: Kestrel, Nell, Hugo, Tamsin, Fenn, Eira, Cassian — dan di tengahnya, Wisp, yang berdenyut dengan irama yang lebih dalam dari sebelumnya. Kestrel menutup matanya, menarik napas, dan menyambungkan mereka — tujuh denyut, satu denyut — dan untuk sesaat, dunia itu diam.
+Pada subuh hari keempat di the Summit, mereka membentuk lingkaran di tepi dataran tinggi itu — tujuh orang ber-Accord: Kestrel, Nell, Hugo, Tamsin, Fenn, Eira, Cassian — sementara Vann berdiri di luar lingkaran, pendamping yang tidak ikut dalam denyut itu, dan di tengahnya, Wisp, yang berdenyut dengan irama yang lebih dalam dari sebelumnya. Kestrel menutup matanya, menarik napas, dan menyambungkan mereka — tujuh denyut, satu denyut — dan untuk sesaat, dunia itu diam.
 
 Lalu ia mengulurkan tangan ke arah makhluk yang dirantai itu.
 
@@ -123,7 +123,7 @@ Celah yang cukup untuk dilewati.
 
 ---
 
-Mereka berjalan melalui celah itu — tujuh orang, satu Wisp, satu buku, satu diagram — dan di belakang mereka, makhluk yang dirantai itu menutup kembali cincinnya, menatap mereka pergi dengan mata sebesar danau yang tidak lagi hanya berisi kesendirian.
+Mereka berjalan melalui celah itu — delapan orang rombongan, tujuh di antaranya ber-Accord, satu Wisp, satu buku, satu diagram — dan di belakang mereka, makhluk yang dirantai itu menutup kembali cincinnya, menatap mereka pergi dengan mata sebesar danau yang tidak lagi hanya berisi kesendirian.
 
 Di balik celah itu, kabut itu terbelah — dan untuk pertama kalinya, Kestrel melihat the Seat.
 

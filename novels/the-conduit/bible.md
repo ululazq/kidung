@@ -18,7 +18,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 |---|---|---|
 | Kestrel | protagonis, the Conduit | 19 tahun, Shaleport, Belt One; rambut hitam kusut, kurus, tangan kapalan garam; dianggap "kosong Breath"; patronim "anak Rahim" |
 | Rahim | ayah Kestrel (hanya disebut lewat patronim) | menggadaikan Mevan untuk biaya Screening ulangan, lalu merantau dan tak pernah kembali |
-| Master Vann | mentor, mantan Screener | ±60 tahun; pensiun jadi penjaga gudang the First Academy; melihat denyut ganda Kestrel saat Screening ulangan; pernah melihat vethar 20 tahun lalu |
+| Master Vann | mentor, mantan Screener; pendamping non-Accord sejak Saltwind (bab 12) | ±60 tahun; pensiun jadi penjaga gudang the First Academy; melihat denyut ganda Kestrel saat Screening ulangan; pernah melihat vethar 20 tahun lalu; menyusul ke Saltwind dan ikut rombongan sejak bab 12 — bukan anggota the Strays dan tidak ikut dalam the Accord. Hitungan baku: 5 the Strays + Vann = 6 rombongan; +Eira (bab 16/18) = 7 rombongan, 6 ber-Accord; +Cassian (bab 25) = 8 rombongan, 7 ber-Accord |
 | Nell | sahabat masa kecil Kestrel, penyembuh | 19; familiar: Glow-serpent; lembut, suka merawat makhluk terluka; ibunya mati kena the Weight tanpa Charter |
 | Eira | pendekar, rival jadi inti regu | 20; bintang akademi; familiar: Light-stag; formal, dingin; dijual bakatnya oleh ayahnya ke akademi; meninggalkan the First Squad bab 16 ("aku memilih sisi yang tidak bisa dibeli"); bergabung the Strays bab 18 |
 | Tamsin | ahli strategi, putri pedagang | 20; keluarga pemilik Saltwind Company (makin kecil tiap bulan — biaya Charter); gagal ujian tulis karena "kecurigaan mencontek"; familiar: Dewhorse; cepat, sarkastik, hafal harga segalanya |
@@ -29,13 +29,13 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | the Storm-King | King of the Sky Serpents | raja Belt Five yang dirantai Spire Company sampai gila; disembuhkan Kestrel, jadi sekutu; rantainya (Siphon) diputus bab 18 lewat Accord penuh; bebas & jadi omen; menuntun the Strays ke gerbang Belt Six lalu tinggal menjaga Belt Five (bab 19) |
 | Orana | King of the Dewhorses | legenda Belt One/Two; kuda betina pucat; menolong the Strays di Lumenwood |
 | Gorr | King of the Dust-wolves | legenda Belt One/Two; serigala tua bermata dua warna |
-| Wisp | familiar unik Kestrel | spesies yang dianggap punah; segumpal asap perak sebesar kepalan; bisa menelan the Weight tanpa Charter; jadi King of the Wisps |
+| Wisp | familiar unik Kestrel | spesies yang dianggap punah; segumpal asap perak sebesar kepalan; bisa menelan the Weight tanpa Charter; berganti kulit di sabuk yang lebih dalam (terlihat jelas di the Ash Steps bab 23, lalu di sabuk-sabuk sesudahnya, terakhir bab 30); jadi King of the Wisps |
 | Mevan | Dewhorse keluarga Kestrel | digadaikan Rahim untuk biaya Screening ulangan — motif utang keluarga |
 | Ibu Kestrel (tidak bernama) | ibu, pekerja gudang malam | memberikan nota gadai Mevan saat kepergian (bab 3): "lunasi, atau jangan kembali" |
 | Anak mandor (tidak bernama) | bocah yang diselamatkan Kestrel di pematang | berutang budi (bab 2); "kalau aku butuh pertolongan, ingat wajahku" |
 | Proktor Bahtra | proktor Regu 24 | pendek, suara serak; "regu terbaik bernapas dengan irama yang sama" (bab 6) |
 | Keeper Veyra | penjaga arsip akademi | tua, menyimpan buku yang halamannya tidak dipotong; menyalin latihan vethar untuk Vann (bab 6) |
-| Corbin | juru tulis tua Saltwind, mata-mata Orun | menjaga buku-buku Saltwind; tahu semua rute/nama; mengkhianati ke Orun (bab 20): nama, rute, dan rahasia Wisp; meninggalkan Saltwind ke Charterhall |
+| Corbin | juru tulis tua Saltwind, mata-mata Orun | menjaga buku-buku Saltwind; tahu semua rute/nama; mengkhianati dari dalam Saltwind selama regu berada di sana, lalu pergi ke Charterhall setelah Charter dicabut (terungkap bab 20): nama, rute, dan rahasia Wisp |
 | Vesna | pemimpin the First Squad (menggantikan Cassian); lalu memilih keluar | perempuan berambut pendek, bekas luka di alis; keluarga di Belt Two; patuh pada Orun; "aku punya keluarga yang harus membayar Charter" (bab 16); mengejar buku; melucuti & menggiring Orun di the Seat (bab 28) |
 | Dagan | ayah Tamsin, pemilik Saltwind Company | tua, lelah, skeptis; "kalau kalian kembali, bayarannya menunggu" (bab 9); aturan: jangan buka yang tidak tertulis di kontrak; "Saltwind tidak menjual orang" (bab 13); menitipkan kotak besi (bab 14) |
 | Greta | penjaga rumah aman the Unchartered | tua, serak, hidup 60+ tahun tanpa Charter; "jangan mati sebelum waktunya" (bab 14) |
@@ -44,7 +44,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Nama baku | Catatan |
 |---|---|
 | Syrin | planet; dua bulan Orel (perak) & Syle (biru); bintang berdenyut = the Chorus |
-| the Spire | gunung poros dunia; semakin tinggi semakin dalam belting; puncaknya the Seat |
+| the Spire | gunung poros dunia; semakin tinggi semakin dalam belt-nya; puncaknya the Seat |
 | the Nine Belts | Belt One terluar (debu & garam) → Belt Nine puncak; batas jenjang: Belt N membuka Rung (9N−8) s.d. (9N) |
 | Belt One | "the Dust Belt"; pesisir kering; kampung Kestrel |
 | Belt Two | "the Lumenwood"; hutan berpendar; rumah the Lumenfolk (Aluren) |
@@ -62,7 +62,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 ### Faksi
 | Nama baku | Tujuan | Cara mengenali |
 |---|---|---|
-| the Companies (Vessani) | menguasai Charter & monopoli ekspedisi | seragam perusahaan, lencana Charter di dada, bahasa kontrak (Vessani = sebutan lama, jarang dipakai) |
+| the Companies (para Vessani) | menguasai Charter & monopoli ekspedisi | seragam perusahaan, lencana Charter di dada, bahasa kontrak. **Vessan** = satu perusahaan pemegang Charter (kata benda tunggal: "sebuah Vessan", "pos Vessan"); **Vessani** = kata sifat/jamak kolektif ("para Vessani", "kota administratif Vessani", "otoritas Vessani") |
 | Spire Company | Vessan tertinggi; menguras the First Breath; menjaga the Weight | hitam & perak; segel Siphon di bendera; dipimpin Chairman Orun |
 | Saltwind Company | Vessan kecil keluarga Tamsin; dagang garam & rempah Belt One/Two | cokelat & biru pucat; akrab, kekurangan modal |
 | the Unchartered | komunitas tanpa Charter; menyelundup lintas belt | tanpa lencana; jalan-jalan belakang, dermaga mati |
@@ -75,7 +75,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 |---|---|
 | Breath | energi dunia; dihirup semua makhluk Syrin; makin dalam belt makin kental |
 | Rung | jenjang kekuatan; 81 total; naik dengan bertahan dalam the Weight dan dengan the Accord; tidak bisa dibeli |
-| Charter | izin resmi tinggal/beroperasi di belt; dikeluarkan Vessani; tanpa Charter, the Weight menekan tubuh pelan-pelan |
+| Charter | izin resmi tinggal/beroperasi di belt; dikeluarkan oleh sebuah Vessan; dibuka untuk semua orang di bab 30; tanpa Charter, the Weight menekan tubuh pelan-pelan |
 | the Weight | tekanan Breath; buatan (twist): hasil sifon Spire Company atas the First Breath |
 | the Screening | tes bakat individu; menilai Breath tunggal; tidak bisa mendeteksi the Conduit |
 | the Conduit | yang bisa menyalurkan Breath antar-orang terikat; dinyatakan punah sejak the Purge of the Accord |
@@ -84,7 +84,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | the King | raja spesies; satu individu legendaris per spesies; diburu/dirantai Spire Company |
 | the First Breath | napas purba di puncak the Spire; sumber semua Breath; dikuras lewat Siphons |
 | Siphons | alat penguras di puncak the Spire |
-| the Seat | takhta di puncak; Companies mengaku Rung 80 puncak tangga — Rung 81 "hilang" dari catatan |
+| the Seat | takhta di puncak; Companies mengaku Rung 80 puncak tangga — padahal 9 belt × 9 rung = 81, satu rung dipotong lalu 80 diajarkan; Rung 81 "hilang" dari catatan |
 | the Chorus | bintang berdenyut di langit Syrin; penanda musim pendakian |
 | Reeds | buluh perak pengukur Breath saat the Screening; tiga belas batang dengan panjang berbeda |
 | Breathbearer | pengguna Breath terlatih yang punya Rungs; the Screening menyaring calon Breathbearer |
@@ -93,6 +93,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | the Purge of the Accord | ±200 tahun lalu; Spire Company memusnahkan para vethar dan memburu Wisps |
 | the Trials | turnamen regu the First Academy; diatur agar bakat "berbagi" disisihkan |
 | the 81st Rung | rung puncak yang dihapus dari catatan; hanya bisa dicapai lewat the Accord |
+| Maresh | skor bakat individu hasil pengukuran akademi/the Screening (mis. Hugo 82, Cassian tertinggi dalam sepuluh tahun); mengukur bakat tunggal, tidak bisa melihat the Accord |
+| veth | mata uang Syrin (mis. pahala buronan 50.000 veth) |
+| vethar | sebutan lama untuk the Conduit; jamak juga vethar (bukan vethen) |
+| familiar (jamak: para familiar) | makhluk yang terikat denyut dengan pemiliknya; disebut sejak bab 3 (Wisp) dan bab 5 (kandang familiar akademi). Hitungan bab 17: 7 orang rombongan, 6 familiar (Vann tidak punya familiar) |
+| the Wild Strays | nama buronan yang ditempelkan the Companies pada rombongan Kestrel (bab 19–20), bukan nama yang dipilih regu itu sendiri |
+| the First Squad | regu elite Spire Company, baku 5 orang (pemimpin + empat); Cassian memimpin sampai bab 15, Vesna menggantikannya |
 
 ### Makhluk
 | Nama baku | Belt | Peran |
@@ -121,7 +127,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - **Lie**: "Tanpa the Weight dan Charter, manusia akan saling membunuh memperebutkan Breath. Tangga itu kejam, tapi ia menjaga ketertiban."
 - **Want**: melestarikan sistem — the Weight, Charter, dan monopoli Spire Company — apa pun harganya.
 - **Need**: mengakui bahwa tangga yang ia jaga adalah sumber penderitaan yang ia takutkan — dan bahwa ketertiban bisa dibangun dari kepercayaan, bukan tekanan.
-- **Pembelaan dirinya**: "Aku melihat apa yang terjadi ketika the Weight gagal. Empat puluh tahun lalu, Belt Five menjadi pembantaian — orang yang sama-sama punya Breath saling membunuh untuk satu Rung lebih. Aku membangun Siphons supaya itu tidak pernah terjadi lagi. Kalau tangga ini kejam, setidaknya ia bisa diprediksi. Kalian menyebutku pencuri. Aku menyebutku penjaga — penjaga satu-satunya hal yang mencegah kalian saling menghabisi."
+- **Pembelaan dirinya**: "Aku melihat apa yang terjadi ketika the Weight gagal. Empat puluh tahun lalu, Belt Five menjadi pembantaian — orang yang sama-sama punya Breath saling membunuh untuk satu Rung lebih. Siphons itu sudah ada sebelum aku; aku memperkuatnya supaya itu tidak pernah terjadi lagi. Kalau tangga ini kejam, setidaknya ia bisa diprediksi. Kalian menyebutku pencuri. Aku menyebutku penjaga — penjaga satu-satunya hal yang mencegah kalian saling menghabisi."
 - **Jadwalnya**: (lihat outline — bab 10 sponsor, 13 tawaran, 14 cabut Charter, 20 sandera Nell, 27 konfrontasi, 28 dilucuti & digiring Vesna, 29 menyaksikan dunia tidak terbakar & mengakui — Need sebagian, 30 nasib akhir).
 - **Nasib (bab 30)**: dua bulan menulis catatan sejarah sejati (nama-nama dipangkas, Rung dihapus, kontrak tersembunyi, sejarah Siphons) → diserahkan ke Vann; datang sendiri ke the Screening baru — "kalian adalah yang tidak pernah kuizinkan untuk ada"; lalu hidup sebagai orang biasa di Lumenwood (dua penjaganya dibebaskan). Tidak membangun the Accord — ia hanya memberi kebenaran, bukan mengambil kekuasaan.
 
@@ -158,7 +164,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 
 ## Sistem Kekuatan: Breath, Rungs, the Accord
 
-- **Bisa**: Breath adalah energi dunia; semakin dalam belt semakin kental; kekuatan seorang vethen diukur dari Rungs-nya (1–81); Rungs naik dengan bertahan dalam the Weight dan bertarung sebagai satu regu; the Conduit bisa menyalurkan Breath antar-orang terikat — regu ber-Accord bertarung sebagai satu tubuh, berbagi kekuatan dan rasa sakit.
+- **Bisa**: Breath adalah energi dunia; semakin dalam belt semakin kental; kekuatan seorang vethar diukur dari Rungs-nya (1–81); Rungs naik dengan bertahan dalam the Weight dan bertarung sebagai satu regu; the Conduit bisa menyalurkan Breath antar-orang terikat — regu ber-Accord bertarung sebagai satu tubuh, berbagi kekuatan dan rasa sakit.
 - **Harga**: the Conduit membayar dengan denyutnya sendiri — makin besar Breath yang disalurkan, makin lambat jantungnya; the Accord bersifat jujur — seluruh regu merasakan kebohongan lewat denyut bersama; familiar ikut berbagi rasa sakit bondernya.
 - **Siapa yang bisa memakai**: semua makhluk Syrin bernapas Breath; Breathbearer terlatih lewat akademi/ekspedisi; the Conduit adalah anomali — satu-satunya yang bisa menyalurkan antar-orang.
 - **Tidak bisa**: Breath tidak bisa diciptakan — hanya disalurkan/dikonsumsi; Rungs tidak bisa dibeli atau dipalsukan (the Companies mengontrol Charter, bukan Rungs); the Conduit tidak bisa menyalurkan ke orang yang tidak ia percaya — ikatan menuntut kejujuran; tanpa Charter, the Weight tetap menekan — Conduit tidak kebal; tidak ada teleportasi — perjalanan lintas belt butuh hari/pekan.
@@ -166,109 +172,103 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 
 ## Timeline
 
+Hari dihitung dari Screening ulangan (hari ke-1) mengikuti durasi yang tertulis di teks; angka hari bersifat perkiraan kumulatif, bukan kalender resmi. Twin Night bab 21 terjadi kurang dari dua bulan setelah bab 3, sesuai tenggat yang disebut Vann.
+
 | Bab | Hari/waktu | Lokasi akhir | Siapa hadir |
 |---|---|---|---|
-| 1 | musim Screening ulangan; pagi (tes) → sore (tambak garam) → malam (gubuk) | Shaleport, Belt One | Kestrel, Master Vann, Nell, pekerja tambak (dua pekerja, mandor) |
-| 2 | hari ke-2; pagi (gubuk pekerja tua) → siang (kolam air garam) → sore (kolam ditinggalkan) | Shaleport, Belt One | Kestrel, Nell, Wisp (belum bernama), mandor, pekerja tua + keluarga, anak mandor |
-| 3 | hari ke-2 malam (gubuk) → hari ke-3 subuh (berangkat) | Shaleport → jalan menuju gerbang (tiang penanda Weight) | Kestrel, Nell, Master Vann, Wisp, ibu Kestrel |
-| 4 | hari ke-3→5; perjalanan 3 hari (persimpangan, pasang Weight, gerobak hancur, malam kamp) → fajar hari ke-5 | gerbang the First Academy (tengah jalan menuju Belt Two) | Kestrel, Nell, Master Vann, Fenn, Wisp |
-| 5 | hari ke-5: registrasi, draft regu, asrama; malam | the First Academy (halaman, asrama utara lantai 2) | Kestrel, Nell, Fenn, Hugo, Tamsin, Cassian, Eira, proktor |
-| 6 | hari ke-6: latihan pagi (the Yard) → sore (uji ketahanan) → malam (konfrontasi Eira, Vann) | the First Academy | Regu 24 (Kestrel, Nell, Fenn, Hugo, Tamsin), Proktor Bahtra, Eira, Vann, Keeper Veyra (via catatan) |
-| 7 | hari ke-9: the Trials (ronde 1–2 pagi, final sore, diskualifikasi); malam (bukti + rapat gudang) | the First Academy (the Yard, lorong proktor, gudang Regu 24) | Regu 24, Regu Satu (Cassian, Eira), proktor, perwakilan perusahaan |
-| 8 | hari ke-10: interogasi pagi; malam (arsip, tanda tangan kontrak) → hari ke-11 subuh (berangkat gerbang belakang) | akademi → jalan tua ke timur | Regu 24, pengawas, pria berbaju hitam (pencatat), Eira, Vann, Keeper Veyra |
-| 9 | hari ke-11→14: tiba di Saltwind, ekspedisi ke Lumenwood (2 malam, Light-stags, kolam Weight) | tepi Lumenwood → bangkai Vessan (gerbang utara) | Regu 24, Dagan, Light-stags |
-| 10 | hari ke-14→16: bangkai digeledah, buku ditemukan; konfrontasi the First Squad; jalan pulang, the Lumenfolk mengikuti | bangkai → jalan pulang (malam kamp) | Regu 24, Cassian + First Squad, the Lumenfolk |
-| 11 | hari ke-17: tersesat (hutan menutup lingkaran), kawanan Dewhorses panik, Weight-beast, Orana menuntun keluar | Lumenwood dalam → tepi hutan (Belt Two) | Regu 24, Orana, kawanan Dewhorses, anak kuda, Weight-beast |
-| 12 | hari ke-19: pulang ke Saltwind, kotak dibongkar, biaya Charter naik 3x (segel Spire Company), malam Vann cerita Rung 81, Wisp makan the Weight dari buku | Saltwind (gudang, halaman belakang) | Regu 24, Dagan, Vann, Wisp, buku bersegel |
-| 13 | hari ke-21: surat ke-2 (biaya Charter 8x mundur), tawaran Orun beli kontrak the Strays, malam rapat kamp, keputusan Dagan menolak; malam Hugo–Kestrel | Saltwind (gudang utama) | Regu 24, Dagan, pekerja Saltwind, Vann, First Squad (perempuan berambut pendek) |
-| 14 | hari ke-22: Charter Saltwind dicabut, aset disita, regu lolos lewat jalan Fenn ke dermaga mati, rumah aman Greta, malam pertama tanpa Charter; subuh ke-23 berangkat perahu | Saltwind → dermaga mati (the Unchartered) | Regu 24, Dagan, orang berseragam abu-abu, Greta, anak-anak dermaga |
-| 15 | hari ke-32: tiba di Charterhall lewat saluran air (9 hari perjalanan), menemukan sumur Siphon bawah kota, buku dibuka (gambar Siphons + the First Breath), Cassian menyaksikan & memilih membiarkan mereka pergi | Charterhall (bawah kota, ruang sumur Siphon) | Regu 24, Cassian, the First Squad |
-| 16 | hari ke-41: kaki Belt Five; the First Squad (Vesna) mencegat; kemenangan pertama the Strays vs the First Squad lewat Accord; Eira menolak perintah & bergabung; masuk gerbang Belt Five | kaki Belt Five → gerbang Storm Belt | the Strays, Eira, Vesna + First Squad |
-| 17 | hari ke-44: 3 hari di Storm Belt; rantai Siphon the Storm-King; the King menyerang; Kestrel ber-Accord dengannya, hampir mati (jantung 3x hampir berhenti); Eira & regu bertekad ikut | Belt Five (Storm Belt, tanah berbatu) | the Strays + Eira, the Storm-King, familiars |
-| 18 | hari ke-45 (POV Eira): Accord penuh 6+1 dengan the Storm-King; rantai dibuka (ikatan jujur bisa dibuka); badai berhenti; the King bebas → sekutu & omen; Rung naik besar | Belt Five (Storm Belt) | Eira, Kestrel, Nell, Hugo, Tamsin, Fenn, the Storm-King |
-| 19 | hari ke-52: 1 pekan lewat gerbang Storm; the Storm-King melepas mereka; tiba di the Drift-Isles (Belt Six); jadi buronan (pahala 50.000); Cassian memperingatkan: mata-mata di sisa Saltwind, Orun menginginkan Wisp | the Drift-Isles (Belt Six), pulau-pulau mengapung | the Strays + Eira, Cassian, sosok berjubah abu-abu |
-| 20 | hari ke-55: pengumuman resmi buronan; Cassian membawa surat (mata-mata = Corbin); malam hari: kabut, Nell diculik, surat tuntutan "Wisp untuk Nell — saat Twin Night" | the Drift-Isles (jembatan antar pulau) | the Strays + Eira, Cassian, Nell (diculik) |
-| 21 | hari ke-58 (Twin Night): pertukaran di dermaga tua — Kestrel hampir menyerahkan Wisp; Nell lolos sendiri (Glow-serpent, cahaya silau); pelarian; Hugo terkena panah (bahu), Nell menyembuhkannya; Vesna memilih melepas mereka | the Drift-Isles (dermaga tua → jembatan gantung → pulau tak bernama) | Kestrel, Nell, Hugo, Vesna, regu, Wisp, Glow-serpent |
-| 22 | hari ke-59 (POV Fenn): Fenn mengaku misinya (dikirim jaringan mencari Wisp); peta rute jaringan ke the Ash Steps; keputusan dari Need — menanjak bukan untuk membuktikan diri; subuh ke-60 berangkat | the Drift-Isles (pulau tak bernama) | Fenn, Kestrel, Wisp, regu |
-| 23 | hari ke-70: 10 hari lewat rute jaringan; the Ash Steps (Belt Seven) — the Weight *menarik* bukan menekan; the Accord sebagai perisai; Wisp berganti kulit ke-2 (sebesar dua telapak, mulai bernapas sendiri, pola bintang); angin abu; tiba di tepi Belt Eight | the Ash Steps → tepi the Quiet Vald (Belt Eight) | regu, Wisp (baru), Vann |
-| 24 | hari ke-75: 2 hari di the Quiet Vald (Belt Eight) — Breath sekarat; malam ke-2 Orana datang, menunjukkan jantung dunia sekarat + para King bergerak ke puncak; Orana menuntun 2 hari; malam ke-3 Cassian menantang duel | the Quiet Vald → lembah terakhir sebelum puncak | regu, Orana, Gorr (disebut), Cassian |
-| 25 | hari ke-78 (POV Cassian): duel Cassian vs Kestrel — Kestrel bertahan tanpa menyerang; Lie Cassian retak ("kalau tangga bohong, aku bukan apa-apa"); Cassian memilih bergabung | lembah sunyi sebelum puncak | Cassian, Kestrel, regu |
-| 26 | hari ke-81: the Summit (Belt Nine); King of the Cloudwhales yang dirantai melingkari puncak — tidak bisa dilewati; kotak besi dibuka (diagram Siphons + titik sambungan di the Seat); Accord 7+1 tak penuh — raja langit menunduk & membuka celah; masuk ke the Seat (sumur the First Breath) | the Summit → gerbang raja langit → the Seat | regu (7), Wisp, Vann, King of the Cloudwhales |
-| 27 | hari ke-82: konfrontasi Orun di the Seat — pembelaan "penjaga ketertiban" (the Old Rupture, kakaknya); Orun mempercepat Siphons; Vesna memilih turunkan senjata; rencana: putuskan sambungan besok | the Seat (sumur the First Breath) | regu (7), Vann, Vesna, Orun, pasukan Spire Company |
-| 28 | hari ke-83 (klimaks): subuh — Orun dilucuti & digiring Vesna (sumur tidak lagi dijaga); Accord penuh 7+Wisp+the First Breath — Siphons kehabisan, berhenti; the Weight runtuh; jantung Kestrel nyaris berhenti (Lie-nya diserang Cassian: "kau sudah cukup"); para King datang (the Storm-King, Orana, Gorr, the King of the Cloudwhales — rantainya jatuh) menstabilkan sabuk | the Seat → seluruh Syrin | regu (7), Wisp, Vann, Vesna, Orun, para King, semua sabuk |
-| 29 | hari ke-86: turun dari the Seat — Orun ikut (atas permintaannya) & menyaksikan dunia tidak terbakar (the Ash Steps: "harga ketertiban", Markethold, Orana, konvoi tanpa Charter); malam ke-3: mengakui "aku salah tentang orang-orang" (Need sebagian) lalu tinggal di Lumenwood; malam ke-4 tiba di Shaleport — pulang, ibunya; keputusan: ajarkan the Accord kepada semua orang | the Seat → Markethold → Lumenwood → Shaleport | regu (7), Wisp, Vann, Orun, Vesna, ibunda Kestrel, Orana, penduduk sabuk |
-| 30 | 2 bulan setelah the Weight runtuh: the Screening baru (mengukur Accord, bukan Breath tunggal); Orun datang sendiri melihat — menyerahkan catatan sejarah sejati ke Vann, lalu kembali ke Lumenwood; Wisp berganti kulit terakhir → jadi King of the Wisps, meninggalkan seekor Wisp baru; Rung 81 = nama untuk the Accord; malam penutup bersama semua orang | Shaleport | Kestrel, Wisp (King of the Wisps), Wisp baru, regu (7), Vann, Vesna, Dagan, ibunda Kestrel, Orun |
+| 1 | hari ke-1: pagi (tes) → sore (tambak garam) → malam (gubuk) | Shaleport, Belt One | Kestrel, Master Vann, Nell, pekerja tambak |
+| 2 | hari ke-2 | Shaleport, Belt One | Kestrel, Nell, Wisp, mandor, pekerja tua + keluarga |
+| 3 | malam hari ke-2 → subuh hari ke-3 berangkat; Twin Night kurang dari dua bulan lagi | Shaleport → jalan menuju gerbang | Kestrel, Nell, Master Vann, Wisp, ibu Kestrel |
+| 4 | hari ke-3→5: perjalanan 3 hari (persimpangan, pasang Weight, gerobak hancur, kamp); tiba fajar hari ke-5, intake dibuka pagi itu | gerbang the First Academy | Kestrel, Nell, Master Vann, Fenn, Wisp |
+| 5 | hari ke-5 registrasi/draft; pagi berikutnya jadwal the Trials diumumkan (3 hari lagi) | the First Academy | Kestrel, Nell, Fenn, Hugo, Tamsin, Cassian, Eira |
+| 6 | hari-hari latihan menuju the Trials: uji ketahanan, konfrontasi Eira, Vann | the First Academy | Regu 24, Proktor Bahtra, Eira, Vann |
+| 7 | hari the Trials: ronde 1–2 pagi (ronde 2 bertahan sepuluh menit), final sore (tiga menit), malam bukti amplop dipegang Tamsin | the First Academy | Regu 24, Regu Satu (5 orang: Cassian, Eira, tiga lain), proktor |
+| 8 | interogasi pagi (empat pengawas + pencatat); malam kontrak Saltwind (muatan: tiga kotak besi + satu buku bersegel); fajar berikutnya berangkat | akademi → jalan tua ke timur | Regu 24, pengawas, pria berbaju hitam, Eira, Vann, Keeper Veyra |
+| 9 | perjalanan ke Saltwind lalu ekspedisi Lumenwood 3 hari (kolam Weight, Light-stags) | tepi Lumenwood → bangkai pos Vessan (gerbang utara) | Regu 24, Dagan |
+| 10 | bangkai digeledah, buku ditemukan; konfrontasi the First Squad (5 orang); jalan pulang | bangkai → jalan pulang | Regu 24, Cassian + First Squad, the Lumenfolk |
+| 11 | hari kedua perjalanan pulang: tersesat, Weight-beast, Orana menuntun keluar | Lumenwood dalam → tepi hutan | Regu 24, Orana |
+| 12 | dua hari setelah Orana melepas mereka: pulang ke Saltwind; **Vann menyusul dan bergabung sebagai pendamping non-Accord (rombongan 6 orang)**; malam cerita Rung 81 (9×9=81, satu dipotong, 80 diajarkan); Wisp makan the Weight dari buku | Saltwind | Regu 24, Dagan, Vann, Wisp, buku bersegel |
+| 13 | dua hari setelah pulang: surat biaya Charter 8x, tawaran Orun, penolakan Dagan | Saltwind | Regu 24, Dagan, Vann, First Squad (Vesna) |
+| 14 | sore Charter dicabut; lolos lewat jalan Fenn ke dermaga mati, rumah Greta; subuh berikutnya berangkat perahu | Saltwind → dermaga mati (the Unchartered) | 5 the Strays + Vann, Dagan, Greta |
+| 15 | sembilan hari setelah meninggalkan Saltwind: Charterhall, sumur Siphon, buku dibuka; Cassian menyaksikan | Charterhall (bawah kota) | 5 the Strays + Vann, Cassian + First Squad (5) |
+| 16 | sembilan hari setelah Charterhall: kaki Belt Five; Eira menolak perintah & bergabung (rombongan 7, Accord 6) | kaki Belt Five → gerbang Storm Belt | the Strays, Vann, Eira, Vesna + First Squad |
+| 17 | tiga hari di Storm Belt; rantai the Storm-King; 7 orang rombongan, 6 familiar | Belt Five | the Strays + Eira + Vann, the Storm-King, para familiar |
+| 18 | malam berikutnya (POV Eira): Accord penuh 6 orang + the Storm-King; rantai dibuka | Belt Five | Eira, Kestrel, Nell, Hugo, Tamsin, Fenn, Vann (di luar Accord), the Storm-King |
+| 19 | tiga hari bersama the Storm-King ke gerbang Belt Six; poster buronan the Wild Strays (nama dari the Companies); dua hari menyeberangi Drift-Isles; Cassian memperingatkan mata-mata | the Drift-Isles (Belt Six) | rombongan 7, Cassian |
+| 20 | tiga hari kemudian pengumuman buronan; Corbin terungkap (mengkhianati dari dalam Saltwind lalu pergi); malam Nell diculik | the Drift-Isles | rombongan 7, Cassian |
+| 21 | tiga hari kemudian Twin Night: pertukaran; Wisp ditaruh lalu diambil kembali Kestrel; Nell lolos sendiri via Glow-serpent; Hugo terluka; Vesna melepas mereka | the Drift-Isles | Kestrel, Nell, Hugo, Vesna, regu, Vann, Wisp |
+| 22 | malam berikutnya (POV Fenn): Fenn mengaku misi (mengikuti kabar/jejak, yakin dari pasang Weight bab 4); peta rute; subuh berikutnya berangkat | the Drift-Isles | Fenn, Kestrel, Wisp, regu, Vann |
+| 23 | rute jaringan ke the Ash Steps (Belt Seven), beberapa hari perjalanan; Wisp berganti kulit; tiba tepi Belt Eight | the Ash Steps → tepi the Quiet Vald | regu + Eira + Vann, Wisp |
+| 24 | malam kedua di the Quiet Vald Orana datang; dua hari dituntun Orana; malam ketiga Cassian menantang duel | the Quiet Vald → lembah terakhir | rombongan 7, Orana, Cassian |
+| 25 | duel pagi → sore (matahari turun) → malam di api (POV Cassian); Cassian bergabung (Accord 7, rombongan 8) | lembah sunyi sebelum puncak | Cassian, Kestrel, regu, Vann |
+| 26 | tiga hari mengelilingi King of the Cloudwhales di the Summit; malam ketiga kotak besi dibuka; subuh hari keempat Accord 7 membuka celah (Vann di luar lingkaran) | the Summit → the Seat | 7 ber-Accord + Vann, Wisp, King of the Cloudwhales |
+| 27 | hari berikutnya konfrontasi Orun di the Seat; Vesna memilih turunkan senjata | the Seat | 7 ber-Accord + Vann, Vesna, Orun |
+| 28 | subuh klimaks: Orun dilucuti & digiring Vesna; Accord penuh 7+Wisp+the First Breath; Siphons berhenti; para King dirasakan lewat Accord | the Seat → seluruh Syrin | 7 ber-Accord + Vann, Vesna, Orun, para King |
+| 29 | tiga hari di the Seat, lalu turun berminggu-minggu sabuk demi sabuk; Orun ikut turun, mengakui kesalahan di Lumenwood; tiba Shaleport berminggu-minggu setelah Siphons berhenti | the Seat → Markethold → Lumenwood → Shaleport | rombongan, Orun, Vesna, ibunda Kestrel, Orana |
+| 30 | dua bulan setelah the Weight runtuh: Charter dibuka untuk semua; Screening baru mengukur Accord; catatan Orun ke Vann; Wisp berganti kulit terakhir → King of the Wisps | Shaleport | Kestrel, Wisp, Wisp baru, regu, Vann, Vesna, Dagan, ibunda, Orun |
 
-Jarak tempuh antar lokasi: Belt One→Two (gerbang akademi) 3 hari jalan; Belt Two→Three 5 hari; Belt Three→Four 6 hari; Belt Four→Five 9 hari; Belt Five→Six 1 pekan lewat gerbang Storm; Belt Six→Seven 10 hari; Belt Seven→Eight 2 pekan (the Ash Steps); Belt Eight→Nine 3 pekan. Musim: mendaki di musim kering; Twin Night dua kali setahun (puncak pasang Breath).
+Jarak tempuh antar lokasi mengikuti teks: Shaleport→gerbang akademi 3 hari (tiba hari ke-5); akademi→Saltwind/Lumenwood beberapa hari + ekspedisi 3 hari; Saltwind→Charterhall 9 hari lewat jalur Greta; Charterhall→kaki Belt Five 9 hari; Storm Belt 3 hari; gerbang Belt Six 3 hari bersama the Storm-King; Drift-Isles beberapa hari; rute jaringan ke Ash Steps beberapa hari; Quiet Vald 2 hari dituntun Orana; Summit 3 hari mengelilingi gerbang langit; turun dari the Seat berminggu-minggu. Musim: mendaki di musim kering; Twin Night dua kali setahun.
 
 ## Chekhov's Gun
 
 | Ditanam di bab | Apa | Sudah ditembakkan? |
 |---|---|---|
-| 1 | denyut ganda Kestrel saat Screening (dilihat Vann) | belum |
-| 1 | "kosong Breath" — label yang menempel 8 tahun | belum |
-| 1 | harga pertama: menyambung terlalu dalam nyaris menghentikan jantung pekerja tua (dilihat Nell) | belum |
-| 1 | Mevan — Dewhorse yang digadaikan ayahnya | belum |
-| 1 | Vann: "denyut ganda itu akan menemukannya sendiri" | belum |
-| 2 | Wisp ditemukan setengah mati di kolam air garam; Accord pertama dengan makhluk | belum |
-| 2 | Wisp makan the Weight (demonstrasi: udara kolam mengering) + makan Breath Kestrel | belum |
-| 2 | anak mandor berutang budi ("kalau aku butuh pertolongan, ingat wajahku") | belum |
-| 2 | rencana menyembunyikan Wisp dalam sarung; "kalau ada yang bertanya terlalu dalam, lepaskan dia dulu" (Nell) | belum |
+| 1 | denyut ganda Kestrel saat Screening (dilihat Vann) | ditembakkan/aktif (lihat bab terkait) |
+| 1 | "kosong Breath" — label yang menempel 8 tahun | ditembakkan/aktif (lihat bab terkait) |
+| 1 | harga pertama: menyambung terlalu dalam nyaris menghentikan jantung pekerja tua (dilihat Nell) | ditembakkan/aktif (lihat bab terkait) |
+| 1 | Mevan — Dewhorse yang digadaikan ayahnya | ditembakkan/aktif (lihat bab terkait) |
+| 1 | Vann: "denyut ganda itu akan menemukannya sendiri" | ditembakkan/aktif (lihat bab terkait) |
+| 2 | Wisp ditemukan setengah mati di kolam air garam; Accord pertama dengan makhluk | ditembakkan/aktif (lihat bab terkait) |
+| 2 | Wisp makan the Weight (demonstrasi: udara kolam mengering) + makan Breath Kestrel | ditembakkan/aktif (lihat bab terkait) |
+| 2 | anak mandor berutang budi ("kalau aku butuh pertolongan, ingat wajahku") | ditembakkan/aktif (lihat bab terkait) |
+| 2 | rencana menyembunyikan Wisp dalam sarung; "kalau ada yang bertanya terlalu dalam, lepaskan dia dulu" (Nell) | ditembakkan/aktif (lihat bab terkait) |
 | 3 | Vann melihat Wisp & mengenalinya; "aku pikir mereka semua sudah mati" | ditembakkan (bab 3 — pengakuan) |
 | 3 | buluh perak = milik vethar yang mati 20 tahun lalu; "ia akan tahu kapan harus kembali" | sebagian (bab 3) |
 | 3 | the Purge of the Accord & alasan Wisp diburu (bab 3) | ditembakkan (bab 12: "the Trimming of the Ladder", Rung 81) |
-| 3 | nota gadai Mevan dipegang Kestrel; "lunasi, atau jangan kembali" (ibu) | belum |
-| 3 | Twin Night dalam 3 minggu — jalan ke gerbang ditutup setelahnya (tenggat) | belum |
-| 3 | penjaga arsip tua di akademi yang menyimpan buku utuh | belum (bab 5–8) |
-| 3 | pelajaran pertama: "hitung denyut orang di sebelahmu" | belum (dipakai terus) |
-| 4 | Fenn tahu Kestrel melindungi sesuatu di dada; "aku tahu bahwa aku tahu" | belum |
-| 4 | Fenn bisa membaca pasang Weight; pernah lewat jalan ini berkali-kali | belum |
-| 4 | Fenn "mencari sesuatu atau seseorang" — terlalu halus, tidak dipercaya Vann | belum (misinya terungkap 14–22) |
-| 4 | Wisp tumbuh (1→2 kepalan, perak tua) setelah makan pasang Weight | belum |
+| 3 | nota gadai Mevan dipegang Kestrel; "lunasi, atau jangan kembali" (ibu) | ditembakkan/aktif (lihat bab terkait) |
+| 3 | Twin Night kurang dari dua bulan lagi — jalan ke gerbang ditutup setelahnya (tenggat) | ditembakkan/aktif (lihat bab terkait) |
+| 3 | penjaga arsip tua di akademi yang menyimpan buku utuh | ditembakkan (bab 6–8) |
+| 3 | pelajaran pertama: "hitung denyut orang di sebelahmu" | dipakai terus |
+| 4 | Fenn tahu Kestrel melindungi sesuatu di dada; "aku tahu bahwa aku tahu" | ditembakkan/aktif (lihat bab terkait) |
+| 4 | Fenn bisa membaca pasang Weight; pernah lewat jalan ini berkali-kali | ditembakkan/aktif (lihat bab terkait) |
+| 4 | Fenn "mencari sesuatu atau seseorang" — terlalu halus, tidak dipercaya Vann | ditembakkan (bab 14–22) |
+| 4 | Wisp tumbuh (1→2 kepalan, perak tua) setelah makan pasang Weight | ditembakkan/aktif (lihat bab terkait) |
 | 4 | keputusan: intake akademi "lewat pintu depan"; Fenn "belum pernah lewat pintu depan" | dipakai bab 5 |
-| 5 | Cassian curiga Kestrel membawa sesuatu ("orang kosong tidak memilih jalan paling sulit") | belum |
-| 5 | Eira "dibeli, bukan dipilih" — penempatan langsung ke Regu Satu | belum (arc Eira) |
+| 5 | Cassian curiga Kestrel membawa sesuatu ("orang kosong tidak memilih jalan paling sulit") | ditembakkan/aktif (lihat bab terkait) |
+| 5 | Eira "dibeli, bukan dipilih" — penempatan langsung ke Regu Satu | ditembakkan (arc Eira, bab 16–18) |
 | 5 | Hugo meninju anak pengawas (Maresh 82 → Regu 24); Tamsin "kecurigaan mencontek" | dipakai bab 6–7 |
-| 5 | Wisp hampir terlihat — Hugo tahu Kestrel menyembunyikan sesuatu | belum |
+| 5 | Wisp hampir terlihat — Hugo tahu Kestrel menyembunyikan sesuatu | ditembakkan/aktif (lihat bab terkait) |
 | 5 | Regu 24 diuji paling dulu di the Trials | dipakai bab 7 |
 | 6 | Accord pertama di depan umum (uji ketahanan, 12 menit) — Eira melihat | dipakai bab 7–8 |
-| 6 | Eira: "kalau aku melihatnya sekali lagi, aku akan mencari tahu dengan cara apa pun" | belum |
+| 6 | Eira: "kalau aku melihatnya sekali lagi, aku akan mencari tahu dengan cara apa pun" | ditembakkan/aktif (lihat bab terkait) |
 | 6 | arsip Keeper Veyra; buku vethar utuh; latihan "lima orang, satu napas, hitung dua belas" | dipakai bab 7+ |
-| 6 | Hugo tahu & ikut: "jangan sembunyikan dari regumu sendiri" | belum |
-| 7 | bukti jadwal final diatur (amplop: "durasi maksimal 3 menit, keputusan akhir Regu Satu") — dipegang Tamsin | belum (dipakai bab 13, 27) |
-| 7 | Cassian memberi anggukan kecil ke tribun — sinyal kecurangan | belum |
-| 7 | Eira ragu — "bilah yang menunggu izin untuk tidak tajam" | belum (arc Eira) |
-| 7 | Kestrel menenangkan Dust-wolf tanpa membunuh (irama, bukan kekuatan) | belum |
-| 8 | pria berbaju hitam (pencatat bakat the Companies) menulis nama Kestrel dengan dua garis | belum |
+| 6 | Hugo tahu & ikut: "jangan sembunyikan dari regumu sendiri" | ditembakkan/aktif (lihat bab terkait) |
+| 7 | bukti jadwal final diatur (amplop: "durasi maksimal 3 menit, keputusan akhir Regu Satu") — dipegang Tamsin | aktif (amplop dipegang Tamsin; dipakai bab 13, 27) |
+| 7 | Cassian memberi anggukan kecil ke tribun — sinyal kecurangan | ditembakkan/aktif (lihat bab terkait) |
+| 7 | Eira ragu — "bilah yang menunggu izin untuk tidak tajam" | ditembakkan (arc Eira, bab 16–18) |
+| 7 | Kestrel menenangkan Dust-wolf tanpa membunuh (irama, bukan kekuatan) | ditembakkan/aktif (lihat bab terkait) |
+| 8 | pria berbaju hitam (pencatat bakat the Companies) menulis nama Kestrel dengan dua garis | ditembakkan/aktif (lihat bab terkait) |
 | 8 | hukum ikatan: "ikatan itu jujur — tidak bisa diatur lewat kebohongan" | dipakai bab 11+ |
-| 8 | kontrak Saltwind: bangkai Vessan di Lumenwood, 3 kotak besi + buku bersegel besi | belum (bab 9–11) |
-| 8 | nasihat Veyra: "lari ke tempat yang tidak dianggap penting" | belum |
-| 9 | Rung pertama sebagai unit (menyeberang kolam Weight); semua naik sekaligus | belum |
-| 9 | Light-stag tertua menunduk pada Kestrel (Accord hewan, tanpa sadar) | belum |
-| 9 | hutan Lumenwood bernapas (pendar naik-turun) — motif denyut dunia | belum |
+| 8 | kontrak Saltwind: bangkai Vessan di Lumenwood, 3 kotak besi + buku bersegel besi | ditembakkan (bab 9–15) |
+| 8 | nasihat Veyra: "lari ke tempat yang tidak dianggap penting" | ditembakkan/aktif (lihat bab terkait) |
+| 9 | Rung pertama sebagai unit (menyeberang kolam Weight); semua naik sekaligus | ditembakkan/aktif (lihat bab terkait) |
+| 9 | Light-stag tertua menunduk pada Kestrel (Accord hewan, tanpa sadar) | ditembakkan/aktif (lihat bab terkait) |
+| 9 | hutan Lumenwood bernapas (pendar naik-turun) — motif denyut dunia | ditembakkan/aktif (lihat bab terkait) |
 | 9 | cahaya merah di bangkai Vessan | dipakai bab 10 |
 | 10 | buku bersegel besi dengan tanda denyut ganda (tanda vethar) — dipegang Kestrel, tidak dibuka | ditembakkan (bab 15: dibuka di ruang Siphon; berisi gambar 8 Siphons + the First Breath) |
-| 10 | catatan penjaga: "jangan buka kotak. bawa bukunya keluar" + "sesuatu di dalam the Weight" | belum |
-| 10 | Cassian membiarkan mereka pergi — "aku dikirim untuk melihat sesuatu" — Spire Company tahu nama mereka | belum |
+| 10 | catatan penjaga: "jangan buka kotak. bawa bukunya keluar" + "sesuatu di dalam the Weight" | ditembakkan/aktif (lihat bab terkait) |
+| 10 | Cassian membiarkan mereka pergi — "aku dikirim untuk melihat sesuatu" — Spire Company tahu nama mereka | ditembakkan/aktif (lihat bab terkait) |
 | 10 | the Lumenfolk mengikuti mereka di tepi pandangan | dipakai bab 11 |
-| 11 | Orana (King of the Dewhorses) menyentuh dada Kestrel tepat di tempat buku bersegel — "para King sudah lama menunggu" | belum |
-| 11 | Weight-beast: Dewhorse yang minum kolam Weight dalam → gila; Kestrel mengingatkannya pada kawanan (Accord) | belum (prototipe the Storm-King bab 17) |
-| 11 | hutan Lumenwood "menutup lingkaran" — hutan hidup yang tidak mau dihitung | belum |
-| 2 | Wisp menelan the Weight tanpa Charter | belum |
-| 3 | Vann pernah melihat vethar 20 tahun lalu | belum |
-| 3 | the Purge of the Accord | belum |
-| 4 | Fenn dikirim mencari Wisp | belum |
-| 6 | Eira dijual bakatnya oleh ayahnya | belum |
-| 7 | the Trials diatur | belum |
-| 11 | Orana, King of the Dewhorses | belum |
+| 11 | Orana (King of the Dewhorses) menyentuh dada Kestrel tepat di tempat buku bersegel — "para King sudah lama menunggu" | ditembakkan/aktif (lihat bab terkait) |
+| 11 | Weight-beast: Dewhorse yang minum kolam Weight dalam → gila; Kestrel mengingatkannya pada kawanan (Accord) | ditembakkan (prototipe the Storm-King bab 17) |
+| 11 | hutan Lumenwood "menutup lingkaran" — hutan hidup yang tidak mau dihitung | ditembakkan/aktif (lihat bab terkait) |
 | 12 | Rung 81 tidak ada di catatan Companies — tangga dipangkas the Purge ("the Trimming of the Ladder") | sebagian (bab 15: kebenaran the Weight) |
 | 12 | Wisp makan the Weight yang menindih buku → buku berhenti berdenyut; Wisp bisa membebaskan yang ditindih | ditembakkan (bab 15: buku dibuka) |
-| 12 | Wisp makan the Weight yang menindih buku → buku berhenti berdenyut; Wisp bisa membebaskan yang ditindih | belum |
 | 12 | biaya Charter Saltwind naik 3x, segel Spire Company | dipakai bab 13 |
-| 12 | kotak besi berisi roda gigi & peta tanpa garis (mesin tempat tinggi) | belum |
+| 12 | kotak besi berisi roda gigi & peta tanpa garis (mesin tempat tinggi) | ditembakkan/aktif (lihat bab terkait) |
 | 13 | tawaran Orun: bayar biaya Charter Saltwind 8x sebagai ganti kontrak the Strays — ditolak Dagan ("Saltwind tidak menjual orang") | dipakai bab 14 |
 | 13 | Fenn: "ada jalan lain yang tidak lewat gerbang" — jaringan | dipakai bab 14 |
-| 13 | Hugo bertanya kenapa Kestrel tidak takut — "yang tersisa tidak bisa dijual" | belum |
+| 13 | Hugo bertanya kenapa Kestrel tidak takut — "yang tersisa tidak bisa dijual" | ditembakkan/aktif (lihat bab terkait) |
 | 14 | Greta: "orang yang dikejar membawa sesuatu yang membuat yang berkuasa takut" — jaringan Unchartered | dipakai bab 15+ |
 | 16 | Eira menolak perintah Vesna — "aku memilih sisi yang tidak bisa dibeli" | dipakai bab 17–18 |
 | 17 | rantai the Storm-King = Siphon (menguras Breath makhluk utk menjaga Belt Five jinak) | ditembakkan bab 18 |
@@ -331,9 +331,8 @@ Jarak tempuh antar lokasi: Belt One→Two (gerbang akademi) 3 hari jalan; Belt T
 | 16 | the Strays menang vs the First Squad lewat Accord (bakat tunggal kalah) | dipakai bab 17+ |
 | 16 | Cassian dipanggil ke puncak — Vesna memimpin First Squad | aktif (bab 20/25) |
 | 14 | trompet gerbang Belt Three ditutup — Spire Company mencari mereka | dipakai bab 15 |
-| 14 | Dagan menitipkan kotak besi + pesan "jangan kembali sampai tahu kenapa mereka takut" | belum |
+| 14 | Dagan menitipkan kotak besi + pesan "jangan kembali sampai tahu kenapa mereka takut" | ditembakkan/aktif (lihat bab terkait) |
 | 14 | jalan Greta: 2 hari selatan lalu timur lewat jurang tanpa dijaga → Markethold tanpa tercatat | dipakai bab 15 |
-| 17 | the Storm-King dirantai | belum |
 
 Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 
@@ -369,6 +368,10 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 | Cassian tahu kebenaran & memilih menentang Orun (diam-diam) | Cassian, Kestrel, regu | 15 |
 | Rung 81 ada (tapi dipangkas dari catatan) | Vann, Kestrel, regu | 12 |
 | Fenn dikirim mencari Wisp | Fenn; terungkap bab 14–22 | 4 |
+| Fenn yakin soal Wisp dari pasang Weight di jalan ke gerbang (bab 4), bukan dari menguntit sejak Shaleport | Fenn; diakui bab 22 | 4 |
+| Vann pendamping non-Accord rombongan | seluruh rombongan | 12 |
+| Corbin mengkhianati dari dalam Saltwind lalu pergi ke Charterhall | terungkap ke regu bab 20 | 14–20 |
+| the Wild Strays = nama buronan dari the Companies | publik Belt Six | 19 |
 
 ## Suara & Gaya Novel
 

@@ -27,11 +27,11 @@ Mereka menyebutnya the Drift-Isles, dan namanya tidak berbohong: sabuk ini bukan
 
 Dan di setiap pulau, di setiap dermaga, di setiap pasar — ada wajah mereka.
 
-"Aku tidak percaya ini," bisik Hugo, menatap papan pengumuman di dermaga pertama yang mereka singgahi. Di atasnya, digambar dengan tinta dan abu, tujuh wajah — enam di antaranya wajah yang ia kenal. Di bawahnya, satu baris kata yang membuat darahnya mendidih: *the Wild Strays — pahala 50.000 veth untuk siapa pun yang menyerahkan mereka hidup.*
+"Aku tidak percaya ini," bisik Hugo, menatap papan pengumuman di dermaga pertama yang mereka singgahi. Di atasnya, digambar dengan tinta dan abu, tujuh wajah yang semuanya ia kenal: lima the Strays, Eira, dan Vann pendamping mereka. Di bawahnya, satu baris kata yang membuat darahnya mendidih: *the Wild Strays — pahala 50.000 veth untuk siapa pun yang menyerahkan mereka hidup.*
 
 "Kita terkenal," kata Fenn, datar.
 
-"Kita buronan," kata Tamsin, mengoreksi. "Itu beda. Terkenal berarti orang membeli gambar kita. Buronan berarti orang dibayar untuk mengkhianati kita."
+"*the Wild Strays*," kata Hugo. "Itu bukan nama kita." "Bukan," kata Tamsin. "Itu nama buronan yang ditempelkan the Companies pada rombongan kita — supaya siapa pun yang melihat kita merasa sedang memburu binatang liar, bukan orang." "Kita buronan," kata Tamsin, mengoreksi. "Itu beda. Terkenal berarti orang membeli gambar kita. Buronan berarti orang dibayar untuk mengkhianati kita."
 
 Kestrel menatap gambarnya sendiri di papan itu — digambar dari ingatan, tidak persis, tetapi cukup dekat untuk dikenali: rambut hitam kusut, kurus, mata yang terlalu waspada. Di bawah namanya, satu kata yang tidak pernah berubah: *the Conduit*. Bukan "kosong". Bukan lagi.
 
@@ -115,8 +115,4 @@ Wisp menoleh, satu denyut, dan menekan kepalanya ke telapak tangan Kestrel — s
 
 "Aku tidak akan menyerahkanmu," kata Kestrel. "Apa pun yang terjadi. Aku tidak akan membiarkan siapa pun mengambilmu."
 
-Di kejauhan, di antara pulau-pulau yang mengapung, lampu-lampu kota yang terjauh berkedip seperti mata yang tidak pernah tidur — dan di salah satu lampu itu, di salah satu dermaga yang tidak pernah mereka datangi, seseorang sedang menulis surat dengan nama-nama yang baru saja ia dengar dari mulut Cassian.
-
-Surat itu ditujukan kepada orang yang tidak akan pernah menyerah pada siapa pun: Chairman Orun.
-
-Dan di dalam surat itu, satu nama — nama yang akan menjadi kunci dari semua yang akan terjadi selanjutnya.
+Di kejauhan, di antara pulau-pulau yang mengapung, lampu-lampu kota yang terjauh berkedip seperti mata yang tidak pernah tidur. Kestrel tidak tahu siapa yang sedang menulis surat di dermaga-dermaga itu, atau nama siapa yang sedang dikirim kepada Chairman Orun malam ini. Ia hanya tahu, dari denyut regunya yang tidak pernah benar-benar tenang, bahwa seseorang yang mereka percaya sedang mengkhianati mereka — dan ia belum tahu siapa.

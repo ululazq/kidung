@@ -49,7 +49,7 @@ Kestrel berdiri di tepi sumur itu, menatap denyut yang naik dari kedalaman, dan 
 
 "Selama ini aku berpikir the Weight adalah hukum dunia," katanya, pelan. "Seperti gravitasi. Seperti air yang mengalir ke bawah. Aku berpikir makin dalam kau turun, makin berat — karena memang begitu. Tapi bukan begitu. Ada yang menariknya." Ia menatap sumur itu. "Ada yang sedang bernapas untuk kita semua — dan mereka memompa napas itu keluar dari bawah, ke atas, ke puncak the Spire."
 
-"Kestrel." Suara Vann — tidak, suara itu bukan Vann. Suara itu datang dari pintu: datar, tenang, dan dikenalnya.
+Di belakang Kestrel, Vann — pendamping mereka sejak Saltwind, yang tidak pernah ikut bernapas dalam the Accord — menahan napasnya sendiri. "Kestrel." Suara itu bukan suara Vann. Suara itu datang dari pintu: datar, tenang, dan dikenalnya.
 
 Cassian berdiri di ambang pintu, seragam hitam-peraknya tidak tergores, dan di belakangnya, the First Squad membentuk setengah lingkaran di mulut terowongan. Ia menatap sumur itu — lalu menatap Kestrel — lalu menatap sumur itu lagi, dan untuk sesaat, di wajah yang selalu tenang itu, ada sesuatu yang retak.
 
@@ -73,7 +73,7 @@ Kestrel menatapnya. "Kau ingin aku membuka buku yang enam puluh orang mati menja
 
 Mereka berdiri berhadapan di tepi sumur itu — dua orang yang sama-sama dibentuk oleh sistem yang sama, satu diukur dan dibuang, satu diukur dan dipilih. Kestrel menatap mata pucat itu, mencari kebohongan, dan tidak menemukannya.
 
-Ia mengeluarkan buku itu dari dadanya. Lilin merahnya utuh — dua puluh tahun, tidak pernah dibuka. Wisp menggeliat di sarungnya, lapar, dan Kestrel merasakan denyut buku itu menyamakan irama dengan denyut sumur di belakangnya.
+Ia mengeluarkan buku itu dari dadanya. Lilin merahnya utuh — empat puluh tahun, tidak pernah dibuka. Wisp menggeliat di sarungnya, lapar, dan Kestrel merasakan denyut buku itu menyamakan irama dengan denyut sumur di belakangnya.
 
 "Ia berdenyut bersama pompa itu," bisik Kestrel. "Buku ini dan sumur ini — mereka bernapas dengan irama yang sama."
 
@@ -115,7 +115,7 @@ Keheningan di ruangan itu sangat panjang. Di tepi sumur, denyut itu terus naik �
 
 "Tidak." Kestrel menatapnya. "Karena kau tidak perlu diyakinkan. Kau hanya perlu memilih."
 
-Di belakang Cassian, the First Squad berdiri seperti patung — menunggu perintah, menunggu keputusan. Di tepi sumur, enam orang tanpa Charter berdiri menghadap lima orang berseragam. Dan di antara mereka, denyut pompa itu terus berdetak — satu-dua, satu-dua — seperti jantung dunia yang sedang menunggu untuk berhenti.
+Di belakang Cassian, the First Squad berdiri seperti patung — menunggu perintah, menunggu keputusan. Di tepi sumur, enam orang tanpa Charter — lima the Strays dan Vann — berdiri menghadap lima orang berseragam the First Squad. Dan di antara mereka, denyut pompa itu terus berdetak — satu-dua, satu-dua — seperti jantung dunia yang sedang menunggu untuk berhenti.
 
 Cassian menatap buku itu. Lalu menatap Kestrel. Lalu menatap sumur itu, tempat denyut yang sama dengan denyut di dadanya terus naik dari kedalaman.
 
@@ -129,7 +129,7 @@ Ia mengeluarkan pedangnya.
 
 Hugo melangkah maju. Nell menggenggam tasnya. Fenn bergeser ke bayangan. Tapi Cassian tidak menyerang — ia menurunkan pedangnya, menancapkannya ke lantai di antara mereka, dan melepaskan gagangnya.
 
-"Aku tidak akan membawanya ke Orun," katanya. "Dan aku tidak akan membiarkan siapa pun di reguku membawanya." Ia menatap anak buahnya — perempuan berambut pendek, lelaki dengan bekas luka di alis — dan untuk pertama kalinya, suaranya tidak seperti suara pemimpin the First Squad: "Kalian tidak melihat apa-apa di ruangan ini. Kalian tidak akan menyebutkan ruangan ini kepada siapa pun. Kalau Orun bertanya, kita kehilangan jejak mereka di Markethold. Kalau ada yang bertanya kenapa, katakan aku yang memutuskan."
+"Aku tidak akan membawanya ke Orun," katanya. "Dan aku tidak akan membiarkan siapa pun di reguku membawanya." Ia menatap anak buahnya — perempuan berambut pendek dengan bekas luka di alis, lelaki berahang keras di sampingnya — dan untuk pertama kalinya, suaranya tidak seperti suara pemimpin the First Squad: "Kalian tidak melihat apa-apa di ruangan ini. Kalian tidak akan menyebutkan ruangan ini kepada siapa pun. Kalau Orun bertanya, kita kehilangan jejak mereka di Markethold. Kalau ada yang bertanya kenapa, katakan aku yang memutuskan."
 
 "Cassian—" kata perempuan berambut pendek itu.
 

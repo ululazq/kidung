@@ -46,8 +46,8 @@ Breath adalah energi dunia; kekuatan diukur dari Rungs (1–81), naik dengan ber
 ## Arc
 
 - **Babak I — Akademi (bab 1–8)**: Screening ulangan, denyut ganda, Wisp, pembentukan the Strays, the Trials yang diatur, keputusan jadi profesional.
-- **Babak II — Profesional (bab 9–22)**: kontrak Saltwind, perang antar-Vessani, Orana, kebenaran the Weight buatan, the Storm-King, Nell disandera — titik terendah.
-- **Babak III — Puncak (bab 23–30)**: pendakian terakhir, duel Cassian, konfrontasi Orun, pembongkaran Siphons, the 81st Rung, dan Charter yang dibuka.
+- **Babak II — Profesional (bab 9–22)**: kontrak Saltwind, perang antar-Vessan, Orana, kebenaran the Weight buatan, the Storm-King, Nell disandera — titik terendah.
+- **Babak III — Puncak (bab 23–30)**: pendakian terakhir, duel Cassian, konfrontasi Orun, pembongkaran Siphons, the 81st Rung, dan Charter yang dibuka untuk semua orang — siapa pun boleh tinggal dan menanjak tanpa izin perusahaan mana pun.
 
 ## File
 

@@ -15,7 +15,7 @@ Kestrel — yang dinyatakan "kosong Breath" oleh the Screening — ingin menaiki
 | Titik tengah | 15 | kebenaran: the Weight buatan — sifon the First Breath |
 | Titik terendah | 21 | regu tercerai; Nell disandera; Saltwind bubar |
 | Klimaks | 28 | membongkar Siphons; Rung 81; the Accord melawan sistem |
-| Resolusi | 29–30 | the Weight turun; Charter dibuka; the Strays jadi fondasi tatanan baru |
+| Resolusi | 29–30 | the Weight turun; turun berminggu-minggu; Charter dibuka untuk semua (bab 30); the Strays jadi fondasi tatanan baru |
 
 ## Arc protagonis (Kestrel)
 
@@ -72,7 +72,7 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 9 | Kestrel | 3 (GCD, GCD, RDD) | regu baru profesional → ekspedisi pertama, Rung naik sebagai unit pertama kalinya | selesai |
 | 10 | Kestrel | 3 (GCD, RDD, GCD) | Cassian dari bintang akademi → pemimpin the First Squad; rivalitas terbarukan | selesai |
 | 11 | Kestrel | 3 (GCD, GCD, RDD) | terjebak di Lumenwood dalam → Orana (King of the Dewhorses) menyelamatkan; Accord menjangkau makhluk liar | selesai |
-| 12 | Kestrel | 2 (RDD, GCD) | Vann menceritakan the Purge & Rung 81 yang hilang → Kestrel tahu tangga itu dipangkas | selesai |
+| 12 | Kestrel | 2 (RDD, GCD) | Vann bergabung sebagai pendamping non-Accord; menceritakan the Purge & Rung 81 yang hilang (9×9=81, satu dipotong, 80 diajarkan) → Kestrel tahu tangga itu dipangkas | selesai |
 | 13 | Kestrel | 3 (GCD, GCD, RDD) | Tamsin menemukan Saltwind dijerat biaya Charter → tawaran Orun: beli kontrak the Strays | selesai |
 | 14 | Kestrel | 3 (GCD, GCD, RDD) | the Strays menolak → Charter Saltwind dicabut; jadi the Unchartered semalam; Fenn memperkenalkan jaringannya | selesai |
 | 15 | Kestrel | 3 (GCD, GCD, RDD) | titik tengah: di Charterhall, kebenaran — the Weight buatan, sifon the First Breath; Cassian menyaksikan | selesai |
@@ -85,7 +85,7 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 22 | Fenn | 2 (RDD, GCD) | Fenn mengaku misinya; jaringan menyediakan rute; keputusan dari Need: menanjak bukan untuk membuktikan | selesai |
 | 23 | Kestrel | 3 (GCD, GCD, RDD) | Belt Seven, the Ash Steps; the Weight paling kejam; Wisp berganti kulit lagi | selesai |
 | 24 | Kestrel | 3 (GCD, RDD, GCD) | Belt Eight; Orana menuntun mereka; rahasia para King — the First Breath sekarat | selesai |
-| 25 | Cassian | 3 (GCD, GCD, RDD) | duel Cassian vs Kestrel; Lie Cassian retak — "kalau tangga bohong, aku bukan apa-apa" | selesai |
+| 25 | Cassian | 3 (GCD, GCD, RDD) | duel Cassian vs Kestrel dari pagi sampai sore, malam di api; Lie Cassian retak — "kalau tangga bohong, aku bukan apa-apa"; Cassian bergabung (Accord 7) | selesai |
 | 26 | Kestrel | 3 (GCD, GCD, RDD) | Belt Nine, the Summit; gerbang terakhir: King of the Cloudwhales yang dirantai | selesai |
 | 27 | Kestrel | 2 (GCD, RDD) | konfrontasi Orun; pembelaan "penjaga ketertiban"; Eira & Nell memilih posisi | selesai |
 | 28 | Kestrel | 3 (GCD, GCD, GCD) | klimaks: subuh — Orun dilucuti & digiring Vesna; Siphons dibongkar lewat the Accord — seluruh regu + para King sebagai satu denyut; jantung Kestrel nyaris berhenti; Cassian menebus | selesai |

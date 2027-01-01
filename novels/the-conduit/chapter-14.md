@@ -31,7 +31,7 @@ Dagan berjalan melewati mereka tanpa bicara, membawa kotak besi yang paling besa
 
 "Ayah—" kata Tamsin.
 
-"Aku sudah tua untuk membawa rahasia." Dagan menatap Kestrel. "Dan aku sudah tahu sejak pertama kali aku melihatmu bahwa kau bukan orang yang berhenti di gerbang yang tertutup. Bawa kotak ini. Bawa buku itu. Bawa regumu. Dan jangan kembali ke sini sampai kau tahu kenapa mereka takut."
+"Aku sudah tua untuk membawa rahasia." Dagan menatap Kestrel. "Dan aku sudah melihat cukup banyak untuk tahu bahwa kau bukan orang yang berhenti di gerbang yang tertutup. Bawa kotak ini. Bawa buku itu. Bawa regumu. Dan jangan kembali ke sini sampai kau tahu kenapa mereka takut."
 
 Kestrel menatap kotak itu. Besar, berat, berisi sesuatu yang tidak bisa ia sebutkan harganya — dan di belakangnya, di belakang Dagan, kamp itu mulai dibongkar oleh orang-orang berseragam abu-abu.
 
@@ -45,7 +45,7 @@ Semua orang menoleh. Fenn berdiri di tepi kamp, Sky Serpent-nya melingkar di bah
 
 ---
 
-Mereka pergi dari Saltwind sebelum jam itu habis — enam orang, satu kotak besi, satu buku, dan satu kelompok *familiars* yang berjalan di samping mereka seperti bayangan yang setia. Dagan berdiri di gerbang sampai mereka hilang di balik bukit, dan Kestrel tidak menoleh ke belakang — karena ia tahu, kalau ia menoleh, ia tidak akan bisa berhenti berjalan.
+Mereka pergi dari Saltwind sebelum jam itu habis — enam orang: lima the Strays dan Vann, pendamping non-Accord mereka — satu kotak besi, satu buku, dan para *familiar* yang berjalan di samping pemiliknya masing-masing seperti bayangan yang setia. Dagan berdiri di gerbang sampai mereka hilang di balik bukit, dan Kestrel tidak menoleh ke belakang — karena ia tahu, kalau ia menoleh, ia tidak akan bisa berhenti berjalan.
 
 Fenn membawa mereka bukan ke timur, ke arah Markethold dan gerbang resmi Belt Three — tetapi ke barat, ke arah pantai, ke arah dermaga-dermaga yang sudah lama mati. Jalannya sempit, berbatu, dan ditumbuhi semak yang menutupi jejak, dan dua kali Fenn berhenti, mencium udara, lalu mengubah arah tanpa penjelasan.
 
@@ -67,7 +67,7 @@ Fenn berhenti. Mereka berdiri di tepi tebing, di bawah mereka dermaga-dermaga ma
 
 Greta tidak bertanya siapa mereka.
 
-Perempuan tua itu duduk di balik perahu yang terbalik, di antara jaring-jaring yang mengering, dan ketika mereka mendekat, ia hanya menatap mereka satu per satu — lalu menatap kotak besi itu, lalu menatap Kestrel, dan mengangguk seperti orang yang sudah menunggu sesuatu yang ia tahu akan datang.
+Perempuan tua itu duduk di balik perahu yang terbalik, di antara jaring-jaring yang mengering, dan ketika mereka mendekat, ia hanya menatap mereka satu per satu — lalu menatap kotak besi itu, lalu menatap Kestrel, dan mengangguk pelan, seperti orang yang menimbang apakah mereka layak ditolong.
 
 "Enam orang dengan satu kotak," katanya, suaranya seperti kerikil. "Tidak ada yang membawa kotak ke sini kecuali ia tidak punya tempat lain untuk membawanya. Masuk."
 
@@ -123,7 +123,7 @@ Ia mengulurkan tangan — kasar, kapalan, hangat. Kestrel menggenggamnya.
 
 Mereka naik ke perahu itu, Fenn mengambil dayung, dan Saltwind — kamp yang pernah menjadi rumah bagi lima belas keluarga — tertinggal di belakang mereka, semakin kecil, sampai hanya tersisa garis pantai dan asap dari gudang yang sedang dibongkar.
 
-Kestrel duduk di haluan, kotak besi di sampingnya, buku di dadanya, dan Wisp di sarungnya. Di belakangnya, enam orang yang tidak punya nama lagi — the Unchartered, the Strays, anak-anak kosong — sedang menunggu arah yang tidak bisa ia berikan.
+Kestrel duduk di haluan, kotak besi di sampingnya, buku di dadanya, dan Wisp di sarungnya. Di belakangnya, lima orang lain yang tidak punya nama lagi — the Strays dan Vann pendamping mereka — sedang menunggu arah yang tidak bisa ia berikan.
 
 Ia menatap kabut di depan. Di suatu tempat di balik kabut itu, ada Markethold. Dan di balik Markethold, ada sesuatu yang lebih besar — sesuatu yang membuat Spire Company menaikkan biaya Charter kamp garam kecil sampai delapan kali lipat, hanya karena sebuah buku.
 
@@ -139,7 +139,7 @@ Fenn menatapnya. "Sampai ke tempat yang tidak punya nama."
 
 "Alasan." Fenn menatapnya. "Karena begitu kau masuk ke Markethold tanpa Charter, setiap gerbang di belakangmu akan ditutup. Kalau kau salah, tidak ada jalan mundur."
 
-Kestrel menatap kabut itu. Di dadanya, buku itu berdenyut — satu, dua — dan Wisp menjawab, dan untuk sesaat, di dalam perahu yang tidak punya nama, enam orang itu bernapas dalam satu irama tanpa ada yang menyadarinya.
+Kestrel menatap kabut itu. Di dadanya, buku itu berdenyut — satu, dua — dan Wisp menjawab, dan untuk sesaat, di dalam perahu yang tidak punya nama, lima orang the Strays bernapas dalam satu irama tanpa ada yang menyadarinya, sementara Vann — yang tidak ikut dalam denyut itu — mendengarkan dari haluan.
 
 "Alasannya," kata Kestrel, "adalah kita tidak punya apa-apa lagi untuk hilang."
 

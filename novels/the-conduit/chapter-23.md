@@ -101,7 +101,7 @@ Di bawah mereka, the Ash Steps berakhir — bukan di gerbang, tetapi di tepi —
 
 "Karena tidak ada yang tinggal di sana," kata Vann, pelan. "Wilayah para elit. Tempat orang-orang yang tidak perlu bersuara — karena semua orang sudah tahu siapa mereka."
 
-Kestrel menatap tanah yang sunyi itu. Di dadanya, buku bersegel itu berdenyut — satu-dua, seperti jantung yang sedang menunggu — dan Wisp di sarungnya menjawab, dan untuk sesaat, di antara dua denyut itu, ia merasakan sesuatu yang belum pernah ia rasakan: bahwa tangga ini hampir selesai.
+Kestrel menatap tanah yang sunyi itu. Di dadanya, buku itu berdenyut — satu-dua, seperti jantung yang sedang menunggu — dan Wisp di sarungnya menjawab, dan untuk sesaat, di antara dua denyut itu, ia merasakan sesuatu yang belum pernah ia rasakan: bahwa tangga ini hampir selesai.
 
 Ia tidak tahu apa yang menunggu di the Quiet Vald. Ia tidak tahu apakah para King — Orana, Gorr, yang lain — akan menuntun mereka atau menilai mereka. Ia hanya tahu satu hal: bahwa untuk pertama kalinya sejak meninggalkan Shaleport, ia bisa melihat puncak dari tempat ia berdiri — dan bahwa puncak itu sedang menunggu.
 

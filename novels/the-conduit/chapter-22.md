@@ -47,7 +47,7 @@ Di pangkuan Kestrel, Wisp berdenyut — satu-dua, seperti makhluk yang mendengar
 
 Kestrel menatapnya lama. "Dan kau menemukannya."
 
-"Aku menemukannya." Fenn menatap Wisp di pangkuan Kestrel. "Di kolam air garam, tiga hari sebelum kalian. Aku sudah mengikutimu sejak Shaleport — kau, yang disebut kosong, yang membawa sesuatu yang berdenyut di dadanya. Aku tahu ada sesuatu di sana. Aku hanya tidak tahu itu Wisp sampai malam itu, di gubuk Vann, ketika makhluk itu keluar dari sarungmu dan semua orang melihatnya."
+"Aku menemukan jejaknya." Fenn menatap Wisp di pangkuan Kestrel. "Jaringan mendengar kabar dari sabuk luar — anak kosong dari Shaleport yang denyutnya tidak bisa diukur, dan udara di sekitarnya terasa lebih ringan. Aku mengikuti kabar dan jejak itu sampai ke jalan menuju gerbang, bukan mengikutimu sejak Shaleport, dan aku belum tahu apa yang kau lindungi di dadamu. Aku baru yakin itu Wisp di jalan itu, saat pasang *the Weight* datang dan udara di sekelilingmu menjadi ringan sementara gerobak di luar lingkaran batu hancur — hanya makhluk yang menelan the Weight yang bisa membuat gelembung seperti itu."
 
 "Dan kau tidak melaporkannya."
 
@@ -93,7 +93,7 @@ Ia mengeluarkan dari balik bajunya selembar peta — tua, usang, dilipat berkali
 
 "Jaringan menyediakan jalur ke atas," kata Fenn. "Dari Belt Six ke Belt Seven — the Ash Steps. Rute yang tidak lewat gerbang mana pun, yang tidak memerlukan Charter, yang tidak akan ditemukan oleh siapa pun kecuali kita tahu di mana mencarinya." Ia menatap Kestrel. "Aku belum memberikannya kepada siapa pun. Aku menyimpannya untuk misiku — untuk membawa Wisp pulang. Tapi sekarang aku tahu: misiku tidak pernah tentang membawa Wisp pulang. Misi itu tentang menemukan jalan ke atas — untuk semua orang."
 
-Kestrel menatap peta itu. Di dadanya, buku bersegel itu berdenyut — satu-dua, seperti jantung yang sedang menunggu — dan di pangkuannya, Wisp menggulung, kenyang, tidak mengerti apa-apa.
+Kestrel menatap peta itu. Di dadanya, buku itu berdenyut — satu-dua, seperti jantung yang sedang menunggu — dan di pangkuannya, Wisp menggulung, kenyang, tidak mengerti apa-apa.
 
 "Bawa kami ke atas," kata Kestrel.
 

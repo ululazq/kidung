@@ -7,11 +7,11 @@ Cassian tidak pernah kalah.
 
 Ia menghafal fakta itu seperti menghafal nama-nama bangsawan: di akademi, ia adalah yang terbaik. Di the First Squad, ia adalah yang terbaik. Di setiap tangga yang ia panjat, di setiap ujian yang ia lalui, di setiap pengukuran yang dilakukan sistem terhadapnya, ia adalah yang terbaik — dan ia tahu bahwa ia adalah yang terbaik karena ia tidak pernah berhenti menanjak, tidak pernah berhenti mengukur, tidak pernah berhenti menjadi yang pertama.
 
-Tapi malam ini, berdiri di lembah yang sunyi di bawah puncak the Spire, menatap pemuda yang disebut kosong itu, Cassian merasakan sesuatu yang belum pernah ia rasakan: bukan takut. Bukan ragu. Tetapi sesuatu yang lebih aneh — seperti ia sedang berdiri di tepi sesuatu yang tidak bisa ia ukur.
+Tapi pagi ini, berdiri di lembah yang sunyi di bawah puncak the Spire, menatap pemuda yang disebut kosong itu, Cassian merasakan sesuatu yang belum pernah ia rasakan: bukan takut. Bukan ragu. Tetapi sesuatu yang lebih aneh — seperti ia sedang berdiri di tepi sesuatu yang tidak bisa ia ukur.
 
 "Kau tidak perlu melakukan ini," kata Kestrel. "Kita bisa—"
 
-"Aku tahu." Cassian menatapnya. "Kau sudah bilang. Tapi aku perlu." Ia menatap lingkaran yang terbentuk di sekeliling mereka — wajah-wajah yang tidak ia kenal, yang memilih untuk berdiri di sisi yang sama dengan orang yang disebut kosong. "Kau tahu, di akademi, aku diajari bahwa regu adalah alat. Enam orang, enam bakat, satu tujuan: menang. Aku tidak pernah diajari bahwa regu bisa menjadi—" Ia berhenti, mencari kata. "Keluarga."
+"Aku tahu." Cassian menatapnya. "Kau sudah bilang. Tapi aku perlu." Ia menatap lingkaran yang terbentuk di sekeliling mereka — wajah-wajah yang tidak ia kenal, yang memilih untuk berdiri di sisi yang sama dengan orang yang disebut kosong. "Kau tahu, di akademi, aku diajari bahwa regu adalah alat. Lima orang, lima bakat, satu tujuan: menang. Aku tidak pernah diajari bahwa regu bisa menjadi—" Ia berhenti, mencari kata. "Keluarga."
 
 "Aku tahu aku tidak perlu." Cassian menatapnya. "Itu bukan masalahnya."
 
@@ -29,9 +29,9 @@ Mereka berdiri di tengah lembah, di bawah langit yang pucat, dan di sekeliling m
 
 ---
 
-Duel itu dimulai tanpa aba-aba.
+Duel itu dimulai pagi itu, tanpa aba-aba.
 
-Cassian bergerak lebih dulu — karena itulah yang selalu ia lakukan, itulah yang membuatnya yang terbaik: ia tidak pernah menunggu, tidak pernah memberi ruang, tidak pernah membiarkan lawan menemukan iramanya. Ia menyerang dengan kecepatan yang tidak mungkin untuk orang yang baru saja menempuh perjalanan tiga pekan — dengan *Rungs* yang lebih tinggi dari siapa pun di sabuk ini — dan Kestrel tidak menghindar.
+Cassian bergerak lebih dulu — karena itulah yang selalu ia lakukan, itulah yang membuatnya yang terbaik: ia tidak pernah menunggu, tidak pernah memberi ruang, tidak pernah membiarkan lawan menemukan iramanya. Ia menyerang dengan kecepatan yang tidak mungkin untuk orang yang baru saja menempuh perjalanan berminggu-minggu — dengan *Rungs* yang lebih tinggi dari siapa pun di sabuk ini — dan Kestrel tidak menghindar.
 
 Itu yang membuat Cassian berhenti.
 
@@ -63,7 +63,7 @@ Tidak dengan kekuatan. Tidak dengan Rungs. Tetapi dengan sesuatu yang lain — s
 
 ---
 
-Mereka bertarung sampai matahari turun.
+Mereka bertarung dari pagi sampai matahari turun di sore hari.
 
 Bukan pertarungan yang megah — bukan pertarungan para pahlawan di dinding akademi. Itu adalah pertarungan dua orang yang kehabisan segalanya: Cassian yang kehabisan kekuatan untuk percaya pada tangga yang ia panjat, dan Kestrel yang kehabisan kekuatan untuk bertahan dari tangga yang menindihnya. Mereka bertukar pukulan, mereka bertukar kata, mereka bertukar kebenaran yang tidak pernah mereka katakan kepada siapa pun.
 

@@ -13,17 +13,17 @@ Mereka menurunkan kotak-kotak itu ke lantai gudang, dan Dagan membuka kotak pert
 
 "Tempat tinggi?" tanya Hugo.
 
-"Tempat yang membuat orang menggambar peta tanpa garis." Fenn menatap lembaran-lembaran kulit itu. "Kita seharusnya tidak membawanya ke sini.""Tiga kotak," katanya akhirnya. "Kontrak selesai."
+"Tempat yang membuat orang menggambar peta tanpa garis." Fenn menatap lembaran-lembaran kulit itu. "Kita seharusnya tidak membawanya ke sini."
 
 "Selesai," kata Tamsin, dan suaranya hampir patah. "Ayah, kami menemukan—"
 
-"Kontrak selesai," ulang Dagan, lebih keras. "Yang tidak tertulis di kontrak, tidak dibicarakan di halaman ini." Ia menutup kotak itu dan berdiri. "Kalian sudah bekerja. Makan, istirahat. Besok kita bicara soal bayaran."
+"Kontrak selesai," ulang Dagan, lebih keras. "Isi muatan itu — tiga kotak dan buku yang tertulis di kontrak — tidak dibicarakan di halaman ini." Ia menutup kotak itu dan berdiri. "Kalian sudah bekerja. Makan, istirahat. Besok kita bicara soal bayaran."
 
 Tamsin tidak bergerak. "Ayah. Ada sesuatu yang harus kau tahu tentang—"
 
 "Tidak." Dagan menatapnya — dan untuk pertama kalinya Kestrel melihat sesuatu di mata lelaki tua itu yang bukan kelelahan: ketakutan. "Kau pikir aku tidak tahu, Tamsin? Aku tahu kalian pulang dengan lebih banyak dari yang kami kirim. Aku tahu ada sesuatu yang membuatmu bicara setengah-setengah. Dan aku tahu satu hal lagi yang belum kalian dengar." Ia mengeluarkan selembar kertas dari sakunya — lusuh, terlipat banyak. "Biaya *Charter* Saltwind naik tiga kali lipat bulan depan. Suratnya baru sampai sore ini, ditandatangani di Markethold." Ia menatap Tamsin lama — lalu menatap Kestrel, tepat di tempat buku bersegel itu menekan kain di dadanya — dan Kestrel mengerti: Dagan tahu. Dagan tidak ingin tahu.
 
-Malam itu mereka makan di dapur besar bersama pekerja-pekerja garam, dan untuk satu jam dunia terasa normal: Hugo menceritakan Dust-wolf yang lolos dari kandang, Nell membungkus luka ringan Fenn dengan ramuan yang baunya seperti hutan, Tamsin menulis angka-angka di punggung tangan yang tidak ingin ia lihat. Hanya Master Vann yang tidak makan. Ia duduk di ujung meja, memandang Kestrel dengan cara yang sama seperti Dagan — tetapi tanpa keengganan untuk tahu.
+Malam itu mereka makan di dapur besar bersama pekerja-pekerja garam, dan untuk satu jam dunia terasa normal: Hugo menceritakan Dust-wolf yang lolos dari kandang, Nell membungkus luka ringan Fenn dengan ramuan yang baunya seperti hutan, Tamsin menulis angka-angka di punggung tangan yang tidak ingin ia lihat. Master Vann sudah menunggu mereka di Saltwind sejak kemarin — ia menyusul dari akademi begitu mendengar regu itu menandatangani kontrak, dan malam itu, di depan Dagan dan seluruh regu, ia menyatakan ikut berjalan bersama mereka sebagai pendamping: bukan anggota the Strays, bukan bagian dari the Accord, hanya orang tua yang menolak membiarkan anak-anak itu menanjak sendirian. Lima orang the Strays, ditambah Vann, menjadi enam orang rombongan. Hanya Master Vann yang tidak makan. Ia duduk di ujung meja, memandang Kestrel dengan cara yang sama seperti Dagan — tetapi tanpa keengganan untuk tahu.
 
 Sesudah makan, Vann memanggilnya ke gudang tua tempat ia menginap. Lampu minyak, tumpukan buku catatan, dan di atas bangku, buluh perak tua yang bergetar pelan setiap kali Kestrel mendekat — seperti alat yang masih mengingat sentuhan pemilik lamanya.
 
@@ -57,7 +57,7 @@ Di dalam sarung di dadanya, Wisp menggeliat — dan Vann menatapnya lama, lalu m
 
 Malam itu, sesudah semua tidur, Vann menyalakan lampu kedua dan membentangkan buku catatannya di atas meja — halaman-halaman yang dipenuhi tulisan tangannya sendiri, salinan dari buku-buku Keeper Veyra yang halamannya tidak dipotong.
 
-"Di akademi, kalian diajari ada delapan puluh *Rungs*," kata Vann. "Kesembilan belting, delapan puluh rung, dan *the Seat* di puncak sebagai hadiah terakhir. Itu yang diukir di dinding, di bawah patung-patung Vessan, di sampul kontrak yang kalian tanda tangani."
+"Di akademi, kalian diajari ada delapan puluh *Rungs*," kata Vann. "Sembilan belt, delapan puluh rung, dan *the Seat* di puncak sebagai hadiah terakhir. Itu yang diukir di dinding, di bawah patung para pendiri Vessani, di sampul kontrak yang kalian tanda tangani."
 
 "Itu yang diajarkan semua orang," kata Kestrel.
 
@@ -65,7 +65,7 @@ Malam itu, sesudah semua tidur, Vann menyalakan lampu kedua dan membentangkan bu
 
 Udara di gudang itu terasa lebih berat. Kestrel menatapnya. "Ada rung ke-81?"
 
-"Ada." Vann menunjuk catatannya. "Sembilan belting, masing-masing sembilan rung — itu genap delapan puluh. Tapi buku itu menulis: *sembilan kali sembilan, dan satu lagi di atas yang pertama, sebab tangga tidak berakhir di puncak yang bisa dilihat*. Rung ke-81 — rung yang tidak tercatat. Rung yang tidak bisa dibeli, tidak bisa diwariskan, tidak bisa dicapai dengan uang atau garis darah."
+"Ada." Vann menunjuk catatannya. "Sembilan belt, masing-masing sembilan rung — sembilan kali sembilan adalah delapan puluh satu, bukan delapan puluh. Satu rung dipotong, lalu delapan puluh diajarkan seolah-olah itulah seluruh tangga. Buku itu menulis: *sembilan kali sembilan, dan yang teratas tidak dihitung oleh siapa pun, sebab tangga tidak berakhir di puncak yang bisa dilihat*. Rung ke-81 — rung yang tidak tercatat. Rung yang tidak bisa dibeli, tidak bisa diwariskan, tidak bisa dicapai dengan uang atau garis darah."
 
 "Kenapa tidak dicatat?"
 

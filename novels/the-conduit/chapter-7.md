@@ -35,13 +35,13 @@ Tribun hening. Seseorang menjatuhkan cangkir.
 
 ---
 
-Ronde kedua lebih kejam: lima proktor bersenjata tumpul menyerang formasi yang harus bertahan tiga menit di atas lingkaran kecil. Regu-regu lain jatuh satu per satu — formasi mereka pecah ketika anggota yang paling lemah jadi sasaran. Regu Dua Puluh Empat berdiri seperti satu tubuh: Hugo menahan, Fenn menutup celah, Tamsin membaca arah serangan, Nell menambal luka di antara, dan di tengah, Kestrel — yang tidak bisa menebas siapa pun — membuat lima orang bernapas dalam satu irama sehingga serangan yang datang ke satu arah selalu dijawab oleh lima tubuh sekaligus.
+Ronde kedua lebih kejam: lima proktor bersenjata tumpul menyerang formasi yang harus bertahan sepuluh menit di atas lingkaran kecil. Regu-regu lain jatuh satu per satu — formasi mereka pecah ketika anggota yang paling lemah jadi sasaran. Regu Dua Puluh Empat berdiri seperti satu tubuh: Hugo menahan, Fenn menutup celah, Tamsin membaca arah serangan, Nell menambal luka di antara, dan di tengah, Kestrel — yang tidak bisa menebas siapa pun — membuat lima orang bernapas dalam satu irama sehingga serangan yang datang ke satu arah selalu dijawab oleh lima tubuh sekaligus.
 
-Tiga menit. Lalu lima. Lalu sepuluh, karena proktor tidak bisa memecah mereka.
+Tiga menit. Lalu lima. Lalu sembilan, dan proktor tetap tidak bisa memecah mereka.
 
 Di menit keenam, seorang proktor nyaris menembus — tongkat tumpulnya mendarat di bahu Nell, dan Nell jatuh. Formasi itu hampir pecah. Tapi Hugo, tanpa berpikir, menutup celah itu dengan tubuhnya sendiri — dan Fenn, yang seharusnya di sayap, muncul tepat di tempat Nell berdiri sedetik sebelumnya, menggantikannya seperti bidak yang bergeser. Nell bangkit, lengan berlumuran, dan berdiri kembali di posisinya.
 
-Proktor utama menghentikan serangan. Ia menatap mereka lama — bukan seperti menatap regu, tapi seperti menatap sesuatu yang tidak sesuai dengan catatannya.
+Genap sepuluh menit, proktor utama menghentikan serangan. Ia menatap mereka lama — bukan seperti menatap regu, tapi seperti menatap sesuatu yang tidak sesuai dengan catatannya.
 
 "Mereka lolos," kata proktor utama akhirnya, menatap papan catatan. "Regu Dua Puluh Empat. Ke final."
 
@@ -65,7 +65,7 @@ Kestrel merasakannya, bukan dengan mata: denyut Eira tidak tenang seperti biasan
 
 Eira bergerak — dan berhenti.
 
-Ia melihatnya. Lagi. Lebih jelas dari kemarin — bukan lima orang yang bertarung, tapi satu tubuh yang bernapas, dan di tengahnya, sesuatu yang tidak seharusnya ada di akademi ini. Bilah di tangannya, yang tidak pernah ragu, berhenti setengah langkah.
+Ia melihatnya. Lagi. Lebih jelas dari saat uji ketahanan itu — bukan lima orang yang bertarung, tapi satu tubuh yang bernapas, dan di tengahnya, sesuatu yang tidak seharusnya ada di akademi ini. Bilah di tangannya, yang tidak pernah ragu, berhenti setengah langkah.
 
 Hugo memanfaatkannya. Satu tebasan, Eira mundur — dan formasi Regu Satu pecah.
 
@@ -113,12 +113,12 @@ Kestrel mengingat wajah Cassian di tribun — anggukan kecil itu, satu gerakan y
 
 Semua menoleh ke Kestrel. Di dadanya, denyut ganda berdetak pelan — bukan panik, tapi seperti orang yang sedang mengambil keputusan.
 
-"Mereka mencuri kemenangan kita," katanya. "Tiga menit, kata mereka. Kita bertahan lebih dari itu. Kita membuat rencana mereka gagal." Ia melipat kertas itu, memasukkannya ke dalam buku catatan kecilnya. "Sekarang kita belajar cara memakai bukti ini — bukan untuk menang di sini. Untuk menang di tempat yang tidak bisa mereka atur."
+"Mereka mencuri kemenangan kita," katanya. "Tiga menit, kata mereka. Kita bertahan lebih dari itu. Kita membuat rencana mereka gagal." Ia melipat kertas itu dan mengembalikannya ke tangan Tamsin — amplop bukti itu tetap dipegang Tamsin, satu-satunya pemegangnya sejak lorong tribun. "Sekarang kita belajar cara memakai bukti ini — bukan untuk menang di sini. Untuk menang di tempat yang tidak bisa mereka atur."
 
 "Dan itu di mana?" tanya Hugo.
 
-Kestrel menatap mereka — empat orang yang, tiga hari lalu, tidak akan pernah duduk di ruangan yang sama. "Di luar akademi. Di tempat yang benar-benar dipertaruhkan."
+Kestrel menatap mereka — empat orang yang, beberapa hari lalu, tidak akan pernah duduk di ruangan yang sama. "Di luar akademi. Di tempat yang benar-benar dipertaruhkan."
 
-"Dan tempat itu punya nama," kata Tamsin pelan, menatap kertas yang tersembunyi di tasnya. "Kita tinggal mencari tahu siapa yang berani menandatanganinya."
+"Dan tempat itu punya nama," kata Tamsin pelan, menatap amplop bukti yang tersembunyi di tasnya. "Kita tinggal mencari tahu siapa yang berani menandatanganinya."
 
 Di luar, di tribun yang gelap, Eira berdiri sendirian, memandang lingkaran batu tempat ia hampir melihat sesuatu yang tidak bisa ia jelaskan — dan untuk pertama kalinya dalam hidupnya, ia tidak yakin ingin mengejar jawaban itu atau melarikan diri darinya.

@@ -25,7 +25,7 @@ Hugo berdiri di tengah halaman, dikelilingi anak-anak yang menirukan caranya ber
 
 "Dan aku belajar bahwa cerita yang tidak tercatat—" Tamsin tersenyum. "—adalah cerita yang paling penting."
 
-Pagi itu, the Screening yang baru diadakan untuk pertama kalinya — dan Kestrel berdiri di sana, di tempat yang sama di mana ia pernah dicap kosong, dan menyaksikan sesuatu yang belum pernah terjadi di Syrin: anak-anak yang diukur, tidak sendirian, tetapi sebagai regu.
+Pagi itu juga, untuk pertama kalinya dalam dua ratus tahun, Charter dibuka: siapa pun boleh tinggal dan menanjak tanpa izin perusahaan mana pun, dan tidak ada lagi yang harus membayar untuk bernapas di sabuk mana pun. Pagi itu, the Screening yang baru diadakan untuk pertama kalinya — dan Kestrel berdiri di sana, di tempat yang sama di mana ia pernah dicap kosong, dan menyaksikan sesuatu yang belum pernah terjadi di Syrin: anak-anak yang diukur, tidak sendirian, tetapi sebagai regu.
 
 "the Screening baru," kata Tamsin, yang berdiri di sampingnya dengan angka-angka yang tidak lagi ia hitung. "Kami tidak mengukur Breath tunggal lagi. Kami mengukur Accord — bagaimana sekelompok anak bernapas bersama, bagaimana mereka saling menutupi, bagaimana mereka menjadi satu." Ia menatap Kestrel. "Kau tahu siapa yang merancangnya?"
 
@@ -79,7 +79,7 @@ Kestrel menatapnya. "Aku tahu."
 
 "Kau tahu?"
 
-"Aku tahu sejak aku berdiri di the Screening yang sama, dua puluh tahun kemudian, dan melihat anak-anak yang dicap kosong." Kestrel menatap ibunya. "Aku tahu bahwa orang-orang tidak meninggalkan karena mereka tidak mencintai. Mereka meninggalkan karena mereka tidak tahu cara tinggal."
+"Aku tahu sejak aku berdiri di the Screening yang sama, delapan tahun kemudian, dan melihat anak-anak yang dicap kosong." Kestrel menatap ibunya. "Aku tahu bahwa orang-orang tidak meninggalkan karena mereka tidak mencintai. Mereka meninggalkan karena mereka tidak tahu cara tinggal."
 
 Ibunya menatapnya lama. Lalu, pelan, ia berkata: "Kau bukan ayahmu, Kestrel. Kau tahu cara tinggal."
 
@@ -91,11 +91,11 @@ Sore itu, Wisp berganti kulit untuk terakhir kalinya.
 
 Kestrel merasakannya sebelum ia melihatnya: denyut di dadanya — makhluk perak yang telah menemaninya sejak kolam air garam itu — berdenyut dengan cara yang belum pernah ia rasakan. Ia duduk di halaman rumahnya, Wisp di pangkuannya, dan menonton.
 
-Kulit perak tua itu retak — seperti yang terjadi di Saltwind, seperti yang terjadi di the Ash Steps — tetapi kali ini berbeda. Dari dalamnya, yang keluar bukan makhluk yang lebih besar. Yang keluar adalah makhluk yang berbeda: bukan lagi segumpal kecil asap perak — tetapi sesuatu yang lebih tua, lebih dalam, dengan denyut yang lebih besar, dan di permukaannya, pola-pola yang berkilauan seperti bintang — seperti the Chorus, yang sedang bernapas.
+Kulit perak tua itu retak — seperti yang terjadi di the Ash Steps dan di sabuk-sabuk yang lebih dalam sesudahnya — tetapi kali ini berbeda. Dari dalamnya, yang keluar bukan makhluk yang lebih besar. Yang keluar adalah makhluk yang berbeda: bukan lagi segumpal kecil asap perak — tetapi sesuatu yang lebih tua, lebih dalam, dengan denyut yang lebih besar, dan di permukaannya, pola-pola yang berkilauan seperti bintang — seperti the Chorus, yang sedang bernapas.
 
 "Wisp," bisik Kestrel.
 
-Makhluk itu menoleh — dan untuk sesaat, sangat singkat, Kestrel merasakan sesuatu yang tidak bisa ia jelaskan: bukan pengenalan, bukan kebutuhan, tetapi *kesetaraan*. Wisp bukan lagi makhluk kecil yang ia temukan setengah mati di kolam. Wisp adalah sesuatu yang lain sekarang — sesuatu yang telah berganti kulit tujuh kali, yang telah menelan the Weight dunia, yang telah bernapas bersama the First Breath, yang telah menjadi—
+Makhluk itu menoleh — dan untuk sesaat, sangat singkat, Kestrel merasakan sesuatu yang tidak bisa ia jelaskan: bukan pengenalan, bukan kebutuhan, tetapi *kesetaraan*. Wisp bukan lagi makhluk kecil yang ia temukan setengah mati di kolam. Wisp adalah sesuatu yang lain sekarang — sesuatu yang telah berganti kulit berkali-kali di setiap sabuk yang lebih dalam, yang telah menelan the Weight dunia, yang telah bernapas bersama the First Breath, yang telah menjadi—
 
 "King of the Wisps," kata Vann, dari ambang pintu, dan suaranya hampir tidak terdengar. "Aku tidak pernah berpikir aku akan hidup untuk melihatnya."
 

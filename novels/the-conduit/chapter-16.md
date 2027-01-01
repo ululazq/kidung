@@ -135,6 +135,6 @@ Di kejauhan, di balik gerbang Belt Five, badai itu bergemuruh — dan di dalamny
 
 "Kita tidak punya konvoi," kata Kestrel. "Kita tidak punya Charter. Kita tidak punya apa-apa kecuali satu sama lain." Ia menatap regunya — Hugo yang terluka, Nell yang berdarah, Tamsin yang menghitung, Fenn yang diam, dan dirinya sendiri yang tidak bisa bertarung. "Dan malam ini, kita baru saja membuktikan bahwa itu cukup."
 
-Ia melangkah ke arah gerbang — dan di belakangnya, satu per satu, lima orang lainnya mengikuti — dan setelah jeda, di belakang mereka semua, Eira mengikuti juga, Light-stag-nya berjalan di sampingnya seperti bayangan yang setia, masuk ke dalam badai yang menunggu mereka seperti rahang yang terbuka.
+Ia melangkah ke arah gerbang — dan di belakangnya, satu per satu, lima orang lainnya mengikuti: empat the Strays dan Vann pendamping mereka. Setelah jeda, di belakang mereka semua, Eira mengikuti juga — orang ketujuh rombongan itu, dan orang keenam dalam the Accord — Light-stag-nya berjalan di sampingnya seperti bayangan yang setia, masuk ke dalam badai yang menunggu mereka seperti rahang yang terbuka.
 
 Di antara tujuh makhluk itu dan badai itu, tidak ada yang bicara. Tetapi untuk pertama kalinya sejak meninggalkan Shaleport, Kestrel merasakan sesuatu yang belum pernah ia rasakan: bukan kekuatan, bukan ketakutan — tetapi keyakinan bahwa regu ini, apa pun yang menunggu di dalam badai itu, akan bernapas sampai akhir bersama.

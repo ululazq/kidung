@@ -25,9 +25,9 @@ Keheningan.
 
 Ia berhenti. Di sekeliling sumur, delapan pipa itu berdenyut — satu-dua, satu-dua — dan untuk sesaat, dunia itu hanya berisi suara itu.
 
-"Aku membangun Siphons supaya itu tidak pernah terjadi lagi," kata Orun, pelan. "Supaya the Weight tidak pernah gagal. Supaya tangga itu tetap berdiri — setinggi apa pun harganya. Kalian menyebutku pencuri. Aku menyebutku penjaga — penjaga satu-satunya hal yang mencegah kalian saling menghabisi."
+"Siphons itu sudah ada sebelum aku. Aku memperkuatnya, memperdalamnya, supaya itu tidak pernah terjadi lagi," kata Orun, pelan. "Supaya the Weight tidak pernah gagal. Supaya tangga itu tetap berdiri — setinggi apa pun harganya. Kalian menyebutku pencuri. Aku menyebutku penjaga — penjaga satu-satunya hal yang mencegah kalian saling menghabisi."
 
-"Tangga itu membunuh orang," kata Nell, dan suaranya bergetar. "Ibuku mati karena the Weight tanpa Charter. Orang-orang di the Ash Steps mati duduk — kehabisan Breath. Saltwind hancur karena biaya Charter. Corbin mengkhianati kami karena kau memegang keluarganya—"
+"Tangga itu membunuh orang," kata Nell, dan suaranya bergetar. "Ibuku mati karena the Weight tanpa Charter. Orang-orang di the Ash Steps mati duduk — kehabisan Breath. Saltwind hancur karena biaya Charter. Corbin mengkhianati kami dari dalam Saltwind sendiri—"
 
 "Dan semua itu," kata Orun, "adalah harga ketertiban. Harga dunia yang tidak saling membunuh. Kalian pikir aku menikmatinya? Kalian pikir aku tidak tahu apa yang kurasakan ketika aku menandatangani perintah pencabutan Charter Saltwind?" Ia menatap Tamsin. "Aku tahu. Ayahmu — Dagan — adalah orang jujur. Aku membaca berkasnya. Aku tahu ia tidak pantas kehilangan segalanya. Tetapi ia menolak menjual orang-orang yang membawa bukti yang akan meruntuhkan segalanya — dan aku tidak bisa membiarkan itu."
 

@@ -29,7 +29,7 @@ Tawarannya sederhana. Spire Company bersedia membayar seluruh biaya Charter Salt
 
 Kestrel merasakan buku itu berdenyut di dadanya. Di sarungnya, Wisp menggulung lebih erat — seperti makhluk yang mencium bahaya di udara. Dan di sampingnya, Tamsin diam dengan cara yang buruk: diam orang yang sedang menghitung, dan tidak menyukai jawabannya.
 
-"Boleh aku bertanya," kata Tamsin, pelan, "kenapa Spire Company yang terbesar di Syrin menempuh jalan delapan hari untuk membeli kontrak enam orang buangan?"
+"Boleh aku bertanya," kata Tamsin, pelan, "kenapa Spire Company yang terbesar di Syrin menempuh jalan delapan hari untuk membeli kontrak enam orang buangan — lima anak regu dan satu pendamping tua?"
 
 Perempuan itu tersenyum — senyum yang tidak sampai ke mata. "Chairman Orun menyukai orang-orang yang bisa menyeberangi *the Weight* dalam dua belas menit."
 

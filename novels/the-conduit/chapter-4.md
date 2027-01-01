@@ -33,7 +33,7 @@ Ia melangkah mendahului, dan di belakang punggungnya, tiga orang yang belum sali
 
 ---
 
-Hari kedua, udara berubah.
+Hari kedua di jalan — hari keempat sejak Screening ulangan — udara berubah.
 
 Kestrel merasakannya lebih dulu — bukan lewat matanya, tapi lewat denyut ganda di dadanya. Irama jalanan yang sedari tadi tenang tiba-tiba berdesir, seperti tali yang ditegangkan. Wisp di dalam sarung mendesak, bukan takut — ingin keluar, ingin menuju.
 
@@ -75,7 +75,7 @@ Ia berjalan mendahului, dan Kestrel merasakan sesuatu yang tidak menyenangkan: F
 
 ---
 
-Malam ketiga, mereka berkemah di bawah tepian batu yang menjorok. Nell tertidur lebih dulu, kepala di atas tas kulitnya; Vann berpura-pura memeriksa sepatunya, tapi matanya mengikuti Fenn. Kestrel duduk di dekat api, dan Fenn duduk di seberang, mengukir kayu lagi.
+Malam berikutnya, mereka berkemah di bawah tepian batu yang menjorok. Nell tertidur lebih dulu, kepala di atas tas kulitnya; Vann berpura-pura memeriksa sepatunya, tapi matanya mengikuti Fenn. Kestrel duduk di dekat api, dan Fenn duduk di seberang, mengukir kayu lagi.
 
 "Cerita yang aneh, kan?" Fenn tidak mengangkat kepala. "Anak yang dicap kosong, mantan Screener yang memilih berjalan kaki, dan gadis penyembuh yang tidak pernah jauh dari kalian berdua. Kalau aku orang yang suka bertanya, aku akan bertanya."
 
@@ -109,7 +109,7 @@ Kestrel tidak tidur nyenyak malam itu.
 
 ---
 
-Fajar ketiga datang dengan kabut tipis, dan di ujung jalan, ketika kabut itu menipis, Kestrel melihatnya untuk pertama kalinya: dua menara batu gelap menjulang di antara dua lereng bukit, dan di belakangnya, tembok panjang dengan gerbang besi yang terbuka lebar. Di atas gerbang itu, sebuah bendera — hitam dan perak, dengan segel yang tidak dikenalnya, berkibar pelan di udara pagi.
+Fajar hari kelima datang dengan kabut tipis, dan di ujung jalan, ketika kabut itu menipis, Kestrel melihatnya untuk pertama kalinya: dua menara batu gelap menjulang di antara dua lereng bukit, dan di belakangnya, tembok panjang dengan gerbang besi yang terbuka lebar. Di atas gerbang itu, sebuah bendera — hitam dan perak, dengan segel yang tidak dikenalnya, berkibar pelan di udara pagi.
 
 "the First Academy," kata Vann. Suaranya rendah. "Pintu masuk ke dunia di luar Belt One."
 
@@ -119,7 +119,7 @@ Mereka berdiri diam sejenak. Kestrel menggenggam nota gadai di sakunya — kerta
 
 Fenn menoleh. "Pintu depan?"
 
-"Intake akademi dibuka dua hari lagi. Siapa pun boleh mendaftar — dan yang lulus mendapat izin tinggal di gerbang dan jalan ke arah kerja. Kalau kita mau masuk ke dunia ini tanpa *Charter*, kita masuk lewat jalan yang mereka sendiri buka."
+"Intake akademi dibuka pagi ini — hari kelima, tepat seperti jadwal yang diumumkan di Shaleport. Siapa pun boleh mendaftar — dan yang lulus mendapat izin tinggal di gerbang dan jalan ke arah kerja. Kalau kita mau masuk ke dunia ini tanpa *Charter*, kita masuk lewat jalan yang mereka sendiri buka."
 
 Vann menatapnya lama. "Kau tahu apa artinya duduk di intake sebagai 'kosong', anak? Mereka akan mengukurnya sekali lagi, di depan semua orang."
 
