@@ -1,32 +1,87 @@
 # Laporan Kontinuitas: Gods in Jars
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–15 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Tanggal audit ulang: 1 Januari 2027
+Cakupan: bab 1–15 dibaca penuh terhadap `bible.md`, `outline.md`, dan panduan gaya.
+Laporan lama (10 Agustus 2026) menyatakan nol pelanggaran; audit ulang menemukan
+klaim itu tidak benar, jadi laporan ini menggantikannya.
 
-## Ringkasan
+## Sudah diperbaiki dan ter-push
 
-Lima belas bab diperiksa: nama kanon, sistem keyakinan & pemudaran (Radiant→…→Gone), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; seluruh Chekhov utama ditembakkan; harga ritual (Nadia makin mudah dilupakan) dibalik ritual kolektif bab 14; POV ketat orang ketiga terbatas Nadia. Panjang bab 4.500–5.500 adalah **pengecualian terdokumentasi** (bible menegaskan jangan dipotong) — konsisten 15/15. Tidak ada perubahan bab.
+- Ekor bab 8 ditulis ulang (rujukan nomor bab di dialog, nama di luar kanon,
+  Rukmini menjadi Dewa Melepas, fragmen Inggris, sigil dua cincin).
+- Label Scene bab 6–9 dan label adegan tebal bab 11 dihapus; rujukan meta
+  "chapter 2/Ch2/Ch6" dan "Di akhir bab ini" dihapus.
+- Typo dan kata rusak dibersihkan (antara lain ekor bab 5 dan 15), fragmen
+  Inggris dinaturalisasi, kapital nama dewa diselaraskan
+  (Dewa Kaus Kaki Hilang, Dewa Melepas, Dewa Melupakan, Dewa Antrian).
+- Hitungan diselaraskan: 47 guci/dewa toko, tahap Dewa Jam Tangan Mati Ghost,
+  semua jam berhenti enam menit, Rukmini meninggal tiga hari sebelum bab 1,
+  hitungan cabang klinik, jam sesi pertama festival pukul sepuluh,
+  44 guci mati + 3 menyala di bab 12, festival tiga minggu sebelum bab 12.
 
-## Konsistensi terkonfirmasi
+## Keputusan besar yang masih menunggu penulis
 
-- **Nama kanon**: Nadia, Genta, Kecil, Tuan Lupa (selalu dengan "Tuan"), Rukmini, Mbok Darmi (selalu dengan "Mbok"); Kota Tua, Kota Senyap, Toko Guci Malam, Menara Lupa Corp, Catatan Altar, Forgetting Therapy, Hari Melupakan. Nol drift — pengejaan "Kecil" dan "Tuan Lupa" konsisten di semua bab.
-- **Sistem**: dewa hidup dari keyakinan (ritual, cerita, kebiasaan); tahap pemudaran Radiant → Faint → Dim → Ghost → Gone; guci memperlambat pemudaran, satu guci satu dewa, pecah = pemudaran normal; Altar-Keeper satu per generasi, bisa mengangkat dewa dari Dim ke Faint; tidak bisa mengembalikan Gone, tidak bisa memaksa percaya, tidak bisa menyimpan dewa tanpa persetujuan (bab 14 sukarela). Harga ritual akumulatif-permanen sampai dibalik ritual kolektif. Nol pelanggaran.
-- **Kanon dewa**: Dewa Payung Rusak (Kecil) Faint bab 2 → Radiant bab 10 → hidup; Dewa Jam Tangan Mati Gone bab 3 (semua jam berhenti 6 menit); Dewa Kaus Kaki Hilang diselamatkan bab 5 → dewa mesin cuci epilog; Dewa Pasar Malam memudar bab 6 → dewa warung kopi; Dewa Antrian Gone bab 12 (kematian pertama yang Nadia sayangi); Dewa Melupakan = Tuan Lupa → Dewa Melepas bab 14. Urutan persis bible.
-- **Rantai setup→payoff — semua tuntas**: guci bergetar di rak bawah (bab 1 → bab 15 dewa baru lahir); Catatan Altar (bab 2 → bab 7 dibaca); guci tanpa label (bab 2 → bab 14); memori fotografis Genta (bab 4 → bab 8 menyelamatkan Nadia, bab 12 mulai hilang); nama "Lupa" dicoret tinta merah (bab 7 → bab 11); "Aku gagal. Jangan ulangi." (bab 7 → bab 13 dipahami sebagai "simpan", bukan "kalahkan").
-- **Siapa tahu apa**: Nadia tahu dewa nyata bab 1; Genta percaya penuh bab 5; harga ritual Nadia diketahui Nadia bab 2, Genta bab 10; Tuan Lupa mantan dewa (Nadia bab 7, dikonfirmasi 11); Rukmini pernah menyimpan Tuan Lupa (bab 7); Tuan Lupa memakan domain (bab 9); Nadia = Altar-Keeper (Mbok Darmi sebelum bab 1). Konsisten.
-- **Timeline**: bab 1 (3 hari setelah Rukmini meninggal) → bab 15 (3 bulan kemudian). Rantai bab 2–14 berurutan hari/malam tanpa putus; lokasi akhir tiap bab menyambung pembukaan berikutnya.
-- **Panjang bab**: 15/15 dalam 4.500–5.500 (min 4.668, maks 5.162) — pengecualian sengaja (bible: "Jangan perbaiki dengan memotong"). Nol duplikasi.
+1. **Harga ritual.** Bible: Nadia makin mudah dilupakan orang, dibalik ritual
+   kolektif bab 14. Teks bab 1–10: Nadia kehilangan ingatannya sendiri
+   (nama SMA, wajah ibu, rasa makanan), dan ritual kolektif pembalik itu
+   tidak terjadi di bab 14–15. Pilih satu mekanisme atau tetapkan keduanya
+   dengan aturan jelas, lalu selaraskan.
+2. **Guci tanpa label.** Bible + ekor bab 8 + bab 10 + bab 14: kosong,
+   sigil lingkaran utuh menyala. Bab 6–7 dan 9: retak, bernapas, sigil ganda,
+   terasa berisi; bab 11 menambah versi kedua di menara. Keputusan sementara
+   mengikuti bab terbit (retak/bernapas); versi final perlu dipilih sekali.
+3. **POV.** Bible/panduan: selalu Nadia. Teks berpindah ke Pak Karno, Laras,
+   Raka–Dina (bab 3), Genta (bab 4–5), dan Tuan Lupa (bab 3, 5, 6, 7, 8).
+   Mempertahankan POV Nadia berarti penulisan ulang besar; melonggarkannya
+   berarti mengubah bible.
+4. **Siapa tahu apa.** Tuan Lupa mengaku mantan dewa di bab 5 (bible: Nadia
+   tahu bab 7, terkonfirmasi bab 11); Genta memahami harga ritual di bab 5,
+   8, dan 9 (bible: bab 10); Nadia tahu rencana air minum di bab 9
+   (bible: bab 12); Genta mendengar Kecil yang Faint di bab 9.
+5. **Gone.** Bible: domain mati, tidak bisa dibalik. Teks berulang kali
+   melunakkannya: domain dipanen dan masih menunggu (bab 9, 13), guci Gone
+   menjawab (bab 12), stan pasar kembali dari tidur (bab 15).
+6. **Nama dan tokoh di luar kanon.** Wasesa beserta aliasnya (bab 14–15,
+   tidak ditanam sebelumnya), nama lengkap Genta Prasetyo / Rukmini Wulandari /
+   Nadia Wulandari / Bima Ardiansyah (bab 4), Dr. Annisa, Sari, Budi, dan
+   banyak dewa di luar tabel bible (Ketel, Mendung, Janji, Sinyal, dan lain-lain).
+   Tambahkan ke bible atau ganti.
+7. **Kecil.** Radiant bab 10, lalu transparan dan bertitik bab 12–13,
+   Radiant lagi bab 14, bertitik lagi bab 15 tanpa sebab Ghost. Backstory
+   Kecil pernah tinggal di menara (bab 12) dan jaringan Altar-Keeper lain
+   (bab 13) bertabrakan dengan bible satu Altar-Keeper per generasi.
+8. **Suara dan simile.** Semua tokoh berpidato tema yang sama; simile
+   "seperti" 36–63 kali per bab (target panduan ±15) dan tanda pisah
+   76–138 kali per bab. Ini pekerjaan sunting pengurangan satu putaran penuh,
+   bukan perbaikan fakta.
 
-## Perbaikan yang diterapkan
+## Ringkasan per bab
 
-Tidak ada — bible sudah disinkronkan dengan bab (seksi Penyimpangan bab vs README mendokumentasikan guci tanpa label dan isi bab 13; bab yang menang).
+- Bab 1: katalog 47 guci dan keputusan tinggal terlalu cepat; Catatan Altar
+  membocorkan "Aku gagal" sebelum bab 7.
+- Bab 2: tur rak mengulang bab 1; hitungan hari Mbok Darmi tidak sinkron.
+- Bab 3: POV berpindah penuh; status Gone Dewa Jam berubah-ubah.
+- Bab 4: perkenalan Genta mengulang bab 3; agen menawarkan terapi, bukan toko.
+- Bab 5: pengakuan Tuan Lupa terlalu dini; Dewa Kaus Kaki Hilang melompat
+  Dim ke Radiant padahal tuntasnya bab 9.
+- Bab 6: Genta dan Mbok Darmi muncul tanpa jalur; tahap Dewa Pasar Malam goyah.
+- Bab 7: sigil ganda, garis waktu 1987/2015/tiga puluh tahun tidak klop,
+  penutup retakan diulang tiga kali.
+- Bab 8: kepala bab perlu ditarik ke standar ekor hasil tulis ulang;
+  dewa kopi di luar kanon.
+- Bab 9: Genta mendengar Kecil dan tahu harga ritual terlalu dini.
+- Bab 10: sembilan ritual kuat, tetapi guci tanpa label diperlakukan sebagai
+  penemuan baru dan definisi Dim/Ghost tertukar dari bible.
+- Bab 11: tidak ada undangan/tawaran posisi sesuai outline; guci kedua di menara.
+- Bab 12: Dewa Antrian Gone di luar adegan; Genta lupa lalu ingat nama ibunya
+  dalam adegan yang sama.
+- Bab 13: guci dua cincin terduplikasi; adegan pulang diulang bertentangan.
+- Bab 14: tidak ada ritual kolektif pembalik harga; Wasesa muncul tanpa tanam.
+- Bab 15: tidak ada penanda tiga bulan kemudian; urutan adegan dan penutup
+  berlapis empat; orang biasa menyentuh Kecil.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Yang sudah benar
 
-1. **Kota Senyap** — lapisan tempat dewa kecil tinggal, hanya disebut; perannya minor dan konsisten.
-2. **Penyimpangan README vs bab** — sudah didokumentasikan di bible (bab 13 "The Panen Room", guci tanpa label sejak bab 2); jangan disamakan paksa dengan README.
-
-## Catatan lintas novel
-
-- **Lupa Corp lintas novel**: lahir di novel ini (Tuan Lupa, Forgetting Therapy, tenda putih, tiket antrean bernomor); dipinjam kidung-tanah-karam (tiket antrean, tenda dibakar bab 9) dan pegadaian-bunga (klien gudang bab 6, agen bab 12). Pinjaman konsisten dengan Kaidah compendium #7.
-- **Nama gema (klaster Rukmini)**: Rukmini (nenek Nadia, novel ini) vs Rukmini (ibu Wulan, pasar-subuh) vs Bu Rukmi (kidung-tanah-karam) vs Mbok Darmi (novel ini) vs Mbok Darmi (pembeli pasar-subuh bab 1) — pola nama gema Kidungverse yang disengaja (compendium Kaidah #4), tidak disatukan.
+Rukmini tidak menjadi dewa; Dewa Melepas baru dinamai bab 14; persetujuan
+sukarela Tuan Lupa masuk guci; Nadia mengetahui Tuan Lupa mantan dewa di
+bab 7; Dewa Kaus Kaki Hilang tuntas bab 9; Kecil Radiant bab 10.
