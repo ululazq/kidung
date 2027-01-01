@@ -13,7 +13,7 @@ Rook melihat mereka dari kejauhan, di balik gerbang batu yang masih utuh: sosok-
 
 "Menunggu apa?" tanya Rook.
 
-"Menunggu kau." Kest menatapnya. "Menunggu anak yang memilih. Kau pikir gerbang yang kau buka tiga hari lalu tidak terasa oleh raja? Ia tahu kau di sini. Ia mengirim anak-anaknya untuk menjemputmu — atau untuk menghentikanmu."
+"Menunggu kau." Kest menatapnya. "Menunggu anak yang memilih. Kau pikir gerbang yang kau buka beberapa hari lalu tidak terasa oleh raja? Ia tahu kau di sini. Ia mengirim anak-anaknya untuk menjemputmu — atau untuk menghentikanmu."
 
 Rook menatap dua puluh sembilan Wraithborn yang berdiri diam itu. Mereka tidak terlihat seperti musuh. Mereka terlihat seperti orang yang kehilangan dirinya sendiri — tubuh yang berjalan, dengan mata yang kosong dan sesuatu yang sangat tua di dalam Hearth mereka.
 
@@ -21,7 +21,7 @@ Rook menatap dua puluh sembilan Wraithborn yang berdiri diam itu. Mereka tidak t
 
 "Tanpa memberi mereka bahaya yang mereka cari," selesaikan Rook. "Aku tahu."
 
-Ia menatap gerbang batu hitam di tengah alun-alun — gerbang yang ia buka tiga hari lalu, yang menuju ke Penjaga Terakhir dan jawaban yang belum selesai. Di balik gerbang itu, mungkin, ada kebenaran yang bisa menghentikan semua ini. Tapi di antara mereka dan gerbang itu, berdiri dua puluh sembilan anak raja.
+Ia menatap gerbang batu hitam di tengah alun-alun — gerbang yang ia buka beberapa hari lalu, yang menuju ke Penjaga Terakhir dan jawaban yang belum selesai. Di balik gerbang itu, mungkin, ada kebenaran yang bisa menghentikan semua ini. Tapi di antara mereka dan gerbang itu, berdiri dua puluh sembilan anak raja.
 
 "Ada cara lain," kata Kest, pelan. "Kau bisa membiarkan mereka lewat."
 
@@ -83,7 +83,7 @@ Untuk sesaat, ada sesuatu yang berubah di wajah Vesper — sesuatu yang cepat, y
 
 Konfrontasi itu tidak berlangsung lama.
 
-Vesper menyerang tanpa peringatan — cepat, tepat, dengan kecepatan yang jauh melampaui Gold tier yang ia tampilkan, kecepatan yang tidak bisa Rook ikuti. Rook menangkis dengan tangan kosong, dan rasa sakit meledak di lengannya. Levelnya berdenyut — Emerald 45, Emerald 46, Emerald 47 — dan setiap denyut, kegelapan di dadanya bangkit, menawarkan kekuatan, berbisik: *biarkan aku membantu. Biarkan aku menang. Kau tidak bisa menang sendirian.*
+Vesper menyerang tanpa peringatan — cepat, tepat, dengan kecepatan yang jauh melampaui Gold tier yang ia tampilkan, kecepatan yang tidak bisa Rook ikuti. Rook menangkis dengan tangan kosong, dan rasa sakit meledak di lengannya. Levelnya berdenyut — Emerald 46, Emerald 47, Emerald 48 — dan setiap denyut, kegelapan di dadanya bangkit, menawarkan kekuatan, berbisik: *biarkan aku membantu. Biarkan aku menang. Kau tidak bisa menang sendirian.*
 
 "Jangan!" teriak Talia dari kejauhan. "Rook, jangan beri makan—"
 

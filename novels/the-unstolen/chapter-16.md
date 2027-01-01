@@ -11,7 +11,7 @@ Rook berdiri di depan sekolah itu pada pagi hari yang cerah, dengan pisau Mirek 
 
 Satu tahun. Satu tahun sejak ia berdiri di depan gerbang batu hitam dan memilih untuk menjadi pintu yang terkunci. Satu tahun sejak Vesper memotong koneksinya dari sisi raja. Satu tahun sejak ratusan Wraithborn yang terpanggil dibawa pulang — dan sejak dunia mulai belajar bahwa orang yang membawa bekas luka juga bisa membawa harapan.
 
-Banyak yang berubah dalam satu tahun itu. Hearth Decree yang Diperluas disahkan oleh Order, dengan kalimat yang ditulis Elira sendiri. Kest pindah dari Ashes Market ke Heart Garrison — bukan untuk pensiun, tetapi untuk mengajar generasi berikutnya. Mirek berhenti menyembunyikan apa pun, dan menghabiskan hari-harinya berjalan di antara tembok kota, dengan pisau baru di pinggangnya dan senyum yang lebih sering muncul daripada sebelumnya. Dan Talia — Talia mulai menulis buku, bukan laporan. Buku tentang Wraithborn, tentang pilihan, tentang semua hal yang tidak bisa diukur dengan angka.
+Banyak yang berubah dalam satu tahun itu. Hearth Decree yang Diperluas, yang disahkan Order tak lama setelah mereka pulang, kini benar-benar bekerja, dengan kalimat yang ditulis Elira sendiri. Talia, yang auditnya berubah menjadi kesaksian, kini tercatat Gold 33. Mirek, yang mengajar tanpa lagi menyembunyikan apa pun, mengatakan levelnya sendiri telah mencapai Gold 44 — dari pemahaman, katanya, bukan bahaya. Kest pindah dari Ashes Market ke Heart Garrison — bukan untuk pensiun, tetapi untuk mengajar generasi berikutnya. Mirek berhenti menyembunyikan apa pun, dan menghabiskan hari-harinya berjalan di antara tembok kota, dengan pisau baru di pinggangnya dan senyum yang lebih sering muncul daripada sebelumnya. Dan Talia — Talia mulai menulis buku, bukan laporan. Buku tentang Wraithborn, tentang pilihan, tentang semua hal yang tidak bisa diukur dengan angka.
 
 Dan Rook — Rook membangun sekolah.
 
@@ -75,7 +75,7 @@ Sore itu, Mirek menemukan Rook di halaman sekolah.
 
 Lelaki tua itu berdiri di sampingnya dalam keheningan, menatap Wraithborn muda yang sedang berlatih — dan setelah beberapa saat, ia berkata, dengan suara yang pelan:
 
-"Aku dulu membayangkan bahwa jika kau selamat — jika kau berhasil melewati semua ini — kau akan menjadi pahlawan. Seseorang yang berdiri di atas tembok, dengan keris di tangan, dengan dunia yang menatapmu dengan kagum. Aku tidak pernah membayangkan ini."
+"Aku dulu membayangkan bahwa jika kau selamat — jika kau berhasil melewati semua ini — kau akan menjadi pahlawan. Seseorang yang berdiri di atas tembok, dengan pisau di tangan, dengan dunia yang menatapmu dengan kagum. Aku tidak pernah membayangkan ini."
 
 "Apa?" tanya Rook. "Sekolah?"
 
@@ -87,7 +87,7 @@ Mirek menundukkan kepalanya. Untuk sesaat, bahunya bergetar — dan Rook tahu ba
 
 "Terima kasih," bisik Mirek. "Karena memaafkanku."
 
-"Aku yang berterima kasih," jawab Rook, "karena menjemputku di reruntuhan itu. Empat belas tahun yang lalu. Dan karena tetap bersamaku — bahkan ketika kau tidak tahu bagaimana."
+"Aku yang berterima kasih," jawab Rook, "karena membesarkanku sejak ibu pergi. Empat belas tahun yang lalu. Dan karena tetap bersamaku — bahkan ketika kau tidak tahu bagaimana."
 
 ---
 
@@ -95,7 +95,7 @@ Malam itu, Rook berdiri sendirian di atap Heart Garrison, menatap bintang-bintan
 
 Talia sudah tidur — atau setidaknya, sudah pergi ke kamarnya, dengan buku catatan yang tertutup dan senyum yang tidak bisa dibaca. Kest sedang bercerita di halaman sekolah, dengan Wraithborn muda yang duduk melingkar di sekelilingnya. Mirek sedang berjalan-jalan di antara tembok, dengan pisau di pinggangnya yang tidak lagi kosong.
 
-Rook menatap selatan — ke arah Heart of the World, yang berdiri diam di kejauhan, dengan pintu yang terkunci, dengan denyut yang tenang, dengan sesuatu di dalamnya yang sedang bernapas.
+Rook menatap utara — ke arah Heart of the World, yang berdiri diam di kejauhan, dengan pintu yang terkunci, dengan denyut yang tenang, dengan sesuatu di dalamnya yang sedang bernapas.
 
 Dan kemudian, untuk pertama kalinya dalam satu tahun, suara itu kembali.
 
@@ -113,7 +113,7 @@ Rook tidak menegang. Ia tidak merasakan ketakutan. Ia hanya berdiri di atap itu,
 
 Rook menarik napas panjang.
 
-"Aku tidak menjadi raja," katanya, pelan, ke arah selatan. "Aku menjadi diriku sendiri. Dan itu — itu adalah satu-satunya hal yang tidak bisa kau ambil, Hollow King. Itu adalah satu-satunya hal yang tidak bisa kau hitung, tidak bisa kau ramalkan, tidak bisa kau paksa. Itu adalah pilihan."
+"Aku tidak menjadi raja," katanya, pelan, ke arah utara. "Aku menjadi diriku sendiri. Dan itu — itu adalah satu-satunya hal yang tidak bisa kau ambil, Hollow King. Itu adalah satu-satunya hal yang tidak bisa kau hitung, tidak bisa kau ramalkan, tidak bisa kau paksa. Itu adalah pilihan."
 
 Keheningan yang panjang. Lalu suara itu kembali — dan kali ini, ada sesuatu yang tidak pernah Rook dengar dalam suara itu sebelumnya.
 
@@ -129,7 +129,7 @@ Rook berdiri di atap itu dalam keheningan yang panjang. Di dalam dadanya, denyut
 
 Ia menatap bintang-bintang itu — bintang-bintang yang sama yang telah ia lihat sejak ia masih kecil, bintang-bintang yang pernah ia tatap dengan takut pada siapa dirinya.
 
-"Tapi terima kasih," tambahnya, pelan, ke arah selatan. "Karena kau mengingatkanku — bahwa aku bisa memilih. Dan bahwa pilihan itu — pilihan itulah yang membuatku tidak pernah menjadi milikmu."
+"Tapi terima kasih," tambahnya, pelan, ke arah utara. "Karena kau mengingatkanku — bahwa aku bisa memilih. Dan bahwa pilihan itu — pilihan itulah yang membuatku tidak pernah menjadi milikmu."
 
 ---
 

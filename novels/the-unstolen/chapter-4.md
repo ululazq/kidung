@@ -29,7 +29,7 @@ Ia tidak bisa menyelesaikan kalimatnya. Karena di dalam dadanya, kegelapan itu b
 
 Pertempuran itu berlangsung di gerbang Garrison, di bawah hujan yang deras.
 
-Chosen tidak bisa dicuri — tidak, Chosen bisa dicuri, itulah masalahnya: mereka adalah korban yang Hearth-nya telah diambil dan diisi ulang dengan Hearth curian, dan tidak ada yang bisa mengambil kembali apa yang sudah menjadi milik mereka. Mereka bertarung seperti mesin, dengan mata yang kosong dan kekuatan yang tidak pernah lelah, dan dua belas dari mereka adalah lebih dari cukup untuk membuat Garrison yang setengah tidur kewalahan.
+Chosen adalah korban yang Hearth-nya telah diambil dan diisi ulang dengan Hearth curian; yang dicuri dari mereka tidak bisa begitu saja diambil kembali. Mereka bertarung seperti mesin, dengan mata yang kosong dan kekuatan yang tidak pernah lelah, dan dua belas dari mereka adalah lebih dari cukup untuk membuat Garrison yang setengah tidur kewalahan.
 
 "Mereka terlalu banyak!" teriak Ryk, yang menangkis satu Chosen dan dipukul oleh yang lain. "Kita tidak bisa—"
 
@@ -51,7 +51,7 @@ Ia tidak merencanakannya. Ia tidak berpikir. Ia hanya melangkah — dan ketika b
 
 Kegelapan itu bangun.
 
-Bukan dengan lembut. Bukan dengan pelan. Kegelapan itu bangun seperti api yang membakar hutan kering — tiba-tiba, liar, dan lapar. Rook merasakan levelnya melonjak — Silver 28, Silver 29, Silver 30 — dan di belakangnya, sesuatu yang lain bergerak, sesuatu yang lebih tua dari level, sesuatu yang berbicara dengan suara yang tidak bisa ia kendalikan.
+Bukan dengan lembut. Bukan dengan pelan. Kegelapan itu bangun seperti api yang membakar hutan kering — tiba-tiba, liar, dan lapar. Rook merasakan levelnya melonjak — Silver 28, Silver 29, Silver 30, lalu Gold 31, 32, 33 — dan di belakangnya, sesuatu yang lain bergerak, sesuatu yang lebih tua dari level, sesuatu yang berbicara dengan suara yang tidak bisa ia kendalikan.
 
 *"Ya,"* bisik suara itu, dari dalam dirinya. *"Ya. Biarkan aku masuk. Biarkan aku—"*
 
@@ -75,7 +75,7 @@ Dusk berdiri di belakang Rook, dengan pisau yang masih gemetar di tangannya dan 
 
 Levelnya: Gold 34.
 
-Enam level dalam satu pertempuran. Enam level dari bahaya — dan dari sesuatu yang lain, sesuatu yang tidak ingin ia pikirkan.
+Tujuh level dalam satu pertempuran. Tujuh level dari bahaya — dan dari sesuatu yang lain, sesuatu yang tidak ingin ia pikirkan.
 
 "Aku—" Rook menatap Chosen yang jatuh di sekelilingnya, lalu menatap Mirek, yang berdiri di gerbang dengan wajah yang pucat dan mata yang tidak bisa dibaca. "Aku tidak bisa mengendalikannya."
 
@@ -131,9 +131,9 @@ Rook menatapnya lama. Di dalam dadanya, kegelapan itu berdenyut — dan untuk pe
 
 "Aku tidak butuh kau untuk mengendalikannya," kata Talia. "Aku hanya butuh kau untuk tetap menjadi dirimu sendiri. Dan aku bisa melihat — bahkan tanpa Sight — bahwa kau masih dirimu sendiri, Rook."
 
-Rook tidak menjawab. Ia hanya berbalik, dan berjalan ke selatan, dengan Talia di sampingnya dan dua bulan di atas mereka.
+Rook tidak menjawab. Ia hanya berbalik menuju gerbang, dengan Talia di sampingnya dan dua bulan di atas mereka.
 
-Di gerbang, Mirek berdiri dan menatap mereka pergi. Di tangannya, ia memegang sesuatu yang kecil dan gelap — sebuah pisau, dengan gagang yang usang dan bilah yang telah digunakan selama berabad-abad.
+Di gerbang, Mirek berdiri dan menatap mereka datang. Di tangannya, ia memegang sesuatu yang kecil dan gelap — sebuah pisau, dengan gagang yang usang dan bilah yang telah digunakan selama berabad-abad.
 
 "Kest akan tahu cara memakainya," kata Mirek, menyerahkannya kepada Rook. "Tapi kalau ia tidak ada — gunakan ia. Ia adalah pisau Wraithborn yang paling tua yang masih ada. Ia telah melihat banyak anak raja datang dan pergi. Ia tahu cara memotong panggilan itu."
 

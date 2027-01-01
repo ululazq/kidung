@@ -3,7 +3,7 @@ title: "Bab 15: The Chosen"
 chapter: 15
 ---
 
-Butuh waktu tiga minggu untuk membawa mereka pulang.
+Butuh waktu tiga minggu untuk membawa mereka semua pulang — ke rumah masing-masing, ke kota masing-masing.
 
 Ratusan Wraithborn yang terselamatkan — yang datang dari seluruh benua, yang telah berjalan ke utara mengikuti panggilan yang sekarang sudah tidak ada — harus dipulangkan ke rumah mereka, ke keluarga yang mungkin sudah menyerah, ke kota-kota yang mungkin sudah menganggap mereka hilang. Mirek mengirim burung ke Heart Garrison, dan Order menjawab dengan cepat: mereka mengirim tim pemulihan, dengan Hearthwarden yang terlatih dan peta-peta tua, untuk menjemput setiap anak raja yang terselamatkan.
 
@@ -79,11 +79,11 @@ Malam itu, Rook duduk di atap Heart Garrison, menatap bintang-bintang di atas El
 
 Talia menemukannya di sana, seperti yang selalu ia lakukan — dengan buku catatan di tangannya, yang sekarang lebih sering tertutup daripada terbuka.
 
-"Aku mengingat sesuatu," kata Talia, duduk di sampingnya. "Ketika kau pertama kali datang ke ruang arsip Garrison, aku ditugaskan untuk mengauditmu. Mencatat levelmu, Hearth-mu, potensimu. Dan aku tidak bisa melihat apa pun. Aku ingat aku menulis laporan itu — satu halaman kosong, dengan satu kalimat: 'Subjek tidak dapat dibaca. Direkomendasikan: pengawasan lebih lanjut.'"
+"Aku mengingat sesuatu," kata Talia, duduk di sampingnya. "Ketika kau pertama kali datang ke ruang makan Garrison untuk diaudit, aku ditugaskan mencatat levelmu, Hearth-mu, potensimu. Dan aku tidak bisa melihat apa pun — bahkan siluetmu. Aku ingat aku menulis laporan itu malamnya, halaman demi halaman tentang seseorang yang tidak bisa kubaca."
 
 Rook tersenyum. "Dan sekarang?"
 
-"Dan sekarang laporan itu masih ada di ruang arsip." Talia menatapnya. "Dengan satu kalimat yang ditambahkan, bertahun-tahun kemudian, oleh orang yang sama: 'Subjek tidak dapat dibaca. Dan itu adalah hal terbaik yang pernah terjadi padaku.'"
+"Dan sekarang laporan itu masih ada di buku catatanku." Talia menatapnya. "Kemarin aku menambahkan satu kalimat di bawahnya: 'Subjek tidak dapat dibaca. Dan itu adalah hal terbaik yang pernah terjadi padaku.'"
 
 Rook menatapnya lama. Di dalam dadanya, denyut itu berdetak pelan — tenang, seperti jantung yang akhirnya menemukan ritmenya.
 
@@ -101,7 +101,7 @@ Talia tidak menjawab. Ia hanya duduk di samping Rook, di atap Heart Garrison, di
 
 ---
 
-Tiga hari kemudian, Order mengumumkan perubahan Hearth Decree.
+Tiga hari kemudian, Order mengesahkan perubahan Hearth Decree.
 
 Perubahan itu kecil dalam kata-kata, tetapi besar dalam arti: Wraithborn tidak lagi hanya dilindungi — mereka diakui. Diakui sebagai bagian dari dunia ini, dengan hak yang sama, dengan tempat yang sama, dengan pilihan yang sama. Dan di dalam dekrit itu, ada satu kalimat yang ditulis oleh Elira sendiri, yang dikirim ke seluruh benua:
 
@@ -123,11 +123,11 @@ Rook terdiam lama. Lalu, pelan, ia tersenyum — senyum yang tidak bisa dibaca o
 
 "Itulah artinya," kata Mirek. "Menjadi orang yang dipilih oleh pilihan orang lain."
 
-Rook menatap lelaki tua itu lama — lelaki yang telah menemukannya di reruntuhan, yang telah menyembunyikan siapa dirinya, yang telah meminta maaf dengan cara yang salah tetapi dengan hati yang benar. "Terima kasih, Mirek," katanya pelan. "Untuk semua yang kau lakukan. Bahkan yang salah."
+Rook menatap lelaki tua itu lama — lelaki yang telah membesarkannya di Garrison, yang telah menyembunyikan siapa dirinya, yang telah meminta maaf dengan cara yang salah tetapi dengan hati yang benar. "Terima kasih, Mirek," katanya pelan. "Untuk semua yang kau lakukan. Bahkan yang salah."
 
 "Terutama yang salah," jawab Mirek, dengan senyum yang getir. "Karena itulah yang membuatmu menjadi dirimu."
 
-Di kejauhan, di selatan, Heart of the World berdiri diam — dengan pintu yang terkunci, dengan denyut yang tenang, dengan sesuatu di dalamnya yang sedang menunggu.
+Di kejauhan, di utara, Heart of the World berdiri diam — dengan pintu yang terkunci, dengan denyut yang tenang, dengan sesuatu di dalamnya yang sedang menunggu.
 
 Malam itu, Rook tidak bisa tidur.
 
@@ -141,6 +141,6 @@ Semua orang itu. Semua pilihan itu. Semua jalan yang membawanya ke sini.
 
 Di dalam dadanya, denyut itu berdetak sekali — pelan, seperti sesuatu yang setuju.
 
-Di kejauhan, di selatan, Heart of the World tetap berdiri — sunyi, tenang, dengan sesuatu di dalamnya yang sedang menunggu.
+Di kejauhan, di utara, Heart of the World tetap berdiri — sunyi, tenang, dengan sesuatu di dalamnya yang sedang menunggu.
 
 Dan di atap Heart Garrison, di bawah bintang-bintang yang sama, Rook dan Talia duduk berdampingan — dengan buku catatan yang tertutup, dengan denyut yang berdetak pelan, dengan dunia yang baru mulai percaya bahwa orang yang membawa bekas luka juga bisa membawa harapan.

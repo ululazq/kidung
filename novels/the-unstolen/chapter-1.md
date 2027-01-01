@@ -31,9 +31,9 @@ Tetapi ia tahu apa artinya ditatap. Wraithborn selalu ditatap — bahkan di Garr
 
 Rook mengingatnya. Ia mengingat semuanya — Wraithborn selalu mengingat.
 
-Rook mengingat kata-kata itu sekarang, berdiri di lapangan latihan dengan pedang kayu di tangannya. Ia tidak bisa dibaca. Ia adalah halaman kosong. Dan malam itu, sesuatu di dalam halaman kosong itu telah mulai menulis.
+Rook mengingat kata-kata itu sekarang, berdiri di lapangan latihan dengan pedang kayu di tangannya. Ia tidak bisa dibaca. Ia adalah halaman kosong. Dan malam sebelumnya, sesuatu di dalam halaman kosong itu telah mulai menulis.
 
-Sekarang, Rook berusia sembilan belas tahun, dan ia sedang berlatih di lapangan latihan Garrison, dengan pedang kayu di tangannya dan matahari yang baru saja terbit di atas Heart of the World.
+Sekarang, Rook berusia sembilan belas tahun — Shadowstep Silver 26 — dan ia sedang berlatih di lapangan latihan Garrison, dengan pedang kayu di tangannya dan matahari yang baru saja terbit di atas Heart of the World.
 
 "Kau terlalu lambat," kata Mirek, berdiri di tepi lapangan dengan tangan di belakang punggung. "Shadowstep bukan tentang kecepatan kaki. Ia tentang kecepatan keputusan. Bayangan tidak bergerak cepat — bayangan bergerak *lebih dulu*. Kau harus memutuskan ke mana kau akan berada sebelum musuhmu memutuskan ke mana ia akan menyerang."
 

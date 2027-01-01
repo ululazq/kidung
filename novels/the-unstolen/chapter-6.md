@@ -19,25 +19,23 @@ Rook tidak menjawab. Di dalam dadanya, kegelapan itu berdenyut — dan untuk per
 
 ---
 
-Tiga malam sebelumnya, Rook meninggalkan Heart Garrison tanpa pamit.
+Empat malam sebelumnya, Rook meninggalkan Heart Garrison sebelum fajar — bukan tanpa pamit, tetapi dengan pisau Mirek di pinggangnya dan Talia yang memilih ikut di sampingnya.
 
-Bukan karena ia tidak mencintai tempat itu. Bukan karena ia membenci Mirek atau teman-temannya. Ia pergi karena ia telah melihat apa yang terjadi pada Wraithborn lain yang levelnya naik terlalu cepat — anak laki-laki seusianya yang suatu pagi tersenyum dengan mata yang gelap, dan sorenya harus dirantai di ruang bawah tanah.
+Bukan karena ia tidak mencintai tempat itu. Bukan karena ia membenci Mirek atau teman-temannya. Ia pergi karena ia telah melihat apa yang terjadi ketika benih di dalam dirinya diberi makan bahaya — dan ia tidak mau Garrison menjadi tempat berikutnya yang membayar harganya.
 
-Talia menemukannya di jalan setapak yang menuju ke luar kota, dengan sepatu yang masih basah dari sungai dan napas yang memburu.
-
-"Kau lari," katanya, tanpa basa-basi.
+Di gerbang, Talia sempat bertanya apakah ia lari.
 
 "Aku tidak lari. Aku pergi—"
 
-"Ya, kau lari." Talia mengangguk. "Dan kau lari ke arah yang salah. Ashes Market? Itu tempat para pemburu berkumpul. Kau tahu itu."
+"Ya, kau lari," katanya. "Tapi kau lari ke arah yang benar. Ashes Market. Kest. Jawaban."
 
-"Justru itu." Rook menatapnya. "Semakin jauh aku dari mereka — dari Mirek, dari kau, dari semua orang yang aku sayangi — semakin kecil kemungkinan aku menyakiti kalian."
+"Semakin jauh aku dari mereka — dari Mirek, dari semua orang yang aku sayangi — semakin kecil kemungkinan aku menyakiti kalian."
 
 "Dan semakin besar kemungkinan kau mati sendirian."
 
 "Aku lebih memilih itu."
 
-Talia menatapnya lama, dengan Sight yang tidak bisa membaca apa pun dari dirinya — seperti biasa, satu-satunya orang yang tidak bisa ia lihat. Lalu ia menghela napas, dan melangkah berdampingan dengannya, dan tidak pernah bertanya apakah ia boleh ikut.
+Talia menatapnya lama, dengan Sight yang tidak bisa membaca apa pun dari dirinya — seperti biasa, satu-satunya orang yang bahkan siluetnya tidak bisa ia lihat. Lalu ia menghela napas, dan melangkah berdampingan dengannya, dan tidak pernah bertanya apakah ia boleh ikut.
 
 "Kalau begitu kita mati sendirian bersama," katanya, setengah mengejek. "Atau lebih baik: kita bertahan hidup sendirian bersama. Terserah kau."
 
@@ -103,6 +101,8 @@ Chosen itu menatapnya lama. Lalu ia menundukkan kepalanya — sekali, pelan, sep
 
 Di lorong yang sunyi itu, Rook berdiri dengan tangan yang kosong, dengan jantung yang berdetak keras dan kegelapan yang berdenyut di dalam dadanya — dan untuk pertama kalinya, ia merasa bahwa ia telah memenangkan sesuatu. Sesuatu yang tidak bisa diukur dengan level.
 
+Di dalam dadanya, denyut itu berubah — bukan menguat, melainkan menenang — dan levelnya naik satu lagi, Gold 38, tanpa bahaya yang memberinya makan. Bukan dari pertarungan. Dari pemahaman bahwa ia bisa memilih untuk tidak bertarung.
+
 "Kau menolak untuk bertarung," bisik Talia, berdiri di sampingnya. "Dan kau menang."
 
 "Karena bahaya tidak bisa memakanku jika aku tidak memberinya makan," kata Rook, dengan suara yang pelan. "Itu yang kau katakan. Dan kau benar."
@@ -113,11 +113,9 @@ Di lorong yang sunyi itu, Rook berdiri dengan tangan yang kosong, dengan jantung
 
 Setelah Chosen itu pergi, Rook tidak bisa tidur.
 
-Ia duduk di ambang jendela kamarnya, dengan pisau Mirek di pangkuannya, dan menatap kegelapan di luar. Di saku bajunya, surat terakhir Mirek masih terlipat — kertas yang sama yang ia baca ratusan kali sejak ia meninggalkan Garrison.
+Ia duduk di ambang jendela kamarnya, dengan pisau Mirek di pangkuannya, dan menatap kegelapan di luar. Ia teringat kata-kata Mirek di gerbang, sebelum mereka berangkat ke selatan: kegelapan dalam dirinya bukan musuh dan bukan tuan, melainkan bagian dari dirinya — seperti tangan kiri, seperti jantung. Dan ia tidak melawan tangan kirinya. Ia memilih kapan ia bergerak. Temukan Kest di Ashes Market, kata Mirek — Wraithborn tua yang hidup di luar selama tiga ratus tahun. Ia tahu apa artinya bertahan.
 
-*"Rook — jika kau membaca ini, kau telah memilih. Bukan pilihan yang kuinginkan, tapi aku tidak pernah mengajarimu untuk menuruti. Ingat ini: kegelapan dalam dirimu bukan musuhmu, dan bukan tuanmu. Ia adalah bagian dari dirimu — seperti tangan kiri, seperti jantung. Dan kau tidak melawan tangan kirimu. Kau menggunakannya. Kau memilih kapan ia bergerak. Temukan Kest di Ashes Market — Wraithborn tua yang hidup di luar selama tiga ratus tahun. Ia tahu apa artinya bertahan."*
-
-Rook melipat surat itu kembali. Mirek selalu tahu lebih banyak daripada yang ia katakan — dan kali ini, untuk pertama kalinya, Rook merasa bahwa nasihat itu bukan sekadar kata-kata. Itu adalah peta.
+Mirek selalu tahu lebih banyak daripada yang ia katakan — dan kali ini, untuk pertama kalinya, Rook merasa bahwa nasihat itu bukan sekadar kata-kata. Itu adalah peta.
 
 ---
 
@@ -147,12 +145,12 @@ Saat fajar, mereka meninggalkan kota itu.
 
 Rook mengikat pisau Mirek di pinggangnya dan membayar dua keping perunggu untuk sepotong roti — uang terakhir yang ia punya. Talia membeli tinta baru untuk buku catatannya, dan di meja penginapan yang sunyi, ia menulis satu baris di halaman terakhir: *"Tujuan: Ashes Market. Misi: bertahan hidup. Dan mungkin — mungkin — menemukan Wraithborn tua bernama Kest yang tidak menyerah."*
 
-Di gerbang kota, Rook berhenti sejenak dan menoleh ke belakang, ke arah Heart Garrison yang jauh di selatan. Di sana, di balik tembok itu, ada Mirek yang pasti sudah menemukan suratnya — dan ada orang-orang yang akan tidur lebih nyenyak tanpa kehadirannya.
+Di gerbang kota, Rook berhenti sejenak dan menoleh ke belakang, ke arah Heart Garrison yang jauh di utara. Di sana, di balik tembok itu, ada Mirek yang sedang menjaga anak-anak yang tersisa — dan ada orang-orang yang akan tidur lebih nyenyak tanpa kehadirannya.
 
 "Kau bisa kembali," kata Talia, membaca wajahnya. "Belum terlambat."
 
-"Memang." Rook menatap jalan di depan — jalan yang menuju ke utara, menuju tempat di mana Hollow King menunggu, dan menuju jawaban yang tidak akan ia dapatkan di balik tembok. "Tapi aku tidak akan kembali. Bukan karena aku tidak takut. Tapi karena untuk pertama kalinya, ada sesuatu yang aku pilih untuk dikejar — bukan sesuatu yang aku larikan."
+"Memang." Rook menatap jalan di depan — jalan yang menuju ke selatan, ke Ashes Market dan Kest, menuju jawaban yang tidak akan ia dapatkan di balik tembok. "Tapi aku tidak akan kembali. Bukan karena aku tidak takut. Tapi karena untuk pertama kalinya, ada sesuatu yang aku pilih untuk dikejar — bukan sesuatu yang aku larikan."
 
-Talia menatapnya lama. Lalu ia tersenyum — senyum yang lebih hangat dari sebelumnya — dan melangkah ke depan, ke jalan yang menuju utara.
+Talia menatapnya lama. Lalu ia tersenyum — senyum yang lebih hangat dari sebelumnya — dan melangkah ke depan, ke jalan yang menuju selatan.
 
 "Baiklah, kalau begitu." Talia mengangguk pelan. "Kita kejar bersama."

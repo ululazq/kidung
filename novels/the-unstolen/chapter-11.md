@@ -3,19 +3,21 @@ title: "Bab 11: The Truth of Mirek"
 chapter: 11
 ---
 
-Mereka menemukan Mirek di depan gerbang batu hitam, duduk di atas batu dengan pisau yang sama dengan yang pernah ia berikan kepada Rook — atau lebih tepatnya, dengan sarung kosongnya, karena pisau itu sekarang ada di pinggang Rook.
+Mereka mundur ke gerbang batu hitam untuk berkumpul kembali — Vesper dan dua puluh sembilan Wraithborn terpanggil masih berada di lingkaran obelisk di bawah, ditahan oleh kehadiran Penjaga Terakhir, dan Rook tidak mau menghadapi mereka tanpa tahu apa yang akan ia katakan.
+
+Di depan gerbang, duduk di atas batu, menunggu mereka: Mirek, dengan sarung kosong di pinggangnya, karena pisau itu sekarang ada di pinggang Rook.
 
 Wajah Mirek tua dan lelah, dengan debu perjalanan di rambutnya yang abu-abu dan mata yang menatap Rook dengan campuran yang sulit dibaca: lega, dan takut, dan sesuatu yang lain yang tidak bisa Rook sebutkan.
 
-"Kau tahu," kata Mirek, tanpa basa-basi, "ketika aku mengirim kau mencari Kest, aku tidak membayangkan kau akan berakhir di sini — di depan gerbang yang hanya bisa dibuka oleh Wraithborn, dengan dua puluh sembilan anak raja di belakangmu."
+"Kau tahu," kata Mirek, tanpa basa-basi, "ketika aku mengirim kau mencari Kest, aku tidak membayangkan kau akan berakhir di sini — di depan gerbang yang hanya bisa dibuka oleh yang memilih, dengan dua puluh sembilan anak raja di bawah sana."
 
 "Kau mengikutiku," kata Rook. "Sejak kapan?"
 
-"Sejak kau meninggalkan Garrison." Mirek menghela napas. "Aku menemukan suratmu di pagi hari, dan aku mengejarmu sejak itu. Aku tiba di Ashes Market satu hari setelah kau pergi, dan Kest memberitahuku ke mana kau akan pergi. Aku sudah berada di sini sejak kemarin — menonton dari jauh, menunggu."
+"Sejak aku menyusulmu, seperti yang kujanjikan di gerbang." Mirek menghela napas. "Setelah anak-anak di Garrison aman, aku berangkat. Aku tiba di Ashes Market setelah kau pergi ke reruntuhan, lalu kembali lagi ketika kabar panggilan menyebar — dan Kest, lewat burung, memberitahuku ke mana kau akan pergi. Aku sudah berada di sini sejak kemarin — menonton dari jauh, menunggu."
 
 "Menunggu apa?"
 
-"Menunggu sampai aku yakin bahwa kau tidak akan melakukan hal bodoh." Mirek tersenyum — senyum yang lelah, yang tidak mencapai matanya. "Lalu aku melihat kau meletakkan pisaumu di lantai penginapan itu, dan berjalan melewati dua puluh sembilan Wraithborn tanpa senjata, dan naik level dari pemahaman, bukan dari bahaya. Dan aku tahu kau tidak membutuhkan aku untuk menahanmu. Kau membutuhkan aku untuk memberitahumu kebenaran."
+"Menunggu sampai aku yakin bahwa kau tidak akan melakukan hal bodoh." Mirek tersenyum — senyum yang lelah, yang tidak mencapai matanya. "Lalu aku melihat kau berjalan melewati dua puluh sembilan Wraithborn tanpa senjata, dan naik level dari pemahaman, bukan dari bahaya. Dan aku tahu kau tidak membutuhkan aku untuk menahanmu. Kau membutuhkan aku untuk memberitahumu kebenaran."
 
 "Kebenaran apa?" Rook mengerutkan kening.
 
@@ -25,29 +27,29 @@ Mirek menatapnya lama. Lalu ia bangkit, dan berjalan ke arah Rook, dan duduk di 
 
 ---
 
-"Ketika aku pertama kali menemukanmu," kata Mirek, "kau berusia lima tahun."
+"Ketika ibumu menyerahkanmu kepadaku," kata Mirek, "kau berusia lima tahun."
 
-"Aku tahu cerita itu." Rook duduk. "Kau menemukanku di reruntuhan dekat perbatasan — anak yatim, sendirian, dengan tidak ada siapa pun. Kau membawaku ke Heart Garrison, dan kau mengasuhku, dan kau mengajariku—"
+"Aku tahu cerita itu." Rook duduk. "Ibu meninggal ketika aku kecil. Kau membesarkanku di Heart Garrison, dan kau mengajariku—"
 
-"Bukan itu cerita yang sebenarnya," potong Mirek. "Aku tidak menemukanmu. Aku menjemputmu."
+"Bukan itu cerita yang sebenarnya," potong Mirek. "Ibumu tidak meninggal, Rook. Ia pergi."
 
 Rook terdiam.
 
-"Aku menerima surat dari seorang wanita tua di desa perbatasan," lanjut Mirek, dengan suara yang datar. "Ia bilang ada seorang anak Wraithborn yang ditinggalkan di reruntuhan — anak yang lahir dari benih raja, yang ibunya tidak bisa merawatnya karena takut pada apa yang ia bisa menjadi. Ia meminta aku untuk datang. Ketika aku tiba, aku menemukanmu — kau duduk di antara reruntuhan, dengan mata yang gelap dan tenang, dan kau tidak menangis. Kau hanya menatapku, dan kau berkata: 'Kau sudah datang.'"
+"Kau lahir di Garrison — itu benar, aku berdiri di pintu kamarmu malam itu. Ibumu tinggal bersama kita lima tahun. Tetapi benih di dalam dirimu lebih dalam daripada Wraithborn lain, dan ia bisa merasakannya sejak kau bayi. Ia takut — bukan padamu, tetapi pada apa yang akan dilakukan dunia padamu jika mereka tahu. Suatu malam ia datang kepadaku, menyerahkanmu, dan pergi sebelum fajar, supaya tidak ada yang bisa mengikutinya kembali kepadamu." Mirek menatap tangannya. "Aku membiarkanmu percaya ia meninggal. Itu lebih mudah daripada menjelaskan bahwa ibumu memilih pergi untuk melindungimu."
 
 Rook merasakan denyut di dadanya berdetak keras.
 
 "Aku tidak ingat itu," bisiknya.
 
-"Tentu saja tidak. Kau berusia lima tahun." Mirek menghela napas. "Tetapi aku ingat betul bahwa ibumu tidak meninggalkan kau dengan kosong. Ia meninggalkan kau dengan satu pesan — yang ia bisikkan ke telingamu sebelum ia pergi, dan yang kau ulangi kepadaku ketika aku datang. Kau berkata: 'Ibuku bilang aku tidak perlu menjadi apa yang orang takutkan. Aku hanya perlu menjadi apa yang aku pilih.'"
+"Tentu saja tidak. Kau berusia lima tahun." Mirek menghela napas. "Tetapi ia tidak meninggalkan kau dengan kosong. Ia meninggalkan satu pesan — yang ia bisikkan kepadamu sebelum ia pergi, dan yang kau ulangi kepadaku pagi itu. Kau berkata: 'Ibuku bilang aku tidak perlu menjadi apa yang orang takutkan. Aku hanya perlu menjadi apa yang aku pilih.'"
 
 Rook merasakan sesuatu yang hangat di dadanya — sesuatu yang tidak ia kenal, sesuatu yang tidak gelap. "Ia mengatakan itu?"
 
-"Kau yang mengatakannya kepadaku," jawab Mirek. "Dan aku menyimpannya di dalam hatiku selama empat belas tahun — sebagai pengingat bahwa kau, sejak awal, sudah tahu siapa dirimu. Aku hanya tidak ingin dunia ini menghancurkannya sebelum kau sempat membuktikannya." "Tapi aku ingat. Aku ingat bahwa ketika aku melihatmu, aku tahu — dengan cara yang tidak bisa kujelaskan — bahwa kau berbeda dari Wraithborn lain. Bahwa benih di dalam dirimu lebih dalam, lebih tua, lebih kuat. Dan aku takut."
+"Kau yang mengatakannya kepadaku," jawab Mirek. "Dan aku menyimpannya di dalam hatiku selama empat belas tahun — sebagai pengingat bahwa kau, sejak awal, sudah tahu siapa dirimu. Aku hanya tidak ingin dunia ini menghancurkannya sebelum kau sempat membuktikannya. Tapi aku ingat. Aku ingat bahwa ketika aku melihatmu, aku tahu — dengan cara yang tidak bisa kujelaskan — bahwa kau berbeda dari Wraithborn lain. Bahwa benih di dalam dirimu lebih dalam, lebih tua, lebih kuat. Dan aku takut."
 
 "Kau takut padaku?"
 
-"Bukan karena aku takut padamu." Mirek menatapnya. "Aku takut *untukmu*. Aku takut apa yang akan terjadi padamu jika orang tahu siapa dirimu sebenarnya. Jadi aku menyembunyikannya. Aku menyembunyikan siapa dirimu, dan apa yang kau bawa, dan apa yang kau bisa menjadi. Selama empat belas tahun, aku berpura-pura bahwa kau hanyalah anak Wraithborn biasa yang kutemukan — bukan anak yang membawa benih yang paling dalam, bukan anak yang ditulis dalam nubuat Vael."
+"Bukan karena aku takut padamu." Mirek menatapnya. "Aku takut *untukmu*. Aku takut apa yang akan terjadi padamu jika orang tahu siapa dirimu sebenarnya. Jadi aku menyembunyikannya. Aku menyembunyikan alasan ibumu pergi, dan apa yang kau bawa, dan apa yang kau bisa menjadi. Selama empat belas tahun, aku berpura-pura bahwa kau hanyalah anak Wraithborn biasa yang lahir bebas — bukan anak yang membawa benih yang paling dalam, bukan anak yang ditulis dalam nubuat Vael."
 
 "Nubuat Vael?" Rook menatapnya. "Kau tahu tentang—"
 

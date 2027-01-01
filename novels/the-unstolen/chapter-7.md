@@ -27,7 +27,7 @@ Rook tahu ia Wraithborn dari cara orang-orang di sekitar menghindarinya. Bukan d
 
 Wraithborn tua itu menoleh perlahan, dan menatap Rook dengan mata yang gelap — lalu, untuk sesaat, ada sesuatu yang berubah di wajahnya. Bukan terkejut. Bukan senang. Sesuatu yang lebih dekat dengan kesedihan.
 
-"Jadi kau anaknya," kata Kest, dengan suara yang serak seperti kayu tua. "Anak yang ditulis Mirek dalam suratnya. Aku sudah menunggumu — sejak tiga hari yang lalu, ketika ia mengirim burung."
+"Jadi kau anak yang dijaga Mirek," kata Kest, dengan suara yang serak seperti kayu tua. "Anak yang ditulis Mirek dalam pesannya. Aku sudah menunggumu — sejak burungnya tiba, tiga hari yang lalu."
 
 "Kau tahu kami datang?" Talia mengerutkan kening.
 
@@ -51,7 +51,7 @@ Mereka duduk di belakang gerobak, di atas peti-peti kayu, sambil menyeruput teh 
 
 "Berapa umurmu sebenarnya?" tanya Rook.
 
-"Tiga ratus dua belas tahun," jawab Kest, tanpa basa-basi. "Aku lahir lima puluh tahun sebelum Hearth War — sebelum Hollow King disegel, sebelum Wraithborn diburu, sebelum segalanya menjadi seperti sekarang. Aku masih ingat dunia sebelum takut pada kami."
+"Tiga ratus dua belas tahun," jawab Kest, tanpa basa-basi. "Emerald 47, Duskblade — itu yang kukatakan pada orang yang bertanya, karena Sight tidak bisa membacaku. Aku lahir lima puluh tahun sebelum Hearth War — sebelum Hollow King disegel, sebelum Wraithborn diburu, sebelum segalanya menjadi seperti sekarang. Aku masih ingat dunia sebelum takut pada kami."
 
 "Dan kau bertahan." Rook menatapnya. "Tiga ratus tahun. Bagaimana?"
 
@@ -65,7 +65,7 @@ Mereka duduk di belakang gerobak, di atas peti-peti kayu, sambil menyeruput teh 
 
 "Dan kau pikir itu cukup?" Kest tertawa — tawa yang tidak mengejek, tapi sedih. "Panggilan itu bukan seperti undangan yang bisa kau tolak sekali lalu pergi. Ia seperti sungai yang mengalir di dalam dirimu. Kau bisa menolak untuk berenang, tapi sungai itu tetap di sana — dan setiap hari, ia semakin dalam. Kau tidak bisa melawan panggilan. Kau hanya bisa memilih jawabanmu."
 
-Rook terdiam. Kata-kata itu — persis seperti yang dikatakan Mirek dalam suratnya: *temukan Kest, ia tahu apa artinya bertahan.*
+Rook terdiam. Kata-kata itu — persis seperti yang dikatakan Mirek di gerbang: *temukan Kest, ia tahu apa artinya bertahan.*
 
 "Kalau begitu," tanya Rook pelan, "apa jawabanmu, Kest? Selama tiga ratus tahun?"
 
@@ -77,7 +77,7 @@ Di tengah dadanya, tepat di atas jantungnya, ada sebuah bekas luka — bulat, tu
 
 "Apa itu?" Talia mencondongkan tubuh.
 
-"Tiga ratus tahun yang lalu, ketika Hollow King masih bebas, aku adalah salah satu anak kesayangannya." Suara Kest menjadi datar. "Aku tidak memburu. Aku tidak mencuri Hearth. Aku cukup percaya padanya untuk membiarkan ia menanam benih di dalam diriku — benih yang lebih dalam dari Wraithborn lain, benih yang akan tumbuh menjadi wadahnya ketika ia membutuhkannya. Aku adalah kunci cadangannya. Simpanan."
+"Ketika Hearth War berkecamuk dan Hollow King masih bebas, aku adalah salah satu anak kesayangannya." Suara Kest menjadi datar. "Aku tidak memburu. Aku tidak mencuri Hearth. Aku cukup percaya padanya untuk membiarkan kegelapannya tinggal lebih dalam di dalam diriku daripada di dalam Wraithborn lain — cukup dalam untuk tumbuh menjadi wadahnya ketika ia membutuhkannya. Aku adalah kunci cadangannya. Simpanan."
 
 Rook merasakan darahnya berubah dingin.
 
@@ -103,7 +103,7 @@ Rook menelan ludah. "Dan kau? Kau akan ikut denganku?"
 
 Ia meraih ke dalam gerobaknya dan mengeluarkan sebuah peta tua yang digulung — kertasnya menguning, tepinya hangus.
 
-"Ini peta menuju Ruins of the Vael," katanya. "Tapi lebih dari itu — ini peta yang menggambarkan *pintu masuknya*: gerbang yang hanya bisa dibuka oleh Wraithborn. Bukan dengan kekuatan. Dengan darah. Dengan pilihan."
+"Ini peta menuju Ruins of the Vael," katanya. "Tapi lebih dari itu — ini peta yang menggambarkan *pintu masuknya*: gerbang yang hanya bisa dibuka oleh Wraithborn. Bukan dengan kekuatan. Dengan pilihan."
 
 "Kenapa ada pintu seperti itu?" tanya Talia.
 
@@ -135,7 +135,7 @@ Talia tersenyum — senyum yang kecil, senyum yang tidak bisa dibaca oleh siapa 
 
 Malam itu, Rook tidak bisa tidur.
 
-Ia duduk di tepi tempat tidur dengan pisau Mirek di tangannya, menggerakkan mata pisau itu perlahan — bukan untuk melatih serangan, tapi untuk mengingatkan dirinya sendiri bahwa ia masih punya sesuatu yang bisa ia pegang. Di bawah bantalnya, peta menuju Ruins of the Vael tergulung rapat, dan di saku bajunya, surat Mirek masih terlipat hangat.
+Ia duduk di tepi tempat tidur dengan pisau Mirek di tangannya, menggerakkan mata pisau itu perlahan — bukan untuk melatih serangan, tapi untuk mengingatkan dirinya sendiri bahwa ia masih punya sesuatu yang bisa ia pegang. Di bawah bantalnya, peta menuju Ruins of the Vael tergulung rapat, dan kata-kata Mirek di gerbang masih terngiang.
 
 *"Kegelapan dalam dirimu bukan musuhmu, dan bukan tuanmu. Ia adalah bagian dari dirimu — seperti tangan kiri, seperti jantung."*
 

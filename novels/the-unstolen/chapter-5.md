@@ -37,7 +37,7 @@ Rook menatapnya lama. Di dalam dadanya, kegelapan itu berdenyut — dan ia tahu,
 
 "Kau anak raja," kata Vesper, dengan suara yang pelan dan lembut. "Kau membawa sebagian dari dirinya di dalam dirimu — sebagian yang telah ditanam di dalam darahmu sejak Hearth War, yang diwariskan dari generasi ke generasi, yang menunggu untuk diklaim. Dan raja — raja kita — sedang memanggil anak-anaknya. Bukan untuk memaksa mereka. Bukan untuk menggunakan mereka. Tetapi untuk menawarkan mereka sesuatu yang tidak pernah ditawarkan siapa pun kepada mereka."
 
-"Rumah seperti apa?"
+"Sesuatu seperti apa?"
 
 "Rumah." Vesper menatap Rook dengan mata yang basah. "Kau menghabiskan seluruh hidupmu ditatap seperti orang asing, Rook. Kau menghabiskan seluruh hidupmu berpikir bahwa ada sesuatu yang salah dengan dirimu — bahwa kegelapan di dalam dirimu adalah cacat. Tapi raja tidak melihat kegelapan sebagai cacat. Raja melihatnya sebagai warisan. Dan ia tidak menawarkanmu kekuatan — ia menawarkanmu tempat di mana kau tidak perlu menyembunyikan siapa dirimu."
 
@@ -47,7 +47,7 @@ Rook menatapnya lama. Di dalam dadanya, kegelapan itu berdenyut — dan ia tidak
 
 Vesper menatapnya lama. Lalu ia membuka kerah jubahnya — dan di dadanya, tepat di atas Hearth-nya, terbentang sebuah bekas luka: garis gelap yang panjang, seperti akar yang merambat di bawah kulit, seperti jejak sesuatu yang telah ditanam dan kemudian dicabut.
 
-"Aku bukan Wraithborn," katanya, dengan suara yang pelan. "Tapi aku pernah merawat mereka — selama tiga puluh tahun, di sebuah rumah di utara, sebelum Order menemukannya. Aku melihat anak-anak raja lahir. Aku melihat mereka tumbuh. Aku melihat mereka mendengar panggilan itu untuk pertama kalinya — dan aku melihat apa yang terjadi pada mereka yang menolak, dan pada mereka yang menerima." Ia menutup kerahnya. "Aku bukan salah satu dari mereka, Rook. Tapi aku mengenal mereka lebih baik daripada mereka mengenal diri mereka sendiri."
+"Aku pernah merawat mereka," katanya, dengan suara yang pelan — tidak menjawab pertanyaan Rook, dan Talia, yang Sight-nya tidak menemukan apa pun selain siluet gelap pada wanita itu, menyadari penghindaran itu dan menyimpannya. "Selama tiga puluh tahun, di sebuah rumah di utara, sebelum Order menemukannya. Aku melihat anak-anak raja lahir. Aku melihat mereka tumbuh. Aku melihat mereka mendengar panggilan itu untuk pertama kalinya — dan aku melihat apa yang terjadi pada mereka yang menolak, dan pada mereka yang menerima." Ia menutup kerahnya. "Aku mengenal mereka lebih baik daripada mereka mengenal diri mereka sendiri."
 
 ---
 
@@ -103,7 +103,7 @@ Di meja mereka, Rook meninggalkan koin untuk teh — dan sebuah catatan kecil, y
 
 *"Vesper — aku tidak tahu apakah kau benar. Tapi aku tahu satu hal: aku tidak akan menjadi anak raja. Bukan karena aku benci kegelapan di dalam diriku. Tetapi karena aku ingin memilih sendiri siapa diriku — dan aku tidak bisa memilih itu jika aku membiarkan panggilanmu memilih untukku."*
 
-Talia membaca catatan itu ketika Rook tidak melihat, dan untuk sesaat, ia tersenyum — senyum yang pelan, senyum yang tidak bisa ia jelaskan. Lalu ia melipatnya, menyimpannya di saku, dan mengikuti Rook ke jalan.
+Talia membaca catatan itu ketika Rook tidak melihat, dan untuk sesaat, ia tersenyum — senyum yang pelan, senyum yang tidak bisa ia jelaskan. Lalu ia meletakkannya kembali di meja, tepat di tempat Rook meninggalkannya, dan mengikuti Rook ke jalan.
 
 Di belakang mereka, di kedai minuman di tepi desa, Vesper membuka matanya — dan menemukan catatan itu, dan membacanya, dan untuk sesaat, sesuatu yang sangat kompleks melintas di wajahnya: campuran kesedihan, kekaguman, dan sesuatu yang lain — sesuatu yang hampir seperti harapan.
 
@@ -117,7 +117,7 @@ Di belakang mereka, di kedai minuman di tepi desa, Vesper membuka matanya — da
 
 "Tepat." Rook menggenggam pisau Mirek itu erat. "Kest. Mirek bilang Kest tahu cara memotong panggilan itu. Kita harus menemukannya sebelum panggilan itu menemukan cara untuk membuatku berhenti."
 
-Di belakang mereka, di kedai minuman di tepi desa, Vesper membuka matanya — dan tersenyum, dengan senyum yang pelan dan penuh kasih sayang, seperti seorang ibu yang menonton anaknya mencoba melarikan diri dari rumah.
+Di belakang mereka, di kedai minuman di tepi desa, Vesper masih memegang catatan itu, tersenyum dengan senyum yang pelan dan penuh kasih sayang, seperti seorang ibu yang menonton anaknya mencoba melarikan diri dari rumah.
 
 "Ia akan kembali," bisiknya, kepada ruangan yang kosong. "Mereka semua kembali. Karena panggilan itu tidak pernah berhenti — ia hanya menunggu."
 

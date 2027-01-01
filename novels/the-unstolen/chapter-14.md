@@ -13,7 +13,7 @@ Mirek dan Kest menuntun Wraithborn yang bangkit masuk ke dalam ruangan bawah tan
 
 "Maka kita akan menghadapinya bersama." Mirek menatapnya. "Kau tidak harus melakukan ini sendirian, Rook."
 
-"Aku tahu." Rook menatap obelisk itu — batu hitam yang berdenyut pelan, yang menyimpan ingatan Vael, yang telah menunjukkan kepadanya siapa dirinya sebenarnya. "Tapi ada hal-hal yang hanya bisa dilakukan sendirian. Kau mengajariku itu — ketika kau pergi ke utara, bertahun-tahun yang lalu, untuk mencari jawaban tentang Wraithborn. Kau tidak membawaku. Kau pergi sendirian, karena kau tahu bahwa ada pertanyaan yang hanya bisa dijawab oleh orang yang menanyakannya."
+"Aku tahu." Rook menatap obelisk itu — batu hitam yang berdenyut pelan, yang menyimpan ingatan Vael, yang telah menunjukkan kepadanya siapa dirinya sebenarnya. "Tapi ada hal-hal yang hanya bisa dilakukan sendirian. Kau mengajariku itu — bertahun-tahun kau menahan panggilanmu sendiri, setiap malam, tanpa membebankannya pada siapa pun. Ada pertanyaan yang hanya bisa dijawab oleh orang yang menanyakannya."
 
 Mirek terdiam. Lalu, pelan, ia mengangguk.
 
@@ -31,7 +31,7 @@ Bukan dari kejauhan. Dari dalam. Dari tempat yang paling dalam di dadanya, dari 
 
 *"Rook."*
 
-Suara Hollow King — tidak lagi jauh, tidak lagi berbisik. Penuh, jelas, seperti raja yang berbicara dari singgasananya. Dan di dalam suara itu, ada sesuatu yang belum pernah ada sebelumnya: rasa hormat.
+Suara Hollow King — tidak lagi jauh, tidak lagi berbisik. Penuh, jelas, seperti raja yang berbicara dari singgasananya. Hanya Rook yang mendengar kata-katanya; yang lain hanya merasakan tekanannya, seperti udara yang tiba-tiba terlalu berat untuk dihirup. Dan di dalam suara itu, ada sesuatu yang belum pernah ada sebelumnya: rasa hormat.
 
 *"Kau telah melewati semua ujianku. Kau telah menolak Chosen. Kau telah meletakkan pisaumu. Kau telah membuka pintu Vael. Kau telah membangunkan anak-anakku dan membuat mereka memilih. Kau telah mengubah Vesper — yang paling setia di antara anak-anakku — menjadi sesuatu yang bahkan aku tidak bisa kenali. Kau telah melakukan semua itu tanpa mencuri, tanpa memaksa, tanpa memberi makan kegelapan yang kau bawa."*
 
@@ -111,7 +111,7 @@ Ia mengingat ayahnya, yang kembali, yang memaafkannya. Ia mengingat Rook, yang b
 
 Dan Vesper, yang telah menjadi tangan raja selama empat puluh tahun, melakukan hal yang tidak pernah ia bayangkan akan ia lakukan.
 
-Ia menyerang — bukan ke arah musuh, tetapi ke dalam dirinya sendiri.
+Ia menyerang — bukan ke arah musuh, dan bukan dengan bilahnya ke tubuhnya sendiri, tetapi ke dalam dirinya sendiri: ke bagian dirinya yang selama empat puluh tahun menjawab panggilan itu karena takut.
 
 ---
 

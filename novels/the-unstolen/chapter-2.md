@@ -5,7 +5,7 @@ chapter: 2
 
 Talia tiba di Heart Garrison pada hari yang cerah, dengan kereta Order yang berdebu dan satu lencana perak di dadanya yang tampak terlalu besar untuk usianya.
 
-Ia berusia delapan belas tahun — Seer muda yang dikirim Order ke utara untuk "memeriksa situasi Wraithborn". Itu kata-kata yang tertulis di surat penugasannya, dan ia sudah membaca surat itu sepuluh kali selama perjalanan, mencoba menemukan makna yang tersembunyi di antara baris-barisnya.
+Ia berusia delapan belas tahun — Seer muda Silver 21 yang dikirim Order ke utara untuk "memeriksa situasi Wraithborn". Itu kata-kata yang tertulis di surat penugasannya, dan ia sudah membaca surat itu sepuluh kali selama perjalanan, mencoba menemukan makna yang tersembunyi di antara baris-barisnya.
 
 *"Order of the Seal, mengingat Hearth Decree dan kebutuhan untuk memahami ras yang kini dilindungi, menugaskan Seer Talia of Rimbor untuk melakukan audit di Heart Garrison. Ia akan mencatat level, class, dan kondisi Wraithborn yang tinggal di sana, untuk membantu Order memahami cara terbaik untuk mengintegrasikan mereka."*
 
@@ -25,9 +25,9 @@ Di antara para Warden dan pekerja, ia juga mencatat hal-hal yang tidak diminta d
 
 Talia mencatat semuanya. Ia mencatat karena mencatat adalah apa yang dilakukan Seer — melihat, memahami, dan menuliskan kebenaran. Ia tidak tahu bahwa beberapa kebenaran tidak seharusnya dicatat — bahwa beberapa kebenaran, jika ditulis, menjadi lebih nyata daripada yang seharusnya.
 
-Ia duduk di ruang makan panjang dengan tumpukan kertas di depannya, dan satu per satu, orang-orang Garrison datang kepadanya: Warden yang menunjukkan lencana mereka, pekerja yang menyebutkan nama mereka, anak-anak yang berlari melewatinya sambil tertawa. Untuk setiap orang, ia membuka Sight-nya — bagian dari dirinya yang melihat level seperti membaca stat — dan mencatat: nama, usia, level, tier, class.
+Ia duduk di ruang makan panjang dengan tumpukan kertas di depannya, dan satu per satu, orang-orang Garrison datang kepadanya: Warden yang menunjukkan lencana mereka, pekerja yang menyebutkan nama mereka, anak-anak yang berlari melewatinya sambil tertawa. Untuk setiap orang, ia membuka Sight-nya — bagian dari dirinya yang melihat level seperti membaca stat — dan mencatat: nama, usia, level, tier, class. Pada Wraithborn, Sight-nya hanya menemukan siluet gelap tanpa angka; level mereka ia catat dari pengakuan mereka sendiri dan catatan Garrison, bukan dari pembacaan.
 
-"Ryk, Warden Order, Emerald 41, Swordarm," gumamnya, menulis dengan pena yang cepat. "Mirek, Wraithborn, Gold 40, Shadowstep. Lorin, Sil'vael, —" ia berhenti, dan untuk sesaat, matanya menyipit, "— level yang tidak bisa kubaca. Menarik. Sil'vael yang levelnya tidak bisa dibaca jarang sekali."
+"Ryk, Warden Order, Emerald 41, Swordarm," gumamnya, menulis dengan pena yang cepat. "Mirek, Wraithborn, Gold 40 menurut catatannya sendiri, Shadowstep — Sight: tidak terbaca. Lorin, Sil'vael, —" ia berhenti, dan untuk sesaat, matanya menyipit, "— level yang tidak bisa kubaca. Menarik. Sil'vael yang levelnya tidak bisa dibaca jarang sekali."
 
 "Aku sudah sangat tua," kata Lorin, yang duduk di seberangnya dengan teh di tangannya. "Waktu membuat angka menjadi kurang penting."
 
@@ -51,7 +51,7 @@ Ia melihat Rook — pemuda dengan rambut hitam, mata gelap, dan postur yang aneh
 
 Kosong.
 
-Bukan kosong seperti tidak ada — kosong seperti halaman yang belum ditulis, kosong seperti cermin yang tidak memantulkan apa pun. Talia telah membaca ribuan Hearth dalam hidupnya — level, tier, class, integritas — dan ia belum pernah melihat yang seperti ini. Seolah-olah Rook tidak memiliki Hearth sama sekali. Seolah-olah ia adalah lubang dalam bentuk manusia.
+Wraithborn lain pun tidak terbaca — tetapi mereka masih menyisakan siluet gelap, bentuk seseorang yang angkanya disembunyikan kegelapan. Rook tidak menyisakan apa pun. Bukan kosong seperti tidak ada — kosong seperti halaman yang belum ditulis, kosong seperti cermin yang tidak memantulkan apa pun. Talia telah membaca ribuan Hearth dalam hidupnya — level, tier, class, integritas — dan ia belum pernah melihat yang seperti ini. Seolah-olah Rook tidak memiliki Hearth sama sekali. Seolah-olah ia adalah lubang dalam bentuk manusia.
 
 "Kau bisa mencatatnya," ulang Rook, dengan suara yang datar. "Level Silver 27. Shadowstep. Itu yang akan kau tulis, bukan?"
 
@@ -73,7 +73,7 @@ Di belakangnya, Talia duduk dengan pena yang menggantung di tangannya, menatap k
 
 Malam itu, sebelum ia menemukan Rook, Talia menulis laporan pertamanya.
 
-Ia duduk di kamar yang disediakan Garrison — kamar kecil dengan jendela yang menghadap ke utara — dan ia membuka buku catatannya. Di halaman pertama, ia menulis: *"Heart Garrison, hari pertama. Tiga puluh tujuh Warden. Dua belas Wraithborn dewasa, enam anak. Semua tampak sehat. Level dapat dibaca pada semua orang — kecuali satu."*
+Ia duduk di kamar yang disediakan Garrison — kamar kecil dengan jendela yang menghadap ke utara — dan ia membuka buku catatannya. Di halaman pertama, ia menulis: *"Heart Garrison, hari pertama. Tiga puluh tujuh Warden. Dua belas Wraithborn dewasa, enam anak. Semua tampak sehat. Level dapat dibaca pada semua orang selain Wraithborn, yang memang tidak terbaca Sight — tetapi satu di antara mereka berbeda dari yang lain."*
 
 Ia berhenti. Pena di tangannya bergetar sedikit.
 
@@ -101,7 +101,7 @@ Ia berdiri di tepi lapangan selama beberapa menit sebelum Rook menyadarinya. Ket
 
 Talia melangkah lebih dekat. Di bawah cahaya bulan, ia melihat sesuatu yang tidak bisa dilihat Sight-nya: wajah pemuda yang lelah, mata yang gelap dan waspada, dan sesuatu yang lain — sesuatu yang hampir seperti ketakutan, yang disembunyikan di balik ketenangan yang dipelajari.
 
-"Aku tidak bisa melihatmu," kata Talia, dengan suara yang pelan. "Itu yang paling menarik. Aku menghabiskan seluruh hidupku membaca orang — level, tier, class, semua angka yang membuat mereka bisa dipahami. Dan kau — kau adalah satu-satunya orang yang tidak bisa kubaca."
+"Aku tidak bisa melihatmu," kata Talia, dengan suara yang pelan. "Itu yang paling menarik. Wraithborn lain setidaknya menyisakan siluet gelap. Kau tidak menyisakan apa pun. Aku menghabiskan seluruh hidupku membaca orang — level, tier, class, semua angka yang membuat mereka bisa dipahami. Dan kau — kau adalah satu-satunya orang yang bahkan bentuknya tidak bisa kubaca."
 
 "Dan itu membuatmu takut?" tanya Rook.
 

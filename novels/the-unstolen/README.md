@@ -15,7 +15,7 @@ language: "Indonesian"
 
 # The Unstolen
 
-> **Status: Complete** — 16 bab, ~29.800 kata
+> **Status: Complete** — 16 bab, ~30.200 kata
 
 ## Sinopsis
 
@@ -32,8 +32,8 @@ Setelah **The Warden**, segel Hollow King di **Heart of the World** tertutup den
 ## Arc
 
 - **Babak I — The Call (bab 1–4)**: bisikan pertama; Talia tiba; bahaya pertama membangunkan sesuatu di dalam Rook; ia meninggalkan Garrison.
-- **Babak II — The Answer (bab 5–8)**: escape; Kest; Ruins of the Vael; Hollow King berbicara langsung — tawaran takhta; penolakan; panggilan menyebar.
-- **Babak III — The Truth (bab 9–12)**: anak-anak raja mulai terpanggil; Vesper; rahasia Mirek; kebenaran Vael — Wraithborn adalah bekas luka yang diberi suara, bukan benih kutukan.
+- **Babak II — The Answer (bab 5–8)**: Vesper; perjalanan dan penolakan bertarung; Kest; Ruins of the Vael; Hollow King berbicara langsung — tawaran takhta; penolakan; panggilan menyebar.
+- **Babak III — The Truth (bab 9–12)**: anak-anak raja mulai terpanggil; level dari pemahaman; 29 terpanggil di reruntuhan; rahasia Mirek; kebenaran Vael — Wraithborn adalah bekas luka yang diberi suara, bukan benih kutukan.
 - **Babak IV — The Choice (bab 13–16)**: pengepungan; klimaks — Rook menjadi pintu yang terkunci; Vesper mengorbankan diri memutus koneksi; Hearth Decree yang Diperluas; epilog satu tahun kemudian.
 
 ## Tier (gelar sistem)
@@ -50,3 +50,4 @@ Tak bisa dicuri. Tidak bisa dipaksa. Hanya bisa memilih.
 - `outline.md` — outline 16 bab
 - `cover-prompt.md` — prompt cover
 - `chapter-1.md` … `chapter-16.md` — bab
+- `continuity-report.md` — laporan kontinuitas

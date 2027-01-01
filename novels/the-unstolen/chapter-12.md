@@ -17,7 +17,7 @@ Di tengah kota itu, berdiri seorang sosok yang Rook kenal — Penjaga Terakhir, 
 
 "Cerita tentang Wraithborn?" tanya Rook.
 
-"Cerita tentang *bekas luka*." Penjaga itu berjalan di samping Rook, menunjuk ke arah kota yang hidup. "Vael adalah ras yang tidak pernah bertarung. Kami tidak memiliki level seperti ras lain — kami tidak naik dari kekuatan, kami naik dari pemahaman. Kami adalah penjaga ingatan dunia ini. Dan ketika Hollow King pertama kali muncul — ketika ia mulai meminum Hearth dan menjadi lebih kuat dari apa pun yang pernah hidup — kami adalah yang pertama melihat apa yang terjadi pada korbannya."
+"Cerita tentang *bekas luka*." Penjaga itu berjalan di samping Rook, menunjuk ke arah kota yang hidup. "Vael adalah ras yang tidak pernah bertarung. Kami tidak memakai tier seperti ras lain — kami tidak naik dari kekuatan, kami naik dari pemahaman. Kami adalah penjaga ingatan dunia ini. Dan ketika Hollow King pertama kali muncul — ketika ia mulai meminum Hearth dan menjadi lebih kuat dari apa pun yang pernah hidup — kami adalah yang pertama melihat apa yang terjadi pada korbannya."
 
 "Pada korban yang selamat?"
 
@@ -37,6 +37,10 @@ Rook terdiam. Kata-kata itu — sederhana, tetapi mengubah segalanya.
 
 "Dan sekarang kau tahu bahwa itu salah." Penjaga itu menatapnya. "Kegelapan itu tidak ditanam oleh raja. Ia diciptakan oleh *ketahanan* — oleh orang yang bertahan ketika seharusnya mati. Ia adalah bukti bahwa seseorang menolak untuk kosong. Dan itulah mengapa Wraithborn tidak bisa dicuri — karena mereka tidak pernah benar-benar kosong. Ada sesuatu di dalam diri mereka yang telah bertahan melawan raja sendiri."
 
+"Dan cap seratus kami?" tanya Rook. "Angka yang sama dengan cap raja?"
+
+"Bekas luka meniru bentuk luka yang membuatnya," kata Penjaga itu. "Batasmu adalah batasnya — bukan karena ia memberikannya, tetapi karena ketahanan leluhurmu berhenti tepat di tempat kekuatannya berhenti. Angka yang sama, makna yang berlawanan."
+
 "Tapi raja bisa menggunakannya," kata Rook. "Panggilan itu — denyut itu — ia bisa menyentuhnya."
 
 "Karena panggilan itu tidak menyentuh kegelapan." Penjaga itu menatap Rook dengan mata yang tua dan bijak. "Ia menyentuh *ketakutan*. Kau takut pada kegelapan itu — takut bahwa ia milik raja, takut bahwa ia akan menguasaimu, takut bahwa kau pada akhirnya akan menjadi apa yang ia inginkan. Dan ketakutan itu — ketakutan itulah yang ia gunakan. Panggilan itu bukan suara raja di dalam dirimu. Ia adalah gema dari ketakutannya sendiri, yang bergema di dalam ketakutanmu."
@@ -45,7 +49,7 @@ Rook merasakan sesuatu yang aneh di dadanya — seperti kunci yang berputar di t
 
 "Jadi," katanya pelan, "jika aku berhenti takut padanya—"
 
-"Panggilan itu tidak punya apa pun untuk digenggam." Penjaga itu mengangguk. "Kau tidak bisa membuang kegelapan itu — ia adalah bagian dari dirimu, bekas luka yang membentukmu. Tapi kau bisa memilih apa artinya. Kau bisa memilih bahwa ia bukan milik raja. Kau bisa memilih bahwa ia adalah bukti ketahananmu — bukan kutukanmu. Dan pilihan itu, Rook, adalah sesuatu yang tidak bisa diambil oleh siapa pun — bahkan oleh raja yang paling kuat sekalipun."
+"Panggilan itu tidak punya apa pun untuk digenggam." Penjaga itu mengangguk. "Kau tidak bisa membuang kegelapan itu — ia adalah bagian dari dirimu, bekas luka yang membentukmu. Tapi kau bisa memilih apa artinya. Kau bisa memilih bahwa ia bukan milik raja. Kau bisa memilih bahwa ia adalah bukti ketahananmu — bukan kutukanmu. Dan pilihan itu, Rook, adalah sesuatu yang tidak bisa diambil oleh siapa pun — bahkan oleh raja yang paling kuat sekalipun. Pintu hanya bisa dibuka oleh yang memilih, Rook. Dan pintu yang sama bisa ditutup oleh yang memilih."
 
 ---
 
@@ -67,7 +71,7 @@ Untuk sesaat — hanya sesaat — sesuatu berubah di wajah Vesper. Sesuatu yang 
 
 ---
 
-Malam itu, mereka berkemah di ruangan bawah tanah itu, di antara lingkaran Wraithborn yang berdiri diam dan obelisk yang berdenyut pelan.
+Vesper mundur ke ambang pintu dan tidak pergi — tetapi ia juga tidak menyerang, dan Penjaga Terakhir berdiri di antara ia dan obelisk. Malam itu, mereka berkemah di ruangan bawah tanah itu, di antara lingkaran Wraithborn yang berdiri diam dan obelisk yang berdenyut pelan, dengan Vesper mengawasi dari kegelapan di pintu.
 
 Mirek duduk di dekat api unggun kecil, dengan pisau di tangannya yang ia ukir-ukir tanpa tujuan. Talia menulis di buku catatannya, dan sesekali menatap Rook dengan tatapan yang panjang. Kest tertidur dengan punggung menempel pada obelisk, dengan bekas luka di dadanya yang berdenyut samar dalam tidurnya.
 
@@ -115,7 +119,7 @@ Saat fajar, Rook berdiri di depan obelisk itu — sendirian, dengan tangan yang 
 
 Obelisk itu berdenyut — sekali, pelan — seperti sesuatu yang mendengar, dan setuju.
 
-Rook menarik napas panjang. Di dalam dadanya, denyut itu tidak lagi terasa seperti ancaman — ia terasa seperti detak jantung kedua, yang akhirnya belajar berdetak seirama dengan yang pertama. Ia bukan anak raja. Ia bukan nubuat. Ia adalah orang yang memilih — dan besok, ketika Vesper datang dengan segala kekuatannya, ia akan berdiri sebagai orang itu.
+Rook menarik napas panjang. Di dalam dadanya, denyut itu tidak lagi terasa seperti ancaman — ia terasa seperti detak jantung kedua, yang akhirnya belajar berdetak seirama dengan yang pertama. Ia bukan anak raja. Ia bukan nubuat. Ia adalah orang yang memilih — dan besok, ketika pengepungan yang dijanjikan Vesper datang dengan segala kekuatannya, ia akan berdiri sebagai orang itu.
 
 Di belakangnya, di kejauhan, Vesper berdiri di ambang pintu, menatapnya dengan mata yang tidak bisa dibaca.
 

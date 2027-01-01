@@ -9,7 +9,7 @@ Rook merasakannya sebelum ia mendengarnya — denyut di dadanya yang berubah, da
 
 "Mereka datang," katanya. "Banyak. Di luar gerbang."
 
-Mereka naik ke permukaan bersama — Rook, Talia, Mirek, dan Kest — dan apa yang mereka lihat membuat Rook menarik napas.
+Vesper telah pergi sebelum fajar. Mereka naik ke permukaan bersama — Rook, Talia, Mirek, dan Kest, meninggalkan dua puluh sembilan Wraithborn lingkaran obelisk di bawah — dan apa yang mereka lihat membuat Rook menarik napas.
 
 Di seluruh alun-alun, di seluruh jalan-jalan kota yang kosong, di antara air mancur dan rumah-rumah batu yang ditinggalkan, berdiri Wraithborn. Bukan dua puluh sembilan — ratusan. Mereka berdiri diam, seperti lingkaran yang lebih besar di bawah kota, dengan mata yang kosong dan Hearth yang berdenyut serentak. Dan di tengah mereka, di depan gerbang batu hitam, berdiri Vesper — dengan jubah hitam yang berkibar tanpa angin dan mata yang berisi dua warna.
 
@@ -33,7 +33,7 @@ Ia berjalan — tanpa pisau, tanpa level, tanpa bahaya — menuju ratusan Wraith
 
 Wraithborn yang pertama menoleh ketika ia lewat.
 
-"Rook." Seorang lelaki tua dengan janggut putih dan mata yang kosong menoleh ketika ia lewat. "Anak yang memilih. Aku mendengar tentangmu. Aku mendengar bahwa kau menolak takhta." "Anak yang memilih. Aku mendengar tentangmu. Aku mendengar bahwa kau menolak takhta."
+"Rook." Seorang lelaki tua dengan janggut putih dan mata yang kosong menoleh ketika ia lewat. "Anak yang memilih. Aku mendengar tentangmu. Aku mendengar bahwa kau menolak takhta."
 
 "Aku menolak untuk menjadi miliknya," kata Rook, tidak berhenti berjalan. "Tapi aku tidak menolak siapa diriku."
 
@@ -73,7 +73,7 @@ Vesper terdiam — dan untuk sesaat, di balik topeng Gold tier yang kuat itu, ad
 
 "DIAM!" Vesper menyerang.
 
-Serangan itu datang dengan kecepatan Gold tier — cepat, mematikan, ditujukan langsung ke dada Rook. Dan Rook tidak menangkis. Ia tidak menghindar. Ia berdiri — dengan tangan terbuka, dengan denyut di dadanya yang berdetak pelan, dan ia berkata:
+Serangan itu datang dengan kecepatan yang jauh melampaui Gold tier yang ia tampilkan — cepat, mematikan, ditujukan langsung ke dada Rook. Dan Rook tidak menangkis. Ia tidak menghindar. Ia berdiri — dengan tangan terbuka, dengan denyut di dadanya yang berdetak pelan, dan ia berkata:
 
 "Aku tidak akan bertarung denganmu."
 

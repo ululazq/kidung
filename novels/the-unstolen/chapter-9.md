@@ -5,11 +5,11 @@ chapter: 9
 
 Kabar itu menyebar lebih cepat daripada api.
 
-Di kota-kota di seluruh Elenvair, Wraithborn mulai meninggalkan rumah mereka. Bukan dengan paksaan — dengan ketenangan yang aneh, seperti orang yang sedang menuruti panggilan yang tidak bisa mereka tolak. Seorang penjaga gerbang di Wayrest bangun di tengah malam dan berjalan ke utara tanpa alas kaki. Seorang pedagang di Mirek's Crossing menutup tokonya di siang hari bolong dan pergi tanpa membawa dagangannya. Di Heart Garrison sendiri, dua Wraithborn muda — anak-anak yang baru berusia dua puluh tahun, yang tumbuh dengan aman di bawah Hearth Decree — ditemukan meninggalkan tempat tidur mereka, dengan mata yang terbuka dan kosong, melangkah keluar dari gerbang seperti mimpi berjalan.
+Di kota-kota di seluruh Elenvair, Wraithborn mulai meninggalkan rumah mereka. Bukan dengan paksaan — dengan ketenangan yang aneh, seperti orang yang sedang menuruti panggilan yang tidak bisa mereka tolak. Seorang penjaga gerbang di Wayrest bangun di tengah malam dan berjalan ke utara tanpa alas kaki. Seorang pedagang di Mirek's Crossing menutup tokonya di siang hari bolong dan pergi tanpa membawa dagangannya. Di Heart Garrison sendiri, dua Wraithborn muda — remaja yang tumbuh dengan aman di bawah Hearth Decree — ditemukan meninggalkan tempat tidur mereka, dengan mata yang terbuka dan kosong, melangkah keluar dari gerbang seperti mimpi berjalan.
 
 Yang lebih buruk: Wraithborn yang menolak panggilan itu mulai ditemukan mati.
 
-Bukan dibunuh oleh manusia — dibunuh oleh sesuatu yang lain. Tubuh mereka utuh, tanpa luka, tanpa tanda kekerasan. Mereka hanya berhenti bernapas, dengan wajah yang tenang dan Hearth yang kosong — benar-benar kosong, seperti sesuatu yang diambil dari dalam, meninggalkan cangkang.
+Bukan dibunuh oleh manusia — dibunuh oleh sesuatu yang lain. Tubuh mereka utuh, tanpa luka, tanpa tanda kekerasan. Mereka hanya berhenti bernapas, dengan wajah yang tenang dan Hearth gelap yang padam — bukan dicuri, karena Wraithborn tidak bisa dicuri, melainkan diputus dari dalam, seperti denyut yang dipaksa berhenti.
 
 "Vesper," kata Kest, ketika berita itu sampai ke Ashes Market. Wajah tua itu gelap seperti badai. "Ia yang membunuh mereka. Ia datang sebelum panggilan itu — ia adalah tangan raja, yang memastikan tidak ada anak yang memilih untuk berpaling."
 
@@ -23,9 +23,9 @@ Rook dan Talia kembali ke Ashes Market tiga hari setelah meninggalkan Ruins of t
 
 "Aku bisa menghentikan Vesper."
 
-"Vesper?" Talia mengerutkan kening. "Siapa dia sebenarnya — orang yang membunuh Wraithborn yang menolak itu?"
+"Vesper?" Talia mengerutkan kening. "Wanita yang menemui kami di desa itu — yang Sight-ku tidak bisa baca — dialah yang membunuh Wraithborn yang menolak itu?"
 
-"Dulu ia Hearthwarden," jawab Kest. "Salah satu yang terbaik — Gold tier, penjaga kota kecil di selatan. Lalu panggilan itu datang, dan ia memilih untuk menjawab. Bukan karena ia lemah. Karena ia terluka — terluka oleh dunia yang menganggap Wraithborn sebagai ancaman bahkan setelah Hearth Decree. Raja menawarinya sesuatu yang tidak pernah ditawarkan siapa pun: rasa aman. Dan ia percaya."
+"Dulu ia Hearthwarden," jawab Kest. "Salah satu yang terbaik — tercatat Gold tier di arsip Order, penjaga kota kecil di selatan. Catatan, bukan pembacaan Sight; Sight tidak pernah bisa membacanya. Kekuatan aslinya jauh di atas itu — Sapphire 58, kalau kabar lama yang kukumpulkan benar. Lalu panggilan itu datang, dan ia memilih untuk menjawab. Bukan karena ia lemah. Karena ia terluka — terluka oleh dunia yang menganggap Wraithborn sebagai ancaman bahkan setelah Hearth Decree. Raja menawarinya sesuatu yang tidak pernah ditawarkan siapa pun: rasa aman. Dan ia percaya."
 
 Kest menatapnya lama. Lalu ia tertawa — tawa yang rendah dan pahit.
 
@@ -71,11 +71,11 @@ Pagi itu, Rook bangun dengan denyut yang berbeda di dadanya — dan untuk pertam
 
 Ia bukan naik level karena bahaya. Ia naik level karena pemahaman.
 
-Levelnya naik — dari Gold 37 menjadi Emerald 41, lalu Emerald 45 — dalam satu malam, tanpa satu pun pertarungan, tanpa satu pun bahaya. Denyut di dadanya tidak menguat seperti biasanya. Ia justru... berubah. Menjadi lebih tenang, lebih dalam, seperti sungai yang menemukan dasarnya.
+Levelnya naik — dari Gold 38 melewati Emerald 41 sampai Emerald 45 — dalam satu malam, tanpa satu pun pertarungan, tanpa satu pun bahaya. Lompatan yang besar untuk satu malam; pemahaman yang tertahan bertahun-tahun memang tidak selalu datang perlahan. Denyut di dadanya tidak menguat seperti biasanya. Ia justru... berubah. Menjadi lebih tenang, lebih dalam, seperti sungai yang menemukan dasarnya.
 
 "Itu mungkin terjadi?" Talia menatap angka level yang ia baca — bukan dengan Sight-nya, tetapi dari catatan yang Rook tulis. "Naik level tanpa bahaya?"
 
-"Wraithborn tidak naik level dari bahaya," kata Kest, yang sedang menuangkan teh. "Itu yang selalu kita kira — karena kita tidak pernah mencoba cara lain. Wraithborn naik level dari pemahaman. Semakin kita memahami diri kita sendiri — semakin kita memahami kegelapan yang kita bawa — semakin kuat kita menjadi. Bahaya hanyalah jalan pintas yang membuat kita naik cepat dan gila. Pemahaman adalah jalan yang membuat kita naik perlahan dan utuh."
+"Wraithborn tidak naik level dari bahaya," kata Kest, yang sedang menuangkan teh. "Itu yang selalu kita kira — karena kita tidak pernah mencoba cara lain. Wraithborn naik level dari pemahaman. Semakin kita memahami diri kita sendiri — semakin kita memahami kegelapan yang kita bawa — semakin kuat kita menjadi. Bahaya hanyalah jalan pintas yang membuat kita naik cepat dan gila. Pemahaman adalah jalan yang membuat kita naik utuh."
 
 Rook menatap tangannya sendiri. "Jadi selama ini... semua level yang aku dapatkan dari pertarungan, dari ketakutan, dari bahaya — itu semua...?"
 
@@ -127,7 +127,7 @@ Rook menoleh. "Tentang kenapa kau tidak bisa membacaku?"
 
 "Bukan itu." Talia menatap tangannya sendiri. "Aku sudah memberitahumu bahwa Sight-ku tidak bisa melihat levelmu, Hearth-mu, niatmu. Tapi ada satu hal yang belum kuberitahukan: sejak aku bertemu denganmu, aku mulai melihat sesuatu yang tidak pernah kulihat pada orang lain."
 
-"Warna seperti apa?" tanya Rook.
+"Sesuatu seperti apa?" tanya Rook.
 
 "Warna." Talia menatapnya. "Saat aku melihat orang lain, aku melihat angka — level, statistik, potensi. Itu yang selalu kulihat. Tapi saat aku melihatmu, angka-angka itu hilang. Dan sebagai gantinya, aku melihat warna. Warna yang bergerak, berubah, seperti sesuatu yang hidup. Aku tidak tahu apa artinya. Tapi aku tidak pernah melihat warna seperti itu pada siapa pun."
 

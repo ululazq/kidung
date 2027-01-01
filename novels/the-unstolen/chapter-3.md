@@ -19,7 +19,7 @@ Ia menutup buku itu, dan untuk sesaat, ia tidak bisa bernapas. Di dalam dadanya,
 
 ---
 
-Malam itu, Rook duduk di dapur Garrison bersama Wraithborn lain — makan malam yang sama seperti setiap malam, dengan roti hangat dan sup yang berasap. Di seberang meja, seorang Wraithborn muda bernama **Dusk** — baru berusia enam belas tahun, dengan mata yang gelap dan senyum yang cepat — sedang bercerita tentang rencananya untuk menjadi Warden.
+Malam itu, Rook duduk di dapur Garrison bersama Wraithborn lain — makan malam yang sama seperti setiap malam, dengan roti hangat dan sup yang berasap. Di seberang meja, seorang Wraithborn muda bernama Dusk — baru berusia enam belas tahun, dengan mata yang gelap dan senyum yang cepat — sedang bercerita tentang rencananya untuk menjadi Warden.
 
 "Dan aku akan menjadi Warden pertama yang dipilih oleh Wraithborn lain," kata Dusk, dengan bangga. "Bukan karena Order menerimaku — tetapi karena aku layak. Itu yang akan kulakukan."
 
@@ -27,7 +27,7 @@ Malam itu, Rook duduk di dapur Garrison bersama Wraithborn lain — makan malam 
 
 "Aku tahu." Dusk menyeringai. "Tapi akan menyenangkan melihat wajah mereka ketika Wraithborn menjadi Warden yang melindungi mereka."
 
-Di ujung meja, seorang Wraithborn yang lebih tua — **Sable**, yang telah tinggal di Garrison sejak awal — menatap mereka dengan mata yang gelap dan tidak berkedip. "Kalian terlalu muda untuk mengingat," katanya, dengan suara yang pelan. "Terlalu muda untuk mengingat seperti apa rasanya diburu. Kau tidak tahu apa yang kau bicarakan ketika kau berbicara tentang 'layak'."
+Di ujung meja, seorang Wraithborn yang lebih tua — Sable, yang telah tinggal di Garrison sejak awal — menatap mereka dengan mata yang gelap dan tidak berkedip. "Kalian terlalu muda untuk mengingat," katanya, dengan suara yang pelan. "Terlalu muda untuk mengingat seperti apa rasanya diburu. Kau tidak tahu apa yang kau bicarakan ketika kau berbicara tentang 'layak'."
 
 "Aku tahu apa yang kuucapkan," kata Dusk, dengan nada yang sedikit menantang. "Aku lahir di sini. Aku tidak pernah diburu. Aku tidak pernah—"
 
@@ -47,7 +47,7 @@ Sable menatapnya lama. "Aku tahu bahwa kita tidak bisa dicuri. Aku tahu bahwa le
 
 Rook tidak bisa tidur setelah makan malam.
 
-Ia berbaring di baraknya, menatap langit-langit kayu, dan mendengarkan. Di sekelilingnya, Garrison tertidur — tiga puluh tujuh Warden, dua belas Wraithborn, enam anak, dan seorang Seer muda yang sedang menulis laporan tentang rasnya di kamar yang sempit. Di dalam dadanya, kegelapan itu berdenyut — pelan, mantap, seperti jantung yang sedang belajar berdetak. Dan di bawah denyut itu, ia bisa mendengar sesuatu yang lain: bisikan itu, lagi, dari kejauhan, dari dalam dirinya sendiri.
+Ia berbaring di baraknya, menatap langit-langit kayu, dan mendengarkan. Di sekelilingnya, Garrison tertidur — tiga puluh tujuh Warden, dua belas Wraithborn dewasa, enam anak Wraithborn, dan seorang Seer muda yang sedang menulis laporan tentang rasnya di kamar yang sempit. Di dalam dadanya, kegelapan itu berdenyut — pelan, mantap, seperti jantung yang sedang belajar berdetak. Dan di bawah denyut itu, ia bisa mendengar sesuatu yang lain: bisikan itu, lagi, dari kejauhan, dari dalam dirinya sendiri.
 
 *"Kau bertanya tentang rasmu,"* kata suara itu, dengan nada yang hangat dan sabar. *"Kau bertanya tentang anak-anak raja. Kau bertanya tentang cap seratus, tentang level yang naik dari bahaya, tentang kenapa kau tidak bisa dicuri. Aku bisa menjawab semua itu, Rook. Aku satu-satunya yang bisa menjawab semua itu — karena aku yang menulisnya."*
 
@@ -64,8 +64,6 @@ Bisikan itu menghilang — dan Rook duduk di baraknya yang gelap, dengan jantung
 Ia bangkit, dan berjalan ke atap barak — tempat ia selalu pergi ketika ia tidak bisa tidur — dan di sana, ia menemukan Mirek, yang sedang menatap Heart of the World di kejauhan.
 
 ---
-
-Setelah makan malam, Rook menemukan Mirek di atap barak, menatap Heart of the World di kejauhan.
 
 "Kau mendengar apa yang dikatakan Sable," kata Rook, duduk di sampingnya. "Tentang anak-anak raja. Tentang cap seratus. Tentang kenapa kita tidak bisa dicuri."
 

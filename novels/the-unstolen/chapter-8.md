@@ -19,7 +19,7 @@ Di tengah kota, di alun-alun yang sunyi, berdiri sebuah gerbang — gerbang yang
 
 "Gerbang itu," kata Talia, "hanya bisa dibuka oleh Wraithborn."
 
-"Bukan dengan kekuatan," gumam Rook. "Dengan darah. Dengan pilihan."
+"Bukan dengan kekuatan," gumam Rook. "Dengan pilihan."
 
 Ia melangkah maju. Di belakangnya, Talia tidak menghentikannya — tapi ia bisa merasakan kehadirannya, berdiri di sana, menunggu.
 
@@ -55,7 +55,7 @@ Rook menegang. "Siapa kau?"
 
 "Jadi kalian pergi?" Rook mengerutkan kening. "Kalian meninggalkan dunia untuk melawan kalian sendiri?"
 
-"Kami meninggalkan dunia sebelum kami ikut menjadi bagian dari masalahnya." Penjaga itu menatap Rook dengan mata yang tajam. "Kami tahu bahwa setiap ras yang berperang melawan Hollow King — melawan gagasan bahwa kekuatan bisa diambil dari yang lain — akhirnya menyerap sebagian dari gagasan itu sendiri. Ordo Penjaga Segel menciptakan aturan yang mengorbankan Scepter. Para Wraithborn menjadi pemburu Hearth. Bahkan anak-anak raja — bahkan kalian, yang lahir dari benihnya — akhirnya menjadi senjata yang bisa ia pakai."
+"Kami meninggalkan dunia sebelum kami ikut menjadi bagian dari masalahnya." Penjaga itu menatap Rook dengan mata yang tajam. "Kami tahu bahwa setiap ras yang berperang melawan Hollow King — melawan gagasan bahwa kekuatan bisa diambil dari yang lain — akhirnya menyerap sebagian dari gagasan itu sendiri. Order of the Seal menciptakan aturan yang mengorbankan Scepter. Para pemburu Hearth menjadi Cult. Bahkan anak-anak raja — bahkan kalian, yang lahir dari benihnya — akhirnya menjadi senjata yang bisa ia pakai."
 
 "Tapi kau menolak untuk berperang," kata Talia pelan. "Dan kau bertahan. Seribu tahun."
 
@@ -99,6 +99,8 @@ Rook berdiri di tengah ruangan bawah tanah itu, dengan suara raja yang bergema d
 
 *"Karena mereka semua menjawab dengan rasa takut,"* jawab suara itu. *"Mereka takut padaku, atau mereka takut pada diriku sendiri. Tapi kau — kau adalah satu-satunya yang tidak takut. Satu-satunya yang meletakkan pisaunya di lantai. Satu-satunya yang memilih untuk tidak memberi makan kegelapan itu. Kau bukan anak yang takut. Kau anak yang memilih. Dan itu — itulah yang aku butuhkan. Bukan penerus yang kuat. Penerus yang memilih."*
 
+"Tidak," kata Rook, dengan suara yang lebih keras dari yang ia kira. "Aku tidak akan menjadi pewarismu."
+
 Denyut itu berdenyut sekali lagi — dan kemudian, seperti air yang surut, ia pergi.
 
 Rook tersentak, seolah terbangun dari mimpi. Ia menoleh ke Talia, yang menatapnya dengan mata yang penuh kekhawatiran, dan ke Penjaga, yang berdiri diam dengan ekspresi yang tidak bisa dibaca.
@@ -111,7 +113,7 @@ Rook tersentak, seolah terbangun dari mimpi. Ia menoleh ke Talia, yang menatapny
 
 "Dan penolakanmu tidak menghentikan apa pun." Suara Penjaga itu tenang, tapi tajam. "Panggilan itu tidak pergi karena kau menolaknya. Ia justru semakin kuat — karena sekarang ia tahu kau mampu mendengarnya secara langsung. Dan kau bukan satu-satunya yang mendengarnya."
 
-"Apa maksudmu, yang menyebar?" Talia mengerutkan kening.
+"Apa maksudmu?" Talia mengerutkan kening.
 
 "Aku bisa merasakannya dari sini," kata Penjaga itu, menatap ke arah yang jauh. "Denyut itu — denyut panggilan raja — tidak hanya ada di dalam diri Rook. Ia menyebar. Wraithborn lain di seluruh benua mulai mendengar suara yang sama. Beberapa akan menjawab dengan ketakutan. Beberapa akan menjawab dengan kemarahan. Dan beberapa — beberapa akan memilih."
 
@@ -121,7 +123,7 @@ Rook merasakan dingin menjalar di punggungnya. "Mereka akan datang ke sini?"
 
 ---
 
-Malam itu, mereka berkemah di alun-alun kota yang kosong, di bawah bintang-bintang yang bergerak.
+Malam itu, mereka berkemah di alun-alun kota yang kosong, di bawah langit malam yang sesungguhnya.
 
 Rook duduk dengan punggung menempel pada gerbang batu hitam, menatap api unggun yang kecil. Di seberangnya, Talia menulis di buku catatannya — tapi sesekali, ia berhenti dan menatap Rook dengan tatapan yang panjang.
 
