@@ -5,7 +5,7 @@ chapter: 9
 
 Bau batu bara dan lemak masakan malam menyergap mereka begitu palka besi terbuka. Di bawah aula perjamuan istana Purwacala, lorong bawah tanah itu gelap, lembap, dan berbau tembaga — aroma yang tidak bisa dibohongi: tempat ini dijejali mesin. Arka mengikuti Laras menuruni tangga spiral dengan langkah berjinjit, sementara di belakang mereka, Mbah Jaga menutup palka tanpa suara.
 
-"Lorong ini tidak pernah ada di peta istana," bisik Laras, belati Jarum tergenggam di tangan. "Hanya aku yang tahu — karena Warih sendiri yang mengajari para mata-mata muda lewat sini. Ia menyebutnya jalan belakang kekaisaran."
+"Lorong ini tidak pernah ada di peta istana," bisik Laras, belati Jarum tergenggam di tangan. "Hanya aku yang tahu — karena Warih sendiri yang mengajari para mata-mata muda lewat sini. Ia menyebutnya jalan belakang kerajaan."
 
 Arka menoleh ke arah palka yang baru saja mereka lewati. "Bagaimana kau membukanya? Aku tidak melihat kau memegang alat apa pun."
 
@@ -81,7 +81,7 @@ Di ambang lorong, berdiri seorang lelaki dengan jubah hitam bersulam emas, rambu
 
 Kanselir Warih.
 
-"Aku tahu kalian datang, Arka Kael," kata Warih, pelan. "Aku hanya menunggu pintu terbuka."
+"Aku tahu kalian datang, Arka," kata Warih, pelan. "Aku hanya menunggu pintu terbuka."
 
 Arka mengangkat tangannya — guntur berputar di telapaknya, siap meledak. Tapi Warih tidak bergerak. Ia hanya tersenyum.
 
@@ -127,7 +127,7 @@ Di samping Arka, Laras bergerak — pelan, hampir tidak terlihat. Tangannya meny
 
 "Dan kalau kau masuk ke sangkar itu, ia akan memanen gunturmu sampai habis, lalu membunuh kita semua." Laras menatap Warih. "Kalau begitu, lebih baik aku mencoba."
 
-Warih tertawa — pelan, janggal. "Ah, Laras. Murid terbaikku. Aku tahu kau akan datang — aku tahu kau membelot sejak kau berhenti mengirim laporan. Aku membiarkanmu bebas selama ini, karena aku tahu kau akan membawa Arka Kael ke hadapanku lebih cepat daripada seratus mata-mata."
+Warih tertawa — pelan, janggal. "Ah, Laras. Murid terbaikku. Aku tahu kau akan datang — aku tahu kau membelot sejak kau berhenti mengirim laporan. Aku membiarkanmu bebas selama ini, karena aku tahu kau akan membawa Arka ke hadapanku lebih cepat daripada seratus mata-mata."
 
 "Kau salah, Kanselir." Laras menarik Jarum dari pinggangnya — pelan, tanpa terburu-buru. "Aku tidak membawanya ke hadapanmu. Aku membawanya ke hadapan keadilan."
 

@@ -33,7 +33,7 @@ Kekuatan sejati bukan yang paling keras, tetapi yang paling terhubung. Melindung
 | Arka | Protagonis (21) | Penjaga mercusuar Tanjung Guntur. Yatim, dibesarkan Mbah Jaga. Pendiam, banyak diam, jarang marah — tetapi kalau marah, petirnya ikut marah. Merasa bersalah karena kakaknya dibawa sebagai ganti dirinya. |
 | Laras | Sekutu/Romance (20) | Datang sebagai pedagang kurir yang kebetulan singgah. Sebenarnya mata-mata Kanselir Warih yang dikirim untuk mengawasi Arka dan mencuri rahasia Tangan Guntur. Cerdas, licik, pandai berbohong — kini resmi memilih menjadi akar Arka di bab 8. Pedang tipis bernama *Jarum* (belati panjang). |
 | Mbah Jaga | Mentor (60) | Sahabat ayah Arka, penjaga rahasia naskah Empu Guntur. Membawa lore rahasia Sangkar Petir di bab 8. |
-| Danu | Kakak Arka (28) | Pewaris Tangan Guntur yang aktif sebelum Arka. Lima tahun lalu ia menyerahkan diri sebagai ganti Arka. Ditahan di ibukota Kerajaan Tengah, *Purwacala*. Ia melepas Tangan Gunturnya secara sukarela kepadamu lima tahun lalu. |
+| Danu | Kakak Arka (28) | Pewaris Tangan Guntur yang aktif sebelum Arka. Lima tahun lalu ia menyerahkan diri sebagai ganti Arka. Ditahan di ibukota Kerajaan Tengah, *Purwacala*. Ia melepas Tangan Gunturnya secara sukarela kepada Arka lima tahun lalu. |
 | Kanselir Warih | Antagonis | Penguasa de facto Kerajaan Tengah. Ingin mencuri Tangan Guntur untuk membuat senjata perang. |
 | Tamtama Bima | Pembantu (30) | Perwira Kerajaan Utara yang menjaga perbatasan timur. |
 
@@ -49,7 +49,7 @@ Kekuatan sejati bukan yang paling keras, tetapi yang paling terhubung. Melindung
 
 | Fakta | Diketahui siapa | Sejak bab |
 |---|---|---|
-| Tangan Guntur tidak bisa dicabut paksa | Empu Guntur (naskah), Mbah Jaga, Arka, Laras | 8 |
+| Tangan Guntur tidak bisa dicabut paksa | Pemburu Kanselir membocorkannya ke Arka (bab 3); Laras membacanya di buku lore (bab 6); dikonfirmasi naskah Empu Guntur (bab 8) | 3, 6, 8 |
 | Sangkar Petir hanya melumpuhkan sementara | Mbah Jaga (bab 8); dikonfirmasi Arka (bab 10) | 8–10 |
 | Mesin Warih "memanen" reaksi guntur (bukan mencuri) | Warih (bab 9), Danu (bab 9), Arka & Laras (bab 9–10) | 9 |
 | Batu hitam pengendali sangkar + alat sakit di leher Danu | Warih (bab 9), dirampas Laras → Mbah Jaga (bab 10) | 9–10 |
@@ -64,11 +64,11 @@ Kekuatan sejati bukan yang paling keras, tetapi yang paling terhubung. Melindung
 | 2 | Belati Jarum Laras | Dipakai melindungi Arka (bab 7), melawan Warih (bab 10) |
 | 6 | Kalung ibu Laras (liontin petir) | Berpindah tangan ke Arka (bab 12) sebagai janji |
 | 8 | Naskah Empu Guntur (guntur tak bisa dicabut paksa) | Kunci bab 10 (mesin hanya memanen reaksi, bukan mencuri) |
-| 8 | Sangkar Petir hanya melumpuhkan sementara | Ditenbak bab 10 (Arka mengisi ulang guntur dari akar, menghancurkan sangkar) |
-| 9 | Batu hitam pengendali sangkar | Ditenbak bab 10 (dijatuhkan Laras, ditangkap Mbah Jaga) |
-| 9 | Alat sakit di leher Danu | Ditenbak bab 9 (Arka memutus pipanya) dan bab 10 (mati total saat mesin hancur) |
-| 9 | Kunci tua lorong rahasia Laras | Ditenbak bab 8–9 (membuka jalan masuk) |
-| 10 | Guntur yang dipanen tidak bisa diperintah pencuri | Ditenbak bab 11 (guntur curian di tongkat Warih pulang ke Arka) |
+| 8 | Sangkar Petir hanya melumpuhkan sementara | Ditembak bab 10 (Arka mengisi ulang guntur dari akar, menghancurkan sangkar) |
+| 9 | Batu hitam pengendali sangkar | Ditembak bab 10 (dijatuhkan Laras, ditangkap Mbah Jaga) |
+| 9 | Alat sakit di leher Danu | Ditembak bab 9 (Arka memutus pipanya) dan bab 10 (mati total saat mesin hancur) |
+| 9 | Kunci tua lorong rahasia Laras | Ditembak bab 8–9 (membuka jalan masuk) |
+| 10 | Guntur yang dipanen tidak bisa diperintah pencuri | Ditembak bab 11 (guntur curian di tongkat Warih pulang ke Arka) |
 
 ## Sudah didemonstrasikan di bab 9–12
 
@@ -76,3 +76,12 @@ Kekuatan sejati bukan yang paling keras, tetapi yang paling terhubung. Melindung
 10 (Sangkar Petir Raksasa; mesin menarik reaksi guntur — menembak = mengisi ulang mesin; Laras menyerang Warih dengan Jarum, menendang batu hitam → Mbah Jaga menangkap; Warih bertarung dengan pedang; Danu terbelenggu di tiang; Arka di dalam sangkar hampir kosong; Laras menyentuh jemarinya di antara jeruji: "Kau tenang bukan karena tidak ada badai — kau tenang karena ada orang yang kau lindungi"; Arka berhenti melawan, membiarkan kepercayaan mengalir masuk dari akar; guntur yang diisi kepercayaan memecahkan sangkar; mesin kelebihan beban, meledak; Warih kabur; rakyat Purwacala bangkit; penutup: membawa pulang kakak, membebaskan ratusan tahanan.)
 11 (KLIMAKS: fajar dengan api; pertempuran jalan-jalan Purwacala; Danu bertarung tanpa guntur (tongkat rampasan); Laras vs 4 prajurit, melihat Warih di menara dengan tongkat intan berisi guntur curian; Bima + prajurit Kerajaan Utara tiba; Warih menyerang Arka dengan guntur curian; Arka memanggilnya — guntur curian tidak bisa diperintah pencuri, ia pulang ke pemiliknya; petir raksasa dari langit membelah alun-alun; Warih tumbang, menyerah; malam api unggun; Laras: tidak takut karena tahu Arka melindunginya; Arka: "Aku tidak kehilangan gunturku — aku baru saja menemukannya"; lampu mercusuar Tanjung Guntur di ufuk; penutup: badai menunggu, dan tidak menunggu sendirian.)
 12 (EPILOG: 3 bulan kemudian; Perjanjian Tiga Kerajaan ditandatangani; Warih diadili; perjalanan pulang dengan Bima (hadiah kuda+gerobak); Mbah Jaga "pensiun" (sampai ujung bukit); malam pertama di mercusuar: badai besar; Arka menenangkan badai dengan gunturnya (menidurkan, bukan melawan); pagi di dermaga: Laras menyerahkan kalung petir ibunya ke Arka — "Aku tidak akan pergi lagi"; Arka: "Kau sudah di rumah"; Danu mengecat mercusuar, tidak menyesal melepas guntur; Mbah Jaga & Danu main catur; Arka di puncak mercusuar menunggu badai tanpa takut; penutup: "Guntur tidak pernah salah. Ia hanya menunggu — dan kali ini, ia tidak menunggu sendirian.")
+
+## Keputusan kanon (audit ulang 2027-01-02)
+
+- **Rahasia "tak bisa dicabut paksa" bukan pengungkapan bab 8**: pemburu bab 3 sudah mengatakannya ke Arka dan Laras membacanya di *Akar dan Jangkauan* sebelum bab 6. Bab 8 adalah konfirmasi naskah Empu Guntur + fakta baru bahwa Sangkar hanya melumpuhkan sementara.
+- **Percikan sebelum aktif**: pewaris cadangan (Arka kecil, sebelum Danu melepas guntur lima tahun lalu) menunjukkan percikan liar yang belum terarah; "satu pewaris aktif" berarti hanya satu yang bisa memanggil/mengendalikan penuh. Ini mendamaikan ingatan masa kecil bab 1 dan latihan sepuluh tahun bab 2 dengan aturan warisan.
+- **Asal-usul Arka**: bayi yang ditemukan Mbah Jaga di tangga mercusuar (bab 1) adalah anak keluarga penjaga yang dititipkan/ditinggalkan di mercusuar; Danu tetap kakak kandungnya. Detail orang tua tidak diungkap teks dan tidak dikarang audit.
+- **Kalung Laras satu benda**: liontin petir peninggalan ibu Laras; Warih menyisipkan perintah tertulisnya di dalam liontin yang sama (bab 3/6/7/12).
+- **Nama "Arka Kael" bukan kanon**: muncul hanya di mulut Warih bab 9–11 tanpa dasar bible; dihapus. Arka tidak punya nama keluarga di teks.
+- **Umur**: Mbah Jaga 60 (bab 12 diselaraskan), Tamtama Bima 30 — masa dinasnya "bertahun-tahun", bukan dua puluh tahun.

@@ -5,7 +5,7 @@ chapter: 8
 
 Angin sore bertiup dingin menembus celah-celah perbukitan batu di perbatasan barat Kerajaan Tengah. Di bawah naungan pepohonan cemara gunung yang lebat, hamparan rumput liar dan jalan setapak tanah memanjang menuju lembah Purwacala. Di kejauhan ufuk barat, menara-menara hitam ibukota Purwacala menjulang samar di bawah tirai kabut tipis, memancarkan suasana mencekam yang tenang. Bau damar cemara, tanah basah, dan hawa dingin pergunungan berhembus perlahan, membawa desisan angin yang menenangkan.
 
-Di sebuah pelataran batu datar di balik tebing perbatasan, Arka berdiri bersiap dengan kedua kaki terpasang kokoh di atas tanah. Udara lembap Bawah-Purwacala bergetar pelan saat Arka memusatkan fokus pikirannya. Di lengan kanan dan telapak tangannya, percikan petir biru-putih mulai menyembul halus, membakar udara dengan aroma ozon yang khas dan kehangatan yang menjalar.
+Di sebuah pelataran batu datar di balik tebing perbatasan, Arka berdiri bersiap dengan kedua kaki terpasang kokoh di atas tanah. Udara lembap perbatasan bergetar pelan saat Arka memusatkan fokus pikirannya. Di lengan kanan dan telapak tangannya, percikan petir biru-putih mulai menyembul halus, membakar udara dengan aroma ozon yang khas dan kehangatan yang menjalar.
 
 Di depan Arka, Laras berdiri menatapnya tanpa ragu sedikit pun dari jarak tiga langkah. Sebilah belati panjang *Jarum* terselip rapi di pinggangnya. Berbeda dengan hari-hari awal di Tanjung Guntur ketika Laras mengamati gerakan Arka dengan kewaspadaan seorang mata-mata, kali ini mata hitam Laras memancarkan ketenangan, kepasrahan, dan kepercayaan murni.
 
@@ -19,7 +19,7 @@ Sambaran petir biru-putih meloncat dari telapak tangan Arka, meliuk halus mengit
 
 Laras menatap pendaran petir biru di sekeliling jemarinya dengan mata berbinar takjub. "Gunturmu... terasa hangat, Arka. Tidak ada lagi getaran liar yang membakar atau merusak."
 
-"Ini berbeda dari saat saya melindungi warga di Kota Banyu," kata Arka seraya menyerap kembali percikan petir ke dalam tangannya dengan gerakan perlahan. "Di Kota Banyu, akar tumbuh karena keadaan darurat perang. Tapi bersamamu... kamu secara sadar memilih untuk percaya padaku tanpa ada paksaan."
+"Ini berbeda dari saat aku melindungi warga di Kota Banyu," kata Arka seraya menyerap kembali percikan petir ke dalam tangannya dengan gerakan perlahan. "Di Kota Banyu, akar tumbuh karena keadaan darurat perang. Tapi bersamamu... kau secara sadar memilih untuk percaya padaku tanpa ada paksaan."
 
 ---
 
@@ -47,7 +47,7 @@ Mbah Jaga menunjuk bagian ukiran kuno di naskah perkamen.
 
 Dada Arka bergetar hebat saat mendengar kebenaran tersebut. "Jadi... Danu masih memegang status sukarela itu? Warih tidak pernah bisa mencuri guntur Danu?"
 
-"Danu melepaskan guntur aktifnya kepadamu secara sukarela lima tahun lalu agar kekuatannya aman di tanganku," terang Mbah Jaga pelan. "Danu sekarang tidak punya guntur aktif, tetapi Warih juga tidak pernah mendapatkan kekuatan itu! Warih menyandera Danu di penjara Purwacala hanya untuk memancingmu masuk ke dalam Sangkar Petir raksasanya!"
+"Danu melepaskan guntur aktifnya kepadamu secara sukarela lima tahun lalu agar kekuatannya aman di tanganmu," terang Mbah Jaga pelan. "Danu sekarang tidak punya guntur aktif, tetapi Warih juga tidak pernah mendapatkan kekuatan itu! Warih menyandera Danu di penjara Purwacala hanya untuk memancingmu masuk ke dalam Sangkar Petir raksasanya!"
 
 ---
 
@@ -57,21 +57,21 @@ Laras menatap peta benteng Purwacala yang terbentang di atas perkamen Mbah Jaga 
 
 "Tepat sekali, Nduk Laras," pangkas Mbah Jaga seraya menepuk bahu Laras. "Warih mengandalkan kesombongannya. Ia tidak tahu bahwa Arka sekarang punya akar baru yang dipilihnya sendiri."
 
-Laras berbalik menatap Arka. Di bawah pancaran cahaya sore Bawah-Purwacala, Laras memegang tangan kanan Arka, menatap mata Arka dengan kejujuran dan ketetapan hati murni.
+Laras berbalik menatap Arka. Di bawah pancaran cahaya sore perbatasan, Laras memegang tangan kanan Arka, menatap mata Arka dengan kejujuran dan ketetapan hati murni.
 
-"Ingat kata-kataku di terowongan kemarin, Arka," kata Laras lembut namun sangat mantap. "Aku menjadi akarmu bukan karena aku berutang nyawa padamu atas masa laluku. Aku menjadi akarmu karena aku percaya padamu dan perjuanganmu. Selama aku berdiri di sisimu, gunturmu tidak akan pernah sendirian."
+"Ingat kata-kataku di jalan kemarin, Arka," kata Laras lembut namun sangat mantap. "Aku menjadi akarmu bukan karena aku berutang nyawa padamu atas masa laluku. Aku menjadi akarmu karena aku percaya padamu dan perjuanganmu. Selama aku berdiri di sisimu, gunturmu tidak akan pernah sendirian."
 
 Arka membalas genggaman tangan Laras dengan erat, meresapi kehangatan rasa percaya yang kini mengalir kokoh di antara mereka. Kepercayaan yang dipilih secara sadar telah menghancurkan bayang-bayang kesepian yang selama ini membelenggu jiwanya.
 
 "Terima kasih, Laras," kata Arka tulus. "Kita selesaikan ini bersama."
 
-Mbah Jaga tersenum puas menatap kebersamaan kedua anak muda itu. "Malam ini, kabut Purwacala akan menyelimuti gerbang kota. Gunakan penyamaran kurirmu, Laras. Kita memasuki istana Warih sebelum fajar."
+Mbah Jaga tersenyum puas menatap kebersamaan kedua anak muda itu. "Malam ini, kabut Purwacala akan menyelimuti gerbang kota. Gunakan penyamaran kurirmu, Laras. Kita memasuki istana Warih sebelum fajar."
 
 Saat rona jingga kemerahan menyelimuti langit perbatasan Purwacala, Arka, Laras, dan Mbah Jaga melangkah turun dari perbukitan batu. Di hadapan gerbang raksasa ibukota Kerajaan Tengah yang berdiri dingin di bawah kegelapan malam, Laras menggenggam tangan Arka semakin erat.
 
 "Mulai sekarang, kita masuk bersama—atau tidak sama sekali, Arka," bisik Laras penuh keberanian.
 
-Arka menganggukkan kepalanya mantap. Dengan petir yang tenang di tangannya dan akar kepercayaan yang kokoh di dadanya, Arka melangkah menembus gerbang Purwacala untuk menjemput kakaknya dan mengakhiri tirani Kanselir Warih.
+Arka menganggukkan kepalanya mantap. Dengan petir yang tenang di tangannya dan akar kepercayaan yang kokoh di dadanya, ia siap masuk Purwacala untuk menjemput kakaknya dan mengakhiri tirani Kanselir Warih.
 
 ---
 
@@ -103,7 +103,7 @@ Arka menaikkan tudung mantelnya, menyembunyikan pendaran keemasan redup di perge
 
 "Danu telah menunggu lima tahun di dalam sel dingin itu," kata Arka pelan, suaranya jernih dan penuh tekad. "Malam ini, dia akan kembali bersama kita."
 
-Laras tersenum mantap, memegang jemari Arka di bawah lipatan mantelnya. Tiga bayangan pejuang perlawanan itu menyatu di dalam barisan kargo pedagang, melangkah perlahan menembus gerbang ibukota Purwacala di bawah lindungan kegelapan malam.
+Laras tersenyum mantap, memegang jemari Arka di bawah lipatan mantelnya. Tiga bayangan pejuang perlawanan itu menyatu di dalam barisan kargo pedagang, melangkah perlahan menembus gerbang ibukota Purwacala di bawah lindungan kegelapan malam.
 
 ---
 
@@ -113,7 +113,7 @@ Laras membimbing Arka dan Mbah Jaga menyusuri gang sempit di balik pasar malam P
 
 "Sektor penjara bawah tanah terletak tepat di bawah aula perjamuan utama istana Warih," bisik Laras seraya menunjuk palka batu yang tertutup palka besi. "Palka masuknya dijaga oleh kunci mekanis roda gigi ganda dan empat prajurit zirah berat."
 
-Arka mengamati ketebalan dinding benteng dengan ketelitian tinggi. "Saya bisa menggunakan kejutan petir halus untuk menetralkan pengunci elektromagnetik palka tanpa memicu alarm sentral Warih maupun membangkitkan perbekalan penjaga."
+Arka mengamati ketebalan dinding benteng dengan ketelitian tinggi. "Aku bisa menggunakan kejutan petir halus untuk menetralkan pengunci palka tanpa memicu alarm Warih maupun membangunkan para penjaga."
 
 Mbah Jaga mengangguk puas, mengusapkan jarinya ke ukiran tongkat kayunya. "Danu ada di dalam sel paling bawah. Kita bergerak cepat sebelum Warih memindahkan barisan pengintai. Kebasahan malam akan menyamarkan pergerakan kita menuju kedalaman sel bawah tanah yang gelap dan lembap ini."
 

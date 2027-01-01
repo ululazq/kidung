@@ -89,7 +89,7 @@ Bukan satu sambaran — tetapi jaringan, seperti akar pohon yang menyebar di baw
 
 Arka berdiri di ambang pintu, guntur masih berdenyut di tangannya, menatap dua tubuh yang tidak bergerak di bawah hujan.
 
-Di belakangnya, Mbah Jaga berkata pelan: "Itu akar pertamamu, Nak."
+Di belakangnya, Mbah Jaga berkata pelan: "Itu akar barumu, Nak. Yang pertama kali meluas."
 
 ---
 

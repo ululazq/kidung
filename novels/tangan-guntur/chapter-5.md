@@ -119,17 +119,13 @@ Laras menatapnya. Tidak ada ketakutan di matanya. Hanya sesuatu yang berat.
 
 "Kalau aku menyakitinya," katanya, "aku tidak akan menunggu kau mencariku."
 
-"Aku juga tidak pernah merasakannya." Arka menatap tangannya. "Aku bisa merasakan mereka semua sekarang. Setiap orang yang kuselamatkan. Seperti—" ia menatap Laras, "—seperti akar yang tumbuh di tanah yang baik."
-
-Di bawah cahaya matahari, di tengah alun-alun yang mulai pulih, mereka berdiri berhadapan — dua orang yang tidak tahu harus berkata apa, tetapi tidak ingin pergi.
-
 ---
 
 Surat itu tiba sore harinya.
 
 Anak panah dengan gulungan kertas tertancap di pintu gerbang benteng. Bima membukanya, membacanya, dan wajahnya berubah.
 
-"Untuk Arka, pewaris Tangan Guntur," baca Bima, suaranya datar. "Kau telah menunjukkan kekuatanmu. Kanselir Warih terkesan. Serahkan dirimu di Purwacala dalam tiga puluh hari — atau kakakmu, Danu, akan mati. Pilihanku, katamu. Bukan keputusanku."
+"Untuk Arka, pewaris Tangan Guntur," baca Bima, suaranya datar. "Kau telah menunjukkan kekuatanmu. Kanselir Warih terkesan. Serahkan dirimu di Purwacala dalam tiga puluh hari — atau kakakmu, Danu, akan mati. Pilihanmu, bukan keputusanku."
 
 Arka merasakan dunia berhenti.
 
@@ -155,11 +151,11 @@ Bima menghela napas panjang. "Kalau kalian memaksa, aku tidak bisa menghentikan 
 
 Malam itu, di puncak benteng, Bima berdiri di samping Arka, menatap kota yang sedang pulih. Api unggun penerangan menyala di setiap sudut — kota yang tidak tidur setelah diserang.
 
-"Kau tahu, anak muda," kata Bima, "dua puluh tahun aku menjaga perbatasan ini. Aku melihat pasukan datang dan pergi, mata-mata masuk dan keluar, raja-raja berjanji dan mengkhianati. Satu hal yang kupelajari: di dunia ini, hanya ada dua jenis orang yang kau temui di tengah badai. Orang yang kau percaya, dan orang yang kau pikir bisa kau percaya."
+"Kau tahu, anak muda," kata Bima, "bertahun-tahun aku menjaga perbatasan ini. Aku melihat pasukan datang dan pergi, mata-mata masuk dan keluar, raja-raja berjanji dan mengkhianati. Satu hal yang kupelajari: di dunia ini, hanya ada dua jenis orang yang kau temui di tengah badai. Orang yang kau percaya, dan orang yang kau pikir bisa kau percaya."
 
 "Dan Laras?"
 
-Bima menatap Arka lama. "Kau pilih: percaya padaku yang sudah kukenal dua puluh tahun, atau percaya padanya yang kau kenal satu bulan. Aku tidak bisa memutuskan untukmu." Ia berbalik menuruni tangga, lalu berhenti. "Tapi satu hal yang kukatakan: perempuan yang tadi memotong panah di sampingmu, yang berdiri di gerbang itu dan memilih bertarung untuk kotamu — siapa pun dia sebelumnya, ia bukan orang yang sama sekarang. Pertanyaannya, apakah kau cukup berani untuk mempercayai orang yang sedang berubah?"
+Bima menatap Arka lama. "Kau pilih: percaya padaku yang sudah kukenal bertahun-tahun, atau percaya padanya yang kau kenal satu bulan. Aku tidak bisa memutuskan untukmu." Ia berbalik menuruni tangga, lalu berhenti. "Tapi satu hal yang kukatakan: perempuan yang tadi memotong panah di sampingmu, yang berdiri di gerbang itu dan memilih bertarung untuk kotamu — siapa pun dia sebelumnya, ia bukan orang yang sama sekarang. Pertanyaannya, apakah kau cukup berani untuk mempercayai orang yang sedang berubah?"
 
 "Dan apa alasannya?"
 

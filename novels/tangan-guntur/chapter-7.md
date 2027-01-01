@@ -103,11 +103,9 @@ Laras menatapnya lama. "Kau tidak perlu minta maaf."
 
 "Ya," kata Arka. "Itu hal yang dilakukan orang yang memilih."
 
-Laras menerima tangannya. Dan untuk pertama kalinya sejak dapur itu, ketika mereka berjalan berdampingan, tidak ada yang menjaga jarak.
-
 ---
 
-Malam itu, di api unggun, Laras membuka diri lebih dalam dari sebelumnya.
+Malam itu, di api unggun yang sama, Laras membuka diri lebih dalam dari sebelumnya.
 
 "Kau ingin tahu cerita lengkapku," katanya, tanpa didahului pertanyaan. "Aku akan menceritakannya. Sekali ini saja — dan setelah itu, aku tidak akan menceritakannya lagi, karena aku tidak ingin dikenang sebagai cerita itu."
 

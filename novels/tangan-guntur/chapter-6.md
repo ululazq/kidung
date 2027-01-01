@@ -15,11 +15,11 @@ Malam itu, setelah makan malam, Mbah Jaga menaruh sesuatu di meja dapur: setumpu
 
 Surat-surat Laras.
 
-"Kutemukan di balik batu longgar di dinding kamar tamu," kata Mbah Jaga pelan. "Ketika kau pergi ke Kota Banyu, aku membersihkan kamar itu. Batu longgar itu menonjol — aku ingin memperbaikinya, dan kertas-kertas ini jatuh."
+"Kutemukan di balik batu longgar di dinding kamar tamu," kata Mbah Jaga pelan. "Yang pertama kutemukan sejak minggu kedua, sebelum ia menyembunyikannya dengan benar. Sisanya jatuh ketika aku membersihkan kamar itu selagi kalian ke Kota Banyu."
 
 Laras membeku di kursinya. Wajahnya menjadi putih.
 
-"Surat-surat itu," lanjut Mbah Jaga, "ditujukan ke Purwacala. Ke Kanselir Warih. Mereka berisi laporan tentang Arka: kapan ia berlatih, bagaimana gunturnya, siapa yang datang ke tanjung ini, berapa banyak akar yang ia miliki." Lelaki tua itu menatap Laras. "Kau menulis semua ini. Dan kau menulisnya selama berbulan-bulan."
+"Surat-surat itu," lanjut Mbah Jaga, "ditujukan ke Purwacala. Ke Kanselir Warih. Mereka berisi laporan tentang Arka: kapan ia berlatih, bagaimana gunturnya, siapa yang datang ke tanjung ini, berapa banyak akar yang ia miliki." Lelaki tua itu menatap Laras. "Kau menulis semua ini. Dan kau menulisnya berminggu-minggu."
 
 Arka tidak bergerak. Ia duduk di seberang Laras, menatap kertas-kertas itu — laporan yang ditulis tangan yang sama dengan tangan yang membalut lukanya, yang menuangkan tehnya, yang menggenggam tangannya di tengah asap Kota Banyu.
 
@@ -39,7 +39,7 @@ Arka merasakan dunia berputar. Guntur di dalam dirinya — guntur yang selama in
 
 "Dan aku menemukanmu." Laras menelan. "Aku menemukan penjaga mercusuar yang kesepian dengan guntur di tangannya, dan aku menulis laporan pertamaku: *Pewaris ditemukan. Ia sendirian. Ini lebih mudah dari dugaanku.*"
 
-Arka mengenali kalimat itu — kalimat yang ia baca di surat yang jatuh dari batu longgar, beberapa hari lalu, ketika Mbah Jaga menunjukkan surat-surat itu padanya.
+Arka mengenali kalimat itu — kalimat yang ia baca sore tadi, ketika Mbah Jaga menunjukkan surat-surat itu padanya sebelum makan malam.
 
 "Kau mencoretnya," kata Arka pelan. "Kalimat terakhir itu. Kau mencoretnya."
 
@@ -77,7 +77,7 @@ Marah — ya, ia marah. Tetapi setiap kali guntur itu ingin meledak, ia melihat 
 
 "Aku tidak memintamu percaya." Laras berdiri. "Aku hanya memintamu mendengarkan. Lalu kau bisa memutuskan."
 
-Ia melepas kalung peraknya — kalung dengan liontin yang selalu ia sembunyikan — dan membukanya. Dari dalam, ia mengeluarkan selembar kertas tergulung: kertas yang sama dengan surat-surat di meja, tetapi lebih tua, lebih usang.
+Ia melepas kalung peraknya — kalung peninggalan ibunya, yang liontin petirnya disisipi perintah Warih — dan membukanya. Dari dalam, ia mengeluarkan selembar kertas tergulung: kertas yang sama dengan surat-surat di meja, tetapi lebih tua, lebih usang.
 
 "Ini perintah pertamaku," katanya, meletakkannya di meja. "Tulisan tangan Kanselir Warih sendiri. *Lapor setiap minggu. Gagal sekali saja, dan kau tahu harganya.*"
 
@@ -111,7 +111,7 @@ Guntur di dalam dirinya berdenyut — sekali, dua kali — lalu, pelan-pelan, mu
 
 Arka menoleh, terkejut. "Apa?"
 
-"Aku menemukan surat pertamanya sebelum ia menyembunyikannya dengan benar. Aku membacanya, lalu aku meletakkannya kembali." Mbah Jaga menatap Laras. "Aku tidak bilang apa-apa, karena aku ingin melihat apa yang ia pilih. Dan ia memilih. Berkali-kali: ia tidak menulis laporan minggu itu, ia berdiri di sampingmu melawan pemburu, ia bertarung untuk kotamu. Orang yang memilih seperti itu tidak perlu dipaksa — ia hanya perlu diberi kesempatan."
+"Aku membacanya, lalu aku meletakkannya kembali." Mbah Jaga menatap Laras. "Aku tidak bilang apa-apa, karena aku ingin melihat apa yang ia pilih. Dan ia memilih. Berkali-kali: ia tidak menulis laporan minggu itu, ia berdiri di sampingmu melawan pemburu, ia bertarung untuk kotamu. Orang yang memilih seperti itu tidak perlu dipaksa — ia hanya perlu diberi kesempatan."
 
 Laras menatap Mbah Jaga, matanya melebar. "Mbah tahu— sejak minggu kedua?"
 

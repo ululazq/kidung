@@ -121,7 +121,7 @@ Laras menatapnya lama. Di bawah sinar matahari pagi yang baru, dua orang yang pe
 
 Seminggu kemudian, Mbah Jaga mengumumkan pensiun resminya.
 
-"Aku sudah tujuh puluh tahun," katanya, di depan pintu mercusuar, dengan tas di bahunya. "Dan aku sudah cukup lama menjaga guntur ini. Sekarang ada orang yang lebih muda, lebih tenang, dan — maaf, Arka — lebih ganteng untuk menjaganya."
+"Aku sudah enam puluh tahun," katanya, di depan pintu mercusuar, dengan tas di bahunya. "Dan aku sudah cukup lama menjaga guntur ini. Sekarang ada orang yang lebih muda, lebih tenang, dan — maaf, Arka — lebih ganteng untuk menjaganya."
 
 "Aku tidak ganteng," kata Arka.
 

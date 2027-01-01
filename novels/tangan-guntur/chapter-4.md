@@ -3,7 +3,7 @@ title: "Bab 4: Kota Banyu"
 chapter: 4
 ---
 
-"Dua pemburu mati," kata Mbah Jaga, duduk di dapur dengan dua cangkir teh. "Kanselir Warih tidak akan mengirim dua lagi. Ia akan mengirim dua puluh. Dan kali ini, mereka tidak akan datang untuk membunuh akarmu — mereka akan datang untuk memancingmu keluar."
+"Dua pemburu tertangkap," kata Mbah Jaga, duduk di dapur dengan dua cangkir teh. "Kanselir Warih tidak akan mengirim dua lagi. Ia akan mengirim dua puluh. Dan kali ini, mereka tidak akan datang untuk membunuh akarmu — mereka akan datang untuk memancingmu keluar."
 
 Arka menatap tehnya. "Jadi?"
 
@@ -59,7 +59,7 @@ Arka tidak menjawab. Tetapi untuk sesaat, ia menangkap sesuatu di nada suara Lar
 
 Mereka menemukan Bima di halaman benteng, sedang melatih pasukan dengan pedang kayu. Tamtama Bima adalah lelaki besar — lebih besar dari yang Arka bayangkan — dengan bahu selebar gerbang dan janggut yang menutupi setengah wajahnya. Ketika Arka menunjukkan kain bergambar guntur itu, Bima berhenti melatih, memandang kain itu lama, lalu menatap Arka dari atas sampai ke bawah.
 
-"Jadi kau anaknya Jaga," katanya. Suaranya seperti batu yang digeser. "Aku tidak menyangka kau akan datang ke sini — dan aku tidak menyangka kau akan datang membawa teman."
+"Jadi kau anak asuh Jaga," katanya. Suaranya seperti batu yang digeser. "Aku tidak menyangka kau akan datang ke sini — dan aku tidak menyangka kau akan datang membawa teman."
 
 Bima menatap Laras. Mata besar itu menyipit.
 
@@ -87,7 +87,7 @@ Sebelum pasar, Bima membawa Arka ke kamarnya di benteng — ruangan sederhana de
 
 "Laras bukan musuh."
 
-"Kau yakin?" Bima mengeluarkan asap. "Aku memimpin perbatasan ini selama dua puluh tahun, Arka. Aku melihat ratusan orang lewat. Kurir dagang yang tidak singgah di benteng, yang selalu menghitung menara dengan mata, yang membawa belati yang tidak pernah ia sebut — itu bukan kurir. Itu mata-mata, atau calon mata-mata."
+"Kau yakin?" Bima mengeluarkan asap. "Aku memimpin perbatasan ini bertahun-tahun, Arka. Aku melihat ratusan orang lewat. Kurir dagang yang tidak singgah di benteng, yang selalu menghitung menara dengan mata, yang membawa belati yang tidak pernah ia sebut — itu bukan kurir. Itu mata-mata, atau calon mata-mata."
 
 "Ia menyelamatkan nyawaku."
 
@@ -95,7 +95,7 @@ Sebelum pasar, Bima membawa Arka ke kamarnya di benteng — ruangan sederhana de
 
 Arka menatap Bima. "Kau tahu banyak tentang cara kerja Kanselir."
 
-"Karena aku melawannya selama dua puluh tahun." Bima menunjuk peta di dinding. "Kerajaan Tengah sudah lama ingin membuka jalan ke tanjung — jalan menuju Tangan Guntur. Kanselir Warih tidak mengirim pasukan karena ia tahu guntur tidak bisa dirampas. Ia mengirim mata-mata, satu per satu, bertahun-tahun, untuk mencari tahu kapan pewarisnya matang." Bima menatap Arka. "Dan kau, anak muda, adalah guntur yang sedang matang. Aku hanya berharap kau tidak sedang membiarkan mata-mata itu tidur di kamar sebelahmu."
+"Karena aku melawannya bertahun-tahun." Bima menunjuk peta di dinding. "Kerajaan Tengah sudah lama ingin membuka jalan ke tanjung — jalan menuju Tangan Guntur. Kanselir Warih tidak mengirim pasukan karena ia tahu guntur tidak bisa dirampas. Ia mengirim mata-mata, satu per satu, bertahun-tahun, untuk mencari tahu kapan pewarisnya matang." Bima menatap Arka. "Dan kau, anak muda, adalah guntur yang sedang matang. Aku hanya berharap kau tidak sedang membiarkan mata-mata itu tidur di kamar sebelahmu."
 
 Arka tidak menjawab. Tetapi ketika ia meninggalkan kamar Bima, kata-kata itu menempel di kepalanya seperti duri.
 

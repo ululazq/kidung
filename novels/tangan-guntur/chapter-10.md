@@ -11,7 +11,7 @@ Kubah itu luas, setinggi lima rumah bertumpuk, dilapisi pelat tembaga yang menya
 
 Di kaki tiang itu, Warih berdiri — tenang, menunggu, dengan batu hitam di tangannya.
 
-"Akhirnya," katanya. "Aku sudah menunggu lima tahun untuk melihatmu berdiri di ruangan ini, Arka Kael."
+"Akhirnya," katanya. "Aku sudah menunggu lima tahun untuk melihatmu berdiri di ruangan ini, Arka."
 
 "Mesin ini tidak akan berfungsi tanpa guntur yang memenuhinya," kata Arka, melangkah maju. "Dan aku tidak akan memberikannya."
 
@@ -87,7 +87,7 @@ Denyut dari akar-akarnya.
 
 "Kau tahu," kata Arka, membuka matanya, "mesin ini dirancang untuk menarik guntur. Ia tidak dirancang untuk menahan apa yang datang dari arah lain."
 
-"Apa maksudmu?" Warih mengerutkan alis, batu hitam itu terhenti di tangannya.
+"Apa maksudmu?" Warih mengerutkan alis.
 
 Arka tidak menjawab. Ia menatap Laras — lalu menatap Mbah Jaga yang berdiri di balik sangkar dengan tongkatnya terangkat, lalu menatap kakaknya yang terbelenggu di tiang — dan di dalam dadanya, ia merasakan apa yang ia cari: denyut yang sama yang ia rasakan di pelataran batu, denyut dari orang-orang yang ia lindungi.
 

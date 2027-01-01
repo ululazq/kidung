@@ -1,32 +1,34 @@
 # Laporan Kontinuitas: Tangan Guntur
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–12 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Audit ulang penuh: 12/12 bab dibaca terhadap `bible.md` dan `outline.md` (2027-01-02). Laporan lama (2026-08-10) mengklaim nol drift dan tanpa perubahan bab; klaim itu tidak terbukti. Temuan dan perbaikan di bawah; alur besar tidak diubah.
 
-## Ringkasan
+## Status
 
-Dua belas bab diperiksa: nama kanon, sistem Tangan Guntur (akar, tanpa biaya), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov ditembakkan; twist bab 9–10 (mesin Warih memanen reaksi, bukan mencuri; guntur tak bisa dicabut paksa) dan klimaks bab 11 (guntur curian pulang ke pemilik) konsisten. Tidak ada perubahan bab.
+- **Novel**: Complete 12 bab (frontmatter README terverifikasi `status: "Complete"`).
+- **Bible**: tabel siapa-tahu-apa dikoreksi, typo dan sisa kata ganti orang kedua dibersihkan, keputusan kanon audit ulang dicatat.
 
-## Konsistensi terkonfirmasi
+## Temuan & perbaikan
 
-- **Nama kanon**: Arka, Laras, Mbah Jaga, Danu, Kanselir Warih, Tamtama Bima, Empu Guntur; Nusakara, Tanjung Guntur, Kota Banyu, Purwacala, Sangkar Petir, Jarum. Nol drift.
-- **Sistem Tangan Guntur**: warisan darah (satu pewaris aktif per generasi; yang lain tidur); petir dari langit, perisai petir; **Akar** = orang yang dilindungi + memilih memercayai (jalur petir — makin banyak akar makin luas & tenang; akar yang dipilih sadar 100× lebih kokoh, bab 8); **tidak ada biaya** bagi pemilik maupun akar; Hukum Kesepian (tanpa akar = guntur liar — gejala, bukan harga); Ketenangan (petir mematuhi yang tenang); **guntur TIDAK BISA dicabut paksa** (bab 8) — Sangkar Petir hanya melumpuhkan sementara, mesin Warih "memanen reaksi", bukan mencuri; kekuatan berpindah hanya jika dilepas sukarela. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: belati Jarum Laras (bab 2 → bab 7 melindungi Arka → bab 10 melawan Warih); kalung ibu Laras (bab 6 → bab 12 diserahkan ke Arka sebagai janji); naskah Empu Guntur (bab 8 → bab 10 kunci — mesin hanya memanen reaksi); Sangkar Petir hanya melumpuhkan sementara (bab 8 → bab 10 Arka mengisi ulang dari akar, menghancurkan sangkar); batu hitam pengendali sangkar (bab 9 → bab 10 dijatuhkan Laras, ditangkap Mbah Jaga); alat sakit leher Danu (bab 9 → bab 9 pipa diputus → bab 10 mati total saat mesin hancur); kunci tua lorong Laras (bab 9 → bab 8–9 jalan masuk); guntur curian tidak bisa diperintah pencuri (bab 10 → bab 11 guntur di tongkat Warih pulang ke Arka).
-- **Siapa tahu apa**: guntur tak bisa dicabut paksa (Empu Guntur naskah, Mbah Jaga, Arka, Laras — bab 8); Sangkar Petir sementara (bab 8, dikonfirmasi Arka bab 10); mesin Warih memanen reaksi (Warih/Danu bab 9, Arka & Laras bab 9–10); batu hitam + alat sakit (bab 9–10); guntur curian tak bisa diperintah (Arka bab 11); akar sadar 100× (bab 8, dibuktikan 10–11); Arka menenangkan badai (bab 12). Konsisten.
-- **Timeline**: 12 bab → epilog 3 bulan kemudian (Perjanjian Tiga Kerajaan, Warih diadili, malam pertama di mercusuar, pagi di dermaga). Rantai tidak putus; bab 12 menutup dengan badai yang dinantikan tanpa takut.
-- **Panjang bab**: 12/12 dalam band (min 1.810, maks 2.180). Nol H1, nol duplikasi.
+1. **Rahasia utama bocor lebih awal dari klaim bible** — pemburu Kanselir bab 3 sudah memberi tahu Arka bahwa guntur tidak bisa dirampas, hanya diberikan; Laras membacanya di buku lore sebelum bab 6. Bible lama mencatat pengungkapan bab 8. Tabel siapa-tahu-apa dikoreksi: bab 8 adalah konfirmasi naskah Empu Guntur, fakta barunya Sangkar hanya melumpuhkan sementara.
+2. **"Dua pemburu mati" (bab 4)** — padahal bab 3 mereka pingsan, diikat, dan diinterogasi. Diubah menjadi "tertangkap". Sejalan dengan itu "akar pertamamu" bab 3 menjadi "akar baru yang pertama kali meluas", karena Mbah Jaga sudah akar Arka sejak bab 1.
+3. **Umur vs masa dinas** — Tamtama Bima (30) disebut menjaga perbatasan dan melawan Warih "dua puluh tahun" (bab 4–5); diubah menjadi "bertahun-tahun". Mbah Jaga berubah 60 → "tujuh puluh tahun" di bab 12; diselaraskan ke 60 sesuai bible dan bab 1.
+4. **Nama tanpa kanon "Arka Kael"** — muncul hanya di mulut Warih bab 9–11, tidak ada di bible/README. Dihapus; Arka tidak punya nama keluarga di teks.
+5. **Blok tempelan/duplikasi** — bab 5 ada sisa dialog alun-alun yang nyasar sesudah adegan Bima–Laras (dihapus); bab 7 dua adegan api unggun bertumpuk dengan ekor duplikat (dirapikan); bab 11 sapaan Bima "anak petir" terulang dua kali (satu dihapus).
+6. **Versi penemuan surat Laras bertabrakan (bab 6)** — Mbah Jaga menemukan surat saat membersihkan kamar vs tahu sejak minggu kedua; Arka disebut membaca surat "beberapa hari lalu" padahal adegan pengungkapan baru terjadi. Disatukan: surat pertama ditemukan minggu kedua, sisanya saat membersihkan kamar, Arka membacanya sore sebelum makan malam. "Berbulan-bulan" menulis laporan menjadi "berminggu-minggu" (Laras baru sebulan di tanjung).
+7. **Kalung Laras** — liontin berisi perintah Warih (bab 3/6) dan liontin petir peninggalan ibu (bab 7/12) adalah benda yang sama; ditegaskan di bab 6 dan bible.
+8. **Selip bab 8** — register "saya/kamu" Arka menjadi "aku/kau"; "Bawah-Purwacala" (istilah kota bawah novel lain) menjadi "perbatasan"; "aman di tanganku" dari mulut Mbah Jaga menjadi "di tanganmu"; "tersenum" → "tersenyum" (2×); "di terowongan kemarin" (tidak pernah ada) menjadi "di jalan kemarin"; Arka tidak lagi "menembus gerbang" sebelum adegan persiapan penyusupan. Bab 9 "jalan belakang kekaisaran" menjadi "kerajaan"; bab 10 batu hitam tidak lagi tiba-tiba kembali ke tangan Warih; bab 11 "berpaling padaku" → "dariku", guntur panenan "bertahun-tahun" diluruskan (mesin memanen reaksi Arka, bukan panenan lama), dan Danu tidak lagi disebut belum pernah melihat mercusuar tempat ia dibesarkan.
+9. **Sistem warisan vs masa kecil Arka** — bible "satu pewaris aktif, yang lain tidur" bertabrakan dengan petir masa kecil bab 1 dan latihan sepuluh tahun bab 2, padahal Danu baru melepas guntur lima tahun lalu. Keputusan kanon dicatat di bible: pewaris cadangan menunjukkan percikan liar belum terarah; aktif berarti bisa memanggil/mengendalikan penuh.
 
-## Perbaikan yang diterapkan
+## Yang terverifikasi konsisten
 
-Tidak ada — bab dan bible sinkron (bible "Terakhir diperbarui: bab 12 (TUNTAS)" terverifikasi).
+- Nama kanon Arka, Laras, Mbah Jaga, Danu, Kanselir Warih, Tamtama Bima, Empu Guntur, Nusakara, Tanjung Guntur, Kota Banyu, Purwacala, Sangkar Petir, Jarum — tanpa drift setelah perbaikan di atas.
+- Sistem akar tanpa biaya, hukum kesepian, ketenangan, dan guntur curian yang pulang ke pemilik (bab 11) konsisten dengan bible.
+- Chekhov: Jarum (bab 1/3 → 7 → 10), kalung ibu (→ bab 12), kunci tua lorong (bab 8 → 9), batu hitam (bab 9 → 10), alat sakit Danu (bab 9 diputus → mati), naskah Empu Guntur (bab 8 → 10).
+- Ultimatum 30 hari bab 5 tidak dilanggar: perjalanan 12 hari (bab 7) plus persiapan masih di dalam tenggat.
+- Nusakara tetap nama gema lintas dunia paralel (keputusan lama dipertahankan, tidak disilang-referensikan).
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Sisa (dicatat apa adanya)
 
-1. **Laras mata-mata → akar** — perpindahan sisi dimotivasi bertahap (bab 3–8); keputusan memilih jadi akar di bab 8 dipegang bab-bab sesudahnya. Sah.
-2. **Tamtama Bima** — hadir bab 11 (pasukan Kerajaan Utara tiba); perannya penyelamat taktis, bukan arc penuh. Keputusan desain.
-
-## Catatan lintas novel
-
-- **Nusakara — DIPUTUSKAN nama gema (2026-08-10)**: dua dunia paralel mandiri berbagi nama gugusan (tangan-guntur × sang-garuda), nol hubungan kanon. Bukti: nol kosakata semesta bersama ("ketukan" di sini = ketukan pintu biasa, bukan kode irama), nol tempat/faksi tumpang tindih, nol silang-referensi. Sistem tidak saling bocor (nol roh penerbang di sini, nol Tangan Guntur di sang-garuda). Dicatat di compendium seksi 6 + bible kedua novel — jangan disatukan.
-- **Nama gema (klaster Danu)**: Danu (kakak Arka, novel ini) vs Empu Danu (mentor the-cinder-relic) vs Ki Danu Sasangka (antagonis kidung-tanah-karam) — tiga Danu Kidungverse; dicatat sebagai gema, tidak disatukan.
-- **Tema "kekuatan dari koneksi/kepercayaan"** — klaster tanpa-trade-off Kidungverse (angin, sarung, fajar, kidung, guntur); sistem unik novel ini.
+- Asal-usul Arka (bayi di tangga mercusuar) vs Danu kakak kandung dan "sahabat ayah Arka" tidak pernah dijelaskan teks; bible mencatat tafsir minimal tanpa mengarang detail orang tua. Jika plain ingin, ini benang yang layak ditutup eksplisit.
+- Bab 11 "besok kita pulang" vs epilog tiga bulan kemudian: teks melompat tanpa menyebut mereka tinggal di Purwacala selama masa peralihan; dibiarkan sebagai elipsis epilog.
+- Bima tiba di Purwacala tepat waktu bab 11 tanpa persiapan perjalanan; diterima sebagai bala bantuan perbatasan, bukan drift.

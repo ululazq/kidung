@@ -5,7 +5,7 @@ chapter: 11
 
 Fajar Purwacala datang dengan api.
 
-Ketika mesin di bawah istana meledak, kubah itu runtuh dari dalam — pipa-pipa tembaga meledak satu per satu, dan guntur yang telah dipanen selama bertahun-tahun terlepas ke udara dalam semburan biru yang membakar langit. Di atas istana, asap tebal membubung, dan di bawah tanah, ratusan orang berlari keluar — para tahanan yang dibebaskan, para prajurit yang membelot, rakyat yang akhirnya berani berdiri.
+Ketika mesin di bawah istana meledak, kubah itu runtuh dari dalam — pipa-pipa tembaga meledak satu per satu, dan guntur yang telah dipanen mesin itu terlepas ke udara dalam semburan biru yang membakar langit. Di atas istana, asap tebal membubung, dan di bawah tanah, ratusan orang berlari keluar — para tahanan yang dibebaskan, para prajurit yang membelot, rakyat yang akhirnya berani berdiri.
 
 Arka memimpin mereka keluar — Laras di satu sisi, Danu di sisi lain, Mbah Jaga di belakang menutup barisan. Di jalan-jalan Purwacala, pertempuran telah dimulai: para prajurit yang setia pada Warih melawan para tahanan dan rakyat yang bangkit. Tombak beradu dengan tongkat, perisai beradu dengan api, dan di tengah semuanya, Arka mengangkat tangannya — guntur yang telah ia isi ulang dengan kepercayaan itu melesat, bukan untuk membunuh, tetapi untuk menjatuhkan: sambaran presisi yang melucuti senjata, memecah formasi, membuka jalan bagi orang-orang yang mengikutinya.
 
@@ -35,7 +35,7 @@ Di tangannya, ia memegang sesuatu yang tidak pernah Arka lihat sebelumnya: sebua
 
 Ia turun dari menara — dan di tengah alun-alun Purwacala, di antara asap dan pertempuran, Kanselir Warih berdiri di hadapan Arka untuk yang terakhir kalinya.
 
-"Kau menghancurkan mesinku," kata Warih, pelan. "Kau membebaskan tawananku. Kau bahkan membuat rakyatku berpaling padaku. Tapi kau lupa satu hal, Arka Kael."
+"Kau menghancurkan mesinku," kata Warih, pelan. "Kau membebaskan tawananku. Kau bahkan membuat rakyatku berpaling dariku. Tapi kau lupa satu hal, Arka."
 
 "Apa itu?"
 
@@ -63,7 +63,7 @@ Arka mengangkat tangannya — bukan untuk menyerang, tetapi untuk memanggil. Dan
 
 "Aku tidak melakukan apa-apa." Arka menatap tongkat itu. "Guntur itu mengenaliku. Ia tahu ia bukan milikmu. Dan sekarang, ia memilih untuk pulang."
 
-Intan itu meledak. Semburan guntur curian — yang selama bertahun-tahun dipanen dari mesin — melesat keluar dari tongkat Warih, melingkari Arka seperti angin yang pulang ke rumahnya, dan menyatu ke dalam gunturnya. Bukan untuk memperkuatnya — tetapi untuk dilepaskan: Arka mengangkat tangannya ke langit, dan guntur itu melesat ke atas, ke arah badai yang mulai berkumpul di atas Purwacala.
+Intan itu meledak. Semburan guntur curian — yang dipanen mesin dari reaksinya sendiri — melesat keluar dari tongkat Warih, melingkari Arka seperti angin yang pulang ke rumahnya, dan menyatu ke dalam gunturnya. Bukan untuk memperkuatnya — tetapi untuk dilepaskan: Arka mengangkat tangannya ke langit, dan guntur itu melesat ke atas, ke arah badai yang mulai berkumpul di atas Purwacala.
 
 *KRAAAK!*
 
@@ -101,8 +101,6 @@ Di kejauhan, di ujung alun-alun, Tamtama Bima muncul — dengan barisan prajurit
 
 "Itu lebih dari cukup." Bima mengulurkan tangannya. "Kerajaan Utara berutang padamu."
 
-"Anak petir dari Tanjung Guntur," katanya. "Kau benar-benar melakukannya."
-
 "Aku tidak melakukannya sendirian." Arka menatap Laras, Danu, Mbah Jaga, dan ratusan orang yang berdiri di sekelilingnya. "Aku melakukannya bersama mereka."
 
 ---
@@ -139,7 +137,7 @@ Di kejauhan, di ujung ufuk timur, lampu mercusuar Tanjung Guntur menyala — jau
 
 "Pulang ke Tanjung Guntur?"
 
-"Pulang." Arka menatap lampu yang jauh itu. "Mbah Jaga sudah lama tidak memancing. Danu belum pernah melihat mercusuar dengan matanya sendiri. Dan aku — aku sudah lama tidak mendengar badai."
+"Pulang." Arka menatap lampu yang jauh itu. "Mbah Jaga sudah lama tidak memancing. Danu belum pulang ke mercusuar sejak lima tahun lalu. Dan aku — aku sudah lama tidak mendengar badai."
 
 Laras menatap lampu yang jauh itu — lalu menatap Arka — lalu tersenyum.
 
