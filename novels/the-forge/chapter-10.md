@@ -31,7 +31,7 @@ Mereka bertarung di lereng Heart of the World — dua Stonesinger, dua generasi,
 
 Vask lebih kuat. Itu jelas sejak pukulan pertama. Emerald 42 melawan Silver 24 — jarak yang tidak bisa ditutup dengan tekad. Setiap Tremor yang dilancarkan Gren, Vask membalas dengan Stonecrown yang lebih besar. Setiap dinding yang dibangun Gren, Vask menghancurkannya dengan palu yang sama yang ia bawa selama dua puluh tahun.
 
-"Aku bisa merasakan keraguanmu," kata Vask, di antara dua serangan, dengan suara yang tenang. "Kau tidak percaya pada apa yang kau lakukan, Gren. Kau bertaruh pada suara di dalam mesin — suara yang mungkin bohong, yang mungkin menyesatkanmu, yang mungkin hanya ingin menggunakanku. Tapi aku — aku percaya pada apa yang kulihat. Aku percaya pada tembok itu, dan aku percaya bahwa tembok itu harus runtuh."
+"Aku bisa merasakan keraguanmu," kata Vask, di antara dua serangan, dengan suara yang tenang. "Kau tidak percaya pada apa yang kau lakukan, Gren. Kau bertaruh pada suara di dalam mesin — suara yang mungkin bohong, yang mungkin menyesatkanmu, yang mungkin hanya ingin menggunakamu. Tapi aku — aku percaya pada apa yang kulihat. Aku percaya pada tembok itu, dan aku percaya bahwa tembok itu harus runtuh."
 
 "Dan jika kau salah?"
 
@@ -69,13 +69,13 @@ Nira menemukannya di sana, berlari menuruni lereng dengan mata yang penuh kekhaw
 
 "Kau tidak melawan keyakinan," kata Nira, mengulang kata-kata Elira. "Kau membuktikannya salah. Dan untuk membuktikan keyakinan salah, kau harus memahami dari mana ia berasal."
 
-"Aku sudah memahami dari mana ia berasal." Gren menatap langit. "Ia berasal dari rasa sakit — dari tujuh puluh tahun merasakan tembok itu. Dan aku tidak bisa menghilangkan rasa sakit itu dengan argumen."
+"Aku sudah memahami dari mana ia berasal." Gren menatap langit. "Ia berasal dari rasa sakit — dari hampir lima puluh tahun merasakan tembok itu. Dan aku tidak bisa menghilangkan rasa sakit itu dengan argumen."
 
 "Tidak dengan argumen." Nira berlutut di sampingnya. "Dengan sesuatu yang lain. Kau tidak perlu mengalahkan Vask dengan palunya — kau perlu mengalahkannya dengan sesuatu yang tidak bisa ia hancurkan. Dan sesuatu yang tidak bisa ia hancurkan — itu bukan dinding. Itu bukan tembok. Itu adalah..."
 
 "Apa?"
 
-"Kebenaran yang tidak bisa ia tolak." Nira menatapnya. "Kebenaran yang bukan tentang sistem — tetapi tentang dirinya. Tentang mengapa ia membenci tembok itu. Tentang luka yang ia bawa selama tujuh puluh tahun. Kau tidak bisa melawan luka itu dengan argumen, Gren. Kau bisa melawannya dengan... dengan memahami bahwa luka itu bukan sistem. Luka itu adalah dia."
+"Kebenaran yang tidak bisa ia tolak." Nira menatapnya. "Kebenaran yang bukan tentang sistem — tetapi tentang dirinya. Tentang mengapa ia membenci tembok itu. Tentang luka yang ia bawa selama hampir lima puluh tahun. Kau tidak bisa melawan luka itu dengan argumen, Gren. Kau bisa melawannya dengan... dengan memahami bahwa luka itu bukan sistem. Luka itu adalah dia."
 
 Gren menatapnya lama. Di dalam dadanya, denyut itu berdetak — pelan, mantap, seperti sesuatu yang sedang mendengarkan.
 
@@ -87,7 +87,7 @@ Gren menatapnya lama. Di dalam dadanya, denyut itu berdetak — pelan, mantap, s
 
 "Di mana ia patah?" tanya Nira.
 
-"Di dalam." Gren menatap gunung itu. "Di dalam keyakinannya. Di dalam tujuh puluh tahun rasa sakit yang ia bawa. Dan aku tidak bisa memaksa sesuatu yang patah di dalam untuk kembali utuh — aku hanya bisa menemaninya, dan berharap ia menemukan jalannya sendiri." "Vask tidak rusak oleh sistem, Nira. Ia rusak oleh tembok — oleh kenyataan bahwa ia tidak pernah bisa melampaui cap 70, bahwa ia menghabiskan hidupnya bekerja tanpa pernah bisa tumbuh lebih jauh. Dan aku tidak bisa memperbaiki itu dengan menunjukkan bahwa tembok itu berguna. Aku harus menunjukkan bahwa tembok itu bukan tentang dia — bahwa ia tidak pernah menjadi tahanan, bahwa ia selalu lebih besar daripada tembok yang ia benci."
+"Di dalam." Gren menatap gunung itu. "Di dalam keyakinannya. Di dalam hampir lima puluh tahun rasa sakit yang ia bawa. Dan aku tidak bisa memaksa sesuatu yang patah di dalam untuk kembali utuh — aku hanya bisa menemaninya, dan berharap ia menemukan jalannya sendiri." "Vask tidak rusak oleh sistem, Nira. Ia rusak oleh tembok — oleh kenyataan bahwa ia tidak pernah bisa melampaui cap 70, bahwa ia menghabiskan hidupnya bekerja tanpa pernah bisa tumbuh lebih jauh. Dan aku tidak bisa memperbaiki itu dengan menunjukkan bahwa tembok itu berguna. Aku harus menunjukkan bahwa tembok itu bukan tentang dia — bahwa ia tidak pernah menjadi tahanan, bahwa ia selalu lebih besar daripada tembok yang ia benci."
 
 "Dan bagaimana kau menunjukkan itu?"
 
@@ -103,7 +103,7 @@ Ia datang untuk memperbaiki.
 
 Ia duduk di tengah ruangan bawah tanah itu, di antara roda gigi dari cahaya dan poros yang terbuat dari Hearth, dengan kedua telapak tangan menempel pada lantai batu yang berdenyut. Dan ia mulai bekerja — seperti yang selalu ia lakukan ketika ada yang rusak di depannya.
 
-Satu retakan. Ia mendengarkan, dan ia menyelaraskan. Dua retakan. Tiga. Empat.
+Satu retakan lagi — yang kedua dari enam puluh delapan. Ia mendengarkan, dan ia menyelaraskan. Ketiga. Keempat. Kelima.
 
 Di dalam dadanya, denyut itu berdetak — pelan, mantap, seperti jantung yang sedang bekerja. Dan setiap retakan yang ia selaraskan, denyut yang asli menjadi lebih tenang — dan denyut yang menyamar menjadi lebih gelisah.
 
@@ -117,7 +117,7 @@ Di dalam dadanya, denyut itu berdetak — dan untuk pertama kalinya, Gren merasa
 
 Levelnya naik. Silver 25. Silver 26. Silver 27.
 
-"Level naik dari pemahaman," bisiknya, mengingat kata-kata Kest dari cerita Rook. "Bukan dari bahaya. Dari pemahaman. Dan aku — aku baru saja memahami sesuatu."
+"Level naik dari pemahaman," bisiknya, mengingat kata-kata Rook di halaman sekolah. "Bukan dari bahaya. Dari pemahaman. Dan aku — aku baru saja memahami sesuatu."
 
 Ia membuka matanya.
 

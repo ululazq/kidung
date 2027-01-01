@@ -69,9 +69,9 @@ Ia duduk di tengah ruangan bawah tanah itu, di antara roda gigi dari cahaya dan 
 
 "Harmonize," bisiknya, mengingat kata-kata Rook. "Bukan memaksa. Mendengarkan cukup lama sampai dua denyut yang berbeda menemukan ritme yang sama dengan sendirinya. Kau membuka jalan — dan mereka berjalan bersama."
 
-Ia menutup matanya dan mendengarkan. Denyut yang asli — mantap, tenang. Denyut yang menyamar — licik, sabar. Dan di antara keduanya, seratus denyut kecil — retakan-retakan yang telah dipalu selama seribu tahun, yang berdetak dengan ritme mereka sendiri yang salah.
+Ia menutup matanya dan mendengarkan. Denyut yang asli — mantap, tenang. Denyut yang menyamar — licik, sabar. Dan di antara keduanya, enam puluh delapan denyut kecil — enam puluh delapan retakan yang telah dipalu selama seribu tahun, yang berdetak dengan ritme mereka sendiri yang salah. Gren menghitungnya dua kali. Enam puluh delapan sambungan yang retak. Bukan tak terhingga. Enam puluh delapan.
 
-"Aku tidak bisa menyelaraskan seratus denyut sekaligus," gumamnya. "Aku harus mulai dari satu. Dari yang paling dekat. Dari yang paling bisa kujangkau."
+"Aku tidak bisa menyelaraskan enam puluh delapan denyut sekaligus," gumamnya. "Aku harus mulai dari satu. Dari yang paling dekat. Dari yang paling bisa kujangkau."
 
 Ia memilih satu retakan — yang paling kecil, yang paling dekat dengan permukaan — dan ia mendengarkannya. Tidak memaksa. Tidak menarik. Hanya mendengarkan, dengan seluruh perhatiannya, sampai ia bisa merasakan ritme retakan itu sepenuhnya.
 
@@ -83,19 +83,19 @@ Untuk sesaat, tidak terjadi apa-apa. Lalu — pelan, seperti air yang menemukan 
 
 Untuk pertama kalinya dalam seribu tahun, satu retakan di dalam jantung mesin itu berdetak dengan ritme yang benar.
 
-Gren membuka matanya, dengan keringat yang membasahi dahinya. "Satu," bisiknya. "Aku menyelaraskan satu retakan. Seratus lagi — tapi satu bisa."
+Gren membuka matanya, dengan keringat yang membasahi dahinya. "Satu," bisiknya. "Aku menyelaraskan satu retakan. Enam puluh tujuh lagi — tapi satu bisa."
 
 Ia tersenyum — senyum yang kecil, yang lelah, yang bangga.
 
-"Dan satu bisa berarti dua. Dan dua bisa berarti seratus. Itulah cara kerja pembuat: kau tidak membangun jembatan dalam satu hari. Kau meletakkan satu batu, lalu batu berikutnya, lalu batu berikutnya — sampai jembatan itu ada."
+"Dan satu bisa berarti dua. Dan dua bisa berarti enam puluh delapan. Itulah cara kerja pembuat: kau tidak membangun jembatan dalam satu hari. Kau meletakkan satu batu, lalu batu berikutnya, lalu batu berikutnya — sampai jembatan itu ada."
 
 Malam itu, level Nira naik.
 
-Ia sedang menulis di buku catatannya — catatan tentang perjalanan, tentang gunung, tentang semua hal yang tidak bisa ia jelaskan — ketika sesuatu di dalam dadanya berdenyut, dan ia merasakan perubahan itu: Bronze 18. Lalu Bronze 19. Lalu Bronze 20.
+Ia sedang menulis di buku catatannya — catatan tentang perjalanan, tentang gunung, tentang semua hal yang tidak bisa ia jelaskan — ketika sesuatu di dalam dadanya berdenyut, dan ia merasakan perubahan itu: Bronze 19 bergetar — lalu naik. Bronze 20.
 
-"Gren." Suaranya pecah. "Gren, ada yang salah. Levelku naik — tiga kali, tanpa alasan, tanpa deeds. Aku tidak melakukan apa-apa. Aku hanya duduk di sini."
+"Gren." Suaranya pecah. "Gren, ada yang salah. Levelku naik lagi — Bronze 20 sekarang. Tanpa alasan, tanpa deeds. Aku tidak melakukan apa-apa. Aku hanya duduk di sini."
 
-Gren menoleh dari pintu, dengan mata yang lebar. "Tiga kali? Sekaligus?"
+Gren menoleh dari pintu, dengan mata yang lebar. "Lagi? Setelah dua kali di Garrison?"
 
 "Aku tidak mengerti." Nira menatap tangannya sendiri. "Aku tidak pantas ini. Aku tidak bekerja untuk ini. Aku tidak—"
 
@@ -107,7 +107,7 @@ Gren menoleh dari pintu, dengan mata yang lebar. "Tiga kali? Sekaligus?"
 
 Nira menatapnya lama. Di dalam dadanya, level yang baru — level yang tidak ia minta — berdetak dengan ritme yang anehnya terasa benar.
 
-"Mungkin sistem tahu sesuatu yang belum kita tahu." Gren menatapnya. "Ingat apa yang kukatakan di Durvahl — keberuntungan Hearthkin bukan hadiah. Ia adalah persiapan. Dan jika sistem sedang menyiapkanmu — jika levelmu naik tanpa sebab — maka ada sesuatu yang akan datang. Sesuatu yang membutuhkanmu untuk menjadi lebih kuat."
+"Mungkin sistem tahu sesuatu yang belum kita tahu." Gren menatapnya. "Ingat apa yang kukatakan di Garrison, waktu levelmu naik dua kali — mungkin sistem sedang menyiapkanmu. Bukan hadiah. Persiapan. Dan jika sistem sedang menyiapkanmu — jika levelmu naik tanpa sebab — maka ada sesuatu yang akan datang. Sesuatu yang membutuhkanmu untuk menjadi lebih kuat."
 
 "Sesuatu apa?"
 

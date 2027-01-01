@@ -21,7 +21,7 @@ Gren tidak bisa mendengar apa pun dari langit. Ia hanya bisa mendengar batu — 
 
 Batu Asal tidak seperti yang Gren bayangkan.
 
-Ia membayangkan monolit yang berdiri sendirian di puncak, seperti jari yang menunjuk ke langit. Yang ia temukan adalah lingkaran batu — dua belas monolit hitam yang berdiri dalam lingkaran, dengan Batu Asal di tengahnya, dan alur-alur yang diukir di tanah yang menghubungkan semuanya seperti urat-urat pada daun raksasa.
+Ia membayangkan monolit yang berdiri sendirian di puncak, seperti jari yang menunjuk ke langit. Yang ia temukan adalah lingkaran batu — sebelas monolit hitam yang berdiri dalam lingkaran, dengan Batu Asal di tengahnya sebagai batu kedua belas, dan alur-alur yang diukir di tanah yang menghubungkan semuanya seperti urat-urat pada daun raksasa.
 
 "Bukan batu," bisik Gren, berjalan di antara monolit itu. "Ini bukan hanya batu. Ini... sebuah pola. Sebuah rencana. Seseorang membangun ini dengan tujuan — dan bukan orang Durn."
 
@@ -83,9 +83,9 @@ Ia tidak tahu apa yang Nira lihat di wajahnya, tetapi dari cara perempuan itu mu
 
 ---
 
-Saat matahari mulai turun, Gren berjalan mengelilingi lingkaran batu itu satu kali penuh — menyentuh setiap monolit, mendengarkan setiap gema, membangun peta denyut di dalam kepalanya. Dua belas monolit. Dua belas denyut. Dan di tengahnya, satu denyut yang menjadi pola bagi semua yang lain.
+Saat matahari mulai turun, Gren berjalan mengelilingi lingkaran batu itu satu kali penuh — menyentuh setiap monolit, mendengarkan setiap gema, membangun peta denyut di dalam kepalanya. Sebelas monolit mengelilingi, satu Batu Asal di tengah — dua belas batu, dua belas denyut. Dan denyut di tengahnya adalah pola bagi sebelas denyut yang lain.
 
-"Ada dua belas," katanya kepada Nira, yang mengikuti dari belakang. "Dan semuanya berdetak dengan ritme yang sama — kecuali satu."
+"Ada dua belas denyut," katanya kepada Nira, yang mengikuti dari belakang. "Sebelas mengelilingi, satu di tengah. Dan semuanya berdetak dengan ritme yang sama — kecuali satu."
 
 "Yang mana?"
 
@@ -125,7 +125,7 @@ Gren terdiam lama. Di sakunya, batu Thane berdenyut — sekali, dua kali — sep
 
 "Apa yang kau maksud dengan itu?"
 
-"Untuk merusak mesin tanpa menghancurkannya," kata Gren pelan, "kau harus memahami cara ia dibangun. Kau harus tahu di mana harus memalu, kapan harus berhenti, seberapa keras untuk memukul. Itu bukan pekerjaan penghancur, Nira. Itu pekerjaan pembuat — pembuat yang memilih untuk menghancurkan."
+"Thane selalu berkata: untuk memperbaiki sesuatu, kau harus memahami cara ia dibangun," kata Gren pelan. "Dan kebalikannya juga benar — untuk merusak mesin tanpa menghancurkannya, kau harus memahami cara ia dibangun. Kau harus tahu di mana harus memalu, kapan harus berhenti, seberapa keras untuk memukul. Itu bukan pekerjaan penghancur, Nira. Itu pekerjaan pembuat — pembuat yang memilih untuk menghancurkan."
 
 Ia menatap api itu, dengan wajah yang gelap.
 

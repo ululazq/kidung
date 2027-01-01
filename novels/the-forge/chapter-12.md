@@ -3,11 +3,11 @@ title: "Bab 12: The Harmony"
 chapter: 12
 ---
 
-Mereka bekerja selama lima hari — Gren mendengarkan, Nira melihat, dan di antara keduanya, mesin itu mulai sembuh.
+Mereka bekerja selama lima hari — Gren mendengarkan, Nira melihat, dan di antara keduanya, mesin itu mulai sembuh. Di dalam dada Gren, catatan kerjanya ikut naik, jujur dan tanpa diminta: Gold 32, lalu 33, 34, 35, 36 — dan pada malam kelima, Gold 37.
 
-Empat puluh satu retakan. Lalu lima puluh tiga. Lalu enam puluh tujuh. Setiap sambungan yang disambungkan kembali membuat denyut yang asli berdetak lebih tenang — dan membuat denyut yang menyamar berdetak lebih gelisah. Di permukaan, di luar gunung, dunia mulai berubah: Kindling di desa-desa jauh mulai kembali normal, level yang berubah tanpa alasan mulai stabil, dan tanah yang longsor tanpa sebab mulai berhenti.
+Dari dua puluh satu yang selaras, hitungan bersihnya naik: empat puluh satu retakan. Lalu lima puluh tiga. Lalu enam puluh tujuh — dari enam puluh delapan. Setiap sambungan yang disambungkan kembali membuat denyut yang asli berdetak lebih tenang — dan membuat denyut yang menyamar berdetak lebih gelisah. Di permukaan, di luar gunung, dunia mulai berubah: Kindling di desa-desa jauh mulai kembali normal, level yang berubah tanpa alasan mulai stabil, dan tanah yang longsor tanpa sebab mulai berhenti.
 
-"Kita mengalahkannya," kata Nira, pada malam kelima, dengan suara yang lelah dan bahagia. "Satu sambungan lagi — dan mesin itu akan berdetak dengan ritme yang benar."
+"Kita mengalahkannya," kata Nira, pada malam kelima, dengan suara yang lelah dan bahagia. "Enam puluh tujuh dari enam puluh delapan. Satu sambungan lagi — yang terakhir — dan mesin itu akan berdetak dengan ritme yang benar."
 
 Tapi malam itu, ketika Gren masuk ke dalam mesin itu untuk menyelaraskan sambungan yang terakhir, ia menemukan sesuatu yang membuatnya berhenti.
 
@@ -23,11 +23,11 @@ Denyut yang menyamar sedang *berbicara* — bukan kepada Gren, tetapi kepada den
 
 "Apa yang kau tunggu?"
 
-*"Kau,\"* kata suara itu, dengan nada yang anehnya hangat. *"Kau, yang datang ke sini, yang masuk ke dalam mesin ini, yang menyentuh denyut yang asli dengan tangannya sendiri. Kau pikir kau sedang memperbaiki — tetapi kau sedang membuka pintu. Setiap retakan yang kau selaraskan adalah satu kunci yang kau putar. Dan sekarang, hanya ada satu kunci yang tersisa — kunci yang tidak bisa diputar oleh siapa pun kecuali pembuat yang menyentuh jantung mesin ini."*
+*"Kau,"* kata suara itu, dengan nada yang anehnya hangat. *"Kau, yang datang ke sini, yang masuk ke dalam mesin ini, yang menyentuh denyut yang asli dengan tangannya sendiri. Kau pikir kau sedang memperbaiki — tetapi kau sedang membuka pintu. Setiap retakan yang kau selaraskan adalah satu kunci yang kau putar. Dan sekarang, hanya ada satu kunci yang tersisa — kunci yang tidak bisa diputar oleh siapa pun kecuali pembuat yang menyentuh jantung mesin ini."*
 
 Gren merasakan dingin menjalar di punggungnya. "Aku tidak akan—"
 
-*"Kau sudah,\"* kata suara itu, pelan. *"Kau sudah menyentuh jantung mesin ini. Kau sudah mendengarkan denyut yang asli dengan tangan yang sama dengan tangan yang menulis cap 70. Kau sudah menjadi bagian dari mesin ini — dan sekarang, mesin ini bisa menjadi bagian dari sesuatu yang lain."*
+*"Kau sudah,"* kata suara itu, pelan. *"Kau sudah menyentuh jantung mesin ini. Kau sudah mendengarkan denyut yang asli dengan tangan yang sama dengan tangan yang menulis cap 70. Kau sudah menjadi bagian dari mesin ini — dan sekarang, mesin ini bisa menjadi bagian dari sesuatu yang lain."*
 
 ---
 
@@ -89,7 +89,7 @@ Gren berdiri diam, dengan pengetahuan yang berat di dadanya.
 
 "Bukan Vask yang menjadi alat," bisiknya. "Kau. Kau adalah alat — alat yang dipilih Vael untuk menahan pintu itu. Dan kau telah memalu selama seribu tahun, sendirian, tanpa siapa pun yang tahu, tanpa siapa pun yang membantu."
 
-*"Aku tidak butuh bantuan,\"* kata suara itu. *"Aku butuh seseorang yang bisa menggantikanku. Seseorang yang cukup kuat untuk menahan pintu itu. Seseorang yang—"*
+*"Aku tidak butuh bantuan,"* kata suara itu. *"Aku butuh seseorang yang bisa menggantikanku. Seseorang yang cukup kuat untuk menahan pintu itu. Seseorang yang—"*
 
 "Tidak." Gren memotongnya. "Tidak ada yang akan menggantikanmu. Dan tidak ada yang akan terus memalu. Karena ada cara lain — cara yang belum pernah dicoba oleh siapa pun, karena tidak ada yang pernah cukup mendengarkan untuk menemukannya."
 
@@ -115,7 +115,11 @@ Dan denyut yang menyamar — untuk pertama kalinya dalam seribu tahun — mulai 
 
 "Kau melakukannya," bisik Nira, dengan mata yang berbinar. "Kau menyelaraskannya. Kau—"
 
-Dan kemudian, dari luar, datang suara yang membuat mereka berdua membeku:
+Lalu wajahnya berubah. "Jembatan," katanya. "Gren — jembatan kayu. Ada yang salah dengan jalan di sana. Aku merasakannya."
+
+Ia tidak menunggu jawaban. Windrunner Gold 31 berlari keluar dari gunung itu lebih cepat daripada yang pernah Gren lihat — menuruni lereng, melintasi Garrison, berteriak kepada penjaga jembatan untuk mengosongkannya. Warga yang sedang menyeberang dengan kereta dan anak-anak ditarik mundur, satu per satu, sebelum getaran pertama terasa oleh siapa pun yang lain.
+
+Baru kemudian, dari luar, datang suara yang membuat semua orang membeku:
 
 Gemuruh.
 
@@ -127,7 +131,7 @@ Di luar, di lereng timur, Vask telah menghancurkan jembatan Garrison.
 
 Bukan jembatan batu yang biasa — jembatan kayu yang menghubungkan Garrison dengan jalan ke selatan, satu-satunya jalan keluar bagi warga sipil. Vask berdiri di ujung jembatan yang hancur, dengan palu di tangannya dan debu kayu di bahunya, dan di belakangnya, barisan Chosen berdiri diam seperti patung.
 
-"Aku tidak menyerang warga sipil," kata Vask, ketika Gren dan Nira tiba di permukaan. "Jangan khawatir — aku tidak membunuh siapa pun. Aku hanya memotong jalan keluar. Karena kau tahu, Gren — kau dan aku — kita sedang berada di dalam perlombaan. Kau memperbaiki mesin itu. Aku membongkarnya. Dan aku baru saja memutuskan bahwa aku tidak ingin siapa pun ikut campur dalam perlombaan ini."
+"Aku tidak menyerang warga sipil," kata Vask, ketika Gren dan Nira tiba di permukaan. Di belakang mereka, warga yang baru saja dikosongkan Nira dari jembatan berdiri gemetar — hidup, semuanya hidup, karena seorang Hearthkin merasakan bahaya sebelum bahaya itu datang. "Jangan khawatir — aku tidak membunuh siapa pun. Aku hanya memotong jalan keluar. Karena kau tahu, Gren — kau dan aku — kita sedang berada di dalam perlombaan. Kau memperbaiki mesin itu. Aku membongkarnya. Dan aku baru saja memutuskan bahwa aku tidak ingin siapa pun ikut campur dalam perlombaan ini."
 
 "Kau gila," kata Nira, dengan suara yang tajam. "Kau menghancurkan jalan keluar warga sipil—"
 
@@ -139,7 +143,7 @@ Bukan jembatan batu yang biasa — jembatan kayu yang menghubungkan Garrison den
 
 Gren menatapnya lama — Stonesinger yang patah, yang percaya ia sedang membebaskan, yang tidak tahu bahwa ia sedang menjadi alat untuk sesuatu yang lebih tua.
 
-"Kau tahu," kata Gren pelan, "aku mulai memahami kau, Vask. Aku mulai memahami mengapa kau membenci tembok itu. Aku mulai memahami rasa sakit yang kau bawa selama tujuh puluh tahun. Dan aku mulai memahami bahwa kau tidak jahat — kau hanya terluka. Terluka oleh tembok yang tidak pernah kau minta, oleh batas yang tidak pernah kau pilih, oleh sistem yang tidak pernah bertanya padamu apakah kau ingin lahir di dalamnya."
+"Kau tahu," kata Gren pelan, "aku mulai memahami kau, Vask. Aku mulai memahami mengapa kau membenci tembok itu. Aku mulai memahami rasa sakit yang kau bawa sejak Kindling-mu, hampir lima puluh tahun. Dan aku mulai memahami bahwa kau tidak jahat — kau hanya terluka. Terluka oleh tembok yang tidak pernah kau minta, oleh batas yang tidak pernah kau pilih, oleh sistem yang tidak pernah bertanya padamu apakah kau ingin lahir di dalamnya."
 
 Vask menatapnya dengan mata yang tidak bisa dibaca.
 

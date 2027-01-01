@@ -3,9 +3,11 @@ title: "Bab 11: The Truth of Luck"
 chapter: 11
 ---
 
-Gren menyelaraskan dua puluh tiga retakan dalam tiga hari.
+Gren menyelaraskan dua puluh tiga retakan lagi dalam tiga hari — dari lima menjadi dua puluh delapan dari enam puluh delapan.
 
 Itu pekerjaan yang lambat — lebih lambat daripada apa pun yang pernah ia lakukan. Setiap retakan membutuhkan waktu berjam-jam: mendengarkan, memahami, membuka jalan, dan membiarkan dua denyut menemukan ritme yang sama dengan sendirinya. Ia tidak bisa memaksakan apa pun. Ia tidak bisa mempercepat apa pun. Yang bisa ia lakukan hanyalah bekerja — jam demi jam, dengan telapak tangan yang menempel pada lantai batu yang berdenyut, dengan denyut yang asli yang semakin tenang di setiap retakan yang ia selaraskan.
+
+Di dalam dadanya, levelnya ikut bergerak — bukan dari bahaya, tetapi dari kerja yang jujur: Silver 28 pada hari pertama, Silver 29 pada hari kedua, Silver 30 pada hari ketiga. Dan ketika retakan kedua puluh delapan selaras, sesuatu di dalam dadanya berdenyut lebih dalam: Gold 31. Gren berhenti sejenak, menatap tangannya. Ia tidak bekerja untuk angka itu. Tapi angka itu adalah catatan yang jujur.
 
 Dan di antara sesi-sesi itu, ia menemukan sesuatu yang aneh.
 
@@ -39,7 +41,7 @@ Vask dan Chosen-nya telah mencapai sisi lain gunung. Dan mereka sedang membongka
 
 "Berapa banyak?"
 
-"Tujuh." Gren menatap gunung itu dengan mata yang kosong. "Tujuh dari dua puluh tiga. Dan setiap jam, semakin banyak."
+"Tujuh." Gren menatap gunung itu dengan mata yang kosong. "Tujuh dari dua puluh tiga yang baru kuselaraskan kembali retak. Dua puluh satu yang masih selaras dari enam puluh delapan — dan setiap jam, semakin banyak yang lepas."
 
 ---
 
@@ -93,11 +95,17 @@ Nira berdiri diam, dengan jantung yang berdetak keras.
 
 Nira menatap ruangan itu — roda gigi dari cahaya, poros dari Hearth, sambungan dari aturan yang tidak terlihat — dan untuk pertama kalinya, ia melihat sesuatu yang belum pernah ia lihat sebelumnya.
 
-Bukan mesin. Jalan — jalan yang rumit, yang bercabang, yang terputus di seratus tempat, yang menunjukkan di mana setiap retakan harus disambungkan kembali.
+Bukan mesin. Jalan — jalan yang rumit, yang bercabang, yang terputus di enam puluh delapan tempat, yang menunjukkan di mana setiap retakan harus disambungkan kembali.
 
 Itu seperti Hearthhome — lembah yang ia kenal sejak kecil, dengan jalan-jalan yang berkelok di antara perbukitan, dengan persimpangan yang selalu ia tahu, dengan rute yang selalu membawanya pulang. Ia tidak pernah bisa menjelaskan bagaimana ia tahu jalan di lembah itu. Ia hanya tahu. Dan sekarang — dengan cara yang sama — ia tahu jalan di dalam mesin ini.
 
 "Aku bisa melihatnya," bisik Nira, dengan mata yang melebar. "Aku bisa melihat jalannya. Semua jalannya. Dan aku tahu — aku *tahu* — di mana setiap sambungan harus diletakkan."
+
+Dan pada saat yang sama, di dalam dadanya, sesuatu yang telah menunggu sepanjang hidupnya akhirnya bergerak. Bronze 20 berdenyut — lalu naik, dan naik, dan tidak berhenti: Silver 21. Silver 24. Silver 27. Silver 30. Lalu, dengan denyut yang dalam dan tenang seperti jalan yang akhirnya terbuka: Gold 31.
+
+Nira terhuyung, dan Gren menangkap lengannya. "Nira—"
+
+"Gold," bisiknya. "Gold 31. Sistem tidak memberiku hadiah, Gren. Ia menyelesaikan persiapannya. Ia tahu aku akan membutuhkan ini — untuk malam ini, untuk pekerjaan ini."
 
 Ia berjalan ke tengah ruangan itu — pelan, tanpa takut — dan menunjuk ke sebuah titik di antara dua poros yang terputus.
 
@@ -115,7 +123,7 @@ Gren membuka matanya. "Bagaimana kau tahu semua ini?" tanyanya. "Kau belum perna
 
 ---
 
-Malam itu, ketika Gren keluar dari mesin itu — dengan dua puluh tiga retakan yang telah ia selaraskan, dan tujuh yang telah kembali retak karena Vask — Nira berdiri di pintu masuk, dengan mata yang berkilau dan sesuatu yang baru di dalamnya.
+Malam itu, ketika Gren keluar dari mesin itu — dengan dua puluh satu retakan yang masih selaras dari enam puluh delapan, dan tujuh yang telah kembali retak karena Vask — Nira berdiri di pintu masuk, dengan mata yang berkilau dan sesuatu yang baru di dalamnya.
 
 "Aku tahu cara memperbaikinya," katanya, tanpa basa-basi.
 

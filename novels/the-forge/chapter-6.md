@@ -11,7 +11,7 @@ Itulah yang membuat Gren bingung. Seorang Stonesinger Durn legendaris — pembua
 
 "Kau mengenal Thane?" Gren berdiri di ambang pintu, dengan kewaspadaan yang tidak ia sembunyikan.
 
-"Aku belajar darinya — lima puluh tahun yang lalu." Vask tersenyum — senyum yang tua, yang hangat, yang tidak sepenuhnya menyentuh matanya. "Aku adalah magang pertamanya, sebelum ia menjadi kepala Forgehold. Kau bisa bertanya padanya. Ia akan memberitahumu bahwa aku adalah murid terbaik yang pernah ia miliki."
+"Aku belajar darinya — empat puluh tahun yang lalu, ketika aku baru dua puluh dan ia belum menjadi kepala Forgehold." Vask tersenyum — senyum yang tua, yang hangat, yang tidak sepenuhnya menyentuh matanya. "Aku adalah magang pertamanya, sebelum ia menjadi kepala Forgehold. Kau bisa bertanya padanya. Ia akan memberitahumu bahwa aku adalah murid terbaik yang pernah ia miliki."
 
 "Dan kemudian kau menghilang."
 
@@ -33,7 +33,7 @@ Gren terdiam. Cap level Durn — 70 — adalah fakta yang ia terima sepanjang hi
 
 "Dan kau pikir itu penjara?" tanyanya pelan.
 
-"Aku tahu itu penjara." Vask berdiri. "Kau Stonesinger, Gren. Kau tahu bagaimana rasanya mencapai batas — bagaimana rasanya berlatih, bekerja, tumbuh, dan kemudian berhenti, karena sistem tidak mengizinkanmu melangkah lebih jauh. Bayangkan jika kau tidak memiliki batas itu. Bayangkan apa yang bisa kaubangun."
+"Aku tahu itu penjara." Vask berdiri. "Kau Stonesinger, Gren. Kau belum menyentuh batas itu — Silver 24, cap 70 masih jauh di atasmu. Tapi suatu hari kau akan berlatih, bekerja, tumbuh, dan kemudian berhenti, karena sistem tidak mengizinkanmu melangkah lebih jauh. Aku sudah berhenti di sana. Bayangkan jika batas itu tidak ada. Bayangkan apa yang bisa kaubangun."
 
 "Dan kau menemukan cara untuk menghilangkan batas itu?"
 
@@ -51,11 +51,11 @@ Nira menemukannya di halaman sekolah, duduk di atas batu dengan batu Thane di ta
 
 "Kau mendengarkan argumen Vask," katanya, duduk di sampingnya. "Aku bisa melihatnya dari caramu duduk."
 
-"Aku tidak tahu apa yang harus dipercaya," kata Gren. "Ia berbicara tentang cap 70 sebagai penjara — dan bagian dari diriku ingin percaya padanya. Karena aku sudah merasakannya, Nira. Merasakan tembok itu — berlatih, bekerja, tumbuh, dan kemudian berhenti, karena sistem berkata cukup. Itu nyata. Rasa sakit itu nyata."
+"Aku tidak tahu apa yang harus dipercaya," kata Gren. "Ia berbicara tentang cap 70 sebagai penjara — dan bagian dari diriku ingin percaya padanya. Aku sendiri belum pernah menyentuh tembok itu, Nira — aku Silver 24, cap 70 masih jauh di atasku. Tapi aku sudah hidup di bawah bayangannya: tahu bahwa suatu hari aku akan bekerja, tumbuh, dan kemudian berhenti, karena sistem berkata cukup. Bayangan itu nyata. Dan Vask — Vask sudah benar-benar berhenti di sana."
 
 "Dan?"
 
-"Dan aku tidak tahu apakah rasa sakit itu berarti sistem ini jahat." Gren menatap tangannya. "Ketika aku masih kecil, aku membenci cap itu. Aku membenci kenyataan bahwa aku tidak akan pernah bisa mencapai tier di atas Emerald, bahwa levelku akan berhenti di 70 tidak peduli seberapa keras aku bekerja. Tapi kemudian aku menyadari sesuatu: aku tidak bekerja untuk level. Aku bekerja karena itulah yang kulakukan. Dan level — level hanyalah catatan dari pekerjaan itu, bukan alasan untuk melakukannya."
+"Dan aku tidak tahu apakah rasa sakit itu berarti sistem ini jahat." Gren menatap tangannya. "Ketika aku masih kecil, aku membenci cap itu. Aku membenci kenyataan bahwa levelku akan berhenti di Amethyst 70 — ujung tier itu, tidak pernah Diamond — tidak peduli seberapa keras aku bekerja. Tapi kemudian aku menyadari sesuatu: aku tidak bekerja untuk level. Aku bekerja karena itulah yang kulakukan. Dan level — level hanyalah catatan dari pekerjaan itu, bukan alasan untuk melakukannya."
 
 "Kau pikir Vask lupa itu?" tanya Nira.
 

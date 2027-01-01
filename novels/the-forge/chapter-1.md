@@ -49,7 +49,7 @@ Batu itu tidak menjawab. Batu tidak pernah menjawab dengan kata-kata. Ia hanya b
 
 Pintu bengkel terbuka, dan matahari yang keras masuk bersama sosok yang tergesa-gesa.
 
-"Gren! Gren, kau harus datang!" Torbin, tetangga sekaligus penjaga gerbang Forgehold, berdiri di ambang pintu dengan wajah yang merah dan napas yang memburu. "Di Kindling Hall — anak Yara! Ada yang salah!"
+"Gren! Gren, kau harus datang!" Torbin, tetangga sekaligus penjaga gerbang Forgehold, berdiri di ambang pintu dengan wajah yang merah dan napas yang memburu. "Di Kindling Hall — Yara! Kindling-nya! Ada yang salah!"
 
 Gren meletakkan palu dan mengikuti.
 
@@ -59,7 +59,7 @@ Upacara Kindling: Hearth anak menyala, dan level serta class-nya terungkap. Semu
 
 Kecuali hari ini.
 
-"Levelnya," bisik kepala desa, mendekati Gren dengan wajah yang pucat. "Anak Yara — Kindling-nya menunjukkan Bronze 14. Bukan Iron 1. Silver. Empat belas. Dia belum pernah keluar desa, Gren. Dia tidak pernah menghadapi bahaya. Dia belum melakukan deeds apa pun. Tapi sistem menunjukkan Bronze 14."
+"Levelnya," bisik kepala desa, mendekati Gren dengan wajah yang pucat. "Yara — Kindling-nya menunjukkan Bronze 14. Bukan Iron 1. Bronze. Empat belas. Dia belum pernah keluar desa, Gren. Dia tidak pernah menghadapi bahaya. Dia belum melakukan deeds apa pun. Tapi sistem menunjukkan Bronze 14."
 
 Di sekeliling mereka, para orang tua berbisik-bisik. Seorang lelaki tua menggenggam tongkatnya dengan tangan yang putih. Seorang perempuan muda memeluk anaknya, yang sedang menatap Yara dengan mata yang penuh takut. Kindling Hall — tempat yang biasanya dipenuhi tawa dan harapan — terasa seperti ruang tunggu untuk kabar buruk.
 

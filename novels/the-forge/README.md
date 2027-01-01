@@ -33,8 +33,8 @@ Bersama **Nira**, Hearthkin yang "beruntung" (levelnya naik tanpa ia usahakan �
 
 ## Arc
 
-- **Babak I — The Crack (bab 1–4)**: gema pertama di Durvahl; Kindling retak; Nira tiba; Gren membaca Batu Asal dan menemukan bahwa sistem adalah mesin.
-- **Babak II — The Machine (bab 5–8)**: Heart Garrison; Elira & Rook; denyut ganda di jantung mesin; Vask — cap 70 sebagai penjara; twist midpoint: keretakan adalah bekas palu yang dipalu dari dalam sejak Hearth War.
+- **Babak I — The Crack (bab 1–4)**: gema pertama di Durvahl; Kindling retak; Nira tiba; Gren membaca Batu Asal dan mendengar petunjuk pertama bahwa sistem adalah mesin; longsor Forgehold, Gren naik Silver 24, keputusan berangkat ke utara.
+- **Babak II — The Machine (bab 5–8)**: Heart Garrison; Elira & Rook; Gren memastikan mesin itu struktur fisik dan mendengar denyut ganda di jantungnya; Vask — cap 70 sebagai penjara; twist midpoint: keretakan adalah bekas palu yang dipalu dari dalam sejak Hearth War.
 - **Babak III — The Forge (bab 9–12)**: kebenaran cap 70 (kunci, bukan penjara); pertarungan pertama dengan Vask; kebenaran keberuntungan Hearthkin (Nira adalah peta); Rook mengajarkan mendengarkan; Vask menghancurkan jembatan.
 - **Babak IV — The Mending (bab 13–16)**: pengepungan; Gren menyelaraskan denyut yang asli dan yang menyamar; Vask dibuktikan salah; Hollow King mundur; Order mengakui Forge of the Ascent; epilog — ketukan dari luar sistem.
 

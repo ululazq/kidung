@@ -15,7 +15,7 @@ Torbin berhenti. "Kalau begitu, apa yang kita lakukan?"
 
 Gren menatap pegunungan di sekeliling mereka — pegunungan yang telah bernyanyi untuknya sepanjang hidupnya, yang sekarang berdetak dengan ritme yang salah, seperti jantung yang sedang sekarat.
 
-"Kita pergi ke utara," katanya. "Ke Heart of the World. Ke tempat di mana semua mesin ini berpusat. Dan kita mencari tahu apa yang sebenarnya terjadi."
+"Kita mungkin harus pergi ke utara," katanya. "Ke Heart of the World. Ke tempat di mana semua mesin ini berpusat. Tapi aku tidak akan meninggalkan Forgehold sebelum aku tahu desa-desa ini bisa bertahan semalam lagi. Jawaban di utara tidak ada gunanya kalau yang di sini runtuh lebih dulu."
 
 ---
 
@@ -23,7 +23,7 @@ Sebelum mereka berangkat, Gren mengunjungi Yara.
 
 Anak itu duduk di ambang jendela rumahnya, dengan mata yang menatap pegunungan dan level yang masih Bronze 14 di dadanya — level yang tidak ia minta, yang tidak ia kerjakan, yang membuatnya ditatap dengan campuran takut dan iri oleh seluruh desa.
 
-"Aku mau pergi ke utara," kata Gren, duduk di sampingnya. "Untuk mencari tahu apa yang terjadi dengan levelmu."
+"Aku mungkin harus pergi ke utara," kata Gren, duduk di sampingnya. "Untuk mencari tahu apa yang terjadi dengan levelmu. Belum kuputuskan — Forgehold masih membutuhkanku di sini."
 
 "Dan kalau kau tidak menemukan apa-apa?" tanya Yara, tanpa menoleh.
 
@@ -67,25 +67,23 @@ Nira tidak menjawab. Di dalam bengkel yang bergetar itu, dengan seratus jantung 
 
 ---
 
-Perjalanan ke utara memakan waktu dua minggu — dua minggu yang terasa seperti dua tahun.
-
-Di setiap desa yang mereka lewati, cerita yang sama: Kindling yang retak, level yang berubah tanpa alasan, tanah yang longsor tanpa sebab. Di desa ketiga, mereka menemukan sebuah keluarga yang levelnya turun — turun, bukan dicuri — dan sang ayah, seorang petani Silver yang telah bekerja sepanjang hidupnya untuk levelnya, menangis di depan Gren karena sistem telah mengambil apa yang ia bangun tanpa memberi alasan.
+Kabar dari desa-desa lain tiba sepanjang hari itu — dan semuanya sama: Kindling yang retak, level yang berubah tanpa alasan, tanah yang longsor tanpa sebab. Menjelang sore, sebuah keluarga dari desa ketiga tiba di gerbang Forgehold dengan kereta yang patah: level mereka turun — turun, bukan dicuri — dan sang ayah, seorang petani Silver yang telah bekerja sepanjang hidupnya untuk levelnya, menangis di depan Gren karena sistem telah mengambil apa yang ia bangun tanpa memberi alasan.
 
 "Aku tidak melakukan apa-apa," katanya, dengan tangan yang gemetar. "Aku tidak mencuri. Aku tidak berbohong. Aku hanya bekerja — bekerja sepanjang hidupku — dan sekarang sistem mengambil semuanya. Kenapa?"
 
 Gren tidak punya jawaban. Ia hanya bisa berdiri di sana, dengan batu Thane yang berdenyut hangat di sakunya, dan merasa bahwa dunia sedang retak di sekitar mereka — dan bahwa setiap retakan baru dimulai dari jantung yang sama.
 
-"Kita harus lebih cepat," katanya kepada Nira, ketika mereka meninggalkan desa itu. "Setiap hari yang kita habiskan di jalan, sistem ini semakin retak — dan setiap retakan baru berarti lebih banyak orang yang kehilangan apa yang mereka bangun."
+"Kita tidak bisa menunggu lebih lama," katanya kepada Nira, ketika keluarga itu akhirnya diberi tempat menginap. "Setiap hari yang kita habiskan di sini, sistem ini semakin retak — dan setiap retakan baru berarti lebih banyak orang yang kehilangan apa yang mereka bangun. Besok pagi kita berangkat ke utara."
 
-"Maka kita berjalan di malam hari juga," jawab Nira. "Keberuntunganku akan membawa kita melewati bahaya."
+"Maka kita berjalan siang dan malam," jawab Nira. "Keberuntunganku akan membawa kita melewati bahaya."
 
 "Aku tidak percaya keberuntungan." Gren menatap jalan di depan.
 
 "Kau tidak perlu percaya padanya." Nira tersenyum — senyum yang lelah, senyum yang tetap hangat. "Kau hanya perlu berjalan di sampingnya."
 
-Malam itu, desa itu diserang — bukan oleh musuh, tetapi oleh gunungnya sendiri.
+Malam itu, sebelum mereka sempat berangkat, Forgehold diserang — bukan oleh musuh, tetapi oleh gunungnya sendiri.
 
-Tanah longsor datang tanpa peringatan — batu dan tanah dan pohon yang mengalir dari lereng timur, mengubur jalan setapak dan rumah-rumah di tepi desa. Gren berlari ke arah suara itu dengan Nira di belakangnya, dan di sana, di bawah cahaya obor yang bergetar, mereka menemukan keluarga Durn yang terjebak di balik tembok batu yang runtuh — termasuk anak-anak, termasuk Yara, yang berdiri di tepi jurang dengan mata yang lebar dan takut.
+Tanah longsor datang tanpa peringatan — batu dan tanah dan pohon yang mengalir dari lereng timur, mengubur jalan setapak dan rumah-rumah di tepi desa. Gren berlari ke arah suara itu dengan Nira di belakangnya, dan di sana, di bawah cahaya obor yang bergetar, mereka menemukan keluarga Durn yang terjebak di balik tembok batu yang runtuh — termasuk anak-anak, termasuk Yara, yang rumahnya paling dekat dengan lereng dan yang berdiri di tepi jurang dengan mata yang lebar dan takut.
 
 "Gren!" teriak kepala desa. "Rumah-rumah! Anak-anak masih di dalam!"
 
@@ -116,6 +114,10 @@ Gren menatap tangannya sendiri. "Aku tidak berpikir tentang level," katanya pela
 "Apa?"
 
 "Level tidak pernah menjadi alasan aku bekerja." Gren menatap anak laki-laki yang kini digendong ibunya, yang menangis dengan lega, yang aman. "Aku bekerja karena itulah yang kulakukan. Karena jika ada yang rusak, aku memperbaikinya — bukan karena sistem akan memberiku hadiah, tetapi karena itulah siapa aku. Dan sistem yang menghargai itu — sistem yang menaikkan levelku karena aku menyelamatkan anak ini — bukanlah penjara. Ia adalah... pengakuan."
+
+Malam itu, setelah anak terakhir dikeluarkan dan obor terakhir dipadamkan, Gren membuat keputusannya — bukan lagi mungkin, bukan lagi nanti.
+
+"Besok pagi," katanya kepada Nira. "Ke Heart of the World. Apa pun yang memalu fondasi ini, ia tidak akan berhenti hanya karena kita menunggu."
 
 ---
 

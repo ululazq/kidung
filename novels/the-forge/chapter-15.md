@@ -15,7 +15,7 @@ Mereka tidak menceritakan tentang pertempuran — karena tidak ada pertempuran y
 
 "Aku tidak minta itu," kata Gren.
 
-"Tidak ada yang pernah minta untuk menjadi orang yang tepat." Rook menatapnya, mengulang kata-kata yang pernah ia ucapkan di halaman sekolah. "Kau lahir dengan kemampuan untuk mendengar gema. Kau menghabiskan hidupmu memperbaiki benda. Kau berjalan dari Durvahl ke Heart of the World karena dunia ini mulai retak di sekitarmu. Kau tidak memilih jalan ini, Gren. Jalan ini memilihmu."
+"Tidak ada yang pernah minta untuk menjadi orang yang tepat." Rook menatapnya, mengulang kata-kata yang pernah ia ucapkan di ruang utama Garrison, pada malam Gren membaca bekas palu itu. "Kau lahir dengan kemampuan untuk mendengar gema. Kau menghabiskan hidupmu memperbaiki benda. Kau berjalan dari Durvahl ke Heart of the World karena dunia ini mulai retak di sekitarmu. Kau tidak memilih jalan ini, Gren. Jalan ini memilihmu."
 
 "Dan sekarang?"
 
@@ -106,6 +106,12 @@ Nira terdiam lama. Di dalam dadanya, level yang baru — level yang tidak pernah
 "Aku melihatnya." Gren menatapnya. "Aku selalu melihatnya. Dari hari pertama, ketika kau berdiri di bengkelku dengan sepatu yang berlumpur dan napas yang memburu — aku melihat bahwa kau tidak beruntung. Kau bersiap. Dan ada perbedaan besar di antara keduanya."
 
 ---
+
+Surat Thane tiba sore itu juga, dibawa burung dari Durvahl — tulisan tangan tua yang masih tegas, tanpa basa-basi:
+
+*"Gren. Kabar sampai ke sini sebelum burungnya. Kindling Yara berhenti bergetar semalam, dan anak itu tidur nyenyak untuk pertama kalinya sejak Kindling-nya. Aku mengajarimu bahwa batu menyimpan ingatan. Kau mengajariku sisanya: batu juga bisa sembuh. Pulanglah kalau pekerjaanmu selesai. Bengkelmu menunggu — dan Vask, kalau ia mau pulang, pintunya tidak pernah kukunci."*
+
+Gren membaca surat itu dua kali, lalu melipatnya dan menyimpannya di saku yang sama dengan batu Thane.
 
 Sore itu, Gren berjalan sendirian ke kaki Heart of the World.
 

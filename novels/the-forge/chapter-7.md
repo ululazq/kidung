@@ -19,13 +19,13 @@ Vask menatapnya lama. Di dalam matanya, untuk sesaat, ada sesuatu yang bergerak 
 
 "Kau mendengar denyut ganda," ulang Vask pelan. "Menarik. Aku juga mendengarnya — dua puluh tahun yang lalu. Dan kau tahu apa yang kudengar di dalamnya, Gren? Aku mendengar pintu. Pintu yang tidak pernah dibuka, yang menunggu seseorang yang cukup berani untuk membukanya. Dan aku — aku sudah menunggu dua puluh tahun untuk menjadi orang itu."
 
-"Apa pun yang ada di balik pintu itu," kata Gren, "tidak akan membebaskanmu. Ia akan menggunakanku."
+"Apa pun yang ada di balik pintu itu," kata Gren, "tidak akan membebaskanmu. Ia akan menggunakanmu."
 
 "Maka kita akan melihat." Vask menoleh ke arah gerbang. "Aku akan pergi ke selatan — ke tempat di mana Hollow Cult berkumpul, di mana para pembuat yang patah berkumpul, di mana orang-orang yang tidak mau menerima batas mereka berkumpul. Dan di sana, aku akan menemukan cara untuk membongkar sistem ini — sambungan demi sambungan, aturan demi aturan — sampai tidak ada yang tersisa kecuali kebebasan."
 
 "Itu bukan kebebasan," kata Gren. "Itu kehancuran."
 
-"Kau tidak bisa membedakannya," jawab Vask, "karena kau tidak pernah merasakan penjara itu. Tapi aku bisa. Aku sudah merasakannya selama tujuh puluh tahun. Dan aku tidak akan membiarkanmu — atau siapa pun — mengambil satu-satunya kesempatan yang pernah kumiliki untuk melarikan diri."
+"Kau tidak bisa membedakannya," jawab Vask, "karena kau tidak pernah merasakan penjara itu. Tapi aku bisa. Aku sudah merasakannya sejak Kindling-ku — hampir lima puluh tahun. Dan aku tidak akan membiarkanmu — atau siapa pun — mengambil satu-satunya kesempatan yang pernah kumiliki untuk melarikan diri."
 
 Vask berbalik dan berjalan ke dalam malam, dengan palu di bahunya dan keyakinan di matanya.
 
@@ -111,7 +111,7 @@ Rook menatapnya lama — mata yang gelap dan tenang, yang telah melihat kegelapa
 
 "Aku tidak takut pada Vask," kata Gren. "Aku takut pada keyakinannya."
 
-"Itu hal yang sama." Rook menatapnya. "Keyakinan Vask bukan tentang sistem — ia tentang Vask. Tentang rasa sakitnya, tentang tujuh puluh tahun merasakan tembok itu, tentang semua hal yang tidak bisa ia lakukan karena cap 70. Kau tidak bisa mengalahkan keyakinan itu dengan argumen, Gren — karena ia bukan tentang kebenaran. Ia tentang luka. Dan luka tidak bisa dikalahkan. Ia hanya bisa disembuhkan."
+"Itu hal yang sama." Rook menatapnya. "Keyakinan Vask bukan tentang sistem — ia tentang Vask. Tentang rasa sakitnya, tentang hampir lima puluh tahun merasakan tembok itu, tentang semua hal yang tidak bisa ia lakukan karena cap 70. Kau tidak bisa mengalahkan keyakinan itu dengan argumen, Gren — karena ia bukan tentang kebenaran. Ia tentang luka. Dan luka tidak bisa dikalahkan. Ia hanya bisa disembuhkan."
 
 "Bagaimana cara menyembuhkannya?"
 

@@ -117,7 +117,7 @@ Gren menegang. "Kau bisa mendengar pikiranku?"
 
 "Siapa kau?"
 
-*"Aku adalah apa yang tersisa dari Vael di dalam mesin ini. Aku adalah penjaga denyut yang asli — denyut yang menjadi pola bagi semua denyut lain. Dan aku adalah orang yang menulis cap 70."*
+*"Aku adalah apa yang tersisa dari Vael di dalam mesin ini. Aku adalah penjaga denyut yang asli — denyut yang menjadi pola bagi semua denyut lain. Dan aku adalah orang yang menulis cap 70. Dengarkan baik-baik, pembuat, karena ini penting: denyut yang menyamar itu bukan Hollow King, dan bukan alatnya. Ia adalah belahan lain dari kami — sisa Vael yang menahan apa yang ada di balik pintu, yang memilih menjadi palu agar palu itu tidak jatuh ke tangan yang lain. Aku menjaga. Ia menahan. Kami dua separuh dari pengorbanan yang sama — dan selama seribu tahun, tidak ada yang pernah membantu kami berdua."*
 
 Gren merasakan darahnya berubah dingin. "Kau yang menulis cap 70?"
 

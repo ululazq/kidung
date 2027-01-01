@@ -5,7 +5,9 @@ chapter: 14
 
 Di dalam mesin itu, Gren menyelesaikan pekerjaannya.
 
-Bukan dengan palu. Bukan dengan kekuatan. Dengan Harmonize — dengan mendengarkan, dengan memahami, dengan membuka jalan dan mempercayai bahwa dua denyut yang terpisah akan menemukan ritme yang sama dengan sendirinya. Ia menyelaraskan denyut yang asli. Ia menyelaraskan denyut yang menyamar — yang telah ia tenangkan, yang telah ia bantu, yang telah berhenti berkelahi dengan Hearth curian di dalamnya. Dan kemudian, dengan tangan yang gemetar dan jantung yang berdetak keras, ia menyelaraskan sambungan yang terakhir.
+Bukan dengan palu. Bukan dengan kekuatan. Dengan Harmonize — dengan mendengarkan, dengan memahami, dengan membuka jalan dan mempercayai bahwa dua denyut yang terpisah akan menemukan ritme yang sama dengan sendirinya. Ia menyelaraskan denyut yang asli. Ia menyelaraskan denyut yang menyamar — yang telah ia tenangkan, yang telah ia bantu, yang telah berhenti berkelahi dengan Hearth curian di dalamnya. Dan kemudian, dengan tangan yang gemetar dan jantung yang berdetak keras, ia menyelaraskan sambungan yang terakhir — yang keenam puluh delapan dari enam puluh delapan.
+
+Di dalam dadanya, catatan seumur hidupnya bergerak untuk terakhir kalinya dalam pekerjaan ini — Gold 40 berdenyut, lalu melewati batas tier: Emerald 41. Emerald 42. Emerald 43. Emerald 44. Dan ketika dua denyut itu akhirnya berdetak sebagai satu: Emerald 45. Gren tidak tersenyum pada angka itu. Ia tersenyum karena mesinnya utuh.
 
 Tidak terjadi apa-apa.
 
@@ -111,7 +113,7 @@ Ia merasa bahwa ia sedang berdiri di hadapan sesuatu yang telah ia kalahkan — 
 
 Di lereng timur, Vask berdiri sendirian — dengan palu di tangannya, dengan cap 70 yang berdetak di dadanya, dengan keyakinan yang telah hancur dan dibangun kembali dalam satu malam.
 
-"Percayalah," katanya, kepada Gren yang berdiri di sampingnya, "aku menghabiskan dua puluh tahun hidupku membenci tembok itu. Dua puluh tahun. Dan sekarang kau memberitahuku bahwa tembok itu adalah kunci — bahwa tembok itu menjaga sesuatu, bahwa aku — bahwa aku bukan tahanan."
+"Percayalah," katanya, kepada Gren yang berdiri di sampingnya, "aku menghabiskan hampir lima puluh tahun membenci tembok itu, dan dua puluh tahun terakhir memalunya. Dua puluh tahun memalu. Dan sekarang kau memberitahuku bahwa tembok itu adalah kunci — bahwa tembok itu menjaga sesuatu, bahwa aku — bahwa aku bukan tahanan."
 
 "Kau bukan tahanan," kata Gren. "Kau tidak pernah menjadi tahanan. Kau hanya tidak pernah tahu bahwa kau adalah kunci."
 

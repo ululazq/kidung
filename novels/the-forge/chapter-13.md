@@ -37,6 +37,10 @@ Bukan pengepungan yang biasa — bukan tembok yang dipanjat, bukan gerbang yang 
 
 "Gren!" Elira muncul di sampingnya, dengan wajah yang tegang. "Di dalam gunung itu — ada yang berubah. Aku bisa merasakannya. Denyut yang menyamar itu — ia sedang memakan Chosen itu."
 
+Di belakangnya, seorang kurir Warden tiba dengan burung-burung pesan yang masih berputar di atas Garrison — laporan dari seluruh benua, tiba hampir bersamaan: Kindling anak-anak retak serentak di Durvahl, di Hearthhome, di Rimbor, di desa-desa yang tidak pernah saling berkirim kabar. Pada jam yang sama. Dengan ritme yang sama.
+
+"Fondasinya," kata Elira pelan. "Kalau sambungan terakhir itu tidak diselaraskan malam ini, yang retak bukan lagi anak-anak satu desa. Seluruh benua."
+
 "Memang." Gren menatap barisan Chosen yang berdiri diam. "Setiap Hearth curian di dalam mereka adalah makanan. Dan semakin lama mereka berdiri di sini, semakin kuat denyut yang menyamar itu — dan semakin dalam tembok itu retak."
 
 "Kita harus menghentikan mereka."
@@ -113,7 +117,7 @@ Dan di dalam gunung itu, di jantung mesin, denyut yang asli berdetak — mantap,
 
 "Terima kasih," bisik sesuatu di dalam denyut yang menyamar itu. *"Terima kasih telah mendengarkan."*
 
-"Aku tidak bisa berhenti," kata Gren. "Aku masih punya satu sambungan lagi. Sambungan yang terakhir — sambungan yang akan menyatukan semuanya. Dan aku akan menyelesaikannya."
+"Aku tidak bisa berhenti," kata Gren. "Enam puluh tujuh dari enam puluh delapan sudah selaras. Masih ada satu sambungan lagi — yang terakhir, yang keenam puluh delapan — dan pengepungan ini menahanku dari menyelesaikannya. Tapi aku akan menyelesaikannya."
 
 Di luar, di kaki gunung, Chosen mulai berhenti.
 

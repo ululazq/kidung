@@ -33,7 +33,7 @@ Gren menatap palunya, lalu menatap piring itu, lalu menatap Nira — dan meletak
 
 Pagi itu, sebelum matahari terbit, Gren melakukan apa yang selalu ia lakukan ketika ada yang berubah di dunia: ia berjalan ke Batu Asal.
 
-Lingkaran batu di puncak tertua itu tidak berubah — dua belas monolit hitam yang berdiri dalam lingkaran, dengan Batu Asal di tengahnya, dengan alur-alur yang diukir di tanah yang menghubungkan semuanya seperti urat-urat pada daun raksasa. Gren menempelkan tangannya ke setiap monolit, satu per satu — mendengarkan, memeriksa, memastikan — seperti tukang yang memeriksa fondasi rumahnya setelah badai.
+Lingkaran batu di puncak tertua itu tidak berubah — sebelas monolit hitam yang berdiri dalam lingkaran, dengan Batu Asal di tengahnya sebagai batu kedua belas, dengan alur-alur yang diukir di tanah yang menghubungkan semuanya seperti urat-urat pada daun raksasa. Gren menempelkan tangannya ke setiap monolit, satu per satu — mendengarkan, memeriksa, memastikan — seperti tukang yang memeriksa fondasi rumahnya setelah badai.
 
 Semua monolit berdetak dengan ritme yang benar.
 
@@ -77,8 +77,6 @@ Di dalam batu-batu Durvahl, denyut itu berdetak — mantap, tenang, sinkron. Jan
 
 Di kejauhan, ia bisa mendengar suara-suara lain juga: bengkel-bengkel yang masih bekerja di Forgehold lain, keluarga-keluarga yang tertawa di rumah-rumah batu, anak-anak yang berlari di antara gerbang. Semua ritme yang berbeda, semua denyut yang berbeda — dan semua berdetak dengan cara yang benar, karena mesin yang menjalankan mereka berdetak dengan cara yang benar.
 
-Di dalam batu-batu Durvahl, denyut itu terus berdetak — mantap, tenang, sinkron. Jantung mesin yang telah ia perbaiki, yang berdetak dengan cara yang benar, yang telah ia selaraskan dengan tangannya sendiri — dan ia mendengarkannya selama berjam-jam, menikmati ritme yang benar.
-
 Dan kemudian — di antara satu detak dan detak berikutnya — ia mendengar sesuatu yang baru.
 
 Ia tidak bisa menjelaskannya bahkan kepada dirinya sendiri. Gema itu tidak datang dari batu, tidak datang dari mesin, tidak datang dari Hearth mana pun yang ia kenal. Ia datang dari tempat yang lebih jauh — dari sisi lain dari segala sesuatu yang pernah ia sentuh, yang pernah ia dengar, yang pernah ia perbaiki.
@@ -103,8 +101,6 @@ Nira menempelkan tangannya ke dinding batu di sebelah Gren. Selama beberapa saat
 
 "Itulah yang kudengar," kata Gren. "Sesuatu yang tidak mau pergi."
 
-"Aku mendengar sesuatu," bisiknya. "Bukan dari dalam gunung. Dari luar. Dari... dari tempat yang tidak bisa kujelaskan. Seperti sesuatu yang sedang mengetuk — mengetuk dari sisi lain dari segalanya."
-
 "Bukan Hollow King," kata Gren, dengan suara yang pelan. "Aku tahu denyut Hollow King. Aku telah mendengarnya selama setahun. Ini — ini bukan dia. Ini sesuatu yang lain."
 
 "Apa?"
@@ -119,7 +115,7 @@ Ia menurunkan tangannya dari batu itu.
 
 "Dan kau tidak sendirian kali ini," kata Nira. "Kau tidak akan pernah sendirian lagi."
 
-"Aku tahu." Gren menatapnya. "Itulah yang membuat semuanya berbeda. Ketika aku pertama kali datang ke Heart of the World, aku datang sendirian — dengan batu Thane di sakuku dan pertanyaan di kepalaku. Sekarang aku punya kau. Aku punya Rook. Aku punya Elira. Aku punya Vask, yang sedang belajar menjadi kunci. Aku punya seluruh Durvahl di belakangku. Dan itu — itu adalah fondasi yang paling kuat yang pernah kumiliki."
+"Aku tahu." Gren menatapnya. "Itulah yang membuat semuanya berbeda. Ketika aku pertama kali datang ke Heart of the World, aku datang hanya berdua denganmu — dengan batu Thane di sakuku dan pertanyaan di kepalaku, dan kau yang menunjukkan jalannya. Sekarang aku punya lebih dari itu. Aku punya kau, Aku punya Rook. Aku punya Elira. Aku punya Vask, yang sedang belajar menjadi kunci. Aku punya seluruh Durvahl di belakangku. Dan itu — itu adalah fondasi yang paling kuat yang pernah kumiliki."
 
 ---
 

@@ -1,39 +1,37 @@
 # Laporan Kontinuitas: The Forge
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–16 (novel selesai) terhadap `bible.md`, `outline.md`, dan `novels/auren/bible.md`.
+Tanggal audit: 2027-01-02
+Cakupan: bab 1–16 terhadap `bible.md`, `outline.md`, dan `README.md` novel ini.
+Metode: baca penuh 16 bab + bible/outline/README; verifikasi ledger level, hitungan retakan, timeline, siapa-tahu-apa, dan janji kerangka. Laporan sebelumnya (2026-08-10) menyatakan nol masalah — pernyataan itu tidak akurat dan diganti laporan ini.
 
-## Ringkasan
+## Ringkasan jujur
 
-Enam belas bab diperiksa: nama kanon, ledger level, rantai timeline, sistem kekuatan, rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol kalimat kembar; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; hook bab 16 (gema/ketukan dari luar sistem) menyambung The Knock. Kelompok perbaikan besar diterapkan dalam audit sebelumnya (drift tier Nira/Vask/Yara/Thane, cap Durn 70 = kunci) — semuanya kini konsisten.
+Audit menemukan 10 kelompok masalah kontinuitas, termasuk ledger level yang tidak pernah mencapai angka bible, hitungan retakan mesin yang berubah-ubah (±100 → 23 → 67+1), timeline bab 4 yang tergabung dari dua versi keberangkatan, dan janji outline yang tidak terjadi di prosa. Semua kelompok di bawah sudah diperbaiki dalam commit audit ini tanpa mengubah alur besar. Keputusan kanon dicatat di `bible.md` bagian "Keputusan kanon audit 2027-01-02".
 
-## Konsistensi terkonfirmasi
+## Temuan dan perbaikan yang diterapkan
 
-- **Nama kanon**: Gren, Nira, Vask, Thane Brenwyk, Elira (cameo), Rook (cameo), Eryx Valmor / Hollow King, Durvahl, Heart of the World / Heart Garrison, Rimbor, Hearthhome, Forge of the Ascent, Stonesinger, Harmonize. Nol drift.
-- **Ledger level** (diverifikasi terhadap tabel tier kanon): Gren Silver 23 → Emerald 45. Nira Bronze 17 → Gold 31. Vask Emerald 42. Thane Brenwyk Sapphire 55. Semua kombinasi valid pasca-audit.
-- **Drift tier yang diperbaiki** (audit 2026-08): Nira `Silver 20/31` → Bronze 20 / Gold 31; Vask `Gold 42` → Emerald 42; Yara `Silver 14` → Bronze 14; Thane `Emerald 55` → Sapphire 55 (bab 9 + bible + outline). Nol kombinasi tier+level invalid tersisa.
-- **Premis unik**: sistem Ascent = **mesin fisik** di dalam Heart of the World, dipalu dari dalam oleh tahanan Vael selama seribu tahun. Konsisten di bab 1–16; tema kerja-bukan-kekuatan dijaga (tiap kemenangan Gren dari pemahaman, bukan ledakan).
-- **Cap 70 Durn = kunci, bukan penjara** (keputusan kanon): Vask percaya cap 70 adalah penjara yang ditulis Vael (bab 1, 6–7); kebenaran (bab 9, 14): cap 70 = kunci yang menahan pintu yang tidak boleh dibuka. Konsisten dengan the-remembering (bab 11) dan universe bible (cap Durn 70 = vitalitas + kunci).
-- **Keberuntungan Hearthkin** (bab 11–12): bukan hadiah — level naik sebagai *persiapan* sistem untuk bahaya yang belum datang; Nira "peta". Konsisten dengan The Knock (antena) dan universe bible.
-- **Sistem kekuatan**: Stonesinger (Echo/Stonecrown/Foundry/Tremor/Bastion + rare Harmonize); denyut ganda di jantung mesin (asli + "menyamar" = tahanan Vael, bab 12). Nol pelanggaran.
-- **Rantai setup→payoff utama — semua tuntas**: gema di batu Durvahl (bab 1 → bab 8 → bab 14); Kindling anak-anak "retak" (bab 1 → bab 13 serentak); cap 70 "penjara" (bab 1 → bab 7 → bab 14 ternyata kunci); keberuntungan Nira (bab 2 → bab 11 → bab 16); "batu menyimpan ingatan" Thane (bab 3 → bab 8 → bab 12); Echo Gren satu-satunya (bab 1 → bab 5 → bab 14); "untuk memperbaiki, kau harus memahami cara ia dibangun" (bab 3 → bab 14); palu Vask (bab 6 → bab 14 — bukan alat, pilihan); Harmonize rare skill (bab 5 → bab 14); "suara dari dalam" Rook (bab 5 → bab 12); mesin = struktur fisik (bab 8 → bab 14); denyut ganda (bab 5 → bab 12); gema baru dari luar (bab 16 — hook The Knock).
-- **Siapa tahu apa**: Gren mendengar gema sejak bab 1, tahu artinya bab 8 (Vael), tahu kebenaran cap 70 bab 9, memperbaiki mesin bab 13–14; Nira merasakan "ada yang salah" bab 2, mengerti kebenarannya bab 11; Vask tahu Hollow King memalu fondasi (bab 6) — alat dan keyakinan; berbalik bab 14 setelah tahu cap 70 = kunci; Elira & Rook tahu sistem "bergetar aneh" (bab 5) tetapi tidak tahu penyebab. Konsisten.
-- **Timeline besar**: Durvahl (bab 1–4) → Heart Garrison + mesin (bab 5) → tawaran Vask (bab 6–7) → midpoint twist bekas palu dari dalam (bab 8) → keputusan memperbaiki (bab 9) → Gren vs Vask (bab 10) → kebenaran Hearthkin (bab 11) → suara dari dalam + jembatan dihancurkan (bab 12) → pengepungan (bab 13) → klimaks Harmonize + Vask dibuktikan salah (bab 14) → sistem diperbaiki, Forge of the Ascent (bab 15) → epilog +1 tahun, gema baru (bab 16).
-- **Panjang bab**: 16/16 dalam band (rata-rata ±1.879 kata). Nol H1 di body. Nol duplikasi.
+1. **Bab 1 — Yara.** Kepala desa menyebut "Silver. Empat belas" padahal Kindling Yara Bronze 14; Torbin dan kepala desa menyebut "anak Yara" padahal Yara sendiri anak 12 tahun yang Kindling. Disamakan: Yara, Bronze 14.
+2. **Bab 4 — dua keberangkatan tergabung.** Yara tiba-tiba hadir di longsor desa ketiga padahal ditinggal di Forgehold, lalu Gren+Nira "meninggalkan Forgehold" lagi. Dirapikan: kabar desa lain tiba di Forgehold, longsor menghantam Forgehold sendiri (Yara wajar hadir), Gren naik Silver 24, keputusan final berangkat sesudah longsor, perpisahan Thane, satu perjalanan ke utara.
+3. **Ledger Nira.** Bible Bronze 17 → Gold 31 tidak pernah tercapai; kenaikan bab 5 dan bab 9 saling meniadakan (18→19→20 seolah bab 5 tidak terjadi). Dikunci: Bronze 17 (bab 2) → 18 → 19 (bab 5) → Bronze 20 (bab 9) → Gold 31 (bab 11, saat melihat peta jalan mesin — persiapan sistem selesai).
+4. **Ledger Gren.** Silver 23 → 24 (bab 4) → 25–27 (bab 10) → langsung Gold 38–40 (bab 13); Emerald 45 bible tidak pernah dicapai. Dijembatani dengan kenaikan dari kerja/pemahaman: Gold 31 (bab 11), Gold 32–37 (bab 12), Gold 38–40 (bab 13), Emerald 41–45 (bab 14). Bible dipertahankan, prosa yang dilengkapi.
+5. **Vask dan cap 70.** Bible Vask ~60 tahun, hilang 20 tahun lalu; prosa menyebut merasakan tembok 70 tahun dan belajar dari Thane 50 tahun lalu. Diluruskan: magang Thane 40 tahun lalu (usia ~20), hilang usia ~40, merasakan cap sejak Kindling — hampir 50 tahun. Gren Silver 24 tidak lagi mengaku merasakan tembok cap 70; ia hidup di bawah bayangannya, yang berhenti di tembok adalah Vask. Pita tier dikunci di bible (10 level/tier): cap 70 = ujung Amethyst, bukan di atas Emerald.
+6. **Retakan mesin.** Bab 9 ±100, bab 11 23 diselaraskan 7 retak lagi, bab 12 41/53/67 + "satu terakhir", bab 13 masih "satu lagi". Dikunci total **68 sambungan**: bab 9 = 1, bab 10 = 5, bab 11 = 28 lalu 7 kembali retak (bersih 21), bab 12 bersih 41 → 53 → 67, bab 13 sambungan ke-68 tertunda pengepungan, bab 14 ke-68 selesai.
+7. **Identitas denyut menyamar.** Bergeser antara benda ditanam, bekas palu, tahanan Vael, pemakan Hearth Chosen, dan alat Hollow King; suara Vael penjaga denyut asli/penulis cap 70 tidak ditegaskan hubungannya. Dikunci di bab 8 dan bible: dua suara adalah dua belahan sisa Vael yang sama — penjaga denyut asli dan tahanan yang menjadi palu. Denyut menyamar bukan Hollow King dan bukan alatnya; Hollow King memanfaatkan retakan dari luar lewat Vask. Benda gelap/bekas palu = wujud fisik tahanan; Chosen yang dimakan = aliran Hearth curian, bukan identitas baru.
+8. **Bab 9 — bocor siapa-tahu-apa.** Gren mengutip ucapannya "di Durvahl" soal keberuntungan Hearthkin = persiapan, padahal ia tidak pernah mengatakannya di sana (baru dugaan di Garrison bab 5, kebenaran bab 11). Rujukan diperbaiki ke Garrison bab 5.
+9. **Janji bible/outline yang tidak terjadi.** Dihadirkan ringkas, bukan dihapus: Kindling serentak seluruh benua (laporan tiba bab 13), warga selamat karena Nira mengosongkan jembatan (bab 12), surat Thane "batu juga bisa sembuh" (bab 15), penjelasan Thane "batu menyimpan ingatan" + "memahami cara ia dibangun" di bab 2 sebelum Batu Asal. Bible/outline diselaraskan.
+10. **Kecil.** Batu Asal: 11 monolit mengelilingi + Batu Asal = 12 batu/12 denyut (sebelumnya 12 mengelilingi + tengah dihitung 12). Fragmen Inggris "Either way" bab 5 diganti. Kutip lolos `\"` bab 12 (3 tempat) dibersihkan. "menggunakanku" → "menggunakanmu/menggunakamu" di bab 7 dan 10 (konteks lawan bicara). Nama Kest bab 10 tanpa perkenalan diganti Rook. Bab 15 rujukan ucapan Rook diperbaiki ke ruang utama Garrison (bab 8), bukan halaman sekolah. Bab 16 paragraf denyut mesin duplikat verbatim dihapus, pengakuan Nira yang diulang dihapus, Gren tidak lagi mengaku datang sendirian ke Heart of the World (ia bersama Nira). README Babak I/II diselaraskan: petunjuk mesin di Batu Asal bab 3, konfirmasi fisik + denyut ganda di Garrison bab 5.
 
-## Perbaikan yang diterapkan (audit 2026-08)
+## Konsistensi terkonfirmasi setelah perbaikan
 
-1. **Drift tier** — Nira, Vask, Yara, Thane: 4 bab + bible + outline dikoreksi terhadap tabel kanon.
-2. **Cap 70 Durn** — didokumentasikan sebagai kunci di bible the-forge + universe bible + the-remembering (bab 11) — mencegah drift "cap = penjara" di novel lain.
-3. **Ledger level** — baris Gren/Nira/Vask/Thane di bible diberi progresi bab; nol konflik dengan cameo (Elira, Rook).
+- **Ledger level**: Gren Silver 23 → Emerald 45; Nira Bronze 17 → Gold 31; Vask Emerald 42; Thane Sapphire 55; Yara Bronze 14. Semua kombinasi tier+level valid terhadap pita tier bible.
+- **Retakan**: satu total 68, hitungan bersih konsisten bab 9–14.
+- **Timeline**: Durvahl bab 1–4 (longsor dan keputusan di bab 4) → Garrison bab 5 → Vask bab 6–7 → twist bekas palu bab 8 → keputusan + retakan pertama bab 9 → bentrok bab 10 → kebenaran Hearthkin + Gold 31 bab 11 → Harmonize + jembatan bab 12 → pengepungan + Kindling serentak bab 13 → klimaks Emerald 45 bab 14 → aftermath + surat Thane bab 15 → epilog + ketukan luar bab 16.
+- **Siapa tahu apa**: Gren mendengar gema bab 1, petunjuk mesin bab 3, konfirmasi bab 5, kebenaran cap 70 bab 9; Nira merasakan sejak bab 2, mengerti bab 11; Vask berbalik bab 14. Tidak ada lagi rujukan ke ucapan yang belum terjadi.
+- **Panjang bab**: 16/16 dalam band 1.800–2.200 kata bible. Nol H1 di body; frontmatter tiga baris utuh.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Sisa keputusan penulis
 
-1. **Vask di bab 15–16** — pulang ke Durvahl hanya dilaporkan; konsisten dengan pola report-only universe (Varek aetherium, Vance shadow).
-2. **Kebenaran Hearthkin ditemukan di novel ini, dikunci di The Knock** — bab 11 menjelaskan "persiapan bahaya"; The Knock menambah lapisan "antena kedatangan". Tidak kontradiktif — perluasan. Didokumentasikan agar tidak dianggap drift.
-
-## Catatan lintas novel
-
-- **Posisi**: novel keempat (order 4) — lanjutan hook The Unstolen (Hollow King menunggu, menyerang fondasi). Hook bab 16 (ketukan dari luar sistem) disambung The Knock bab 1.
-- **Cameo konsisten**: Elira (menyetujui misi Gren), Rook (membantu memahami suara dari dalam), Gren di The Knock (Forge of the Ascent, menahan tanah), The Unhollowed (mesin mencatat pengembalian), The Unwritten (mesin berhenti mencatat Kiran), The Scribes (mesin mencatat Vael pertama kali). Nol tabrakan.
-- **Nol baris verbatim lintas novel**; istilah sistem memakai ejaan universe persis (Stonesinger, Echo, Harmonize, cap, deeds).
+1. **Lonjakan level klimaks** — Gren Emerald 41–45 dalam satu pekerjaan bab 14 dan Nira Bronze 20 → Gold 31 bab 11 adalah lonjakan besar; keduanya diberi dasar deeds/persiapan di teks dan sesuai angka bible/outline, tetapi penulis boleh melunakkannya dengan menurunkan angka bible bila terasa terlalu cepat.
+2. **Dua belahan Vael** — hubungan suara penjaga dan tahanan dikunci sebagai satu pengorbanan; bila universe bible Auren mengunci hal lain soal Vael, samakan di sana.
+3. **Vask bab 15–16** — kepulangan ke Durvahl tetap sebagian dilaporkan (surat Thane membuka pintu, bab 16 menyebutnya bekerja di Forgehold timur); adegan kepulangan penuh belum ditulis.
+4. **Kebenaran Hearthkin** — bab 11 mengunci "persiapan bahaya/peta"; lapisan lanjutan di novel universe berikutnya (antena kedatangan) tidak kontradiktif, tetapi perlu dijaga agar tidak dibaca sebagai drift.

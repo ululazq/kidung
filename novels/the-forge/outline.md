@@ -18,23 +18,22 @@
 
 **Bab 3 — The Memory of Stone**
 **Status**: selesai
-- Thane Brenwyk, kepala Forgehold, menjelaskan: "Batu menyimpan ingatan." Stonesinger tertua bisa membaca sejarah lewat gema.
-- Gren mencoba membaca gema — ia mendengar sesuatu yang bukan batu: suara yang berdetak, seperti mesin.
-- "Untuk memperbaiki sesuatu, kau harus memahami cara ia dibangun." — pelajaran Thane.
+- (Penjelasan Thane "Batu menyimpan ingatan" + "untuk memperbaiki, kau harus memahami cara ia dibangun" terjadi di akhir bab 2, sebelum pendakian.)
+- Gren membaca Batu Asal (11 monolit + Batu Asal = 12 denyut) — mendengar denyut asli dan petunjuk pertama sistem sebagai mesin.
 - Nira merasakan "ada yang salah" dengan jalan ke utara.
 
 **Bab 4 — The Widening Crack**
 **Status**: selesai
-- Keretakan menyebar: desa Durn lain melaporkan Kindling "retak", hewan panik, level turun tanpa dicuri.
-- Gren melindungi desa dari tanah longsor yang "tidak wajar" — deeds jujur → Silver 24.
-- Keputusan: Gren + Nira ke Heart Garrison untuk mencari jawaban. Akhir Babak I.
+- Keretakan menyebar: kabar desa Durn lain tiba di Forgehold — Kindling "retak", level turun tanpa dicuri.
+- Tanah longsor "tidak wajar" menghantam Forgehold; Gren menyelamatkan anak — deeds jujur → Silver 24.
+- Keputusan final SETELAH longsor: Gren + Nira ke Heart Garrison. Perpisahan Thane. Akhir Babak I.
 
 ## Babak II — The Machine (bab 5–8)
 
 **Bab 5 — The Heart of the World**
 **Status**: selesai
 - Heart Garrison; bertemu Elira (Warden, cameo) dan Rook (Wraithborn, cameo) — sekolah Wraithborn di sini.
-- Gren mendengar gema Heart of the World — dan menyadari: sistem bukan aturan abstrak, ia adalah *struktur fisik* — seperti mesin raksasa di dalam gunung.
+- Gren memastikan petunjuk Batu Asal: sistem adalah *struktur fisik* — mesin raksasa di dalam gunung — dan mendengar denyut ganda untuk pertama kali. Nira naik Bronze 18 → 19.
 - Harmonize diperkenalkan (rare skill Stonesinger — menyelaraskan denyut).
 
 **Bab 6 — The Other Builder**
@@ -68,19 +67,19 @@
 **Status**: selesai
 - Pertarungan pertama Gren vs Vask (ide + fisik). Gren hampir kalah — Vask lebih kuat, lebih tua, lebih berpengalaman.
 - Pelajaran: memperbaiki ≠ memaksa. Gren mencoba memaksa batu — batu itu melawan. Ia harus mendengarkan.
-- Level Gren naik dari pemahaman: Silver 27.
+- Level Gren naik dari pemahaman: Silver 25–27. Retakan selaras total 5 dari 68.
 
 **Bab 11 — The Truth of Luck**
 **Status**: selesai
 - Kebenaran keberuntungan Hearthkin: Nira tidak "beruntung" — ia *merasakan bahaya yang belum datang*. Levelnya = persiapan sistem.
 - "Keberuntungan bukan hadiah. Ia adalah peringatan." — Gren memahami, dan Nira akhirnya merasa pantas.
-- Level Nira: Bronze 17 → Gold 31 (lonjakan — sistem menyiapkannya untuk yang akan datang).
+- Level Nira: Bronze 20 → Gold 31 saat melihat peta jalan mesin (lonjakan persiapan sistem; ledger: 17 bab 2 → 19 bab 5 → 20 bab 9 → Gold 31 bab 11). Gren Gold 31. Retakan bersih 21 dari 68 (7 kembali retak oleh Vask).
 
 **Bab 12 — The Harmony**
 **Status**: selesai
 - "Suara dari dalam" Rook membantu Gren: gema bukan suara musuh — ia suara sistem yang sedang sekarat, memanggil pembuatnya.
 - Gren menguasai Harmonize — menyelaraskan denyutnya sendiri dengan denyut mesin.
-- Vask menghancurkan jembatan Garrison sebagai peringatan; warga selamat karena Nira "merasakan" sebelum terjadi.
+- Nira merasakan bahaya jembatan dan mengosongkannya; Vask menghancurkannya sebagai peringatan — warga selamat karena Nira. Retakan bersih 67 dari 68; Gren Gold 37.
 
 ## Babak IV — The Mending (bab 13–16)
 
@@ -88,19 +87,19 @@
 **Status**: selesai
 - Pengepungan Heart of the World; Kindling anak-anak di seluruh benua "retak" serentak — fondasi hampir runtuh.
 - Gren memimpin pembelaan dengan Stonesinger — dinding, gema, tremors; Nira membaca gerakan Vask.
-- Level Gren: Gold 38.
+- Level Gren: Gold 38–40. Sambungan terakhir ke-68 tertunda pengepungan.
 
 **Bab 14 — The Mending (klimaks)**
 **Status**: selesai
 - Gren tidak menghancurkan palu Vask — ia *menempa ulang aturan yang retak* dengan Harmonize: menyelaraskan semua Hearth yang "retak" kembali ke denyut asli sistem.
 - Vask dikalahkan bukan dengan dibunuh — tetapi dengan dibuktikan salah: cap 70 bukan penjara, ia *bentuk* — dan Gren utuh di dalamnya.
-- Hollow King mundur — "Kau tidak menjaga pintu. Kau memperbaiki dinding. Itu... tidak kuduga."
+- Sambungan ke-68 diselaraskan; Gren Emerald 41–45. Hollow King mundur — "Kau tidak menjaga pintu. Kau memperbaiki dinding. Itu... tidak kuduga."
 
 **Bab 15 — The Aftermath**
 **Status**: selesai
 - Sistem diperbaiki — Kindling kembali normal di seluruh benua; Order mengakui "Forge of the Ascent" — pemelihara sistem.
 - Gren dan Vask terakhir kali: Vask tidak mati — ia memilih tinggal di Durvahl, bekerja, tanpa cap yang dibencinya.
-- Thane: "Kau tidak hanya memperbaiki mesin. Kau mengajariku bahwa batu juga bisa sembuh."
+- Surat Thane dari Durvahl: "Aku mengajarimu batu menyimpan ingatan. Kau mengajariku sisanya: batu juga bisa sembuh."
 
 **Bab 16 — Epilog: The New Echo**
 **Status**: selesai

@@ -45,7 +45,7 @@ Warden legendaris itu tidak seperti yang ia bayangkan. Ia membayangkan pejuang y
 
 "Dan apa artinya?"
 
-"Artinya kau mungkin satu-satunya yang bisa memperbaiki apa yang sedang rusak." Elira menatapnya dengan mata yang tua dan bijak. "Atau kau mungkin satu-satunya yang bisa memahami seberapa parah kerusakannya. Either way — kita butuh kau."
+"Artinya kau mungkin satu-satunya yang bisa memperbaiki apa yang sedang rusak." Elira menatapnya dengan mata yang tua dan bijak. "Atau kau mungkin satu-satunya yang bisa memahami seberapa parah kerusakannya. Apa pun itu — kita butuh kau."
 
 "Tapi ada satu hal yang ingin kutanyakan," kata Gren. "Kau sudah menjaga Heart of the World selama bertahun-tahun. Kau mendengar denyut itu — denyut yang tidak sinkron — setiap hari, setiap malam. Kenapa kau tidak bisa memperbaikinya sendiri?"
 
@@ -67,7 +67,7 @@ Mesin itu.
 
 Bukan gema — bukan detak yang samar dari kejauhan. Mesin — lengkap, utuh, hidup — dengan roda gigi yang berputar dari cahaya, poros yang terbuat dari Hearth, sambungan yang terbuat dari aturan yang tidak terlihat tetapi terasa. Gren tidak bisa melihatnya dengan matanya, tetapi ia bisa mendengarnya dengan tangannya: struktur yang rumit, yang teratur, yang dibangun dengan presisi yang tidak bisa dibuat oleh tangan mana pun kecuali Vael.
 
-"Sistem bukan aturan," bisik Gren, dengan tangan yang menempel di batu. "Sistem adalah mesin. Mesin yang dibangun oleh Vael — seribu tahun yang lalu — dan dijaga oleh setiap ras yang pernah mempercayainya. Dan sekarang mesin itu sedang retak."
+"Benar," bisik Gren, dengan tangan yang menempel di batu. "Yang kudengar di Batu Asal benar. Sistem bukan aturan — sistem adalah mesin. Mesin yang dibangun oleh Vael seribu tahun yang lalu, dan sekarang mesin itu sedang retak. Dan jantungnya ada di sini, di dalam gunung ini."
 
 Ia mendengarkan lebih dalam — melewati roda gigi, melewati poros, melewati sambungan — dan di jantung mesin itu, ia menemukan denyut yang asli. Denyut yang menjadi pola bagi semua denyut lain. Denyut yang tidak pernah rusak, yang tidak pernah berubah, yang telah berdetak selama lebih dari seribu tahun.
 
@@ -97,7 +97,7 @@ Sebelum menemui Rook, Gren berhenti di asrama — tempat Nira menunggu di ambang
 
 "Kau takut?"
 
-"Aku tidak tahu apa yang kurasakan." Nira menatapnya. "Sejak aku masuk kota ini, levelku naik dua kali. Tanpa alasan. Tanpa deeds. Hanya karena aku berdiri di dekat gunung itu. Dan setiap kali levelku naik, aku merasa seperti sedang berutang sesuatu — sesuatu yang tidak tahu bagaimana cara membayarnya."
+"Aku tidak tahu apa yang kurasakan." Nira menatapnya. "Sejak aku masuk kota ini, levelku naik dua kali — Bronze 18, lalu Bronze 19. Tanpa alasan. Tanpa deeds. Hanya karena aku berdiri di dekat gunung itu. Dan setiap kali levelku naik, aku merasa seperti sedang berutang sesuatu — sesuatu yang tidak tahu bagaimana cara membayarnya."
 
 "Mungkin sistem sedang menyiapkanmu," kata Gren pelan. "Untuk sesuatu yang akan datang."
 

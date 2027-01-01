@@ -5,7 +5,7 @@ chapter: 2
 
 Nira tiba di Durvahl pada hari ketiga setelah Kindling Yara retak.
 
-Ia datang dengan sepatu yang berlumpur dan napas yang memburu — pelari lembah, pengirim pesan, orang yang tidak pernah berhenti bergerak karena berhenti berarti beristirahat, dan beristirahat berarti memikirkan hal-hal yang tidak ingin ia pikirkan. Ia Hearthkin — kecil, ceria, dengan telinga yang runcing dan senyum yang lebih cepat daripada pikirannya — dan ia membawa surat dari Hearthhome yang membuat wajah Gren mengeras.
+Ia datang dengan sepatu yang berlumpur dan napas yang memburu — pelari lembah, pengirim pesan, orang yang tidak pernah berhenti bergerak karena berhenti berarti beristirahat, dan beristirahat berarti memikirkan hal-hal yang tidak ingin ia pikirkan. Ia Hearthkin — kecil, ceria, dengan telinga yang runcing dan senyum yang lebih cepat daripada pikirannya, Windrunner Bronze 17 yang levelnya naik tanpa pernah ia kerjakan — dan ia membawa surat dari Hearthhome yang membuat wajah Gren mengeras.
 
 "Level naik tanpa deeds," kata Nira, membacakan surat itu di meja bengkel, dengan api yang berderak di antara mereka. "Tiga anak di lembah selatan. Dua petani dewasa di desa utara. Dan seekor kuda — kuda, Gren, yang Kindling-nya menunjukkan Bronze 11 padahal kuda tidak pernah punya class. Dewan lembah bilang ini pasti kesalahan penulisan. Aku bilang kesalahan penulisan tidak membuat kuda naik level."
 
@@ -79,6 +79,8 @@ Gren berdiri diam. Di bawah kakinya, gema itu berdetak — pelan, tidak sinkron,
 
 Thane menatapnya lama. Lalu ia menghela napas — helaan yang panjang, yang terdengar seperti sesuatu yang telah ia tahan selama tiga puluh tahun.
 
+"Batu menyimpan ingatan, Gren," kata Thane pelan. "Itulah yang diajarkan Stonesinger tertua kepada kami: setiap tangan yang menyentuh batu meninggalkan gema, dan gema itu tidak pernah benar-benar hilang. Kalau kau membaca Batu Asal, kau tidak membaca batu — kau membaca semua yang pernah menyentuhnya. Dan ingat satu hal, nak: untuk memperbaiki sesuatu, kau harus memahami cara ia dibangun. Jangan memalu sebelum kau mengerti."
+
 "Kalau kau pergi," katanya, "kau pergi sendirian. Aku tidak akan membantumu melanggar larangan yang kubuat sendiri. Tapi aku akan memberimu satu hal."
 
 Ia meraih ke dalam sakunya dan mengeluarkan sebuah batu kecil — batu yang gelap, yang berkilau, yang terasa hangat ketika Gren menyentuhnya.
@@ -129,7 +131,7 @@ Lalu wajahnya berubah.
 
 "Aku mendengar... sesuatu," bisiknya. "Bukan suara. Lebih seperti... seperti ada sesuatu di dalam batu yang sedang bernapas. Dan napasnya tidak teratur. Seperti sesuatu yang sedang berjuang."
 
-"Stonesinger menyebut itu gema," kata Gren. "Batu menyimpan ingatan dari semua yang pernah menyentuhnya. Dan gema yang kita dengar — gema itu bukan dari desa kita. Ia dari sesuatu yang sangat dalam, yang telah retak sejak lama, dan yang sedang semakin dekat ke permukaan."
+"Stonesinger menyebut itu gema," kata Gren. "Thane benar — batu menyimpan ingatan dari semua yang pernah menyentuhnya. Dan gema yang kita dengar — gema itu bukan dari desa kita. Ia dari sesuatu yang sangat dalam, yang telah retak sejak lama, dan yang sedang semakin dekat ke permukaan."
 
 "Apa yang retak?" tanya Nira.
 
