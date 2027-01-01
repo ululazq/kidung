@@ -304,110 +304,112 @@ Di puncak menara Lupa Corp — empat puluh lantai kaca yang memantulkan langit k
 
 ---
 
-**Scene 5: Bayangan di Menara dan Guci yang Retak**
+Mereka tidak bicara sampai pintu toko tertutup di belakang mereka.
 
-Malam. Toko Nadia. Di dalam gelap, hanya cahaya dari jendela kecil yang tersisa menyala — cahaya yang sama yang telah menerangi setiap ritual selama tiga bulan terakhir. Nadia duduk di lantai, di antara guci-guci tanah liat, dengan Genta di sebelahnya yang baru saja menyiapkan kopi (meski hari belum beranjak, Genta sudah tahu kebiasaan Nadia: ia tidak bisa tidur ketika ada yang perlu dilakukan).
+Nadia mengunci pintu, lalu menguncinya lagi, seolah kunci kedua bisa
+menahan sesuatu yang bukan orang. Di luar, Jalan Pintu Besar masih ramai.
+Suara pengeras dari alun-alun sampai ke sini tinggal dengung, dan di
+dengung itu, sesekali, terdengar tepuk tangan.
 
-"Kau yakin ini benar?" tanya Genta. Ia menatap guci-guci itu — ratusan guci, setiap satu berisi dewa yang berbeda, setiap satu bernapas pelan seperti tidur yang tidak nyenyak.
+Tepuk tangan. Untuk orang-orang yang baru saja melupakan ibu mereka.
 
-"Kujelaskan tadi malam di alun-alun," kata Nadia. "Tapi kau benar — aku belum yakin. Ini hanya... ini hanya intuisi." Ia menatap guci di depannya — guci kecil, berwarna abu-abu, dengan sigil dua cincin yang tertanam di sisi. "Guci ini tiba-tiba retak kemarin. Sama seperti yang lain."
+"Kopi," kata Genta. Ia sudah di dapur kecil di belakang rak, membuka
+lemari yang salah dua kali sebelum menemukan gelas yang benar. "Kau
+punya gula? Kemarin gulanya di kaleng biru. Minggu lalu di toples kaca.
+Bulan lalu—"
 
-"Yang lain?"
+"Kaleng biru," kata Nadia. "Kau mengingat letak gula di tokoku lebih
+baik daripada aku."
 
-"Ch5 — retak saat kita menyelamatkan Dewa Kaus Kaki. Ch9 — retak saat kita mengungkap Rahwana di menara. Ch12 — retak saat kita menemukan guci kecil di gang sempit." Nadia menatap ujung jari-jarinya. "Tiga guci retak, dan semuanya sama. Sama coraknya. Sama sigilnya."
+"Itu bukan pujian yang kau kira."
 
-Genta mengangguk pelan. Ia bisa merasakan getaran dari guci-guci itu — getartan yang sama yang ia rasakan sejak Nadia menyentuhnya. "Ini bukan kebetulan, ya?"
+Kecil duduk di lantai dengan punggung bersandar ke rak ketiga. Payung
+rusaknya tergeletak di sampingnya, masih basah oleh gerimis yang tidak
+jadi turun. Ia tidak melontarkan lelucon. Itu yang paling membuat Nadia
+takut, lebih daripada tenda-tenda putih itu.
 
-"Ini petunjuk," kata Nadia. "Tapi apa petunjuknya? Apa yang sedang terjadi?"
+"Berapa?" tanya Nadia.
 
-Mereka duduk dalam hening yang panjang, di antara guci-guci yang berbisik, berdegup, mengingat — mengingat segala sesuatu yang pernah dilupakan, segala sesuatu yang pernah diselamatkan, segala sesuatu yang pernah hilang. Di luar, kota yang sama — Kota Tua — berjalan dengan normal, orang-orang yang sama — pedagang pasar malam, warga yang sama — semua tersenyum dengan senyum yang sama. Tapi sesuatu telah berubah.
+Kecil mengangkat bahu kecilnya. "Tidak bisa kuhitung. Yang di gang
+sempit tadi sudah Dim waktu kita lewat. Yang di dekat panggung…" Ia
+berhenti. "Ada yang berhenti di tengah kalimat, Nadia. Ia sedang bilang
+namanya sendiri, lalu tidak ingat lanjutannya."
 
-Setelah tiga menit yang terasa seperti tiga jam, guci kecil di tangan Nadia -- guci dengan sigil dua cincin, yang retaknya muncul di akhir malam ini -- mulai bergetar. Tidak keras. Hanya cukup kuat agar Nadia merasakannya di jauh.
+Genta meletakkan tiga gelas di lantai, karena meja penuh guci. Ia
+menyebutkan angkanya tanpa diminta, seperti biasa. "Sesi pertama mulai
+pukul sembilan lewat empat. Kursi yang terlihat dari pagar belakang ada
+empat puluh delapan. Kalau satu sesi empat menit dan mereka jalan terus
+sampai pukul enam sore, itu lebih dari enam ribu orang hanya di
+alun-alun. Belum cabang lain. Belum kota lain."
 
-Suaranya pelan, seperti kaca yang menyentuh kaca:
+"Enam ribu," ulang Nadia.
 
-"...ingat... kau..."
+"Dan itu angka yang sopan," kata Genta. "Aku membulatkannya ke bawah.
+Aku tidak pernah membulatkan ke bawah."
 
-Nadia menatap guci itu. Suara itu -- bukan suara Kecil, bukan suara Genta, bukan suara dewa apa pun yang pernah ia dengar -- suara yang menggema dari dalam guci itu sendiri, dari dalam p crack yang semakin lebar:
+Nadia menatap guci tanpa label di meja. Retaknya bertambah sejak pagi,
+menjalar dari bibir guci ke bawah, melewati sigil lingkaran yang diukir
+neneknya puluhan tahun lalu. Lingkaran itu masih utuh. Retakannya yang
+bergerak, seperti akar mencari celah.
 
-"...ingat... apa... yang..."
+Semalam ia berkata pada gelap bahwa ia tidak akan menyimpan Tuan Lupa.
+Bahwa ia akan membuat orang-orang mengingat cukup banyak sehingga dewa
+itu tidak punya apa-apa untuk dimakan.
 
-Genta sempat diam. "Itu... itu berarti apa?"
+Hari ini enam ribu orang memilih sebaliknya, dengan sukarela, sambil
+tersenyum lega.
 
-"Sebelumnya, guci-guci yang retak memberi sinyal. Guci di ch5 -- ketika kami menyelamatkan Dewa Kaus Kaki -- itu guci bergetar dan memberi sinyal arah ke menara. Guci di ch9 -- ketika kami menemukan Rahwana -- itu guci yang sama, yang memberi sinyal arah ke bangunan tempat kami menemukan klaim terbalik." Nadia menggenggam guci itu erat-erat. "Dan ini -- ini memberi sinyal ke..."
+"Rencanaku salah," kata Nadia.
 
-"Ke mana?" tanya Genta.
+Genta berhenti mengaduk kopi. "Yang mana?"
 
-Nadia menutup mata. Di kejauhan, di lantai atas menara Lupa Corp, lampu keabu-abuan itu masih menyala — lampu yang sama yang selalu menyala, lampu yang memberi sinyal kepada... kepada...
+"Yang membuat orang mengingat." Nadia tertawa pendek, tidak lucu.
+"Orang tidak mau mengingat, Genta. Kau lihat sendiri antreannya. Bapak
+tua itu bukan korban. Ia pelanggan yang puas. Aku tidak bisa menang
+melawan sesuatu yang memang diinginkan orang."
 
-Nadia terbuka mata. "Ke bawah."
+"Lalu?"
 
-"Ke bawah?"
+"Lalu aku berhenti bertahan." Ia mengambil Catatan Altar dari laci,
+membukanya pada halaman yang namanya dicoret tinta merah. Tulisan
+tangan Rukmini miring sedikit ke kanan, seperti selalu terburu-buru.
+*Aku gagal. Jangan ulangi.* "Nenekku mencoba menyimpan dia dan gagal.
+Aku mencoba mengabaikan caranya dan hari ini aku yang gagal. Jadi
+sisanya tinggal satu pertanyaan yang belum pernah kutanyakan."
 
-"Ke bawah. Bukan ke menara. Bukan ke lantai atas. Kepada... ke bawah from the foundation." Nadia menggenggam guci itu lebih erat lagi. "Guci ini -- guci kecil -- memberi sinyal ke sesuatu yang ada di bawah toko. Di bawah fondasi. Di bawah tanah."
+"Pertanyaan apa?"
 
-Genta menatapnya. "Kau yakin?"
+"Kenapa gagalnya." Nadia menutup buku itu pelan. "Bukan bagaimana cara
+mengalahkan Tuan Lupa. Kenapa guci ini kosong. Kenapa sigilnya masih
+menyala. Apa yang sebenarnya terjadi tiga puluh tahun lalu, sampai
+nenekku menulis *jangan ulangi* dan bukannya *jangan coba*."
 
-"Kuhubungi nenek." Kata Nadia. "Nenek Rukmini -- ia yang memberi sinyal guci itu. Sebelum ia menghilang, sebelum ia masuk ke guci, sebelum ia menjadi Dewa Melepas -- ia pernah berkata: 'Guci kecil adalah jembatan, bukan bukti. Yang sebenarnya ada di bawah.'"
+Kecil menatap guci tanpa label itu lama. "Guci kosong tidak retak
+sendiri, Nadia," katanya. "Payung rusak pun begitu. Ia patah karena ada
+yang menekannya dari dalam, atau karena sudah terlalu lama menahan
+hujan sendirian."
 
-"Di bawah toko?"
+"Yang mana menurutmu?"
 
-"Di bawah Kota Tua. Di bawah semuanya." Nadia meletakkan guci itu di antara rak guci. "Kita harus turun. Kita harus melihat apa yang ada di bawah."
+"Aku Dewa Payung Rusak," kata Kecil, dan untuk pertama kalinya malam
+itu ada senyum kecil di wajahnya, retak di tepiannya. "Aku tidak
+menjawab pertanyaan tentang guci. Itu melanggar domain."
 
-Kecil, yang dudak di pinggangnya, menoleh. "Kau yakin?" Suaranya pelan. "Di bawah sana itu... tidak ada yang turun. Tidak ada yang kembali."
+Nadia mengacak rambutnya. Kusut yang sudah kusut menjadi lebih kusut.
 
-Nadia mengangguk. Di kejauhan, di puncak menara, lampu keabu-abuan itu berkedip sekali -- seperti morse, seperti sinyal -- dan kemudian padam.
+Di luar, tepuk tangan dari alun-alun terdengar lagi, lebih jauh, lalu
+hilang ditelan suara kota yang menurunkan volumenya. Di rak-rak, guci-
+guci berdengung pelan, menahan napas seperti pagi tadi. Nadia menyalakan
+dupa, membacakan cerita kecil tentang payung yang patah di tengah hujan
+dan orang yang tetap berjalan sambil mengumpat, dan membayar harganya
+tanpa mengeluh. Satu ritual. Kecil saja. Malam ini ia tidak sanggup
+lebih.
 
-"Mereka tahu," katanya. "Mereka selalu tahu."
+Besok ia akan mulai dari yang bisa ia jangkau: dewa-dewa yang masih
+hidup, satu per satu, dan pertanyaan tentang guci kosong itu. Bukan
+lagi menunggu Lupa Corp datang mengambil. Menyerang, dengan cara yang
+belum ia ketahui, ke arah yang belum ia pahami.
 
-Genta menatap Nadia. "Dan jika kita turun? Jika kita menemukan apa yang ada di bawah?"
+Ia hanya tahu satu hal dengan pasti, dan itu cukup untuk malam ini.
 
-"Maka kita akan tahu mengapa Lupa Corp tidak hanya ingin membuat orang melupakan -- karena mereka ingin menemukan sesuatu yang sudah dilupakan. Sesuatu yang sudah disimpan." Nadia menggenggam guci kecil itu. "Sesuatu yang mungkin... kita yang menyimpannya."
-
-Di lantai atas menara, lampu keabu-abuan itu kembali menyala. Sehari, satu malam, satu keputusan. Di antara ratusan guci yang bernapas, satu guci yang bergetar -- satu guci yang memberi petunjuk -- dan di antara ratusan dewa yang sekarat, satu dewa yang belum pernah ditemui.
-
-"Malam ini," kata Nadia, "kita turun."
-
----
-
-Genta menatapnya. "Dan jika kita turun?"
-
-"Kita akan menemukan kebenaran," kata Nadia. "Atau kita akan menemukan akhir."
-
-Di luar, kota yang sama — Kota Tua -- berjalan dengan normal, orang-orang yang sama -- semua tersenang dengan senyum yang sama. Tapi di bawah tanah, di bawah fondasi, di bawah semua kenangan yang pernah dilupakan, sesuatu yang sudah lama tidur -- sesuatu yang sudah lama ditunggu -- mulai bangun.
-
-Dan untuk pertama kalinya, Nadia menyadari: biaya akumulatifnya bukan hanya soal ingatan yang hilang. Biaya akumulatifnya adalah soal akses yang terputus. Setiap ritual yang ia lakukan -- setiap dewa yang ia selamatkan -- membuatnya lebih tidak lengkap, lebih tidak utuh, lebih tidak... Nadia. Dan semakin banyak ia menyelamatkan, semakin banyak ia kehilangan kemampuan untuk melihat ke tempat yang benar-benar penting.
-
-Di bawah.
-
-Di bawah toko.
-
-Di bawah kota.
-
-Di bawah kenangan.
-
-Di antara guci-guci yang berdegup, satu guci -- guci kecil dengan sigil dua cincin -- mulai bergetar lagi. Untuk ketiga kalinya malam ini. Dan kali ini, Nadia tahu: ini bukan sekadar petunjuk. Ini adalah ajakan.
-
-Nadia menatap guci itu lama. Sigil dua cincin itu berdenyut pelan, seperti jantung yang memanggil jantung. Di sebelahnya, Kecil bangun dari tidurnya tanpa suara, duduk, dan menatap guci yang sama dengan mata biru dan abu-abu yang serius.
-
-"Kau dengar juga?" tanya Nadia.
-
-"Dengar... apa?"
-
-"Itu." Nadia menunjuk guci itu. "Seperti... ada yang memanggil dari bawah."
-
-Kecil diam sejenak. Lalu ia mengangguk pelan — anggukan yang lebih berat daripada biasanya. "Sudah... sejak... lama. Aku... kira... itu... hanya... aku."
-
-Nadia bangkit. Di tangannya, guci kecil itu bergetar sekali lagi — getaran ketiga, yang terpanjang. Ia tahu apa artinya: sesuatu di bawah toko ini menunggu. Dan malam ini, untuk pertama kalinya, ia akan menjawab panggilan itu.
-
-
-Untuk turun.
-
-Untuk menemukan.
-
-Untuk mengingat.
-
-
-Nadia menggenggam tangannya membentuk tinju kecil, lalu membukanya — seperti orang yang melepaskan sesuatu yang selama ini ia takuti. Ia menatap tangga itu, tangga gelap yang menurun ke bawah toko, ke bawah kota, ke tempat yang namanya tidak pernah ia sebutkan kepada siapa pun.
-
-"Ayo, Kecil," katanya, melangkah ke anak tangga pertama. "Kita lihat apa yang nenek sembunyikan."
+Ia tidak akan duduk di kursi putih itu lagi.
