@@ -29,7 +29,7 @@ Ia juga belajar bahwa ia sedang dikejar.
 
 Pertama kali ia menyadarinya: di pasar kecil di pulau tengah the Skein, saat ia membeli air. Seorang pedagang menatapnya terlalu lama — bukan seperti orang yang melihat anak kosong, tapi seperti orang yang sedang membandingkan wajah dengan pengumuman yang ia hafal. Sorin membayar, berjalan pergi, dan tidak menoleh — tapi the Compass bergetar di telapaknya, dan ia tahu.
 
-Kedua kalinya: malam, di penginapan Lightermen. Ia bangun tengah malam karena getaran itu — tajam, gelisah, seperti tali yang sedang ditegangkan. Ia melihat dari celah jendela: dua bayangan di ujung jalan, jubah navigator, gulungan perak di pinggang.
+Kedua kalinya: malam, di penginapan Lightermen. Ia bangun tengah malam karena getaran itu — tajam, gelisah, seperti tali yang sedang ditegangkan. Ia melihat dari celah jendela: tiga bayangan di ujung jalan, jubah navigator, gulungan perak di pinggang.
 
 Stormlock. Mereka masih mengejar.
 
@@ -67,13 +67,13 @@ Ia punya dua pilihan. Masuk ke kota — dan menghadapi pengadilan, menara, Maste
 
 The Compass menunjuk ke bawah.
 
-Sorin menarik napas. Lalu, untuk pertama kalinya sejak badai itu, ia membuka kain air garam dari tangannya.
+Sorin menarik napas. Lalu, untuk pertama kalinya sejak badai itu, ia membuka kain air garam dari tangannya di depan orang lain.
 
 Cahaya itu menyala bebas — emas, terang, seperti kompas yang sedang bernyanyi. Di belakangnya, ia mendengar langkah kaki — penegak itu sudah sampai, dan mereka berhenti, melihat cahaya itu, dan ia bisa merasakan keheranan mereka.
 
 "Sorin dari Highport," kata salah satu dari mereka. Suaranya tenang, seperti orang yang sudah menang. "Kau tidak bisa lari lagi."
 
-Sorin menoleh. Tiga penegak berdiri di ujung jembatan — jubah navigator, gulungan perak di pinggang, mata yang tidak berkedip. Salah satu dari mereka — yang tertua — mengangkat tangannya, dan garis-garis di lengannya menyala.
+Sorin menoleh. Tiga penegak berdiri di ujung jembatan — dua yang tadi terjerat di jembatan kendur kini sudah bebas — jubah navigator, gulungan perak di pinggang, mata yang tidak berkedip. Salah satu dari mereka — yang tertua — mengangkat tangannya, dan garis-garis di lengannya menyala.
 
 "Satu langkah lagi, dan kau tidak akan bisa berlari selamanya," kata penegak itu. "Stormlock tidak pernah gagal."
 

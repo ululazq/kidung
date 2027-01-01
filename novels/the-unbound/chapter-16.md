@@ -9,7 +9,7 @@ Poros itu tidak seperti yang ia bayangkan. Ia membayangkan lubang — lorong kos
 
 Orang-orangnya tidak berbicara padanya. Mereka melihatnya — anak dengan jubah Lightermen, tangan yang tersembunyi — dan mereka mengalihkan pandangan, seperti orang yang sudah belajar bahwa di dalam poros, orang yang bertanya terlalu banyak tidak bertahan lama. Sorin tidak bertanya. Ia berjalan, mengikuti the Compass, yang menunjuk lurus ke bawah, dan ia belajar membaca poros itu seperti ia membaca tali: di mana tangga aman, di mana jembatan rapuh, di mana harus berhenti dan menunggu.
 
-Pada hari kedua, ia bertemu dengan seorang wanita di tangga — wanita tua dengan keranjang di punggungnya, yang sedang beristirahat di platform kecil. Ia menatap Sorin lama sebelum berkata, dengan suara yang serak oleh usia: "Anak dari atas. Aku bisa tahu dari caramu berdiri — kamu belum terbiasa dengan berat di bawah."
+Pada hari kedua, ia bertemu dengan seorang wanita di tangga — wanita tua dengan keranjang di punggungnya, yang sedang beristirahat di platform kecil. Ia menatap Sorin lama sebelum berkata, dengan suara yang serak oleh usia: "Anak dari atas. Aku bisa tahu dari caramu berdiri — kau belum terbiasa dengan berat di bawah."
 
 Sorin tidak menjawab. Wanita itu mengeluarkan sepotong roti dari keranjangnya dan memberikannya tanpa diminta, seperti wanita tua di the Skein. "Bawa ini. Di bawah, makanan itu mahal." Ia menatap tangan Sorin — tangan yang tersembunyi di balik kain air garam. "Kau turun ke Heartland?"
 
@@ -23,7 +23,7 @@ Sorin menatapnya. Kata-kata yang sama dengan lelaki tua di the Falls: *Di bawah,
 
 Ia berdiri, mengambil keranjangnya, dan melanjutkan perjalanan ke atas — meninggalkan Sorin di tangga, dengan roti di tangannya dan kata-kata yang menggantung di udara seperti tali yang belum diikat.
 
-Pada hari kedua, ia melewati tempat yang membuatnya berhenti.
+Masih pada hari kedua, ia melewati tempat yang membuatnya berhenti.
 
 Sebuah platform di dinding poros — bukan seperti yang lain. Batu tua, hampir hitam, dengan ukiran-ukiran yang tidak bisa ia baca. Dan di tengah platform itu, ada sesuatu yang aneh: lingkaran yang diukir di batu, dan di dalam lingkaran itu, garis-garis — garis Mark. Mark yang sudah mati, terukir di batu seperti sisa dari sesuatu yang sudah lama pergi.
 
@@ -97,7 +97,7 @@ Bukan meredup — padam. Untuk pertama kalinya sejak badai itu, telapak Sorin ge
 
 Ia berhenti. Jantungnya berdebar — bukan takut, tapi sesuatu yang lain: kehilangan. The Compass telah menjadi bagian dari dirinya — bagian yang ia tidak tahu ia butuhkan sampai ia kehilangannya. Tanpa cahaya itu, ia hanyalah anak kosong lagi. Anak kosong di dalam kegelapan, di dalam badai yang tidak bisa ditembus siapa pun.
 
-Lalu ia menyadarinya. Kosong bukan berarti kehilangan — kosong berarti tidak ada yang bisa dipadamkan. Orang terikat tidur di tempat ini karena resonance mereka mati; Marks mereka padam karena dunia di sini tidak mengenal mereka. Tapi ia tidak punya resonance untuk dimatikan. Tidak ada yang bisa padam di dalam dirinya, karena tidak ada yang pernah menyala kecuali cahaya yang ia bawa sendiri.
+Lalu ia menyadarinya. Kosong bukan berarti kehilangan — kosong berarti tidak ada yang bisa dipadamkan. Orang terikat tidur di tempat ini karena resonance mereka mati; Marks mereka padam karena dunia di sini tidak mengenal mereka. Tapi ia tidak punya resonance untuk dimatikan. Tidak ada resonance di tubuhnya yang bisa dimatikan; yang padam hanya cahaya pinjaman itu — dan ia tetap bisa berjalan.
 
 Untuk pertama kalinya sejak badai itu, kekosongannya bukan kehilangan. Kekosongannya adalah kebebasan.
 
@@ -111,9 +111,7 @@ Ia menggenggam batu itu. Dan untuk sesaat — hanya sesaat — ia merasakan gunu
 
 Dan the Compass menjawabnya. Bukan dengan suara — tidak ada suara di tempat ini — tapi dengan tarikan: tarikan dari arah pintu, dari arah yang selama ini selalu ditunjuknya, dari arah bawah.
 
-The Compass menyala kembali — tidak seperti sebelumnya. Bukan emas terang seperti Mark Nahmi. Cahaya yang berbeda: lebih dalam, lebih tua, seperti kompas yang baru saja mengingat sesuatu yang sudah lama ia lupakan. Dan jarumnya — untuk pertama kalinya sejak badai itu — tidak menunjuk ke bawah.
-
-Jarumnya menunjuk ke bawah dengan kepastian yang tidak pernah ia lihat. Lurus. Tegas. Seperti sedang menjawab panggilan.
+The Compass menyala kembali — tidak seperti sebelumnya. Bukan emas terang seperti Mark Nahmi. Cahaya yang berbeda: lebih dalam, lebih tua, seperti kompas yang baru saja mengingat sesuatu yang sudah lama ia lupakan. Dan jarumnya menunjuk ke bawah dengan kepastian yang tidak pernah ia lihat. Lurus. Tegas. Seperti sedang menjawab panggilan.
 
 Sorin membuka matanya. Kabut itu — keheningan yang bergerak — mulai menipis, dan di bawahnya, di dasar poros, jauh sekali, ia melihat cahaya: cahaya Heartland, hangat dan stabil, seperti cahaya yang datang dari tanah yang hidup.
 
@@ -123,4 +121,4 @@ Sorin mulai turun lagi — dan di dalam dirinya, di dalam keheningan yang sudah 
 
 *Ia masih harus turun.*
 
-*Dan di bawah, di dasar segalanya, segel yang sangat tua sedang menunggu — dan untuk pertama kalinya, jarum itu menjawab panggilannya: bukan suara, tapi tarikan, dari arah pintu.*
+*Dan di bawah, di dasar segalanya, segel yang sangat tua itu diam — dan untuk pertama kalinya, jarum itu beresonansi dengannya: bukan suara, bukan jawaban, tapi tarikan, dari arah pintu.*

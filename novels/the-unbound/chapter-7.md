@@ -31,9 +31,9 @@ Lalu ia berlari.
 
 ---
 
-Lari dari stormlock berbeda dengan lari dari orang biasa. Sorin belajar itu dalam sepuluh detik pertama.
+Lari dari Stormlock berbeda dengan lari dari orang biasa. Sorin belajar itu dalam sepuluh detik pertama.
 
-Ia berlari melalui gang-gang pasar — gang yang sempit, yang berbelok, yang tidak punya nama — dan ia bisa merasakan mereka mengikuti, bukan dengan telinga tapi dengan sesuatu yang lain: getaran di telapaknya, di balik kain air garam, yang berubah setiap kali mereka mendekat. The Compass bukan kompas biasa — ia tidak menunjuk utara, ia menunjuk ke bawah. Tapi di dalam kejar-kejaran ini, ia melakukan hal yang tidak pernah ia lakukan sebelumnya: ia memberi tahu Sorin di mana bahaya berada.
+Ia berlari melalui gang-gang pasar — gang yang sempit, yang berbelok, yang tidak punya nama — dan ia bisa merasakan mereka mengikuti, bukan dengan telinga tapi dengan sesuatu yang lain: getaran di telapaknya, di balik kain air garam, yang berubah setiap kali mereka mendekat. The Compass bukan kompas biasa — ia tidak menunjuk utara, ia menunjuk ke bawah. Tapi di dalam kejar-kejaran ini, ia melakukan hal yang tidak pernah ia lakukan sebelumnya: ia menanggapi intensi penegak yang mengejarnya, dan lewat tegangan itu memberi tahu Sorin di mana bahaya berada.
 
 Bukan dengan suara. Dengan rasa — rasa yang muncul di dada, seperti tegangan tali yang sedang ditarik. Setiap kali ia berbelok ke gang yang salah, tegangan itu mengencang. Setiap kali ia berbelok ke gang yang benar, ia longgar. Sorin tidak mengerti bagaimana caranya. Ia hanya mengikuti, seperti rigger mengikuti tegangan tali, dan untuk pertama kalinya ia menyadari bahwa the Compass bukan hanya Mark yang menetap di tangannya — ia adalah sesuatu yang hidup, sesuatu yang bisa merasakan, sesuatu yang memilih untuk menuntunnya.
 
@@ -73,11 +73,11 @@ Tapi the Compass menunjuk ke bawah. Dan ia tidak pernah berbohong.
 
 Ia memikirkan Tove. Tove yang mengajarinya bernapas. Tove yang berkata bahwa simpul intensi hanya lepas oleh intensi yang lebih tenang. Tove yang memberinya seutas tali dari koleksinya — tali tipis dengan simpul-simpul kecil — dan berkata, "Ini cara melepaskannya. Bukan dengan menarik — dengan bernapas."
 
-Ia belum pernah melepaskan stormlock. Ia belum pernah melihat stormlock. Tapi ketika jaring itu terbang ke arahnya, tubuhnya tahu apa yang harus dilakukan — seolah-olah pelajaran Tove telah menjadi bagian dari dirinya, seolah-olah kata-kata itu telah diikat ke dalam darahnya seperti simpul yang tidak bisa lepas.
+Ia belum pernah melepaskan Stormlock. Ia belum pernah melihat Stormlock. Tapi ketika jaring itu terbang ke arahnya, tubuhnya tahu apa yang harus dilakukan — seolah-olah pelajaran Tove telah menjadi bagian dari dirinya, seolah-olah kata-kata itu telah diikat ke dalam darahnya seperti simpul yang tidak bisa lepas.
 
 *Bukan dengan menarik. Dengan bernapas.*
 
-The Compass menyala di telapaknya, terang dan tenang. Ia menatapnya lama. Ia baru saja melakukan sesuatu yang tidak bisa dilakukan siapa pun — melepaskan stormlock, jaring yang menurut hukum guild tidak bisa dilepas. Dan ia tidak tahu bagaimana caranya.
+The Compass menyala di telapaknya, terang dan tenang. Ia menatapnya lama. Ia baru saja melakukan sesuatu yang tidak bisa dilakukan siapa pun — melepaskan Stormlock, jaring yang menurut hukum guild tidak bisa dilepas. Dan ia tidak tahu bagaimana caranya.
 
 Atau mungkin ia tahu. Tove bilang: Marks lahir dari intensi. Stormlock diikat dengan intensi — keinginan penegak yang diulang-ulang sampai tubuhnya hafal. Dan Sorin, anak kosong yang tidak pernah terikat, baru saja melepaskan intensi itu dengan intensi yang lebih tenang.
 

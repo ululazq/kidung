@@ -1,6 +1,8 @@
 # Outline — The Unbound (16 bab)
 
-Book 1 universe **Skyroot**. Target ±1.800 kata/bab. Semua bab di Skyreach. Satu POV: Sorin.
+Book 1 universe **Skyroot**. Panjang aktual ±1.500–1.800 kata/bab (total ±25.400 kata). Semua bab di Skyreach dan turunan Sunpillar; Sorin belum tiba di Heartland. Satu POV: Sorin.
+
+> Outline ini diselaraskan dengan teks final pada audit 2027-01-02. Beberapa peristiwa bergeser dari rencana awal (mis. Nahmi wafat di bab 1, bukan bab 2; nama Veyr ditahan sampai bab 13) — yang berlaku adalah teks bab.
 
 ---
 
@@ -8,23 +10,23 @@ Book 1 universe **Skyroot**. Target ±1.800 kata/bab. Semua bab di Skyreach. Sat
 
 ### Bab 1: The Empty Rigger
 **Status**: selesai
-Highport, the Gullsong. Sorin (15) di tali-temali; hari Binding teman-temannya di dermaga. Ia tetap kosong. Kapten Marren memaklumi; awak mengejek; Sorin menghafal tegangan tali sambil mendengar ejekan itu. Pengenalan dunia: Marks, Binding, guild, dan aturan bahwa kosong tidak punya tempat kecuali kerja. Penutup: badai di cakrawala — "datang lebih cepat dari musimnya."
+Highport, the Gullsong. Sorin (15) di tali-temali; hari Binding teman-temannya (Leni, Bram) di dermaga — ia tidak dipanggil, seperti setahun terakhir sejak usia empat belas. Kapten Marren memaklumi; awak mengejek "anak kosong". Kenangan panti Lightermen (Mak Sari: "kosong itu cuma belum diisi") dan hari ia dibawa ke kapal umur dua belas. Malam itu juga badai datang lebih cepat dari musimnya: pulau pecah dari the Falls tersedot angin, kompas fisik Old Nahmi menunjuk ke bawah, tiang patah menimpanya. Saat wafat, Marks-nya menguap — dan Sorin yang menyentuhnya merasa cahaya itu *menetap* di telapak kirinya. Bisikan Nahmi: *"Bukan utara, nak. Ke bawah."* Geladak senyap — semua melihat tangan itu menyala.
 
 ### Bab 2: The Navigator's Mark
 **Status**: selesai
-Badai. Pulau pecah dari the Falls tersedot angin. Old Nahmi di geladak membaca angin — kompasnya bergetar aneh, menunjuk ke bawah. Pulau menghantam; Nahmi tertimpa. Saat wafat, Marks-nya menguap — dan Sorin, yang menyentuhnya untuk menolong, merasa cahaya itu *menetap* di telapaknya. The Compass lahir di tangan si kosong. Bisikan Nahmi: *"Bukan utara, nak. Ke bawah."* Geladak senyap — semua melihat tangan itu menyala.
+The Gullsong kembali ke Highport pagi ketiga. Marren mengaku sudah mengirim isyarat laporan ke Council (Nahmi gugur + tangan Sorin). Guilds' Council naik ke kapal sebelum selesai merapat; Master Voss memeriksa tangan Sorin dengan mata ilmuwan dan menyita kompas fisik Nahmi (jarumnya tidak menunjuk utara selama dua tahun). Sorin ditawan semalam di menara Navigators' Guild ("bedah" terdengar dari balik pintu). Pagi berikutnya Tove — windwright magang yang sebelumnya hanya Sorin kenal dari jauh — masuk lewat jendela dan membebaskannya ke loteng layar.
 
 ### Bab 3: The Law of the Guild
 **Status**: selesai
-The Gullsong merapat ke Highport. Berita menyebar. Guilds' Council memanggil — bukan untuk menghormati Nahmi, tapi untuk memeriksa tangan Sorin. Master Voss hadir; ia melihat Mark itu dan matanya berubah jadi mata ilmuwan. Sorin ditahan; Marren menandatangani tanpa banyak bicara. Malam itu Sorin kabur lewat tali-temali (keahlian hidupnya) — pertama kali ia bersyukur jadi kosong: tidak ada yang mengira ia cukup pintar untuk lari.
+Loteng layar Windwrights' Guild. Tove menjelaskan hukum pertama: Mark tidak bisa berpindah; Mark Nahmi menetap karena tubuh Unbound tidak punya jalur yang mengklaim. Kompas Nahmi sudah dua tahun menunjuk ke bawah dan Nahmi berlayar makin dekat ke the Falls. Malam pertama: kain air garam untuk meredupkan cahaya Mark. Pagi berikutnya: Council mengumumkan Sorin "barang yang harus dikembalikan" + hadiah penangkapan. Rencana: kabur ke the Falls, tempat Lightermen dan orang kosong berkumpul.
 
 ### Bab 4: The Windwright's Loft
 **Status**: selesai
-Loteng layar Windwrights' Guild. Tove menyembunyikannya. Penjelasan sistem: Marks lahir dari intensi; Mark yang "menetap" adalah anomali; the Compass tidak stabil di tangan Unbound — berkedip, menunjuk ke segala arah, lalu diam-diam *selalu miring ke bawah*. Tove: "Kosong itu artinya kau bisa diisi." Sorin belajar menstabilkan Mark dengan napas (intensi). Stormlock dijelaskan (senjata penegak guild). Suara pengejar di jalan.
+Tove mengajar semalaman: tiga Discipline (Bloodline/Clanmark, Craft/Guildmark, Vow/Vowmark); "kosong itu punya ruang"; menstabilkan the Compass dengan napas/intensi sampai Sorin bisa membaca angin. Rencana menyamar sebagai Lighterman di dermaga barat naik kapal ke the Falls. Stormlock dijelaskan + tali simpul latihan: "simpul intensi hanya lepas oleh intensi yang lebih tenang." Berangkat sebelum matahari terbit; perpisahan dengan Tove ("Jangan mati di the Falls").
 
 ### Bab 5: The Message from Below
 **Status**: selesai
-Seorang Lighterman (Idrith menyamar) menitipkan kotak untuk "si kosong": **the Sealed Compass** — kompas tua yang tidak menunjuk utara, tapi ke bawah, dan bergetar saat dekat Sorin. Surat singkat: *"Turu n. Kau dipanggil. Mereka yang menghapus namamu masih menunggumu."* Pengejar menyerbu loteng; Tove membakar pintu belakang; Sorin lari ke arah the Falls — ke arah yang ditunjuk kompas.
+Pelayaran lima hari kapal kargo the Slow Water (Kapten Mak Rinda) menyamar Lighterman. Malam ketiga, Lighterman tua (Juru, belum bernama) menitipkan kotak kayu untuk "anak yang mengambil cahaya" dari the Silent Choir: jangan dibuka sebelum the Falls. Tiba pagi kelima; kotak dibuka di rumah Lightermen: **the Sealed Compass** — kompas fisik tua berukir *"Untuk yang kosong, yang diisi oleh yang tua"*, jarumnya miring ke bawah — dan surat Sister Idrith: *"Turunlah. Mereka yang menghapus namamu masih menunggumu."* Sekilas penglihatan gunung utuh.
 
 ---
 
@@ -32,23 +34,23 @@ Seorang Lighterman (Idrith menyamar) menitipkan kotak untuk "si kosong": **the S
 
 ### Bab 6: The Falls
 **Status**: selesai
-Tepi Skyreach. Pulau-pulau pecah jatuh ke bawah — ke Heartland yang tidak pernah dilihat Sorin. Cloudminers bekerja di tepi. Sorin menyamar sebagai kuli; resonance kawannya yang terikat "sakit" di tepi (ia tidak). Malam pertama melihat ke bawah: awan, lalu kegelapan, lalu — sekilas — cahaya jauh di bawah (Heartland). Kompas bergetar. "Ke bawah" bukan sekadar arah; itu rumah.
+Tepi Skyreach: pulau-pulau pecah jatuh; celah awan memperlihatkan cahaya Heartland jauh di bawah. Sorin bekerja menambang awan bersama Cloudminer Darmi (bukan Mak Sari penjaga panti); ia "mendengar batu" lewat getaran the Compass dan menemukan sky-stone kelas satu. Penambang terikat Karta sakit resonance — "dimakan tepi" — sementara Sorin tidak merasakan apa-apa. Malamnya Darmi memperingatkan: penegak Council memeriksa tambang besok; pergilah ke barat.
 
 ### Bab 7: The Cloudmines
 **Status**: selesai
-Kerja paksa di awan tambang. Penegak Council tiba dengan stormlock; mereka mencari "anak kosong bertangan menyala". Sorin kabur lewat tambang; the Compass menyala untuk pertama kalinya dalam bahaya — bukan menunjuk, tapi *menarik* (ia melompat lebih jauh dari kemampuan manusia; tulangnya protes). Sorin menyadari: Mark-nya bukan alat, tapi panggilan — dan panggilan itu menyeretnya ke bawah.
+Sorin pergi sebelum fajar ke barat, berhenti di pasar kecil. Tiga penegak Council berjubah navigator dengan Stormlock mengenalinya ("anak kosong itu"). Kejar-kejaran gang: the Compass menanggapi intensi penegak sehingga Sorin merasakan arah bahaya. Terpojok di tembok, ia membiarkan jaring Stormlock melilitnya lalu melepaskannya simpul demi simpul dengan napas tenang — pelajaran Tove. Penegak terheran ("Stormlock tidak bisa dilepas"); Sorin kabur ke tepi pulau.
 
 ### Bab 8: The Name That Was Erased
 **Status**: selesai
-Berita dari Highport: Tove ditahan karena menyembunyikan "barang curian Council". Sorin ingin kembali; kompas menolak — bergetar keras ke bawah. Seorang Lighterman tua di tambang (jaringan choir) berbisik: *"Kau bukan kosong. Kau sisa dari trah yang namanya dihapus. Jangan mati di sini — mereka yang menunggumu tidak akan menunggu lagi."* Pertama kali nama "Veyr" disebut (tanpa konteks). Sorin memilih: turun, bukan kembali.
+Tiga hari bersembunyi di the Falls, lalu berita dari Highport: Tove ditahan karena menyembunyikan "barang curian Council". Sorin ingin kembali; Juru menahannya — penahanan Tove adalah umpan. Juru berkata Sorin sisa trah yang namanya dihapus, tapi *menahan* nama itu: "Belum waktunya... di sana, ada orang yang akan menyebutkannya untukmu." Sorin memilih turun, berjalan malam ke barat; menjelang subuh Aerie of the Sun dan Sunpillar terlihat di cakrawala.
 
 ### Bab 9: The Stormlock Chase
 **Status**: selesai
-Penyeberangan Skyreach. Kejar-kejaran udara: kapal penegak dengan stormlock vs Sorin yang kini belajar *membaca* angin dengan the Compass — Guildmark navigator asli. Ia memenangkan duel angin pertama — bukan dengan kekuatan, tapi dengan tahu di mana titik putus (keahlian tali-temali + kompas). Tiba di Aerie of the Sun: kota poros, gerbang ke bawah, tol guild, dan pengadilan yang menunggu.
+Penyeberangan the Skein dua hari lewat jembatan tali antar-pulau kecil. Tiga penegak yang sama mengikuti; kejar-kejaran semalaman di jembatan — Sorin membaca tegangan jembatan dan melepaskan simpul tua sehingga dua penegak terjerat jaring kendur. Fajar tiba di Aerie of the Sun; terpojok, ia membuka kain air garam di depan penegak dan melompat ke poros — tertangkap jaring cahaya tak terlihat di mulut poros (gerbang Aerie). Ia ditarik naik dan dibawa masuk kota.
 
 ### Bab 10: The Aerie of the Sun
 **Status**: selesai
-Kota di kepala Sunpillar. Sorin ditangkap di gerbang — bukan oleh penegak, tapi oleh utusan Council yang sudah menunggu. Di sel, ia bertemu Lighterman lain yang "tidak terikat" — tua, tenang: *"Mereka akan mengadilimu, nak. Tapi pengadilan bukan untuk menghukummu. Pengadilan untuk memutuskan milik siapa kau."* Malam: poros Sunpillar terlihat dari jendela sel — lubang ke bawah yang gelap. Kompas senyap — bukan karena tenang, tapi karena *sudah di rumah*.
+Kota poros: rumah menggantung di dinding Sunpillar, jaring gerbang diperbarui penjaga tiap malam. Buntalan Sorin (kotak, surat, koin) disita; ia ditahan di sel berjendela menghadap poros — lampu-lampu jauh di bawah di dinding poros, bukan dasarnya. Malam pertama Jaga, penjaga lantai berjubah Lighterman, datang membawa minuman: *"Pengadilan itu bukan untuk menghukummu. Pengadilan itu untuk memutuskan milik siapa kau."* The Compass bergetar ke arah pintu, seolah menanggapi seseorang.
 
 ---
 
@@ -56,24 +58,24 @@ Kota di kepala Sunpillar. Sorin ditangkap di gerbang — bukan oleh penegak, tap
 
 ### Bab 11: The Trial of the Empty
 **Status**: selesai
-Pengadilan Guilds' Council di Aerie of the Sun. Dakwaan: Unbound memegang Guildmark — pelanggaran hukum guild, penistaan. Master Voss sebagai penuntut sekaligus ilmuwan: ia ingin tangan Sorin dibedah "demi pengetahuan". Saksi: Marren (jujur, menyesal), Tove (dihadirkan dari Highport — Sorin melihatnya di tahanan). Sorin membela diri dengan satu kalimat: *"Aku tidak mencurinya. Ia memilihku. Kalau Mark itu milik guild, kenapa ia kabur dari kalian selama bertahun-tahun?"* (kail: Nahmi lama mengeluh kompasnya "salah arah").
+Pengadilan Guilds' Council (tujuh anggota) di aula menggantung di atas poros. Dakwaan: memegang Guildmark navigator = mencuri warisan guild. Sorin membela diri: *"Aku tidak mencurinya. Ia memilihku."* Master Laras (Cloudminers) membelanya; Master Voss menuntut atas nama aturan sambil mengincar tangannya untuk "pemeriksaan". Saksi Kapten Marren jujur dan menyesal telah melapor; terungkap pesan Nahmi seminggu sebelum badai ("jaga anak kosong itu"). Tove tidak dihadirkan (masih ditahan di Highport). Pintu terbuka: Sister Idrith dari the Silent Choir masuk tanpa dipanggil — *"sisa dari trah yang namanya dihapus... satu-satunya yang bisa menembus the Seam."*
 
 ### Bab 12: The Witness
 **Status**: selesai
-Sister Idrith muncul — bukan sebagai Lighterman, tapi sebagai anggota the Silent Choir, dengan tanda resmi. Kesaksian: the Sundering bukan luka, tapi segel; Unbound adalah gema the First-Marked; anak ini adalah yang pertama dalam generasi yang bisa menembus the Seam. Council pecah: sebagian takut, sebagian marah, Voss berubah jadi penasaran (ia ingin *mengikutinya* ke bawah, bukan membedahnya). Putusan ditunda.
+Idrith bersaksi: orang terikat tidak bisa menembus the Seam karena resonance; Unbound bisa, dan karena itu pula Mark Nahmi menetap padanya. Ia tidak mengklaim Sorin — Choir hanya mencatat, dan catatan tidak bisa dihapus. Sidang ditunda. Malamnya Idrith datang ke sel, mengembalikan buntalan yang disita, mengaku menulis surat itu dan Juru kurirnya: dua tahun lalu kompas-kompas tua di seluruh Skyreach mulai menunjuk ke bawah — segel melemah, darah penjaganya masih hidup. "Pintu yang tidak boleh dibuka... dan kau adalah kuncinya." Nama Veyr belum disebut.
 
 ### Bab 13: The Truth of the Veyr
 **Status**: selesai
-Idrith menemui Sorin di sel. Kebenaran: trahnya, House Veyr, menjaga kunci segel — the Sealmark — dan dihapus agar rahasia mati. Ia yang terakhir. *"Kau tidak kosong, Sorin. Kau kosong karena kau ditulis untuk diisi oleh sesuatu yang lebih tua dari guild mana pun."* the Sealed Compass menunjuk ke bawah — ke the Seam, ke Heartland, ke segel. Idrith memberinya pilihan: menetap di Aerie (dilindungi choir, hidup sebagai "keajaiban" dalam sangkar) atau turun (bebas, tapi diburu selamanya).
+Hari berikutnya Council berunding tanpa putusan; malamnya Idrith membawa buku catatan Choir. Kebenaran: the Sundering bukan perang, tapi segel atas sesuatu di bawah the Worldspine yang mengurai Marks; kunci segel adalah the Sealmark, Mark yang diwariskan lewat darah oleh House Veyr — trah yang dihapus agar rahasia mati. Sorin adalah Veyr terakhir: **Sorin Veyr**. Kosongnya adalah penyamaran warisan; ia harus bisa memegang lebih dari satu cahaya. Ia bisa membaca surat, tapi tidak bisa membaca buku kuno itu. Malam itu ia menangis, lalu memutuskan: turun.
 
 ### Bab 14: The Pale Pilgrim
 **Status**: selesai
-Malam sebelum keputusan. Sorin diizinkan berjalan di Aerie (dikawal). Di kerumunan pasar, seorang peziarah pucat menatapnya — tua, tenang, dan matanya *tidak terikat*. Tanpa sepatah kata, ia meletakkan sesuatu di tangan Sorin: kerikil batu tua dengan satu garis Mark yang *sudah mati* — puing the First Reach. Saat Sorin menoleh, peziarah itu hilang. (Cameo Ossian — tanpa nama.) Malam itu Sorin bermimpi: gunung, satu, utuh — dan di bawahnya, sesuatu yang menunggu.
+Malam yang sama, Sorin diizinkan berjalan di pasar malam Aerie dikawal dua penjaga — yang entah kenapa tidak melihat lelaki tua berjubah pucat yang mendekatinya di tepi poros. Mata lelaki itu tidak terikat seperti mata Sorin. Ia memberi batu tua puing the First Reach dengan garis Mark pertama yang sudah mati, dan menyebut nama yang baru Sorin dengar: *"Turunlah, Sorin Veyr... Sampai jumpa di bawah."* Lalu hilang di kerumunan. (Cameo Ossian — tanpa nama.) Malam itu Sorin bermimpi gunung utuh.
 
 ### Bab 15: The Choice
 **Status**: selesai
-Putusan Council: Sorin "diamanatkan" ke Navigators' Guild di bawah pengawasan Voss — sangkar yang halus. Tove dibebaskan sebagai imbalan. Sorin melihat Tove di gerbang: *"Pergilah,"* kata Tove. *"Kalau kau tinggal, mereka akan mengubahmu jadi pelajaran. Kalau kau turun, kau jadi pertanyaan."* Sorin memilih pertanyaan. Malam itu ia mencuri lewat poros — bukan dengan kekuatan, tapi dengan tahu di mana titik putus. Gerbang Sunpillar terbuka di depannya: kegelapan yang menurun.
+Putusan pagi berikutnya: Sorin "diamanatkan" ke Navigators' Guild di bawah pengawasan Voss — sangkar halus — dan Tove dibebaskan sebagai imbalan "kerja sama" yang tidak pernah Sorin setujui. Tove tiba keesokan paginya dengan kapal cepat penegak; di gerbang ia berkata: *"Pergilah... Kalau kau tinggal, mereka akan mengubahmu jadi pelajaran. Kalau kau turun, kau jadi pertanyaan."* Ia mengingatkan jaring gerbang punya titik putus. Malam itu Sorin lolos lewat celah langit-langit sel dan lorong dinding, menemukan titik putus jaring gerbang (kelelahan bertemu kebiasaan) saat lingkaran penjaga bubar, melepaskannya simpul demi simpul, dan melangkah masuk Sunpillar.
 
 ### Bab 16: The Seam
 **Status**: selesai
-Turunan Sunpillar. Tiga hari di dalam poros: dinding batu tua, udara yang berubah, suara yang hilang satu per satu. Lalu — the Seam: pita badai tempat resonance padam. Penjaga poros yang terikat meringis; Sorin berjalan menembusnya *tanpa apa-apa* — untuk pertama kalinya, kekosongannya bukan kehilangan, tapi kebebasan. Di tengah badai, ia melihat: Marks pengelana tua terurai di dinding — garis-garis yang "tidak tertulis" — dan untuk sesaat, the Compass padam total, lalu menyala lagi, menunjuk lurus ke bawah. Akhir: di bawah badai, jauh sekali, cahaya Heartland. Dan sesuatu di kedalaman — di ujung segel — *menjawab* kompas itu. Book 1 selesai: sang kosong telah mulai turun.
+Turunan Sunpillar tiga hari: kota di dalam poros, tangga dan jembatan batu, orang-orang yang tidak bertanya. Hari kedua: wanita tua memberi roti dan peringatan yang sama seperti Juru; platform berukiran lingkaran Mark mati seperti batu di sakunya. Hari ketiga: udara berubah, suara hilang satu per satu, garis Mark di dinding terurai menjadi tidak tertulis — the Seam. The Compass meredup lalu padam total di tengahnya, tapi tubuh Sorin tidak punya resonance untuk dimatikan: kekosongannya bukan kehilangan, tapi kebebasan. Batu the First Reach hangat di genggamannya; the Compass menyala lagi dengan cahaya lebih tua, jarum lurus ke bawah, beresonansi dengan segel. Di bawah kabut, jauh sekali, cahaya Heartland. Book 1 selesai: sang kosong telah mulai turun — belum tiba.

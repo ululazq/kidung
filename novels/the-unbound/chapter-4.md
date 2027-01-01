@@ -9,33 +9,33 @@ Bukan cara melarikan diri — Sorin sudah tahu cara melarikan diri, tiga tahun d
 
 "Marks lahir dari intensi," kata Tove, duduk di lantai loteng dengan sepotong kapur di tangannya, menggambar lingkaran di papan kayu. "Itu kalimat pertama yang diajarkan windwright kepada magang baru, dan itu kalimat terakhir yang mereka lupakan. Marks bukan sihir — sihir itu kata orang yang tidak mengerti. Marks adalah keinginan yang terlatih. Keinginan yang diulang-ulang sampai tubuh menyerah dan menuliskannya."
 
-Ia menggambar tiga lingkaran di papan. "Bloodline. Warisan. Clanmark. Lahir dari darah — kamu tidak memilihnya, ia memilihmu, dan ia sudah tertulis sejak kamu lahir. Satu-satunya yang bisa kamu lakukan adalah menghidupkannya." Ia menunjuk lingkaran kedua. "Craft. Guildmark. Lahir dari karya. Kamu bekerja, kamu berlatih, kamu mengulang seribu kali, dan tubuhmu menuliskan apa yang kamu ulangi. Ini yang bisa tumbuh — makin mahir kamu, makin terang Mark-mu."
+Ia menggambar tiga lingkaran di papan. "Bloodline. Warisan. Clanmark. Lahir dari darah — kau tidak memilihnya, ia memilihmu, dan ia sudah tertulis sejak kau lahir. Satu-satunya yang bisa kau lakukan adalah menghidupkannya." Ia menunjuk lingkaran kedua. "Craft. Guildmark. Lahir dari karya. Kau bekerja, kau berlatih, kau mengulang seribu kali, dan tubuhmu menuliskan apa yang kau ulangi. Ini yang bisa tumbuh — makin mahir kau, makin terang Mark-mu."
 
 "Dan yang ketiga?" tanya Sorin.
 
-Tove menunjuk lingkaran ketiga. "Vow. Vowmark. Lahir dari pantang. Kamu berjanji, kamu menahan diri, kamu mengosongkan sesuatu dalam dirimu — dan tubuhmu menuliskan apa yang kamu kosongkan." Ia mengangkat bahu. "Itu untuk orang bawah. Sekte-sekte di Underreach. Kita di Skyreach tidak banyak bicara soal itu."
+Tove menunjuk lingkaran ketiga. "Vow. Vowmark. Lahir dari pantang. Kau berjanji, kau menahan diri, kau mengosongkan sesuatu dalam dirimu — dan tubuhmu menuliskan apa yang kau kosongkan." Ia mengangkat bahu. "Itu untuk orang bawah. Sekte-sekte di Underreach. Kita di Skyreach tidak banyak bicara soal itu."
 
 Sorin menatap lingkaran-lingkaran itu. "Dan aku? Aku tidak punya salah satu dari itu."
 
-"Tepat." Tove meletakkan kapurnya. "Kamu tidak punya darah yang hidup, tidak punya sumpah guild, tidak punya kaul. Tubuhmu kosong — itulah mengapa mereka menyebutmu kosong. Tapi kosong itu bukan tidak punya apa-apa, Sorin. Kosong itu punya ruang."
+"Tepat." Tove meletakkan kapurnya. "Kau tidak punya darah yang hidup, tidak punya sumpah guild, tidak punya kaul. Tubuhmu kosong — itulah mengapa mereka menyebutmu kosong. Tapi kosong itu bukan tidak punya apa-apa, Sorin. Kosong itu punya ruang."
 
-Ia meraih tangan Sorin, membukanya pelan. Cahaya itu menyala di telapaknya, dan Tove menatapnya dengan mata yang serius. "Mark Nahmi menetap di tanganmu karena tidak ada jalur yang mengklaimmu. Mark itu tidak punya pilihan lain — ia hampir mati, dan kamu adalah satu-satunya tempat kosong yang bisa menampungnya. Seperti air yang mengalir ke lembah." Ia menatap Sorin. "Pertanyaannya bukan kenapa ia memilihmu. Pertanyaannya: sekarang ia di sana, apa yang akan kamu lakukan dengannya?"
+Ia meraih tangan Sorin, membukanya pelan. Cahaya itu menyala di telapaknya, dan Tove menatapnya dengan mata yang serius. "Mark Nahmi menetap di tanganmu karena tidak ada jalur yang mengklaimmu. Mark itu tidak punya pilihan lain — ia hampir mati, dan kau adalah satu-satunya tempat kosong yang bisa menampungnya. Seperti air yang mengalir ke lembah." Ia menatap Sorin. "Pertanyaannya bukan kenapa ia memilihmu. Pertanyaannya: sekarang ia di sana, apa yang akan kau lakukan dengannya?"
 
 Sorin menatap cahaya itu. "Ia tidak stabil."
 
-"Ya. Dan itu bahayamu. Mark yang tidak stabil di tangan Unbound itu seperti layar yang tidak diikat di tengah badai — ia bisa menyelamatkanmu, dan ia bisa membunuhmu." Tove berdiri, mengambil seutas tali dari koleksinya. "Tapi ada satu hal yang bisa kamu lakukan. Hal yang sama yang kulakukan setiap hari dengan tali."
+"Ya. Dan itu bahayamu. Mark yang tidak stabil di tangan Unbound itu seperti layar yang tidak diikat di tengah badai — ia bisa menyelamatkanmu, dan ia bisa membunuhmu." Tove berdiri, mengambil seutas tali dari koleksinya. "Tapi ada satu hal yang bisa kau lakukan. Hal yang sama yang kulakukan setiap hari dengan tali."
 
 "Apa?"
 
-"Bernapas." Tove duduk kembali, memegang tali itu dengan dua tangan. "Intensi tidak datang dari pikiran, Sorin. Intensi datang dari napas. Kamu mengulang, kamu bernapas, kamu mengulang lagi — sampai tubuhmu menuliskan apa yang kamu ulangi. Itu cara windwright mengikat simpul yang tidak bisa lepas. Itu cara navigator membaca angin. Dan itu cara kamu membuat Mark ini mendengarkanmu."
+"Bernapas." Tove duduk kembali, memegang tali itu dengan dua tangan. "Intensi tidak datang dari pikiran, Sorin. Intensi datang dari napas. Kau mengulang, kau bernapas, kau mengulang lagi — sampai tubuhmu menuliskan apa yang kau ulangi. Itu cara windwright mengikat simpul yang tidak bisa lepas. Itu cara navigator membaca angin. Dan itu cara kau membuat Mark ini mendengarkanmu."
 
 Mereka berlatih sampai fajar.
 
 Sorin duduk di lantai loteng, tangan terbuka di pangkuan, bernapas — masuk, keluar, masuk, keluar — sambil menatap cahaya di telapaknya. Pada awalnya, tidak terjadi apa-apa. Cahaya itu berkedip sesukanya, jarumnya miring ke bawah, tidak peduli pada napasnya. Tove duduk di sampingnya, diam, hanya menonton.
 
-"Jangan paksa," kata Tove pelan. "Marks tidak merespons kekuatan. Marks merespons keinginan. Kamu harus menginginkannya dengan cara yang sama setiap kali."
+"Jangan paksa," kata Tove pelan. "Marks tidak merespons kekuatan. Marks merespons keinginan. Kau harus menginginkannya dengan cara yang sama setiap kali."
 
-Sorin menutup matanya. Ia memikirkan Nahmi — orang tua yang berdiri di haluan dengan kompas yang menunjuk ke bawah, yang membaca angin selama enam puluh tahun. Ia memikirkan apa artinya menjadi navigator: bukan memaksa angin, tapi mendengarkannya. Mengetahui di mana titik putus. Mengetahui kapan harus melonggarkan dan kapan harus mengencangkan.
+Sorin menutup matanya. Ia memikirkan Nahmi — orang tua yang berdiri di haluan dengan kompas yang menunjuk ke bawah, yang membaca angin selama puluhan tahun. Ia memikirkan apa artinya menjadi navigator: bukan memaksa angin, tapi mendengarkannya. Mengetahui di mana titik putus. Mengetahui kapan harus melonggarkan dan kapan harus mengencangkan.
 
 Bernapas. Masuk. Keluar.
 
@@ -49,23 +49,23 @@ Sorin menutup matanya lagi. Angin. Ia mengenal angin — tiga tahun di tali-tema
 
 Dan ia merasakannya. Tidak dengan mata — dengan sesuatu yang lain, sesuatu yang baru lahir di telapaknya. Seperti ada benang yang menghubungkan dirinya dengan angin di luar loteng, bergetar pelan, memberi tahu di mana arahnya, di mana kekuatannya, di mana titik putusnya. The Compass menyala lebih terang, dan untuk sesaat, Sorin merasa seperti sedang melihat dunia dengan mata yang baru.
 
-"Kau bisa merasakannya, kan?" Tove berbisik, suaranya penuh kekaguman. "Itu Mark Nahmi. Enam puluh tahun membaca angin, menetap di tanganmu. Kau baru memegangnya tiga hari, dan kau sudah bisa membaca angin seperti navigator muda."
+"Kau bisa merasakannya, kan?" Tove berbisik, suaranya penuh kekaguman. "Itu Mark Nahmi. Puluhan tahun membaca angin, menetap di tanganmu. Kau baru memegangnya empat hari, dan kau sudah bisa membaca angin seperti navigator muda."
 
 Sorin membuka matanya. Dunia terasa berbeda — lebih tajam, lebih hidup, lebih jujur. "Aku tidak melakukan apa-apa," katanya. "Ia yang berbicara."
 
 "Itu yang dilakukan Mark, Sorin. Ia berbicara — dan kau, untuk pertama kalinya, mendengarkan."
 
-Tove tersenyum. "Nah, itu dia. Kamu baru saja melakukan hal yang tidak bisa dilakukan setengah Highport: berbicara dengan Mark yang bukan milikmu." Ia menepuk pundak Sorin. "Sekarang, mari kita bicara tentang cara keluar dari pulau ini."
+Tove tersenyum. "Nah, itu dia. Kau baru saja melakukan hal yang tidak bisa dilakukan setengah Highport: berbicara dengan Mark yang bukan milikmu." Ia menepuk pundak Sorin. "Sekarang, mari kita bicara tentang cara keluar dari pulau ini."
 
 ---
 
 Rencana Tove sederhana dan gila, dan karena itu, ia berhasil.
 
-"Lightermen bekerja di dermaga barat, memuat barang untuk kapal yang berlayar ke the Falls," kata Tove, membentangkan peta yang digambar tangan di lantai. "Mereka tidak bertanya — itu aturan mereka. Mereka mengangkat, mereka dibayar, mereka tidak melihat wajah. Kalau kamu bisa menyamar sebagai salah satu dari mereka selama satu hari, kamu bisa naik kapal yang berangkat ke arah the Falls sebelum Council tahu kamu sudah meninggalkan Highport."
+"Lightermen bekerja di dermaga barat, memuat barang untuk kapal yang berlayar ke the Falls," kata Tove, membentangkan peta yang digambar tangan di lantai. "Mereka tidak bertanya — itu aturan mereka. Mereka mengangkat, mereka dibayar, mereka tidak melihat wajah. Kalau kau bisa menyamar sebagai salah satu dari mereka selama satu hari, kau bisa naik kapal yang berangkat ke arah the Falls sebelum Council tahu kau sudah meninggalkan Highport."
 
 "Dan setelah itu?"
 
-"Setelah itu, kamu di the Falls. Dan di the Falls, tidak ada yang peduli dengan hukum guild." Tove menatapnya. "Di sana, orang kosong bukan ejekan. Di sana, orang kosong adalah mayoritas."
+"Setelah itu, kau di the Falls. Dan di the Falls, tidak ada yang peduli dengan hukum guild." Tove menatapnya. "Di sana, orang kosong bukan ejekan. Di sana, orang kosong adalah mayoritas."
 
 Sorin mengangguk. Ia sudah mendengar cerita tentang the Falls — tempat pulau-pulau mati jatuh, tempat Cloudminers bekerja di tepi ketiadaan, tempat orang-orang yang tidak punya tempat berkumpul. Tempat yang oleh orang Highport disebut "tepi dunia". Tempat yang oleh orang yang pernah ke sana disebut "rumah".
 
@@ -75,7 +75,7 @@ Sebelum berangkat, Tove menggenggam tangannya — tangan dengan cahaya itu — d
 
 "Stormlock?"
 
-"Senjata penegak guild. Jaring yang menangkap badai." Tove mengambil seutas tali dari koleksinya — tali tipis dengan simpul-simpul kecil yang diikat dengan pola aneh. "Windwright membuatnya. Kami tidak bangga, tapi kami membuatnya. Kalau penegak menangkapmu dengan stormlock, jaring itu akan mengikatmu dengan simpul yang tidak bisa kamu lepaskan — simpul itu diikat dengan intensi, dan intensi itu bukan milikmu." Ia menyerahkan tali itu ke Sorin. "Ini cara melepaskannya. Bukan dengan menarik — dengan bernapas. Simpul intensi hanya lepas oleh intensi yang lebih tenang."
+"Senjata penegak guild. Jaring yang menangkap badai." Tove mengambil seutas tali dari koleksinya — tali tipis dengan simpul-simpul kecil yang diikat dengan pola aneh. "Windwright membuatnya. Kami tidak bangga, tapi kami membuatnya. Kalau penegak menangkapmu dengan Stormlock, jaring itu akan mengikatmu dengan simpul yang tidak bisa kau lepaskan — simpul itu diikat dengan intensi, dan intensi itu bukan milikmu." Ia menyerahkan tali itu ke Sorin. "Ini cara melepaskannya. Bukan dengan menarik — dengan bernapas. Simpul intensi hanya lepas oleh intensi yang lebih tenang."
 
 Sorin menerima tali itu, memutar di tangannya. "Kau memberiku pelajaran melawan guildmu sendiri."
 
@@ -101,7 +101,7 @@ Sorin turun ke dermaga, bergabung dengan barisan Lightermen, dan tidak menoleh k
 
 Barisan Lightermen bergerak dalam ritme yang sudah tua: angkat, pindah, turunkan, kembali. Tidak ada yang berbicara. Tidak ada yang bertanya. Sorin bekerja di antara mereka seperti orang yang sudah melakukannya seumur hidup — karena, dalam arti tertentu, ia memang sudah: mengangkat beban yang bukan miliknya, memindahkannya ke tempat yang tidak ia pilih, dan kembali untuk mengambil beban berikutnya.
 
-Tapi ada perbedaan malam ini. Beban yang ia bawa — kotak kayu kecil di balik jubahnya, kompas tua di dalamnya — adalah beban yang ia pilih sendiri. Untuk pertama kalinya, Sorin membawa sesuatu karena ia ingin membawanya.
+Tapi ada perbedaan pagi ini. Beban yang ia bawa — cahaya tersembunyi di balik kain air garam di telapak kirinya — adalah beban yang ia pilih sendiri. Untuk pertama kalinya, Sorin membawa sesuatu karena ia ingin membawanya.
 
 Dan untuk pertama kalinya dalam hidupnya, ia tidak merasa seperti sedang melarikan diri.
 

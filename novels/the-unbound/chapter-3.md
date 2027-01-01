@@ -5,7 +5,7 @@ chapter: 3
 
 Loteng layar Windwrights' Guild tidak terlihat seperti tempat persembunyian. Itu justru yang membuatnya sempurna: di Highport, tidak ada yang melihat ke atas, dan loteng layar adalah tempat paling atas yang bisa dimasuki orang tanpa sayap.
 
-Tove membawanya lewat atap — tiga lompatan, dua talang, satu tali yang diikatkan ke cerobong dengan simpul yang membuat Sorin mengangkat alis karena keindahannya. "Windwright," kata Tove sambil tersenyum melihat ekspresinya. "Kami mengikat tali sejak bisa berjalan. Kalau kamu bisa mengikat lebih baik dariku, aku akan menyerahkan gaji sebulan."
+Tove membawanya lewat atap — tiga lompatan, dua talang, satu tali yang diikatkan ke cerobong dengan simpul yang membuat Sorin mengangkat alis karena keindahannya. "Windwright," kata Tove sambil tersenyum melihat ekspresinya. "Kami mengikat tali sejak bisa berjalan. Kalau kau bisa mengikat lebih baik dariku, aku akan menyerahkan gaji sebulan."
 
 "Kau tidak digaji. Kau magang."
 
@@ -21,7 +21,7 @@ Loteng itu adalah dunia yang aneh dan tenang. Di luar, Highport berteriak — de
 
 "Aku tahu kau lelah," kata Tove, seperti membaca pikirannya. "Tapi kita tidak punya banyak waktu. Council tidak akan butuh lama untuk mencari tahu dari mana angin membawa kabar."
 
-"Oke," kata Tove. "Aku akan bilang apa yang aku tahu. Dan aku tahu lebih banyak dari yang mereka kira, karena windwright mendengar semua — kami yang memasang tali di semua menara." Ia menghela napas. "Mark tidak bisa berpindah. Itu hukum pertama. Mark lahir dari intensi — dari apa yang kamu kerjakan, apa yang kamu warisi, apa yang kamu janjikan — dan ia tinggal di tubuh yang melahirkannya sampai mati. Saat orang terikat mati, Marks-nya menguap. Kembali ke dunia. Tidak ada yang bisa menangkapnya."
+"Oke," kata Tove. "Aku akan bilang apa yang aku tahu. Dan aku tahu lebih banyak dari yang mereka kira, karena windwright mendengar semua — kami yang memasang tali di semua menara." Ia menghela napas. "Mark tidak bisa berpindah. Itu hukum pertama. Mark lahir dari intensi — dari apa yang kau kerjakan, apa yang kau warisi, apa yang kau janjikan — dan ia tinggal di tubuh yang melahirkannya sampai mati. Saat orang terikat mati, Marks-nya menguap. Kembali ke dunia. Tidak ada yang bisa menangkapnya."
 
 "Tapi aku menangkapnya."
 
@@ -73,7 +73,7 @@ Sorin memperhatikan dengan saksama. Ia belum pernah melihat orang menyembunyikan
 
 Sorin membungkus tangannya sendiri. Kainnya dingin dan basah, dan untuk sesaat ia merasakan cahaya itu meredup — bukan padam, tapi seperti lampu yang ditutup kain. Ia bisa merasakannya masih menyala di dalam, hangat dan hidup, tapi tidak ada yang akan melihatnya. Untuk pertama kalinya sejak badai itu, ia merasa bisa bernapas.
 
-Pagi kedua di loteng, Tove datang dengan kabar buruk.
+Pagi berikutnya di loteng, Tove datang dengan kabar buruk.
 
 "Council mengeluarkan pengumuman," katanya, duduk di tepi kasur dengan wajah pucat. "Mereka menyebutmu 'barang yang harus dikembalikan ke pemiliknya'. Mark Nahmi adalah milik Navigators' Guild — itu argumen mereka. Dan kau, anak kosong yang 'menahan' Mark itu, adalah pencuri. Pencurian Mark adalah pelanggaran paling berat dalam hukum guild."
 
@@ -91,11 +91,11 @@ Tove berjalan ke jendela, menunjuk ke cakrawala — ke tempat di mana langit ber
 
 "Siapa?"
 
-"Lightermen. Pemikul. Kuli poros." Tove tersenyum tipis. "Guild yang 'tidak memilih' anggotanya. Tempat orang kosong berkumpul — termasuk, kalau kabar yang kudengar benar, orang-orang yang tidak terikat seperti kamu."
+"Lightermen. Pemikul. Kuli poros." Tove tersenyum tipis. "Guild yang 'tidak memilih' anggotanya. Tempat orang kosong berkumpul — termasuk, kalau kabar yang kudengar benar, orang-orang yang tidak terikat seperti kau."
 
 Sorin menatap tangannya. Cahaya itu berkedip — dan jarumnya, untuk pertama kalinya sejak menetap di telapaknya, bergeser sedikit ke arah cakrawala. Ke arah the Falls. Ke arah bawah.
 
-Kata-kata Nahmi menggema di kepalanya — bukan utara, bukan utara, ke bawah. Ke bawah, ke tempat yang sudah lama dipanggil kompas tua itu.
+Kata-kata Nahmi menggema di kepalanya — bukan utara, bukan utara, ke bawah. Ke bawah, ke tempat yang sudah lama dipanggil kompas Nahmi itu.
 
 "Kalau aku pergi ke sana," kata Sorin pelan, "apa yang akan terjadi padamu? Kau menyembunyikanku. Kau melanggar hukum guild."
 

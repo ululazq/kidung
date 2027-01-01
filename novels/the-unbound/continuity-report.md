@@ -1,35 +1,46 @@
 # Laporan Kontinuitas: The Unbound (Book 1 Skyroot)
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–16 (novel selesai) terhadap `bible.md`, `skyroot/bible.md`, dan `skyroot/timeline.md`.
+Tanggal audit terakhir: 2027-01-02 (audit penuh bab 1–16 terhadap `bible.md`, `outline.md`, `README.md`, dan kanon universe `skyroot/bible.md`)
+Laporan sebelumnya: 2026-08-10
 
 ## Ringkasan
 
-Enam belas bab diperiksa: nama kanon, ledger Mark, rantai timeline (H1–22), sistem Marks, rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol kalimat kembar; nol H1; semua bab dalam band 1.500–2.500 (min 1.521, max 1.762); seluruh Chekhov utama ditembakkan; hook bab 16 (the Compass menunjuk ke bawah, cahaya Heartland) menyambung Bloodfall. Konsistensi lintas buku diaudit serentak dengan tiga buku lain (lihat seksi Audit lintas buku).
+Audit 2026-08 mengklaim "nol perubahan teks — novel sudah konsisten". Klaim itu **tidak bertahan** saat diverifikasi terhadap teks penuh: ditemukan fragmen dari bab yang belum terjadi (batu peziarah pucat dan kutipan Tove bab 15 muncul di bab 8/12/13), duplikasi paragraf persis (bab 10 dan 13), hitungan yang bertabrakan (usia/Binding, durasi Mark Nahmi), nama ganda (Darmi), benda yang belum diterima tapi sudah dibawa (kotak the Sealed Compass di bab 4), dan pemetaan bab–peristiwa di bible/outline yang bergeser dari teks (Nahmi wafat bab 1, bukan bab 2). Semua diperbaiki pada audit 2027-01-02 tanpa mengubah alur besar; bible dan outline diselaraskan ke teks, bukan sebaliknya, kecuali di titik yang teksnya sendiri mustahil.
 
-## Konsistensi terkonfirmasi
+## Keputusan kanon (audit 2027-01-02)
 
-- **Nama kanon**: Sorin (Sorin Veyr), Old Nahmi, Captain Marren, Tove, Master Voss, Sister Idrith, Juru, Darmi, Mak Rinda, Ossian (cameo bab 14), the Gullsong, Highport, Aerie of the Sun, the Falls, the Skein, the Sealed Compass, the Compass, the Silent Choir. Nol drift.
-- **Sistem Marks** (verifikasi audit 2026-08): Marks terukir di tubuh, lahir dari intensi; tiga discipline (Clanmark/Guildmark/Vowmark) dengan "rasa" masing-masing; pelajaran Tove (bab 4:12) cocok dengan kanon universe; "Marks tidak bisa lahir dari tali-temali — tali tidak punya nama, warisan, sumpah" (bab 1:40) konsisten. The Binding usia 14–16 (bab 1:12: anak-anak "baru melewati usia empat belas tahun" di upacara Master Binding). Nol pelanggaran.
-- **"Mark menetap"** (aturan kanon universe): saat orang terikat mati, Marks-nya menguap (bab 1:86 — "seperti asap dari api yang padam"); jika Unbound menyentuh saat itu, Mark bisa menetap (bab 1:102); alasannya konsisten — Unbound tidak punya jalur yang mengklaim (bab 3:28 Tove, bab 12:14 Idrith). **The Compass dibedakan rapi dari kompas fisik**: Mark emas di telapak (bab 2:94) vs kompas-kompas tua penunjuk-bawah (Nahmi bab 1:80, the Sealed Compass bab 14:84, bab 15:86).
-- **The Sealed Compass vs the Compass** — dua benda berbeda, keduanya menunjuk ke bawah: Mark Nahmi (bab 2) + kompas fisik dari the Silent Choir via Lightermen (bab 5 → 13–14). Konsisten; tidak dicampur.
-- **Unbound** — Sorin 15, sudah lewat usia Binding tanpa tanda; bisa memegang Mark yang menetap; kebal resonance (menembus the Seam bab 16); gema the First-Marked. Konsisten dengan kanon universe dan buku lain.
-- **Rantai setup→payoff utama — semua tuntas**: the Compass (bab 2 → bab 16 jarum menjawab panggilan segel); "Bukan utara, ke bawah" (bab 2 → bab 16 → arah seri); the Sealed Compass (bab 5 → bab 13–14); stormlock (bab 4 dijelaskan → bab 7 dilepas → bab 15 jaring gerbang dibuka); nama "Veyr" (bab 8 Juru → bab 13 Idrith: Sorin Veyr); Ossian peziarah pucat (bab 14 → digantung Book 3); Tove ditahan (bab 8 → bab 15 dibebaskan → Book 2+).
-- **Siapa tahu apa** (tabel bible): Sorin/Tove/Voss/Idrith/Council — nol karakter tahu di luar tabel. Voss hanya curiga darah Sorin "tidak biasa" (belum tahu Veyr); Idrith satu-satunya yang tahu the Sundering = segel, House Veyr & the Sealmark. Konsisten di bab.
-- **Timeline lokal (H1–22, ±3 minggu)**: H1 badai → H1–3 Nahmi wafat + Compass menetap → H3–4 ditawan + kabur → H4–5 loteng Tove → H5–10 the Sealed Compass + the Slow Water → H10–11 the Falls → H11 pasar + stormlock → H12 keputusan turun → H13–14 the Skein + Aerie → H15 sel → H16–17 pengadilan → H17–18 kebenaran Veyr → H18 jalan malam + Ossian + batu → H19 putusan + lolos → H19–22 turun Sunpillar + Seam + cahaya Heartland. Rantai siang/malam tidak putus; lokasi akhir tiap bab cocok dengan pembukaan bab berikutnya.
-- **Panjang bab**: 16/16 dalam band (1.521–1.762). Nol H1 di body. Nol duplikasi.
+1. **Nahmi wafat bab 1** (malam H1); the Compass menetap di **telapak kiri** Sorin. Bible/outline/timeline diperbarui; teks tidak digeser.
+2. **Timeline H1–24** (±24 hari), bukan H1–22. Rantai hari di bible §2 kini mengikuti penanda teks: pulang H3, loteng H4–6, pelayaran 5 hari tiba the Falls H10, berita Tove H14, the Skein H15–17, sidang H18, kebenaran Veyr + peziarah pucat malam H19, putusan H20, Tove bebas H21, turunan H22–24.
+3. **Nama Veyr ditahan sampai bab 13.** Juru di bab 8 sengaja tidak menyebutnya ("belum waktunya"); pertama disebut Idrith bab 13, lalu peziarah pucat bab 14. Chekhov di bible diperbarui.
+4. **Mak Sari ≠ Darmi.** Penjaga panti Lightermen (bab 1) diganti namanya menjadi Mak Sari; Darmi hanya Cloudminer di the Falls (bab 6).
+5. **Marren memang melaporkan Sorin** — lewat isyarat ke Council dalam pelayaran pulang (bab 2 kini menyatakannya), sehingga Council yang sudah menunggu sebelum kapal merapat dan penyesalan Marren di bab 11 sama-sama berdasar.
+6. **The Sealed Compass dinamai di teks** (surat Idrith, bab 5) dan jarumnya miring ke bawah sejak pertama diangkat; dibedakan dari the Compass (Mark) dan kompas fisik Nahmi.
+7. **Buntalan Sorin disita di gerbang Aerie** (bab 10) dan **dikembalikan Idrith** (bab 12), sehingga kotak/surat/batu yang ia bawa di bab 14–15 sahih.
+8. **Di the Seam the Compass boleh padam** (Guildmark Craft yang "tidur"), tapi tubuh Sorin tidak punya resonance untuk dimatikan. Akhir bab 16: jarum **beresonansi dengan segel** — bukan "dijawab" the Stillness, sesuai kanon universe (the Stillness tidak pernah menjawab apa pun).
+9. **Sorin bisa membaca** (surat bab 5); yang tidak bisa ia baca adalah buku catatan kuno Choir (bab 13).
+10. **Ejaan prose**: Stormlock dan Discipline berhuruf kapital; sapaan akrab "kau" (bukan "kamu").
 
-## Perbaikan yang diterapkan (audit 2026-08)
+## Perbaikan teks yang diterapkan (2027-01-02)
 
-1. Nol perubahan teks — novel sudah konsisten sejak audit sistem Mark Skyroot (nol inkonsistensi di 4 buku). Laporan ini mendokumentasikan status + hasil verifikasi lintas buku.
+- **Fragmen prematur dihapus/diganti**: kotak the Sealed Compass di bab 4 (belum diterima); "surat/kompas tua di dalamnya" sebelum kotak dibuka (bab 5); kutipan Tove *"kalau kau turun, kau jadi pertanyaan"* dan batu peziarah pucat di bab 8; peziarah pucat di bab 12; kutipan Tove yang sama di bab 13. Semuanya baru sah muncul di bab 14–15.
+- **Duplikasi persis dihapus**: baris penjaga jaring ganda + kalimat "lelaki tua masuk" ganda (bab 10); paragraf penantian ganda + kutipan Idrith verbatim ganda (bab 13); fragmen kembali-ke-sel yang berulang dan tak berurutan (bab 12).
+- **Hitungan**: Sorin 15 tahun, Binding sejak usia 14 = setahun (bukan dua); Nahmi berusia 60-an dan membaca angin puluhan tahun (bukan 60 tahun); Sorin memegang Mark empat hari saat latihan bab 4; "tiga tahun menjadi kosong" → seumur hidup disebut kosong; penegak di the Skein konsisten tiga orang; jaring gerbang menangkap Sorin "saat ia tiba", bukan "kemarin".
+- **Siapa-tahu-apa**: Marren tidak lagi diklaim menyebut kompas dua tahun (itu Voss); dialog peziarah pucat di bab 14 diurutkan ulang (Sorin tidak menyebut "Mark pertama" sebelum diberi tahu); kata-kata Sorin di aula yang diingat bab 13 adalah kalimat yang benar-benar ia ucapkan di bab 11.
+- **Fisik adegan**: tangan Sorin tidak lagi terikat setelah ikatan dilepas di pintu aula (bab 11); lampu poros dari jendela sel adalah lampu dinding jauh di bawah, bukan orang Heartland di dasar (bab 10/12); lingkaran penjaga jaring gerbang sudah bubar saat Sorin melepaskannya tengah malam (bab 15); pengawal tidak melihat peziarah pucat (bab 14); kain air garam dibuka "di depan orang lain" pertama kali di bab 9.
+- **POV**: kalimat penutup bab 10 yang mahatahu ("sesuatu membuka matanya" di dasar poros) diubah menjadi rasa Sorin.
+- **Penanda waktu diperjelas**: "pagi berikutnya" (bukan "pagi kedua" yang mengambang), tiga hari persembunyian bab 8 diberi isi, hari penantian bab 13, Tove tiba "keesokan paginya" dengan kapal cepat penegak (bab 15), "masih pada hari kedua" di bab 16.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Konsistensi terkonfirmasi (tetap berlaku)
 
-1. **Nahmi wafat di bab 2** — Bible menulis "wafat bab 2"; teks bab 1:86–102 menunjukkan wafat di bab 1 (badai bab 1–2). Penomoran bab kematian Nahmi: bab 1 dalam teks, bab 2 dalam bible (kematian saat badai lintas bab 1–2). Tidak memengaruhi plot; flag kecil untuk konsistensi dokumen.
-2. **Usia Sorin** — "15" di bible; the-unbound bab 1:8 "lima belas tahun dan sudah tiga tahun bekerja di tali-temali". Konsisten.
+- **Nama kanon**: Sorin (Sorin Veyr), Old Nahmi, Captain Marren, Tove, Master Voss, Sister Idrith, Juru, Darmi, Mak Sari, Mak Rinda, Jaga, Master Laras, Ossian (cameo bab 14, tanpa nama), the Gullsong, the Slow Water, Highport, Aerie of the Sun, the Falls, the Skein, Sunpillar, the Sealed Compass, the Compass, the Silent Choir.
+- **Sistem Marks**: lahir dari intensi; tiga Discipline (Bloodline/Clanmark, Craft/Guildmark, Vow/Vowmark) diajarkan Tove bab 4; Binding usia 14–16; Mark orang mati menguap dan bisa "menetap" pada Unbound yang menyentuhnya; Unbound kebal resonance dan bisa memegang lebih dari satu cahaya.
+- **Rantai setup→payoff**: the Compass (bab 1 → 16), bisikan Nahmi (bab 1 → 16), the Sealed Compass (bab 5 → 14–15, masih dibawa turun), Stormlock (bab 4 → 7 → 15), nama terhapus (bab 5/8 → 13/14), Tove ditahan (bab 8 → bebas bab 15), batu the First Reach (bab 14 → hangat di the Seam bab 16), Ossian digantung ke buku berikutnya.
+- **Panjang bab**: 16 bab, ±1.500–1.800 kata/bab, total ±25.400 kata; sesuai README (±25.300).
 
-## Catatan lintas buku (audit serentak 4 buku)
+## Sisa yang disengaja / untuk penulis
 
-- **Posisi**: Book 1 (order 1 Skyroot). Hook bab 16 (jarum menjawab; cahaya Heartland) disambung Bloodfall bab 1 (Sunrest, tanah pertama).
-- **Benang yang digantung**: Ossian (peziarah pucat, bab 14) → diungkap the-deep-vow bab 11; batu the First Reach (bab 14) → menyala the-deep-vow, menyatu the-rejoining bab 14; Tove ditahan (bab 8/15) → windwright penuh the-rejoining bab 6; Voss vs the Compass (bab 11–12) → mengakui the-rejoining bab 9.
-- **Nol baris verbatim lintas buku**; istilah sistem memakai ejaan universe persis (Marks, Disciplines, Binding, the Sundering, the Seam, dst).
+1. **Arah barat ke Aerie of the Sun** (bab 6–9) dipertahankan: kanon universe menempatkan Sunpillar di timur, tapi tidak ada peta relatif Highport–the Falls–Aerie, jadi "ke barat" dari the Falls tidak bertabrakan dengan apa pun yang tertulis. Jika peta Skyreach kelak digambar, cek ulang.
+2. **The Compass merasakan bahaya/intensi penegak** (bab 7/9) adalah perluasan kemampuan di luar "menunjuk ke bawah"; kini digroundkan sebagai menanggapi intensi, sejalan pelajaran napas Tove. Jika buku berikutnya membatasi Mark navigator hanya membaca angin, adegan ini perlu ditinjau.
+3. **Nahmi tahu Sorin istimewa** (pesan ke Marren) dan **peziarah pucat tahu nama Veyr** adalah kail yang disengaja; tidak dijelaskan di Book 1.
+4. **Voss tidak pernah menyebut darah/Veyr** di Book 1; tabel siapa-tahu-apa di bible kini mencatatnya apa adanya. Outline lama yang menjanjikan Voss "ingin mengikuti Sorin ke bawah" tidak dihadirkan teks dan sudah dihapus dari outline.
+5. Hook bab 16 (cahaya Heartland, jarum beresonansi dengan segel, Sorin masih turun) menyambung Book 2; Sorin **belum tiba** di Heartland di akhir Book 1.

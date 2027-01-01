@@ -29,19 +29,17 @@ Setelah sidang ditunda, mereka membawanya kembali ke sel — tetapi dengan cara 
 
 Sorin duduk di kasur, dan ia merasakan tubuhnya bergetar — bukan karena takut, tapi karena sesuatu yang lain: kelelahan yang dalam, yang datang dari berdiri di tengah aula selama berjam-jam, dari menahan tujuh pasang mata, dari mengucapkan kata-kata yang tidak pernah ia pikir akan ia ucapkan. *Aku tidak mencurinya. Ia memilihku.* Ia tidak tahu dari mana kata-kata itu datang. Ia hanya tahu bahwa ia tidak bisa berdiri diam sementara mereka menyebutnya pencuri.
 
-Di telapaknya, the Compass menyala pelan — tenang, seperti sedang bernapas. Ia menatapnya, dan untuk sesaat ia membayangkan Nahmi: lelaki tua yang berdiri di haluan dengan kompas yang menunjuk ke bawah, yang membaca angin selama enam puluh tahun, yang di saat-saat terakhirnya memilih untuk memberikan cahayanya kepada anak kosong yang berlari ke arahnya. *Bukan utara, nak. Ke bawah.*
+Di telapaknya, the Compass menyala pelan — tenang, seperti sedang bernapas. Ia menatapnya, dan untuk sesaat ia membayangkan Nahmi: lelaki tua yang berdiri di haluan dengan kompas yang menunjuk ke bawah, yang membaca angin selama puluhan tahun, yang di saat-saat terakhirnya memilih untuk memberikan cahayanya kepada anak kosong yang berlari ke arahnya. *Bukan utara, nak. Ke bawah.*
 
 Apakah Nahmi tahu? Apakah Nahmi tahu bahwa kompasnya menunjuk ke bawah selama dua tahun — dan apakah ia tahu kenapa?
 
-Sorin tidak akan pernah bisa bertanya. Tapi ia tahu satu hal: Nahmi tidak memberikan Mark itu secara kebetulan. Orang tua itu melihat sesuatu di matanya — sesuatu yang sama dengan yang dilihat Idrith, yang dilihat lelaki tua di kapal, yang dilihat peziarah pucat itu kalau ia benar-benar ada.
+Sorin tidak akan pernah bisa bertanya. Tapi ia tahu satu hal: Nahmi tidak memberikan Mark itu secara kebetulan. Orang tua itu melihat sesuatu di matanya — sesuatu yang sama dengan yang dilihat Idrith, yang dilihat lelaki tua di kapal.
 
 *Ke bawah.*
 
-Ia menatap poros dari jendela. Cahaya-cahaya di dasar bergerak pelan, seperti kunang-kunang. Dan untuk pertama kalinya, ia tidak berpikir tentang bawah sebagai tempat yang menakutkan.
+Ia menatap poros dari jendela. Cahaya-cahaya jauh di bawah bergerak pelan, seperti kunang-kunang. Dan untuk pertama kalinya, ia tidak berpikir tentang bawah sebagai tempat yang menakutkan.
 
 Ia berpikir tentang bawah sebagai tempat yang menunggu.
-
-Sorin tidak menjawab. Ia masuk ke sel, duduk di kasur, dan menatap poros dari jendela. The Compass menyala pelan di telapaknya. Ia tidak tahu harus berpikir apa.
 
 *Sisa dari trah yang namanya dihapus.*
 
@@ -49,7 +47,7 @@ Sorin tidak menjawab. Ia masuk ke sel, duduk di kasur, dan menatap poros dari je
 
 Kata-kata itu tidak masuk akal. Ia anak kosong — anak yang tidak pernah terikat, yang tidak pernah punya nama, yang seluruh hidupnya adalah tali-temali dan ejekan. Dan sekarang, seorang wanita dari the Silent Choir berdiri di depan Guilds' Council dan berkata bahwa ia adalah sesuatu yang lebih tua dari hukum guild.
 
-Pintu sel terbuka. Idrith masuk — sendirian, tanpa penjaga, membawa dua gelas air.
+Pintu sel terbuka. Idrith masuk — sendirian, tanpa penjaga, membawa dua gelas air dan buntalan Sorin yang disita penjaga gerbang. Ia meletakkannya di kasur tanpa komentar, seolah mengembalikan barang sitaan Council adalah hal biasa bagi the Silent Choir.
 
 "Kau minum?" tanyanya, duduk di lantai sel seperti Jaga kemarin.
 
@@ -103,13 +101,13 @@ Ia tidak tahu harus merasa apa. Bangga? Takut? Bingung? Mungkin semuanya, sekali
 
 Yang ia tahu: ia tidak bisa tidur. Dan untuk pertama kalinya, ia tidak ingin tidur. Ia ingin turun.
 
-Ia duduk di dekat jendela, menatap poros. Lampu-lampu di dasar poros bergerak pelan, seperti kunang-kunang — orang-orang di Heartland, di bawah, yang tidak tahu bahwa di atas mereka, seorang anak kosong sedang menatap ke bawah, sedang belajar bahwa ia adalah kunci.
+Ia duduk di dekat jendela, menatap poros. Lampu-lampu jauh di bawah bergerak pelan, seperti kunang-kunang di dinding poros — dan di atas mereka, seorang anak kosong sedang menatap ke bawah, sedang belajar bahwa ia adalah kunci.
 
 Ia membuka kain air garam dari tangannya. The Compass menyala bebas — emas, terang, tenang. Jarumnya menunjuk lurus ke bawah, tidak bergetar, tidak ragu.
 
 "Pintu apa kau?" bisik Sorin. "Dan kenapa aku yang memegang kuncimu?"
 
-Tidak ada jawaban. Hanya poros yang gelap, dan lampu-lampu yang bergerak di dasar, dan sesuatu di bawah segalanya — sesuatu yang sangat tua — yang menunggu dengan sabar yang tidak mengenal waktu.
+Tidak ada jawaban. Hanya poros yang gelap, dan lampu-lampu yang bergerak jauh di bawah, dan sesuatu di bawah segalanya — sesuatu yang sangat tua — yang menunggu dengan sabar yang tidak mengenal waktu.
 
 Sorin menutup tangannya. Besok, jawaban. Besok, hidupnya akan berubah.
 

@@ -3,13 +3,9 @@ title: "Bab 13: The Truth of the Veyr"
 chapter: 13
 ---
 
-Setelah sidang dibubarkan tanpa putusan, mereka membawanya kembali ke sel — dan kali ini, pintunya tidak dikunci.
+Hari berikutnya berlalu dalam penantian. Council masih berunding tanpa putusan, dan Sorin menunggu di selnya — pintunya kini tidak dikunci, seolah mereka sendiri belum memutuskan apakah ia tahanan atau tamu. Kata-kata Idrith menggantung di udara seperti tali yang belum diikat: *sisa dari trah yang namanya dihapus. Satu-satunya yang bisa menembus the Seam.* Dari balik pintu ia mendengar bisikan-bisikan yang berdebat tentangnya seperti ia bukan orang: "bukti", "ancaman", "harta", "beban".
 
-Council masih berunding. Kata-kata Idrith menggantung di udara aula itu seperti tali yang belum diikat: *sisa dari trah yang namanya dihapus. Satu-satunya yang bisa menembus the Seam.* Tidak ada yang tahu harus mempercayai apa. Tidak ada yang tahu harus takut pada apa. Sorin mendengar bisikan-bisikan itu dari balik pintu — suara-suara yang berdebat tentangnya seperti ia bukan orang: "bukti", "ancaman", "harta", "beban". Kata-kata yang berubah setiap kali mulut yang berbeda mengucapkannya.
-
-Ia duduk di kasur, menunggu. Ia tidak tahu apa yang akan terjadi. Ia hanya tahu bahwa sesuatu telah berubah: kata-katanya di aula itu — *ke bawah* — telah mengubah cara orang memandangnya. Bukan lagi sebagai pencuri, bukan sebagai spesimen. Sebagai sesuatu yang lain: sesuatu yang punya tujuan.
-
-Sorin duduk di kasur, menunggu. Ia tidak tahu apa yang akan terjadi. Ia hanya tahu bahwa sesuatu telah berubah: kata-katanya di aula itu — *ke bawah* — telah mengubah cara orang memandangnya. Bukan lagi sebagai pencuri, bukan sebagai spesimen. Sebagai sesuatu yang lain: sesuatu yang punya tujuan.
+Ia duduk di kasur, menunggu. Ia tidak tahu apa yang akan terjadi. Ia hanya tahu bahwa sesuatu telah berubah: kata-katanya di aula itu — *Aku tidak mencurinya. Ia memilihku* — telah mengubah cara orang memandangnya. Bukan lagi sebagai pencuri, bukan sebagai spesimen. Sebagai sesuatu yang lain: sesuatu yang punya tujuan.
 
 Pintu terbuka. Idrith masuk, dan kali ini ia tidak membawa air. Ia membawa sebuah buku — buku tua, dengan sampul kulit yang sudah kehitaman, dan di punggungnya, tidak ada judul.
 
@@ -53,7 +49,7 @@ Sorin Veyr. Ia mengucapkannya dalam hati, pelan, seperti sedang mencicipi kata y
 
 "Aku tidak merasa seperti kunci," katanya akhirnya. "Aku merasa seperti anak kosong yang baru saja belajar bahwa kosongnya punya alasan."
 
-"Itu yang paling indah dari semuanya," kata Idrith. "Kau kosong bukan karena kau tidak punya apa-apa. Kau kosong karena kau ditulis untuk diisi oleh sesuatu yang lebih tua dari guild mana pun. Kau tidak terikat — karena kau harus bisa memegang lebih dari satu cahaya."
+Idrith mengangguk pelan. "Dan ruang itu bukan kutukan, Sorin. Itu warisan — dan warisan bisa dipilih cara membawanya."
 
 Sorin menatap tangannya. The Compass menyala di balik kain, dan untuk pertama kalinya, ia tidak melihatnya sebagai kutukan. Ia melihatnya sebagai sesuatu yang lain: bukti. Bukti bahwa ia bukan siapa yang mereka bilang.
 
@@ -67,7 +63,7 @@ Sorin menatap tangannya. The Compass menyala di balik kain, dan untuk pertama ka
 
 Sorin diam lama. Kata-kata itu terlalu besar untuk dipahami sekaligus — seperti melihat gunung untuk pertama kalinya, yang tidak bisa kau lihat utuh karena terlalu dekat. Ia mencoba mencernanya sedikit demi sedikit: the Sundering bukan perang, tapi segel. Trahnya bukan penjaga biasa, tapi penjaga kunci. Dan ia — anak kosong yang tidak pernah punya nama — adalah nama itu sendiri.
 
-"Bagaimana cara kerjanya?" tanyanya akhirnya. "Kalau aku kuncinya... bagaimana cara aku menjaga pintu itu? Aku tidak bisa berkelahi. Aku tidak punya Mark selain the Compass. Aku bahkan tidak bisa membaca."
+"Bagaimana cara kerjanya?" tanyanya akhirnya. "Kalau aku kuncinya... bagaimana cara aku menjaga pintu itu? Aku tidak bisa berkelahi. Aku tidak punya Mark selain the Compass. Aku bahkan tidak bisa membaca buku tua itu."
 
 Idrith tersenyum — bukan mengejek, tapi lembut. "Kau pikir penjaga kunci harus kuat, Sorin? Itu pemikiran guild. Penjaga kunci tidak perlu kuat — ia perlu ada. The Sealmark tidak muncul dari kekuatan; ia muncul dari kebutuhan. Kau tidak harus tahu cara menjaga pintu itu hari ini. Kau hanya harus hidup sampai tiba waktunya — dan belajar, pelan-pelan, siapa dirimu sebenarnya."
 
@@ -97,7 +93,7 @@ Ia membuka kain air garam dari tangannya. The Compass menyala bebas — emas, te
 
 Ia menutup tangannya. Besok, Council akan memutuskan — dan apa pun putusannya, ia tahu apa yang harus ia lakukan. Tetap di Aerie — dipelajari, disimpan, dijadikan pelajaran — atau turun: ke bawah, ke the Seam, ke Heartland, ke pintu yang tidak boleh dibuka.
 
-Tove. Tove yang ditahan karena dia. Tove yang berkata: *Kalau kau tinggal, mereka akan mengubahmu jadi pelajaran. Kalau kau turun, kau jadi pertanyaan.*
+Tove. Tove yang ditahan karena dia. Dan janji yang ia ucapkan dalam hati di tepi the Falls: *Aku akan kembali. Aku tidak tahu kapan, tapi aku akan kembali.*
 
 Sorin tahu jawabannya.
 

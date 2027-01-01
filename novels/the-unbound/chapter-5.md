@@ -57,9 +57,9 @@ Sorin duduk di sana lama, kotak kayu di pangkuannya, bintang-bintang berputar di
 
 Ke bawah — selalu ke bawah.
 
-Ia tidak bisa tidur malam itu. Bukan karena takut — ia sudah lupa cara takut pada hal-hal kecil. Tapi surat itu terus berputar di kepalanya: *Kau sisa dari sesuatu yang mereka pikir sudah mati.* Sisa dari apa? Ia mencoba mengingat — panti, dermaga, wajah-wajah yang lewat — dan tidak menemukan apa pun. Hidupnya dimulai di Highport, di antara tali-temali, tanpa nama, tanpa asal. Atau begitulah yang ia pikirkan.
+Ia tidak bisa tidur malam itu. Bukan karena takut — ia sudah lupa cara takut pada hal-hal kecil. Tapi kata-kata lelaki itu terus berputar di kepalanya: *Kau sisa dari sesuatu yang mereka pikir sudah mati.* Sisa dari apa? Ia mencoba mengingat — panti, dermaga, wajah-wajah yang lewat — dan tidak menemukan apa pun. Hidupnya dimulai di Highport, di antara tali-temali, tanpa nama, tanpa asal. Atau begitulah yang ia pikirkan.
 
-Di luar, the Falls bernapas. Pulau demi pulau jatuh ke dalam kegelapan, dan suara mereka — pelan, dalam, seperti dunia yang menghela napas — menjadi lagu pengantar tidur yang tidak bisa ia dengarkan. Ia berbaring di kasur tipis, kotak kayu di dadanya, kompas tua di dalamnya, dan mencoba membayangkan apa yang menunggunya di bawah.
+Di luar, the Falls bernapas. Pulau demi pulau jatuh ke dalam kegelapan, dan suara mereka — pelan, dalam, seperti dunia yang menghela napas — menjadi lagu pengantar tidur yang tidak bisa ia dengarkan. Ia berbaring di kasur tipis, kotak kayu yang belum dibuka di dadanya, dan mencoba membayangkan apa yang menunggunya di bawah.
 
 Ia tidak bisa. Yang bisa ia bayangkan hanyalah kegelapan — dan di dalam kegelapan itu, sesuatu yang sangat tua, yang sedang menunggu dengan sabar yang tidak mengenal waktu.
 
@@ -79,7 +79,7 @@ Sorin memilih sudut yang sepi, duduk dengan punggung ke dinding, dan membuka kot
 
 Di dalamnya, di atas alas kain usang, ada dua benda.
 
-Yang pertama: kompas tua. Bukan kompas Nahmi — benda ini lebih tua, jauh lebih tua, dengan badan kuningan yang sudah kehijauan dan kaca yang buram. Tidak ada tulisan di atasnya, tidak ada tanda guild, hanya lingkaran dan jarum yang diam. Sorin mengangkatnya pelan, dan untuk sesaat, ia merasakan sesuatu — bukan sentuhan, tapi pengakuan, seperti dua benda yang sudah saling menunggu.
+Yang pertama: kompas tua. Bukan kompas Nahmi — benda ini lebih tua, jauh lebih tua, dengan badan kuningan yang sudah kehijauan dan kaca yang buram. Tidak ada tulisan di atasnya, tidak ada tanda guild, hanya lingkaran dan jarum yang miring ke bawah, menjauhi utara. Sorin mengangkatnya pelan, dan untuk sesaat, ia merasakan sesuatu — bukan sentuhan, tapi pengakuan, seperti dua benda yang sudah saling menunggu.
 
 Ia membaliknya. Di bagian belakang, diukir dalam huruf yang nyaris hapus: *Untuk yang kosong, yang diisi oleh yang tua.*
 
@@ -89,7 +89,7 @@ Yang kedua: selembar kertas, dilipat empat, ditulis dengan tangan yang rapi dan 
 
 *Kau tidak mengenal kami, dan kami tidak mengenalmu — tapi kami mengenal darahmu. Kami adalah the Silent Choir, penyimpan catatan yang tidak boleh ada. Selama berabad-abad kami menunggu seseorang seperti kau: yang kosong, yang tidak terikat, yang bisa memegang lebih dari satu cahaya.*
 
-*Kompas yang kau bawa menunjuk ke bawah. Percayalah padanya — ia tidak berbohong, tidak seperti catatan resmi. Di bawah, ada sesuatu yang dihapus dari sejarah: nama, trah, dan janji. Kau adalah sisa dari semuanya.*
+*Kompas tua dalam kotak ini — the Sealed Compass — menunjuk ke bawah, bukan ke utara, sama seperti cahaya di telapakmu. Percayalah padanya — ia tidak berbohong, tidak seperti catatan resmi. Di bawah, ada sesuatu yang dihapus dari sejarah: nama, trah, dan janji. Kau adalah sisa dari semuanya.*
 
 *Turunlah. Mereka yang menghapus namamu masih menunggumu.*
 

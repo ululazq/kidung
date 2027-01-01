@@ -11,13 +11,11 @@ Hari itu adalah hari Binding, dan seluruh dermaga tahu.
 
 Mereka berkumpul di tepi pulau — anak-anak yang baru melewati usia empat belas tahun, berdiri dalam barisan yang tidak pernah diajarkan siapa pun. Di depan mereka, Master Binding dari Navigators' Guild membawa lilin yang tidak padam oleh angin, dan satu per satu, nama dipanggil. Sorin mengenal mereka semua. Ada Leni, anak penjual layar, yang selalu menyembunyikan roti untuknya di musim badai. Ada Bram, anak Cloudminers, yang pernah berkelahi dengannya karena berebut tali dan sekarang berdiri dengan dagu tegak, matanya tertutup, menunggu sesuatu yang akan mengubah segalanya.
 
-"Sorin."
-
-Sorin tidak mendengar namanya dipanggil. Ia sedang memperhatikan Leni — bagaimana napasnya berhenti ketika Master Binding menyentuh dahinya, bagaimana kulitnya mulai menyala dari dalam, garis-garis tipis seperti benang layar yang terbentang di sepanjang lengan bawahnya. Guildmark. Mark yang lahir dari karya, dari profesi, dari janji yang diucapkan di depan guild. Leni akan menjadi penjual layar, dan Marks-nya akan tumbuh setiap kali ia bekerja, seperti otot yang berlatih.
+Sorin tidak menunggu namanya dipanggil. Ia sedang memperhatikan Leni — bagaimana napasnya berhenti ketika Master Binding menyentuh dahinya, bagaimana kulitnya mulai menyala dari dalam, garis-garis tipis seperti benang layar yang terbentang di sepanjang lengan bawahnya. Guildmark. Mark yang lahir dari karya, dari profesi, dari janji yang diucapkan di depan guild. Leni akan menjadi penjual layar, dan Marks-nya akan tumbuh setiap kali ia bekerja, seperti otot yang berlatih.
 
 "Anak kosong."
 
-Seseorang mengejek dari kerumunan, dan tawa menyebar seperti api di rumput kering. Sorin tahu itu untuknya. Ia berdiri di pinggir, tidak ikut dalam barisan, karena Master Binding tidak pernah memanggilnya. Sudah dua tahun — sejak ia berusia empat belas — ia datang ke tepi pulau setiap kali ada Binding, dan setiap kali, lilin itu melewatinya seperti ia tidak ada.
+Seseorang mengejek dari kerumunan, dan tawa menyebar seperti api di rumput kering. Sorin tahu itu untuknya. Ia berdiri di pinggir, tidak ikut dalam barisan, karena Master Binding tidak pernah memanggilnya. Sudah setahun — sejak ia berusia empat belas — ia datang ke tepi pulau setiap kali ada Binding, dan setiap kali, lilin itu melewatinya seperti ia tidak ada.
 
 Kosong. Itu kata yang mereka pakai. Bukan "belum terikat" — itu sopan, itu untuk anak-anak yang orang tuanya masih berharap. Kosong itu pasti. Kosong itu seperti gelas yang tidak pernah diisi, seperti tali yang tidak pernah diikat ke apa pun.
 
@@ -47,7 +45,7 @@ Sorin melihat semua itu dari atas, dan untuk pertama kalinya dalam tiga tahun, i
 
 Ia menggoyangkan kepala dan mengencangkan simpul. Pertanyaan itu tidak punya jawaban, dan ia sudah belajar bahwa di Highport, pertanyaan tanpa jawaban hanya membuatmu dianggap lebih kosong.
 
-Ia tidak ingat banyak tentang panti Lightermen — hanya bau garam, deretan kasur, dan suara Darmi, perempuan tua yang menjaga mereka, yang selalu berkata: "Kosong itu bukan dosa, nak. Kosong itu cuma belum diisi. Tapi jangan berharap ada yang mengisimu — di Highport, orang sibuk mengisi diri sendiri." Ia ingat hari ia dibawa ke the Gullsong: umur dua belas, tangan terlalu kecil untuk tali, Marren menatapnya lama sebelum berkata, "Kosong, ya?" dan kemudian, tanpa menunggu jawaban, "Bagus. Kosong tidak punya siapa-siapa yang akan mencarimu kalau kau jatuh. Itu membuatmu berhati-hati."
+Ia tidak ingat banyak tentang panti Lightermen — hanya bau garam, deretan kasur, dan suara Mak Sari, perempuan tua yang menjaga mereka, yang selalu berkata: "Kosong itu bukan dosa, nak. Kosong itu cuma belum diisi. Tapi jangan berharap ada yang mengisimu — di Highport, orang sibuk mengisi diri sendiri." Ia ingat hari ia dibawa ke the Gullsong: umur dua belas, tangan terlalu kecil untuk tali, Marren menatapnya lama sebelum berkata, "Kosong, ya?" dan kemudian, tanpa menunggu jawaban, "Bagus. Kosong tidak punya siapa-siapa yang akan mencarimu kalau kau jatuh. Itu membuatmu berhati-hati."
 
 Sorin tidak pernah yakin apakah itu pujian atau kutukan. Ia hanya tahu bahwa ia belajar berhati-hati — belajar bahwa tali lebih jujur daripada orang, bahwa simpul yang benar tidak pernah berbohong, bahwa jika ia jatuh, tidak ada yang akan menariknya naik. Tiga tahun kemudian, ia masih belum jatuh.
 
@@ -67,7 +65,7 @@ Di atas, dunia berubah. Awan tidak lagi di bawah — awan ada di mana-mana, abu-
 
 "NAHMI!" teriak Marren. "NAHMI, BACA ANGINNYA!"
 
-Old Nahmi berdiri di haluan — navigator the Gullsong, enam puluh tahun, anggota Navigators' Guild yang Marks-nya sudah hampir padam karena usia. Ia memegang kompasnya, dan untuk sesaat, di tengah badai, ia tampak tidak tua sama sekali. Ia tampak seperti orang yang sedang berbicara dengan sesuatu yang tidak bisa didengar orang lain.
+Old Nahmi berdiri di haluan — navigator the Gullsong, berusia enam puluhan, anggota Navigators' Guild yang Marks-nya sudah hampir padam karena usia. Ia memegang kompasnya, dan untuk sesaat, di tengah badai, ia tampak tidak tua sama sekali. Ia tampak seperti orang yang sedang berbicara dengan sesuatu yang tidak bisa didengar orang lain.
 
 Lalu Sorin melihatnya. Kompas di tangan Nahmi — jarumnya tidak menunjuk ke utara.
 
@@ -83,7 +81,7 @@ Sorin tidak ingat melompat. Ia ingat mendarat. Ia ingat tangan Nahmi yang memega
 
 "Nak," kata Nahmi, dan suaranya lebih tenang daripada badai di sekelilingnya. "Anak kosong."
 
-Sorin membuka mulut untuk mengatakan sesuatu — ia tidak tahu apa — tapi Nahmi tidak menunggu. Tangan tua itu melepaskan lengannya dan meraih tangannya, telapak ke telapak, dan Sorin merasakannya: panas. Cahaya. Sesuatu yang selama enam puluh tahun tinggal di dalam Nahmi, yang tumbuh bersama setiap pelayaran, setiap angin yang dibacanya, setiap utara yang ia temukan — sesuatu yang mulai menguap dari tubuh tua itu seperti asap dari api yang padam.
+Sorin membuka mulut untuk mengatakan sesuatu — ia tidak tahu apa — tapi Nahmi tidak menunggu. Tangan tua itu melepaskan lengannya dan meraih tangannya, telapak ke telapak, dan Sorin merasakannya: panas. Cahaya. Sesuatu yang selama puluhan tahun tinggal di dalam Nahmi, yang tumbuh bersama setiap pelayaran, setiap angin yang dibacanya, setiap utara yang ia temukan — sesuatu yang mulai menguap dari tubuh tua itu seperti asap dari api yang padam.
 
 Sorin mencoba menarik tangannya. Ia tidak bisa. Bukan karena Nahmi memegangnya kuat — lelaki tua itu nyaris tidak punya kekuatan lagi — tapi karena sesuatu yang lebih dalam sedang terjadi, sesuatu yang tidak bisa dihentikan dengan menarik. Ia merasakan cahaya itu masuk ke telapaknya seperti air yang mengalir ke lembah, mengisi ruang yang selama lima belas tahun ia tidak tahu ada di dalam dirinya — ruang kosong yang selama ini ia kira adalah dirinya sendiri.
 
@@ -99,7 +97,7 @@ Di telapak tangannya, menyala emas di tengah badai, ada garis-garis yang membent
 
 Jarumnya menunjuk ke bawah.
 
-Old Nahmi sudah tidak bernapas. Tapi Mark-nya — Guildmark yang telah menemani enam puluh tahun pelayaran — tidak ikut mati. Ia menetap di tangan anak kosong yang menyentuhnya di saat-saat terakhir, seperti burung yang hinggap di dahan yang tidak pernah ia pilih.
+Old Nahmi sudah tidak bernapas. Tapi Mark-nya — Guildmark yang telah menemaninya puluhan tahun berlayar — tidak ikut mati. Ia menetap di tangan anak kosong yang menyentuhnya di saat-saat terakhir, seperti burung yang hinggap di dahan yang tidak pernah ia pilih.
 
 Di geladak, badai mereda seolah-olah sesuatu telah selesai. Dan satu per satu, awak the Gullsong menoleh, dan melihat tangan yang menyala itu.
 

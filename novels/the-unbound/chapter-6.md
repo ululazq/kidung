@@ -5,7 +5,7 @@ chapter: 6
 
 The Falls mengajarkan Sorin sesuatu yang tidak pernah diajarkan Highport: bahwa dunia punya tepi, dan bahwa tepi itu tidak kosong.
 
-Ia menghabiskan hari pertamanya dengan berjalan di sepanjang rentang itu — dari dermaga Lightermen ke arah barat, di mana pulau-pulau mulai pecah. Awalnya tidak ada yang berubah: tanah yang sama, batu yang sama, angin yang sama. Lalu, tanpa peringatan, daratan berhenti. Bukan seperti pantai yang bertemu laut — pantai itu lembut, bertahap, memberi tahu. Ini seperti sesuatu yang dipotong: tanah yang berakhir tiba-tiba, dan di bawahnya, tidak ada apa-apa selain langit yang terbuka dan jauh di bawah, awan-awan yang bergerak seperti air yang tidak pernah tenang.
+Ia menghabiskan sisa hari pertamanya di the Falls dengan berjalan di sepanjang rentang itu — dari dermaga Lightermen ke arah barat, di mana pulau-pulau mulai pecah. Awalnya tidak ada yang berubah: tanah yang sama, batu yang sama, angin yang sama. Lalu, tanpa peringatan, daratan berhenti. Bukan seperti pantai yang bertemu laut — pantai itu lembut, bertahap, memberi tahu. Ini seperti sesuatu yang dipotong: tanah yang berakhir tiba-tiba, dan di bawahnya, tidak ada apa-apa selain langit yang terbuka dan jauh di bawah, awan-awan yang bergerak seperti air yang tidak pernah tenang.
 
 Sorin berdiri di tepi itu dan menatap ke bawah untuk pertama kalinya.
 

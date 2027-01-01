@@ -15,15 +15,14 @@ The Compass bergetar di telapaknya. Ke bawah. Selalu ke bawah.
 
 Mereka membawanya melewati gerbang — bukan gerbang yang ia bayangkan, tapi gerbang yang lebih aneh: jaring-jaring cahaya yang membentang di mulut poros, diikat oleh penjaga yang berdiri berjaga dalam lingkaran, tangan mereka menyala dengan Mark yang sama berulang-ulang. Sorin memperhatikan mereka. Ia tidak bisa membaca Mark — belum — tapi ia bisa merasakannya: intensi yang diulang-ulang, malam demi malam, sampai menjadi bagian dari tubuh mereka. Jaring itu bukan alat. Jaring itu adalah mereka.
 
-"Jangan melihat terlalu lama," kata salah satu penjaga, tanpa menoleh. "Atau kau akan mulai merasa seperti bagian dari jaring itu."
 
 Sorin mengalihkan pandangan. Tapi kata-kata itu menempel: *atau kau akan mulai merasa seperti bagian dari jaring itu.* Ia memikirkannya sambil mereka membawanya menaiki tangga spiral — naik, bukan turun — melewati deretan pintu kayu, melewati ruangan-ruangan yang penuh suara, sampai akhirnya mereka berhenti di depan sebuah pintu yang tidak berbeda dari yang lain.
 
-Sel itu kecil, tapi tidak kejam. Ada kasur, ada jendela, ada ember air. Tidak ada jeruji — pintunya kayu tebal dengan kunci dari luar. Sorin duduk di kasur, menatap jendela, dan melihat hal yang membuatnya tidak bisa bernapas.
+Sel itu kecil, tapi tidak kejam. Ada kasur, ada jendela, ada ember air. Buntalannya — kotak kayu, surat, dan koinnya — tidak ada; penjaga menyitanya saat ia ditarik naik dari jaring. Kain air garamnya masih ada di saku jubah, dan ia mengikatkannya kembali ke telapak kirinya sebelum duduk. Tidak ada jeruji — pintunya kayu tebal dengan kunci dari luar. Sorin duduk di kasur, menatap jendela, dan melihat hal yang membuatnya tidak bisa bernapas.
 
 Poros itu.
 
-Dari jendela selnya, ia bisa melihat poros Sunpillar — tidak seluruhnya, tapi cukup: lubang gelap yang turun ke bawah, dinding batu yang dipenuhi lampu, dan di dasar, jauh sekali, titik-titik cahaya yang bergerak seperti kunang-kunang. Orang-orang. Orang-orang yang hidup di dalam poros — di Heartland, di bawah.
+Dari jendela selnya, ia bisa melihat poros Sunpillar — tidak seluruhnya, tapi cukup: lubang gelap yang turun ke bawah, dinding batu yang dipenuhi lampu, dan jauh di bawah, titik-titik cahaya yang bergerak seperti kunang-kunang di dinding poros. Bukan dasarnya — dasar itu masih jauh di bawah cahaya-cahaya itu.
 
 The Compass di telapaknya menyala pelan. Jarumnya miring ke bawah, ke arah poros, ke arah cahaya-cahaya itu. Ke arah bawah.
 
@@ -41,19 +40,17 @@ Malam pertama di sel, pintunya terbuka tanpa ketukan.
 
 Sorin sudah tidak bisa menghitung berapa kali pintu-pintu dalam hidupnya terbuka tanpa ketukan: pintu panti, pintu kabin kapal, pintu sel di menara Navigators' Guild. Orang-orang selalu masuk tanpa meminta izin — seolah-olah ia bukan siapa-siapa, seolah-olah ruangnya bukan miliknya. Ia sudah belajar untuk tidak terkejut. Tapi malam ini, ketika pintu itu terbuka, ia terkejut — karena orang yang masuk bukan penjaga, bukan jaksa, bukan orang yang ingin bertanya.
 
-Seorang lelaki tua masuk — bukan penjaga, bukan jaksa.
-
 Seorang lelaki tua masuk — bukan penjaga, bukan jaksa. Lelaki dengan jubah Lightermen yang usang, wajah yang diukir oleh lebih banyak musim daripada yang bisa dihitung, dan mata yang tenang seperti air yang sudah tidak punya alasan untuk bergegas. Ia membawa dua gelas dan sebiji kendi, dan ia duduk di lantai sel seperti orang yang sudah melakukannya ribuan kali.
 
 "Kau anak yang mengambil cahaya," kata lelaki itu. Bukan pertanyaan.
 
 Sorin tidak menjawab.
 
-Lelaki itu mengisi dua gelas, mendorong satu ke arah Sorin. "Nama aku Jaga. Bukan nama asli — tidak ada yang pakai nama asli di Aerie. Aku yang menjaga lantai ini. Aku mendengar mereka membicarakanmu." Ia menyesap gelasnya. "Mereka bilang kau Unbound. Mereka bilang kau memegang Guildmark. Mereka bilang kau melepaskan stormlock." Ia menatap Sorin. "Dari tiga hal itu, satu yang membuat mereka tidak bisa tidur. Bukan yang kau kira."
+Lelaki itu mengisi dua gelas, mendorong satu ke arah Sorin. "Nama aku Jaga. Bukan nama asli — tidak ada yang pakai nama asli di Aerie. Aku yang menjaga lantai ini. Aku mendengar mereka membicarakanmu." Ia menyesap gelasnya. "Mereka bilang kau Unbound. Mereka bilang kau memegang Guildmark. Mereka bilang kau melepaskan Stormlock." Ia menatap Sorin. "Dari tiga hal itu, satu yang membuat mereka tidak bisa tidur. Bukan yang kau kira."
 
 "Stormlock?"
 
-"Bukan. Stormlock bisa dijelaskan — trik, kebetulan, Mark yang aneh. Yang membuat mereka tidak bisa tidur adalah yang pertama: Unbound." Jaga menyesap gelasnya lagi. "Unbound itu langka, nak. Satu atau dua per generasi di seluruh dunia. Kebanyakan mati muda — tubuh mereka bocor resonance, atau mereka diburu, atau mereka dijual ke orang yang ingin membedah mereka. Tapi kau... kau tidak mati. Kau memegang Mark. Kau melepaskan stormlock. Kau membuat hal-hal yang mustahil terlihat biasa."
+"Bukan. Stormlock bisa dijelaskan — trik, kebetulan, Mark yang aneh. Yang membuat mereka tidak bisa tidur adalah yang pertama: Unbound." Jaga menyesap gelasnya lagi. "Unbound itu langka, nak. Satu atau dua per generasi di seluruh dunia. Kebanyakan mati muda — tubuh mereka bocor resonance, atau mereka diburu, atau mereka dijual ke orang yang ingin membedah mereka. Tapi kau... kau tidak mati. Kau memegang Mark. Kau melepaskan Stormlock. Kau membuat hal-hal yang mustahil terlihat biasa."
 
 Sorin menatap gelasnya. "Aku tidak melakukan apa-apa. Ia yang melakukannya." Ia mengangguk ke arah tangannya, yang tersembunyi di balik kain.
 
@@ -61,7 +58,7 @@ Sorin menatap gelasnya. "Aku tidak melakukan apa-apa. Ia yang melakukannya." Ia 
 
 Sorin mengerutkan dahi. "Milik siapa?"
 
-"Aku." Jaga menatapnya dengan mata yang tidak berkedip. "Navigators' Guild, yang ingin membedahmu. Windwrights, yang ingin mempelajarmu. Cloudminers, yang ingin mempekerjakanmu. Dan ada yang lain — yang tidak datang ke pengadilan, tapi yang sudah lama menunggumu." Ia berdiri, mengambil kendi. "Besok, mereka akan bertanya siapa yang berhak atasmu. Kau harus punya jawaban sebelum mereka bertanya."
+"Dengarkan." Jaga menatapnya dengan mata yang tidak berkedip. "Navigators' Guild, yang ingin membedahmu. Windwrights, yang ingin mempelajarmu. Cloudminers, yang ingin mempekerjakanmu. Dan ada yang lain — yang tidak datang ke pengadilan, tapi yang sudah lama menunggumu." Ia berdiri, mengambil kendi. "Besok, mereka akan bertanya siapa yang berhak atasmu. Kau harus punya jawaban sebelum mereka bertanya."
 
 "Siapa yang berhak atasku?" Sorin menatapnya. "Tidak ada. Aku bukan milik siapa pun."
 
@@ -75,7 +72,7 @@ Ia keluar, menutup pintu, dan Sorin duduk di sel itu sendirian, menatap poros da
 
 *Kau harus punya jawaban sebelum mereka bertanya.*
 
-Ia menatap poros itu. Cahaya-cahaya di dasar bergerak pelan, seperti kunang-kunang. Di bawah. Di bawah sana, ada orang yang sudah lama menunggumu.
+Ia menatap poros itu. Cahaya-cahaya jauh di bawah bergerak pelan, seperti kunang-kunang. Di bawah sana, kata Jaga, ada orang yang sudah lama menunggumu.
 
 Sorin tidak tahu siapa mereka. Ia tidak tahu kenapa mereka menunggu. Tapi untuk pertama kalinya, ia merasakan sesuatu yang tidak bisa ia jelaskan: bukan takut, bukan penasaran. Semacam kepastian.
 
@@ -101,4 +98,4 @@ Besok, pengadilan. Besok, jawaban. Tapi malam ini, di sel kecil di kota poros, d
 
 Di telapaknya, the Compass menyala pelan.
 
-Dan di suatu tempat di bawah, di dasar poros, sesuatu yang sangat tua membuka matanya.
+Dan jauh di bawah, ia merasa sesuatu yang sangat tua seolah membuka matanya.

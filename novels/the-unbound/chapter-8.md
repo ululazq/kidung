@@ -3,7 +3,7 @@ title: "Bab 8: The Name That Was Erased"
 chapter: 8
 ---
 
-Berita dari Highport sampai ke the Falls tiga hari kemudian, dan berita itu membawa nama Tove.
+Berita dari Highport sampai ke the Falls tiga hari kemudian, dan berita itu membawa nama Tove. Tiga hari itu Sorin habiskan berpindah-pindah di antara rumah Lightermen dan pulau-pulau kecil di tepi, tidak berani menetap, tidak tahu harus pergi ke mana.
 
 Sorin mendengarnya dari seorang Lighterman yang baru turun dari kapal — lelaki kurus dengan wajah yang tidak pernah melihat matahari, yang duduk di dekat api unggun dan berbicara dengan suara yang dibuat rendah supaya tidak ada yang mendengar. "Windwright muda," katanya. "Ditahan Council. Dituduh menyembunyikan barang curian — anak kosong yang mengambil cahaya, katanya. Mereka menggantung pengumuman di semua dermaga."
 
@@ -71,9 +71,7 @@ Malam itu, ia duduk di tepi the Falls sampai bintang-bintang keluar, dan ia memb
 
 Ia tidak tahu apakah itu janji atau doa. Tapi ia mengucapkannya dalam hati, berulang-ulang, sampai kata-kata itu terasa seperti simpul yang terikat kuat — simpul yang tidak akan lepas, tidak peduli seberapa jauh ia turun.
 
-*Kalau kau turun, kau jadi pertanyaan.*
-
-Ia mengangkat batu dari lelaki pucat itu — batu dengan Mark pertama yang mati — dan menatapnya. Ia tidak tahu apa artinya. Ia tidak tahu kenapa lelaki itu memberikannya. Tapi ia tahu satu hal: lelaki itu tahu namanya. Lelaki itu tahu siapa dia — atau setidaknya, siapa yang ia bisa menjadi. Dan itu lebih dari yang bisa dikatakan siapa pun di Highport.
+*Jangan mati di the Falls,* kata Tove dulu. Sekarang Tove yang ditahan, dan Sorin tidak tahu cara menepati kata-kata itu tanpa kembali — atau cara kembali tanpa mati.
 
 Ia mengemas barang-barangnya — sedikit: jubah Lightermen, koin tembaga, kotak kayu dengan kompas tua, surat dari the Silent Choir. Ia tidak punya banyak. Ia tidak pernah punya banyak. Tapi untuk pertama kalinya, ia membawa sesuatu yang lebih berat dari barang: sebuah pertanyaan.
 
@@ -83,7 +81,7 @@ Ia berjalan ke arah barat sepanjang malam, menyusuri tepi the Falls, melewati pu
 
 Ia berjalan sendirian, dan untuk pertama kalinya dalam hidupnya, ia tidak keberatan sendirian. Di Highport, kesendirian adalah hukuman — tanda bahwa kau tidak punya siapa-siapa, bahwa kau kosong. Di sini, di tepi dunia, kesendirian terasa berbeda: seperti ruang, seperti kebebasan, seperti sesuatu yang bisa ia isi dengan langkahnya sendiri.
 
-Ia memikirkan Tove — Tove di sel, Tove yang ditahan karena dia. Ia memikirkan kata-kata lelaki tua itu — *mereka yang menunggumu tidak akan menunggu lagi*. Ia memikirkan surat dari the Silent Choir — *tur unlah, mereka yang menghapus namamu masih menunggumu*. Dan ia memikirkan the Compass — Mark yang menunjuk ke bawah, yang tidak pernah berbohong, yang telah membawanya sejauh ini.
+Ia memikirkan Tove — Tove di sel, Tove yang ditahan karena dia. Ia memikirkan kata-kata lelaki tua itu — *mereka yang menunggumu tidak akan menunggu lagi*. Ia memikirkan surat dari the Silent Choir — *Turunlah. Mereka yang menghapus namamu masih menunggumu*. Dan ia memikirkan the Compass — Mark yang menunjuk ke bawah, yang tidak pernah berbohong, yang telah membawanya sejauh ini.
 
 Ia tidak tahu apa yang menunggunya di bawah. Ia tidak tahu apakah ia akan menemukan jawaban, atau hanya pertanyaan yang lebih dalam. Tapi ia tahu satu hal: ia tidak bisa kembali. Tidak ke Highport, tidak ke the Falls, tidak ke tempat-tempat di mana ia adalah anak kosong yang diam dan patuh. Satu-satunya arah yang tersisa adalah ke bawah.
 

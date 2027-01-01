@@ -11,7 +11,7 @@ Sorin berjalan melewati pasar malam Aerie — kios-kios yang menggantung di dind
 
 Ia sudah terbiasa dengan tatapan itu — tiga tahun di Highport mengajarinya bahwa tatapan adalah bahasa yang paling sering dipakai orang untuk berbicara tentangmu. Tapi tatapan di Aerie berbeda. Di Highport, orang menatap anak kosong dengan ejekan yang disembunyikan atau kasihan yang dipamerkan. Di sini, mereka menatapnya seperti ia adalah sesuatu yang berbahaya — sesuatu yang bisa meledak, sesuatu yang lebih baik dijauhi.
 
-*Anak yang mengambil cahaya.* Itulah julukannya sekarang. Ia mendengar bisikan-bisikan itu di sela-sela kios: "Itu dia." "Yang memegang Mark navigator." "Yang dilepaskan stormlock-nya." Julukan itu tidak lebih hangat dari "anak kosong" — hanya lebih berat, seperti jubah yang terbuat dari kata-kata.
+*Anak yang mengambil cahaya.* Itulah julukannya sekarang. Ia mendengar bisikan-bisikan itu di sela-sela kios: "Itu dia." "Yang memegang Mark navigator." "Yang dilepaskan Stormlock-nya." Julukan itu tidak lebih hangat dari "anak kosong" — hanya lebih berat, seperti jubah yang terbuat dari kata-kata.
 
 Ia berhenti di dekat tepi — di mana lantai kayu berakhir dan poros terbuka, gelap, turun ke bawah. Ia berdiri di sana, menatap ke dalam lubang, dan untuk sesaat ia membayangkan dirinya melompat lagi — tidak untuk mati, tapi untuk jatuh, untuk turun, untuk akhirnya sampai di bawah.
 
@@ -19,7 +19,7 @@ Ia berhenti di dekat tepi — di mana lantai kayu berakhir dan poros terbuka, ge
 
 Suara itu tenang — lebih tenang dari yang seharusnya, seperti orang yang sudah lama tidak terkejut oleh apa pun. Sorin berbalik.
 
-Seorang lelaki tua berdiri beberapa langkah darinya — di tempat yang seharusnya tidak bisa dijangkau tanpa penjaga menyadarinya. Jubah pucat, lusuh, seperti orang yang sudah berjalan jauh. Wajahnya tenang, diukir oleh waktu yang lebih banyak daripada yang bisa dihitung, dan matanya — Sorin melihatnya dan merasakan sesuatu yang aneh, sesuatu yang tidak bisa ia jelaskan.
+Seorang lelaki tua berdiri beberapa langkah darinya — di tempat yang seharusnya tidak bisa dijangkau tanpa penjaga menyadarinya. Dua pengawalnya entah kenapa berhenti beberapa langkah di belakang, menatap ke arah lain, seperti tidak melihat lelaki itu sama sekali. Jubah pucat, lusuh, seperti orang yang sudah berjalan jauh. Wajahnya tenang, diukir oleh waktu yang lebih banyak daripada yang bisa dihitung, dan matanya — Sorin melihatnya dan merasakan sesuatu yang aneh, sesuatu yang tidak bisa ia jelaskan.
 
 Mata itu tidak terikat.
 
@@ -39,7 +39,7 @@ Sorin merasakan sesuatu bergerak di dadanya. "Aku tidak punya rumah."
 
 Sorin menatap benda itu. Sebuah kerikil — tidak, bukan kerikil. Batu tua, abu-abu, dengan satu garis yang terukir di permukaannya: garis Mark. Mark yang sudah mati — tidak menyala, tidak bergerak, hanya garis yang terukir di batu seperti sisa dari sesuatu yang sudah lama pergi.
 
-"Mark pertama," ulang Sorin. "Mark yang tidak terikat pada discipline mana pun." Ia menatap lelaki itu. "Kenapa aku butuh ini? Aku sudah punya the Compass."
+Sorin menatap lelaki itu. "Kenapa aku butuh ini? Aku sudah punya the Compass."
 
 "The Compass adalah Mark yang menetap — Mark yang memilihmu karena kau kosong. Ia milikmu sekarang, tapi ia bukan milikmu sejak awal." Lelaki itu menatap batu itu. "Ini berbeda. Ini Mark yang ditulis sebelum dunia terbagi — sebelum ada Bloodline, sebelum ada Craft, sebelum ada Vow. Ini adalah pengingat, anak: bahwa ada cara memegang kekuatan yang lebih tua dari ketiga jalur itu. Dan kalau kau benar-benar akan turun — ke tempat di mana Marks orang terikat tidur, ke tempat di mana resonance padam — kau akan butuh sesuatu yang lebih tua dari semua itu."
 
@@ -47,7 +47,7 @@ Sorin menggenggam batu itu. Dingin. Tua. Tapi di dalam dinginnya, ada sesuatu ya
 
 "Apa ini?" tanya Sorin.
 
-"Puing," kata lelaki itu. "Dari the First Reach. Dari gunung yang dirobek the Sundering. Mark yang terukir di atasnya — itu Mark pertama, nak. Mark yang ditulis sebelum dunia terbagi. Mark yang tidak terikat pada discipline mana pun." Ia menatap Sorin. "Sesuatu yang kau butuhkan, kalau kau benar-benar akan turun."
+"Puing," kata lelaki itu. "Dari the First Reach. Dari gunung yang dirobek the Sundering. Mark yang terukir di atasnya — itu Mark pertama, nak. Mark yang ditulis sebelum dunia terbagi. Mark yang tidak terikat pada Discipline mana pun." Ia menatap Sorin. "Sesuatu yang kau butuhkan, kalau kau benar-benar akan turun."
 
 Sorin menatap batu itu. Ia bisa merasakan sesuatu dari batu itu — tidak seperti the Compass, yang hangat dan hidup. Ini berbeda. Dingin. Tua. Seperti menyentuh sesuatu yang sudah menunggu lebih lama daripada yang bisa dibayangkan.
 

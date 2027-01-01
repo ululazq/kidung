@@ -5,13 +5,13 @@ chapter: 11
 
 Pengadilan Guilds' Council diadakan di aula yang menggantung di atas poros.
 
-Mereka membawanya melewati koridor-koridor yang dipenuhi orang — Lightermen, penjaga, pedagang, orang-orang yang datang dari seluruh Aerie untuk melihat anak kosong yang mengambil cahaya. Bisikan-bisikan mengikuti mereka seperti ekor: "Itu dia." "Yang Mark-nya menetap." "Katanya ia melepaskan stormlock." Sorin berjalan di antara mereka, tangan diikat di belakang punggung, dan ia mencoba untuk tidak mendengar. Ia gagal.
+Mereka membawanya melewati koridor-koridor yang dipenuhi orang — Lightermen, penjaga, pedagang, orang-orang yang datang dari seluruh Aerie untuk melihat anak kosong yang mengambil cahaya. Bisikan-bisikan mengikuti mereka seperti ekor: "Itu dia." "Yang Mark-nya menetap." "Katanya ia melepaskan Stormlock." Sorin berjalan di antara mereka, tangan diikat di belakang punggung, dan ia mencoba untuk tidak mendengar. Ia gagal.
 
 Di pintu aula, penjaga melepaskan ikatannya — bukan karena sopan, tapi karena "terdakwa harus bebas berbicara". Sorin menggosok pergelangannya, dan untuk sesaat, ia merasakan the Compass bergetar di telapaknya, seperti sedang memberi tahu: *kau tidak sendiri.*
 
 Bukan aula yang megah — Aerie of the Sun tidak punya ruang untuk kemegahan, semuanya dibangun di sekitar lubang. Aula itu adalah platform kayu bundar yang menggantung di dinding poros, dengan jendela-jendela besar yang terbuka ke kegelapan, dan di tengahnya, sebuah meja panjang tempat tujuh orang duduk. Tujuh anggota Guilds' Council. Tujuh wajah yang menatapnya seperti ia adalah sesuatu yang perlu dihitung.
 
-Sorin berdiri di tengah aula, tangan diikat di belakang punggung, the Compass tersembunyi di balik kain air garam. Ia tidak tahu harus berdiri di mana, jadi ia berdiri di tempat penjaga meninggalkannya, dan ia menatap tujuh wajah itu satu per satu, mencari sesuatu yang bisa ia pegang.
+Sorin berdiri di tengah aula, the Compass tersembunyi di balik kain air garam. Ia tidak tahu harus berdiri di mana, jadi ia berdiri di tempat penjaga meninggalkannya, dan ia menatap tujuh wajah itu satu per satu, mencari sesuatu yang bisa ia pegang.
 
 Ia menemukannya di ujung meja: Master Voss. Kepala Navigators' Guild. Wajah yang sama dengan yang ia lihat di geladak the Gullsong — mata ilmuwan, tenang, menghitung. Voss menatapnya tanpa ekspresi, seperti sedang memeriksa spesimen yang sudah ia miliki.
 
@@ -23,7 +23,7 @@ Beberapa anggota Council mengerutkan dahi. Ketua itu tidak. "Kau memegang Mark m
 
 "Aku tidak mencuri." Sorin menatap ketua itu. "Mark itu datang sendiri. Ia memilihku. Kalau Mark bisa memilih, berarti ia bukan barang — dan kalau ia bukan barang, ia tidak bisa dicuri."
 
-Keheningan. Sorin bisa merasakan tujuh pasang mata menghitung ulang sesuatu. Ia tidak tahu apakah ia baru saja memenangkan argumen atau memperdalam lubangnya sendiri — tapi ia tidak bisa berdiri diam sementara mereka menyebutnya pencuri. Ia sudah tiga tahun menjadi kosong. Ia tidak akan menjadi pencuri juga.
+Keheningan. Sorin bisa merasakan tujuh pasang mata menghitung ulang sesuatu. Ia tidak tahu apakah ia baru saja memenangkan argumen atau memperdalam lubangnya sendiri — tapi ia tidak bisa berdiri diam sementara mereka menyebutnya pencuri. Seumur hidupnya ia disebut kosong. Ia tidak akan menjadi pencuri juga.
 
 "Duduklah," kata ketua itu, tapi tidak ada kursi, jadi Sorin tetap berdiri. "Kau bicara seperti orang yang sudah belajar berdebat."
 
@@ -88,6 +88,8 @@ Marren turun. Sebelum meninggalkan aula, ia berhenti di samping Sorin, dan berbi
 Ia pergi. Sorin berdiri di tengah aula, dan untuk pertama kalinya sejak badai itu, ia merasakan sesuatu yang hangat di dadanya — bukan marah, bukan takut. Sesuatu yang menyerupai harapan.
 
 ---
+
+Sorin mencari satu wajah lagi di balkon — Tove — dan tidak menemukannya. Ketua Council mengikuti tatapannya dan berkata datar bahwa tahanan Windwright itu masih di Highport dan tidak dihadirkan. Sorin menelan marahnya. Tove ditahan karena dia, dan bahkan untuk membelanya pun ia tidak boleh datang.
 
 Saksi kedua datang tanpa pengumuman.
 

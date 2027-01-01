@@ -9,13 +9,13 @@ Putusan itu datang pagi-pagi, dan putusan itu lebih halus dari yang ia kira.
 
 Sorin berdiri di tengah aula, dan ia merasakan kata-kata itu masuk pelan, seperti air yang merembes ke celah. *Diamanatkan. Dipelajari. Dibina.* Kata-kata yang indah untuk sangkar. Dan di ujungnya: *Tove akan dibebaskan.*
 
-Mereka tahu. Mereka tahu apa yang ia rasakan tentang Tove — atau setidaknya, mereka tahu cara menghitung. Tove adalah harganya. Tove adalah imbalannya. Dan kalau Sorin menolak, Tove tetap di tahanan.
+Mereka tahu. Mereka tahu apa yang ia rasakan tentang Tove — atau setidaknya, mereka tahu cara menghitung. Tove adalah harganya. Tove adalah imbalannya. Dan kalau Sorin menolak, Tove tetap di tahanan — padahal ia tidak pernah menyetujui apa pun; kata "kerja sama" itu mereka tulis sendiri.
 
 Ia menatap Master Voss. Master itu duduk di ujung meja, tenang, dan di matanya — Sorin bisa melihatnya — ada kemenangan yang tidak diucapkan.
 
 "Saya ingin melihat Tove," kata Sorin.
 
-Ketua itu mengangguk. "Tove sedang dalam perjalanan dari Highport. Ia akan tiba besok pagi — dan kau akan melihatnya, di gerbang, sebelum ia kembali ke guildnya."
+Ketua itu mengangguk. "Tove sudah dalam perjalanan dari Highport dengan kapal cepat penegak sejak kemarin. Ia akan tiba besok pagi — dan kau akan melihatnya, di gerbang, sebelum ia kembali ke guildnya."
 
 Sorin mengerti. Besok pagi, di gerbang, Tove akan dibebaskan — dan Sorin akan melihatnya pergi, dan kemudian Sorin akan menjadi milik Navigators' Guild, spesimen dalam sangkar yang halus, selamanya.
 
@@ -29,7 +29,7 @@ Sorin menutup matanya. Dan ketika ia membukanya, ia tahu apa yang harus ia lakuk
 
 ---
 
-Tove tiba pagi-pagi, seperti yang dijanjikan.
+Keesokan paginya, Tove tiba seperti yang dijanjikan.
 
 Sorin melihatnya dari jauh — di gerbang Aerie, di bawah jaring-jaring cahaya yang menjaga mulut poros. Tove berjalan keluar, jubah windwrightnya kusut, wajahnya pucat tapi matanya masih terang — mata yang sama yang pertama kali melihatnya di menara Navigators' Guild dan berkata, "Kau Sorin?" tanpa takut.
 
@@ -81,7 +81,7 @@ Sorin menutup matanya. Lalu ia membukanya, dan ia tahu apa yang harus ia lakukan
 
 Malam itu, Sorin menunggu sampai kota poros tidur.
 
-Ia duduk di selnya, menunggu lampu-lampu padam satu per satu, menunggu suara langkah penjaga menjadi jarang, menunggu saat ketika Aerie bernapas paling pelan. Ia sudah menyiapkan semuanya: jubah Lightermen, kotak kayu dengan kompas tua, surat dari the Silent Choir, dan batu tua dengan Mark pertama yang mati. Tidak banyak. Tidak pernah banyak.
+Ia duduk di selnya, menunggu lampu-lampu padam satu per satu, menunggu suara langkah penjaga menjadi jarang, menunggu saat ketika Aerie bernapas paling pelan. Ia sudah menyiapkan semuanya: jubah Lightermen, kotak kayu dengan kompas tua, surat dari the Silent Choir, tali simpul pemberian Tove, dan batu tua dengan Mark pertama yang mati. Tidak banyak. Tidak pernah banyak.
 
 Ia memeriksa setiap barang seperti memeriksa simpul: kompas tua — aman, tidak bergetar; surat — terlipat, tersimpan di balik jubah; batu — dingin, tenang, menunggu. Lalu ia membuka kain air garam dari tangannya dan menatap the Compass — emas, terang, tenang — dan untuk sesaat ia merasa seperti sedang menatap teman lamanya.
 
@@ -103,13 +103,13 @@ Ia naik ke atap sel, ke lorong sempit di antara dinding dan langit-langit, dan m
 
 Aerie of the Sun, dari dalam dindingnya, adalah labirin: lorong-lorong sempit, tangga-tangga yang tidak menuju ke mana-mana, ruang-ruang kosong tempat udara berputar. Sorin merangkak, berjalan, merangkak lagi, dan ia tidak tersesat — karena the Compass tidak pernah berbohong, dan the Compass menunjuk ke bawah, dan ke bawah adalah satu-satunya arah yang ia butuhkan.
 
-Ia mencapai gerbang poros menjelang subuh — dan untuk sesaat, ia berhenti, menatap jaring-jaring cahaya yang membentang di mulut poros. Jaring yang menangkapnya kemarin. Jaring yang tidak pernah gagal. Jaring yang, menurut Tove, punya titik putus.
+Ia mencapai gerbang poros menjelang subuh — dan untuk sesaat, ia berhenti, menatap jaring-jaring cahaya yang membentang di mulut poros. Jaring yang menangkapnya saat ia tiba di Aerie. Jaring yang tidak pernah gagal. Jaring yang, menurut Tove, punya titik putus.
 
 Ia ingat kata-kata Tove di gerbang, sebelum kapal itu berangkat: *Kau tahu cara melepaskan simpul, Sorin. Aku mengajarmu.* Dan ia ingat kata-kata yang lebih tua, dari loteng layar di Highport: *Simpul intensi hanya lepas oleh intensi yang lebih tenang.*
 
 Ia menarik napas. Masuk. Keluar. Dan ia mulai bergerak.
 
-Gerbang itu tidak seperti yang ia bayangkan. Bukan pintu — bukan tembok. Jaring-jaring cahaya yang membentang di mulut poros, diikat oleh penjaga yang berdiri dalam lingkaran, tangan mereka menyala dengan Mark yang sama berulang-ulang. Jaring yang tidak terlihat, yang menangkap apa pun yang jatuh, yang tidak pernah gagal.
+Gerbang itu tidak seperti yang ia bayangkan. Bukan pintu — bukan tembok. Jaring-jaring cahaya yang membentang di mulut poros, yang setiap malam diperbarui penjaga dalam lingkaran dengan Mark yang sama berulang-ulang. Malam ini lingkaran itu sudah bubar; hanya dua penjaga tersisa, jauh di sisi seberang, dan jaring itu berdenyut sendiri di antara mereka. Jaring yang tidak terlihat, yang menangkap apa pun yang jatuh, yang tidak pernah gagal.
 
 Sorin berdiri di kegelapan, menatap jaring itu, dan ia mengingat kata-kata Tove: *Intensi punya titik putus, sama seperti tali. Kau hanya perlu menemukannya.*
 

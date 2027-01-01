@@ -23,7 +23,7 @@ Marren menatapnya lama. "Nahmi memberikannya padamu."
 
 "Kecuali apa?"
 
-Marren tidak menjawab. Ia berdiri, berjalan ke jendela, menatap dermaga yang semakin dekat. "Aku akan melaporkan Nahmi gugur dalam badai. Itu yang seharusnya kulaporkan."
+Marren tidak menjawab. Ia berdiri, berjalan ke jendela, menatap dermaga yang semakin dekat. "Aku sudah mengirim isyarat ke Council kemarin," kata Marren. "Melaporkan Nahmi gugur dalam badai — dan tanganmu. Itu yang seharusnya kulaporkan, kata hukum. Bukan kata hatiku."
 
 "Dan saya?"
 
@@ -57,7 +57,7 @@ Cahaya itu menyala di telapaknya, dan untuk sesaat, semua orang di geladak berhe
 
 Ia mengulurkan tangan — dan Sorin mundur selangkah, menutup tangannya.
 
-Voss tersenyum. Senyum itu tidak sampai ke matanya. "Kau pikir kau bisa memilih, nak? Di Highport, hal-hal seperti ini tidak pernah jadi pilihan." Ia menoleh ke orang-orangnya. "Bawa dia. Dan bawa kompas Nahmi — kompas yang asli, yang di kabin. Aku ingin tahu kenapa jarumnya tidak pernah menunjuk ke utara selama dua tahun terakhir."
+Voss tersenyum. Senyum itu tidak sampai ke matanya. "Kau pikir kau bisa memilih, nak? Di Highport, hal-hal seperti ini tidak pernah jadi pilihan." Ia menoleh ke orang-orangnya. "Bawa dia. Dan bawa kompas Nahmi — kompas yang asli, yang sudah dibawa turun dari haluan ke kabin. Aku ingin tahu kenapa jarumnya tidak pernah menunjuk ke utara selama dua tahun terakhir."
 
 Sorin melihat Marren. Kapten itu tidak menatapnya — kapten itu menatap lantai, dan Sorin mengerti. Ini bukan urusan kapal kecil. Ini urusan yang lebih besar dari the Gullsong, lebih besar dari Highport, lebih besar dari apa pun yang pernah ia pahami.
 
@@ -71,13 +71,13 @@ The Compass. Itulah yang mereka sebut — Mark Nahmi, Guildmark navigator yang m
 
 Ia menghabiskan malam itu dengan berjalan mondar-mandir di kamar — tiga langkah ke jendela, tiga langkah ke pintu, tiga langkah ke jendela — seperti orang yang sedang mengukur kandangnya sendiri. Di luar, Highport menyala di bawah bintang-bintang: ribuan lampu, ribuan kehidupan, ribuan orang yang besok pagi akan bangun dan mendengar kabar tentang anak kosong yang mencuri cahaya. Ia membayangkan mereka — para penjual, para rigger, para Lightermen — berbicara tentangnya di pasar, dan ia membayangkan wajah mereka: heran, takut, iri. Tidak ada yang akan membelanya. Tidak ada yang membela orang kosong di Highport.
 
-Kecuali, mungkin, satu orang. Sorin tidak tahu kenapa wajah Tove yang muncul di benaknya — anak windwright yang tidak pernah ia ajak bicara, yang tidak pernah ia perhatikan. Mungkin karena mata itu. Mata yang terlalu terang, yang melihat sesuatu yang tidak dilihat orang lain. Sorin menggoyangkan kepala. Orang kosong tidak punya teman. Itu bagian dari menjadi kosong.
+Kecuali, mungkin, satu orang. Sorin tidak tahu kenapa wajah Tove yang muncul di benaknya — anak windwright yang hanya pernah ia lihat dari jauh di dermaga, yang tidak pernah ia ajak bicara. Mungkin karena mata itu. Mata yang terlalu terang, yang melihat sesuatu yang tidak dilihat orang lain. Sorin menggoyangkan kepala. Orang kosong tidak punya teman. Itu bagian dari menjadi kosong.
 
 Ia mencoba memadamkannya. Ia mencoba menutupinya, menyembunyikannya, melupakannya. Tidak ada yang berhasil. Cahaya itu tinggal, berkedip pelan, dan setiap kali ia menatapnya, jarumnya miring ke bawah — ke lantai, ke bawah menara, ke bawah laut awan, ke tempat yang tidak bisa ia lihat.
 
 "Bukan utara, nak. Ke bawah."
 
-Kata-kata Nahmi. Orang tua itu tahu. Kompasnya sendiri sudah menunjuk ke bawah selama dua tahun — Marren bilang begitu, dan Voss juga bilang begitu. Nahmi tahu kompasnya salah arah, dan ia tetap berlayar, dan ia tidak pernah bilang ke siapa pun.
+Kata-kata Nahmi. Orang tua itu tahu. Kompasnya sendiri sudah menunjuk ke bawah selama dua tahun — Voss sendiri yang bilang begitu. Nahmi tahu kompasnya salah arah, dan ia tetap berlayar, dan ia tidak pernah bilang ke siapa pun.
 
 Kenapa?
 
@@ -89,7 +89,7 @@ Ia hanya tahu bahwa ia tidak bisa berhenti menatapnya.
 
 ---
 
-Pada pagi kedua, pintu kamarnya terbuka tanpa ketukan, dan seorang anak laki-laki berdiri di ambang — rambut kusut, jubah windwright yang kebesaran, dan mata yang menyala karena sesuatu yang bukan Marks.
+Pada pagi berikutnya, pintu kamarnya terbuka tanpa ketukan, dan seorang anak laki-laki berdiri di ambang — rambut kusut, jubah windwright yang kebesaran, dan mata yang menyala karena sesuatu yang bukan Marks.
 
 Sorin duduk tegak di lantai. Ia sudah bangun sejak sebelum fajar — ia tidak bisa tidur, dan ia sudah menghabiskan dua jam terakhir dengan menatap cahaya di telapaknya, mencoba memahami bentuknya. Kompas itu, sekarang ia melihatnya dekat, bukan sekadar gambar: garis-garisnya bergerak, mengalir pelan di bawah kulitnya seperti air di dasar sungai, dan di tengahnya, jarum tipis yang selalu miring ke bawah.
 
