@@ -2,6 +2,7 @@
 title: "Bab 5: Kota Tanpa Bunyi"
 chapter: 5
 ---
+
 Ketika kereta memasuki Mavren pada pagi hari keempat, bunyi roda lenyap di tengah derit.
 
 Vael masih melihat besi bergesek dengan rel. Serpih karat melompat dari roda. Namun gerbong meluncur dalam sunyi yang begitu utuh hingga tarikan napasnya sendiri hilang. Air kanal di bawah jalur tetap bergetar, lingkaran-lingkaran kecil bertabrakan di antara tiang rumah.
@@ -134,7 +135,7 @@ Vael menjatuhkan diri ke bawah roda. Bunyi tersimpan menghantam air, bukan baja 
 
 Suara kembali sebagai ledakan air.
 
-Nyra berlutut. Darah mengalir dari kedua telinga. Vael berdiri di belakangnya, ujung Jarum Keth menyentuh gurat inti di pangkal leher.
+Nyra berlutut. Darah mengalir dari kedua telinga. Vael berdiri di belakangnya, mencabut Jarum Keth dari rantai pengaman, dan ujungnya menyentuh gurat inti di pangkal leher.
 
 “Takluk,” katanya.
 

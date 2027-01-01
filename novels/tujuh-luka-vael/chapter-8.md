@@ -2,6 +2,7 @@
 title: "Bab 8: Gerbang Tidak Membutuhkan Vael"
 chapter: 8
 ---
+
 Air Rawa Nhal menelan papan sampai sebatas mata kaki. Setiap pijakan mengeluarkan gelembung berbau telur busuk, lalu lumpur hitam menutup kembali tanpa bekas. Di atas papan biasa mereka mengikat lempeng kaca azh hasil Ulmar. Dingin kaca itu merambat melalui sol dan meredam tarikan empat inti dalam dada Vael.
 
 Hari ketujuh gerhana telah memerah langit bahkan sebelum siang. Akar tenggelam membentuk lorong di antara genangan, cukup sempit untuk memaksa Vael berjalan paling depan. Ilyra berada empat langkah di belakang dengan skema Ruang Balik tersimpan dalam tabung kedap air. Toren menutup barisan sambil menghitung setiap percabangan dengan garis kapur pada batang pucat.

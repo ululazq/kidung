@@ -2,9 +2,10 @@
 title: "Bab 3: Tujuh Napas di Batu"
 chapter: 3
 ---
-Tangan pucat keluar dari dinding dan menarik prajurit Legiun ke dalam batu.
 
-Vael hanya sempat menangkap pergelangan prajurit itu. Batu menutup pada bahunya. Jeritannya pecah di lorong Tambang Ulmar, lalu tubuhnya terpental kembali ke lantai ketika tangan di dalam dinding melepaskan.
+Tangan pucat keluar dari dinding dan menarik prajurit Legiun ke arah batu.
+
+Vael hanya sempat menangkap pergelangan prajurit itu. Bahunya menghantam permukaan dinding — tubuh orang lain tidak ikut masuk ke dalam batu. Jeritannya pecah di lorong Tambang Ulmar, lalu tubuhnya terpental kembali ke lantai ketika tangan di dalam dinding melepaskan.
 
 Darah mengalir dari pelipisnya. Ia masih hidup.
 

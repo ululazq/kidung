@@ -2,6 +2,7 @@
 title: "Bab 11: Tulang di Jalan Avar"
 chapter: 11
 ---
+
 Tulang pertama jatuh di depan kereta air dan menancap sedalam lengan. Bentuknya panjang, putih kusam, dengan ujung bergerigi yang masih basah oleh darah Rhex. Kuda-kuda menjerit. Kereta di belakang menabrak roda yang berhenti, merapatkan konvoi sampai atap-atap kain saling menyentuh.
 
 Hari kesepuluh gerhana merah baru melewati pagi. Debu kapur sudah menutup lidah Vael dan menggesek bagian dalam hidungnya. Jalan Avar membentang di antara dinding kota dan tebing pucat setinggi enam rumah. Di kanan, tiga jalur pekerja turun melalui celah batu. Semuanya sempit, tetapi cukup bagi satu kereta setiap kali.

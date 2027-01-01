@@ -2,6 +2,7 @@
 title: "Bab 2: Tujuh Saluran"
 chapter: 2
 ---
+
 Ilyra memasukkan jarum ukur ke kulit di bawah tulang selangka Vael. Ujungnya menyentuh saluran pertama Segel Rantai, dan panas menyambar sampai giginya beradu.
 
 “Jangan menahan napas,” katanya.

@@ -2,6 +2,7 @@
 title: "Bab 6: Nama yang Hilang"
 chapter: 6
 ---
+
 Ilyra meletakkan tujuh benda di atas meja rumah pengatur kanal: lonceng uji, pecahan kaca azh, kapur Toren, bidai perak cadangan, Jarum Keth, kancing mantel Legiun Abu, dan secarik kain biru.
 
 Cahaya pagi hari kelima masuk melalui kisi jendela. Air Mavren telah turun satu jengkal, meninggalkan bau besi dan lumpur pada dinding. Di luar, palu memukul tiang rumah yang retak. Vael mendengar pukulan rendahnya, tetapi paku tipis yang jatuh ke lantai tidak bersuara baginya.

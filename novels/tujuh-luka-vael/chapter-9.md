@@ -2,6 +2,7 @@
 title: "Bab 9: Gerak yang Bukan Milikmu"
 chapter: 9
 ---
+
 Caer Oris mencium mereka lebih dahulu: logam basah dari atap, asap kanal panas, dan batu yang lama menyimpan keringat. Setelah sembilan jam di perahu sempit, Vael turun dengan lutut yang menolak lurus. Lima belas langkah di depannya, Rumah Cermin berdiri di antara dua lorong servis, semua jendelanya ditutup kain gelap untuk gerhana.
 
 Hari kedelapan belum berakhir. Cahaya merah menyusup melalui sela kain dan mengubah debu lantai menjadi garis karat.

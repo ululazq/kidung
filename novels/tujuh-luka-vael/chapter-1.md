@@ -2,6 +2,7 @@
 title: "Bab 1: Api di Kharad"
 chapter: 1
 ---
+
 Gerhana merah baru menggigit tepi matahari ketika Vael Ardan mencium antiseptik Kharad dari balik gerbangnya.
 
 Enam tahun tidak mengubah bau itu. Pahit, tajam, menempel di pangkal lidah. Batu hitam Bastion Kharad masih menyimpan dingin meski senja memerah di atas cekungan. Yang berubah hanya pintu utama: satu daun pintunya terlepas, dan bekas telapak hangus menghitam pada palang besi.

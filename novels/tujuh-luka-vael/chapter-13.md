@@ -2,6 +2,7 @@
 title: "Bab 13: Enam Pylon Padam"
 chapter: 13
 ---
+
 Batu di depan wajah Vael terasa lebih dingin daripada udara terowongan. Ia menempelkan telapak pada pintu servis Gerbang Vhar, memejamkan mata, lalu mengaktifkan Lintas Batu.
 
 Rasa lenyap dari kulitnya lebih dahulu. Sesudah itu datang tekanan: batu masuk ke lengan, bahu, rahang, tanpa merobeknya. Ia melangkah ke dalam pintu seorang diri. Kel dahulu sanggup bertahan tujuh tarikan napas. Vael menghitung yang pertama ketika tumitnya meninggalkan lantai luar.

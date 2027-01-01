@@ -2,6 +2,7 @@
 title: "Bab 7: Berat Sebuah Langkah"
 chapter: 7
 ---
+
 Angin dini hari di Ngarai Serev menggigit dari sela mantel ketika Vael menuruni jalur terakhir menuju jembatan. Empat belas jam berkuda dari Mavren telah menelan sisa Hari 5 dan membawa mereka melewati pergantian hari, membuat paha serta pinggangnya kaku. Di belakang, Ilyra menjaga tabung tahan air berisi arsip Enn dan salinan peta Ruang Balik. Toren memegang tali kekang dengan telapak terbalut akibat menghentikan Vael mengejar agen Majelis.
 
 Tiga inti di bawah Segel Rantai menambah rasa lain: panas yang mencari luka, dingin mati pada dua jari kiri, dan kekosongan tempat nada tinggi—termasuk suara Enn—seharusnya berada.

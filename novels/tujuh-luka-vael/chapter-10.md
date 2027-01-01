@@ -2,6 +2,7 @@
 title: "Bab 10: Kota yang Memilih Keluar"
 chapter: 10
 ---
+
 Lonceng istana membunyikan larangan keluar ketika antrean warga sudah memenuhi tiga jembatan kanal. Dari balkon ruang sidang, Vael melihat mantel kelabu Legiun Abu membelah kerumunan menjadi lajur sempit. Uap panas naik di antara atap-atap batu. Bau logam basah melekat pada langit-langit mulutnya, bercampur rasa darah dari gusi yang pecah sejak inti kelima masuk.
 
 Pedangnya terbaring di meja panjang, masih di dalam sarung. Tangannya tidak ingat cara menariknya tanpa membuka sisi tubuh. Ilyra berdiri di dekat panel pipa pesan, dua jari kirinya yang berbida menyentuh katup kuningan. Toren menghitung pintu: pintu balkon, lorong utara, lorong penjaga. Tiga.

@@ -2,6 +2,7 @@
 title: "Bab 14: Senjata Ketujuh"
 chapter: 14
 ---
+
 "Berlutut," kata Sarvek.
 
 Inti Titik Berat sedang aktif ketika suaranya mencapai Vael. Perintah masuk bersama denyut di dada, tanpa pikiran atau bujukan. Lutut kirinya tertekuk. Tubuhnya jatuh, pedang memukul lantai, dan beban yang baru ia tambahkan pada roda pengendali lepas.

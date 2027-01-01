@@ -2,6 +2,7 @@
 title: "Bab 15: Tujuh Luka Vael"
 chapter: 15
 ---
+
 Tujuh alur menyala di bawah tubuh Vael. Cahaya dari kisi pembalik masuk melalui Segel Rantai dan menemukan tiap inti seperti air menemukan retak batu.
 
 Ia menahan jerit dengan gigi terkatup. Di hadapannya, Gerbang Vhar membesar satu ruas lagi. Celah merah itu kini cukup lebar untuk menelan orang. Udara, debu, dan darah Sarvek mengalir ke arahnya. Di atas kota, menara-menara yang telah padam memuntahkan arus terakhir kembali ke sumber.
@@ -230,7 +231,7 @@ Tiga bulan kemudian, Vael berdiri di ruang sidang sipil dengan dua jari kiri ter
 
 Nama Enn dibacakan pertama. Sesudahnya menyusul nama semua subjek Kharad dari arsip yang dibuka penuh. Sebagian dijawab keluarga. Sebagian hanya dijawab petugas catatan. Tidak satu pun kembali menjadi nomor.
 
-Cael menunggu sidang terpisah di bawah penjagaan sipil. Majelis Veyr telah dibubarkan; gudang, meja operasi, dan sisa inti di luar Gerbang dimusnahkan di hadapan saksi publik. Ilyra memimpin pembongkaran dengan daftar terbuka, bukan kunci rahasia. Sena telah menyerahkan komando darurat dan kembali memakai tanda letnan.
+Cael menunggu sidang terpisah di bawah penjagaan sipil. Majelis Veyr telah dibubarkan; gudang dan meja operasi dimusnahkan di hadapan saksi publik; fragmen mati tanpa denyut dihancurkan sebagai batu biasa di hadapan saksi yang sama. Ilyra memimpin pembongkaran dengan daftar terbuka, bukan kunci rahasia. Sena telah menyerahkan komando darurat dan kembali memakai tanda letnan.
 
 Ketika nama Vael dipanggil, ia berjalan ke meja kesaksian. Setiap langkah menggesek tulang pinggul yang terlalu padat.
 

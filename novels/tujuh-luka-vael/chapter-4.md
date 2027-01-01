@@ -2,6 +2,7 @@
 title: "Bab 4: Rancangan untuk Memusnahkan"
 chapter: 4
 ---
+
 Roda kereta menghantam sambungan rel setiap empat detak, lalu terseret panjang ketika jalur menurun dari Tambang Ulmar. Vael duduk membelakangi dinding gerbong, kedua kaki mengunci peti kaca azh yang berhasil mereka rebut. Dua jarinya masih tak mengenali dingin logam pada gagang pedang. Di balik sarung lengan kiri, gurat kedua Segel Rantai berdenyut lambat.
 
 Ilyra membentangkan lembar terakhir di atas peti. Debu tambang menempel pada tinta dan membuat garis-garis saluran tampak seperti retak batu.
@@ -42,7 +43,7 @@ Ilyra menahan tangannya. “Jangan rusak urutan garis.”
 
 Nama itu menekan bagian belakang lidahnya: Talis Ruun. Kel Drave. Enn. Ia masih ingat kalimat Enn, utuh dan datar—Catat namaku—tetapi bayangan wajahnya selalu datang tanpa urutan. Mata lebih dahulu, lalu tinta biru pada ibu jari, lalu lantai eksekusi. Vael melepaskan kertas.
 
-“Buka arsip Kharad,” kata Ilyra. “Semua perintah, catatan operasi, daftar subjek. Bukan hanya halaman yang kauanggap berguna.”
+“Buka arsip Kharad,” kata Ilyra. “Semua perintah, catatan operasi, daftar subjek. Bukan hanya halaman yang kau anggap berguna.”
 
 “Setelah Gerbang berhenti.”
 

@@ -2,6 +2,7 @@
 title: "Bab 12: Perintah yang Diserahkan"
 chapter: 12
 ---
+
 Jarum Keth ketujuh tergeletak di atas kain operasi meski Vael hanya membawa enam inti. Panjangnya sejari, hitam di pangkal, dengan alur pengunci yang akan mengembang ketika menembus jaringan. Cahaya lampu membuat ujungnya berkilat di ruang bawah kanal yang lembap.
 
 Malam hari kesepuluh menekan Caer Oris dari atas. Gerhana mengubah air di pipa menjadi merah kusam. Setiap beberapa saat, denyut Menara Nadi merambat melalui meja dan membuat keenam gurat Segel Rantai Vael menyala. Rahangnya yang baru berubah tak dapat menutup rapat. Tonjolan tulang di bahu kirinya sudah merobek dua lapis kain.

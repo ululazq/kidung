@@ -278,3 +278,10 @@ Aturan: semua penekanan di atas dibayar dalam paling banyak sepuluh bab. Tidak a
 6. Evakuasi menyelamatkan mayoritas warga sebelum puncak; warga yang belum berubah tidak mendadak menjadi Veyr.
 7. Vael mengakui kejahatan dan pembebasannya secara terbuka. Ia tidak menjadi raja, penjaga Gerbang, pemimpin senjata, atau martir yang dibebaskan dari tanggung jawab.
 8. Cerita tamat tanpa ancaman inti tersembunyi, suara Sarvek, gerbang lain, atau cliffhanger sekuel.
+## Keputusan audit 2027-01-02
+
+- **Rumah Cermin** (Caer Oris, bab 9) adalah tempat kanon: aula cermin tertutup kain gerhana dengan pintu azh timur dan tangga akses kanal bawah.
+- **Pasokan Jarum Keth**: jarum yang dipakai Ilyra/Vael berasal dari gudang Majelis yang dituntut Vael pada bab 2 dan tiba sebelum keberangkatan ke Ulmar; jumlahnya terbatas dan dicatat Ilyra, bukan tak hingga.
+- **Lintas Batu dan pijakan lawan** (bab 7): Vael tidak membawa makhluk hidup lain menembus batu; ia melintasi lempeng pijakan Orven sehingga batu sesaat tidak padat bagi dirinya dan pijakan itu hilang di bawah kaki Orven. Tubuh orang lain tetap tidak ikut masuk (ditegaskan pada adegan Kel, bab 3).
+- **Cermin Gerak**: rangkaian tersimpan hanya dapat *dijalankan* sekali sebagai salinan persis; gerak biasa Meyr di luar rangkaian itu adalah keterampilan tubuhnya sendiri yang sudah terlatih meniru, bukan pemakaian ulang rangkaian tersimpan.
+- **Titah Nadi pada inti sendiri** (bab 15): perintah "Terbuka" diarahkan Vael kepada enam inti lain di dalam tubuhnya sendiri sebagai pembawa inti, bukan kepada manusia biasa; itu pemakaian terakhir dan intinya ikut pecah pada denyut yang sama.
