@@ -45,7 +45,7 @@ Aroma ibunya. Bukan muatan yang digadaikan. Pemberi muatan.
 
 Di belakangnya, satu lapisan terakhir — yang tidak berbunga, tidak berbau, tapi bisa dirasakan seperti suhu: dua ribu sembilan ratus dua puluh hari yang tidak pernah terjadi, menumpuk di dalam benda ini seperti air yang menunggu tanggulnya jebol.
 
-Melati menarik napas lebih dalam, dan lapisan berikutnya terbuka — dan ia berhenti, karena di dalamnya ia menemukan sesuatu yang tidak pernah ia duga akan ia temukan di barang mana pun: dirinya sendiri. Bukan ingatan tentang wajah. Bukan bau dapur. Dirinya sendiri — anak umur sembilan tahun, berdiri di meja kayu ini, hujan menetes dari rambutnya, menulis namanya dengan M terbalik, menyelamatkan dirinya dari ingatan yang terlalu berat untuk dibawa.
+Melati menarik napas lebih dalam, dan lapisan berikutnya terbuka — dan ia berhenti, karena di dalamnya ia menemukan sesuatu yang tidak pernah ia duga akan ia temukan di barang mana pun: dirinya sendiri. Bukan ingatan tentang wajah. Bukan bau dapur. Dirinya sendiri — anak umur sembilan tahun, berdiri di meja taksir itu, hujan menetes dari rambutnya, menulis namanya dengan M terbalik, menyelamatkan dirinya dari ingatan yang terlalu berat untuk dibawa.
 
 Dan di belakang anak itu, satu wajah — bukan yang buram, bukan yang hilang. Wajah yang utuh, yang menatap anak itu dari balik jendela dapur, malam kebakaran itu, dan tersenyum — senyum yang sama dengan yang digambarkan Hario, senyum yang sama dengan yang dipakai salinan itu, senyum yang berarti: *pergilah. Kau tidak perlu menoleh. Aku sudah di sini, di dalam kau, dan aku tidak akan pernah benar-benar pergi.*
 
@@ -119,7 +119,7 @@ Melati mengangkat boneka itu dari meja — ringan, seperti barang yang muatannya
 
 "Terima kasih sudah menunggu," bisiknya. "Untuk siapa kau menunggu — sekarang aku tahu. Untukku."
 
-Di ujung lorong, Bagas menunggu dengan motor menyala. Hario berdiri di sampingnya, dan untuk pertama kalinya dalam empat belas tahun, penaksir yang tidak pernah salah itu menaksir satu hal dengan mata terbuka: Melati, yang berjalan keluar dari Pasar Atom membawa boneka ibunya, di bawah langit yang mulai memucat menuju subuh.
+Di ujung lorong, Bagas menunggu dengan motor menyala. Hario berdiri di sampingnya, dan untuk pertama kalinya dalam empat belas tahun, penaksir yang tidak pernah salah itu menaksir satu hal dengan mata terbuka: Melati, yang berjalan keluar dari Pasar Atom membawa boneka ibunya, di bawah langit yang masih gelap pekat.
 
 Di Pegadaian Bunga, ketika Melati kembali, tiga gelas masih di meja taksir. Dua sudah kosong. Yang ketiga masih penuh — kopi yang dingin, diseduh untuk orang yang tidak pernah datang.
 

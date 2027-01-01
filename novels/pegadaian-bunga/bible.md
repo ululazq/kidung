@@ -269,3 +269,13 @@ Aturan: apa pun yang diberi penekanan tak biasa harus terpakai dalam 10 bab.
 - Surabaya hadir lewat detail kecil: klakson becak, bau gorengan Pasar Atom, air Kalimas, tembok yang mengelupas — bukan lewat nama jalan yang dijelaskan.
 - Jangan pernah menuliskan aturan sistem ke dalam prosa sebagai daftar. Sistem muncul lewat kerja: orang menaksir, orang menebus, orang pergi tanpa tanda terima.
 - Kalimat penutup bab: aksi, keputusan, atau informasi baru. Tidak ada pertanyaan retoris.
+
+
+## Keputusan kanon audit 2 Jan 2027
+
+- Kedua entri di Buku Besar ditulis Hario: entri pertama atas dikte Ibu Retno malam kebakaran, entri kedua dituliskan Hario pagi sesudahnya dan ditandatangani Melati kecil dengan M terbalik. Tulisan tangan Ibu Retno sendiri hanya ada di surat dan di balik foto.
+- Yang digadaikan Bagas adalah luka bakarnya (yang dilihat orang dari wajahnya), bukan wajahnya; ia menggadaikannya umur 16 dan menebusnya empat tahun kemudian dengan tahun-tahun, sehingga Buku Besar mencatat umurnya lebih tua dari umur sebenarnya.
+- Boneka matang sejak ulang tahun Melati ke-22 tetapi tidak laku setahun karena Hario menolak menaksir dan pasal khusus entri menetapkan jatuh tempo malam ulang tahun ke-23; boneka baru dikirim ke meja taksir seminggu sebelum jatuh tempo atas perintah Mbok Sri.
+- Tawaran "bayar dengan tangan" tidak pernah sah: klausul Ibu Retno (bab 10) melindungi tangan penaksir sejak Melati menyentuh boneka sebagai penaksir di bab 1. Mati rasa tangan bab 8–11 adalah bunga penolakan, bukan pengambilan tangan.
+- Hitungan 2.920 hari adalah hitungan toko (8 tahun × 365 hari, dari umur 9 sampai 17); hari kabisat tidak dihitung toko.
+- Ibu Retno adalah penaksir terbaik yang pernah dimiliki toko; Hario adalah penaksir senior yang masih bekerja. Sapaan Hario kepada Ibu Retno adalah "Bu", bukan "Nek".

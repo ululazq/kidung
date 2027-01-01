@@ -43,7 +43,7 @@ Bunga yang ia baca pagi ini bukan di dalam surat. Bunga itu di dalam kotak ini.
 
 Lalu ia mengambil lipatan kertas yang pertama. Ia membukanya — hati-hati, seperti membuka sesuatu yang mungkin hancur jika dibuka terlalu cepat.
 
-Surat itu pendek. Tulisan tangan yang rapi, miring ke kiri — tulisan yang sama dengan entri pertama di Buku Besar, tulisan yang sama dengan kata-kata di balik foto. Tulisan ibunya.
+Surat itu pendek. Tulisan tangan yang rapi, miring ke kiri — tulisan yang sama dengan kata-kata di balik foto. Tulisan ibunya.
 
 Baris pertama: *Kalau kau baca ini, kau sudah bisa membaca bunga.*
 
@@ -77,7 +77,7 @@ Melati menatap pot itu lama. Lalu ia menatap keluar jendela, ke arah Jalan Kemba
 
 Suara sepeda motor masuk dari halaman depan. Bagas menepuk helmnya dua kali dan melambaikan tangan dari balik pagar, dan Melati keluar menemui seorang kurir yang datang lebih pagi dari yang ia duga.
 
-"Bos," kata Bagas. "Mbok Sri titip pesan. Dia bilang: 'Malam pasaran ulang tahunnya tinggal lima hari. Kalau dia sudah menemukan yang dicari, suruh dia pulang. Kalau belum, suruh dia cari lebih cepat.'"
+"Bos," kata Bagas. "Mbok Sri titip pesan. Dia bilang: 'Malam pasaran ulang tahunnya tinggal tiga hari. Kalau dia sudah menemukan yang dicari, suruh dia pulang. Kalau belum, suruh dia cari lebih cepat.'"
 
 "Aku sudah menemukannya." Melati menunjukkan kotak musik itu. "Sekarang aku pulang."
 
@@ -147,7 +147,7 @@ Melati menatap Hario. Lalu ia membuka kotak musik itu, mengambil lipatan kertas 
 
 "Baca," katanya. "Bersama."
 
-Hario mengulurkan tangan, dan untuk pertama kalinya Melati melihat tangan penaksir terbaik di Pegadaian Bunga itu gemetar — sebelum ia menyentuh surat ibunya, empat belas tahun setelah ia menulis kontrak yang membuat surat itu perlu ditulis.
+Hario mengulurkan tangan, dan untuk pertama kalinya Melati melihat tangan penaksir senior di Pegadaian Bunga itu gemetar — sebelum ia menyentuh surat ibunya, empat belas tahun setelah ia menulis kontrak yang membuat surat itu perlu ditulis.
 
 Di luar, di Jalan Kembang Jepun yang mulai sore, Bu Marsini menurunkan terpal kiosnya lebih awal dari biasanya. Melati melihatnya dari balik jendela, dan Bu Marsini mengangguk — anggukan kecil, seperti orang yang ikut menunggu.
 

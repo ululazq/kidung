@@ -21,7 +21,7 @@ Surat itu pendek. Tulisan ibunya, rapi, miring ke kiri, tidak tergesa walau ditu
 
 *Aku tidak tahu apa yang akan kau lakukan keesokan paginya. Aku meninggalkan satu foto untukmu, supaya kau punya sesuatu untuk dibawa kalau kau perlu bertanya. Aku tidak pernah membayangkan kau akan menggadaikan ingatanmu. Itu di luar kontrakku — dan itu artinya hanya kau yang bisa membatalkannya. Aku tidak bisa menebus yang kau gadaikan sendiri.*
 
-*Tapi aku bisa memberitahumu satu hal, karena aku penaksir dan kau penaksir: yang kau gadaikan malam itu bukan untuk dibuang. Anak yang menandatangani kertas itu sedang menyelamatkan diri. Jangan pernah menyesali anak itu.*
+*Tapi aku bisa memberitahumu satu hal, karena aku penaksir dan kau penaksir: yang kau gadaikan itu bukan untuk dibuang. Anak yang menandatangani kertas itu sedang menyelamatkan diri. Jangan pernah menyesali anak itu.*
 
 *Entriku punya satu syarat yang bisa melunasinya. Hario yang menuliskannya. Kalau kau bertanya padanya dengan benar, dia akan memberitahumu.*
 
@@ -37,7 +37,7 @@ Hario tidak bicara. Ia menatap surat itu seperti menatap barang yang ia tulis se
 
 "Kau tidak menolaknya?"
 
-"Aku mencoba. Aku bilang: 'Nek, ini terlalu mahal.' Dia tersenyum — dia tersenyum, Melati — dan dia bilang: 'Anak penaksir tidak akan datang ke sini untuk menggadaikan sesuatu. Dia akan datang untuk menebus. Kau hanya perlu menunggu selama dia butuh.'" Hario menatap surat itu. "Aku menunggu empat belas tahun. Dia benar."
+"Aku mencoba. Aku bilang: 'Bu, ini terlalu mahal.' Dia tersenyum — dia tersenyum, Melati — dan dia bilang: 'Anak penaksir tidak akan datang ke sini untuk menggadaikan sesuatu. Dia akan datang untuk menebus. Kau hanya perlu menunggu selama dia butuh.'" Hario menatap surat itu. "Aku menunggu empat belas tahun. Dia benar."
 
 Mbok Sri mengangkat gelas kopinya, lalu meletakkannya lagi tanpa minum. "Ibumu," katanya, "tidak pernah takut pada toko ini. Yang dia takuti adalah kau belajar takut padanya."
 
@@ -47,7 +47,7 @@ Mbok Sri menatapnya. "Ibumu tidak pernah menimbang barang. Ia mendengarkannya. A
 
 "Kalau begitu aku mewarisi yang salah," kata Melati. "Aku tidak pernah menangis di depan barang."
 
-"Kau belum pernah menaksir barang yang membuatmu ingin menangis." Mbok Sri menatapnya. "Minggu depan, kau akan."
+"Kau belum pernah menaksir barang yang membuatmu ingin menangis." Mbok Sri menatapnya. "Malam pasaran nanti, kau akan."
 
 "Aku tidak takut pada toko ini," kata Melati. "Aku takut pada waktunya. Malam pasaran ulang tahunku — tiga malam lagi."
 

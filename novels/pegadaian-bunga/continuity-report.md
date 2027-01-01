@@ -1,33 +1,32 @@
 # Laporan Kontinuitas: Pegadaian Bunga
 
-Tanggal: 2026-08-10
-Cakupan: bab 1–12 (novel selesai) terhadap `bible.md`, `outline.md`, dan kanon Kidungverse (compendium).
+Audit ulang penuh 12 bab terhadap bible/outline, 2 Jan 2027. Status Complete terverifikasi dari frontmatter README. Laporan lama (2026-08-10) yang mengklaim nol masalah dan "tidak ada perubahan bab" diganti laporan jujur ini; klaim itu tidak bertahan dibaca ulang.
 
-## Ringkasan
+## Temuan utama (sudah diperbaiki di teks)
 
-Dua belas bab diperiksa: nama kanon, sistem pegadaian (menaksir = mencium bunga, matang, laku, bohong, kontrak), rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov ditembakkan; klimaks kontrak (bab 10–11, klausul Ibu Retno + taksiran Melati) konsisten dengan semua aturan yang ditanam bab 1–8. Tidak ada perubahan bab.
+- Bab 9 jam melompat: pukul sembilan lewat → "di tengah malam" salinan muncul → pukul setengah sepuluh. Salinan kini muncul sebelum tengah malam, sesuai aturan pasaran tengah malam.
+- Bab 1 cincin Bu Lastri sudah ditebus dan dibawa pergi, tetapi narasi mengembalikannya ke rak. Klausa itu dihapus.
+- Tulisan tangan entri bertentangan (tulisan perempuan/anak vs Hario menulis keduanya vs surat sama dengan entri pertama). Diselaraskan: kedua entri ditulis Hario, entri pertama atas dikte Ibu Retno, entri kedua ditandatangani Melati kecil; tulisan Ibu Retno hanya di surat dan balik foto. Dicatat di bible.
+- Bagas: "enam belas tahun tidak ada yang menatap" padahal gadai luka hanya empat tahun (umur 16–20); "sesuatu yang ingin kau lihat" seharusnya ingin kusembunyikan. Kanon luka-bukan-wajah dicatat di bible.
+- Hitungan hari: pesan Mbok Sri "lima hari" dari Minggu ke Rabu; "besok malam" Bagas pada Senin padahal pasaran Rabu; Melati mengaku sudah 23 pada Selasa. Semua diluruskan ke timeline Rabu malam ulang tahun.
+- Hario memanggil Ibu Retno "Nek" dua kali; diganti "Bu". "Penaksir terbaik" untuk Hario/Melati diluruskan (terbaik sepanjang masa = Ibu Retno).
+- Bab 10 map tanda terima yang sudah diserahkan ke Melati malam Sabtu tiba-tiba diambil Hario dari gudang; kini Melati mengeluarkannya dari tas. "Dikirim setahun sebelum jatuh tempo" → seminggu. "Kursi penumpang" motor → Hario menyusul dengan motornya sendiri. Hario menatap gelas di toko padahal sudah di pintu Pasar Atom.
+- Bab 11 anak umur sembilan disebut berdiri di meja Pasar Atom (seharusnya meja taksir); langit "memucat menuju subuh" sesaat sesudah tengah malam.
+- Bab 12 tangkai melati yang ditinggalkan di toko muncul lagi di kios; ibu disebut penjual melati berkios di Pasar Atom (seharusnya penaksir Pegadaian Bunga); klien pertama sudah pergi lalu berdiri lagi; asal-usul tangan Mbok Sri disebut "Nek bilang" padahal belum pernah diceritakan — kini ditanyakan dan dijawab di tempat.
+- README: boneka datang seminggu sebelum ulang tahun ke-23, bukan malam ulang tahunnya; dua entri mengapit malam kebakaran, bukan ditulis tangan ibu semalam sebelum meninggal.
 
-## Konsistensi terkonfirmasi
+## Terverifikasi benar
 
-- **Nama kanon**: Melati Kusuma, Mbok Sri, Mas Hario, Bagas, Bu Marsini, Ibu Retno Kusuma, Bu Lastri; Jalan Kembang Jepun, Pegadaian Bunga, Pasar Atom, Rumah lama Retno, godown, Kios Kembang Marsini. Nol drift — "Hario" setelah penyebutan pertama per bab dipegang.
-- **Sistem pegadaian**: menaksir = mencium "bunga" (muatan emosional); leksikon 7 bunga (melati=ingatan bersih, anggrek=cinta tersisa, kenanga=kerinduan, kamboja=perpisahan, sedap malam=hasrat, bunga bangkai=kebohongan, mawar=amarah) — tidak ada bunga baru tanpa masuk tabel; berbunga (barang berubah tiap malam pasaran); matang harus laku atau jadi bohong (memakan ingatan sekitar); salinan menjalani hidup pembeli; penaksir dilarang menaksir barang sendiri (celah yang dipakai Ibu Retno); toko tidak pernah menolak kontrak yang ditulis benar; barang jatuh tempo menghitung harganya sendiri. Nol pelanggaran.
-- **Rantai setup→payoff — semua tuntas**: foto dinding buram (bab 1 → 3 tulisan di balik → 11 pulih → 12 kembali ke bingkai); tulisan "Untuk Melati..." (bab 3 → 11); kotak musik (bab 3 → 5 dibuka: tanda terima + surat); tanda terima entri kedua (bab 3 → 5 di kotak musik); surat Ibu Retno (bab 5 → 6 dibaca utuh); aturan barang jatuh tempo (bab 6 → 9); pertanyaan "untuk siapa kau menunggu" (bab 6 → 11); boneka matang (bab 6 → 9 dipajang); album foto (bab 5 → 11); jendela hangus (bab 5 → 11); kain batik ibu (bab 5 → 12); tanda terima entri pertama (bab 4 → 6, 11); fragmen ingatan pagi itu (bab 4 → 11); bingkai kosong (bab 4 → 12); "toko tidak menolak kontrak benar" (bab 3 → 11); Bu Marsini melihat Ibu Retno (bab 3 → 6, 12); boneka kelopak mata (bab 2 → 11); sidik jari Mbok Sri (bab 1 → 12); Hario menolak menaksir boneka (bab 1 → 10); kamboja naik (bab 1 → 2, 12); cermin laku (bab 2 → 7, 9); umur Bagas 31 (bab 2 → 7, 12); kata terakhir ibu ke boneka (bab 7 → 11); janji Bagas helm (bab 7 → 12); aturan "yang laku tidak pernah pergi" (bab 2 → 11); kotak musik suara ibu (bab 5 → 11).
-- **Siapa tahu apa**: Mbok Sri menyembunyikan entri tentang Melati (sampai bab 8); Hario yang menulis kontrak ibu + menerima gadai anak 9 tahun (bab 4, mundur ke gudang bab 8, klausul penuh bab 10); Bu Marsini melihat Ibu Retno masuk (bab 3, pengakuan penuh bab 12); Bagas pernah melihat wajah di foto. Konsisten.
-- **Timeline**: Rabu (bab 1) → Jumat (bab 2) → Sabtu (bab 3–4) → Minggu (bab 5–6) → Senin (bab 7) → Selasa (bab 8) → Rabu ulang tahun ke-23 (bab 9–11, malam pasaran) → Kamis (bab 12 epilog). Agustus; kebakaran 14 tahun lalu bulan sama. Konsisten.
-- **Panjang bab**: 12/12 dalam band (min 1.810, maks 1.999). Nol H1, nol duplikasi.
+- Klausul kontrak ibu (sentuhan penaksir bab 1 → entri ibu lunas + tangan terlindungi; taksiran muatan yang benar → kedua entri lunas) konsisten bab 8–11; tawaran tangan memang jebakan yang tidak sah, dan itu dinyatakan eksplisit bab 10.
+- Gelas ketiga, foto buram pulih dan kembali ke bingkai, boneka membuka mata/berbicara, mati rasa tangan pulih, Bagas melepas helm, Melati keluar dan membuka kios warisan: semua setup terbayar.
+- Leksikon bunga dipakai konsisten (melati/anggrek/kenanga/kamboja/sedap malam/bunga bangkai).
 
-## Perbaikan yang diterapkan
+## Sisa masalah (diakui, tidak ditambal sepihak)
 
-Tidak ada — bab dan bible sinkron; mekanik "bohong" tidak pernah didemonstrasikan (keputusan sadar bible: "Belum didemonstrasikan") dan tidak menjadi masalah karena novel selesai tanpa membutuhkannya.
-
-## Potensi masalah (untuk penulis, bukan vonis)
-
-1. **"Bohong" tidak pernah didemonstrasikan** — bible mencatatnya; aman karena tidak ada barang matang yang gagal laku di malam pasaran yang dibutuhkan.
-2. **Kontrak yang ditulis ulang** — disebut sebagai bisa, tidak pernah ditunjukkan; bukan celah (aturan penuh bab 10 menutupnya).
-
-## Catatan lintas novel
-
-- **Lupa Corp lintas novel**: klien gudang bab 6 (beli "lupa" grosir), agen menawar Melati bab 12 (ditolak) — konsisten dengan gods-in-jars (asal) dan kidung-tanah-karam (tiket antrean).
-- **Sangha Network**: hanya disebut Bu Marsini bab 3 (perekam kuningan) — pinjaman konsisten.
-- **Nama gema**: Bagas (kurir, novel ini) vs Bagas (protagonis, sang-garuda) — dua Bagas Kidungverse berbeda; dicatat sebagai gema, tidak disatukan.
-- **Tema**: menaksir = membaca pesan, bukan utang — paralel dengan tema kidung-tanah-karam (warisan = percakapan) dan pasar-subuh (melupakan = ikatan).
+- "Bohong" (barang matang tak laku memakan ingatan) dan kontrak ditulis ulang tidak pernah didemonstrasikan; hanya diceritakan Bagas/Mbok Sri. Aman untuk plot, tetapi aturan itu belum pernah terlihat bekerja.
+- Mekanisme cermin bab 2 (pemilik sudah dapat tebusan sejak awal, wajah jalan-jalan, yang kalah penjual) tetap agak kabur dibanding aturan salinan bab 7.
+- Hitungan tebus bab 1 (tiga perempat dipotong satu bulan menjadi dua pertiga) adalah aritmetika toko yang tidak dijelaskan; dibiarkan sebagai kebijaksanaan penaksir.
+- Surat Ibu Retno ditulis sebelum Melati menggadaikan ingatannya, tetapi isinya sudah mengantisipasi gadai itu; dibaca sebagai antisipasi penaksir terbaik, bukan pengetahuan pasti.
+- Istri Bagas disebut sekali (alasan menebus) dan tidak pernah muncul lagi.
+- Bagas melepas helm di depan kios Melati, bukan persis di depan toko seperti janjinya bab 7; dibaca sebagai selesai di hadapan saksinya.
+- Jam buka toko (setelah sembilan malam, tutup tengah malam) vs adegan pagi/siang di toko: teks memberi alasan pintu belakang/kunci, tetapi aksesnya longgar.

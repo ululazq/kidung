@@ -11,7 +11,7 @@ Pagi hari, Pegadaian Bunga adalah toko yang berbeda: jendela yang tadi malam men
 
 Buku Besar sudah terbuka di meja, di halaman paling belakang, seperti disiapkan untuk dibaca. Melati duduk di kursi penaksir, dan untuk pertama kalinya dalam hidupnya ia duduk di kursi itu sebagai orang yang menebus, bukan orang yang menilai.
 
-Dua entri. Tulisan tangan perempuan, rapi, miring ke kiri — entri pertama. Tulisan tangan anak yang baru belajar menulis, hurufnya besar dan tidak rata — entri kedua.
+Dua entri. Tulisan tangan yang rapi, miring ke kiri — entri pertama. Di bawahnya entri kedua, dengan nama pemilik ditulis huruf anak yang besar dan tidak rata.
 
 Melati membaca yang pertama dengan suara pelan, seperti membaca surat yang tidak ditujukan untuknya.
 
@@ -29,13 +29,13 @@ Mbok Sri tidak menjawab. Ia menatap Melati, dan untuk pertama kalinya Melati mel
 
 "Baca yang kedua dulu," kata Mbok Sri.
 
-Melati menunduk. Entri kedua, ditulis oleh tangan anak. Benda yang sama — boneka yang sama, huruf yang lebih besar — dan di bagian yang berbeda, dua baris yang membuat lantai toko itu hilang dari bawah kakinya:
+Melati menunduk. Entri kedua. Benda yang sama — boneka yang sama, huruf yang lebih besar — dan di bagian yang berbeda, dua baris yang membuat lantai toko itu hilang dari bawah kakinya:
 
 *"Jaminan: ingatan. Pemilik: Melati Kusuma."*
 
 Namanya ditulis dengan huruf besar semua, dan huruf M-nya terbalik, seperti anak-anak yang baru belajar menulis nama sendiri. Melati membaca namanya tiga kali. Keempat kalinya ia berhenti bernapas.
 
-"Entri ini," katanya, dan suaranya keluar lebih kecil dari yang ia mau, "ditulis oleh anak umur sembilan tahun."
+"Nama di entri ini," katanya, dan suaranya keluar lebih kecil dari yang ia mau, "ditulis oleh anak umur sembilan tahun."
 
 "Ya."
 
@@ -91,7 +91,7 @@ Mbok Sri tidak menjawab. Tidak perlu.
 
 Melati berdiri. Ia berjalan ke dinding, mengambil foto itu dari bingkainya — pertama kali dalam enam tahun — dan membaliknya. Ujung jarinya menyentuh kertasnya, dan keahliannya menyala tanpa diminta, seperti lampu yang dinyalakan orang lain: bau melati, sangat tua, dan di bawahnya bau yang sudah ia kenal seumur hidupnya karena ia membawanya di kulit — bau rumah. Bukan rumah tempat ia tidur sekarang. Rumah yang dulu.
 
-Di balik foto itu, tulisan tangan yang sama, rapi, miring ke kiri, dengan tinta yang sudah pudar:
+Di balik foto itu, tulisan tangan ibunya, rapi, miring ke kiri, dengan tinta yang sudah pudar:
 
 *Untuk Melati. Semoga kau tidak pernah perlu membaca yang ini. — Retno*
 

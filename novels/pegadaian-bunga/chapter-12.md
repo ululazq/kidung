@@ -35,9 +35,9 @@ Mbok Sri menatap tangkai melati itu. Lalu, untuk kedua kalinya dalam semalam, pe
 
 "Kau sudah membaca bunga lebih baik daripada siapa pun yang pernah kucatat," katanya. "Termasuk ibumu."
 
-"Dan tangan Nek?" Melati menatap jari tanpa sidik jari itu. "Nek bilang tangan Nek pernah digadaikan orang tua Nek, dan Nek menebusnya dengan pekerjaan."
+"Dan tangan Nek?" Melati menatap jari tanpa sidik jari itu. "Kenapa tidak ada sidik jarinya?"
 
-"Empat puluh tahun lalu aku menebusnya, Melati." Mbok Sri menatap tangannya sendiri. "Tapi tebusan itu kubayar dengan pekerjaan — dan pekerjaan itu belum selesai. Bunga kontrakku tidak pernah lunas; ia cuma bertukar bentuk. Tapi kau —" ia menatap Melati. "— kau satu-satunya yang kubukukan lunas tanpa sisa."
+"Tangan ini pernah digadaikan orang tuaku. Empat puluh tahun lalu aku menebusnya, Melati." Mbok Sri menatap tangannya sendiri. "Tapi tebusan itu kubayar dengan pekerjaan — dan pekerjaan itu belum selesai. Bunga kontrakku tidak pernah lunas; ia cuma bertukar bentuk. Tapi kau —" ia menatap Melati. "— kau satu-satunya yang kubukukan lunas tanpa sisa."
 
 Di pintu gudang, Hario berdiri — kemeja digulung, mata terbuka, tanpa rasa malu yang dulu selalu ia simpan. Ia menatap Melati lama, lalu berkata, dengan suara penaksir yang tidak pernah salah:
 
@@ -121,7 +121,7 @@ Perempuan itu mengambil kotak itu, menatapnya lama, lalu menaruhnya di pangkuann
 
 "Tidak usah," kata Melati. "Bawa pulang. Kalau besok kau masih ingin membayar, kau bisa bayar dengan menceritakan arloji itu kepada anakmu."
 
-Sementara perempuan itu berjalan pergi, seorang laki-laki berjas putih lewat di depan kios — orang yang sama dari Pasar Atom, dengan papan klip di tangan. Ia menatap papan nama Melati, lalu menatap Melati, dan untuk sesaat ia berhenti.
+Sebelum perempuan itu sempat pergi, seorang laki-laki berjas putih lewat di depan kios — orang yang sama dari Pasar Atom, dengan papan klip di tangan. Ia menatap papan nama Melati, lalu menatap Melati, dan untuk sesaat ia berhenti.
 
 "Pindah kerja?" tanyanya.
 
@@ -133,7 +133,7 @@ Sementara perempuan itu berjalan pergi, seorang laki-laki berjas putih lewat di 
 
 Laki-laki itu menatapnya lama, lalu mengangguk — anggukan yang tidak bisa ditafsirkan — dan berjalan pergi tanpa menawar, seperti biasa.
 
-Perempuan itu menatapnya, lalu berdiri, dan di ambang kios ia berhenti. "Kau anaknya penjual melati, kan? Yang dulu punya kios di Pasar Atom?"
+Perempuan itu menatapnya, lalu berdiri, dan di ambang kios ia berhenti. "Kau anaknya Retno, kan? Yang dulu menaksir di Pegadaian Bunga?"
 
 "Aku anaknya."
 
@@ -155,7 +155,7 @@ Bekas luka bakar di pipi kanannya, garis yang panjang dan pucat, terlihat jelas 
 
 "Aku ingat."
 
-"Aku selesai." Bagas menaruh helmnya di atas meja kios, di samping tangkai melati yang mulai kering. "Bukan karena lukanya hilang. Karena aku tidak perlu lagi menyembunyikannya untuk merasa utuh."
+"Aku selesai." Bagas menaruh helmnya di atas meja kios, di samping papan nama yang catnya mulai kering. "Bukan karena lukanya hilang. Karena aku tidak perlu lagi menyembunyikannya untuk merasa utuh."
 
 Melati menatap bekas luka itu, lalu menatap Bagas, lalu berkata:
 

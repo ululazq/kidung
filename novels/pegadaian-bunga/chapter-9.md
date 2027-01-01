@@ -21,7 +21,7 @@ Siap.
 
 Boneka itu siap.
 
-Di seberang meja, seorang laki-laki berjas putih berdiri dengan papan klip — orang yang sama yang datang ke toko dua malam lalu, membeli dua krat barang matang. Lupa Corp. Ia menatap boneka itu seperti menatap barang yang sudah lama ia tunggu.
+Di seberang meja, seorang laki-laki berjas putih berdiri dengan papan klip — orang yang sama yang datang ke toko tiga malam lalu, membeli dua krat barang matang. Lupa Corp. Ia menatap boneka itu seperti menatap barang yang sudah lama ia tunggu.
 
 "Barang ini," katanya, "sudah dipesan sejak tiga tahun lalu. Klien kami tidak pernah menawar. Mulai kapan?"
 
@@ -61,7 +61,7 @@ Melati tidak menjawab. Ia menatap boneka itu, dan di dalam dirinya, di tempat ya
 
 ---
 
-Di tengah malam, sebelum laki-laki berjas putih itu sempat menyentuh meja, boneka itu bergerak.
+Belum tengah malam — baru lewat pukul sembilan — tetapi sebelum laki-laki berjas putih itu sempat menyentuh meja, boneka itu bergerak.
 
 Bukan bergerak seperti boneka yang digerakkan. Bergerak seperti sesuatu yang sedang bangun — kelopak matanya terbuka, pelan, satu demi satu, dan dari dalam matanya, bukan kaca yang melihat keluar. Sesuatu yang lain.
 

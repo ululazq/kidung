@@ -59,7 +59,7 @@ Melati menatap gelas itu — kopi yang sudah dingin, permukaannya tenang. "Malam
 
 "Dan ibuku tahu semua ini?"
 
-"Ibumu tahu semua ini." Hario menatapnya. "Ibumu adalah penaksir terbaik yang pernah dimiliki toko ini, Melati. Ia tidak menulis kontrak yang melindungi tanganmu — itu cuma setengahnya. Ia menulis kontrak yang memaksa toko ini untuk mengajakmu bermain dengan aturannya sendiri. Kau pikir kenapa boneka itu dikirim ke meja taksir setahun sebelum jatuh tempo? Supaya kau punya waktu untuk bertanya. Kau pikir kenapa aku menolak menaksirnya selama empat belas tahun? Supaya toko tidak bisa menghitung harganya sebelum kau datang."
+"Ibumu tahu semua ini." Hario menatapnya. "Ibumu adalah penaksir terbaik yang pernah dimiliki toko ini, Melati. Ia tidak menulis kontrak yang melindungi tanganmu — itu cuma setengahnya. Ia menulis kontrak yang memaksa toko ini untuk mengajakmu bermain dengan aturannya sendiri. Kau pikir kenapa boneka itu dikirim ke meja taksir seminggu sebelum jatuh tempo? Supaya kau punya waktu untuk bertanya. Kau pikir kenapa aku menolak menaksirnya selama empat belas tahun? Supaya toko tidak bisa menghitung harganya sebelum kau datang."
 
 "Dan kenapa kau tidak pernah bilang?"
 
@@ -73,13 +73,13 @@ Melati menatapnya lama. "Kalau tangan tidak bisa diambil, dan laku berarti kehil
 
 ---
 
-Hario bangkit, berjalan ke gudang, dan kembali dengan map cokelat yang sudah ia serahkan malam Sabtu — tanda terima entri pertama. Ia membaliknya, dan di balik kertas itu, tersembunyi di lipatan yang selama ini tidak pernah Melati perhatikan, ada sebaris tulisan — tulisan tangan ibunya, kecil, rapi, ditulis di tepi bawah kertas dengan tinta yang hampir pudar:
+Melati mengeluarkan map cokelat dari tasnya — tanda terima entri pertama yang diserahkan Hario malam Sabtu. Hario membaliknya, dan di balik kertas itu, tersembunyi di lipatan yang selama ini tidak pernah Melati perhatikan, ada sebaris tulisan — tulisan tangan ibunya, kecil, rapi, ditulis di tepi bawah kertas dengan tinta yang hampir pudar:
 
 *Bila pemilik entri kedua menaksir benda ini untuk ditebus dan menyebut muatannya dengan benar, kedua entri lunas.*
 
 Melati membaca baris itu tiga kali. "Ibuku menulis ini?"
 
-"Jam sepuluh lewat, malam kebakaran itu." Hario menatapnya. "Aku bilang padanya: 'Nek, aturan toko melarang penaksir menaksir barangnya sendiri. Kalau Melati menaksir boneka ini, taksirannya tidak sah.' Ibumu tersenyum — senyum yang sama dengan yang kau lihat di Pasar Atom tadi malam — dan dia bilang: 'Maka aku tuliskan di kontrakku bahwa taksiran itu sah. Toko tidak pernah menolak kontrak yang ditulis dengan benar.'"
+"Jam sepuluh lewat, malam kebakaran itu." Hario menatapnya. "Aku bilang padanya: 'Bu, aturan toko melarang penaksir menaksir barangnya sendiri. Kalau Melati menaksir boneka ini, taksirannya tidak sah.' Ibumu tersenyum — senyum yang sama dengan yang kau lihat di Pasar Atom tadi malam — dan dia bilang: 'Maka aku tuliskan di kontrakku bahwa taksiran itu sah. Toko tidak pernah menolak kontrak yang ditulis dengan benar.'"
 
 "Jadi cara menebus entri keduaku adalah menaksir boneka itu —"
 
@@ -111,7 +111,7 @@ Melati menatapnya. "Kau benar-benar menunggu."
 
 "Aku bilang aku menunggu di depan pintu sampai tengah malam." Bagas menatap jamnya. "Masih ada empat puluh lima menit. Naik."
 
-Melati naik ke jok belakang, dan Hario duduk di kursi penumpang — pertama kali dalam empat belas tahun penaksir itu menumpang motor, dan ia tidak protes. Di pintu toko, di balik kaca, Mbok Sri menuangkan kopi ke gelas ketiga yang sudah dingin, lalu menuangkannya ke gelas itu lagi — seperti orang yang mengisi ulang harapan.
+Melati naik ke jok belakang, dan Hario menyusul dengan motornya sendiri — pertama kali dalam empat belas tahun penaksir itu keluar toko sebelum tengah malam, dan ia tidak protes. Di pintu toko, di balik kaca, Mbok Sri menuangkan kopi ke gelas ketiga yang sudah dingin, lalu menuangkannya ke gelas itu lagi — seperti orang yang mengisi ulang harapan.
 
 Di sepanjang jalan menuju Pasar Atom, Melati memegang setangkai melati Bu Marsini di saku, dan ia merasakan tangan kanannya — mati rasa itu tidak bertambah, tapi tidak berkurang. Ia menaksir dengan hidungnya, kata Hario. Bau tidak mati rasa.
 
@@ -123,7 +123,7 @@ Di pintu pasar, sebelum masuk, Melati berhenti dan menoleh ke Hario. "Satu hal l
 
 "Kenapa kau menyimpan baris itu selama empat belas tahun tanpa pernah bilang?" Melati menatapnya. "Bukan alasan ibumu. Alasanmu."
 
-Hario menatap gelas kosong di meja taksir. "Karena kalau kau berhasil, Melati, aku harus mengakui bahwa penaksiran terbaik dalam hidupku bukan milikku — melainkan milik perempuan yang datang jam sepuluh malam, menawar dengan wajahnya, dan menang tanpa pernah menangis."
+Hario menatap lorong pasar yang gelap. "Karena kalau kau berhasil, Melati, aku harus mengakui bahwa penaksiran terbaik dalam hidupku bukan milikku — melainkan milik perempuan yang datang jam sepuluh malam, menawar dengan wajahnya, dan menang tanpa pernah menangis."
 
 Melati menatapnya lama. Lalu ia membuka pintu, dan udara malam Pasar Atom masuk — bau gorengan, kertas, dan di bawahnya, melati.
 

@@ -55,7 +55,7 @@ Mbok Sri menulis angka di Buku Besar tanpa membantah, lalu menggeser selembar ke
 
 Mbok Sri menatapnya lama. Lalu tertawa — suara yang jarang keluar, seperti engsel pintu yang kering. "Kau penaksir, Melati. Bukan pengadil. Jangan sampai tertukar."
 
-"Mas Hario yang mengajariku itu." Melati mengembalikan cincin Bu Lastri ke rak sampai ia datang menebusnya, lalu menutup buku catatan kecilnya. "Hari pertamaku di sini, enam tahun lalu, ia menaruh tiga barang di atas meja dan menyuruhku menilai tanpa menyentuh. Yang pertama bau kapur barus. Yang kedua bau sabun. Yang ketiga tidak berbau apa-apa. 'Yang ketiga itu kosong,' kataku. Mas Hario membuka matanya. 'Tidak. Yang ketiga itu yang paling berat. Ia baru saja kehilangan pemiliknya, dan belum tahu.' Aku tidak mengerti saat itu. Sekarang aku mengerti: barang yang baru ditinggal pemiliknya membawa bau kehilangan yang belum sempat menjadi apa-apa."
+"Mas Hario yang mengajariku itu." Melati menutup buku catatan kecilnya. "Hari pertamaku di sini, enam tahun lalu, ia menaruh tiga barang di atas meja dan menyuruhku menilai tanpa menyentuh. Yang pertama bau kapur barus. Yang kedua bau sabun. Yang ketiga tidak berbau apa-apa. 'Yang ketiga itu kosong,' kataku. Mas Hario membuka matanya. 'Tidak. Yang ketiga itu yang paling berat. Ia baru saja kehilangan pemiliknya, dan belum tahu.' Aku tidak mengerti saat itu. Sekarang aku mengerti: barang yang baru ditinggal pemiliknya membawa bau kehilangan yang belum sempat menjadi apa-apa."
 
 "Dan kau tidak pernah salah sesudahnya." Mbok Sri mengangkat gelasnya. "Itu yang membuatku takut, Melati."
 
@@ -73,7 +73,7 @@ Bagas menggaruk tengkuk di balik helmnya — ia tidak pernah melepas helm di dep
 
 Bagas membuka tali rafia dengan gigi. "Orangnya titip pesan," katanya tanpa berhenti mengerat. "Jangan dibuka sebelum pemiliknya datang. Katanya pemiliknya sudah tahu barang ini sampai."
 
-"Pemiliknya tahu? Barang ini baru tiba dua jam lalu."
+"Pemiliknya tahu? Barang ini baru tiba malam ini."
 
 Bagas mengangkat bahu. "Bos, orang yang mengantar barang tidak bertanya."
 

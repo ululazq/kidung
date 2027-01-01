@@ -35,7 +35,7 @@ Mereka berhenti di lampu merah di depan Pasar Turi, dan untuk pertama kalinya Me
 
 "Jadi kau gadaikan wajahmu?"
 
-"Bukan wajahnya, Bos. Yang dilihat orang dari wajahku." Bagas mengetuk helmnya. "Lukanya. Aku gadaikan luka itu supaya tidak ada yang melihatnya lagi — termasuk aku. Toko mengambil lukanya, dan sebagai gantinya aku dapat wajah yang bersih. Enam belas tahun, tidak ada yang menatapku dengan kasihan. Enam belas tahun, aku bisa bercermin."
+"Bukan wajahnya, Bos. Yang dilihat orang dari wajahku." Bagas mengetuk helmnya. "Lukanya. Aku gadaikan luka itu supaya tidak ada yang melihatnya lagi — termasuk aku. Toko mengambil lukanya, dan sebagai gantinya aku dapat wajah yang bersih. Empat tahun, tidak ada yang menatapku dengan kasihan. Empat tahun, aku bisa bercermin."
 
 "Lalu kenapa kau tebus?"
 
@@ -45,7 +45,7 @@ Bagas diam lama. Mereka sudah melewati Pasar Turi, menuju jalan yang lebih sepi,
 
 "Dan sekarang?"
 
-"Sekarang aku pakai helm." Bagas menepuk helmnya. "Lukanya sudah kembali, tapi aku sudah lupa cara memakainya tanpa malu. Aku menebusnya, Bos, tapi aku tidak pernah benar-benar mengambilnya kembali. Itu bedanya kau dan aku: kau menggadaikan sesuatu yang ingin kau lupakan. Aku menggadaikan sesuatu yang ingin kau lihat."
+"Sekarang aku pakai helm." Bagas menepuk helmnya. "Lukanya sudah kembali, tapi aku sudah lupa cara memakainya tanpa malu. Aku menebusnya, Bos, tapi aku tidak pernah benar-benar mengambilnya kembali. Itu bedanya kau dan aku: kau menggadaikan sesuatu yang ingin kau lupakan. Aku menggadaikan sesuatu yang ingin kusembunyikan."
 
 "Kenapa kau tidak pernah melepas helm di depan toko?" tanya Melati.
 
@@ -109,7 +109,7 @@ Melati menatapnya. "Kenapa di depan toko?"
 
 "Karena di situlah aku mulai memakainya." Bagas menyalakan motor. "Kalau aku bisa melepasnya di tempat aku mulai, berarti aku sudah selesai."
 
-Melati naik ke jok belakang. "Besok malam, Bagas. Jangan lupa."
+Melati naik ke jok belakang. "Rabu malam, Bagas. Jangan lupa."
 
 "Aku tidak pernah lupa janji ke orang yang sedang menebus."
 
@@ -149,6 +149,6 @@ Melati menatapnya. Di luar, senja turun di Jalan Kembang Jepun, dan di dalam tok
 
 Besok, pikir Melati, aku akan bertanya pada boneka itu.
 
-Malam itu, sebelum tidur, Melati menuliskan pertanyaan itu di selembar kertas, seperti menulis tanda terima: *Untuk siapa kau menunggu?* Ia meletakkan kertas itu di samping kotak musik, dan untuk pertama kalinya dalam hidupnya, penaksir terbaik di Pegadaian Bunga tidur sebelum tengah malam — karena besok ia harus bangun lebih dulu dari toko itu, dan lebih dulu dari boneka itu, dan lebih dulu dari takdir yang sudah empat belas tahun menunggu.
+Malam itu, sebelum tidur, Melati menuliskan pertanyaan itu di selembar kertas, seperti menulis tanda terima: *Untuk siapa kau menunggu?* Ia meletakkan kertas itu di samping kotak musik, dan untuk pertama kalinya dalam hidupnya, penaksir Pegadaian Bunga itu tidur sebelum tengah malam — karena besok ia harus bangun lebih dulu dari toko itu, dan lebih dulu dari boneka itu, dan lebih dulu dari takdir yang sudah empat belas tahun menunggu.
 
 Dan di rak paling bawah gudang, di bawah kain hitam, boneka itu menunggu — seperti yang sudah ia lakukan selama empat belas tahun — untuk pertanyaan yang tepat.

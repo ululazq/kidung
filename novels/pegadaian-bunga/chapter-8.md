@@ -39,7 +39,7 @@ Dua ribu sembilan ratus dua puluh. Melati mengulang angka itu dalam kepalanya, d
 
 Melati menatap deretan angka itu. Tangannya mencari kebiasaan lamanya — menggosok ujung jari ke ibu jari — dan untuk pertama kalinya, ia menyadari bahwa ia tidak bisa mengingat kapan terakhir kali ia melakukannya tanpa berpikir.
 
-"Dan sekarang?" tanya Melati. "Sekarang aku sudah dua puluh tiga. Bunga itu masih berjalan?"
+"Dan sekarang?" tanya Melati. "Besok aku dua puluh tiga. Bunga itu masih berjalan?"
 
 "Dan sekarang kau menebus." Mbok Sri menutup buku itu. "Bunga yang sudah dipanen tidak bisa dikembalikan, Melati. Yang bisa kau lakukan adalah membayar sisa yang belum terhitung — supaya kontrak selesai sebelum malam pasaran menghitungnya sendiri."
 
