@@ -3,11 +3,11 @@ title: "Bab 6: The Seers"
 chapter: 6
 ---
 
-Pada hari kesebelas, mereka bertemu Iris dan Vox di persimpangan jalan menuju Ruins of the Vael — dan untuk pertama kalinya, Sera bertemu dengan orang-orang yang bisa melihat apa yang tidak bisa dilihat orang lain.
+Pada hari kedua belas, mereka bertemu Iris dan Vox di persimpangan jalan menuju Ruins of the Vael — dan untuk pertama kalinya, Sera bertemu dengan orang-orang yang bisa melihat apa yang tidak bisa dilihat orang lain.
 
 Iris datang lebih dulu. Ia berdiri di tengah jalan, dengan jubah abu-abu yang berkibar tertiup angin, dengan mata yang berubah-ubah — kadang emas, kadang perak, kadang sesuatu di antara keduanya — dan ketika Sera mendekat, Iris menatapnya dengan cara yang membuat Sera merasa bahwa ia sedang dilihat hingga ke dalam lagunya.
 
-"Kau Scepter of the Dawn," kata Iris, tanpa basa-basi. "Kau bangun tiga belas hari yang lalu. Kau mendengar ketukan itu. Dan kau bilang itu bukan alarm."
+"Kau Scepter of the Dawn," kata Iris, tanpa basa-basi. "Kau bangun sebelas hari yang lalu. Kau merasakan ketukan itu. Dan kau bilang itu bukan alarm."
 
 Sera berhenti. "Bagaimana kau tahu?"
 
@@ -15,7 +15,7 @@ Sera berhenti. "Bagaimana kau tahu?"
 
 Ia mengangkat tangannya — dan untuk pertama kalinya, Sera melihat sesuatu yang belum pernah ia lihat pada orang lain: di sekitar tangan Iris, udara bergetar, seperti permukaan air yang baru saja disentuh, seperti sesuatu yang tidak bisa dilihat orang lain sedang bergerak di sana.
 
-"Levelku tidak pernah stabil," kata Iris. "Aku lahir tepat ketika lagu itu selesai — 'anak dari celah', orang-orang memanggilku. Aku tidak bisa diukur. Aku tidak bisa dikunci. Dan karena itu, aku bisa melihat hal-hal yang tidak bisa dilihat orang lain."
+"Levelku tidak pernah stabil," kata Iris. "Aku lahir delapan belas tahun lalu, tepat ketika nada keheningan dinyanyikan dan lagu itu pertama kali selesai — 'anak dari celah', orang-orang memanggilku. Alarm penjaga-pendengar sudah berhenti beberapa tahun sebelum aku lahir, ketika tekanan The Unheard mereda; lagu itu sendiri selesai bertahap sesudahnya, nada demi nada, sampai nada terakhir tiga tahun lalu. Aku tidak bisa diukur. Aku tidak bisa dikunci. Dan karena itu, aku bisa melihat hal-hal yang tidak bisa dilihat orang lain."
 
 "Siapa kau?" tanya Sera.
 
@@ -29,7 +29,7 @@ Vox tidak berjalan seperti orang lain.
 
 Ia bergerak seperti sesuatu yang tidak terbiasa dengan tubuhnya — seperti sesuatu yang telah menjadi suara selama-lamanya dan baru saja belajar menjadi orang. Dan ketika ia berbicara, suaranya berbeda dari semua suara yang pernah didengar Sera: bukan tinggi, bukan rendah, tetapi sesuatu di antara keduanya, sesuatu yang tidak bisa diprediksi, sesuatu yang membuat Sera merasa bahwa ia sedang mendengar lagu yang belum pernah ia dengar sebelumnya.
 
-"Kau bisa mendengar ketukan itu," kata Vox, tanpa basa-basi. "Kau bisa mendengar mereka."
+"Kau bisa merasakan ketukan itu," kata Vox, tanpa basa-basi. "Denyutnya. Langsung."
 
 "Aku bisa," kata Sera. "Kau juga?"
 
@@ -53,13 +53,13 @@ Vox menatap Sera dengan mata yang tidak berkedip.
 
 "Dan sekarang?"
 
-"Dan sekarang," kata Vox, "ada kau. Satu-satunya yang bisa mendengar mereka. Dan kau datang untuk menjawab."
+"Dan sekarang," kata Vox, "ada kau. Satu-satunya yang bisa membawa suara menyeberang kepada mereka. Dan kau datang untuk menjawab."
 
 ---
 
 Mereka berkemah di tepi jalan itu, di bawah bintang-bintang, dan untuk pertama kalinya, Sera bercerita.
 
-Ia bercerita tentang seribu tahun berdiri di Scepter Hall. Tentang mendengarkan setiap Kindling, setiap deeds, setiap level naik. Tentang mendengar alarm itu berbunyi — dan mengetahui bahwa di bawah alarm itu, selalu ada ketukan yang lain. Tentang terbangun ketika lagu itu selesai. Tentang Toren, dan Order of the Final Note, dan segel yang akan mengorbankan saudara-saudaranya.
+Ia bercerita tentang seribu tahun berdiri di Scepter Hall. Tentang mendengarkan setiap Kindling, setiap deeds, setiap level naik. Tentang mendengar alarm itu berbunyi — tekanan The Unheard yang diterjemahkan sistem sebagai peringatan — dan tentang denyut sabar yang selalu ada di baliknya, yang baru terdengar jelas setelah alarm berhenti. Tentang terbangun bertahun-tahun sesudah nada terakhir, ketika ketukan itu menguat. Tentang Toren, dan Order of the Final Note yang ia bentuk di dewan, dan segel yang akan mengorbankan saudara-saudaranya.
 
 Iris mendengarkan dengan mata yang berubah-ubah. Vox mendengarkan dengan cara yang berbeda — dengan cara yang hanya bisa dilakukan oleh nada sumbang, dengan cara yang membuat Sera merasa bahwa ia sedang didengarkan hingga ke dalam lagunya.
 
@@ -101,7 +101,7 @@ Sera berjalan ke arahnya dan duduk di sampingnya.
 
 Vox menatap ke kejauhan lama — lama sekali — dan kemudian ia berkata, pelan:
 
-"Aku bisa merasakannya. Bukan seperti kau — aku tidak bisa mendengar kata-kata mereka. Tetapi aku bisa merasakan iramanya. Dan iramanya —" Ia berhenti. "— iramanya seperti kami."
+"Aku bisa merasakannya. Bukan seperti kau — tidak ada kata yang menyeberang untuk didengar. Tetapi aku bisa merasakan irama tekanannya. Dan iramanya —" Ia berhenti. "— iramanya seperti kami."
 
 "Seperti The Unheard?"
 

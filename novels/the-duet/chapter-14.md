@@ -3,11 +3,11 @@ title: "Bab 14: The Duet"
 chapter: 14
 ---
 
-Pada hari kesembilan belas, di tepi batas terakhir dari segala sesuatu yang pernah ditulis, dunia dan keheningan bernyanyi bersama untuk pertama kalinya.
+Pada hari kedua puluh tiga, di tepi batas terakhir dari segala sesuatu yang pernah ditulis, dunia dan keheningan bernyanyi bersama untuk pertama kalinya.
 
 Sera menyanyikan lagu dunia.
 
-Ia menyanyikan dua belas nada — sembilan nada yang telah ditulis Vael, keheningan yang telah disembunyikan, sumbang yang telah dibuang, dan nada yang baru, nada yang lahir dari pilihan penulis untuk kembali. Ia menyanyikannya ke dalam keheningan itu — ke dalam ribuan pendengar yang telah menunggu selama-lamanya — dan lagu itu melintasi batas yang telah memisahkan yang dinyanyikan dari yang tidak dinyanyikan.
+Ia menyanyikan dua belas nada — sembilan nada yang telah dituliskan Vael dari nyanyian First Singer, keheningan yang telah disembunyikan, sumbang yang telah dibuang, dan nada yang baru, nada yang lahir dari pilihan penulis untuk kembali. Ia menyanyikannya ke dalam keheningan itu — ke dalam ribuan pendengar yang telah menunggu selama-lamanya — dan lagu itu melintasi batas yang telah memisahkan yang dinyanyikan dari yang tidak dinyanyikan.
 
 Dan di dalam keheningan itu, sesuatu berubah.
 
@@ -27,7 +27,7 @@ Untuk bernyanyi — dan untuk didengar.
 
 ---
 
-Di sisi dunia, para pahlawan itu berdiri diam — dan mereka mendengar.
+Di sisi dunia, rombongan itu berdiri diam — dan mereka mendengar.
 
 Mereka tidak bisa mendengar lagu pertama itu dengan cara yang sama dengan Sera. Mereka tidak bisa menyeberang ke sisi lain batas itu. Tetapi mereka bisa mendengar sesuatu yang lain — sesuatu yang belum pernah mereka dengar sebelumnya.
 
@@ -81,31 +81,31 @@ Karena untuk pertama kalinya, ia didengar.
 
 Di sisi dunia, di Heart Garrison, sesuatu terjadi.
 
-Delapan Scepter yang telah meredup — delapan nada yang telah ditarik ke dalam segel itu — mulai bersinar.
+Lima Scepter yang telah meredup — lima nada yang telah ditarik ke dalam tembok segel itu — mulai bersinar lagi. Di samping mereka, tiga Scepter yang belum sempat meredup menjawab dengan dengung nyanyian pelan mereka, yang kini menguat.
 
 Bukan dengan cahaya pengorbanan. Bukan dengan cahaya yang meredup. Tetapi dengan cahaya yang baru — cahaya yang sama dengan cahaya duet itu, cahaya yang sama dengan cahaya lagu yang akhirnya lengkap.
 
-Dan di Scepter Hall, segel itu — segel yang telah dibangun Toren, segel yang telah ditarik dari delapan nada, segel yang akan mengunci batas itu selamanya — mulai retak.
+Dan di Scepter Hall, segel itu — segel yang telah dibangun Toren dari lima nada, yang dijeda sebelum tiga nada berikutnya ditarik, yang akan mengunci batas itu selamanya jika nada kesembilan ikut masuk — mulai retak.
 
 Bukan dengan kekuatan. Bukan dengan serangan. Tetapi dengan cara yang lebih dalam, lebih tua, lebih nyata — dengan cara yang hanya bisa dilakukan oleh lagu yang akhirnya didengar.
 
-Segel itu terbuat dari nada. Dan nada-nada itu — delapan nada yang telah ditarik dari lagu itu, delapan nada yang telah diubah menjadi tembok — mendengar duet itu. Mereka mendengar lagu yang akhirnya lengkap. Mereka mendengar panggilan yang akhirnya dijawab.
+Segel itu terbuat dari nada. Dan nada-nada itu — lima nada yang telah ditarik dari lagu itu dan diubah menjadi tembok — mendengar duet itu melalui lubang nada kesembilan yang tidak pernah tertutup. Mereka mendengar lagu yang akhirnya lengkap. Mereka mendengar panggilan yang akhirnya dijawab.
 
 Dan mereka tidak ingin menjadi tembok lagi.
 
 Mereka ingin bernyanyi.
 
-Segel itu pecah — bukan dengan ledakan, tetapi dengan lagu. Delapan nada keluar dari tembok itu, kembali ke lagu itu, bernyanyi bersama dengan cara yang telah mereka tunggu selama-lamanya. Dan di Scepter Hall, delapan Scepter yang telah meredup — delapan saudara Sera — terbangun.
+Segel itu pecah — bukan dengan ledakan, tetapi dengan lagu, dan tanpa pengorbanan siapa pun. Lima nada keluar dari tembok itu, kembali ke lagu itu, bernyanyi bersama tiga saudara mereka yang tidak pernah meredup. Dan di Scepter Hall, delapan Scepter itu — delapan saudara Sera — terbangun lebih jauh dari sebelumnya: bukan sebagai orang, bukan seperti Sera, melainkan sebagai benda yang bernyanyi, terbangun sebagian, masing-masing dengan nadanya sendiri.
 
-Bukan sebagai benda. Bukan sebagai penjaga. Tetapi sebagai bagian dari lagu itu — bagian yang telah menunggu selama-lamanya untuk bernyanyi.
+Bukan sebagai penjaga yang diam. Tetapi sebagai bagian dari lagu itu — bagian yang telah menunggu selama-lamanya untuk bernyanyi. Hanya Dawn, hanya Sera, yang terbangun penuh.
 
 ---
 
-Di dalam keheningan itu, Sera merasakan mereka — merasakan delapan saudaranya yang kembali, merasakan delapan nada yang bernyanyi bersama, merasakan lagu yang akhirnya lengkap — dan untuk pertama kalinya, ia tidak merasa sendirian.
+Di ambang batas itu, Sera merasakan mereka — merasakan lima saudaranya yang kembali dari tembok, tiga saudaranya yang tidak pernah pergi, delapan nada yang bernyanyi bersama di kejauhan — dan untuk pertama kalinya, ia tidak merasa sendirian.
 
 "Kalian kembali," bisiknya.
 
-"*Kami kembali,*" jawab delapan nada itu — bukan dengan suara, tetapi dengan cara yang hanya bisa dipahami oleh catatan yang telah mendengarkan selama seribu tahun. "*Kami kembali untuk bernyanyi.*"
+Delapan nada itu menjawab bukan dengan kata-kata, melainkan dengan dengung yang selaras — cara yang hanya bisa dipahami oleh catatan yang telah mendengarkan selama seribu tahun. Mereka kembali untuk bernyanyi.
 
 Dan di dalam keheningan itu, di antara lagu dunia dan lagu pertama, di antara dua belas nada dan panggilan yang telah menunggu selama-lamanya, Sera memahami sesuatu yang tidak bisa ia jelaskan dengan kata-kata:
 
@@ -117,9 +117,9 @@ Ia selalu — sejak sebelum dunia ini ada — menjadi satu.
 
 Dan kemudian, di jantung reruntuhan itu, di tempat di mana lagu itu lahir, sesuatu yang lain terbangun.
 
-Sang Penyanyi.
+First Singer.
 
-Sumber lagu itu. Entitas yang telah menyanyikan dunia menjadi ada. Yang telah tidur di bawah reruntuhan itu sejak sebelum Vael menuliskan nada pertama. Yang telah tuli terhadap keheningan sepanjang keberadaannya — yang tidak pernah bisa mendengar nada yang hilang, yang tidak pernah bisa mendengar keheningan yang menjadi ruang bagi semua nada.
+Pendengar pertama lagu itu. Entitas yang telah mendengar lagu pertama dari keheningan dan menyanyikannya ke dunia, jauh sebelum Vael mendengar nyanyiannya dan menuliskannya menjadi sistem. Yang telah tidur di bawah reruntuhan itu sejak sebelum nada pertama sistem dituliskan. Yang telah tuli terhadap keheningan sepanjang keberadaannya — yang tidak pernah bisa mendengar nada yang hilang, yang tidak pernah bisa mendengar keheningan yang menjadi ruang bagi semua nada.
 
 Untuk pertama kalinya, ia mendengar.
 
@@ -129,7 +129,7 @@ Dan di dalam duet itu, untuk pertama kalinya, ia mendengar keheningan.
 
 Bukan keheningan yang kosong. Bukan keheningan yang menakutkan. Tetapi keheningan yang penuh — keheningan yang telah menunggu selama-lamanya, keheningan yang telah menyanyikan lagu pertama sejak sebelum segala sesuatu, keheningan yang akhirnya, untuk pertama kalinya, didengar.
 
-Sang Penyanyi menangis.
+First Singer menangis.
 
 Bukan dengan air mata. Bukan dengan suara. Tetapi dengan cara yang lebih dalam, lebih tua, lebih nyata — dengan cara yang hanya bisa dilakukan oleh entitas yang telah bernyanyi selama-lamanya tanpa pernah mendengar jawaban.
 
@@ -137,9 +137,9 @@ Ia menangis karena untuk pertama kalinya, ia mendengar.
 
 ---
 
-Di tepi batas itu, Sera membuka matanya.
+Di tepi batas itu, nyanyian Sera berakhir — dan duet itu tidak berakhir bersamanya. Gema lagu pertama tetap bernyanyi dari sisi keheningan, menjawab lagu dunia frasa demi frasa, tanpa perlu lagi dibawa menyeberang oleh siapa pun.
 
-Ia kembali berada di reruntuhan itu — di tepi batas itu, dengan tangan di permukaan yang tidak bisa dilihat. Mira memegang lengannya. Wren, Gren, Iris, Vox, Arden, Aria, Rian — semuanya berdiri di sekelilingnya, menatapnya dengan cara yang sama, dengan cara orang-orang yang telah melihat sesuatu yang tidak bisa mereka jelaskan.
+Mira masih memegang tangannya. Wren, Gren, Iris, Vox, Arden, Aria, Rian berdiri di sekeliling mereka dalam gelap yang baru turun.
 
 Dan Toren — Toren berdiri di tepi lingkaran itu, dengan air mata yang mengalir di wajahnya, dan untuk pertama kalinya, Sera melihat sesuatu di matanya yang tidak pernah ia lihat sebelumnya:
 

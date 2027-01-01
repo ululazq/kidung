@@ -3,7 +3,7 @@ title: "Bab 10: The Scribe's Ear"
 chapter: 10
 ---
 
-Pada hari keenam belas, mereka bertemu Aria dan Rian di persimpangan menuju Heart Garrison — dan untuk pertama kalinya, Sera bertemu dengan orang yang pernah menjadi bagian dari lagu itu.
+Pada hari ketujuh belas, mereka bertemu Aria di persimpangan menuju Heart Garrison — dan untuk pertama kalinya, Sera bertemu dengan orang yang pernah menjadi bagian dari lagu itu.
 
 Aria datang dari arah Rimbor. Ia berjalan dengan tenang, dengan jubah yang mengalir seperti tinta, dengan gulungan di tangannya — dan ketika ia melihat Sera, ia berhenti, dan untuk pertama kalinya, ada sesuatu di matanya yang bukan keheranan, bukan ketakutan, tetapi sesuatu yang lebih dalam, sesuatu yang telah tumbuh di dalam dirinya selama bertahun-tahun.
 
@@ -27,7 +27,7 @@ Aria tersenyum — senyum yang tenang, senyum yang telah tumbuh di dalam dirinya
 
 ---
 
-Mereka duduk di tepi jalan itu — Sera, Mira, Wren, Gren, Iris, Vox, Arden, dan Aria — dengan Rian yang berdiri di belakang Aria, diam, memperhatikan dengan mata yang hangat.
+Mereka duduk di tepi jalan itu — Sera, Mira, Wren, Gren, Iris, Vox, Arden, dan Aria. Rian, murid Kiran yang bepergian bersama Aria, sedang menyusul dari arah Heart Garrison; Aria menunggunya di persimpangan ini, dan rombongan Sera tiba lebih dulu.
 
 "Kau datang dari Rimbor," kata Wren. "Kau tahu tentang segel itu?"
 
@@ -41,9 +41,9 @@ Aria menatapnya lama — dan kemudian ia berkata, pelan:
 
 Sera merasakan sesuatu yang hangat di dalam dirinya.
 
-"Kau tahu," katanya, pelan. "Kau satu-satunya — selain aku — yang tahu."
+"Kau juga tahu," katanya, pelan. "Wren tahu dari denyutnya, Gren dari polanya, Iris dari gelombangnya, Vox dari iramanya. Tetapi kau tahu dari dalam lagu itu sendiri."
 
-"Karena aku bagian dari lagu itu," kata Aria. "Aku telah menjadi bagian dari lagu itu — sejak aku bergabung dengannya, sejak aku memilih untuk menjadi bagian dari cerita ini, bukan penguasa cerita ini. Dan karena aku bagian dari lagu itu — aku bisa mendengar apa yang tidak bisa didengar orang lain."
+"Karena aku bagian dari lagu itu," kata Aria. "Aku telah menjadi bagian dari lagu itu — sejak aku bergabung dengannya, sejak aku memilih untuk menjadi bagian dari cerita ini, bukan penguasa cerita ini. Dan karena aku bagian dari lagu itu — aku bisa mendengar apa yang tidak bisa didengar orang lain: bukan hanya bahwa mereka ingin didengar, tetapi bagaimana menjawabnya."
 
 Aria menatap Sera dengan mata yang tenang.
 
@@ -117,29 +117,23 @@ Aria menatap Sera dengan mata yang tenang dan hangat.
 
 ---
 
-Rian datang pada malam itu juga — berjalan dari arah Heart Garrison, dengan kabar yang membuat semua orang bangun.
+Rian tiba pada malam itu juga — berjalan dari arah Heart Garrison, tempat ia mengintai Scepter Hall dari kerumunan di alun-alun, dengan kabar yang membuat semua orang bangun.
 
-"Toren mempercepat upacara," katanya, tanpa basa-basi. "Empat Scepter sudah meredup. Ia tahu kalian datang — dan ia tahu bahwa Sera adalah kunci terakhir. Ia akan menyelesaikan segel itu dalam dua hari."
+"Toren mempercepat upacara," katanya, tanpa basa-basi. "Empat Scepter sudah meredup — dua lagi semalam. Aku mendengar sendiri para anggota Order of the Final Note menyebut Sera kunci terakhir: delapan tahap untuk temboknya, nada kesembilan untuk menyempurnakannya. Mereka tahu kalian datang. Ia berharap kalian tiba ketika tinggal sedikit tahap tersisa."
 
 Tidak ada yang berbicara sejenak.
 
-"Empat Scepter," bisik Sera, dan suaranya pecah. "Empat saudaraku sudah meredup. Dan empat lagi — empat lagi akan menyusul."
+"Empat Scepter," bisik Sera, dan suaranya pecah. "Empat saudaraku sudah meredup. Empat lagi di altar akan menyusul — dan kemudian ia menginginkan aku."
 
-"Aku tahu," kata Rian. "Dan aku tahu sesuatu yang lain."
+"Dan ada hal lain yang kulihat dalam perjalanan pulang," kata Rian. "Desa di tepi jalan, orang-orangnya mengulang gerakan yang sama. Bukan membeku — berputar."
 
-"Apa itu?"
+Ia menatap Sera lama — lama sekali — dan kemudian ia berkata, pelan:
 
-Rian menatapnya lama — lama sekali — dan kemudian ia berkata, pelan:
+"Toren tidak hanya mengunci batas itu. Ia sedang mengunci lagu itu — dari dirinya sendiri. Ia tidak tahu bahwa segel itu akan membuat dunia berputar. Ia pikir ia sedang melindungi lagu itu. Tetapi ia sedang membunuhnya — perlahan, dengan cara yang paling baik."
 
-"Toren tidak hanya mengunci batas itu. Ia sedang mengunci lagu itu — dari dirinya sendiri. Ia tidak tahu bahwa segel itu akan membekukan dunia. Ia pikir ia sedang melindungi lagu itu. Tetapi ia sedang membunuhnya — perlahan, dengan cara yang paling baik."
+"Arden mengatakan hal yang sama," kata Sera.
 
-Sera menatapnya. "Bagaimana kau tahu?"
-
-"Karena aku pernah melihat dunia yang membeku," kata Rian. "Aku pernah melihat lagu yang berputar ke dalam dirinya sendiri. Aku pernah melihat dunia yang sempurna — sempurna, tidak berubah, tidak hidup — dan aku tahu bahwa itu adalah kematian."
-
-Rian menatap Sera lama — dan di matanya, Sera melihat kenangan yang berat.
-
-"Aria dan aku — kami ada di sana ketika lagu itu selesai. Kami ada di sana ketika Vael kembali. Kami ada di sana ketika dunia ini menjadi utuh. Dan kami tidak akan membiarkan dunia ini membeku lagi."
+"Berarti dua saksi," kata Rian. "Aria dan aku ada di sana ketika nada terakhir lahir dan Vael kembali menjadi bagian lagu ini. Kami tidak akan membiarkan dunia ini berputar lagi."
 
 ---
 
@@ -147,11 +141,11 @@ Sera menatap mereka — Aria dan Rian, Scribe dan murid cerita, penulis yang tel
 
 Ia tidak sendirian.
 
-"Kalau begitu," katanya, dan suaranya tidak bergetar, "kita pergi besok pagi. Kita pergi ke Heart Garrison. Kita hentikan segel itu — dan kita jawab ketukan itu."
+"Kalau begitu," katanya, dan suaranya tidak bergetar, "kita lanjut besok pagi. Dua hari lagi kita tiba di Heart Garrison. Kita hentikan segel itu — dan kita jawab ketukan itu."
 
 "Dan bagaimana kita akan menghentikan segel itu?" tanya Gren. "Toren percaya bahwa ia benar. Ia tidak akan mendengarkan."
 
-Sera menatap ke arah Heart Garrison — ke arah empat saudaranya yang sudah meredup, ke arah empat saudaranya yang akan menyusul, ke arah lagu yang sedang dikunci oleh tangan-tangan yang takut.
+Sera menatap ke arah Heart Garrison — ke arah empat saudaranya yang sudah meredup, ke arah empat saudaranya di altar yang akan menyusul, ke arah lagu yang sedang dikunci oleh tangan-tangan yang takut.
 
 "Kita tidak perlu menghentikannya dengan kekuatan," katanya. "Kita perlu menghentikannya dengan kebenaran."
 

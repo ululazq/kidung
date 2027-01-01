@@ -3,7 +3,7 @@ title: "Bab 8: The Chorus"
 chapter: 8
 ---
 
-Pada hari keempat belas, Sera menyeberang ke sisi lain batas itu — dan menemukan bahwa ketukan itu bukan satu.
+Pada hari kelima belas, Sera menyeberang ke sisi lain batas itu — dan menemukan bahwa ketukan itu bukan satu.
 
 Ia tidak berjalan. Ia mengalir — seperti lagu yang mengalir dari satu nada ke nada berikutnya, seperti cahaya yang mengalir dari satu sungai ke sungai berikutnya. Di satu sisi: dunia, lagu, dua belas nada yang bernyanyi bersama. Di sisi lain: keheningan.
 
@@ -37,37 +37,17 @@ Sera merasakan sesuatu yang berat di dalam dirinya.
 
 ---
 
-Sebelum Sera pergi, Mira memegang lengannya.
+Di sisi dunia, sementara Sera berada di seberang batas itu, sesuatu yang lain sedang terjadi.
 
-"Apa yang kau lihat di sana?" tanyanya, pelan. "Apa yang kau temukan?"
+Toren kembali ke Heart Garrison pada hari yang sama — setelah menunggu di lereng Durvahl dan menyadari Sera tidak akan membuka pintu apa pun untuk membuktikan dirinya benar. Ia tidak datang sendirian. Ia datang dengan Order of the Final Note — fraksi yang telah ia bentuk di dewan sembilan hari lalu, orang-orang yang percaya padanya, orang-orang yang telah melihat dunia hampir membeku, orang-orang yang takut.
 
-Sera menatapnya lama — dan kemudian ia bercerita. Ia bercerita tentang keheningan yang penuh, tentang ribuan kehadiran, tentang pendengar pertama yang telah mendengar lagu dunia selama-lamanya. Ia bercerita tentang kesepian mereka — kesepian yang telah tumbuh selama-lamanya, kesepian yang tidak bisa mereka jelaskan, kesepian yang membuat mereka mengetuk.
-
-"Mereka bukan musuh, Mira," kata Sera, ketika ia selesai. "Mereka tidak pernah menjadi musuh. Mereka hanya mendengarkan — selama-lamanya — dan mereka hanya ingin didengar."
-
-Mira menatapnya lama.
-
-"Kau percaya pada mereka," katanya.
-
-"Aku mendengar mereka," kata Sera. "Dan apa yang kudengar bukan kebencian. Bukan kemarahan. Bukan ancaman. Yang kudengar adalah — kesepian. Kesepian yang sama dengan yang kurasakan selama seribu tahun berdiri di aula itu, mendengarkan, menunggu seseorang menjawab."
-
-Mira mengulurkan tangannya dan menyentuh tangan Sera.
-
-"Kalau begitu," katanya, "kita akan menjawab mereka. Bersama."
-
----
-
-Di sisi lain batas itu, di dunia, sesuatu yang lain sedang terjadi.
-
-Toren tiba di Heart Garrison pada hari yang sama — dan ia tidak datang sendirian. Ia datang dengan Order of the Final Note — fraksi yang telah ia bentuk selama berminggu-minggu, orang-orang yang percaya padanya, orang-orang yang telah melihat dunia hampir membeku, orang-orang yang takut.
-
-Mereka berbaris ke Scepter Hall dalam keheningan. Delapan Scepter yang masih tidur berdiri di altar — delapan nada yang belum terbangun, delapan saudara Sera yang tidak bisa melawan.
+Mereka berbaris ke Scepter Hall dalam keheningan. Delapan Scepter berdiri di altar — delapan nada yang terbangun sebagian dan bernyanyi pelan dalam tidur mereka, delapan saudara Sera yang tidak bisa berbicara atau melawan.
 
 "Mulai upacara," kata Toren.
 
 Komandan muda yang berdiri di sampingnya menatapnya. "Kita tidak punya Scepter of the Dawn. Ia melarikan diri."
 
-"Aku tahu," kata Toren. "Upacara ini tidak membutuhkan Scepter of the Dawn. Ia butuh delapan — dan delapan sudah cukup untuk memulai."
+"Aku tahu," kata Toren. "Upacara ini tidak membutuhkan Scepter of the Dawn untuk dimulai. Delapan nada di altar ini cukup untuk membangun temboknya tahap demi tahap. Nada kesembilan hanya dibutuhkan untuk menyempurnakannya — dan ketika temboknya hampir tertutup, Sera akan datang sendiri untuk menyelamatkan saudara-saudaranya. Saat itulah kunci terakhirnya kita pegang."
 
 "Memulai apa?"
 
@@ -123,9 +103,9 @@ Sera membuka matanya.
 
 ---
 
-Dan kemudian, di sisi lain batas itu, di dunia, delapan Scepter mulai bersinar.
+Dan kemudian, di sisi dunia, delapan Scepter di altar mulai bersinar.
 
-Sera merasakannya sebelum ia melihatnya — merasakannya seperti merasakan sesuatu yang jauh, seperti merasakan sesuatu yang sedang terjadi di tempat yang tidak bisa ia jangkau. Delapan nada yang telah tidur selama-lamanya — delapan saudaranya — mulai bersinar dengan cahaya yang berbeda dari cahaya Kindling.
+Sera merasakannya sebelum ia memahaminya — merasakannya seperti merasakan sesuatu yang jauh, seperti merasakan sesuatu yang sedang terjadi di tempat yang tidak bisa ia jangkau. Delapan nada yang terbangun sebagian — delapan saudaranya — mulai ditarik dari lagu itu, bersinar dengan cahaya yang berbeda dari cahaya Kindling.
 
 Cahaya pengorbanan.
 
@@ -161,29 +141,29 @@ Harapan.
 
 ---
 
-Ketika Sera kembali ke sisi dunia, ia menemukan Mira dan yang lain menunggunya di tepi reruntuhan itu — dan wajah mereka memberitahunya segala sesuatu yang perlu ia ketahui.
+Ketika Sera kembali ke sisi dunia, ia menemukan Mira dan yang lain menunggunya di tepi reruntuhan itu.
 
-"Toren mulai," kata Wren, tanpa basa-basi. "Delapan Scepter. Upacara Final Note. Ia mengunci batas itu — dan ia mengorbankan saudara-saudaramu untuk melakukannya."
+"Ada yang berubah," kata Wren, tanpa basa-basi. "Denyut ketukannya melemah, seperti didengar melalui dinding yang makin tebal. Aku tidak tahu apa yang terjadi di Heart Garrison — tetapi sesuatu sedang menutup."
+
+"Garis bayangan di mesin itu juga akan berubah," kata Gren. "Aku bisa merasakannya dari sini: nada-nada lagu dunia mulai ditarik dari tempatnya. Delapan nada, satu per satu, kalau polanya seperti yang kutakutkan. Detail upacaranya aku tidak tahu — tidak ada dari kami yang tahu."
 
 Sera merasakan kemarahan itu lagi — dingin, jernih, tahu persis apa yang harus dilakukan.
 
-"Berapa lama?"
+"Toren mulai," katanya. "Ia menemukan cara memulai segel itu dengan delapan Scepter di altar, tanpa aku. Delapan tahap penarikan — dan aku nada kesembilan yang ia butuhkan untuk menyempurnakannya. Itu sebabnya saudara-saudaraku bersinar dengan cahaya pengorbanan."
 
-"Upacara itu butuh waktu," kata Gren. "Delapan Scepter, delapan tahap. Ia bisa menyelesaikannya dalam tiga hari — atau lebih cepat, jika ia tidak peduli dengan ritualnya."
+"Berapa lama sampai delapan tahap itu selesai?" tanya Mira.
 
-"Tiga hari," kata Sera. "Kita punya tiga hari."
-
-"Untuk apa?"
+"Tahap pertama paling lambat," kata Gren, hati-hati. "Kalau ritme penarikannya seperti yang kurasakan, hitungannya hari — bukan minggu. Dan makin banyak nada yang ditarik, makin cepat tahap berikutnya."
 
 Sera menatap mereka satu per satu — Mira, Wren, Gren, Iris, Vox — orang-orang yang telah mengikutinya ke ujung dunia, orang-orang yang telah percaya padanya ketika semua orang takut.
 
-"Untuk menghentikan segel itu," katanya, "dan untuk menjawab mereka."
+"Perjalanan pulang ke Heart Garrison empat hari jalan kaki," katanya. "Kita berangkat sekarang. Kita hentikan segel itu — dan kita jawab mereka."
 
-Ia menatap ke arah Heart Garrison — ke arah delapan saudaranya yang sedang bersinar dengan cahaya pengorbanan, ke arah lagu yang sedang dikunci oleh tangan-tangan yang takut — dan untuk pertama kalinya, suaranya tidak bergetar:
+Ia menatap ke arah Heart Garrison — ke arah delapan saudaranya yang sedang ditarik ke dalam tembok, ke arah lagu yang sedang dikunci oleh tangan-tangan yang takut — dan untuk pertama kalinya, suaranya tidak bergetar:
 
 "Kita kembali."
 
-Dan mereka berangkat — lima orang, menuju kota yang sedang mengunci pintu terhadap sesuatu yang bahkan tidak mencoba masuk — dengan satu tujuan:
+Dan mereka berangkat — enam orang, berjalan kaki menuju kota yang sedang mengunci pintu terhadap sesuatu yang bahkan tidak mencoba masuk — dengan satu tujuan:
 
 Menghentikan segel itu.
 

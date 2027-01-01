@@ -3,7 +3,7 @@ title: "Bab 11: The Loop"
 chapter: 11
 ---
 
-Pada hari ketujuh belas, dunia mulai berulang.
+Pada hari kedelapan belas, dunia mulai berulang.
 
 Mereka melihatnya pertama kali di desa kecil di tepi jalan menuju Heart Garrison — desa yang tidak memiliki nama, desa yang tidak pernah penting bagi siapa pun, desa yang sekarang menjadi tempat di mana lagu itu mulai berputar ke dalam dirinya sendiri.
 
@@ -19,7 +19,7 @@ Mereka tidak berhenti. Mereka tidak berteriak. Mereka hanya — berulang.
 
 "Berapa cepat?" tanya Mira, dan suaranya bergetar.
 
-"Lebih cepat dari yang kita kira," kata Arden. "Desa ini adalah yang pertama. Tetapi ia tidak akan menjadi yang terakhir. Jika segel itu selesai — jika delapan Scepter meredup dan tembok itu tertutup — seluruh dunia akan menjadi seperti ini."
+"Lebih cepat dari yang kita kira," kata Arden. "Desa ini adalah yang pertama. Tetapi ia tidak akan menjadi yang terakhir. Empat nada sudah ditarik; empat lagi di altar menyusul, dan nada kesembilan adalah Sera. Jika segel itu sempurna — jika temboknya tertutup tanpa lubang — seluruh dunia akan menjadi seperti ini."
 
 "Satu detak demi satu detak," bisik Sera, mengulangi kata-kata yang pernah ia dengar dari Arden. "Dunia yang membeku dalam kesempurnaan tanpa perubahan."
 
@@ -33,9 +33,9 @@ Kemarahan. Bukan kemarahan yang dingin. Kemarahan yang panas, kemarahan yang tah
 
 ---
 
-Mereka berlari sepanjang malam.
+Mereka berjalan sepanjang malam, bergantian berlari pendek ketika jalan menurun — rombongan sembilan orang tidak bisa berlari seperti satu orang, dan Mira tidak lagi muda.
 
-Bukan berlari seperti kemarin. Berlari seperti sesuatu yang sedang dikejar oleh waktu — karena memang begitu. Setiap jam, setiap menit, Sera bisa merasakan lagu itu berputar semakin cepat. Ia bisa merasakan empat Scepter yang tersisa — empat saudaranya yang belum meredup — bergetar di bawah beban segel itu. Ia bisa merasakan batas itu semakin tebal, semakin tertutup, semakin jauh dari para pendengar yang telah menunggu selama-lamanya.
+Setiap jam, setiap menit, Sera bisa merasakan lagu itu berputar semakin cepat. Ia bisa merasakan empat Scepter yang tersisa di altar — empat saudaranya yang belum meredup — bergetar di bawah beban segel itu. Ia bisa merasakan batas itu semakin tebal, semakin tertutup, semakin jauh dari para pendengar yang telah menunggu selama-lamanya.
 
 Dan ia bisa merasakan ketukan itu — semakin pelan, semakin samar, semakin putus asa.
 

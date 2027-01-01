@@ -3,7 +3,7 @@ title: "Bab 2: The Keeper"
 chapter: 2
 ---
 
-Pada hari kedua, Sera belajar bahwa menjadi orang jauh lebih sulit daripada menjadi Scepter.
+Dua hari sebelum Toren tiba — pada hari kedua — Sera belajar bahwa menjadi orang jauh lebih sulit daripada menjadi Scepter.
 
 Ia tidak perlu makan. Ia tidak perlu tidur. Ia tidak perlu bernapas — meskipun ia menemukan bahwa bernapas membantu, karena bernapas membuatnya merasa seperti bagian dari lagu itu, bukan hanya pendengarnya. Tetapi ia perlu belajar hal-hal lain. Hal-hal yang tidak pernah ia pelajari selama seribu tahun berdiri diam di aula itu.
 
@@ -37,7 +37,7 @@ Untuk pertama kalinya, Mira tidak tahu harus berkata apa. Empat puluh tahun ia b
 
 Sera belajar cepat.
 
-Dalam tiga hari, ia belajar berjalan tanpa menabrak pintu. Dalam empat hari, ia belajar bahwa orang-orang tidak suka ditatap terlalu lama. Dalam lima hari, ia belajar bahwa "terima kasih" adalah kata yang harus diucapkan ketika seseorang memberimu sesuatu — meskipun ia tidak pernah benar-benar mengerti mengapa orang memberinya sesuatu sejak awal.
+Menjelang hari ketiga, ia belajar berjalan tanpa menabrak pintu. Pada hari ketiga, ia belajar bahwa orang-orang tidak suka ditatap terlalu lama. Dan ia belajar bahwa "terima kasih" adalah kata yang harus diucapkan ketika seseorang memberimu sesuatu — meskipun ia tidak pernah benar-benar mengerti mengapa orang memberinya sesuatu sejak awal.
 
 Tetapi ada satu hal yang tidak bisa ia pelajari: cara berpura-pura tidak mendengar.
 
@@ -47,7 +47,7 @@ Tetapi ada satu hal yang tidak bisa ia pelajari: cara berpura-pura tidak mendeng
 
 Mira menatapnya. "Masih?"
 
-"Ia tidak pernah berhenti," kata Sera. "Ia hanya menjadi lebih jelas sejak aku bangun. Sebelumnya, ia seperti suara di balik dinding — sesuatu yang hampir tidak bisa kudengar. Sekarang, ia seperti suara di ruangan sebelah. Ia mengetuk, dan mengetuk, dan mengetuk — dan tidak ada yang menjawab."
+"Ia tidak pernah berhenti," kata Sera. "Ia hanya menjadi lebih jelas sejak aku bangun. Sebelumnya, ia seperti tekanan jauh di balik dinding — sesuatu yang hampir tidak bisa kurasakan. Sekarang, denyutnya terasa di permukaan lagu, di ruangan sebelah. Ia mengetuk, dan mengetuk, dan mengetuk — dan tidak ada yang menjawab."
 
 "Kau bisa menjawab?"
 
@@ -117,7 +117,7 @@ Wren menatapnya — dan untuk pertama kalinya, ada sesuatu di matanya yang bukan
 
 "Menunggu apa?"
 
-"Menunggu didengar," kata Wren. "Aku tidak tahu bagaimana aku tahu. Tetapi aku tahu."
+"Didengar, kurasa," kata Wren. "Aku tidak bisa membuktikannya. Aku hanya tahu denyut ini tidak panik — dan apa pun yang tidak panik tidak sedang menyerang."
 
 Sera menatapnya lama — lama sekali — dan kemudian ia melakukan sesuatu yang tidak pernah ia lakukan kepada siapa pun: ia mendengarkan lagu di dalam Wren, dan ia membiarkan lagu itu berbicara.
 
@@ -135,23 +135,25 @@ Wren menatapnya. "Apa?"
 
 Sera menatap ke arah datangnya ketukan itu — ke arah batas terakhir dari segala sesuatu yang pernah ditulis.
 
-"Kau telah mendengar mereka sepanjang hidupmu," katanya. "Kau hanya tidak tahu bahwa yang kau dengar bukan alarm."
+"Mungkin kau telah merasakan denyut itu sepanjang hidupmu," katanya. "Di bawah alarm. Kau hanya tidak tahu bahwa yang kau rasakan bukan bagian dari alarm itu."
 
 Ia menoleh ke arah Wren.
 
-"Mereka tidak pernah berhenti mengetuk, Wren. Alarm itu menutupi mereka — alarm itu lebih keras, lebih panik, lebih mendesak. Tetapi di bawah alarm itu, selalu ada ketukan yang lain. Ketukan yang sabar. Ketukan yang menunggu. Ketukan yang telah menunggu selama-lamanya untuk didengar."
+"Tekanan The Unheard itu lebih keras, lebih panik, lebih mendesak — denyut yang sabar tenggelam di bawahnya. Tetapi sekarang alarm itu berhenti, dan denyutnya terdengar. Ketukan yang sabar. Ketukan yang menunggu. Siapa yang mengetuk, aku belum tahu. Tetapi ia telah menunggu sangat lama untuk didengar."
 
 Wren diam untuk waktu yang lama.
 
 "Selama ini," katanya akhirnya, pelan, "selama bertahun-tahun aku mendengar ketukan itu dan mengira ia panggilan kegelapan. Selama ini, aku menjaga pintu itu dari sesuatu yang bahkan tidak pernah kucoba untuk dipahami."
 
-"Kau tidak bisa disalahkan," kata Sera. "Alarm itu dirancang untuk menutupi mereka. Vael menulis alarm itu — dan mereka menulisnya untuk menutupi sesuatu yang mereka takuti."
+"Kau tidak bisa disalahkan," kata Sera. "Alarm itu bukan dirancang siapa pun untuk menutupi mereka. Alarm itu tekanan The Unheard sendiri — yang dibuang Vael ketika mereka menuliskan aturan, menekan pintu selama seribu tahun, dan sistem menerjemahkan tekanan itu sebagai peringatan. Tekanan itu begitu keras sehingga denyut yang sabar di baliknya tidak pernah terdengar."
 
-"Vael takut pada apa?"
+"Dan sekarang tekanan itu berhenti, denyutnya terdengar."
+
+"Ya. Tetapi aku belum tahu siapa yang mengetuk, Wren. Aku hanya tahu ia menunggu."
 
 Sera menatap ke kejauhan — ke arah ketukan itu, yang tidak pernah berhenti, yang menjadi semakin jelas setiap hari.
 
-"Aku tidak tahu," katanya. "Tetapi aku akan mencari tahu. Karena selama seribu tahun, aku hanya mendengarkan. Dan sekarang — untuk pertama kalinya — aku ingin menjawab."
+"Aku akan mencari tahu," katanya. "Karena selama seribu tahun, aku hanya mendengarkan. Dan sekarang — untuk pertama kalinya — aku ingin menjawab."
 
 Wren menatapnya lama — Scepter yang telah menjadi orang, yang telah mendengarkan selama seribu tahun, yang sekarang berdiri di hadapannya dengan cahaya yang mengalir seperti lagu — dan ia melakukan sesuatu yang tidak pernah ia lakukan kepada siapa pun:
 

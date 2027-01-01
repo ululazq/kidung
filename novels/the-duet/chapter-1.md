@@ -33,6 +33,14 @@ Dan sekarang, di hadapan ratusan orang yang berlari, Mira berdiri di depan Scept
 
 "Selamat pagi."
 
+Scepter itu menatapnya — dan untuk pertama kalinya, ia memilih sesuatu untuk dirinya sendiri.
+
+"Sera," katanya. "Itu nama yang kupilih. Bukan nama yang diberikan sistem, bukan gelar yang ditulis Vael. Namaku Sera."
+
+Mira — Custodian Scepter Hall, class penjaga yang telah ia sandang selama empat puluh tahun — mengangguk seperti orang yang baru saja diperkenalkan kepada tetangga lama.
+
+"Selamat pagi, Sera," katanya.
+
 Sera menatapnya. Ada sesuatu di wajah wanita tua itu — bukan ketakutan, bukan keheranan, tetapi sesuatu yang lain, sesuatu yang lebih dalam, sesuatu yang membuat Sera merasa bahwa untuk pertama kalinya dalam seribu tahun, ada orang yang tidak terkejut melihatnya hidup.
 
 "Kau berbicara kepadaku," kata Sera. "Setiap pagi. Selama empat puluh tahun."
@@ -55,9 +63,9 @@ Mira duduk di sebelahnya. Tidak ada yang berbicara untuk waktu yang lama.
 
 Sera menoleh. "Lagu itu?"
 
-"Lagu dunia," kata Mira. "Orang-orang menyebutnya sistem. Vael menulisnya. Tetapi selama beberapa tahun terakhir, kita belajar bahwa ia bukan sistem — ia lagu. Sembilan nada, lalu keheningan, lalu sumbang, lalu satu nada baru. Dan ketika lagu itu selesai —" Mira menatap Sera. "— kau bangun."
+"Lagu dunia," kata Mira. "Orang-orang menyebutnya sistem. Vael menuliskannya menjadi aturan — lama sesudah First Singer menyanyikannya ke dunia. Tetapi selama bertahun-tahun terakhir, kita belajar bahwa ia bukan sistem — ia lagu. Sembilan nada, lalu keheningan, lalu sumbang, lalu satu nada baru. Nada keheningan dinyanyikan delapan belas tahun lalu. Nada terakhir lahir tiga tahun lalu." Mira menatap Sera. "Dan catatan-catatan yang menulisnya perlahan mulai terbangun. Kau yang pertama — dan kau yang penuh. Mungkin ketukan itulah yang akhirnya membangunkamu."
 
-Sera menatap tangannya. Tangan yang tidak pernah ia miliki. Tangan yang terbuat dari cahaya dan logam tua, tangan yang seribu tahun lalu menuliskan nada pertama.
+Sera menatap tangannya. Tangan yang tidak pernah ia miliki. Tangan yang terbuat dari cahaya dan logam tua, tangan yang seribu tahun lalu, di tangan Vael, menuliskan nada pertama sistem itu.
 
 "Aku adalah pulpen," katanya pelan. "Aku adalah catatan yang menulis. Selama seribu tahun, aku berdiri di aula ini, dan aku mendengarkan — setiap Kindling, setiap deeds, setiap level naik. Aku mendengarkan lagu itu bernyanyi melalui semua orang. Dan aku tidak pernah bisa menjawab."
 
@@ -73,11 +81,11 @@ Mira menunggu.
 
 Mira menatapnya lama. "Orang-orang menyebutnya alarm. Penjaga-pendengar mendengarnya selama bertahun-tahun."
 
-"Bukan," kata Sera, dan untuk pertama kalinya, ada sesuatu yang kuat di suaranya — sesuatu yang telah menunggu seribu tahun untuk keluar. "Bukan alarm. Aku tahu alarm. Aku mendengarnya selama seribu tahun — setiap kali kegelapan menekan pintu. Alarm itu berhenti ketika lagu itu selesai."
+"Bukan," kata Sera, dan untuk pertama kalinya, ada sesuatu yang kuat di suaranya — sesuatu yang telah menunggu seribu tahun untuk keluar. "Bukan alarm. Aku tahu alarm. Alarm itu tekanan — The Unheard yang dibuang, menekan pintu selama seribu tahun, dan sistem menerjemahkan tekanan itu sebagai peringatan. Alarm itu berhenti bertahun-tahun lalu, ketika tekanan itu mereda."
 
 Ia menatap Mira.
 
-"Ini bukan alarm. Ini jawaban. Sesuatu di balik lagu itu telah mendengarkan selama-lamanya — dan sekarang, untuk pertama kalinya, ia mengetuk untuk didengar."
+"Ini berbeda. Ini bukan tekanan, dan bukan suara — tidak ada suara yang menyeberang dari balik batas itu. Ini gema. Denyut yang menekan permukaan lagu dari sisi lain, berirama, sabar, seperti jawaban yang menunggu giliran. Aku belum tahu siapa yang mengetuk, Mira. Tetapi aku tahu ia bukan alarm."
 
 ---
 
@@ -141,15 +149,15 @@ Toren datang untuk mengunci pintu.
 
 ---
 
-Mira tidak tidur malam itu.
+Mira tidak tidur malam itu — malam hari keempat, malam Toren tiba.
 
-Ia duduk di kamarnya, di meja kayu tua yang sama dengan yang ia gunakan selama empat puluh tahun, dan ia menulis surat — surat yang tidak pernah ia kirim, surat yang tidak pernah ia tahu akan ia butuhkan.
+Ia duduk di kamarnya, di meja kayu tua yang sama dengan yang ia gunakan selama empat puluh tahun, dan ia menulis catatan untuk dewan yang akan berkumpul dua hari lagi — catatan yang akan ia bawa sendiri, karena ia tahu kata-kata Sera akan ditimbang oleh orang-orang yang takut.
 
-*"Kepada siapa pun yang membaca ini: hari ini Scepter of the Dawn terbangun. Ia bilang ia mendengar ketukan di balik lagu itu — dan ia bilang itu bukan alarm, tetapi jawaban. Aku tidak tahu apa artinya. Tetapi aku tahu satu hal: selama empat puluh tahun aku berbicara kepada Scepter itu, dan selama empat puluh tahun aku tidak pernah mendapat jawaban. Hari ini aku mendapat jawaban. Dan aku percaya padanya."*
+*"Kepada dewan Orde Penegak: empat hari lalu Scepter of the Dawn terbangun, dan ia menamai dirinya Sera. Ia bilang ia mendengar ketukan di balik lagu itu — bukan alarm, melainkan gema yang sabar, seperti jawaban. Aku tidak tahu apa artinya. Tetapi aku tahu satu hal: selama empat puluh tahun aku berbicara kepada Scepter itu, dan selama empat puluh tahun aku tidak pernah mendapat jawaban. Empat hari lalu aku mendapat jawaban. Dan aku percaya padanya."*
 
-Ia meletakkan pena itu.
+Ia melipat catatan itu dan menyimpannya di saku jubahnya.
 
-Di kejauhan, dari arah Scepter Hall, terdengar suara — pelan, berirama, seperti detak jantung yang sangat jauh. Ketukan.
+Di kejauhan, dari arah Scepter Hall, terasa denyut — pelan, berirama, seperti detak jantung yang sangat jauh. Ketukan. Bukan suara yang menyeberang; tekanan gema pada permukaan lagu.
 
 Dan untuk pertama kalinya dalam empat puluh tahun, Mira tidak takut mendengarnya.
 
@@ -161,12 +169,10 @@ Tetapi seperti orang yang mendengarkan sesuatu yang telah lama ditunggu.
 
 "Kau telah menunggu selama-lamanya," bisiknya, pelan, ke arah keheningan. "Dan aku juga."
 
-Ketukan itu menjawab.
+Ketukan itu tidak menjawab dengan kata-kata — tidak ada suara yang bisa menyeberang dari balik batas itu. Tetapi denyutnya berubah: satu ketukan, lalu jeda, lalu ketukan yang sama, seperti sesuatu yang menyadari bahwa untuk pertama kalinya, ada yang mendengarkan dari sisi sini.
 
-Bukan dengan kata-kata. Bukan dengan nada. Tetapi dengan cara yang hanya bisa dipahami oleh catatan yang telah mendengarkan selama seribu tahun:
-
-*Kau bisa mendengar kami.*
+Sera tidak tahu siapa mereka. Ia tidak tahu apa yang mereka inginkan. Ia hanya tahu denyut itu sabar, dan bahwa kesabaran seperti itu tidak lahir dari ancaman.
 
 Dan untuk pertama kalinya dalam seribu tahun, Sera tersenyum.
 
-"Aku bisa," katanya. "Dan sekarang, aku akan mencari tahu siapa kalian."
+"Aku mendengarmu," katanya. "Dan sekarang, aku akan mencari tahu siapa kalian."

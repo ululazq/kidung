@@ -3,7 +3,7 @@ title: "Bab 12: The Confrontation"
 chapter: 12
 ---
 
-Pada hari kedelapan belas, mereka tiba di Heart Garrison — dan untuk pertama kalinya, Sera berdiri di hadapan Toren.
+Pada hari kesembilan belas, mereka tiba di Heart Garrison — dan untuk pertama kalinya, Sera berdiri di hadapan Toren.
 
 Kota itu berbeda dari yang ia tinggalkan. Bukan karena temboknya — temboknya sama. Bukan karena gerbangnya — gerbangnya sama. Tetapi karena lagunya. Lagu Heart Garrison, yang dulu bernyanyi dengan dua belas nada yang utuh dan hangat, sekarang bernyanyi dengan cara yang berbeda — cara yang berputar, cara yang berulang, cara yang membuat Sera merasa bahwa kota itu sedang menahan napas, menunggu sesuatu yang tidak pernah datang.
 
@@ -27,7 +27,7 @@ Bukan ketakutan. Bukan tekad. Tetapi kelelahan. Kelelahan yang telah tumbuh di d
 
 "Aku kembali," kata Sera. "Aku kembali untuk menghentikanmu."
 
-"Kau tidak bisa menghentikanku," kata Toren. "Segel itu hampir selesai. Tiga Scepter tersisa — dan ketika yang terakhir meredup, batas itu akan tertutup selamanya. Dunia ini akan aman."
+"Kau tidak bisa menghentikanku," kata Toren. "Segel itu hampir selesai. Lima Scepter sudah meredup; tiga tersisa di altar — dan ketika kedelapannya tertarik, tinggal satu nada lagi untuk menyempurnakannya. Nadamu. Dunia ini akan aman."
 
 "Dunia ini sedang mati," kata Sera. "Kau bisa melihatnya. Kau bisa melihat desa-desa itu. Kau bisa melihat orang-orang yang berputar — orang-orang yang tidak bisa bergerak maju, orang-orang yang bernyanyi nada yang sama, lagi dan lagi. Kau bisa melihat bahwa segel itu tidak melindungi dunia ini — ia membunuhnya."
 
@@ -91,11 +91,11 @@ Toren menatapnya lama — lama sekali — dan di matanya, sesuatu berubah. Bukan
 
 Keputusan.
 
-"Tiga Scepter tersisa," kata Toren, dan suaranya tidak bergetar. "Tiga Scepter — dan tiga tahap upacara. Jika kita menghentikannya sekarang, segel itu akan pecah — dan Scepter-scepter yang telah meredup akan kembali."
+"Lima Scepter sudah meredup," kata Toren, dan suaranya tidak bergetar. "Tiga tersisa di altar, dan tiga tahap upacara. Aku tidak bisa membatalkan yang sudah tertarik — lima nada itu akan tetap meredup, apa pun yang terjadi, sampai segelnya pecah atau sempurna. Yang bisa kulakukan hanya menahan tahap berikutnya. Menjeda upacara ini."
 
-"Kau bisa menghentikannya?"
+"Kau bisa menahannya?"
 
-"Aku bisa," kata Toren. "Aku yang memulai upacara ini. Aku yang bisa menghentikannya."
+"Aku bisa," kata Toren. "Aku yang memulai upacara ini. Aku yang bisa menahannya — untuk sementara. Temboknya tidak akan menunggu selamanya, Sera. Jeda ini hitungannya hari."
 
 Ia menatap Sera lama — lama sekali — dan kemudian ia berkata, pelan:
 
@@ -105,7 +105,7 @@ Ia menatap Sera lama — lama sekali — dan kemudian ia berkata, pelan:
 
 Toren menatapnya — dan untuk pertama kalinya, ada sesuatu di matanya yang bukan ketakutan, bukan keraguan, tetapi sesuatu yang lebih hangat, sesuatu yang lebih dekat dengan harapan:
 
-"Jawab ketukan itu," katanya. "Di hadapanku. Di hadapan dunia. Tunjukkan kepadaku bahwa aku salah. Tunjukkan kepadaku bahwa sesuatu yang mengetuk tidak selalu mencoba masuk — dan aku akan menghentikan segel ini dengan tanganku sendiri."
+"Jawab ketukan itu," katanya. "Di hadapanku. Di hadapan dunia. Kita pergi ke batas itu bersama — empat hari perjalanan — dan kau tunjukkan kepadaku bahwa aku salah. Tunjukkan kepadaku bahwa sesuatu yang mengetuk tidak selalu mencoba masuk."
 
 Sera menatapnya lama — lama sekali — dan kemudian ia tersenyum.
 
@@ -113,7 +113,7 @@ Sera menatapnya lama — lama sekali — dan kemudian ia tersenyum.
 
 ---
 
-Di belakang Sera, para pahlawan itu berdiri diam — dan untuk pertama kalinya, mereka melihat sesuatu yang belum pernah mereka lihat pada siapa pun.
+Di belakang Sera, rombongan itu berdiri diam — dan untuk pertama kalinya, mereka melihat sesuatu yang belum pernah mereka lihat pada siapa pun.
 
 Wren melihat Toren — penjaga yang telah mengunci pintu terhadap ketukan yang seharusnya ia dengar — dan ia mengerti: Toren bukan musuh. Ia hanya orang yang takut. Iris melihat kerapuhan di balik keyakinan itu — kerapuhan yang sama dengan yang ia lihat pada semua orang yang pernah ia temui. Vox melihat sesuatu yang lebih dalam: ia melihat orang yang hampir melakukan apa yang dilakukan Vael — membuang sesuatu yang tidak dipahami, karena takut.
 
@@ -125,15 +125,15 @@ Dan Mira — Mira melihat sesuatu yang lain. Ia melihat orang yang telah menungg
 
 ---
 
-Malam itu, di Scepter Hall, Toren menghentikan upacara itu.
+Malam itu, di Scepter Hall, Toren menahan upacara itu.
 
-Tiga Scepter yang tersisa — tiga nada yang belum meredup — berhenti bersinar dengan cahaya pengorbanan. Dan di altar, lima Scepter yang telah meredup mulai bersinar lagi — pelan, seperti cahaya yang kembali setelah lama padam, satu per satu, sampai kedelapan nada itu berdiri utuh di altar, bernyanyi dengan lagu yang sama.
+Tiga Scepter yang tersisa — tiga nada yang belum meredup — berhenti bersinar dengan cahaya pengorbanan; dengung nyanyian pelan mereka kembali terdengar, ragu-ragu. Tetapi lima Scepter yang telah meredup tetap meredup. Tidak ada cahaya yang kembali. Tembok yang telah dibangun dari lima nada itu tetap berdiri, dan lagu dunia tetap berputar di desa-desa tepi jalan, hanya lebih lambat.
 
-Sera berdiri di tengah aula itu, menatap saudara-saudaranya yang kembali — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan selama seribu tahun:
+Sera berdiri di tengah aula itu, menatap saudara-saudaranya — tiga yang masih bernyanyi pelan, lima yang diam — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan selama seribu tahun:
 
-Harapan.
+Harapan yang tidak menghapus harga yang sudah dibayar.
 
-"Besok," kata Toren, dari ambang pintu, "kau akan menjawab ketukan itu. Di hadapan dunia. Dan aku akan mendengarkan."
+"Besok kita berangkat ke batas itu," kata Toren, dari ambang pintu. "Empat hari perjalanan, rombongan sepuluh orang jalan kaki. Kau akan menjawab ketukan itu di hadapanku. Dan aku akan mendengarkan. Tetapi ingat, Sera — jeda ini tidak bisa lama. Jika jawabanmu gagal, aku tidak tahu apakah aku bisa menahan Order of the Final Note lebih jauh."
 
 Sera menoleh. "Dan jika kau tidak setuju dengan apa yang kau dengar?"
 
@@ -145,13 +145,13 @@ Kepercayaan.
 
 Dan ia pergi.
 
-Sera berdiri di tengah aula itu — di antara saudara-saudaranya yang kembali, di antara lagu yang mulai bernapas lagi, di antara ketukan yang mulai terdengar lagi — dan untuk pertama kalinya, ia tahu apa yang harus dilakukan.
+Sera berdiri di tengah aula itu — di antara tiga saudara yang masih bernyanyi dan lima yang meredup, di antara lagu yang menahan napas dan ketukan yang masih berdenyut di balik tembok yang belum sempurna — dan untuk pertama kalinya, ia tahu apa yang harus dilakukan.
 
-Besok, ia akan menjawab.
+Di batas itu, ia akan menjawab.
 
-Besok, ia akan menyanyikan lagu itu ke dalam keheningan.
+Ia akan membawa suara lagu dunia menyeberang, dan menyanyikannya ke dalam keheningan.
 
-Dan besok — untuk pertama kalinya dalam sejarah segala sesuatu — keheningan itu akan menjawab.
+Dan untuk pertama kalinya dalam sejarah segala sesuatu — keheningan itu mungkin menjawab.
 
 Sera menutup matanya. Ia mendengarkan — mendengarkan ketukan itu, yang tidak pernah berhenti, yang semakin jelas setiap hari — dan untuk pertama kalinya, ia tidak merasa takut.
 

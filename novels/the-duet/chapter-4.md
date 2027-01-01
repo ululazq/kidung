@@ -19,7 +19,7 @@ Sera tidak menoleh. "Aku tahu."
 
 "Kalau begitu, mengapa kau masih berdiri di sana?"
 
-Sera menatap delapan Scepter yang masih tidur di altar — saudara-saudaranya, yang belum terbangun, yang masih menunggu — dan untuk pertama kalinya, ia merasakan sesuatu yang tidak pernah ia rasakan selama seribu tahun: keraguan.
+Sera menatap delapan Scepter di altar — saudara-saudaranya, yang terbangun sebagian dan bernyanyi pelan dalam tidur mereka, yang tidak bisa berbicara atau melawan — dan untuk pertama kalinya, ia merasakan sesuatu yang tidak pernah ia rasakan selama seribu tahun: keraguan.
 
 "Jika aku pergi," katanya, "mereka akan datang untuk saudara-saudaraku. Mereka akan mengambil Scepter-scepter itu — yang tidak bisa melawan, yang tidak bisa berbicara — dan mereka akan mengorbankannya untuk segel itu. Aku tidak bisa membiarkan itu terjadi."
 
@@ -59,13 +59,13 @@ Wren menunggu di bawah, di antara bayangan, dengan tiga kuda yang telah disiapka
 
 "Aku tidak bisa meninggalkan saudara-saudaraku," kata Sera, dan ada sesuatu yang berat di suaranya. "Mereka akan—"
 
-"Mereka akan baik-baik saja," kata Wren. "Toren tidak bisa mengorbankan Scepter tanpa upacara — dan upacara itu membutuhkan Sembilan Scepter, termasuk kau. Selama kau bebas, ia tidak bisa memulai. Saudara-saudaramu aman selama kau bebas."
+"Mereka akan baik-baik saja," kata Wren. "Toren tidak bisa mengorbankan Scepter tanpa upacara — dan upacara yang ia bicarakan di dewan membutuhkan Sembilan Scepter, termasuk kau. Selama kau bebas, ia tidak bisa menyempurnakan segel itu. Saudara-saudaramu aman selama kau bebas."
 
 Sera menatapnya lama — dan kemudian ia mengerti.
 
 "Jadi aku bukan pelarian," katanya. "Aku kunci."
 
-"Kau kunci," kata Wren. "Dan kau satu-satunya yang bisa membuka pintu itu — atau menutupnya selamanya."
+"Kau kunci terakhir," kata Wren. "Tanpa nada kesembilan, temboknya tidak akan pernah tertutup sempurna. Dan kau satu-satunya yang bisa menjawab ketukan itu sebelum ia menemukan cara lain."
 
 Mira menaiki kudanya dengan gerakan yang telah ia lakukan ribuan kali — gerakan seorang wanita tua yang telah belajar bahwa kuda tidak menunggu siapa pun — dan menatap Sera.
 
@@ -77,11 +77,11 @@ Di kejauhan, dari arah gerbang, terdengar terompet. Panjang. Tajam. Terompet yan
 
 "Waktunya habis," kata Wren. "Mereka sudah tahu."
 
-Dan mereka berlari.
+Dan mereka memacu kuda mereka.
 
 ---
 
-Mereka berlari sepanjang malam.
+Mereka berkuda sepanjang sisa malam itu.
 
 Melalui jalan-jalan belakang, melalui lorong-lorong yang tidak dikenal siapa pun kecuali Wren — yang telah menghabiskan hidupnya mendengarkan, dan yang telah belajar bahwa mendengarkan berarti tahu ke mana harus pergi — melalui gerbang kota yang dijaga oleh orang-orang yang ragu, yang menatap Scepter yang hidup dan tidak tahu harus menghentikannya atau membiarkannya lewat.
 
@@ -107,7 +107,7 @@ Sera menatapnya lama — dan kemudian ia mengangguk.
 
 ---
 
-Di Heart Garrison, Toren berdiri di Scepter Hall yang kosong — delapan Scepter yang masih tidur di altar, satu alas yang kosong di ujung barisan.
+Di Heart Garrison, Toren berdiri di Scepter Hall yang kosong — delapan Scepter yang bernyanyi pelan dalam tidur mereka di altar, satu alas yang kosong di ujung barisan.
 
 "Mereka pergi ke Durvahl," kata komandan muda yang berdiri di belakangnya. "Penjaga gerbang melihat mereka. Wren memimpin — ia tahu jalan ke mesin itu."
 
@@ -123,9 +123,9 @@ Ia menoleh — dan untuk pertama kalinya, komandan muda itu melihat sesuatu di m
 
 ---
 
-Mereka berjalan selama tiga hari.
+Mereka berkuda selama tiga hari.
 
-Tiga hari di hutan, tiga hari di jalan setapak yang tidak pernah digunakan, tiga hari mendengarkan ketukan itu semakin keras di telinga Sera. Ia tidak bisa menjelaskannya kepada Mira — tidak dengan kata-kata — tetapi ia bisa merasakannya: setiap hari, setiap langkah, ketukan itu menjadi semakin dekat, semakin jelas, semakin seperti suara yang sedang mencoba membentuk kata.
+Tiga hari di hutan, tiga hari di jalan setapak yang tidak pernah digunakan, tiga hari merasakan denyut ketukan itu semakin jelas di permukaan lagu. Sera tidak bisa menjelaskannya kepada Mira — tidak dengan kata-kata — tetapi ia bisa merasakannya: setiap hari, setiap langkah kuda, ketukan itu menjadi semakin dekat, semakin teratur, semakin seperti pola yang menunggu dijawab dengan pola yang sama.
 
 Pada malam kedua, ketika mereka beristirahat di tepi sungai, Mira duduk di sebelah Sera — dan untuk pertama kalinya, ia bertanya sesuatu yang telah ia simpan selama berhari-hari.
 
@@ -153,27 +153,27 @@ Mira tersenyum. "Terima kasih karena akhirnya menjawab."
 
 ---
 
-Pada malam ketiga, ketika mereka berkemah di bawah batu besar, Sera terbangun dari tidur yang tidak pernah ia butuhkan — dan ia mendengar sesuatu yang belum pernah ia dengar sebelumnya.
+Pada malam ketiga, ketika mereka berkemah di bawah batu besar, Sera terbangun dari tidur yang tidak pernah ia butuhkan — dan ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya.
 
-Bukan ketukan.
+Bukan ketukan yang sama.
 
-Sebuah suara.
+Polanya berubah.
 
-"Kau mendengarnya?" bisik Sera.
+"Kau merasakannya?" bisik Sera.
 
 Wren terbangun seketika — penjaga-pendengar selalu terbangun seketika. "Apa?"
 
-"Itu," kata Sera. "Itu bukan ketukan. Itu —" Ia berhenti, mencari kata-kata. "— itu seperti sesuatu yang mencoba berbicara. Seperti sesuatu yang telah lama terdiam dan baru ingat bagaimana caranya."
+"Denyutnya," kata Sera. "Ia tidak lagi sekadar berirama. Ia — berkelompok. Seperti frasa. Seperti sesuatu di balik batas itu menyusun ketukannya menjadi pola, dan menunggu apakah pola itu dikenali."
 
-Wren menatap ke arah yang sama dengan Sera — ke arah batas terakhir dari segala sesuatu yang pernah ditulis — dan ia mendengarkan.
+Wren menatap ke arah yang sama dengan Sera — ke arah batas terakhir dari segala sesuatu yang pernah ditulis — dan ia mendengarkan dengan caranya sendiri.
 
-"Aku tidak mendengar apa-apa," katanya, pelan. "Hanya ketukan."
+"Aku hanya merasakan ketukan," katanya, pelan. "Tidak ada suara. Tidak pernah ada suara."
 
-"Ketukan itu bukan ketukan," kata Sera. "Ketukan itu adalah gerbang. Dan di balik gerbang itu, ada suara — suara yang telah menunggu selama-lamanya untuk keluar."
+"Memang tidak ada suara yang menyeberang," kata Sera. "Hanya tekanan. Hanya gema pada permukaan lagu. Tetapi gema bisa membawa pola, Wren — dan pola ini tidak acak."
 
 Ia menatap Wren.
 
-"Mereka tidak hanya ingin didengar, Wren. Mereka ingin berbicara. Dan aku — aku satu-satunya yang bisa mendengar apa yang mereka katakan."
+"Aku belum tahu siapa mereka. Aku belum tahu apa yang mereka inginkan. Tetapi apa pun yang menyusun pola seperti itu sedang berusaha dipahami — bukan menyerang."
 
 Wren menatapnya lama — Scepter yang telah menjadi orang, yang telah mendengarkan selama seribu tahun, yang sekarang berdiri di bawah bintang-bintang dengan cahaya yang mengalir seperti lagu — dan ia melakukan sesuatu yang tidak pernah ia lakukan kepada siapa pun:
 
@@ -183,10 +183,6 @@ Ia percaya.
 
 Sera mengangguk.
 
-Dan di kejauhan, dari arah batas terakhir dari segala sesuatu yang pernah ditulis, ketukan itu terus berbunyi — dan untuk pertama kalinya, di balik ketukan itu, ada sesuatu yang lain.
+Dan di kejauhan, dari arah batas terakhir dari segala sesuatu yang pernah ditulis, ketukan itu terus berdenyut — dan untuk pertama kalinya, di dalam polanya, ada sesuatu yang lain.
 
-Suara itu.
-
-Suara yang telah menunggu selama-lamanya untuk keluar.
-
-Suara yang — untuk pertama kalinya — mulai berbicara.
+Sebuah frasa yang menunggu dijawab.

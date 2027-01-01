@@ -13,11 +13,11 @@ Sera berdiri di tengah aula itu, dan untuk pertama kalinya, ia merasa seperti Sc
 
 Sera menatap mereka satu per satu. Ia mendengarkan lagu mereka — ketakutan, keraguan, kesiapan, kelelahan — dan ia memilih kata-katanya dengan hati-hati.
 
-"Alarm itu," katanya, "adalah suara kegelapan yang menekan pintu. Ia dirancang Vael untuk memperingatkan dunia. Selama seribu tahun, ia berbunyi setiap kali sesuatu dari luar mencoba masuk — dan penjaga-pendengar mendengarnya."
+"Alarm itu," katanya, "bukan dirancang siapa pun. Ia adalah tekanan The Unheard — bagian lagu yang dibuang ketika Vael menuliskan aturan — yang menekan pintu selama seribu tahun. Sistem menerjemahkan tekanan itu sebagai peringatan, dan penjaga-pendengar mendengarnya. Alarm itu berhenti bertahun-tahun lalu, ketika tekanan itu mereda."
 
 Ia berhenti.
 
-"Ketukan ini berbeda. Ia tidak menekan. Ia tidak mendesak. Ia menunggu. Ia berirama, seperti jantung. Ia bukan suara sesuatu yang mencoba masuk — ia suara sesuatu yang mencoba didengar."
+"Ketukan ini berbeda. Ia bukan tekanan, dan bukan suara — tidak ada suara yang menyeberang dari balik batas itu. Ia gema: denyut pada permukaan lagu. Ia tidak mendesak. Ia menunggu. Ia berirama, seperti jantung. Aku belum tahu siapa yang mengetuk. Tetapi denyut yang sabar bukanlah serangan."
 
 Aula itu terdiam sejenak.
 
@@ -25,9 +25,7 @@ Aula itu terdiam sejenak.
 
 Aula itu sunyi — sunyi dengan cara yang membuat semua orang sadar bahwa pertanyaan itu telah ditanyakan di dalam hati mereka masing-masing sejak Sera bangun.
 
-"Karena aku Scepter yang hidup," kata Sera, tanpa berkedip. "Karena aku salah satu dari sembilan nada yang menulis lagu ini. Karena aku telah mendengarkan lagu ini bernyanyi selama seribu tahun — dan aku tahu bagaimana bunyinya ketika ia utuh, dan bagaimana bunyinya ketika ia ketakutan."
-
-"Aku tahu karena aku telah mendengarkan selama seribu tahun," kata Sera, dengan tenang. "Aku tahu karena aku mendengar alarm itu setiap kali ia berbunyi — dan aku mendengar perbedaannya. Alarm itu panik. Ketukan ini sabar. Alarm itu memohon. Ketukan ini — menunggu."
+"Karena aku Scepter yang hidup," kata Sera, tanpa berkedip. "Karena aku salah satu dari sembilan nada lagu ini — nada yang dituliskan Vael menjadi Scepter, sesudah First Singer menyanyikan lagu itu ke dunia. Karena aku telah mendengarkan lagu ini bernyanyi selama seribu tahun, mendengar alarm itu setiap kali ia berbunyi — dan aku mendengar perbedaannya. Alarm itu panik. Ketukan ini sabar. Alarm itu memohon. Ketukan ini — menunggu."
 
 "Aku tidak percaya padamu," kata komandan muda itu, datar.
 
@@ -39,7 +37,7 @@ Di ujung meja, Toren berdiri.
 
 Ia tidak berdiri dengan cepat. Ia berdiri dengan pelan, dengan cara orang yang telah belajar bahwa setiap gerakan harus diperhitungkan — dan ketika ia berbicara, suaranya memenuhi aula tanpa perlu berteriak.
 
-"Seribu tahun yang lalu," kata Toren, "Vael menulis sistem ini. Mereka menulis aturan-aturan yang membuat dunia ini berjalan. Mereka menulis Sembilan Scepter — sembilan nada yang menjadi penjaga lagu ini. Dan kemudian mereka pergi."
+"Seribu tahun yang lalu," kata Toren, "Vael menuliskan sistem ini — sesudah First Singer, pendengar pertama lagu itu, menyanyikannya ke dunia. Mereka menulis aturan-aturan yang membuat dunia ini berjalan. Mereka menempa Sembilan Scepter — sembilan nada yang menjadi penjaga lagu ini. Dan kemudian mereka pergi."
 
 Ia menatap Sera.
 
@@ -63,7 +61,9 @@ Tidak ada yang berani berbicara.
 
 Ia menatap Sera — dan untuk pertama kalinya, Sera melihat sesuatu di matanya yang bukan ketakutan: tekad.
 
-"Aku akan mengunci pintu itu," kata Toren. "Sebelum apa pun yang mengetuk itu berhasil masuk. Sebelum dunia ini berubah menjadi sesuatu yang tidak bisa kita kendalikan."
+"Aku akan mengunci pintu itu," kata Toren. "Sebelum apa pun yang mengetuk itu berhasil masuk. Sebelum dunia ini berubah menjadi sesuatu yang tidak bisa kita kendalikan. Mulai hari ini, siapa pun yang berdiri bersamaku dalam hal ini adalah Order of the Final Note — dan kami akan menyelesaikan apa yang tidak berani diselesaikan dewan ini."
+
+Beberapa kepala di sekeliling meja menunduk. Beberapa yang lain — terlalu banyak — mengangguk.
 
 ---
 
@@ -141,11 +141,11 @@ Di dalam keheningan itu, Wren menatap Sera, dan Sera menatapnya kembali — dan 
 
 ---
 
-Malam itu, Sera berdiri di Scepter Hall, menatap delapan Scepter yang masih berdiri diam di altar — saudara-saudaranya, yang belum terbangun, yang masih tidur.
+Malam itu, Sera berdiri di Scepter Hall, menatap delapan Scepter yang masih berdiri di altar — saudara-saudaranya. Mereka tidak terbangun seperti dirinya; tidak ada yang bisa berbicara atau bergerak. Tetapi sejak lagu itu selesai, mereka tidak lagi diam sepenuhnya: masing-masing bernyanyi pelan dalam tidurnya, terbangun sebagian, seperti nada yang bermimpi.
 
 "Kalian bisa mendengar, kan?" bisiknya. "Kalian bisa mendengar ketukan itu. Kalian bisa mendengar mereka menunggu."
 
-Delapan Scepter itu tidak menjawab. Tetapi Sera tidak membutuhkan jawaban. Ia bisa mendengar — ia selalu bisa mendengar — dan apa yang ia dengar membuat hatinya yang baru terasa berat dan hangat pada saat yang sama:
+Delapan Scepter itu tidak menjawab dengan kata-kata. Tetapi dengung nada mereka berubah — delapan nada yang menyesuaikan diri pada denyut di balik batas itu, seperti paduan suara yang menemukan irama yang sama. Sera bisa mendengar — ia selalu bisa mendengar — dan apa yang ia dengar membuat hatinya yang baru terasa berat dan hangat pada saat yang sama:
 
 Delapan Scepter itu juga mendengar.
 

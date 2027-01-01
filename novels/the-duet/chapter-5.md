@@ -3,7 +3,7 @@ title: "Bab 5: The Echo"
 chapter: 5
 ---
 
-Pada hari kesembilan, mereka tiba di Durvahl — dan untuk pertama kalinya, Sera melihat mesin yang mencatat lagu dunia.
+Pada hari kesepuluh, mereka tiba di Durvahl — dan untuk pertama kalinya, Sera melihat mesin yang mencatat lagu dunia.
 
 Durvahl berbeda dari semua kota yang pernah ia dengar. Ia tidak dibangun di atas tanah — ia dibangun di dalam gunung, di dalam bengkel-bengkel raksasa yang berdenyut dengan panas dan besi dan lagu. Di setiap sudut, Durn bekerja — makhluk pendek dan kuat dengan tangan yang tidak pernah berhenti, dengan hati yang bernyanyi dengan ritme yang sama dengan palu mereka.
 
@@ -65,33 +65,25 @@ Sera menatap dua garis itu. Garis pertama — lagu dunia — mengalir dengan lan
 
 Ia menunjuk ke garis kedua itu — dan Sera melihatnya: garis itu tidak diam. Ia mengalir, pelan, seperti sesuatu yang sedang belajar bergerak, seperti sesuatu yang telah lama diam dan baru ingat bagaimana caranya.
 
-"Bayangan-nada itu," kata Gren, "sedang mengetuk."
+"Bayangan-nada itu," kata Gren, "bergerak dengan irama yang sama seperti ketukan yang dibicarakan penjaga-pendengar. Itu saja yang kutahu. Mesin ini mencatat pola, Sera — ia tidak mencatat maksud."
 
 Sera menatap garis kedua itu.
 
-"Aku tidak tahu apa yang terjadi," lanjut Gren. "Aku tidak tahu mengapa mereka bergerak sekarang. Tetapi aku tahu satu hal: mereka tidak mencoba masuk. Mereka mencoba —" Ia berhenti, mencari kata-kata. "— mereka mencoba berbicara."
+"Aku tidak tahu siapa yang ada di baliknya," lanjut Gren. "Aku tidak tahu mengapa garis kedua ini mulai bergerak beberapa minggu lalu, atau mengapa ia makin teratur sejak kau bangun. Aku Durn; aku mendengarkan dengan tanganku, dan mesin ini tidak berbohong soal pola. Tetapi soal siapa dan mengapa — itu bukan keahlianku. Itu keahlianmu."
 
-"Bagaimana kau tahu?" tanya Mira.
+Ia meletakkan tangannya di mesin itu — dan untuk pertama kalinya, Sera melihat sesuatu di matanya yang tidak pernah ia lihat sebelumnya: bukan keheranan, bukan ketakutan, tetapi kehati-hatian orang yang tahu batas alatnya sendiri.
 
-Gren menatapnya. "Karena aku Durn. Kami mendengarkan dengan tangan kami. Mesin ini tidak berbohong — dan ketika kau menyentuhnya, kau bisa merasakan apa yang dirasakannya."
+"Yang bisa kukatakan hanya ini: garis kedua itu tidak menekan garis pertama. Ia mengikuti. Ia menjawab setiap frasa lagu dunia dengan frasa bayangannya sendiri, terlambat sepersekian detak, seperti gema yang belajar." Gren menoleh ke arah Sera. "Dan sejak kau bangun, keterlambatannya menyusut. Seolah-olah ada yang mulai mendengarkan dari sisi sini."
 
-Ia meletakkan tangannya di mesin itu — dan untuk pertama kalinya, Sera melihat sesuatu di matanya yang tidak pernah ia lihat sebelumnya: bukan keheranan, bukan ketakutan, tetapi sesuatu yang lebih dalam, sesuatu yang telah tumbuh di dalam dirinya selama berminggu-minggu, sesuatu yang tidak bisa ia jelaskan.
+Sera menatapnya lama — Durn tua yang telah memperbaiki mesin dunia, yang telah mendengarkan dengan tangannya, yang menolak mengarang apa yang tidak ditunjukkan mesinnya — dan untuk pertama kalinya, ia merasa bahwa ia tidak sendirian.
 
-"Mereka telah menunggu selama-lamanya," kata Gren, pelan. "Mereka telah mendengarkan lagu ini selama-lamanya — dari balik batas itu. Mereka tidak bisa masuk. Mereka tidak bisa berbicara. Mereka hanya bisa mengetuk — dan mengetuk — dan mengetuk — dan tidak ada yang menjawab."
+"Kau tidak mengarang," katanya.
 
-Ia menoleh ke arah Sera.
-
-"Dan kemudian kau bangun. Scepter of the Dawn — catatan pertama, pulpen yang menulis nada pertama. Dan untuk pertama kalinya dalam seribu tahun, ada seseorang di dunia ini yang bisa mendengar mereka."
-
-Sera menatapnya lama — Durn tua yang telah memperbaiki mesin dunia, yang telah mendengarkan dengan tangannya, yang telah melihat apa yang tidak bisa dilihat orang lain — dan untuk pertama kalinya, ia merasa bahwa ia tidak sendirian.
-
-"Kau bisa mendengar mereka juga," katanya.
-
-Gren menggeleng. "Aku tidak bisa mendengar mereka. Aku hanya bisa merasakan mereka — melalui mesin ini. Tetapi kau — kau bisa mendengar mereka secara langsung. Kau satu-satunya."
+Gren menggeleng. "Aku tidak bisa mendengar mereka. Aku hanya bisa merasakan polanya — melalui mesin ini. Tetapi kau — kau bisa merasakan denyutnya secara langsung. Kau satu-satunya."
 
 Ia menunjuk ke garis kedua itu — garis yang mengalir, pelan, seperti bayangan yang sedang belajar bergerak.
 
-"Dan jika kau bisa mendengar mereka," katanya, "maka kau bisa menjawab mereka."
+"Dan jika polanya memang menunggu jawaban," katanya, "maka kau satu-satunya yang bisa menjawab."
 
 ---
 
@@ -125,31 +117,27 @@ Garis pertama — lagu dunia — bernyanyi dengan dua belas nada. Utuh. Hangat. 
 
 Garis kedua — gema — mengalir dengan pelan, seperti bayangan yang sedang menunggu.
 
-Sera menutup matanya. Ia mendengarkan — benar-benar mendengarkan, dengan cara yang hanya bisa dilakukan oleh catatan yang telah mendengarkan selama seribu tahun — dan untuk pertama kalinya, ia mendengar sesuatu yang belum pernah ia dengar sebelumnya.
+Sera menutup matanya. Ia mendengarkan — benar-benar mendengarkan, dengan cara yang hanya bisa dilakukan oleh catatan yang telah mendengarkan selama seribu tahun — dan untuk pertama kalinya, ia merasakan pola itu utuh.
 
-Bukan ketukan.
+Bukan kata-kata. Tidak ada suara yang menyeberang dari balik batas itu, dan tidak ada kata yang bisa dibawanya. Yang ada hanya tekanan yang tersusun: frasa lagu dunia, lalu gema bayangannya yang menjawab sepersekian detak kemudian — lagi, dan lagi, dengan kesabaran yang tidak pernah berubah.
 
-Kata-kata.
-
-Bukan kata-kata yang diucapkan. Bukan kata-kata yang ditulis. Tetapi kata-kata yang dirasakan — kata-kata yang telah menunggu selama-lamanya untuk keluar, kata-kata yang telah menjadi ketukan, kata-kata yang sekarang, untuk pertama kalinya, mulai terbentuk.
-
-*Kami mendengar lagumu.*
+Seperti sesuatu yang telah mendengar lagu ini selama-lamanya, dan hanya bisa membuktikan bahwa ia mendengar dengan cara menggemakannya kembali.
 
 Sera membuka matanya.
 
-"Kami mendengar kalian," bisiknya.
+"Kalian mendengar kami," bisiknya. "Selama ini, kalian mendengar kami."
 
-Dan untuk pertama kalinya, garis kedua itu — gema yang telah diam selama-lamanya — berhenti mengetuk.
+Dan untuk pertama kalinya, garis kedua itu — gema yang telah diam selama-lamanya — berhenti sejenak.
 
-Ia mendengarkan.
+Seolah-olah mendengarkan balik.
 
 Ketika Sera turun dari platform itu, Gren dan Wren dan Mira menunggunya di bawah — dan mereka melihat sesuatu di matanya yang belum pernah mereka lihat sebelumnya.
 
-"Mereka mendengar kita," kata Sera, dan suaranya tidak bergetar. "Mereka mendengar lagu kita. Selama ini — selama-lamanya — mereka mendengarnya dari balik batas itu. Dan mereka tidak pernah bisa menjawabnya."
+"Mereka mendengar kita," kata Sera, dan suaranya tidak bergetar. "Itulah yang ditunjukkan mesin Gren: gema yang mengikuti setiap frasa lagu kita. Selama ini mereka mendengarnya dari balik batas itu — dan satu-satunya cara mereka membuktikannya adalah menggemakannya kembali, sebagai ketukan."
 
-"Mereka mengetuk untuk didengar," kata Wren, pelan. "Bukan untuk masuk."
+"Jadi mereka tidak menekan untuk masuk," kata Wren, pelan.
 
-"Bukan untuk masuk," ulang Sera. "Mereka mengetuk untuk didengar — dan untuk pertama kalinya, mereka tahu bahwa kita mendengar mereka."
+"Polanya tidak menekan," kata Sera. "Ia mengikuti. Aku belum tahu siapa mereka — tetapi apa pun yang menggemakan lagumu selama-lamanya sedang menunggu lagumu menggemakan balik."
 
 Untuk sesaat, tidak ada yang berbicara.
 
@@ -171,7 +159,7 @@ Sera menatapnya lama.
 
 ---
 
-Mereka berangkat keesokan paginya — Gren ikut, karena mesin itu bisa berbicara melalui tangannya, dan Gren bisa merasakan apa yang tidak bisa dirasakan orang lain.
+Mereka berangkat keesokan paginya — hari kesebelas. Gren ikut, karena mesin itu bisa berbicara melalui tangannya, dan Gren bisa merasakan apa yang tidak bisa dirasakan orang lain. Tiga kuda mereka tinggal di Durvahl, kelelahan setelah tiga hari dipacu; jalan setapak gunung menuju persimpangan Ruins of the Vael memang tidak bisa dilalui kuda. Mulai dari sini, mereka berjalan kaki.
 
 Di belakang mereka, di lereng gunung, Toren menatap mereka pergi — dan ia tidak bergerak.
 

@@ -3,9 +3,9 @@ title: "Bab 9: The Dimmers"
 chapter: 9
 ---
 
-Pada hari kelima belas, Scepter of the Deep meredup — dan Sera merasakannya seperti kehilangan anggota tubuh.
+Pada hari keenam belas, Scepter of the Deep meredup — dan Sera merasakannya seperti kehilangan anggota tubuh.
 
-Mereka sedang berlari — berlari melalui hutan, berlari menuju Heart Garrison, berlari melawan waktu — ketika Sera berhenti di tengah langkah, terhuyung, dan jatuh berlutut.
+Mereka sedang berjalan cepat — hari kedua perjalanan pulang empat hari menuju Heart Garrison, melawan waktu — ketika Sera berhenti di tengah langkah, terhuyung, dan jatuh berlutut.
 
 "Sera!" Mira berbalik, berlari ke arahnya. "Sera, apa yang terjadi?"
 
@@ -17,7 +17,7 @@ Wren berlutut di sampingnya. "Berapa lama sampai yang lain menyusul?"
 
 Sera menutup matanya. Ia mendengarkan — mendengarkan delapan nada yang tersisa, mendengarkan lagu yang sedang dikunci — dan apa yang ia dengar membuat hatinya yang baru terasa berat.
 
-"Tidak lama," katanya. "Satu per satu. Delapan Scepter, delapan tahap. Ketika yang terakhir meredup — ketika segel itu selesai — batas itu akan tertutup selamanya."
+"Tidak lama," katanya. "Satu per satu. Delapan Scepter di altar, delapan tahap penarikan. Ketika kedelapannya meredup, temboknya hampir tertutup — dan Toren akan menungguku sebagai nada kesembilan untuk menyempurnakannya. Kalau ia berhasil memaksaku masuk, batas itu tertutup selamanya."
 
 "Dan para pendengar itu?" tanya Iris, pelan. "Yang di balik batas itu?"
 
@@ -29,9 +29,9 @@ Untuk sesaat, tidak ada yang berbicara.
 
 "Kalau begitu kita harus lebih cepat," kata Gren. "Kita harus—"
 
-"Kita tidak bisa lebih cepat," kata Vox, pelan. "Kita sudah berlari secepat yang kita bisa. Dan Toren — Toren tidak berlari. Ia sudah di sana."
+"Kita tidak bisa lebih cepat," kata Vox, pelan. "Kita sudah berjalan secepat yang kita bisa — empat hari perjalanan, dan ini hari kedua. Dan Toren — Toren tidak berjalan. Ia sudah di sana."
 
-Sera menatap ke arah Heart Garrison — ke arah delapan saudaranya yang sedang meredup satu per satu — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan selama seribu tahun:
+Sera menatap ke arah Heart Garrison — ke arah saudara-saudaranya yang sedang ditarik satu per satu — dan untuk pertama kalinya, ia merasakan sesuatu yang belum pernah ia rasakan selama seribu tahun:
 
 Keputusasaan.
 
@@ -75,11 +75,11 @@ Arden menatapnya lama — lama sekali — dan kemudian ia berkata, pelan:
 
 Ia mengangkat tangannya — dan untuk pertama kalinya, Sera melihat sesuatu yang belum pernah ia lihat pada orang lain: di sekitar tangan Arden, cahaya berputar — cahaya yang sama dengan cahaya Scepter, cahaya yang sama dengan cahaya Hearth, cahaya yang sama dengan cahaya lagu itu sendiri.
 
-"Delapan Scepter," kata Arden, pelan. "Delapan nada. Toren sedang memadamkannya satu per satu — dan setiap kali ia memadamkan satu, segel itu menjadi lebih kuat. Ketika delapan meredup — ketika hanya kau yang tersisa, Sera — segel itu akan selesai."
+"Delapan Scepter di altar," kata Arden, pelan. "Delapan nada. Toren sedang menariknya satu per satu ke dalam tembok — dan setiap kali satu meredup, segel itu menjadi lebih kuat. Tetapi dengarkan aku baik-baik: delapan yang meredup belum berarti segel selesai. Temboknya akan berlubang satu nada — nadamu."
 
-"Dan batas itu akan tertutup selamanya," kata Sera.
+"Dan batas itu akan tertutup selamanya kalau aku ikut ditarik," kata Sera.
 
-"Batas itu akan tertutup," kata Arden. "Dan sesuatu yang telah menunggu selama-lamanya akan terdiam."
+"Ya," kata Arden. "Dan sesuatu yang telah menunggu selama-lamanya akan terdiam. Tetapi selama lubang itu ada, suara masih bisa menyeberang — dan hanya kau yang bisa membawanya."
 
 Ia menatap Sera dengan mata yang tenang.
 
@@ -141,11 +141,11 @@ Sera menatapnya.
 
 "Aku?"
 
-"Kau Scepter of the Dawn," kata Arden. "Kau catatan pertama. Kau pulpen yang menulis nada pertama. Kau satu-satunya yang bisa mendengar ketukan itu — dan kau satu-satunya yang bisa menjawabnya."
+"Kau Scepter of the Dawn," kata Arden. "Kau catatan pertama. Kau pulpen yang di tangan Vael menuliskan nada pertama sistem itu. Kau satu-satunya yang bisa membawa suara menyeberang — dan kau satu-satunya yang bisa menjawab ketukan itu."
 
 Ia berhenti sejenak, mengumpulkan kata-kata.
 
-"Segel itu dibuat dari delapan Scepter. Tetapi ia tidak bisa selesai tanpa Scepter kesembilan — tanpa kau. Selama kau bebas, segel itu tidak akan pernah sempurna. Dan selama segel itu tidak sempurna — selama ada satu nada yang tidak ditarik ke dalam tembok itu — ada satu hal yang bisa kau lakukan."
+"Segel itu dibangun dari delapan Scepter di altar. Tetapi ia tidak bisa sempurna tanpa Scepter kesembilan — tanpa kau. Selama kau bebas, temboknya berlubang satu nada. Dan selama lubang itu ada — selama ada satu nada yang tidak ditarik ke dalam tembok itu — ada satu hal yang bisa kau lakukan."
 
 "Apa yang bisa kulakukan?"
 

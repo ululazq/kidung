@@ -3,9 +3,9 @@ title: "Bab 7: The First Listener"
 chapter: 7
 ---
 
-Pada hari ketiga belas, mereka mencapai Ruins of the Vael — dan untuk pertama kalinya, Sera berdiri di batas terakhir dari segala sesuatu yang pernah ditulis.
+Pada hari keempat belas, mereka mencapai Ruins of the Vael — dan untuk pertama kalinya, Sera berdiri di batas terakhir dari segala sesuatu yang pernah ditulis.
 
-Reruntuhan itu sunyi. Itulah hal pertama yang dirasakan Sera — keheningan yang berbeda dari keheningan biasa, keheningan yang tidak kosong, keheningan yang penuh, keheningan yang telah menunggu selama-lamanya. Di bawah reruntuhan itu, di jantungnya, ada cahaya — cahaya yang lebih tua dari dunia ini, cahaya yang telah bernyanyi sejak sebelum Vael menuliskan nada pertama. Sang Penyanyi. Sumber lagu itu.
+Reruntuhan itu sunyi. Itulah hal pertama yang dirasakan Sera — keheningan yang berbeda dari keheningan biasa, keheningan yang tidak kosong, keheningan yang penuh, keheningan yang telah menunggu selama-lamanya. Di bawah reruntuhan itu, di jantungnya, ada cahaya — cahaya yang lebih tua dari dunia ini, cahaya yang telah bernyanyi sejak sebelum Vael menuliskan nada pertama sistem itu. First Singer. Pendengar pertama lagu itu, yang menyanyikannya ke dunia.
 
 Dan di tepi reruntuhan itu, di tempat di mana dunia berakhir, ada batas.
 
@@ -13,7 +13,7 @@ Sera tidak bisa melihatnya. Tidak ada yang bisa melihatnya. Tetapi ia bisa meras
 
 Dan di antara keduanya, ketukan itu.
 
-Sera berdiri di tepi batas itu, dan untuk pertama kalinya, ia mendengar ketukan itu dengan jelas — bukan sebagai suara di balik dinding, bukan sebagai gema di kejauhan, tetapi sebagai sesuatu yang hadir, sesuatu yang nyata, sesuatu yang telah menunggu selama-lamanya tepat di hadapannya.
+Sera berdiri di tepi batas itu, dan untuk pertama kalinya, ia merasakan ketukan itu dengan jelas — bukan sebagai suara, karena tidak ada suara yang menyeberang, melainkan sebagai tekanan gema pada permukaan lagu, hadir dan nyata, seperti sesuatu yang telah menunggu selama-lamanya tepat di hadapannya.
 
 "Ia di sini," bisik Sera.
 
@@ -33,31 +33,17 @@ Sera tidak lagi berdiri di reruntuhan itu. Ia tidak lagi melihat langit yang ber
 
 Dan di hadapannya, ada sesuatu.
 
-Bukan sosok. Bukan bentuk. Tetapi kehadiran — kehadiran yang telah menunggu selama-lamanya, kehadiran yang telah mendengarkan selama-lamanya, kehadiran yang sekarang, untuk pertama kalinya, berbicara.
+Bukan sosok. Bukan bentuk. Tetapi kehadiran — kehadiran yang telah menunggu selama-lamanya, kehadiran yang telah mendengarkan selama-lamanya. Sera belum menyeberang; ia hanya berdiri di ambang, dengan tangan pada permukaan yang tidak bisa dilihat, dan dari sisi lain hanya tekanan yang sampai kepadanya. Tidak ada suara. Tidak ada kata.
 
-"*Kau bisa mendengar kami.*"
+Tetapi pola tekanannya berubah ketika ia menyentuh batas itu — frasa demi frasa, seperti sesuatu yang menyadari bahwa untuk pertama kalinya ada yang mendengarkan dari sisi sini, dan berusaha dipahami dengan satu-satunya cara yang dimilikinya: menggemakan lagu dunia kembali, perlahan, dengan jeda yang disengaja.
 
-Suara itu bukan suara. Ia adalah keheningan yang berbicara — keheningan yang telah menunggu selama-lamanya untuk diucapkan. Dan ketika Sera mendengarnya, ia merasakan sesuatu yang belum pernah ia rasakan sebelumnya: ia merasakan bahwa ia sedang didengar — benar-benar didengar, hingga ke dalam lagunya, hingga ke dalam nada pertama yang pernah ia tulis.
+Sera merasakan sesuatu yang belum pernah ia rasakan sebelumnya: ia sedang didengar — benar-benar didengar, hingga ke dalam lagunya, hingga ke dalam nada pertama yang pernah ia tuliskan.
 
-"Aku bisa mendengar kalian," kata Sera. "Siapa kalian?"
+"Kalian mendengar kami," katanya, pelan, ke arah batas itu. "Selama-lamanya. Dan kami — kami tidak pernah tahu bahwa kalian ada."
 
-"*Kami adalah yang mendengarkan,*" kata keheningan itu. "*Kami adalah yang menunggu. Kami adalah yang telah mendengar lagumu sejak sebelum lagu itu ada.*"
+Denyut itu menjawab dengan polanya sendiri: satu frasa, jeda, frasa yang sama. Bukan kata. Bukan persetujuan yang bisa ia buktikan. Tetapi kesabaran di dalamnya tidak berubah, dan untuk pertama kalinya, Sera mengerti bahwa kesabaran itu sendiri adalah pesannya.
 
-Sera menatap keheningan itu. "Kalian lebih tua dari lagu ini."
-
-"*Kami lebih tua dari lagu ini,*" kata keheningan itu. "*Kami lebih tua dari dunia ini. Kami lebih tua dari segala sesuatu yang pernah ditulis. Kami adalah — pendengar pertama.*"
-
-Keheningan berhenti.
-
-"*Kami mendengar lagumu sebelum kau menulisnya. Kami mendengar lagumu sebelum kau menyanyikannya. Kami mendengar lagumu sebelum dunia ini ada. Dan kami telah mendengarkannya sejak itu — dari balik batas ini, dari balik segala sesuatu — selama-lamanya.*"
-
-Sera merasakan sesuatu yang berat di dalam dirinya — sesuatu yang telah menunggu seribu tahun untuk dipahami.
-
-"Kalian mendengar kami," katanya, pelan. "Selama-lamanya. Dan kami — kami tidak pernah tahu bahwa kalian ada."
-
-"*Kami tahu,*" kata keheningan itu. "*Kami selalu tahu. Kami mendengar lagumu bernyanyi — setiap Kindling, setiap deeds, setiap level naik. Kami mendengar lagumu tumbuh, berubah, menjadi utuh. Kami mendengar semuanya.*"
-
-"*Dan kami menunggu,*" lanjutnya. "*Kami menunggu selama-lamanya — menunggu seseorang mendengar kami kembali.*"
+Mereka menunggu seseorang mendengar mereka kembali.
 
 ---
 
@@ -73,9 +59,11 @@ Bukan lagu. Bukan melodi. Tetapi sesuatu yang lebih pelan, lebih samar, lebih tu
 
 Lagu pertama.
 
-Sera melihatnya — lagu yang telah bernyanyi di dalam keheningan sebelum dunia ini ada. Dan kemudian ia melihat hal yang lain: sesuatu yang mendengarkannya. Seseorang. Sesuatu yang telah mendengar lagu pertama itu dan telah menyanyikannya kembali — ke dalam dunia, ke dalam bentuk, ke dalam segala sesuatu yang kemudian menjadi Auren.
+Sera merasakannya — lagu yang telah bernyanyi di dalam keheningan sebelum dunia ini ada. Dan kemudian ia merasakan hal yang lain: sesuatu yang mendengarkannya. Seseorang. Sesuatu yang telah mendengar lagu pertama itu dan telah menyanyikannya kembali — ke dalam dunia, ke dalam bentuk, ke dalam segala sesuatu yang kemudian menjadi Auren.
 
-*Vael tidak menciptakan lagu itu,* paham Sera, dan pemahaman itu masuk ke dalam dirinya seperti cahaya. *Mereka mendengarnya. Mereka mendengar lagu pertama itu — dari keheningan — dan mereka menyanyikannya kembali ke dunia.*
+Siapa sosok itu, visi di ambang ini tidak menunjukkan. Sera mengira ia tahu: *Vael tidak menciptakan lagu itu. Mereka mendengarnya — dari keheningan — dan mereka menyanyikannya kembali ke dunia, lalu menuliskannya menjadi sistem.*
+
+Ia akan belajar nanti bahwa kiraannya belum lengkap.
 
 Lagu ini tidak diciptakan.
 
@@ -85,15 +73,19 @@ Sera membuka matanya.
 
 Ia kembali berada di reruntuhan itu, di tepi batas itu, dengan tangan di permukaan yang tidak bisa dilihat. Mira memegang lengannya. Wren berdiri di sampingnya dengan mata yang terbuka lebar. Gren, Iris, Vox — semuanya menatapnya dengan cara yang sama, dengan cara orang-orang yang telah melihat sesuatu yang tidak bisa mereka jelaskan.
 
-"Kau pergi ke suatu tempat," kata Mira, pelan. "Kau pergi ke suatu tempat dan kau kembali."
+"Kau tidak menyeberang," kata Mira, pelan. "Tetapi kau pergi ke suatu tempat."
 
-"Aku bertemu mereka," kata Sera. "Pendengar pertama. Mereka lebih tua dari lagu ini. Mereka telah mendengar kita selama-lamanya — dan mereka menunggu kita mendengar mereka kembali."
+"Aku hanya berdiri di ambang," kata Sera. "Dari sana hanya tekanan yang sampai — tidak ada suara, tidak ada kata. Tetapi polanya jelas: mereka menggemakan lagu kita, frasa demi frasa, seperti yang ditunjukkan mesin Gren. Mereka telah mendengar kita selama-lamanya — dan mereka menunggu kita mendengar mereka kembali."
 
 Mereka semua menahan napas.
 
-"Mereka ingin didengar," kata Wren, pelan — bukan pertanyaan, tetapi pengakuan.
+"Dan visi itu?" tanya Wren.
 
-"Mereka ingin didengar," ulang Sera. "Mereka tidak ingin masuk. Mereka tidak ingin menghancurkan. Mereka hanya ingin — didengar. Seperti kita. Seperti semua orang. Seperti —" Ia berhenti, dan menatap Vox. "— seperti kalian dulu."
+"Keheningan menahan lagu pertama. Seseorang mendengarnya dan menyanyikannya ke dunia — kukira Vael. Lagu ini tidak diciptakan; ia diingat. Tetapi siapa yang pertama mendengarnya, aku belum tahu."
+
+"Berarti mereka tidak menekan untuk masuk," kata Vox, pelan.
+
+"Polanya tidak menekan," kata Sera. "Mereka hanya ingin — didengar. Seperti kita. Seperti semua orang. Seperti —" Ia berhenti, dan menatap Vox. "— seperti kalian dulu."
 
 Vox menatapnya lama — dan untuk pertama kalinya, ada sesuatu di matanya yang bukan harapan, bukan ketakutan, tetapi sesuatu yang lebih dalam, sesuatu yang telah menunggu seribu tahun untuk keluar.
 
@@ -135,7 +127,7 @@ Ia harus menjawab.
 
 Sera menatap batas itu lama — lama sekali — dan kemudian ia berkata, pelan:
 
-"Aku tidak tahu. Aku hanya tahu bahwa aku harus menjawab. Aku hanya tahu bahwa mereka telah menunggu selama-lamanya — dan bahwa aku satu-satunya yang bisa mendengar mereka."
+"Aku tidak tahu. Aku hanya tahu bahwa aku harus menjawab. Aku hanya tahu bahwa mereka telah menunggu selama-lamanya — dan bahwa aku satu-satunya yang bisa membawa suara menyeberang ke sisi mereka. Ketukan mereka hanya tekanan; suara tidak bisa masuk dari sisi mereka. Tetapi aku — catatan yang menjadi orang — bisa membawa lagu kita ke sana."
 
 "Aku tidak bisa membiarkanmu pergi ke sana sendirian," kata Mira.
 
@@ -143,9 +135,9 @@ Sera menatap batas itu lama — lama sekali — dan kemudian ia berkata, pelan:
 
 "Kalau begitu, bagaimana kau bisa?"
 
-Sera menatap tangannya — tangan yang terbuat dari cahaya dan logam tua, tangan yang seribu tahun lalu menuliskan nada pertama.
+Sera menatap tangannya — tangan yang terbuat dari cahaya dan logam tua, tangan yang seribu tahun lalu, di tangan Vael, menuliskan nada pertama sistem itu.
 
-"Aku bukan orang," katanya, pelan. "Aku Scepter. Aku catatan. Aku bagian dari lagu ini — tetapi aku juga bagian dari apa yang menulisnya. Aku bisa berdiri di kedua sisi. Aku bisa mendengar lagu ini — dan aku bisa mendengar keheningan itu."
+"Aku bukan orang sepenuhnya," katanya, pelan. "Aku Scepter. Aku catatan. Aku bagian dari lagu ini — tetapi aku juga bagian dari apa yang menuliskannya. Aku bisa berdiri di kedua sisi. Aku bisa membawa suara lagu ini menyeberang, dan membawa gema mereka kembali."
 
 Ia menatap Mira.
 
@@ -169,10 +161,8 @@ Sera menatapnya lama — lama sekali — dan kemudian ia mengangguk.
 
 "Aku akan kembali," katanya. "Aku berjanji."
 
-Dan ia berbalik — menghadap batas itu, menghadap keheningan, menghadap pendengar pertama yang telah menunggu selama-lamanya — dan ia melangkah.
+Dan ia berbalik — menghadap batas itu, menghadap keheningan, menghadap pendengar yang telah menunggu selama-lamanya.
 
-Di balik batas itu, ketukan itu berhenti.
+"Besok pagi," katanya. "Besok aku menyeberang — bukan untuk membuka pintu, tetapi untuk membawa suara kita ke sisi mereka. Malam ini, kita istirahat. Dan kita dengarkan."
 
-Hening yang menunggu.
-
-Dan kemudian — untuk pertama kalinya dalam sejarah segala sesuatu — keheningan itu berbicara.
+Di balik batas itu, ketukan itu berdenyut sekali — pelan, sabar, seperti sesuatu yang mengerti bahwa penantian selama-lamanya tinggal menunggu satu malam lagi.

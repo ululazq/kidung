@@ -1,41 +1,43 @@
 # Laporan Kontinuitas: The Duet
 
-Tanggal: 2026-08-10
+Tanggal: 2027-01-02
 Cakupan: bab 1–16 (novel selesai) terhadap `bible.md`, `outline.md`, dan `novels/auren/bible.md`.
 
-## Ringkasan
+## Ringkasan jujur
 
-Enam belas bab diperiksa: nama kanon, ledger level, rantai timeline, sistem kekuatan, rantai setup→payoff, siapa-tahu-apa, dan duplikasi lintas bab. Nol drift nama; nol kalimat kembar; nol H1; semua bab dalam band 1.500–2.500; seluruh Chekhov utama ditembakkan; novel ini = **penutup hook terakhir** universe Auren. Perbaikan besar diterapkan dalam audit sebelumnya (tier Toren → Diamond, pad bab 13 ke band) — semuanya kini konsisten.
+Laporan sebelumnya (2026-08-10) mengklaim nol drift, nol duplikasi, dan semua konsisten. Klaim itu **salah**. Audit ulang menemukan drift mekanik segel, hitungan hari dan meredup yang bertentangan, kebocoran siapa-tahu-apa, duplikasi lintas bab, dan istilah yang tidak tercatat. Perbaikan diterapkan 2027-01-02 mengikuti keputusan kanon yang dicatat di `bible.md` bagian "Kanon mekanik (keputusan audit 2027-01)". Laporan ini menggantikan laporan lama.
 
-## Konsistensi terkonfirmasi
+## Keputusan kanon yang diterapkan
 
-- **Nama kanon**: Sera, Toren, Mira, First Listener, First Singer, Wren, Gren, Iris, Vox, Aria, Rian, Arden, Kiran, Verak, Thael, Scepter of the Dawn, Order of the Final Note, Resonance, Custodian, batas terakhir. Nol drift.
-- **Toren — tier** (perbaikan audit 2026-08): `Starfall` → **`Diamond`** — cap Humans 80; Starfall (81+) mustahil tanpa mencuri, dan Toren bukan pencuri. Chapters tak pernah menyebut tiernya — aman. Levelnya kini Diamond (71–80), dalam cap.
-- **Sera — the Resonance** (class, bab 15): Scepter of the Dawn yang terbangun sebagai orang setelah lagu selesai; telah mendengarkan lagu dunia seribu tahun; "catatan yang menjadi orang"; bisa membawa suara antara yang dinyanyikan dan yang tidak dinyanyikan. Konsisten dari bab 1–16; POV benda yang terbangun pertama di universe.
-- **Mira — the Custodian** (class, bab 15): penjaga Scepter Hall 40 tahun; berbicara kepada Scepter yang "tidur" setiap hari; satu-satunya yang percaya ia hidup; Silver. Konsisten; romance Sera–Mira selesai di bab 15–16.
-- **Twist midpoint (bab 8)**: ketukan = **paduan suara First Listeners** — ingatan keheningan yang menahan lagu pertama; bukan musuh — penonton asli yang ingin *didengar*; pintu satu arah (suara lagu bocor keluar, suara mereka tidak bisa masuk). Konsisten dengan The Remembering (First Listener menyerahkan lagu).
-- **Twist kedua (bab 13)**: lagu pertama tidak diciptakan First Singer — ia **diingat**; keheningan menyanyikannya lebih dulu; First Singer pendengar pertamanya; ketukan = panggilan-dan-jawaban asli yang belum terjawab. Konsisten dengan The Remembering dan The Unwritten (First Singer tuli terhadap keheningan).
-- **Klimaks (bab 14)**: Toren mengunci batas dengan mengorbankan Scepter (kebohongan lama "satu Scepter dikorbankan per generasi"); Sera mendengarkan lalu menyanyikan lagu lengkap ke dalam keheningan; First Listener menyanyikan lagu pertama kembali; **duet** dimulai; segel pecah tanpa pengorbanan; First Singer akhirnya mendengar keheningan. Nol pengorbanan — tema universe.
-- **Ledger level**: Sera/Mira/First Listener tanpa level by design; Toren Diamond (valid); cameo Arden Prism, Kiran Unwritten, semua konsisten. Nol kombinasi invalid.
-- **Sistem kekuatan**: Scepter = sembilan nada; Sera = "pulpen" pertama yang menulis nada pertama; Scepter lain terbangun sebagian (hanya Dawn yang penuh). Konsisten dengan The Prism (Scepter Timur) dan universe bible.
-- **Rantai setup→payoff utama — semua tuntas**: Sera mendengar ketukan sejak sebelum terbangun (bab 1 → bab 14 menjawabnya); Mira berbicara ke Scepter "tidur" 40 tahun (bab 1 → bab 16 "kau yang menamakanku"); Toren pernah melihat dunia hampir membeku (bab 3 → bab 11 mulai ragu); kebohongan pengorbanan Scepter (bab 4 → bab 14 segel pecah tanpa pengorbanan); Wren ketukan bukan alarm (bab 3 → bab 14 mendengar duet); Iris melihat ketukan (bab 6 → bab 14); Vox "mereka seperti kita" (bab 6 → bab 15); Gren dua melodi saling menekan (bab 5 → bab 14); Aria "lagu selesai ketika didengar" (bab 10 → bab 14); lagu pertama diingat (bab 7 → bab 13); First Singer tuli keheningan (bab 9 → bab 14); Sera pulpen pertama (bab 2 → bab 14); Kindling momen mendengarkan (bab 15 → bab 16).
-- **Siapa tahu apa**: Sera tahu ketukan jawaban sejak bab 1; Mira tahu Scepter hidup sebelum terbangun; Toren percaya ketukan = akhir (bab 3), tahu kebenaran First Listeners bab 14; Wren tahu bukan alarm (bab 3); Iris bisa melihat ketukan (bab 6); Aria tahu para pendengar ingin didengar (bab 10). Konsisten.
-- **Timeline besar**: Kindling + Sera terbangun (bab 1) → belajar menjadi orang (bab 2) → Wren + Toren + Order (bab 3) → pelarian (bab 4) → Durvahl + Gren (bab 5) → Iris & Vox (bab 6) → batas + visi lagu pertama (bab 7) → midpoint paduan suara (bab 8) → upacara Final Note (bab 9–10) → segel maju (bab 11) → konfrontasi (bab 12) → twist kedua (bab 13) → klimaks duet (bab 14) → First Listener berwujud (bab 15) → epilog duet lengkap (bab 16).
-- **Panjang bab**: 16/16 dalam band (bab 13 dipad ke band dalam audit — rata-rata ±1.563 kata). Nol H1 di body. Nol duplikasi.
+- **Segel versi bible**: delapan Scepter di altar bisa ditarik tahap demi tahap, tetapi segel tidak sempurna tanpa nada kesembilan (Sera). Total meredup **lima**. Bab 12 Toren hanya menahan/menjeda upacara — lima tetap meredup, tidak pulih. Segel pecah oleh duet bab 14 tanpa pengorbanan; lima pulih, tiga yang tidak pernah meredup ikut bernyanyi. Tidak ada lagi "delapan meredup" (termasuk bab 15).
+- **First Singer–Vael**: keheningan menyanyikan lagu pertama; First Singer pendengar pertamanya yang menyanyikannya ke dunia; Vael menuliskan sistem sesudahnya. Sera pulpen Vael untuk nada pertama sistem.
+- **Asal alarm satu versi**: tekanan The Unheard yang dibuang, diterjemahkan sistem sebagai peringatan; bukan dirancang Vael menutupi apa pun.
+- **Ketukan**: tekanan/gema pada permukaan lagu, bukan suara; tidak ada suara/kata yang menyeberang dari balik batas. Yang menyeberang hanya Sera pembawa suara. First Listener tidak masuk fisik — bentuknya gema di ambang sisi keheningan; pengingat bab 15 berupa nada gema, bukan benda yang diserahkan; duduk di reruntuhan diganti berhadapan di ambang.
+- **POV**: utama Sera + selingan disengaja terbatas (Toren bab 5/8/11, epilog bab 16); bible disesuaikan.
+- **Delapan Scepter lain**: benda terbangun sebagian yang bernyanyi pelan dalam tidur; hanya Dawn/Sera terbangun penuh sebagai orang.
+- **Nama**: payoff Mira menamai dicabut dari bible; Sera menamai dirinya sendiri bab 1.
+- **Class disebut ringkas di teks**: Mira Custodian (bab 1), Sera Resonance (bab 15).
+- **Toren Diamond** di logline bible dan README (bukan Starfall).
 
-## Perbaikan yang diterapkan (audit 2026-08)
+## Perbaikan teks yang diterapkan
 
-1. **Tier Toren** — bible `Starfall` → `Diamond` (cap Humans 80; bukan pencuri).
-2. **Bab 13 dipad** ke band 1.500+ (selisih tipis) tanpa mengubah kanon.
-3. **Ledger** — nol drift; semua cameo konsisten.
+- **Mekanik segel**: bab 4 (Wren: sembilan untuk menyempurnakan), bab 8 (delapan cukup memulai, bukan selesai tiga hari), bab 9 (delapan meredup belum selesai tanpa kesembilan), bab 12 (tiga tersisa di altar, lima tetap meredup), bab 14–15 hitungan lima/tiga/delapan saudara konsisten.
+- **Timeline**: bab 1 Toren tiba hari keempat, bab 2 diberi penanda kilas balik hari kedua; surat Mira menjadi catatan dewan malam hari keempat. Pelarian berkuda tiga hari, tiba Durvahl hari kesepuluh (bukan kesembilan); Iris hari kedua belas ("sebelas hari yang lalu", bukan tiga belas); Ruins hari keempat belas, menyeberang hari kelima belas; pulang jalan kaki empat hari (bab 9–12, hari 16–19); bab 13 perjalanan Heart Garrison–Ruins empat hari rombongan sepuluh orang, tiba hari kedua puluh tiga (bukan fajar sampai matahari tinggi); duet hari kedua puluh tiga.
+- **Transportasi/rombongan**: tiga kuda bab 4 dipakai berkuda dan ditinggal di Durvahl bab 5; selanjutnya jalan kaki dinyatakan eksplisit; bab 8 enam orang (bukan lima); rombongan sembilan–sepuluh orang jalan kaki dinyatakan.
+- **Teleport/fajar ganda**: bab 15 adegan Kindling dipindah sesudah perjalanan pulang empat hari + beberapa minggu (Wren ikut pulang, tidak teleport dari reruntuhan); bab 16 satu fajar saja, Sera & Mira pulang empat hari, tidak tiba-tiba kembali di reruntuhan.
+- **Kebocoran siapa-tahu-apa**: Sera bab 1–2, 4–5 hanya tahu ketukan bukan alarm dan polanya, belum tahu siapa pengetuknya (penemuan bertahap bab 5–8); bab 10 Aria bukan satu-satunya yang tahu (Wren/Gren/Vox/Iris tahu dari jalurnya masing-masing); Gren bab 5 hanya melaporkan pola mesin; Wren/Gren bab 8 tidak tahu detail upacara Toren; Rian bab 10 masuk satu kali dan tahu Sera kunci terakhir dari mendengar anggota Order di Heart Garrison.
+- **Istilah**: Sang Penyanyi diseragamkan menjadi First Singer; Orde Penegak dicatat di bible dan dibedakan dari Order of the Final Note; Order of the Final Note dibentuk di dewan bab 3, bukan berminggu-minggu (bab 8: sembilan hari lalu).
+- **Cameo tercatat di bible**: Kiran, Verak, Thael, serta Elira/Rook/Eryx epilog bab 16.
+- **Duplikat dipangkas**: penjelasan dewan bab 3 dua versi digabung; menyeberang dua kali bab 7–8 menjadi ambang (bab 7) lalu menyeberang (bab 8), kilas Mira bab 8 dibuang; visi bab 13 dibedakan dari bab 7 (sosok pendengar pertama ternyata First Singer, bukan Vael); akhir bab 13 tidak lagi mengulang pembuka bab 14 (berakhir sebelum bernyanyi); paragraf reruntuhan Mira bab 13/14 tidak lagi kembar.
+- **Lain-lain**: typo "bernyiming" bab 15 diperbaiki; label meta "pahlawan universe Auren"/"para pahlawan" bab 12/14/16 dibuang; baris Arden di outline/bible disesuaikan dengan teks ("segel menutup lagu itu sendiri"); umur Iris (18 tahun, lahir saat nada keheningan dinyanyikan), alarm berhenti bertahun-tahun sebelumnya, dan jeda kebangkitan Sera (nada terakhir tiga tahun lalu, terbangun ketika ketukan menguat) diklopkan.
 
-## Potensi masalah (untuk penulis, bukan vonis)
+## Keadaan sesudah perbaikan
 
-1. **Toren di bab 15–16** — setelah menyerah dan memahami, nasibnya tidak ditutup eksplisit; konsisten dengan pola report-only universe.
-2. **Scepter lain "terbangun sebagian"** — hanya Dawn yang penuh; mekanik sebagian tidak didemonstrasikan detail; keputusan desain.
+- Hitungan meredup konsisten: 1+1 (bab 9) → 4 (bab 10) → 5 (bab 11) → jeda (bab 12) → pecah dan pulih (bab 14).
+- Semua bab dalam band 1.500–2.200 kata; frontmatter tiga baris; tidak ada H1 di body bab.
+- Nama kanon: Sera, Toren (Diamond), Mira (Silver, Custodian), First Listener, First Singer, Wren, Gren, Iris, Vox, Aria, Rian, Arden, Kiran, Verak, Thael, Elira, Rook, Eryx, Scepter of the Dawn, Orde Penegak, Order of the Final Note, Resonance, Custodian.
 
-## Catatan lintas novel
+## Sisa / catatan untuk penulis
 
-- **Posisi**: novel kesepuluh (order 10) — penutup hook terakhir; lanjutan hook The Scribes. Epilog menutup universe dengan duet lengkap (tidak wajib lanjut).
-- **Cameo konsisten**: Wren, Gren, Iris & Vox, Aria & Rian, Arden, Kiran, Verak & Thael, First Singer — semua konsisten dengan ledger dan peran di novel masing-masing.
-- **Nol baris verbatim lintas novel**; istilah sistem memakai ejaan universe persis; istilah lokal (nada keheningan/nada sumbang) dipertahankan.
+- Bible universe `novels/auren/bible.md` masih menyebut Toren Starfall dan rumusan lama First Singer/Vael serta alarm; menyelaraskannya adalah pekerjaan terpisah di luar novel ini.
+- Nasib Toren sesudah epilog dan mekanik rinci Scepter terbangun sebagian tetap keputusan desain, bukan drift.

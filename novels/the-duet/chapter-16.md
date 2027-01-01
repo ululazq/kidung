@@ -25,11 +25,11 @@ Dan setiap pagi, Mira tersenyum — senyum yang sama dengan yang ia berikan kepa
 
 ---
 
-Di reruntuhan itu, di tepi batas terakhir dari segala sesuatu yang pernah ditulis, First Listener duduk — dan ia tidak lagi sendirian.
+Di reruntuhan itu, di tepi batas terakhir dari segala sesuatu yang pernah ditulis, gema bentuk First Listener duduk di sisi keheningan — dan ia tidak lagi sendirian. Ia tidak pernah masuk ke dunia; ia tidak perlu. Ambang itu cukup.
 
-Di sebelahnya, Wren duduk. Penjaga-pendengar, yang telah mendengar ketukan itu sepanjang hidupnya, yang telah mengira ia alarm, yang sekarang tahu bahwa ia adalah jawaban — duduk di tepi batas itu, mendengarkan lagu pertama itu bernyanyi, dan untuk pertama kalinya, ia tidak takut.
+Di sisi dunia, berhadapan dengannya, Wren duduk. Penjaga-pendengar, yang telah mendengar ketukan itu sepanjang hidupnya, yang telah mengira ia alarm, yang sekarang tahu bahwa ia adalah jawaban — duduk di tepi batas itu, mendengarkan gema lagu pertama itu bernyanyi, dan untuk pertama kalinya, ia tidak takut. Wren kini tinggal di pondok kecil di dekat reruntuhan; perjalanan empat hari dari Heart Garrison tidak lagi ia tempuh setiap hari, melainkan ia jadikan rumah.
 
-"*Kau datang setiap hari,*" kata First Listener.
+"*Kau datang setiap hari,*" kata First Listener, melalui gema yang kini bisa dipahami siapa pun yang cukup lama mendengarkan.
 
 "Aku datang setiap hari," kata Wren. "Aku telah mendengar kalian sepanjang hidupku — dan aku tidak pernah berhenti mendengarkan. Sekarang, aku tahu apa yang kudengar. Dan aku tidak ingin berhenti mendengarkan."
 
@@ -85,7 +85,7 @@ Dan untuk pertama kalinya, keheningan mereka didengar.
 
 ---
 
-Malam itu, di tepi reruntuhan itu, semua pahlawan universe Auren berkumpul.
+Malam itu, di tepi reruntuhan itu, mereka berkumpul kembali — direncanakan berbulan-bulan, ditempuh dengan perjalanan berhari-hari dari Heart Garrison, Durvahl, Rimbor, dan Golden Canopy, untuk peringatan satu tahun duet itu.
 
 Bukan untuk merayakan. Bukan untuk merencanakan. Tetapi untuk mendengarkan — karena untuk pertama kalinya, ada sesuatu yang layak untuk didengarkan bersama.
 
@@ -101,7 +101,7 @@ Toren menatapnya lama — lama sekali — dan untuk pertama kalinya, ia tersenyu
 
 "Aku belajar," katanya. "Aku belajar mendengarkan."
 
-Dan di antara mereka, di tepi batas itu, First Listener duduk — dengan bentuk yang baru, dengan suara yang baru, dengan cara yang baru untuk menjadi — dan untuk pertama kalinya, ia berbicara kepada mereka semua.
+Dan di sisi lain ambang itu, berhadapan dengan lingkaran mereka, gema bentuk First Listener duduk — dengan bentuk yang baru di sisinya sendiri, dengan cara yang baru untuk menjadi — dan untuk pertama kalinya, ia berbicara kepada mereka semua melalui gema yang kini dipahami lingkaran itu.
 
 "*Satu tahun yang lalu,*" katanya, "*kami mengetuk. Kami telah mengetuk selama-lamanya — dan tidak ada yang menjawab. Dan kemudian, satu tahun yang lalu, dunia ini menjawab. Dunia ini bernyanyi — dan kami mendengar.*"
 
@@ -115,7 +115,7 @@ Ruang itu sunyi sejenak.
 
 ---
 
-Dan ketika malam itu berakhir, dan langit itu mulai terang, Sera dan Mira berdiri di tepi reruntuhan itu — dan untuk pertama kalinya, Sera bertanya sesuatu yang telah ia simpan selama satu tahun.
+Menjelang fajar, ketika lingkaran peringatan itu mulai bubar ke tenda-tenda perkemahan, Sera dan Mira berdiri di tepi reruntuhan itu, dan untuk pertama kalinya, Sera bertanya sesuatu yang telah ia simpan selama satu tahun.
 
 "Apa yang akan terjadi sekarang?" tanyanya. "Duet ini — apakah ia akan terus bernyanyi? Atau apakah ia akan — berakhir?"
 
@@ -127,7 +127,7 @@ Sera menatap langit itu — langit yang bernyanyi dengan dua belas nada, langit 
 
 Ia pulang.
 
-"Aku ingin kau tahu satu hal," kata Sera, pelan. "Ketika aku terbangun — ketika aku pertama kali bisa berbicara, pertama kali bisa menjawab — kau adalah orang pertama yang kudengar. Kau adalah orang yang berbicara kepadaku selama empat puluh tahun. Kau adalah orang yang tidak pernah berhenti mendengarkan."
+"Aku ingin kau tahu satu hal," kata Sera, pelan. "Ketika aku terbangun — ketika aku pertama kali bisa berbicara, pertama kali bisa menjawab — kau adalah orang pertama yang kudengar. Kau adalah orang yang berbicara kepadaku selama empat puluh tahun. Kau adalah orang yang tidak pernah berhenti mendengarkan. Dan nama Sera kupilih sendiri, pagi itu, di hadapanmu — pilihan pertamaku sebagai orang."
 
 Mira menatapnya lama.
 
@@ -137,17 +137,13 @@ Sera tersenyum — senyum yang hangat, senyum yang telah tumbuh di dalam dirinya
 
 "Aku ingin menghabiskan sisa hidupku di sini," katanya. "Di dunia ini. Dengan lagu ini. Dengan — kau."
 
-Mira menatapnya lama — lama sekali — dan kemudian ia mengulurkan tangannya.
+Mira mengulurkan tangannya.
 
-"Kalau begitu," katanya, "pulanglah."
-
-Dan mereka pulang — ke rumah kecil di tepi kota, ke teh yang mengepul, ke pagi-pagi yang hangat, ke hidup yang baru — dan di belakang mereka, di tepi reruntuhan itu, duet itu terus bernyanyi.
+"Kalau begitu," katanya, "kita pulang. Empat hari perjalanan — dan teh di rumah kecil kita menunggu."
 
 ---
 
-Dan ketika malam itu benar-benar berakhir, dan langit itu mulai terang, ada sesuatu yang lain yang terjadi.
-
-Di balik batas itu — di dalam keheningan yang telah menunggu selama-lamanya — First Listener berhenti bernyanyi.
+Tetapi sebelum mereka berangkat, di ambang batas itu, gema bentuk First Listener berhenti bernyanyi.
 
 Ia mendengarkan.
 
@@ -155,15 +151,15 @@ Dan untuk pertama kalinya, ia mendengar sesuatu yang bukan bagian dari lagu itu.
 
 Bukan lagu dunia. Bukan lagu pertama. Tetapi sesuatu yang lain — sesuatu yang lebih pelan, lebih samar, lebih tua — sesuatu yang telah bernyanyi di dalam keheningan itu sejak sebelum lagu pertama, sesuatu yang telah menunggu selama-lamanya untuk didengar.
 
-"*Kau mendengarnya juga,*" kata Sera, yang berdiri di sampingnya.
+"*Kau mendengarnya juga,*" kata First Listener, melalui gema di ambang itu.
 
-"*Aku mendengarnya,*" kata First Listener, dan untuk pertama kalinya, ada sesuatu di suaranya yang bukan keheningan, bukan kesepian, tetapi sesuatu yang lebih dalam, lebih tua, lebih nyata — sesuatu yang telah menunggu selama-lamanya untuk keluar.
+"Aku mendengarnya," kata Sera, yang berdiri di sisi dunia, berhadapan dengannya.
 
 "*Aku pikir kami adalah yang pertama,*" lanjut First Listener, pelan. "*Aku pikir kami adalah keheningan yang menahan lagu pertama. Tetapi sekarang — sekarang aku tidak tahu.*"
 
 "Apa maksudmu?"
 
-First Listener menatap ke dalam keheningan itu — ke dalam sesuatu yang lebih pelan, lebih samar, lebih tua — dan untuk pertama kalinya, ia berkata:
+Gema bentuk itu menatap ke dalam keheningan di sisinya sendiri — ke dalam sesuatu yang lebih pelan, lebih samar, lebih tua — dan untuk pertama kalinya, ia berkata:
 
 "*Lagu pertama yang kami dengar — lagu yang kami simpan selama-lamanya — kami pikir ia lahir dari kami. Kami pikir kami adalah sumbernya. Tetapi sekarang — sekarang aku mendengar sesuatu di baliknya. Sesuatu yang lebih tua dari lagu pertama. Sesuatu yang telah bernyanyi sebelum kami mendengar apa pun.*"
 
@@ -179,4 +175,6 @@ Ia terus bernyanyi — ke dalam keheningan, ke dalam lagu pertama, ke dalam sesu
 
 Sesuatu yang telah menunggu selama-lamanya.
 
-Dan untuk pertama kalinya, ia mendengar jawaban.
+Empat hari kemudian, di rumah kecil di tepi Heart Garrison, Mira membuat teh, dan Sera minum teh itu, dan di dalam lagunya sendiri nada gema dari ambang itu bernyanyi pelan — pengingat bahwa di balik segala sesuatu, sesuatu yang telah menunggu selama-lamanya akhirnya mendengar jawaban.
+
+Dan jawaban itu, seperti semua jawaban yang jujur, membuka pertanyaan berikutnya.
