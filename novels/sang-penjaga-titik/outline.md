@@ -58,17 +58,17 @@ Satu baris per bab. Format: perubahan status → status lama jadi status baru.
 | 3 | Inah | 3 (Kersa, pemangkasan, tepi dunia yang hanyut) | Inah istri → janda; janji "tidak akan pernah lagi" | selesai |
 | 4 | Inah | 3 (kepala kampung, dunia melupakan, Juru Potong datang) | Inah penjaga kampung → tahu perangkap sedang disiapkan | selesai |
 | 5 | Inah | 3 (ultimatum, Pemangkas, ruang hangat) | Inah kepala kampung → memilih memotong | selesai |
-| 6 | Inah | 3 (Rangga tiba, potongan berdenyut, kebenaran) | Inah penyimpan janji → calon pemotong jembatan | selesai |
-| 7 | Inah | 3 (malam, ujung jembatan, potongan di bawah kaki) | Inah penjaga → pemotong jembatan | selesai |
-| 8 | Inah | 3 (semalam, akar membungkus, kuburan di bawah Titik) | Inah pemotong → penggali kubur yang menjaga | selesai |
+| 6 | Inah | 3 (Rangga tiba di pondok jaga ujung utara, belum menyeberang, potongan berdenyut, tabung dititipkan di asrama, kebenaran) | Inah penyimpan janji → calon pemotong jembatan | selesai |
+| 7 | Inah | 3 (malam, satu-satunya penyeberangan Rangga dari utara, jembatan dipotong di bawah kakinya) | Inah penjaga → pemotong jembatan | selesai |
+| 8 | Inah | 3 (malam yang sama: mayat diserahkan pemangkas, dikubur semalam suntuk, potongan di bawah mayat, akar membungkus) | Inah pemotong → penggali kubur yang menjaga | selesai |
 | 9 | Inah | 3 (tahun pertama, Titik tiap malam, gudang serap) | Inah penggali kubur → penjaga Titik | selesai |
 | 10 | Inah | 3 (Dina tumbuh, upacara ditunda, lengan kiri) | Inah penjaga Titik → penunda upacara anaknya | selesai |
 | 11 | Inah | 3 (dunia melupakan, Damar & Senja, malu dan bangga) | Inah penjaga rahasia → penyangga kebohongan | selesai |
-| 12 | Inah | 3 (Pemangkas kembali, perjanjian, nama Ayu) | Inah penyimpan → pemberi nama untuk waktu | selesai |
-| 13 | Inah | 3 (jembatan dipotong ulang, dipanggil Widura, pengakuan di sel, kuburan terbuka, tabung dibuka, Juru Potong meletakkan pisau) | Inah penjaga rahasia → saksi kebenaran keluar | selesai |
-| 14 | Inah | 3 (Widura tiba, Ranting disambung, pengakuan di Titik, kata-kata Dina, dibawa ke Sarang) | Inah penyembunyi → yang mengaku di depan semua | selesai |
-| 15 | Inah | 3 (sidang Dewan, vonis kembali ke Ranting, hidup di dapur umum, upacara Dina, Juru Potong kembali) | Inah terhukum → kembali untuk berdiri di antara | selesai |
-| 16 | Inah | 3 (Pangkal, antara guru dan anak, lengan kiri dipotong, akar kedua dianyam, jembatan dianyam kembali, vonis diringankan) | Inah pemotong → penjaga yang membiarkan disambung | selesai |
+| 12 | Inah | 3 (Pemangkas kembali, perjanjian dua malam sebelum Ayu pergi, nama Ayu, Juru Potong menunggu di tepi kampung) | Inah penyimpan → pemberi nama untuk waktu | selesai |
+| 13 | Inah | 3 (jembatan dipotong ulang, Ayu pergi lalu ditangkap ke sel Sarang, dipanggil Widura, pengakuan di sel, perjalanan pulang, kuburan terbuka, Jaya membawa tabung, tabung dibuka, Juru Potong meletakkan pisau, Ranting mulai hanyut) | Inah penjaga rahasia → saksi kebenaran keluar | selesai |
+| 14 | Inah | 3 (Ranting hanyut tiga hari, Dina terluka lengan kiri, pagi ketiga berhenti, Widura tiba sore itu, pengakuan di Titik sore berikutnya, kata-kata Dina, dibawa ke Sarang) | Inah penyembunyi → yang mengaku di depan semua | selesai |
+| 15 | Inah | 3 (sidang Dewan, vonis kembali ke Ranting, hidup di dapur umum memotong kayu, upacara Dina umur 15 dan akar menyatu di lengan kirinya, kabar Nuri, Juru Potong kembali) | Inah terhukum → kembali untuk berdiri di antara | selesai |
+| 16 | Inah | 3 (Pangkal, antara guru dan anak, lengan kiri Inah dipotong, akar kedua dianyam, jembatan dianyam kembali, Dina mengikat tali Ayu dan Jaya mengikat talinya, vonis diringankan) | Inah pemotong → penjaga yang membiarkan disambung | selesai |
 
 ## Target kata per bab
 

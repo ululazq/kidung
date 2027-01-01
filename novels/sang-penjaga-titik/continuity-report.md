@@ -1,55 +1,55 @@
 # Continuity Report: Sang Penjaga Titik
 
-Novel ke-7 universe Lautan Akar, POV Mak Inah (Inah). Menutup celah kanon terbesar yang tersisa: 12 tahun keheningan antara malam pemotongan Jembatan Utara dan sang-penjalin.
+Novel POV Mak Inah (Inah), orang pertama **retrospektif lampau**: narator sudah melewati semuanya dan bercerita kembali. Pengetahuan yang baru diperoleh kemudian hanya masuk dengan penanda eksplisit ("baru kemudian aku tahu…").
+
+Laporan ini diganti pada audit kontinuitas 16 bab. Laporan sebelumnya mengklaim konsistensi yang tidak terbukti di teks (antara lain tenggat perjanjian, umur Dina, dan arah penyeberangan Rangga). Isi di bawah adalah keadaan setelah perbaikan, bukan klaim bahwa tidak ada sisa masalah antar-novel.
+
+## Keputusan kanon yang dikunci dalam audit ini
+
+- **Satu penyeberangan malam Rangga dari utara.** Rangga tiba senja di ujung seberang Jembatan Utara, berhenti di pondok jaga ujung utara, makan dan tidur di sana. Inah yang menyeberang menemuinya dan pulang lebih dulu. Rangga menyeberangi jembatan itu satu kali, malam itu, dari utara masuk ke kampung untuk melanjutkan ke jalur selatan menuju Sarang — dan jembatan dipotong di bawah kakinya. Tidak ada penyeberangan siang, tidak ada perjalanan balik ke utara.
+- **Mayat diserahkan pemangkas dan dikubur semalam suntuk pada malam jembatan.** Dua Pemangkas mengangkat tubuh Rangga yang utuh terbungkus serat dan menyerahkannya kepada Inah malam itu juga. Inah menggali di bawah Titik dan menguburnya sebelum fajar. Karena itu pagi berikutnya kampung benar berkata "jembatan putus semalam", dan dua hari kemudian Inah benar berkata jembatan putus "dua malam lalu".
+- **Posisi potongan: di dasar lubang, di bawah mayat.** Bukan di dada Rangga. Penggalian bab 13 menemukan mayat lebih dulu, lalu potongan di bawahnya.
+- **Koleksi potongan Inah dikubur di bawah Titik sejak malam Kersa** (bab 3), di samping dan lebih dangkal dari lubang kuburan Rangga. Di bawah tikar Inah hanya ada simpul guru, lalu sementara potongan Pangkal pada malam jembatan, lalu pisau rumah tangga yang dikubur malam berikutnya.
+- **Perjanjian dua malam sebelum Ayu pergi** (patokan sang-penjalin). Tenggatnya dua malam, bukan dua minggu dan bukan dua bulan. Juru Potong menunggu di tepi kampung, tidak kembali ke Sarang (perjalanan Ranting–Sarang 3–4 hari sekali jalan). Penggalian akhirnya terjadi jauh sesudah tenggat itu lewat, setelah penangkapan Ayu, panggilan Widura, dan perjalanan pulang Inah; penundaannya dijelaskan oleh perintah Widura dan Juru Potong yang menunggu.
+- **Umur Dina dikunci:** lahir ~14 tahun lalu; bayi ketika Kersa hanyut; 2 tahun ketika jembatan dipotong; 3 tahun pada tahun pertama sesudahnya (bab 9); 4 tahun bertanya tentang ayahnya; 5 tahun di Titik; 9 tahun ketika anak seusianya mulai menjalin dan upacaranya mulai ditunda; penundaan itu berjalan 4 tahun sampai percakapan umur 13 tahun (bab 10); 12 tahun berhenti diajari membaca potongan; **14 tahun di sang-penjalin** (bab 12–14); **15 tahun di sang-penganyam** (upacara bab 15 dan sesudahnya).
+- **Selisih murid ke jembatan 18 tahun.** Inah berumur 28 tahun ketika menjadi murid Juru Potong, ~30 tahun lalu; jembatan dipotong 12 tahun lalu. Frasa "dua puluh tahun kemudian" untuk malam jembatan diganti "delapan belas tahun kemudian". Dina mengikat simpul guru di pangkal jembatan ~30 tahun setelah Inah mempelajarinya.
+- **Tabung Rangga dititipkan di asrama penghubung Sarang**, di antara catatan-catatannya, dan percakapan itu terjadi di pondok jaga (bab 6). Inah mencarinya di gudang serap Ranting tiap tengah malam **pada tahun pertama** saja, berhenti setelah Dina mengikutinya, dan mencarinya sekali lagi pagi setelah perjanjian. Tabung itu ditemukan Jaya, dibawa ke Ranting bersama Ayu, dan dibuka Ayu saat penggalian.
+- **Lengan kiri Dina:** terluka oleh akar putus ketika Ranting hanyut (bab 14, dibalut Mbok Surti), lalu akar Titik baru menyatu di bekas luka itu saat upacara Jalinnya (bab 15), sehingga lengan akar di bab 16 sudah ditanam sebelumnya.
+- **Tali Ayu dan tali Jaya diikat dalam adegan** di pangkal jembatan yang baru dianyam (bab 16): Dina mengikat tali Ayu dengan simpul guru, Jaya menyeberang dari utara dan mengikat talinya di sampingnya.
 
 ## Posisi di timeline universe
 
 | Rentang | Peristiwa |
 |---|---|
-| ~30 th lalu | Inah murid Juru Potong; simpul guru; memilih kampung, bukan pisau |
+| ~30 th lalu | Inah (28 th) murid Juru Potong; simpul guru; memilih kampung, bukan pisau |
 | ~28 th lalu | Menikah dengan Harja (Kampung Kersa) |
-| ~15 th lalu | Dina lahir |
-| ~14 th lalu | **Kampung Kersa dipangkas dan hanyut** — Harja terpotong bersama kampungnya; Dina (bayi) diselamatkan anyaman Harja, dikembalikan Juru Potong; Inah berjanji "tidak akan pernah lagi"; mengubur koleksi potongannya di bawah Titik |
-| ~13 th lalu | Inah kepala Kampung Ranting; kunjungan peringatan Juru Potong ("Widura sedang menyiapkan sesuatu") |
-| ~12 th lalu | **Malam pemotongan Jembatan Utara**: ultimatum Widura lewat Juru Potong; Rangga tiba memercayai Inah; jembatan dipotong di bawah kakinya; potongan ditangkap, mayat + potongan dikubur di bawah Titik; mitos Benih lahir; lengan kiri Inah mati rasa |
-| ~12 th → kini | 12 tahun menjaga kuburan; mencari tabung Rangga di gudang serap tiap tengah malam; menunda upacara Dina; jembatan baru ditanam (menyimpan suara Rangga); Pangkal Layu resmi (3 th lalu), Damar & Senja "hanyut" (dipotong Juru Tebas) |
-| Kini − 2 hari | **Perjanjian**: Pemangkas datang dengan perintah gali Titik; Inah memberikan lokasi Titik + nama Ayu untuk menunda penggalian; memotong ulang jembatan yang menumbuhkan suara Rangga (sang-penjalin bab 2) |
-| Kini (sang-penjalin) | Kuburan terbuka (bab 13); tabung Rangga dibuka — suaranya didengar kampung; Juru Potong meletakkan pisau (bab 14); Widura dipecat; pengakuan Inah di Titik (bab 15); sidang Sarang (pangkal bab 14) — vonis: kembali ke Ranting |
-| Kini + 1–7 minggu (sang-penganyam) | Hidup di dapur umum Mbok Surti, memotong kayu (ibu jari kanan memutih); upacara Dina; Juru Potong kembali (4 tali Titik); perjalanan ke Pangkal; Inah berdiri di antara guru dan anak — pisau Juru Potong mengenai lengan kirinya; Dina menganyam akar kedua |
-| Kini + 7 minggu (sang-penganyam bab 14–16) | **Dina menganyam kembali Jembatan Utara**; lengan kiri Inah kembali terasa; vonis diringankan di sidang Ranting; adegan akhir di pangkal jembatan ("Ia mengingat tanganku yang memotong...") |
+| ~14 th lalu | Dina lahir; **Kampung Kersa dipangkas dan hanyut** — Harja terpotong bersama kampungnya dan hanyut bersama Dina dalam gendongannya; anyaman Harja menyelamatkan Dina, Juru Potong mengembalikannya; Inah berjanji "tidak akan pernah lagi"; koleksi potongannya dikubur di bawah Titik |
+| ~13 th lalu | Inah kepala Kampung Ranting; kunjungan peringatan Juru Potong |
+| 12 th lalu, tiga hari sebelum | Ultimatum Widura lewat Juru Potong di gubuk Inah |
+| 12 th lalu, malam jembatan | Rangga tiba di pondok jaga ujung utara, belum menyeberang; menyeberang satu kali malam itu dari utara; jembatan dipotong di bawah kakinya; potongan ditangkap Inah; mayat utuh diserahkan pemangkas malam itu juga; Inah mengubur mayat dan potongan (potongan di bawah mayat) semalam suntuk di bawah Titik; mitos Benih lahir; lengan kiri Inah mati rasa |
+| 12 th → kini | Menjaga kuburan; mencari tabung di gudang serap tiap tengah malam pada tahun pertama lalu berhenti; jembatan baru ditanam dan menyimpan suara Rangga; menunda upacara Dina sejak ia berumur 9 tahun; Pangkal Layu resmi 3 tahun lalu; kabar Damar & Senja hanyut |
+| Dua malam sebelum Ayu pergi | **Perjanjian**: Pemangkas datang dengan perintah gali Titik; Inah memberikan lokasi Titik + nama Ayu untuk menunda penggalian dua malam; Juru Potong menunggu di tepi kampung |
+| Keesokan hari perjanjian | Inah mencari tabung di gudang serap pagi hari, memotong ulang jembatan siangnya |
+| Dua malam setelah perjanjian | Ayu pergi menuju Pangkal sebelum fajar; kemudian ditangkap pemangkas di jalur utara dan dikurung di sel Sarang |
+| Sesudah itu | Utusan Widura memanggil Inah; perjalanan ke Sarang 3 hari; pengakuan di sel Ayu; perjalanan pulang 3 hari; Ayu tiba kembali malam sebelum penggalian bersama Jaya yang membawa tabung Rangga |
+| Penggalian | Kuburan terbuka; mayat keluar lebih dulu, potongan di bawahnya; tabung dibuka Ayu; Juru Potong meletakkan pisau dan menyerahkan potongan kepada Jaya; Jaya berlari ke Pangkal; Ranting mulai hanyut |
+| Tiga hari hanyut | Dina terluka lengan kiri; pagi ketiga kampung berhenti hanyut karena Jaya menyambungkan potongan di Pangkal; Widura tiba sore itu dan dibawa Penjaga Pangkal; pengakuan Inah sore berikutnya; Dina berumur 14 tahun |
+| Sidang dan sesudahnya | Perjalanan ke Sarang; sidang; vonis kembali ke Ranting; hidup di dapur umum Mbok Surti memotong kayu (ibu jari kanan memutih dalam minggu-minggu sesudah sidang, bukan 12 tahun); upacara Dina umur 15 tahun, akar menyatu di lengan kirinya; Bu Nilam datang; kabar Nuri tentang tali empat Titik |
+| Pangkal dan jembatan | Perjalanan ke Pangkal 3 hari; Bu Nilam menyimpan catatan Rangga 12 tahun sejak ia hilang; Inah berdiri di antara guru dan anak, pisau mengenai lengan kirinya; Dina menganyam akar kedua; perjalanan pulang 3 hari; Dina menganyam kembali Jembatan Utara, mengikat tali Ayu, Jaya mengikat talinya; vonis diringankan oleh sidang Ranting yang dipimpin Wibawa |
 
-## Fakta kanon yang dipatok (sumber)
+Jarak tempuh yang dipakai konsisten: Ranting–Sarang 3–4 hari sekali jalan, Ranting–Pangkal 3 hari.
 
-- **Inah yang memotong jembatan, bukan Pemangkas** — dengan pisau rumah tangga ("bukan pisau melengkung para pemangkas... pisau rumah tangga" — sang-penjaga-pangkal bab 8; "Aku yang memotong jembatan itu, Ayu. Bukan Pemangkas. Aku." — sang-penjalin bab 8). Pola potongan = pola pemangkas karena ia murid Juru Potong (sang-penganyam bab 1: "Potongan pemangkas... tiga jari dari ujung, satu tarikan"; "guru lamanya: Juru Potong").
-- **Rangga berlari di malam hari dengan potongan di dada**, memanggil nama kepala kampung, mengangkat potongan ("Ini bukan Benih. Ini potongan Pangkal. Dan aku akan membawanya ke Sarang"), jembatan dipotong di bawah kakinya, potongan jatuh dari dadanya dan ditangkap Inah, mayat dibungkus akar dan dikubur di bawah Titik, bekerja semalam suntuk mengulang "satu nyawa untuk tiga ratus nyawa" (sang-penjaga-pangkal bab 8).
-- **Ultimatum Widura**: "rangga harus hilang, potongan itu harus hilang, kampung yang menyembunyikannya harus tetap diam — kalau tidak, Ranting akan dipangkas seperti kampung-kampung yang lain" (sang-penjaga-pangkal bab 8; sang-penjalin bab 8).
-- **Suami Inah "dipotong dari Jalinan bersama kampungnya"** (sang-penjalin bab 8) — di sini dinamai **Harja**, dari Kampung Kersa; pemangkasan ~14 th lalu dalam jendela "Widura memangkas kampung-kampung" (timeline ~40 → ~12 th). Inah "berdiri di tepi dunia yang hanyut dan berjanji: tidak akan pernah lagi" (sang-penjaga-pangkal bab 8).
-- **Janji Inah disimpan Penjaga Pangkal**: "denyut janji yang tidak pernah padam, denyut yang berkata jangan" (sang-penjaga-pangkal bab 8) — digambarkan dari sisi Inah sebagai denyut "jangan" yang tidak bisa diidentifikasi.
-- **Perjanjian dua malam sebelum Ayu pergi**: "aku memberikan lokasi Titiknya, dan namamu, supaya mereka menunda penggalian. Supaya aku punya waktu" (sang-penjalin bab 8).
-- **Mak Inah ke gudang serap tiap tengah malam** (dilihat Dina — sang-penjalin bible) — dijelaskan: mencari tabung Rangga, tidak pernah ditemukan.
-- **Dina "kau menunda upacaraku"** (sang-penjalin bab 15) — motif ketakutan Inah dijelaskan dari dalam.
-- **Jembatan Utara dipotong ulang oleh Mak Inah di sang-penjalin bab 2** ("Akar Jembatan Utara sudah mati... Satu jembatan untuk tiga ratus nyawa") — dijelaskan: jembatan yang ditanam ulang selama 12 tahun menyimpan suara Rangga; Inah memotongnya untuk membunuh ingatan sebelum penggalian.
-- **Juru Potong meletakkan pisau di kuburan Rangga** (sang-penjalin bab 13–14) — "Aku belum pernah memotong atas nama kebohongan".
-- **Sidang Sarang** (pangkal bab 14): dakwaan, pengakuan Inah, pidato Widura ("satu penghubung untuk empat puluh tahun ketenangan"), surat Jaya, vonis "kembali ke kampungmu, hidup di antara orang-orang yang kau selamatkan dan kau khianati".
-- **Sang-penganyam**: hidup di dapur umum, memotong kayu api (ibu jari kanan memutih — bab 1); berdiri antara guru dan anak; luka (bible: "Mak Inah (luka)" bab 9); Dina menganyam akar kedua (bab 13) dan Jembatan Utara (bab 14); "vonis diringankan" (bab 15); adegan akhir di jembatan (bab 16) — "Ia mengingat tanganku yang memotong, dan ia mengingat tanganmu yang menyambung. Ia tidak memilih di antara keduanya. Ia menyimpan keduanya." dan "Aku mengajarkanmu memotong. Kau mengajarkanku menyimpan."
+## Perbaikan lain yang diterapkan
 
-## Elemen baru (perluasan, bukan pembatalan)
+- Arah dan urutan bab 5–7 diluruskan; duplikat Dina disuruh ke Mbok Surti (bab 5), paragraf duplikat bab 3, penutup ulang tiga sosok dan pulang (bab 7), dan paragraf yatim Pangkal Layu serta adegan kabar yang tak urut (bab 11) dirapikan.
+- Bab 9: tangan yang mengubur Rangga (bukan ayah Dina), "mencintaiku", dan pencarian tabung di pondok jaga/gubuk Inah, bukan "gubuknya" Rangga.
+- Bab 11: Inah berdiri sendirian di tepi Kersa (Dina hanyut bersama Harja); "empat belas tahun sejak tepi dunia hanyut", bukan 28 tahun.
+- Bocor pengetahuan ditutup: Inah tidak membayangkan anak Rangga sebelum bab 6; surat Jaya dan kata Pak Leman kepada Ayu hanya masuk sebagai pengetahuan kemudian.
+- Bab 1: yang memotong 40 tahun adalah Juru Potong, bukan muridnya; potongan serat yang diambil Juru Potong tidak diklaim masih di saku Inah. Bab 5: "tangan yang tidak pernah memegang pisau pemangkas". Bab 6–7: jawaban "Ya", bukan "Ia".
+- Nama yang sebelumnya tidak ada di kanon bible kini dicatat: **Bu Nilam, Nuri, Pak Wiryo, Wibawa**, ditambah Damar & Senja yang kabarnya kini benar ada di bab 11.
 
-| Elemen | Status |
-|---|---|
-| Nama suami Inah: **Harja**; kampungnya: **Kampung Kersa** | baru — kanon hanya menyebut "suamiku" tanpa nama |
-| Inah murid Juru Potong (simpul guru, pola potongan) lalu memilih kampung | baru — konsisten "guru lamanya: Juru Potong" + pola potongan pemangkas di tangannya |
-| Anyaman Harja yang menyelamatkan Dina; Juru Potong mengembalikan Dina | baru — konsisten Dina bayi yang tidak pernah mengenal ayahnya |
-| Lengan kiri Inah mati rasa sejak malam jembatan, kembali terasa saat Dina menganyam | baru — konsisten "lengan yang memegang pisau... tergantung lemas" (sang-penganyam bab 1) |
-| Jembatan baru ditanam ulang dan menyimpan suara Rangga | baru — menjelaskan jembatan berdiri di sang-penjalin bab 2 & "suaranya tersimpan di akar Jembatan Utara" (bible sang-penjalin) |
-| Inah mencari tabung Rangga di gudang serap, tidak pernah menemukan | baru — menjelaskan detail kanon; tabung akhirnya dibuka Ayu (sang-penjalin bab 13) |
-| Pisau Juru Potong mengenai lengan kiri Inah di Pangkal (sang-penganyam bab 8–9) | baru — menjelaskan "Mak Inah (luka)" di bible sang-penganyam bab 9 |
+## Sisa dan batas laporan ini
 
-## Konsistensi yang dijaga
-
-- Tidak menyebut pemangkasan Kersa sebagai "Pemangkasan Besar" (itu = Karang Tua, ~120 th lalu).
-- Penjaga Pangkal tidak pernah tampil langsung — hanya denyut "jangan"/"pulang" yang tidak bisa diidentifikasi Inah.
-- Juru Potong tidak pernah dipanggil nama lain; tanpa nama pribadi.
-- Widura tidak "masih berkuasa" setelah sang-penjalin bab 15; Juru Potong tidak "masih memotong" setelah sang-penganyam.
-- Rangga tidak pernah diberi akhir selain yang kanon: tenggelam, dikubur di bawah Titik, nama dipulihkan di sidang.
-- Tidak ada novel lain yang boleh menuliskan Kersa/Harja sebagai masih ada — keduanya hanyut/dipangkas ~14 th lalu.
+- Audit ini hanya mengubah novel ini. Keselarasan rinci dengan sang-penjalin, sang-penganyam, pangkal, dan sang-penjaga-pangkal di luar patokan yang disebut di atas (perjanjian dua malam sebelum Ayu pergi; Dina 14 lalu 15 tahun) tidak diverifikasi ulang bab demi bab di sini; bila novel-novel itu menyebut tenggat, umur, atau urutan yang berbeda, yang perlu diselaraskan adalah penyebutan di sana atau keputusan kanon baru, bukan diam-diam dianggap sudah cocok.
+- Ayu dibebaskan dari sel Sarang dan tiba kembali bersama Jaya dijelaskan singkat sebagai akibat kekacauan Dewan; mekanisme pembebasannya tidak dirinci di novel ini.
+- Widura tiba di Ranting sore setelah kampung berhenti hanyut; rombongannya dianggap sudah dalam perjalanan mengikuti para pemangkas. Waktu tempuh rombongannya tidak dirinci.

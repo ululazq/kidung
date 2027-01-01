@@ -49,13 +49,13 @@ Ia tidak menjawab. Ia mengeluarkan sebatang akar muda dari sakunya — akar yang
 
 Aku memotongnya. Satu tarikan. Tiga jari dari ujung. Tidak ada serat yang koyak.
 
-Juru Potong mengambil kedua potongan itu — yang kusimpan dan yang kupotong — dan menatapnya lama. Lalu ia berkata: "Aku punya seorang murid, Inah. Ia memotong selama empat puluh tahun dan tidak pernah bertemu tangan seperti ini. Datanglah ke Sarang kalau kau mau belajar. Aku mengajarimu di mana memotong."
+Juru Potong mengambil kedua potongan itu — yang kusimpan dan yang kupotong — dan menatapnya lama. Lalu ia berkata: "Aku memotong selama empat puluh tahun, Inah, dan tidak pernah bertemu tangan seperti ini. Datanglah ke Sarang kalau kau mau belajar. Aku mengajarimu di mana memotong."
 
 "Aku tidak mau menjadi Pemangkas," kataku.
 
 "Siapa bilang?" Ia memasukkan kedua potongan itu ke sakunya. "Kau penjalin. Aku mengajarimu membaca akar, bukan memegang pisau. Yang kau potong, urusanmu."
 
-Ia pergi bersama dua Pemangkas itu sore harinya, dan aku tidak berpikir tentang tawarannya sampai malam, ketika aku berbaring di tikar dan menatap langit-langit yang gelap. Di dalam saku bajuku, aku menyimpan potongan serat yang kuberikan kepadanya tadi — tidak, yang ia ambil. Aku masih menyimpan satu yang lain: potongan akar yang kucoba-coba potong sejak aku kecil, yang kuberi nama, yang tidak pernah kubuang.
+Ia pergi bersama dua Pemangkas itu sore harinya, dan aku tidak berpikir tentang tawarannya sampai malam, ketika aku berbaring di tikar dan menatap langit-langit yang gelap. Kedua potongan itu sudah ia bawa pergi di sakunya; tidak ada satu pun yang kembali kepadaku malam itu. Yang masih kusimpan adalah yang lain: potongan-potongan akar yang kucoba-coba potong sejak aku kecil, yang kuberi nama, yang tidak pernah kubuang.
 
 Ibu bilang itu aneh. Orang memotong untuk membuang. Aku memotong untuk menyimpan.
 
@@ -103,7 +103,7 @@ Malam pertama di asrama, aku tidak bisa tidur. Bukan karena kerasnya tikar — k
 
 Aku berbaring di kegelapan, mendengarkan, dan aku menyadari sesuatu yang tidak pernah kupikirkan: aku tidak ingin menjadi mereka. Aku ingin belajar apa yang mereka ketahui — di mana memotong, bagaimana memotong, bagaimana membaca pola — tetapi aku tidak ingin menjadi pisau yang menggantung di pinggang orang lain.
 
-Aku tidak tahu malam itu bahwa ia salah — bahwa memilih untuk tidak memotong adalah kemewahan yang tidak bisa kuambil ketika dunia menaruh kampungku di ujung pisau. Aku tidak tahu bahwa dua puluh tahun kemudian, aku akan berdiri di ujung jembatan dengan pisau rumah tangga di tangan kiriku, melakukan potongan paling sempurna yang pernah kuhidupi, dan bahwa potongan itu akan menghantui setiap malamku sampai aku mati.
+Aku tidak tahu malam itu bahwa ia salah — bahwa memilih untuk tidak memotong adalah kemewahan yang tidak bisa kuambil ketika dunia menaruh kampungku di ujung pisau. Aku tidak tahu bahwa delapan belas tahun kemudian, aku akan berdiri di ujung jembatan dengan pisau rumah tangga di tangan kiriku, melakukan potongan paling sempurna yang pernah kuhidupi, dan bahwa potongan itu akan menghantui setiap malamku sampai aku mati.
 
 Aku hanya tahu bahwa malam itu, di halaman asrama, aku belajar dua hal: di mana memotong, dan bahwa yang dipotong tidak pernah benar-benar hilang.
 

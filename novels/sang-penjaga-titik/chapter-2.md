@@ -15,7 +15,7 @@ Hal pertama yang ia ajarkan adalah simpul guru.
 
 "Keduanya." Ia melepaskan simpul itu dan meletakkannya di tanganku. "Supaya suatu hari kau bisa memilih."
 
-Aku berlatih simpul itu sampai jari-jariku hafal tanpa kusuruh. Simpul guru, panggil orang-orang di asrama. Simpul yang bisa mengikat dan bisa memotong. Aku tidak tahu waktu itu bahwa aku akan mengikatkannya di leher hidupku — bahwa dua puluh tahun kemudian, anakku akan mengikatkannya di pangkal jembatan yang aku potong, dan bahwa simpul yang sama akan mengikat kami berdua ke sesuatu yang lebih besar daripada dosa.
+Aku berlatih simpul itu sampai jari-jariku hafal tanpa kusuruh. Simpul guru, panggil orang-orang di asrama. Simpul yang bisa mengikat dan bisa memotong. Aku tidak tahu waktu itu bahwa aku akan mengikatkannya di leher hidupku — bahwa tiga puluh tahun kemudian, anakku akan mengikatkannya di pangkal jembatan yang aku potong, dan bahwa simpul yang sama akan mengikat kami berdua ke sesuatu yang lebih besar daripada dosa.
 
 Yang kedua adalah membaca pola.
 
@@ -57,7 +57,7 @@ Juru Potong menatapku lama. Lalu ia mengangguk, seperti orang yang baru saja men
 
 "Ya." Ia menatap akar itu. "Dan setiap hari aku bertanya apakah aku bisa memilih yang lain. Itu yang membuatku masih bisa tidur, Inah. Bukan karena aku memotong dengan benar. Karena aku tahu aku bisa memilih untuk tidak."
 
-Aku tidak tahu waktu itu bahwa aku akan mengingat kata-kata itu pada malam yang paling gelap — bahwa dua puluh tahun kemudian, ketika aku berdiri di ujung jembatan dengan pisau di tangan, aku akan bertanya: bisakah aku memilih untuk tidak? Dan jawabannya akan menjadi hal yang paling berat yang pernah kutimbang.
+Aku tidak tahu waktu itu bahwa aku akan mengingat kata-kata itu pada malam yang paling gelap — bahwa delapan belas tahun kemudian, ketika aku berdiri di ujung jembatan dengan pisau di tangan, aku akan bertanya: bisakah aku memilih untuk tidak? Dan jawabannya akan menjadi hal yang paling berat yang pernah kutimbang.
 
 Pada musim kedua, aku bertemu Harja.
 

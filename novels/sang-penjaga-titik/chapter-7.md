@@ -21,17 +21,17 @@ Ia berlari seperti penghubung berlari — ringan, cepat, dengan langkah yang tid
 
 Aku tidak menjawab. Aku berdiri di ujung jembatan itu, dengan pisau di tangan kiriku, dan aku menontonnya mendekat.
 
-"Ia!" Ia berhenti di tengah jembatan, terengah-engah, dengan wajah yang bersinar oleh angin malam. "Aku sudah memikirkannya sepanjang jalan. Kalau aku tidak bisa membuktikan racun itu, aku akan membuktikan potongan ini — aku akan membawanya ke hadapan Dewan, dan aku akan membuka semuanya. Kau tahu apa yang kusadari, Mak Inah? Widura takut. Ia takut pada potongan ini. Kalau ia tidak takut, ia tidak akan menyuruhku memotongnya."
+Ia berhenti di tengah jembatan, terengah-engah, dengan wajah yang bersinar oleh angin malam. "Aku sudah memikirkannya sepanjang jalan. Kalau aku tidak bisa membuktikan racun itu, aku akan membuktikan potongan ini — aku akan membawanya ke hadapan Dewan, dan aku akan membuka semuanya. Kau tahu apa yang kusadari, Mak Inah? Widura takut. Ia takut pada potongan ini. Kalau ia tidak takut, ia tidak akan menyuruhku memotongnya."
 
 Ia mengangkat potongan itu dari dadanya — mengangkatnya tinggi, seperti orang yang mengangkat sesuatu yang suci — dan di dalam kabut itu, aku bisa melihat denyutnya, pelan dan teratur, seperti jantung yang menunggu.
 
 "Lihat," katanya. "Ini bukan Benih. Ini potongan Pangkal. Dan aku akan membawanya ke Sarang untuk membuka semuanya."
 
-Aku berdiri di ujung jembatan itu, dan aku menatapnya — lelaki yang memercayaiku, yang telah makan di rumahku, yang telah berbicara tentang anaknya dengan mata yang basah, yang tidak tahu bahwa aku telah memilih tiga hari yang lalu. Dan untuk sesaat, yang paling singkat, aku hampir berkata: lari. Lari dan jangan pernah kembali.
+Aku berdiri di ujung jembatan itu, dan aku menatapnya — lelaki yang memercayaiku, yang telah makan bersamaku di pondok jaga, yang telah berbicara tentang anaknya dengan mata yang basah, yang tidak tahu bahwa aku telah memilih tiga hari yang lalu. Dan untuk sesaat, yang paling singkat, aku hampir berkata: lari. Lari dan jangan pernah kembali.
 
 Aku tidak mengatakannya.
 
-"Aku akan membawanya ke Sarang," katanya lagi, seperti orang yang sedang meyakinkan dirinya sendiri. "Besok, kau akan mendengar kabar dari Sarang. Kabar baik. Aku janji."
+"Aku akan membawanya ke Sarang," katanya lagi, seperti orang yang sedang meyakinkan dirinya sendiri. "Dalam beberapa hari, kau akan mendengar kabar dari Sarang. Kabar baik. Aku janji."
 
 "Kau sudah berjanji," kataku.
 
@@ -65,7 +65,7 @@ Aku tidak tahu berapa lama aku berlutut di sana, dengan potongan itu di tanganku
 
 Air itu tidak pernah bergerak. Laut Bawah memakan semuanya dengan diam — tidak ada gelembung, tidak ada tangan yang muncul, tidak ada apa-apa. Aku menunggu selama yang bisa kutahan, dan kemudian aku menunggu lebih lama lagi, dan tidak ada yang datang. Di dalam dadaku, sesuatu yang hancur itu bergeser, dan aku tahu: ia sudah tidak ada. Ia tidak akan pernah ada lagi.
 
-Di dalam air itu, di tempat yang tidak bisa kulihat, pemakan akar sudah mulai bekerja. Aku tahu itu dari cara air itu tenang — terlalu tenang untuk sesuatu yang baru saja jatuh — dan aku tahu bahwa tidak akan ada yang tersisa untuk dikubur, tidak ada yang bisa ditemukan, tidak ada bukti apa pun kecuali jembatan yang putus dan aku yang berdiri di tepinya.
+Di dalam air itu, di tempat yang tidak bisa kulihat, pemakan akar mungkin sudah mulai bekerja. Aku tidak tahu. Air itu tenang — terlalu tenang untuk sesuatu yang baru saja jatuh — tetapi aku tahu tiga sosok di tepi kampung tidak akan membiarkan mayat itu hilang begitu saja. Mereka membutuhkan kuburan, dan kuburan membutuhkan tubuh. Apa pun yang tersisa dari Rangga, mereka yang akan mengangkatnya, dan aku yang akan menguburnya.
 
 Di kejauhan, di tepi kampung, tiga sosok berdiri di antara pepohonan. Mereka tidak bergerak. Mereka telah menonton semuanya — potongan itu, potongan yang jatuh, tanganku yang meraih — dan mereka tidak datang. Mereka menunggu aku pergi.
 
@@ -75,22 +75,14 @@ Salah satu dari mereka melangkah keluar dari antara pepohonan. Juru Potong. Ia b
 
 Aku berdiri di tepi jembatan yang putus itu sampai kabut menelannya. Lalu aku menggendong potongan itu, dan aku pulang ke kampung — melewati gubuk-gubuk yang tidur, melewati Titik, dengan langkah yang pelan seperti orang yang sedang membawa sesuatu yang berat — dan aku tidak menangis. Aku tidak bisa. Yang bisa kulakukan hanya berjalan, dan menggenggam potongan yang berdenyut itu, yang tidak pernah berhenti, yang menunggu sesuatu yang bahkan aku tidak tahu.
 
-Tidak ada yang muncul dari air. Tidak ada yang mengapung. Laut Bawah memakan semuanya — pemakan akar, dingin, kegelapan yang tidak pernah mengembalikan apa pun — dan Rangga, penghubung yang ingin mengubah dunia, tidak pernah muncul.
-
-Aku berdiri di tepi jembatan yang putus itu, dan aku tidak menangis. Aku tidak bisa. Ada sesuatu di dalam diriku yang lebih dalam daripada air mata — sesuatu yang hancur, yang tidak bisa diperbaiki, yang akan tinggal di sana selama sisa hidupku.
-
-*Satu nyawa untuk tiga ratus nyawa. Satu nyawa untuk tiga ratus nyawa.*
-
-Aku mengulanginya di dalam kepalaku, seperti orang yang mencoba mempercayai perhitungannya sendiri, karena kalau perhitungan itu salah, maka apa yang baru saja kulakukan tidak punya nama.
-
-Aku tidak tahu apakah perhitungan itu benar. Aku tidak pernah tahu.
-
-Yang aku tahu adalah ini: aku berdiri di tepi jembatan yang putus itu, dengan potongan Pangkal yang berdenyut di tanganku dan pisau rumah tangga di tangan yang lain, dan di kejauhan, di tepi kampung, ada tiga sosok yang berdiri di antara pepohonan — tiga sosok yang telah menonton semuanya. Aku tidak melihat wajah mereka. Aku tidak perlu. Aku tahu salah satunya adalah guruku, dan aku tahu bahwa ia tidak bergerak.
-
-Malam itu, aku menggendong potongan itu pulang ke kampung. Aku berjalan melewati gubuk-gubuk yang tidur, melewati Titik, dan aku tidak menangis. Aku tidak bisa. Yang bisa kulakukan hanya berjalan — dan menggenggam potongan yang berdenyut itu, yang tidak pernah berhenti, yang menunggu sesuatu yang bahkan aku tidak tahu.
-
-Di gubuk, aku menyembunyikannya di dalam bungkus kain di bawah tikar, di tempat yang sama dengan potongan-potongan yang kusimpan sejak kecil — dekat simpul guru yang diberikan Juru Potong, yang masih bisa mengikat, yang masih bisa memotong, yang tidak pernah kupakai. Lalu aku berbaring di samping Dina, dan aku menatap langit-langit, dan aku tidak tidur.
+Di gubuk, aku menyembunyikannya sementara di dalam bungkus kain di bawah tikar — bukan di tempat koleksiku, karena koleksi potongan sejak kecil sudah kukubur di bawah Titik sejak malam Kersa, dua tahun yang lalu. Di bawah tikar hanya ada simpul guru yang diberikan Juru Potong, yang masih bisa mengikat, yang masih bisa memotong, yang tidak pernah kupakai. Lalu aku berbaring di samping Dina, dan aku menatap langit-langit, dan aku tidak tidur. Aku menunggu pemangkas datang menyerahkan apa yang tersisa dari Rangga, karena malam itu juga aku harus menguburnya.
 
 Di bawah tikar, potongan itu berdenyut sepanjang malam — pelan, teratur, seperti jantung yang tidak tahu bahwa ia seharusnya sudah mati. Aku menyimaknya tanpa sengaja, dan di dalam denyutnya, aku mendengar apa yang selalu kudengar sejak malam Kersa: *jangan. jangan. jangan.*
 
 Aku menutup telingaku. Aku menutup mataku. Aku tidak bisa lagi.
+
+Aku berbaring di samping Dina dan mendengarkan napasnya. Ia berumur dua tahun, dan ia tidur seperti anak yang tidak tahu bahwa dunia baru saja berubah di ujung kampungnya. Di bawah tikar, potongan itu berdenyut. Di luar, kampung tidur. Di tepi kampung, di antara pepohonan, tiga sosok itu menunggu — atau sudah pergi mengangkat tubuh Rangga dari air. Aku tidak tahu yang mana. Aku hanya tahu mereka akan datang, karena kuburan yang dijanjikan Widura tidak bisa digali tanpa tubuh, dan tubuh itu tidak boleh ditemukan siapa pun selain aku.
+
+Aku memikirkan apa yang akan kukatakan kepada Dina besok, dan besoknya lagi, dan selama dua belas tahun sesudahnya. Kecelakaan, kata yang sudah disiapkan untukku. Jembatan putus semalam. Tidak ada orang asing yang lewat. Setiap kata itu sudah ada di mulutku sebelum aku mengucapkannya, seperti simpul yang sudah diikatkan orang lain di leherku.
+
+Denyut di bawah tikar tidak berhenti. *Pulang*, katanya, pelan. *Jangan*, katanya. Dua kata yang tidak bisa kujawab malam itu, dan tidak bisa kujawab selama dua belas tahun sesudahnya. Aku menekan telapak tanganku ke tikar, di atas bungkus kain itu, dan aku berjanji kepada sesuatu yang tidak bisa mendengarku: malam ini juga, sebelum fajar, aku akan menguburnya dengan tanganku sendiri. Bukan karena Widura memerintahkannya. Karena kalau orang lain yang menguburnya, aku tidak akan pernah tahu di mana ia menunggu.

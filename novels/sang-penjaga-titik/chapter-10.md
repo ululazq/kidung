@@ -51,9 +51,9 @@ Dina tumbuh menjadi anak yang pendiam, yang mengamati tangan orang sebelum wajah
 
 Ketika Dina berumur sembilan tahun, anak-anak seusianya mulai menjalin.
 
-Upacara Jalin — upacara yang mengikat seorang penjalin ke Jalinan — diadakan setiap tahun di Titik, dan setiap tahun, ketika kampung berkumpul dan anak-anak berdiri di depan dengan tali serat di tangan, Dina berdiri di tepi kerumunan dan menonton. Ia tidak pernah maju. Aku tidak pernah menyuruhnya maju.
+Upacara Jalin — upacara yang mengikat seorang penjalin ke Jalinan — diadakan setiap tahun di Titik, dan setiap tahun sejak itu, ketika kampung berkumpul dan anak-anak berdiri di depan dengan tali serat di tangan, Dina berdiri di tepi kerumunan dan menonton. Ia tidak pernah maju. Aku tidak pernah menyuruhnya maju.
 
-"Kapan aku bisa menjalin, Mak?" tanyanya, tahun itu, dengan suara yang datar — suara yang sudah belajar menahan.
+Empat tahun aku menundanya. Pada umur tiga belas tahun, setelah upacara keempat yang ia tonton dari tepi, Dina bertanya lagi, dengan suara yang datar — suara yang sudah belajar menahan. "Kapan aku bisa menjalin, Mak?"
 
 "Belum waktunya," kataku.
 
@@ -69,7 +69,7 @@ Aku tidak bisa menjawab. Aku tidak bisa berkata: karena aku takut. Karena kalau 
 
 "Ketika aku bilang," kataku.
 
-Dina tidak berkata apa-apa lagi. Ia berbalik, dan ia pergi, dan aku berdiri di tepi kerumunan, menonton anak-anak lain menjalin — menonton tali-tali itu mengikat, menonton akar-akar merespons — dan aku menyadari bahwa aku telah menunda upacara anakku selama empat tahun, dan bahwa aku akan menundanya lagi, dan lagi, selama yang kubutuhkan.
+Dina tidak berkata apa-apa lagi. Ia berbalik, dan ia pergi, dan aku berdiri di tepi kerumunan, menonton anak-anak lain menjalin — menonton tali-tali itu mengikat, menonton akar-akar merespons — dan aku menyadari bahwa aku telah menunda upacara anakku selama empat tahun sejak ia berumur sembilan tahun, dan bahwa aku akan menundanya lagi, dan lagi, selama yang kubutuhkan.
 
 Karena di bawah Titik itu, di tempat yang paling dalam, ada sesuatu yang menunggu — dan aku tahu, dengan kepastian yang tidak bisa kujelaskan, bahwa tangan anakku adalah tangan yang akan membangunkannya.
 
@@ -83,7 +83,7 @@ Sejak itu, kami belajar hidup dengan jarak itu. Dina membantu di dapur Mbok Surt
 
 Kadang-kadang, pada malam-malam yang paling sunyi, Dina duduk di sampingku di beranda, dan kami tidak berbicara, dan aku bisa merasakan pertanyaan yang ia tahan — pertanyaan yang sama, yang tidak pernah ia ucapkan, yang tumbuh di antara kami seperti akar yang tidak bisa dicabut. Aku tidak pernah menjawabnya. Aku tidak pernah bisa. Dan jarak itu — jarak yang tumbuh dari satu malam, dari satu keputusan — menjadi hal yang paling berat yang pernah kusimpan di dalam diriku.
 
-Satu-satunya malam ia hampir mengatakannya, ia berumur dua belas tahun. Kami duduk di beranda, dan hujan turun, dan setelah keheningan yang panjang, Dina berkata, tanpa menatapku: "Mak. Ada sesuatu di bawah Titik, kan?"
+Setahun sebelum percakapan itu, satu-satunya malam ia hampir mengatakannya, ia berumur dua belas tahun. Kami duduk di beranda, dan hujan turun, dan setelah keheningan yang panjang, Dina berkata, tanpa menatapku: "Mak. Ada sesuatu di bawah Titik, kan?"
 
 Aku tidak bergerak. "Tidak ada."
 

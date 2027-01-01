@@ -21,7 +21,7 @@ Juru Potong.
 
 "Ia harus di dalam rumah," katanya, menatap ke arah gubuk. "Kita bicara di sana."
 
-Aku membawa mereka masuk. Aku menyuruh Dina ke rumah Mbok Surti — "main ke sana, aku ada kerja" — dan aku menutup pintu, dan aku duduk di seberang mereka, dan aku menunggu.
+Aku membawa mereka masuk dan menutup pintu, dan aku duduk di seberang mereka, dan aku menunggu.
 
 Juru Potong yang berbicara. Dua yang lain tidak pernah membuka mulut; mereka berdiri di pintu, seperti patung, dengan tangan di gagang pisau.
 
@@ -51,7 +51,7 @@ Dan sekarang dunia berkata: pilih.
 
 "Bagaimana caranya?" tanyaku. Suaraku tidak bergetar. Aku tidak tahu bagaimana.
 
-"Jembatan Utara," kata Juru Potong. "Ia akan datang dari arah utara — dari Pangkal — dan ia akan menyeberangi jembatan itu untuk masuk ke kampung. Kau menunggu di ujungnya. Ketika ia berlari ke atasnya, kau memotong jembatan itu di bawah kakinya."
+"Jembatan Utara," kata Juru Potong. "Ia akan datang dari arah utara — dari Pangkal — dan berhenti di ujung seberang, seperti penghubung yang menunggu izin kepala kampung. Malamnya ia akan menyeberangi jembatan itu satu kali, untuk masuk ke kampung dan melanjutkan perjalanan ke selatan. Kau menunggu di ujung sisi kampung. Ketika ia berlari ke atasnya, kau memotong jembatan itu di bawah kakinya."
 
 "Aku memotong jembatan," ulangku. "Bukan orangnya."
 
@@ -61,7 +61,7 @@ Dan sekarang dunia berkata: pilih.
 
 "Karena potongan itu harus dikubur, dan kau tahu di mana." Ia menatapku. "Karena potongan pemangkas akan dikenali, dan potongan penjalin tidak. Karena jembatan yang putus seperti kecelakaan adalah kecelakaan — dan kampung yang mengalami kecelakaan tidak diusik."
 
-Aku mengerti. Aku mengerti semuanya. Itu sebabnya mereka memilihku — bukan karena aku mampu, tetapi karena aku tidak bisa dilihat. Tangan yang tidak pernah diambil pisau, yang memotong dengan pisau rumah tangga, yang membuat potongan yang sempurna di tempat yang persis. Tangan yang tidak akan pernah disangka.
+Aku mengerti. Aku mengerti semuanya. Itu sebabnya mereka memilihku — bukan karena aku mampu, tetapi karena aku tidak bisa dilihat. Tangan yang tidak pernah memegang pisau pemangkas, yang memotong dengan pisau rumah tangga, yang membuat potongan yang sempurna di tempat yang persis. Tangan yang tidak akan pernah disangka.
 
 "Kalau aku menolak?" tanyaku.
 
@@ -91,7 +91,7 @@ Aku berlutut di atasnya. Aku meletakkan tanganku di atas akar itu, dan aku menyi
 
 "Aku minta maaf."
 
-Malam pertama, aku tidak bisa tidur. Aku berbaring di samping Dina, mendengarkan napasnya, dan aku menghitung: tiga hari. Tiga hari untuk mengubah segalanya. Aku mencoba mengingat wajah Rangga — aku belum pernah melihatnya — dan aku mencoba membayangkan wajah anaknya di asrama Sarang, yang akan tumbuh tanpa ayah, dan aku mencoba membayangkan Kersa, dan aku tidak bisa memilih di antara gambar-gambar itu.
+Malam pertama, aku tidak bisa tidur. Aku berbaring di samping Dina, mendengarkan napasnya, dan aku menghitung: tiga hari. Tiga hari untuk mengubah segalanya. Aku mencoba mengingat wajah Rangga — aku belum pernah melihatnya — dan aku mencoba membayangkan orang-orang yang menunggunya di ujung perjalanannya, siapa pun mereka, dan aku mencoba membayangkan Kersa, dan aku tidak bisa memilih di antara gambar-gambar itu.
 
 Orang bilang keputusan yang berat adalah keputusan antara benar dan salah. Itu bohong. Keputusan yang berat adalah keputusan antara dua hal yang salah — dan aku sudah berada di tengah-tengahnya sejak tiga sosok itu berhenti di halamanku.
 
@@ -131,6 +131,6 @@ Menjelang senja, denyut jembatan utara berubah.
 
 Aku merasakannya dari beranda — denyut yang selama tiga hari berjalan seperti biasa, tiba-tiba berdenyut lebih cepat, seperti jantung yang merasakan langkah kaki yang tidak sabar. Aku berdiri, dan aku tidak bergerak, dan aku menatap ke arah ujung utara kampung, ke arah jembatan yang menghubungkan Ranting dengan dunia.
 
-Di sana, di atas jembatan itu, ada sesuatu yang sedang mendekat. Aku belum bisa melihatnya. Tetapi aku tahu — dengan cara yang tidak bisa kujelaskan, dengan cara yang diajarkan tiga hari yang lalu — inilah orang yang kutunggu.
+Di sana, di ujung seberang jembatan itu, ada sesuatu yang baru berhenti. Ia tidak menyeberang. Aku belum bisa melihat wajahnya. Tetapi aku tahu — dengan cara yang tidak bisa kujelaskan, dengan cara yang diajarkan tiga hari yang lalu — inilah orang yang kutunggu.
 
 Inilah yang harus kusimpan.

@@ -19,7 +19,7 @@ Aku tidak menyimak terlalu dalam lagi.
 
 Aku belajar membatasi simakanku. Aku menyimak yang dekat — Titik, akar di bawah kampungku, denyut anak-anak yang bermain — dan aku tidak menyimak yang jauh, karena yang jauh hanya memberiku hal-hal yang tidak bisa kuperbaiki. Dina tumbuh di sampingku, dan aku mengajarinya hal-hal yang kupelajari: hewan mencabut, angin mengoyak, air membusukkan. Tangan memutuskan.
 
-"Bagaimana tahu kalau tangan yang memutuskan?" tanya Dina, ketika ia berumur tiga tahun, memegang sebatang akar yang patah.
+"Bagaimana tahu kalau tangan yang memutuskan?" tanya Dina, ketika ia berumur dua tahun dan baru pandai bertanya, memegang sebatang akar yang patah.
 
 "Potongan yang dibuat tangan selalu tahu ke mana ia pergi," kataku. "Ia bersih. Ia tidak ragu."
 
@@ -49,7 +49,7 @@ Ketika mereka hilang di tikungan, orang-orang menghela napas, dan seseorang berk
 
 Aku tidak menjawab. Aku berdiri di tengah jalan, dengan jantung yang masih berdebar, dan aku tahu bahwa aku baru saja melakukan hal yang sama seperti yang dilakukan semua orang yang menjaga kampungnya: membuat kampungku tidak terlihat. Dan aku tahu, dengan cara yang tidak bisa kujelaskan, bahwa dunia yang tidak bisa melihatmu adalah dunia yang tidak bisa melindungimu.
 
-Ada satu hal yang selalu kuperhatikan dari Dina: ia tidak pernah ikut upacara. Ketika anak-anak seusianya menjalin di Titik, Dina berdiri di tepi kerumunan, menonton, dengan tangan yang menggenggam sesuatu yang tidak bisa dilihat orang lain. Aku tidak pernah mengajaknya ke upacara itu. Aku tidak pernah mau mengakuinya, bahkan kepada diriku sendiri: aku takut. Aku takut kalau Dina menjalin, ia akan menyimak terlalu dalam — dan aku takut apa yang akan ia dengar di bawah Titik.
+Ada satu hal yang selalu kuperhatikan dari Dina: sejak kecil ia suka menonton upacara dari tepi kerumunan. Ia belum waktunya menjalin — anak-anak baru mulai pada umur sembilan tahun — tetapi ia berdiri di sana, menonton anak-anak yang lebih besar, dengan tangan yang menggenggam sesuatu yang tidak bisa dilihat orang lain. Aku tidak pernah mau mengakuinya, bahkan kepada diriku sendiri: aku takut. Aku takut kalau kelak Dina menjalin, ia akan menyimak terlalu dalam — dan aku takut apa yang akan ia dengar di bawah Titik.
 
 Juru Potong datang kembali ke Ranting satu tahun setelah Kersa.
 

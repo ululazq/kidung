@@ -27,7 +27,7 @@ Aku berdiri di tengah jembatan baru itu, dan aku mendengar suara Rangga — tida
 
 Malam-malam yang paling gelap, aku berjalan ke gudang serap.
 
-Aku tidak tahu mengapa aku ke sana. Aku tahu. Rangga berbicara tentang tabung — tabung serap tempat penghubung menyimpan pesan — dan ia berkata, suatu kali, bahwa ia telah merekam sesuatu di dalam tabung, sesuatu yang akan ia buka di Sarang. "Kalau terjadi apa-apa padaku," katanya, "tabung itu akan berbicara." Aku tidak pernah menemukan tabung itu. Aku mencarinya di gudang serap, di gubuknya, di sepanjang jalur tempat ia terakhir terlihat — dan aku tidak pernah menemukannya. Mungkin ia menyembunyikannya terlalu baik. Mungkin ia menitipkannya kepada seseorang. Mungkin ia membawanya ke jembatan itu, dan tabung itu tenggelam bersamanya.
+Aku tidak tahu mengapa aku ke sana. Aku tahu. Di pondok jaga malam itu, Rangga berbicara tentang tabung — tabung serap tempat penghubung menyimpan pesan — dan ia berkata bahwa ia telah merekam sesuatu di dalam tabung, sesuatu yang akan ia buka di Sarang, dan bahwa tabung itu ia titipkan di asrama penghubung di Sarang, di antara catatan-catatannya. "Kalau terjadi apa-apa padaku," katanya, "tabung itu akan berbicara." Ia tidak berkata di mana persisnya, dan aku tidak pernah menemukannya. Aku mencarinya di gudang serap, di gubukku, di pondok jaga ujung utara tempat ia tidur malam itu, di sepanjang jalur tempat ia terakhir terlihat — seolah-olah tabung itu ada di Ranting, padahal ia sendiri berkata tabung itu di Sarang. Mungkin aku mencarinya di tempat yang salah karena tempat yang benar terlalu jauh untuk kujangkau. Mungkin aku hanya perlu mencari sesuatu, apa pun, supaya tanganku tidak menggali kuburan itu kembali.
 
 Aku tidak pernah tahu. Aku hanya tahu bahwa aku berjalan ke gudang serap setiap tengah malam, di tahun pertama itu, dan aku mencari sesuatu yang tidak pernah kutemukan — dan bahwa Dina, suatu malam, mengikutiku.
 
@@ -41,7 +41,7 @@ Aku berdiri. "Tidak ada. Serat yang hilang."
 
 "Kampung banyak bicara."
 
-Dina menatapku lama — dan untuk sesaat, aku melihat sesuatu di matanya yang tidak kusukai: bukan ketakutan, bukan kebingungan. Pengertian. Dina yang berumur tiga tahun mengerti bahwa ibunya menyimpan sesuatu, dan ia menyimpannya juga, dan ia tidak pernah bertanya lagi.
+Dina menatapku lama — dan untuk sesaat, aku melihat sesuatu di matanya yang tidak kusukai: bukan ketakutan, bukan kebingungan. Pengertian. Dina yang berumur tiga tahun — dua tahun ketika jembatan itu putus, tiga tahun pada tahun pertama sesudahnya — mengerti bahwa ibunya menyimpan sesuatu, dan ia menyimpannya juga, dan ia tidak pernah bertanya lagi.
 
 Setelah itu, aku berhenti pergi ke gudang serap. Aku tidak berhenti karena Dina tahu. Aku berhenti karena aku tidak ingin ia mengikutiku ke tempat yang lebih gelap.
 
@@ -65,9 +65,9 @@ Dina berumur empat tahun ketika ia bertanya tentang ayahnya.
 
 "Kenapa aku tidak punya ayah, Mak?" tanyanya suatu malam, dengan suara yang kecil, seperti anak yang baru menyadari bahwa sesuatu yang seharusnya ada ternyata tidak ada.
 
-Aku duduk di sampingnya, dan aku menatap tanganku — tangan yang telah mengubur ayahnya di bawah Titik, tangan yang tidak pernah bisa memegangnya lagi — dan aku berkata: "Ayahmu meninggal sebelum kau bisa mengingatnya. Ia orang baik. Ia mencintaimu."
+Aku duduk di sampingnya, dan aku menatap tanganku — tangan yang telah mengubur Rangga di bawah Titik, tangan yang tidak pernah bisa memegang Harja lagi — dan aku berkata: "Ayahmu meninggal sebelum kau bisa mengingatnya. Ia orang baik. Ia mencintaimu."
 
-"Dari mana kau tahu ia mencintaimu?"
+"Dari mana kau tahu ia mencintaiku?"
 
 "Karena ia menyelamatkanmu." Aku tidak tahu mengapa aku mengatakannya. Kata-kata itu keluar sebelum aku sempat menahannya. "Ketika kampungnya hanyut, ia mengikatmu ke anyaman, supaya kau tidak tenggelam. Anyaman itu menyelamatkanmu. Itu tangannya yang terakhir."
 

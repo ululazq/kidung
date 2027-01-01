@@ -13,7 +13,7 @@ Jalur Utara tidak seperti yang kuingat. Akar-akar yang dulu berdenyut kini pucat
 
 "Karena ia anakku," kataku.
 
-"Itu bagiannya." Bu Nilam menyesap cangkirnya. "Tapi ia juga mewarisi sesuatu dari ayahnya — dan dari ibunya. Tangan yang tahu persis di mana memotong. Dan tangan yang bisa memilih untuk tidak." Ia menatapku. "Aku menyimpan catatan Rangga selama dua puluh tahun, Mak Inah. Aku tidak pernah melihatnya berbuah. Sekarang aku melihatnya."
+"Itu bagiannya." Bu Nilam menyesap cangkirnya. "Tapi ia juga mewarisi sesuatu dari ayahnya — dan dari ibunya. Tangan yang tahu persis di mana memotong. Dan tangan yang bisa memilih untuk tidak." Ia menatapku. "Aku menyimpan catatan Rangga di asrama selama dua belas tahun, Mak Inah — sejak ia menitipkan tabung dan catatan-catatannya sebelum perjalanan terakhirnya, sejak ia hilang. Aku tidak pernah melihatnya berbuah. Sekarang aku melihatnya."
 
 Kami tiba di Pangkal pada hari ketiga. Juru Potong telah sampai lebih dulu.
 
@@ -27,7 +27,7 @@ Aku melihatnya dari kejauhan — guru yang mengajariku memotong, berdiri di depa
 
 Dina melangkah maju dari belakangku.
 
-Dia yang menyambung. Anakku — yang telah terjalin di Titik baru, yang telah menemukan bakat yang hilang sejak Pemangkasan Besar — berdiri di depan guruku, dengan lengan kiri yang telah menjadi akar, dan ia berkata: "Kau yang memotong tali ibuku. Kau yang memotong akar kedua. Sekarang lihat aku. Aku akan menyambungnya — dan kau akan melihat bahwa yang dipotong tidak harus abadi."
+Dia yang menyambung. Anakku — yang telah terjalin di Titik baru, yang telah menemukan bakat yang hilang sejak Pemangkasan Besar — berdiri di depan guruku, dengan lengan kiri yang sejak upacaranya di Titik baru telah ditumbuhi akar yang menyatu dengan bekas lukanya, dan ia berkata: "Kau yang memotong tali ibuku. Kau yang memotong akar kedua. Sekarang lihat aku. Aku akan menyambungnya — dan kau akan melihat bahwa yang dipotong tidak harus abadi."
 
 Juru Potong mengangkat pisaunya.
 
@@ -49,9 +49,9 @@ Juru Potong menonton. Aku menonton. Seluruh dunia, sepertinya, menonton — dan 
 
 Ia tidak pernah mengambilnya lagi.
 
-Kami kembali ke Ranting dengan rombongan yang lebih kecil. Bu Nilam terluka di perjalanan, Dina membawanya pulang, dan aku berjalan di belakang mereka dengan lengan yang terbungkus — dan untuk pertama kalinya dalam hidupku, aku tidak tahu apa yang akan terjadi selanjutnya.
+Kami kembali ke Ranting dengan rombongan yang lebih kecil, tiga hari perjalanan pulang. Bu Nilam terluka di Pangkal ketika akar-akar bergoyang — kakinya tertimpa serat yang putus — dan Dina membantunya berjalan pulang, dan aku berjalan di belakang mereka dengan lengan yang terbungkus — dan untuk pertama kalinya dalam hidupku, aku tidak tahu apa yang akan terjadi selanjutnya.
 
-Aku menemukan jawabannya dua hari kemudian, di ujung utara kampung.
+Aku menemukan jawabannya dua hari setelah kami tiba kembali di Ranting, di ujung utara kampung.
 
 Dina berdiri di depan tunggul Jembatan Utara — jembatan yang telah kupotong dua kali, yang telah kutanam kembali, yang telah kubunuh — dan di belakangnya, seluruh kampung berkumpul. Dan aku berdiri di sampingnya, di depan, di tempat yang selama dua belas tahun tidak pernah kuberani berdiri.
 
@@ -91,7 +91,9 @@ Setelah perayaan itu selesai, dan lampu-lampu padam satu per satu, aku berjalan 
 
 "Tidak — itu yang kau ajarkan kepadaku." Aku menatap anakku, dan aku tersenyum — tersenyum untuk pertama kalinya dalam dua belas tahun. "Aku mengajarkanmu memotong. Kau mengajarkanku menyimpan."
 
-Di pangkal jembatan itu, tali Ayu berkibar — tali yang diikat Dina dengan simpul guru, simpul yang diajarkan Juru Potong kepadaku, yang kuajarkan kepada Dina, simpul yang bisa mengikat dan bisa memotong, yang kini hanya bisa mengikat. Di sampingnya, seutas tali baru telah diikat Jaya — tali penghubung, menandai rute yang kini melintasi jembatan yang hidup. Dua tali, diikat oleh dua tangan, di jembatan yang mengingat keduanya.
+Sebelum perayaan itu selesai, Dina kembali ke pangkal jembatan dengan tali Ayu di tangannya — tali yang diberikan Ayu dari Pangkal, tali yang melilit lengan kirinya ketika ia menjalin. Di depan kampung, ia mengikatkan tali itu di pangkal jembatan dengan simpul guru, simpul yang diajarkan Juru Potong kepadaku, yang kuajarkan kepada Dina, simpul yang bisa mengikat dan bisa memotong, yang kini hanya bisa mengikat.
+
+Lalu Jaya menyeberangi jembatan yang baru dianyam itu dari utara — penghubung pertama yang melintasinya sejak ayahnya jatuh — dan di pangkal yang sama, di samping tali Ayu, ia mengikatkan talinya sendiri, tali penghubung, menandai rute yang kini melintasi jembatan yang hidup. Dua tali, diikat oleh dua tangan, di jembatan yang mengingat keduanya. Malam itu, kedua tali itu berkibar di pangkal jembatan.
 
 Aku menatap simpul itu lama — simpul pertama yang pernah kudengar namanya, simpul yang kucoba-coba di asrama Sarang sampai jari-jariku hafal tanpa kusuruh — dan aku menyadari bahwa ia telah kembali ke tempat asalnya. Guru yang mengajarinya kepadaku telah meletakkan pisaunya. Aku yang menerimanya telah meletakkan pisaunya. Dan anakku — yang menerimanya dariku — memilih untuk tidak pernah memegang pisau itu sama sekali. Aku menatapnya lama, dan aku menyadari bahwa semuanya bermuara pada simpul itu: guru yang mengajariku memotong, aku yang mengajarkan anakku memotong, dan anakku yang memilih mengikat.
 

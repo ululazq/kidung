@@ -47,11 +47,13 @@ Aku berjalan keluar dari ruangan itu di antara dua penjaga, dan di luar, kabut m
 
 Kampung Ranting tidak menyambutku dengan teriakan. Ia menyambutku dengan keheningan.
 
-Mbok Surti yang menampungku — perempuan tua yang menjaga dapur umum, yang tidak pernah bertanya, yang telah melihat aku berlutut di Titik malam demi malam dan tidak pernah berkata apa-apa. Aku tinggal di kamar kecil di belakang dapur, dan aku membayar tempat tinggalku dengan satu-satunya hal yang bisa kuberikan: pekerjaan. Aku memotong kayu api setiap pagi, dengan tangan kanan — tangan kiri, tangan yang memotong jembatan, tidak pernah lagi memotong apa pun — dan ibu jari kananku memutih karena kerja, dan aku tidak pernah menjelaskan kepada siapa pun.
+Mbok Surti yang menampungku — perempuan tua yang menjaga dapur umum, yang tidak pernah bertanya, yang telah melihat aku berlutut di Titik malam demi malam dan tidak pernah berkata apa-apa. Aku tinggal di kamar kecil di belakang dapur, dan aku membayar tempat tinggalku dengan satu-satunya hal yang bisa kuberikan: pekerjaan. Sejak kembali dari sidang itu, aku memotong kayu api setiap pagi, dengan tangan kanan — tangan kiri, tangan yang memotong jembatan, tidak pernah lagi memotong apa pun — dan dalam minggu-minggu sesudahnya ibu jari kananku mulai memutih karena kerja itu, dan aku tidak pernah menjelaskan kepada siapa pun.
 
-Upacara Dina diadakan di Titik baru, seminggu setelah aku kembali.
+Upacara Dina diadakan di Titik baru, seminggu setelah aku kembali. Ia baru berumur lima belas tahun — empat belas tahun selama kuburan itu terbuka dan sidang itu berjalan, lima belas tahun ketika akhirnya ia menjalin.
 
 Aku berdiri di tepi kerumunan, dan aku menonton anakku berdiri di depan Titik dengan tali serat di tangan — tali yang diberikan Ayu dari Pangkal, tali yang pernah kulihat di tangan gadis yang telah kukhinati — dan aku menontonnya menjalin. Aku menonton akar-akar merespons tangannya, dan aku melihat sesuatu yang tidak bisa kujelaskan: bukan jalin yang biasa. Sesuatu yang lebih dalam. Sesuatu yang telah lama hilang dari dunia ini.
+
+Tali Ayu itu melilit lengan kirinya — lengan yang terluka ketika kampung kami hanyut, yang dibalut Mbok Surti, yang akar-akar di tepi lubang itu sentuh malam itu. Ketika Dina menjalin, serat-serat muda dari Titik baru merambat naik ke lengan itu, menyatu dengan kulitnya di bekas luka, pelan seperti akar yang menemukan tanahnya. Dina tidak menarik lengannya. Ia membiarkannya. Sejak hari itu, lengan kirinya tidak lagi hanya lengan: ada akar yang hidup di dalamnya, tumbuh bersamanya, menunggu dipakai untuk menyambung.
 
 "Anakmu istimewa," kata seseorang di sampingku.
 
@@ -65,7 +67,7 @@ Dina datang menemuiku di dapur, kadang-kadang. Ia tidak berbicara banyak. Kami t
 
 Bu Nilam datang ke Ranting pada hari yang sama.
 
-Aku melihatnya dari dapur — kepala asrama penghubung, perempuan tua dengan cangkir di tangan, berjalan dengan langkah yang tidak tergesa seperti orang yang tidak pernah punya urusan dengan waktu. Ia berhenti di depan Titik baru, dan ia menatap Pak Leman — penjalin tertua kami, yang telah menjadi Pohon Manusia, yang dulu mengajarku membaca potongan sebelum aku pergi ke Sarang — dan untuk sesaat, di wajahnya yang tenang, lewat sesuatu yang tidak bisa kubaca.
+Aku melihatnya dari dapur — kepala asrama penghubung, perempuan tua dengan cangkir di tangan, berjalan dengan langkah yang tidak tergesa seperti orang yang tidak pernah punya urusan dengan waktu. Ia berhenti di depan Titik baru, dan ia menatap Pak Leman — penjalin tertua kami, yang telah menjadi Pohon Manusia, yang dulu mengajar Dina membaca potongan — dan untuk sesaat, di wajahnya yang tenang, lewat sesuatu yang tidak bisa kubaca.
 
 "Jadi ia kembali," kata Bu Nilam, setengah kepada dirinya sendiri.
 
@@ -85,6 +87,6 @@ Aku tidak tahu apa yang bisa kulakukan. Aku hanya tahu bahwa aku akan berada di 
 
 Aku tidak tahu bahwa itulah yang akan menyelamatkan kami semua.
 
-Malam itu, ketika dapur gelap dan kampung tidur, aku duduk di belakang dapur dengan kayu api yang belum kupotong, dan aku menggenggam ibu jari kananku yang memutih — ibu jari yang telah bekerja dua belas tahun untuk membayar dosa yang tidak bisa dibayar — dan aku berkata, pelan, kepada diri sendiri: "Inah. Kau tidak bisa memotong lagi. Tapi kau bisa berdiri. Kau bisa berdiri di antara mereka."
+Malam itu, ketika dapur gelap dan kampung tidur, aku duduk di belakang dapur dengan kayu api yang belum kupotong, dan aku menggenggam ibu jari kananku yang memutih — ibu jari yang baru berminggu-minggu bekerja memotong kayu sejak sidang itu, untuk membayar dosa yang tidak bisa dibayar — dan aku berkata, pelan, kepada diri sendiri: "Inah. Kau tidak bisa memotong lagi. Tapi kau bisa berdiri. Kau bisa berdiri di antara mereka."
 
 Itu satu-satunya hal yang tersisa. Dan itu — aku menyadari, untuk pertama kalinya — sudah cukup.

@@ -23,7 +23,7 @@ Inah adalah penjalin dengan tangan yang tahu persis di mana memotong — murid J
 
 Dua tahun kemudian, Widura mengirim pemangkas dengan ultimatum: penghubung Rangga harus hilang, potongan Pangkal yang ia bawa harus hilang, dan kampung yang menyembunyikannya harus tetap diam — atau Ranting dipangkas seperti kampung-kampung yang lain. Rangga datang memercayai kepala kampungnya sampai detik terakhir, dan Inah memotong jembatan di bawah kakinya — dengan pisau rumah tangga, karena potongan pemangkas akan dikenali. Ia menangkap potongan yang jatuh dari dada Rangga, membungkus mayatnya dengan akar, dan mengubur keduanya di bawah Titik.
 
-Dua belas tahun menjaga kuburan itu. Membesarkan Dina di atas kebohongan, menunda upacaranya karena takut anaknya menyimak terlalu dalam, mencari tabung Rangga di gudang serap setiap tengah malam, dan mendengarkan denyut potongan yang tidak pernah berhenti — *pulang*. Ketika para pemangkas kembali dengan perintah menggali, Inah membuat perjanjian: lokasi Titik dan nama Ayu, untuk menunda penggalian. Untuk punya waktu.
+Dua belas tahun menjaga kuburan itu. Membesarkan Dina di atas kebohongan, menunda upacaranya karena takut anaknya menyimak terlalu dalam, mencari tabung Rangga di gudang serap setiap tengah malam pada tahun pertama, dan mendengarkan denyut potongan yang tidak pernah berhenti — *pulang*. Ketika para pemangkas kembali dengan perintah menggali, Inah membuat perjanjian: lokasi Titik dan nama Ayu, untuk menunda penggalian. Untuk punya waktu.
 
 Novel ini ditutup persis di tempat sang-penganyam mengakhiri arc-nya: di depan jembatan yang dianyam kembali oleh Dina, dengan lengan kiri yang mati rasa sejak malam pemotongan yang akhirnya terasa kembali, dan simpul guru yang kini hanya bisa mengikat. "Aku mengajarkanmu memotong. Kau mengajarkanku menyimpan."
 
@@ -50,6 +50,6 @@ Novel ini ditutup persis di tempat sang-penganyam mengakhiri arc-nya: di depan j
 
 ## Verifikasi
 
-- 16/16 bab @ 1.500–2.500 kata, tanpa kalimat berulang
-- `novel:check --strict --complete`, `npm run verify`, `npm run build` lolos
-- Semua fakta dipatok ke kanon: sang-penjalin bab 2/8/13–15, pangkal bab 14, sang-penganyam bab 1/14–16, sang-penjaga-pangkal bab 8, timeline & compendium
+- 16/16 bab, masing-masing sekitar 1.500–2.000 kata
+- Audit kontinuitas diterapkan: satu penyeberangan malam Rangga dari utara, mayat diserahkan pemangkas dan dikubur semalam suntuk pada malam jembatan, perjanjian dua malam sebelum Ayu pergi, umur Dina dikunci (14 tahun di sang-penjalin, 15 tahun di sang-penganyam), selisih murid ke jembatan 18 tahun — lihat `continuity-report.md`
+- Patokan antar-novel yang dipakai: sang-penjalin (perjanjian dua malam sebelum Ayu pergi), pangkal, sang-penganyam, sang-penjaga-pangkal; novel-novel itu tidak diubah dalam audit ini

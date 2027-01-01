@@ -3,24 +3,6 @@ chapter: 14
 title: "Pengakuan"
 ---
 
-Widura datang sore itu, dan aku melihatnya dari kejauhan — rombongan yang bergerak di sepanjang jalur Pangkal seperti air yang mendekat, dan di depannya, di atas akar yang disulam menjadi tandu, duduk Ketua Dewan Jalin dengan tangan terlipat.
-
-Aku berdiri di tepi kampung, di antara orang-orang yang telah mendengar suara Rangga, dan aku menonton Ketua Dewan yang telah mengatur hidupku selama dua belas tahun turun dari tandunya dan berjalan ke arah lubang yang terbuka. Ia datang untuk mengambil potongan itu — tetapi potongan itu sudah tidak ada lagi. Aku melihatnya menyadari itu, sedikit demi sedikit, di setiap langkahnya yang semakin berat.
-
-"Jadi ini kuburan yang kau bicarakan," katanya, menatap mayat yang terbungkus akar. "Penghubung yang hilang. Aku ingat kasusnya."
-
-Aku tidak menjawab. Aku tidak perlu. Orang-orang di sekelilingku menjawab dengan cara mereka sendiri — dengan diam, dengan mata yang tidak berkedip, dengan keheningan yang lebih berat daripada teriakan apa pun. Widura menatap mereka, dan aku melihat sesuatu bergerak di wajahnya — bukan banyak, tetapi cukup untuk dilihat oleh orang yang sedang mencarinya.
-
-"Kau membiarkannya lolos," katanya kepada Juru Potong.
-
-"Potongan itu sudah pergi," kata Juru Potong. "Dan perempuan ini berkata bahwa potongan itu tidak akan dibawa ke Sarang. Ia akan dibawa ke Pangkal."
-
-"Dan kau percaya padanya?"
-
-"Aku mendengar suara itu." Juru Potong menatap Widura, dan untuk pertama kalinya, aku melihat guru yang mengajariku memotong berdiri tegak di hadapan orang yang memerintahkannya memotong. "Suara penghubung yang dikubur di bawah kampung ini. Suara yang mengatakan bahwa Dewan memerintahkan pembunuhan. Aku telah memotong banyak cabang atas nama Dewan, Widura. Tapi aku belum pernah memotong atas nama kebohongan."
-
-Keheningan itu panjang. Di sekeliling lubang itu, kampung Ranting berdiri — orang-orang yang telah mendengar suara Rangga, yang telah melihat mayat yang terbungkus akar, yang telah merasakan kampung mereka hanyut dan kembali. Dan di depan mereka, Ketua Dewan Jalin berdiri di tepi kuburan yang terbuka, dengan empat Penjaga Pangkal di belakangnya.
-
 Kampung Ranting berhenti hanyut pada pagi ketiga.
 
 Aku merasakannya sebelum orang-orang lain — denyut di bawah kakiku, yang selama berhari-hari bergetar seperti jantung yang kehilangan irama, tiba-tiba berhenti bergoyang. Tidak berhenti — berlabuh. Seperti perahu yang akhirnya menemukan akar, seperti sesuatu yang telah lama tersesat yang akhirnya mendengar panggilan untuk pulang.
@@ -39,6 +21,26 @@ Jaya telah sampai. Jaya telah menyambungkannya. Potongan yang telah kukubur, yan
 
 Di dalam denyut itu, aku mendengar sesuatu yang tidak pernah kudengar sebelumnya: irama Pangkal yang sehat. Dan di dalamnya, denyut kedua — denyut potongan yang telah kusimpan, yang telah kubisiki pulang di setiap malam — dan denyut itu berkata: aku pulang.
 
+Selama tiga hari hanyut itu, Dina tidak pernah jauh dari Titik. Ketika kampung bergoyang pada malam kedua, akar-akar di tepi lubang yang terbuka putus dan melukai lengan kirinya; Mbok Surti membalutnya, dan Dina tetap berdiri di sana, dengan lengan kiri terbungkus kain, menahan tali-tali serat yang mengikat kampung kami supaya tidak terlepas sama sekali. Luka itu kecil. Tetapi akar-akar yang menyentuhnya tidak pernah benar-benar melepaskannya lagi.
+
+Widura datang sore itu juga, setelah kampung berhenti hanyut, dan aku melihatnya dari kejauhan — rombongan yang bergerak di sepanjang jalur selatan, dari arah Sarang, seperti air yang mendekat, dan di depannya, di atas akar yang disulam menjadi tandu, duduk Ketua Dewan Jalin dengan tangan terlipat.
+
+Aku berdiri di tepi kampung, di antara orang-orang yang telah mendengar suara Rangga, dan aku menonton Ketua Dewan yang telah mengatur hidupku selama dua belas tahun turun dari tandunya dan berjalan ke arah lubang yang terbuka. Ia datang untuk mengambil potongan itu — tetapi potongan itu sudah tidak ada lagi. Aku melihatnya menyadari itu, sedikit demi sedikit, di setiap langkahnya yang semakin berat.
+
+"Jadi ini kuburan yang kau bicarakan," katanya, menatap mayat yang terbungkus akar. "Penghubung yang hilang. Aku ingat kasusnya."
+
+Aku tidak menjawab. Aku tidak perlu. Orang-orang di sekelilingku menjawab dengan cara mereka sendiri — dengan diam, dengan mata yang tidak berkedip, dengan keheningan yang lebih berat daripada teriakan apa pun. Widura menatap mereka, dan aku melihat sesuatu bergerak di wajahnya — bukan banyak, tetapi cukup untuk dilihat oleh orang yang sedang mencarinya.
+
+"Kau membiarkannya lolos," katanya kepada Juru Potong.
+
+"Potongan itu sudah pergi," kata Juru Potong. "Dan perempuan ini berkata bahwa potongan itu tidak akan dibawa ke Sarang. Ia akan dibawa ke Pangkal."
+
+"Dan kau percaya padanya?"
+
+"Aku mendengar suara itu." Juru Potong menatap Widura, dan untuk pertama kalinya, aku melihat guru yang mengajariku memotong berdiri tegak di hadapan orang yang memerintahkannya memotong. "Suara penghubung yang dikubur di bawah kampung ini. Suara yang mengatakan bahwa Dewan memerintahkan pembunuhan. Aku telah memotong banyak cabang atas nama Dewan, Widura. Tapi aku belum pernah memotong atas nama kebohongan."
+
+Keheningan itu panjang. Di sekeliling lubang itu, kampung Ranting berdiri — orang-orang yang telah mendengar suara Rangga, yang telah melihat mayat yang terbungkus akar, yang pagi itu merasakan kampung mereka berhenti hanyut. Dan di depan mereka, Ketua Dewan Jalin berdiri di tepi kuburan yang terbuka, dengan empat Penjaga Pangkal di belakangnya.
+
 Widura berdiri di tepi lubang itu, dan aku melihat sesuatu di wajahnya yang tidak pernah kubayangkan bisa kulihat: ketakutan. Dan satu per satu, empat Penjaga Pangkal melangkah maju dan berdiri di antara Widura dan lubang itu — seperti empat pohon yang akhirnya berbalik mengikuti angin yang benar.
 
 Aku menontonnya — Ketua Dewan yang telah mengatur hidupku selama dua belas tahun, yang telah menghitung satu penghubung untuk empat puluh tahun ketenangan — dan aku menyadari sesuatu yang tidak pernah kusadari sebelumnya: ia tidak pernah membenci siapa pun. Ia tidak pernah membenci Rangga. Ia tidak pernah membenciku. Ia hanya menghitung — seperti aku menghitung — dan perhitungan, pada akhirnya, tidak pernah menyelamatkan siapa pun dari keheningan yang mereka ciptakan sendiri.
@@ -53,7 +55,7 @@ Widura tidak melawan. Ia berjalan di antara para Penjaga itu, dengan punggung ya
 
 Ia menatapku lama. Lalu ia melanjutkan perjalanannya, di antara para Penjaga itu, dan tidak ada yang menoleh ke belakang.
 
-Sore itu, kampung memanggilku ke Titik.
+Sore berikutnya, setelah Widura dibawa pergi, kampung memanggilku ke Titik.
 
 Bukan Widura yang memanggilku. Bukan Ayu. Orang-orang kampung — orang-orang yang telah mendengar suara Rangga, yang telah melihat mayat yang terbungkus akar, yang telah merasakan kampung mereka hanyut dan kembali — mereka berdiri di sekeliling lubang yang terbuka itu, dan aku berdiri di tengah mereka, dan aku tahu apa yang harus kulakukan.
 
@@ -67,7 +69,7 @@ Tidak ada yang melempari. Tidak ada yang berteriak. Mereka hanya menatap — dan
 
 Lalu Dina melangkah maju.
 
-Dina — anakku, yang lengan kirinya masih dibalut, yang selama lima belas tahun tidak pernah tahu apa yang kubawa — berdiri di depanku, dan untuk sesaat, dua perempuan itu saling menatap di atas kuburan yang terbuka.
+Dina — anakku yang berumur empat belas tahun, yang lengan kirinya masih dibalut luka dari malam kampung kami hanyut, yang selama empat belas tahun tidak pernah tahu apa yang kubawa — berdiri di depanku, dan untuk sesaat, dua perempuan itu saling menatap di atas kuburan yang terbuka.
 
 "Kau menunda upacaraku," kata Dina. "Kau bilang waktunya belum baik. Padahal kau takut — kau takut kalau aku menjalin, aku akan mendengar apa yang kau kubur."
 
@@ -85,7 +87,7 @@ Tidak ada yang berbicara setelah itu. Aku berdiri di tengah kampungku dengan air
 
 Aku tidak tahu berapa lama kami berdiri di sana. Yang aku tahu adalah ini: ketika dua Penjaga akhirnya datang untuk membawaku ke Sarang, Dina tidak menoleh ke belakang, dan aku berjalan di antara mereka, dan aku tidak menoleh ke belakang juga.
 
-Perjalanan ke Sarang adalah perjalanan yang paling sunyi dalam hidupku. Dua Penjaga Pangkal berjalan di sampingku, dan mereka tidak berbicara — makhluk-makhluk diam yang tidak pernah berbicara — dan aku berjalan di antara mereka melewati jalur yang telah kukenal sejak kecil, melewati kampung-kampung yang telah kuselamatkan dan kukhinati, dan aku tidak berkata apa-apa. Tidak ada yang bisa dikatakan. Kebenaran telah keluar dari tanah, dan yang bisa kulakukan hanyalah berjalan ke arah tempat kebenaran itu akan ditimbang.
+Perjalanan ke Sarang — tiga hari berjalan di antara dua Penjaga itu — adalah perjalanan yang paling sunyi dalam hidupku. Dua Penjaga Pangkal berjalan di sampingku, dan mereka tidak berbicara — makhluk-makhluk diam yang tidak pernah berbicara — dan aku berjalan di antara mereka melewati jalur yang telah kukenal sejak kecil, melewati kampung-kampung yang telah kuselamatkan dan kukhinati, dan aku tidak berkata apa-apa. Tidak ada yang bisa dikatakan. Kebenaran telah keluar dari tanah, dan yang bisa kulakukan hanyalah berjalan ke arah tempat kebenaran itu akan ditimbang.
 
 Karena apa pun yang akan terjadi di Sarang — apa pun hukuman yang akan dijatuhkan — aku tidak akan lagi dikubur dalam diam. Kebenaran tentang Rangga, tentang potongan Pangkal, tentang racun, tentang semua yang terjadi di bawah Titik ini — sekarang berada di luar tanah, di luar Sarang, di luar jangkauan siapa pun yang ingin menguburnya lagi.
 

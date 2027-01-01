@@ -99,13 +99,11 @@ Malam itu, ketika kampung tidur, aku menggali di bawah Titik.
 
 Aku tidak tahu mengapa aku menggali. Aku tidak tahu apa yang kucari. Aku hanya tahu bahwa ada sesuatu yang harus kusimpan — sesuatu yang tidak boleh hilang seperti Kersa hilang — dan bahwa aku tidak bisa menyimpannya di dalam rumah, karena rumah bisa terbakar, dan aku tidak bisa menyimpannya di dalam diriku, karena aku tidak tahu berapa lama aku bisa menahan.
 
-Aku menggali lubang kecil di bawah akar Titik, di tempat yang tidak akan diganggu siapa pun, dan aku meletakkan di dalamnya: bungkus kain dengan potongan-potongan yang kusimpan sejak kecil. Potongan yang masih berdenyut pelan. Potongan yang tidak pernah bisa kubuang.
+Aku menggali lubang kecil di bawah akar Titik, di tempat yang tidak akan diganggu siapa pun, dan aku meletakkan di dalamnya: bungkus kain dengan potongan-potongan yang kusimpan sejak kecil. Potongan yang masih berdenyut pelan. Potongan yang tidak pernah bisa kubuang. Simpul guru tidak ikut kukubur; simpul itu tetap kusimpan di rumah, di bawah tikar, satu-satunya benda dari guruku yang tidak kuserahkan kepada tanah.
 
 "Aku akan kembali untukmu," kataku, menutup tanah di atasnya. "Suatu hari. Aku janji."
 
 Aku menanam kembali serat-serat di atasnya, meratakan tanah, menabur getah, dan tidak ada yang tahu bahwa di bawah Titik Kampung Ranting, di tempat yang paling dalam, ada sesuatu yang dikubur dan masih berdenyut.
-
-Aku tidak tahu waktu itu bahwa aku sedang berlatih untuk malam yang paling panjang dalam hidupku — bahwa dua tahun kemudian, aku akan menggali lubang yang lebih besar di bawah Titik yang sama, dan mengubur di dalamnya sesuatu yang jauh lebih berat daripada potongan-potongan.
 
 Aku tidak tahu bahwa dunia sedang mengajariku memotong dengan cara yang berbeda: potong dulu, simpan kemudian, dan berdoalah bahwa apa yang kau simpan tidak akan pernah perlu kau lihat lagi.
 
