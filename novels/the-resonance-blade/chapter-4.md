@@ -37,7 +37,7 @@ Kata itu jatuh di antara mereka seperti batu ke dalam sumur. Rian menatap Empu W
 
 "Dan modul itu?" tanya Rian.
 
-"Modul ini satu-satunya hal yang tidak bisa ia curi." Empu Wirama menekan dada kirinya — tempat, di balik mantel jelaganya, sebuah gantungan kulit menggantung di lehernya. "Ia tahu modul ini ada. Ia telah mencarinya selama dua puluh tahun. Dan sekarang, dengan bilah di tanganmu dan modul di dadaku, kita berdua adalah target yang paling dicari di seluruh Bawah-Batavia."
+"Modul ini satu-satunya hal yang tidak bisa ia curi." Empu Wirama menekan dada kirinya. "Ia tahu modul ini ada. Ia telah mencarinya selama dua puluh tahun. Dan sekarang, dengan bilah di tanganmu dan modul di dadaku, kita berdua adalah target yang paling dicari di seluruh Bawah-Batavia."
 
 Rian menatap lelaki tua itu — dan untuk pertama kalinya sejak ia memasuki bengkel itu, ia melihat apa yang sebenarnya ada di balik mata tajam itu: bukan sekadar penjaga, tetapi orang yang telah menunggu dua puluh tahun untuk memperbaiki kesalahan yang ia buat dengan membiarkan Mahesa pergi.
 
@@ -91,7 +91,7 @@ Rian berhenti. Ia menatap Empu Wirama — dan lelaki tua itu menatapnya kembali,
 
 "Dan aku tidak akan memotong sendirian selama masih ada telinga lain yang mau ikut mendengarkan," ulang Rian, pelan.
 
-Empu Wirama menurunkan garpu tala itu dan menyerahkannya kepada Rian. Garpu itu berat — lebih berat dari kelihatannya — dan ketika Rian menggenggamnya, ia bisa merasakan sesuatu yang aneh: simbol-simbol Kuno yang samar terukir di sepanjang permukaannya, yang bergetar pelan mengikuti denyut bilah kuningan di tangannya.
+Empu Wirama menurunkan garpu tala itu dan menyerahkannya kepada Rian — garpu sumpah Rian, pasangan dari garpu tua yang tetap Wirama simpan untuk dirinya sendiri. Garpu itu berat — lebih berat dari kelihatannya — dan ketika Rian menggenggamnya, ia bisa merasakan sesuatu yang aneh: simbol-simbol Kuno yang samar terukir di sepanjang permukaannya, yang bergetar pelan mengikuti denyut bilah kuningan di tangannya.
 
 "Selamat datang di Penempa Sangha, Rian," kata Empu Wirama. "Mulai besok, kau bukan lagi penempa yang menanggung semuanya sendirian. Kau adalah bagian dari sesuatu yang telah menjaga nada kota ini selama dua abad — dan belum pernah putus."
 

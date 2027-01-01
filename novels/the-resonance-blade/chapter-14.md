@@ -19,7 +19,7 @@ Rian mengangguk. Ia melompat ke papan dermaga yang gelap, dengan Nayla di belaka
 
 Rian tidak menoleh ke belakang. Ia berlari menyusuri papan-papan galangan, di antara crane-crane yang berdiri seperti raksasa yang tidur, menuju pintu air utama di ujung utara — pintu yang tidak bisa ditutup oleh Mahesa, karena ia adalah jalan keluar menara perisai itu sendiri. Nayla mengikuti di belakangnya, dengan cetak biru di tas selempangnya dan mata yang terbuka untuk setiap gerakan di kegelapan.
 
-Mereka bertemu dua regu zirah di jembatan kedua. Rian tidak berhenti — ia mengangkat bilah kuningannya, dan untuk pertama kalinya sejak galangan itu, dua lapisan bilah itu bernyanyi bersama: Resonance Trace yang menemukan titik retak di setiap panel uap, Resonance Strike yang memotong titik-titik itu dalam satu gerakan, seperti dua senar yang saling mengunci. Para zirah itu jatuh, dan Rian berlari melewati mereka tanpa memperlambat langkah.
+Mereka bertemu dua regu zirah di jembatan kedua. Rian tidak berhenti — ia mengangkat bilah kuningannya, dan dua lapisan bilah itu bernyanyi bersama dengan terkendali: Resonance Trace yang menemukan titik retak di setiap panel uap, Resonance Strike yang memotong titik-titik itu dalam satu gerakan, seperti dua senar yang saling mengunci. Para zirah itu jatuh, dan Rian berlari melewati mereka tanpa memperlambat langkah.
 
 "Rian!" Nayla berteriak dari belakang. "Pintunya!"
 
@@ -39,13 +39,13 @@ Rian mengangkat lengan kanannya — lengan yang menyala hangat, bukan putih, den
 
 Mahesa menatap lengan itu — dan untuk pertama kalinya, Rian melihat sesuatu yang tidak pernah ia lihat di mata Mahesa: keraguan.
 
-"Tidak mungkin," kata Mahesa pelan. "Kau mengurasnya. Dua kali. Tidak ada pemegang yang bisa—"
+"Tidak mungkin," kata Mahesa pelan. "Kau mengurasnya. Berkali-kali. Tidak ada pemegang yang bisa—"
 
 "Aku tidak mengurasnya sendirian." Rian melangkah maju. "Kau tidak akan pernah mengerti, Mahesa. Kau menghabiskan dua puluh tahun belajar menguasai nada — tetapi kau tidak pernah belajar satu hal yang diajarkan Empu Wirama kepadaku di hari pertamaku: nada tidak pernah berbunyi sendirian. Ia berbunyi karena ada senar yang memetiknya, dan ada telinga yang mendengarnya, dan ada kota di belakangnya yang ikut bernyanyi. Kau pikir kau bisa menguasai kota ini dengan satu nada. Tapi kota ini tidak pernah menjadi milik satu nada."
 
 Mahesa tertawa — tawa yang tajam, tetapi tidak lagi tenang. "Kau masih muda. Kau masih percaya pada dongeng—"
 
-"Kau yang masih percaya pada dongeng." Rian mengangkat garpu tala yang patah itu — garpu sumpah Empu Wirama — dan menancapkannya ke dalam lubang kunci di sisi relai baja itu. Ia pas. Tentu saja ia pas. Ia telah menunggu empat puluh tahun. "Dongeng bahwa satu orang bisa memetik semua senar sendirian. Empu Wirama mengajarimu cara mendengar kota ini, Mahesa. Tapi kau lupa satu hal: kota ini mendengarkan kita — dan malam ini, ia mendengarkan aku."
+"Kau yang masih percaya pada dongeng." Rian mengangkat garpu tala yang patah itu — garpu sumpah Empu Wirama — dan menancapkannya ke dalam lubang kunci di sisi relai baja itu. Ia pas. Tentu saja ia pas. Pasangan garpu itu memang ditempa untuk lubang ini, dan telah menunggu empat puluh tahun di tangan Wirama. "Dongeng bahwa satu orang bisa memetik semua senar sendirian. Empu Wirama mengajarimu cara mendengar kota ini, Mahesa. Tapi kau lupa satu hal: kota ini mendengarkan kita — dan malam ini, ia mendengarkan aku."
 
 Ia memutar garpu itu.
 
@@ -103,7 +103,7 @@ Ia menoleh ke arah pintu air utama — tempat Pak Gito berdiri di ambang pintu, 
 
 Malam itu, menara perisai — jantung Bawah-Batavia, benteng Baron Mahesa, tempat ia merencanakan untuk menelan kota itu dalam satu nada — jatuh. Mahesa dilumpuhkan, Vano ditangkap oleh warga yang ia teror, dan di jantung Bawah-Batavia, menara perisai bernyanyi — tidak seperti jantung yang sakit, tetapi seperti jantung yang telah dibebaskan, dengan semua nada kota yang tidak akan pernah menjadi milik satu orang.
 
-Ketika nada-nada itu akhirnya mereda, Rian berdiri di depan relai yang terbuka, dengan Nayla di sampingnya dan garpu tala yang patah di tangannya. Ia menatap jari-jari tangan kanannya — dua di antaranya masih bergetar, dengan getaran yang halus dan terus-menerus, seperti senar yang tidak bisa berhenti. Kejutan saraf yang dideritanya di galangan itu tidak pernah sepenuhnya hilang — dan Rian tahu bahwa getaran itu akan ia bawa selamanya, sebagai harga yang tidak bisa dibayar dua kali.
+Ketika nada-nada itu akhirnya mereda, Rian berdiri di depan relai yang terbuka, dengan Nayla di sampingnya dan garpu tala yang patah di tangannya. Ia menatap jari-jari tangan kanannya — dua di antaranya masih bergetar, dengan getaran yang halus dan terus-menerus, seperti senar yang tidak bisa berhenti. Kejutan saraf yang dideritanya di galangan itu tidak pernah sepenuhnya hilang — dan Rian tahu bahwa getaran itu akan ia bawa selamanya, sebagai harga yang tidak bisa dibayar berulang kali tanpa bekas.
 
 "Kau menyesalinya?" tanya Nayla pelan.
 

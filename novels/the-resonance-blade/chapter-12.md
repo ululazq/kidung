@@ -5,7 +5,7 @@ chapter: 12
 
 Galangan kapal raya berdiri di ujung utara Bawah-Batavia — sebuah kota besi di dalam kota, dengan crane-crane raksasa yang menjulang ke langit-langit bawah tanah dan lambung-lambung kapal yang setengah jadi bersandar di dermaga-dermaga yang gelap. Di bawahnya, jauh di bawah papan-papan galangan, di ruangan yang tidak pernah dilihat oleh siapa pun kecuali para pembangunnya, jembatan Mahesa bekerja.
 
-Rian dan Empu Wirama merangkak melalui jalur pipa lama itu selama dua jam: pipa-pipa yang sempit, gelap, dan berbau minyak, yang menurun dan berbelok mengikuti jalur yang sama dengan cetak biru di dada Rian. Ketika pipa-pipa itu akhirnya berakhir di sebuah kisi-kisi besi, Rian mendorongnya dengan kunci pas perunggu — dan mereka naik ke ruangan yang membuat Rian berhenti.
+Rian dan Empu Wirama merangkak melalui jalur pipa lama itu selama dua jam: pipa-pipa yang sempit, gelap, dan berbau minyak, yang menurun dan berbelok mengikuti jalur yang sama dengan yang ditandai cetak biru yang dijaga Nayla. Ketika pipa-pipa itu akhirnya berakhir di sebuah kisi-kisi besi, Rian mendorongnya dengan kunci pas perunggu — dan mereka naik ke ruangan yang membuat Rian berhenti.
 
 Ruang jembatan itu adalah sebuah katedral bawah tanah: dinding-dinding besi yang menjulang, relai-relai raksasa yang melingkari dari segala arah, dan di tengahnya, sebuah mesin yang lebih besar dari perahu — jembatan Mahesa, dengan inti yang menyala perak, yang sedang menghubungkan dirinya ke arah dinding timur, tempat Rian bisa mendengar detak menara perisai yang semakin cepat.
 
@@ -13,7 +13,7 @@ Dan di samping mesin itu, berdiri dengan tangan di belakang punggung, Baron Mahe
 
 Ia tidak memakai Sonic-Godframe Prime. Ia memakai jubah hitam yang menjuntai, dengan emblem roda gigi bergerigi di dadanya — dan ketika ia melihat mereka muncul dari kisi-kisi itu, ia tersenyum, seperti orang yang telah menunggu kedatangan tamu yang tidak ia undang.
 
-"Empu Wirama," katanya. "Dan Penjaga Nada. Aku bertanya-tanya kapan kalian akan datang. Jembatan ini sudah selesai setengah jam yang lalu — aku hanya menunggu untuk melihat apakah kalian akan datang sebelum atau sesudah aku menyalakannya."
+"Empu Wirama," katanya. "Dan Penjaga Nada. Aku bertanya-tanya kapan kalian akan datang. Inti jembatan ini sudah selesai setengah jam yang lalu — tinggal disambungkan ke relai menara. Aku hanya menunggu untuk melihat apakah kalian akan datang sebelum atau sesudah aku menyalakannya."
 
 Rian melangkah maju — tetapi Empu Wirama menahan lengannya.
 
@@ -29,7 +29,7 @@ Ia melangkah ke depan, melewati Rian, dan berdiri di antara Rian dan Mahesa — 
 
 "Aku mengerti itu dengan sangat baik." Mahesa menatapnya. "Itu sebabnya aku pergi. Kau mengajariku cara mendengar kota ini, Empu — tetapi kau tidak pernah mengajariku cara menghentikannya. Kau hanya mengajariku cara menahannya, dan menahan, dan menahan, sampai kota ini pecah dengan sendirinya. Aku tidak akan menahannya. Aku akan menyelaraskannya."
 
-"Maka kau tidak akan pernah mengerti apa yang kau hancurkan." Empu Wirama mengangkat garpu tala kuningan tua di tangannya — garpu sumpah, yang telah ia pegang selama empat puluh tahun. "Dan kau tidak akan pernah menyentuh menara perisai ini."
+"Maka kau tidak akan pernah mengerti apa yang kau hancurkan." Empu Wirama mengangkat garpu tala kuningan tua di tangannya — garpu sumpahnya sendiri, pasangan garpu Rian, yang telah ia pegang selama empat puluh tahun. "Dan kau tidak akan pernah menyentuh menara perisai ini."
 
 Mahesa tertawa — tawa yang pendek dan tajam. "Dengan garpu tua itu? Kau pikir—"
 
@@ -95,7 +95,7 @@ Ia ingat berlari — melalui zirah-zirah yang jatuh, melalui pintu-pintu tersemb
 
 Ia tidak ingat apa yang ia katakan ketika mereka bertanya di mana Empu Wirama.
 
-Malam itu, di Ruang Resonansi, mereka tidak bisa membawa tubuhnya — galangan itu masih dijaga, dan Mahesa tidak akan menyerahkan jasad mantan gurunya sebagai hadiah. Maka mereka melakukan satu-satunya hal yang bisa mereka lakukan: mereka mengambil garpu tala yang patah itu — garpu sumpah yang telah dipegang Empu Wirama selama empat puluh tahun — dan menaruhnya di atas meja batu, di antara cetak biru dan lentera yang menyala redup.
+Malam itu, di Ruang Resonansi, mereka tidak bisa membawa tubuhnya — galangan itu masih dijaga, dan Mahesa tidak akan menyerahkan jasad mantan gurunya sebagai hadiah. Maka mereka melakukan satu-satunya hal yang bisa mereka lakukan: mereka mengambil garpu tala yang patah itu — garpu sumpah Empu Wirama — dan menaruhnya di atas meja batu, di antara cetak biru yang dijaga Nayla dan lentera yang menyala redup.
 
 "Empu Aether mengajarkan bahwa penjaga nada tidak pernah benar-benar pergi," kata Mbok Narti, yang berdiri di samping meja itu dengan tangan yang terlipat. "Selama menara ini masih bernapas, ia masih di sini — mendengarkan bersama kita."
 
@@ -103,7 +103,7 @@ Rian menatap garpu yang patah itu. Ia ingin marah — pada Mahesa, pada dirinya 
 
 "Lenganmu," kata Nayla pelan, duduk di sampingnya. "Rian, kita harus—"
 
-"Tidak ada yang bisa dilakukan." Rian menatap lengannya — kaku, mati rasa, bergetar. "Aku menguras semuanya. Mahesa bilang aku tidak bisa membayar harga itu dua kali. Ia benar. Aku sudah membayarnya — dua kali. Dan sekarang, tidak ada yang tersisa."
+"Tidak ada yang bisa dilakukan." Rian menatap lengannya — kaku, mati rasa, bergetar. "Aku menguras semuanya. Mahesa bilang aku tidak akan bisa membayar harga semahal itu dua kali. Di Gang Kuningan yang pertama, di Dermaga 1 yang kedua — dan malam ini aku memaksakan yang ketiga. Sekarang tidak ada yang tersisa."
 
 Radio tua di sudut ruangan berderak — dan suara yang mereka kenal memenuhi Ruang Resonansi: suara Mahesa, yang diperbesar oleh pengeras suara galangan.
 

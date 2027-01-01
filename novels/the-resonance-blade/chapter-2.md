@@ -19,13 +19,13 @@ Rian mengurut bilah itu. Ia masih hangat — hangat dengan cara yang aneh, seper
 
 "Ke mana kita pergi?" bisik Rian.
 
-"Ada satu tempat yang tidak akan mereka periksa." Nayla menunjuk ke arah percabangan lorong. "Gudang kapal Pak Gito — gudang tempat ia menyimpan kompresor yang kau perbaiki. Ia berutang budi padamu sejak minggu lalu."
+"Ada satu tempat yang tidak akan mereka periksa." Nayla menunjuk ke arah percabangan lorong. "Gudang kapal Pak Gito — gudang tempat ia menyimpan kompresor yang kau perbaiki. Ia berutang budi padamu sejak kau menolak bayarannya."
 
 "Dan kalau ia tidak mau menerima kita?"
 
 "Pak Gito adalah orang yang paling keras kepala di Sektor 1," kata Nayla. "Dan ia tidak akan membiarkan Concord mengambil salah satu dari kita — apalagi penempa yang memperbaiki kompresornya tanpa meminta bayaran."
 
-Mereka merangkak lagi, dan kali ini Rian memimpin dengan pendengaran, bukan dengan mata. Ia bisa mendengar semuanya: desis uap yang keluar dari katup yang bocor, derit papan-papan kanal di atas kepala mereka, dan di suatu tempat di depan, suara mesin kompresor yang mati — mesin yang ia kenali, karena ia sendiri yang memasangnya minggu lalu.
+Mereka merangkak lagi, dan kali ini Rian memimpin dengan pendengaran, bukan dengan mata. Ia bisa mendengar semuanya: desis uap yang keluar dari katup yang bocor, derit papan-papan kanal di atas kepala mereka, dan di suatu tempat di depan, suara mesin kompresor yang mati — mesin yang ia kenali, karena ia sendiri yang baru saja memperbaikinya.
 
 Gudang itu terbuka di balik papan-papan yang longgar: sebuah ruangan sempit dengan dinding-dinding besi, tumpukan suku cadang di setiap sudut, dan di tengahnya, kompresor tua yang telah ia perbaiki — sekarang mati, gelap, dengan lampu lentera yang padam. Di ambang pintu, Pak Gito berdiri dengan linggis di tangannya, dan pipa tembakaunya yang tidak menyala.
 

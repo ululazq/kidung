@@ -5,7 +5,7 @@ chapter: 15
 
 Tiga minggu setelah fajar di menara perisai, Gang Kuningan tidak lagi terlihat seperti medan perang.
 
-Papan-papannya telah dibersihkan, senar-senar yang roboh telah dipasang kembali oleh para penempa yang kembali dari lorong-lorong selatan, dan di tempat yang dulu menjadi bengkel tua Empu Wirama — tempat Rian menghabiskan empat tahun memperbaiki kompresor tanpa meminta bayaran — berdiri sebuah bangunan baru yang belum pernah ada di Bawah-Batavia: sebuah stasiun penempa bilah, lebih kecil dari galangan kapal raya, tetapi lebih hidup, dengan senar-senar kuningan yang baru dipoles dan pintu-pintu air yang terbuka ke kanal.
+Papan-papannya telah dibersihkan, senar-senar yang roboh telah dipasang kembali oleh para penempa yang kembali dari lorong-lorong selatan, dan di tempat yang dulu menjadi bengkel tua Empu Wirama berdiri sebuah bangunan baru yang belum pernah ada di Bawah-Batavia: sebuah stasiun penempa bilah, lebih kecil dari galangan kapal raya, tetapi lebih hidup, dengan senar-senar kuningan yang baru dipoles dan pintu-pintu air yang terbuka ke kanal.
 
 Di atas pintu masuknya, sebuah papan kayu baru tergantung, dengan huruf-huruf yang diukir oleh tangan Pak Gito:
 
@@ -17,7 +17,7 @@ Di atas pintu masuknya, sebuah papan kayu baru tergantung, dengan huruf-huruf ya
 
 Di dalam stasiun itu, di atas meja kerja batu yang diambil dari Ruang Resonansi, garpu tala yang patah itu tergantung di dinding — garpu sumpah Empu Wirama, yang telah disambung dan dipoles oleh Galih, dengan simbol-simbol Kuno yang masih terukir di sepanjang permukaannya. Di bawahnya, sebuah plakat kuningan kecil bertuliskan:
 
-*EMPUNYA WIRAMA. PENJAGA NADA. 60 TAHUN. IA MENDENGARKAN SAMPAI AKHIR.*
+*EMPU WIRAMA. PENJAGA NADA. 60 TAHUN. IA MENDENGARKAN SAMPAI AKHIR.*
 
 "Kau siap?" tanya Nayla, muncul di ambang pintu dengan gulungan kertas di tangannya.
 
@@ -77,7 +77,7 @@ Galih membuka matanya, mengambil sebatang kawat kuningan dari ikat pinggangnya, 
 
 Rian menatap anak itu lama — dan untuk sesaat, ia melihat sesuatu yang familier di wajah itu: hal yang sama yang ia lihat di wajah Empu Wirama ketika lelaki tua itu pertama kali mengajarinya cara mendengar nada. Sesuatu yang telah menunggu untuk diajarkan.
 
-"Empu Wirama mengajariku satu kalimat pada hari pertamaku," kata Rian. "'Nada tidak pernah berbohong.' Kau tahu kalimat kedua yang ia ajarkan kepadaku, seminggu kemudian?"
+"Empu Wirama mengajariku satu kalimat pada hari pertamaku," kata Rian. "'Nada tidak pernah berbohong.' Kau tahu kalimat kedua yang ia ajarkan kepadaku, beberapa hari kemudian?"
 
 "Apa, Guru?"
 
@@ -93,7 +93,7 @@ Di pintu ketiga, seorang pedagang tua yang menjaga kiosnya mengangkat tangan dar
 
 Ia mendengar semuanya: menara perisai, yang bernyanyi tenang di jantung kota; senar-senar yang bernapas di bawah lantai; detak jantung ratusan warga yang tidur di balik dinding-dinding besi; dan di suatu tempat, di antara semua nada itu, dua suara yang tidak akan pernah ia dengar lagi — suara Eko, dan suara Empu Wirama — yang kini menjadi bagian dari lagu kota ini, yang mendengarkan bersamanya, selamanya.
 
-Di ujung kanal utara ia berhenti di depan papan kayu baru di dinding galangan yang sudah diperbaiki — papan yang ia pasang sendiri tiga minggu lalu, saat tangannya masih terbungkus perban:
+Di ujung kanal utara ia berhenti di depan papan kayu baru di dinding galangan yang sudah diperbaiki — papan yang ia pasang sendiri segera setelah fajar di menara perisai, saat tangannya masih terbungkus perban:
 
 *DI SINI, EMPAT TAHUN LALU, EKO VANCE TEWAS — KETIKA CONCORD MENGUJI RESONATOR PERTAMA MEREKA. IA BUKAN KORBAN KETERLAMBATAN. IA PENJAGA GARIS, DAN ADIKNYA MEMOTONG TEPAT WAKTU. KOTA INI TIDAK LUPA.*
 

@@ -49,7 +49,7 @@ Semburan-semburan itu terus menghantam. Rian membelahnya satu per satu — tetap
 
 Pada detik kelima puluh, ia tidak tahan lagi. Sebuah semburan kinetik lolos dari pelacakannya — dan menghantam papan dermaga di samping Galih, yang berteriak dan jatuh. Rian melihat itu — melihat Galih jatuh, melihat darah — dan di dalam dirinya, sesuatu yang telah ia tahan selama empat tahun pecah.
 
-Ia tidak lagi membelah. Ia melangkah maju — dan untuk pertama kalinya, Resonance Strike dan Resonance Trace bekerja dalam satu gerakan tanpa ia memikirkannya: pelacakan menemukan titik retak di sembilan panel uap, dan tebasan itu memotong sembilan titik itu sekaligus, dalam satu gelombang yang menyapu dermaga itu seperti napas.
+Ia tidak lagi membelah. Ia melangkah maju — dan sekali lagi, seperti di lorong uap, Resonance Strike dan Resonance Trace bekerja dalam satu gerakan tanpa ia memikirkannya: pelacakan menemukan titik retak di sembilan panel uap, dan tebasan itu memotong sembilan titik itu sekaligus, dalam satu gelombang yang menyapu dermaga itu seperti napas. Spontan, mahal, dan belum bisa ia panggil sesuka hati.
 
 Sembilan zirah itu jatuh. Gerobak Vano berhenti di tengah kanal, dan Vano sendiri — yang melompat dari gerobaknya pada detik terakhir — berdiri di tepi dermaga, menatap Rian dengan ekspresi yang berubah dari senyum menjadi perhitungan.
 
@@ -109,7 +109,7 @@ Rian menatap lelaki tua itu lama. Lalu ia mengangguk.
 
 "Kalau begitu," katanya, "kita beraksi malam ini."
 
-Malam itu, ketika mereka bersiap di bawah Ruang Resonansi, Rian mendengar sesuatu yang tidak ia dengar sebelumnya: Empu Wirama, yang sedang berbicara pelan kepada garpu tala kuningan tua di tangannya — garpu sumpah yang sama yang ia berikan kepada Rian seminggu yang lalu.
+Malam itu, ketika mereka bersiap di bawah Ruang Resonansi, Rian mendengar sesuatu yang tidak ia dengar sebelumnya: Empu Wirama, yang sedang berbicara pelan kepada garpu tala kuningan tua di tangannya — garpu sumpah Wirama sendiri, pasangan garpu yang ia berikan kepada Rian beberapa hari lalu.
 
 "Aku sudah menunggu dua puluh tahun untuk memperbaiki kesalahanku, Mahesa," gumam lelaki tua itu. "Dan malam ini, aku akan melakukannya — dengan cara yang tidak akan pernah kau duga."
 

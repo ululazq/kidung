@@ -33,7 +33,7 @@ Nayla mengangguk perlahan, menuliskan kata itu di tepi salinannya. "Resonance St
 
 "Dan modul itu?"
 
-"Kalau aku tidak salah, ia ada di tangan satu-satunya orang yang pernah diajar Empu Aether secara langsung." Nayla menatapnya. "Empu Wirama. Di bengkel Gang Kuningan."
+"Kalau aku tidak salah, ia ada di tangan penjaga Sangha yang mewarisi ajaran Empu Aether turun-temurun." Nayla menatapnya. "Empu Wirama. Di bengkel Gang Kuningan."
 
 Sebuah derit keras memotong mereka — dari arah langit-langit ruang relai itu, tempat balok-balok besi yang berkarat saling bertumpuk. Rian mengenali bunyi itu seketika: logam yang menahan terlalu lama, struktur yang lelah menahan beratnya sendiri. Ia melihat retakan itu merambat di sepanjang balok utama — dan sebelum ia sempat berpikir, bilah kuningan di tangannya bergetar, dan ia mendengar apa yang tidak bisa didengar oleh telinga biasa: nada retakan itu, tinggi dan tajam, seperti senar yang akan putus.
 

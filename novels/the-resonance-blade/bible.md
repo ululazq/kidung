@@ -32,7 +32,10 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Laboratorium Benteng Kuno | lokasi penemuan peti Bilah Resonansi di reruntuhan benteng Sektor 3 |
 | Ruang Resonansi | ruang rahasia Sangha di bawah dasar kanal; markas setelah Gang Kuningan hancur |
 | Menara Perisai | relai raksasa pengatur sinyal perisai seluruh Bawah-Batavia; jantung kota |
-| Galangan Kapal Raya | benteng Mahesa; tempat uji coba resonator 4 tahun lalu & ruang jembatan |
+| Galangan Kapal Raya | benteng Mahesa; tempat uji coba resonator pertama Concord 4 tahun lalu (Eko gugur); ruang jembatan dan ruang inti/kaki relai menara perisai di bawahnya |
+| Dermaga 1 | dermaga warga Pak Gito; pertempuran sembilan zirah tempa (bab 11) |
+| Gang Tembaga | lorong yang dibakar Concord sebagai hukuman (bab 7) |
+| Ruang relai menara | ruang di bawah menara perisai; sirkuit pengaman utama dan penyerap frekuensi (bab 7) |
 | Stasiun Tempa Wirama | stasiun penempa bilah baru di Gang Kuningan, diresmikan bab 15, dinamai untuk Empu Wirama |
 
 ### Faksi
@@ -46,11 +49,11 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 |---|---|
 | Bilah Resonansi | pedang kuningan kuno berukir sirkuit energi hampa buatan Empu Aether; kunci menara perisai |
 | Resonance Strike | tebasan gelombang kejut getaran pembelah kinetik |
-| Resonance Trace | pelacakan titik retak struktural mesin; sejak bab 13 bisa "mendengar ulang" memori |
-| Circuit Pulse | kejutan gelombang balik medan listrik pelumpuh zirah; modul yang menyempurnakan bilah (bab 9) |
+| Resonance Trace | pelacakan titik retak struktural mesin dan nada zirah; bab 13 dipakai Rian mendengar ulang ingatannya sendiri tentang Eko |
+| Circuit Pulse | nama modul penyempurna bilah (bab 9); kemampuan yang didemonstrasikan setelah menyatu adalah pendengaran menara yang penuh, bukan serangan gelombang listrik terpisah |
 | Modul Circuit Pulse | lempengan kuningan penyempurna bilah (bab 9); kunci menara perisai baru lengkap setelah menyatu |
 | Cetak Biru Menara Perisai | dokumen lengkap Empu Aether (ruang arsip laboratorium benteng Kuno); mengungkap pengaman kedua & jalur jembatan Mahesa yang salah |
-| Garpu Sumpah | garpu tala kuningan berukir simbol Kuno; diserahkan Empu Wirama saat sumpah (bab 4), dipakainya memecah inti jembatan (bab 12), ditancapkan Rian ke relai menara (bab 14) |
+| Garpu Sumpah | sepasang garpu tala kuningan berukir simbol Kuno: garpu Rian diserahkan Empu Wirama saat sumpah (bab 4); garpu Wirama sendiri dipakainya memecah inti jembatan (bab 12), lalu ditancapkan Rian ke lubang kunci relai menara (bab 14) dan dipasang di Stasiun Tempa Wirama (bab 15) |
 | Sonic-Godframe Prime | zirah berat bermotor pneumatik buatan Concord; zirah pribadi Mahesa yang terhubung ke menara perisai |
 | Jembatan Mahesa | mesin penghubung menara perisai ke Sonic-Godframe Prime; pintu belakang yang ia bangun 20 tahun lalu; dihentikan Empu Wirama (bab 12), jalurnya salah arah → menara membanjiri zirah (bab 14) |
 | Penyerap Frekuensi | mesin penelan sinyal perisai; prototipe palsu di konvoi (bab 6), yang asli dipasang di menara (bab 7) |
@@ -72,8 +75,8 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 
 ## Sistem Kekuatan: Bilah Resonansi
 
-- **Bisa**: Membelah tembakan kinetik (Resonance Strike), melepaskan gelombang kejutan listrik (Circuit Pulse), melacak titik retak struktural mesin (Resonance Trace); sejak bab 9 (modul menyatu) = kunci menara perisai; harmoni dua lapisan (bab 13) = membuka menara dari sisi yang benar.
-- **Harga**: Menyedot stamina fisik secara drastis, memicu kejutan listrik hebat pada persendian tangan kanan, otot gemetar kelelahan; overdraw dua kali → kejutan saraf sementara (lengan mati rasa) yang meninggalkan getaran permanen di dua jari (bab 14–15).
+- **Bisa**: Membelah tembakan kinetik (Resonance Strike), melacak titik retak struktural mesin (Resonance Trace); sejak bab 9 (modul Circuit Pulse menyatu) = kunci menara perisai yang lengkap; harmoni dua lapisan yang terkendali (bab 13) = membuka menara dari sisi yang benar. Harmoni spontan sesaat sudah terjadi bab 6 dan 11 saat melindungi orang lain, tetapi belum bisa dipanggil sesuka hati.
+- **Harga**: Menyedot stamina fisik secara drastis, memicu kejutan listrik hebat pada persendian tangan kanan, otot gemetar kelelahan. Getaran jari mulai bab 5, mati rasa bab 6. Overdraw penuh: bab 8 (pertama), bab 11 (kedua), bab 12 (ketiga, melampaui batas → lengan mati rasa total); getaran permanen dua jari tersisa bab 14–15.
 - **Tidak bisa**: Tidak bisa digunakan secara terus-menerus tanpa henti; tidak bisa menyembuhkan luka fisik manusia; zirah berbasis cetak biru yang sama (Sonic-Godframe Prime) kebal tebasan (bab 8) sampai harmoni penuh (bab 14).
 - **Sudah didemonstrasikan di bab**: 1 (Resonance Strike), 3 (Resonance Trace pertama), 5 (presisi garpu tala + ketahanan), 8 (overdraw vs Sonic-Godframe), 9 (kunci penuh), 13 (harmoni dua lapisan), 14 (membuka menara perisai).
 
@@ -102,5 +105,12 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 - Bilah Resonansi = kunci menara perisai; dua bagian (bilah + modul Circuit Pulse) baru menjadi kunci lengkap setelah menyatu (bab 9); kunci hanya terbuka dengan harmoni dua lapisan (bab 13–14).
 - Jembatan Mahesa dibangun di jalur yang salah (cetak biru separuh); saat menara dibuka dari sisi yang benar, seluruh nada kota mengalir balik dan menghancurkan Sonic-Godframe Prime-nya sendiri.
 - Eko (kakak Rian) tidak memanggil minta tolong — kata-kata terakhirnya adalah perintah memotong yang Rian patuhi tepat waktu; terungkap bab 13, dihormati plakat bab 15.
-- Harga: kejutan saraf sementara di bab 12; getaran permanen dua jari setelah overdraw dua kali (foreshadow Mahesa bab 8).
+- Harga: getaran jari sejak bab 5, mati rasa sejak bab 6; overdraw penuh bab 8, 11, dan 12 (yang ketiga melampaui batas, lengan mati rasa total); getaran permanen dua jari bab 14–15.
 - "Mahesa" tidak dibunuh — dilumpuhkan & diserahkan ke warga (selaras pola novel saudara).
+
+- Audit ulang 2027-01-02: garpu sumpah adalah sepasang (Rian dan Wirama);
+  harmoni bab 6/11 bersifat spontan dan mahal, harmoni bab 13 yang
+  pertama terkendali; cetak biru dijaga Nayla sejak bab 11 (bukan dibawa
+  Rian ke galangan bab 12); inti jembatan selesai bab 12 tetapi belum
+  tersambung ke relai — sambungan itulah yang dicegah Wirama dan yang
+  kemudian mengalirkan nada balik bab 14.

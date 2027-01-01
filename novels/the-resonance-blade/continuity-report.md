@@ -1,43 +1,90 @@
 # Continuity Report: The Resonance Blade
 
-Tanggal: 2026-08-09
-Audit setelah novel tuntas 15/15 bab.
+Tanggal audit ulang: 2027-01-02
+Cakupan: bab 1–15 dibaca penuh terhadap `bible.md`, `outline.md`, README.
+Status README terverifikasi: **Complete** (frontmatter lama tidak memuat
+jumlah bab; kini `chapters: 15`).
 
-## Status
+Laporan lama (2026-08-09) mengklaim audit total bersih, register dan
+sektor konsisten, nol verbatim. Audit ulang menemukan pertentangan
+sistem kekuatan, hitungan harga, dan benda kunci yang berpindah tangan
+tanpa penjelasan. Laporan ini menggantikannya.
 
-**Selesai — 15/15 bab ditulis, diaudit, dan diverifikasi.**
-Build hijau, situs merender 15 bab (ch1 = 1.571 kata, ch15 = 1.529, semuanya dalam band 1.500–2.500).
+## Temuan utama dan perbaikan yang diterapkan
 
-## Yang dikerjakan
+1. **Harmoni dua lapisan sudah terjadi sebelum "pertama kali".**
+   Bab 6 dan 11: Resonance Strike + Trace bekerja dalam satu gerakan.
+   Bab 10/12/13: Rian "belum bisa menyatukannya", bab 13 "untuk pertama
+   kalinya". Keputusan kanon: bab 6/11 harmoni spontan sesaat saat
+   melindungi orang lain dan sangat mahal; bab 13 harmoni pertama yang
+   sadar dan terkendali. Teks bab 6, 10, 11, 13, 14 dan bible
+   diselaraskan.
+2. **Hitungan overdraw/harga kacau.** Bible lama: overdraw dua kali →
+   getaran permanen bab 14–15. Teks: getaran jari bab 5, mati rasa
+   bab 6, overdraw bab 8, kedua bab 11, lalu bab 12 Rian menguras
+   semuanya lagi sambil berkata sudah membayar "dua kali". Kanon:
+   overdraw penuh bab 8 (pertama), 11 (kedua), 12 (ketiga, melampaui
+   batas). Dialog bab 12–14 dan bible diperbaiki.
+3. **Garpu sumpah satu atau dua?** Bab 4 garpu diserahkan ke Rian;
+   bab 11–12 Wirama memegang "garpu yang sama yang ia berikan kepada
+   Rian", sementara Rian juga menggenggam garpunya di pinggang.
+   Keputusan kanon: garpu sumpah sepasang — milik Rian dan milik
+   Wirama; yang patah, ditancapkan ke relai, dan dipasang di stasiun
+   adalah garpu Wirama. Bab 4, 11, 12, 14 dan bible diperbaiki.
+4. **Cetak biru berpindah tanpa jejak.** Bab 11 Nayla ditugasi menjaga
+   cetak biru; bab 12 cetak biru "di dada Rian" di galangan, lalu
+   kembali di meja Ruang Resonansi. Bab 12 diperbaiki: jalur mengikuti
+   tanda cetak biru yang dijaga Nayla.
+5. **Jembatan selesai vs belum.** Vano bab 11: selesai besok malam;
+   Mahesa bab 12: selesai setengah jam lalu; Wirama memecah intinya
+   "setengah meter dari menara"; bab 14 aliran tetap lewat jembatan
+   itu. Kanon: inti selesai bab 12 tetapi belum tersambung ke relai;
+   sambungan itulah yang dicegah dan yang mengalirkan nada balik
+   bab 14. Dialog Mahesa diperjelas.
+6. **Modul Circuit Pulse tanpa kemampuan yang didemonstrasikan.**
+   Bible lama menjanjikan "gelombang kejutan listrik pelumpuh zirah";
+   bab tidak pernah menampakkannya — modul hanya melengkapi kunci dan
+   pendengaran menara. Bible diselaraskan ke yang benar-benar terjadi.
+7. **Pak Gito hilang saat serangan bab 1** padahal baru bicara dengan
+   Rian di bengkel; kini ia menyelinap keluar pintu belakang sebelum
+   pasukan masuk. Kompresor "diperbaiki minggu lalu" vs baru saja
+   diperbaiki bab 1 — diselaraskan. Nayla bab 3 menyebut Wirama diajar
+   langsung Empu Aether (dua abad lalu) — menjadi pewaris ajaran
+   turun-temurun. Modul bab 4 sekaligus di gantungan leher dan kotak
+   laci — gantungan dihapus.
+8. **Bab 15 salah tempat dan typo.** Stasiun baru disebut berdiri di
+   tempat Rian "menghabiskan empat tahun memperbaiki kompresor" —
+   itu bengkel Sektor 1, bukan Gang Kuningan; kalimat diperbaiki.
+   Plakat "EMPUNYA WIRAMA" → "EMPU WIRAMA". Papan Eko "dipasang tiga
+   minggu lalu" pada hari peresmian tiga minggu setelah klimaks →
+   dipasang segera setelah fajar klimaks. "Seminggu kemudian" untuk
+   ajaran Wirama → beberapa hari kemudian (seluruh novel ±11 hari).
+9. **Dokumen disinkronkan.** Dermaga 1, Gang Tembaga, ruang relai
+   menara ditambahkan ke bible. Outline bab 3/7/8 diperbaiki (ruang
+   kosong modul; sabotase sirkuit menara, bukan reaktor; overdraw
+   pertama). Tanda kutip hilang di dialog bab 1 diperbaiki.
+   Pak Gito bab 13 "melihat jembatan di galangan" padahal ia tidak
+   masuk ruang jembatan — menjadi mengenali nada dari cerita Rian.
+   "Dua hari tergantung mati" untuk bilah bab 13 dihapus karena
+   hitungan harinya tidak pasti.
 
-**1. Perbaikan pra-tulis:** bab 1 ditulis ulang total (struktur baru: peti sudah dititipkan tiga jam sebelumnya → Nayla datang tanpa peti, hanya sebagai pemberi peringatan → bengkel gelap karena lampu ditembak suar → bilah lahir di tengah serangan). Tidak ada lagi alur "peti → relik menyatu → serangan" yang berbagi dengan novel saudara.
+## Yang terverifikasi konsisten
 
-**2. Novel dituntaskan (bab 2–15 ditulis penuh):**
-- 2: Pelarian ke gudang Pak Gito; harga pendengaran pertama (kelelahan fisik)
-- 3: Pemetaan sirkuit — dua lapisan terungkap (pemotongan + Circuit Pulse); debut Circuit Pulse
-- 4: Pertemuan dengan Empu Wirama; Mahesa = murid pertama yang mengkhianati; sumpah Penempa Sangha
-- 5: Latihan mendengar (hari 2: mendengarkan kota); intel konvoi
-- 6: Pengadangan konvoi — ternyata umpan; Letnan Vano debut (pengeras suara); rencana menara
-- 7: Sabotase menara perisai; serangan balik Gang Tembaga (Vano)
-- 8: Titik tengah — Pertempuran Gang Kuningan vs Sonic-Godframe; Rian overdraw; Mahesa mengungkap jalur jembatan
-- 9: Modul Circuit Pulse menyatu → dua lapisan penuh; fellowship Sangha (Sumarto, Mbok Narti, Galih); Rian bercerita tentang Eko
-- 10: Infiltrasi Laboratorium Benteng Kuno (Sektor 3); cetak biru menara perisai + pengaman kedua + jalur Mahesa yang salah + pesan Empu Waseso
-- 11: Sembilan zirah tempa menyerang Dermaga 1; barrier retak; warga (Pak Gito, Galih) menyerbu; keputusan malam menyerang benteng
-- 12: Titik terendah — bentrokan galangan kapal raya; Empu Wirama gugur (mengorbankan diri)
-- 13: Penerimaan diri — kata-kata terakhir Eko ternyata perintah "Potong, potong sekarang" (bukan teriakan minta tolong); harmoni penuh pemotongan + Circuit Pulse
-- 14: Klimaks — penyerbuan Benteng Mahesa; katup sentral dibuka; jalur jembatan salah arah menghancurkan benteng; Mahesa dilumpuhkan
-- 15: Resolusi — stasiun perisai baru diresmikan; Galih murid pertama; patroli malam Rian; papan peringatan Eko
+- Register "aku/kau" tanpa "kamu"; sektor numerik di prosa.
+- Arc wound Eko (perintah memotong, bukan minta tolong) konsisten dari
+  bayangan bab 1–4 sampai pengungkapan bab 13 dan plakat bab 15.
+- Mahesa dilumpuhkan dan diserahkan ke warga, tidak dibunuh; Vano
+  ditangkap warga (dinyatakan bab 14, adegannya di luar panggung).
+- Alur besar tidak diubah.
 
-**3. Audit total bab 1–15 + perbaikan:**
-- **Register**: ch1 "kamu" → "kau" (selaras ch2–15 yang konsisten "aku/kau").
-- **Sektor**: "Sektor Satu" hanya di judul (stilistika, sama seperti "Dermaga Enam" copper); prosa "Sektor Tiga" → "Sektor 3" di ch1, ch10, dan bible (2 instance; seluruh novel kini konsisten angka di prosa).
-- **Klaim absolut motif**: tidak ditemukan (audit bersih sejak penulisan).
-- **Verbatim**: **32 baris (≥40 karakter) identik dengan the-copper-relic** ditemukan saat audit — semuanya ditulis ulang dengan frasa berbeda di the-resonance-blade (dialog "Kunci yang menjadi satu", "Ulurkan tanganmu", kalimat pembuka bab "Mereka datang…", prosa "Ia tidak tahu bahwa…", dll). Hasil akhir: **nol baris verbatim** terhadap semua novel.
+## Sisa / catatan jujur
 
-**4. Timeline konsisten (Hari 1–11 + 3 minggu epilog):**
-Hari 1 (malam, hujan): ch1–2 — Hari 2: ch3–4 (Wirama mendengar kabar laboratorium "kemarin" = Hari 1 ✓) — Hari 3–4: ch5 — Hari 5: ch6–7 ("tiga malam terakhir" merujuk malam Hari 2–4 ✓) — Hari 7: ch8 ("lebih cepat dari kemarin" ✓) — Hari 8: ch9 — Hari 9: ch10 ("seminggu lebih yang lalu" untuk pelarian Nayla dari lab = 8 hari ✓) — Hari 10: ch11–12 — Hari 11: ch13–14 — 3 minggu kemudian: ch15.
-Referensi "tujuh hari" Rian (Hari 5) hingga serangan benteng (Hari 11) = 6 hari → deviasi wajar (karakter salah perkiraan).
-
-**5. Nama karakter pendukung terverifikasi nol bentrok:** Galih, Eko, Letnan Vano, Empu Waseso, Mbok Narti, Sumarto — semuanya unik di Kidungverse.
-
-**6. Dokumen disinkronkan:** bible → bab 15 (timeline Hari 1–11 + 3 minggu, karakter + tempat + item, keputusan kanon), outline semua "selesai" + catatan audit, README → Complete.
+- Hitungan hari longgar: serangan Gang Tembaga dini hari, siang
+  penempa berkumpul, lalu "mereka tiba saat fajar" bab 8 dan tenggat
+  tujuh/lima hari yang bergeser. Bible mempertahankan Hari 1–11
+  sebagai kerangka kasar; teks tidak memaksa hitungan yang persis.
+- Nasib Empu Waseso (ayah Nayla) tetap tidak dijawab — hanya jejak dan
+  papan tanda. Benang terbuka.
+- Klaim lama "32 baris verbatim ditulis ulang, nol verbatim terhadap
+  semua novel" dan band kata tidak diverifikasi ulang dalam audit ini
+  dan tidak ditegaskan kembali.

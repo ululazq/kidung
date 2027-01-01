@@ -51,7 +51,7 @@ Rian menatap Pak Gito. Di dalam dadanya, dunia berputar — empat tahun rasa ber
 
 "Kau tahu ini sejak kapan?" bisik Rian.
 
-"Sejak semalam." Pak Gito akhirnya menatapnya. "Ketika aku melihat jembatan Mahesa di galangan itu — aku mengenali nadanya. Aku pernah mendengar nada yang sama, empat tahun lalu, ketika aku membangun dermaga-dermaga itu. Aku tidak tahu bagaimana mengatakannya padamu. Aku tidak tahu apakah kau siap mendengarnya."
+"Sejak malam ini." Pak Gito akhirnya menatapnya. "Ketika kau menceritakan jembatan Mahesa di galangan itu — aku mengenali nadanya dari ceritamu. Aku pernah mendengar nada yang sama, empat tahun lalu, ketika aku membangun dermaga-dermaga itu. Aku tidak tahu bagaimana mengatakannya padamu. Aku tidak tahu apakah kau siap mendengarnya."
 
 Rian duduk di lantai batu — perlahan, seperti orang yang kakinya tidak lagi menopangnya. Ia menatap garpu tala yang patah di tangannya, dan untuk waktu yang lama, ia tidak berbicara.
 
@@ -67,7 +67,7 @@ Ia menutup matanya. Di dalam dadanya, sesuatu yang telah membeku selama empat ta
 
 Dan di lengannya yang mati rasa, untuk pertama kalinya sejak galangan itu, ia merasakan sesuatu.
 
-Bukan getaran. Bukan kejutan listrik. Tetapi denyut — denyut yang samar, seperti senar yang baru saja mulai bergetar setelah lama diam. Bilah kuningan itu, yang selama dua hari tergantung mati di sisinya, mulai menyala — redup, ragu-ragu, seperti lampu yang mencoba menyala kembali.
+Bukan getaran. Bukan kejutan listrik. Tetapi denyut — denyut yang samar, seperti senar yang baru saja mulai bergetar setelah lama diam. Bilah kuningan itu, yang sejak galangan tergantung mati di sisinya, mulai menyala — redup, ragu-ragu, seperti lampu yang mencoba menyala kembali.
 
 Rian membuka matanya. Ia menatap bilahnya — dan ia mengerti.
 
@@ -77,7 +77,7 @@ Tetapi malam ini, ia telah mendengar kebenarannya: ia tidak pernah terlambat. Ek
 
 Ia tidak lagi takut terlambat. Ia tidak lagi takut kehilangan. Karena ia telah terlambat — dan ia masih di sini. Ia telah kehilangan — dan ia masih berdiri.
 
-Rian mengangkat lengan kanannya — lengan yang mati rasa, lengan yang kaku, lengan yang telah ia kuras dua kali — dan untuk pertama kalinya, ia tidak memaksanya. Ia membiarkannya bernyanyi.
+Rian mengangkat lengan kanannya — lengan yang mati rasa, lengan yang kaku, lengan yang telah ia kuras berkali-kali — dan untuk pertama kalinya, ia tidak memaksanya. Ia membiarkannya bernyanyi.
 
 *Resonance Trace.*
 
@@ -87,7 +87,7 @@ Pelacakan itu membentang — tetapi tidak melacak bahaya. Ia mendengar: mendenga
 
 Gelombang itu menyembur — tetapi tidak memotong. Ia menjawab: menjawab nada yang ia dengar, seperti senar yang menjawab senar lain, seperti instrumen yang akhirnya menemukan akornya.
 
-Dan kemudian — untuk pertama kalinya — dua lapisan itu bernyanyi bersama.
+Dan kemudian — untuk pertama kalinya dengan sadar dan terkendali, bukan spontan karena melindungi seseorang — dua lapisan itu bernyanyi bersama.
 
 Gelombang dan pelacakan itu menjadi satu: bukan dua kemampuan yang bergantian, tetapi satu gerakan yang sama — mendengar dan memotong, memotong dan mendengar, seperti dua senar yang saling mengunci, seperti jantung yang mengalirkan darah ke seluruh tubuh. Bilah kuningan di tangan Rian menyala — bukan putih, bukan perak, tetapi hangat, seperti logam yang telah menemukan nada yang tepat setelah dua abad.
 

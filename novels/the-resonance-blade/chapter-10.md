@@ -31,7 +31,7 @@ Rian menatapnya. "Apa artinya?"
 
 "Kalau aku membaca ini dengan benar..." Nayla menggeser jarinya di sepanjang garis-garis itu. "Menara perisai tidak bisa dikuasai dari luar. Ia hanya bisa dikuasai dari dalam — oleh kunci yang lengkap. Dan kunci yang lengkap bukan hanya bilah dan modul Circuit Pulse." Ia menatap Rian. "Ia juga membutuhkan pemegangnya untuk menyatukan dua lapisan bilah itu — Resonance Strike dan Resonance Trace — dalam satu gerakan. Seperti dua senar yang bernyanyi bersama. Kalau pemegangnya belum bisa melakukannya, kunci itu tidak akan pernah terbuka."
 
-Rian menatap bilahnya. Dua lapisan — tebasan yang memotong, pelacakan yang mendengar. Ia telah menggunakan keduanya — tetapi selalu secara terpisah, seperti dua alat yang berbeda.
+Rian menatap bilahnya. Dua lapisan — tebasan yang memotong, pelacakan yang mendengar. Ia telah menggunakan keduanya — dan dua kali keduanya sempat menyentuh gerakan yang sama secara spontan, saat ia melindungi orang lain, tetapi ia belum pernah bisa menyatukannya dengan sadar dan terkendali.
 
 "Dan bagaimana kalau kuncinya terbuka?" tanyanya.
 

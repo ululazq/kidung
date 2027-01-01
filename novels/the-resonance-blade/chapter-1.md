@@ -35,7 +35,7 @@ Rian melepaskan kacamata gogelnya. "Siapa yang tahu? Nayla, kau bilang kau akan 
 
 *BANG-BANG-BANG!*
 
-Palu baja menghantam pintu palka bengkel tiga kali, dan lantai besi galangan bergetar hebat oleh suara langkah kaki berat pasukan berzirah uap hitam yang mengepung pelataran luar. Rian menatap Nayla, lalu menatap peti tembaga di ujung meja kerja — dan tahu bahwa tiga jam penantiannya telah berakhir.
+Palu baja menghantam pintu palka bengkel tiga kali, dan lantai besi galangan bergetar hebat oleh suara langkah kaki berat pasukan berzirah uap hitam yang mengepung pelataran luar. Pak Gito, yang sejak tadi berdiri di dekat kompresornya, menyelinap keluar lewat pintu belakang bengkel sebelum pasukan itu masuk — Rian melihat bayangannya hilang ke lorong kanal. Rian menatap Nayla, lalu menatap peti tembaga di ujung meja kerja — dan tahu bahwa tiga jam penantiannya telah berakhir.
 
 "Serahkan peti Kuno itu, Penempa!" raung suara ngebass berdentam dari luar, terpancar melalui pengeras suara sintetis. "Atau pasukan Concord Syndicate akan meratakan seluruh bengkel ini bersama para warga Bawah-Batavia!"
 
@@ -59,7 +59,7 @@ Rian berbalik dan berlari ke arah meja kerja itu. Ia mencengkeram tuas paku pasa
 
 Peti tembaga itu terbuka. Di dalam ceruk kain beludru hitam, sebuah pedang kuningan tebal berukir simbol-simbol Kuno memancarkan sinar keemasan murni yang hangat — dan bergetar, mengikuti denyut jantung Rian, seperti dua instrumen yang baru saja menemukan nada yang sama.
 
-"Tembak gadis itu!" raung perwira itu dari kegelapan. "Dan bakar bengkel ini!
+"Tembak gadis itu!" raung perwira itu dari kegelapan. "Dan bakar bengkel ini!"
 
 Saat telapak tangan kanan Rian menyentuh gagang pedang tersebut, sesuatu yang luar biasa terjadi.
 

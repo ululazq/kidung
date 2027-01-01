@@ -8,6 +8,7 @@ tone: "High-octane, atmospheric, kinetic, dark steampunk urban fantasy"
 protagonist: "Rian Vance, penempa bilah sirkuit & mekanik zirah tempa"
 description: "Rian Vance menemukan Bilah Resonansi—pedang kuningan kuno bermuatan energi aetherik buatan Empu Aether yang sanggup membelah peluru kinetik dan meretas zirah berat musuh, namun menyedot stamina fisik dan memicu kejut listrik setiap kali digunakan."
 status: "Complete"
+chapters: 15
 started: "2026-08-09"
 completed: "2026-08-09"
 language: "Indonesian"

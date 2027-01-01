@@ -59,7 +59,7 @@ Empu Wirama tidak menjawab. Ia hanya mengepalkan linggisnya — dan Rian bisa me
 
 Dari balik gerobak-gerobak itu, pintu-pintu palka terbuka — dan dua puluh zirah baru keluar, bukan zirah pengawal biasa, tetapi zirah tempa dengan emblem roda gigi bergerigi di dada mereka: pasukan khusus Concord.
 
-Rian tidak menunggu. Ia melompat ke depan, mengangkat bilah kuningannya, dan membiarkan bilah itu menjawab — bukan dengan satu tebasan, tetapi dengan sesuatu yang baru: ia menggabungkan detak menara perisai di kejauhan dengan dengung pengeras suara Vano, dan untuk pertama kalinya, Resonance Strike dan Resonance Trace bekerja dalam satu gerakan — gelombang yang memotong kaki-kaki zirah di depan sementara pelacakan menemukan titik retak di setiap panel uap di belakang.
+Rian tidak menunggu. Ia melompat ke depan, mengangkat bilah kuningannya, dan membiarkan bilah itu menjawab — bukan dengan satu tebasan, tetapi dengan sesuatu yang baru dan belum terkendali: sesaat, tanpa ia rencanakan, Resonance Strike dan Resonance Trace menyentuh gerakan yang sama — gelombang yang memotong kaki-kaki zirah di depan sementara pelacakan menemukan titik retak di setiap panel uap di belakang. Sesaat kemudian keduanya berpisah lagi, seperti dua nada yang belum menemukan akornya.
 
 Para zirah itu jatuh seperti boneka besi. Vano — yang sebenarnya berdiri di balik gerobak keenam, dengan pengeras suara genggam di tangannya — mundur dua langkah, menatap Rian dengan ekspresi yang berubah dari tenang menjadi perhitungan, lalu melompat ke gerobak keenam, yang mesinnya menyala dengan tiba-tiba.
 
