@@ -25,7 +25,7 @@ Nuri menatap Arum. "Jaya pernah berkata hal yang sama."
 
 Arum diam. Untuk sesaat, di wajahnya yang tua, lewat sesuatu yang tidak bisa dibaca — lalu ia tertawa, pelan, seperti orang yang bertemu dengan dirinya sendiri di tempat yang tidak ia duga.
 
-"Itu aku," katanya. "Itu aku, anak. Aku adalah penghubung tua itu. Lima tahun lalu, aku masih menjaga rute utara terakhir — rute yang hampir mati, yang tinggal aku yang berjalan di atasnya. Lalu pemangkas itu datang, dan aku tahu: kalau aku tidak pulang ke pulau ini, tidak ada yang menjaga pelitanya. Aku pulang. Dan rute itu mati — karena rute mati ketika tidak ada lagi yang berjalan di atasnya."
+"Itu aku," katanya. "Itu aku, anak. Aku adalah penghubung tua itu. Lima tahun lalu aku pensiun dari rute resmi dan pulang menjaga rute utara terakhir — rute yang hampir mati, yang tinggal aku yang berjalan di atasnya. Dua tahun aku menjaganya sendirian. Lalu, tiga tahun lalu, pemangkas itu datang dan memotong pulau ini, dan aku tahu: kalau aku tidak menetap di pulau ini, tidak ada yang menjaga pelitanya. Aku menetap. Dan rute itu mati — karena rute mati ketika tidak ada lagi yang berjalan di atasnya."
 
 Nuri duduk, mencerna. "Jadi kau... kau yang mengikat simpul-simpul di jalan menuju ke sini?"
 

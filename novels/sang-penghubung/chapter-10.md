@@ -5,7 +5,7 @@ title: "Bab 10: Denyut Pertama"
 
 Perjalanan ke utara berbeda dari perjalanan pertama.
 
-Kali ini Nuri meluncur melewati jembatan yang mati — jembatan yang dipotong Juru Tebas, yang kini ditutupi anyaman-anyaman baru dari Dina, seperti perban di atas luka yang menolak sembuh. Di pangkal jembatan, Dina sedang bekerja — jemarinya bergerak di atas akar yang mati, menenun, mencoba, gagal, menenun lagi — dan ketika ia melihat Nuri, ia berhenti dan mengangguk.
+Kali ini Nuri menyeberangi jembatan yang mati lewat anyaman sementara Dina — anyaman yang hanya kuat untuk satu penghubung, seperti perban di atas luka yang menolak sembuh. Di ujung utara ia berhenti, mengikatkan ujung panjang benang penganyamnya sesaat di simpul yang menyala, lalu membawanya lagi di pergelangan kiri dan berjalan masuk ke Utara Senyap. Di pangkal jembatan, Dina sedang bekerja — jemarinya bergerak di atas akar yang mati, menenun, mencoba, gagal, menenun lagi — dan ketika ia melihat Nuri, ia berhenti dan mengangguk.
 
 "Ia masih menolak," kata Dina. "Luka Juru Tebas masih mengingat pisau itu. Tapi aku tidak menyerah. Dan kau — jangan kau menyerah juga."
 
@@ -13,21 +13,23 @@ Kali ini Nuri meluncur melewati jembatan yang mati — jembatan yang dipotong Ju
 
 "Benang itu," kata Dina, menatap pergelangan Nuri, "masih mengingat jalan pulang. Dan sekarang ia akan mengingat dua jalan — jalan ke Ranting, dan jalan ke pulau-pulau. Kalau kau tersesat, ia akan menuntunmu ke salah satunya."
 
-Nuri melanjutkan perjalanannya. Dan ketika ia tiba di Pulau Damar dua hari kemudian — pulau itu masih menyala.
+Nuri melanjutkan perjalanannya. Dan ketika ia tiba di Pulau Damar — pulau itu masih menyala.
 
-Ia melihat pelita itu dari jauh, di balik kabut, dan untuk sesaat ia ingin menangis. Ia meluncur ke pantai, dan Gita — yang duduk di bawah pelita, memegang alat musiknya — berdiri dan berlari ke arahnya.
+Ia melihat pelita itu dari jauh, di balik kabut, dan untuk sesaat ia ingin menangis. Ia berenang ke pantai, dan Gita — yang duduk di bawah pelita, memegang alat musiknya — berdiri dan berlari ke arahnya.
 
 "Kau kembali!" kata Gita. "Aku tahu kau akan kembali! Arum bilang jangan berharap, tapi aku tahu — laguku tahu!"
+
+Sebelum bertanya apa pun, Nuri membuka tabungnya di depan rakyat Damar yang berkumpul dan membacakan pesan kedua Wibawa keras-keras: *kalian tidak dilupakan. Jalinan mengingat kalian, dan Dewan baru mengakui kalian sebagai bagian dari Jalinan. Rute sedang dibangun. Pulanglah.* Tidak ada yang bersorak. Beberapa orang menangis. Pesan itu akhirnya tiba di tangan yang dituju.
 
 "Di mana Juru Tebas?" tanya Nuri. "Apakah ia datang ke sini?"
 
 "Belum," kata Gita. "Tapi Arum bilang ia akan datang. Arum bilang ia pergi ke Pulau Senja dulu — untuk berbicara dengan Merta."
 
-Nuri mengepalkan tangan. Pulau Senja. Juru Tebas sedang berbicara dengan Merta — lelaki tua yang hampir menyerah — dan ia tahu persis apa yang akan ia katakan: bahwa tidak ada rute, bahwa tidak ada yang datang, bahwa yang mati harus dibiarkan mati.
+Nuri mengepalkan tangan. Pulau Senja. Juru Tebas sedang berbicara dengan Merta — perempuan tua yang hampir menyerah — dan ia tahu persis apa yang akan ia katakan: bahwa tidak ada rute, bahwa tidak ada yang datang, bahwa yang mati harus dibiarkan mati.
 
 "Ia memotong harapan mereka sebelum aku sempat membawanya," kata Nuri. "Ia memotong Merta — dan kalau Merta menyerah, Pulau Senja menyerah."
 
-"Maka kau harus membuat Merta percaya," kata Arum, "dengan cara yang tidak bisa ia bantah. Bukan dengan kata-kata. Dengan denyut — dengan membuktikan bahwa Titik Senja masih hidup, seperti kita membuktikan Titik Damar hidup.": bahwa rute tidak akan datang, bahwa pulau-pulau ini mati, bahwa yang mati harus dibiarkan mati. Nuri ingin meluncur ke Senja sekarang juga — tetapi Arum berdiri di ambang gubuk, menatapnya, dan berkata:
+"Maka kau harus membuat Merta percaya," kata Arum, "dengan cara yang tidak bisa ia bantah. Bukan dengan kata-kata. Dengan denyut — dengan membuktikan bahwa Titik Senja masih hidup, seperti kita membuktikan Titik Damar hidup." Nuri ingin berangkat ke Senja sekarang juga — tetapi Arum berdiri di ambang gubuk, menatapnya, dan berkata:
 
 "Tenang, anak. Kau tidak bisa menghentikan pisau dengan berlari. Kau menghentikannya dengan sesuatu yang tidak bisa dipotong."
 
@@ -89,7 +91,7 @@ Juru Tebas berhenti.
 
 Juru Tebas menatapnya lama. Lalu, tanpa sepatah kata, ia mengayunkan pisaunya.
 
-Simpul-simpul itu terpotong — semua, dalam satu ayunan yang bersih dan pasti. Tali-tali itu jatuh ke air, dan untuk sesaat pulau itu kembali sunyi, dan denyut yang baru saja bangun itu tertidur lagi.
+Ayunan pertama hanya memotong beberapa serat. Simpul-simpul lain menahannya — anyaman banyak tangan tidak bisa dipotong sekali tebas. Juru Tebas memotong lagi, dan lagi, satu simpul demi satu simpul, dan setiap potongan memakan waktu; denyut yang baru bangun itu meredup, tetapi tidak padam, karena tali yang tersisa masih mengikat. Ketika ia akhirnya berhenti, sebagian tali jatuh ke air dan sebagian lagi masih menggantung, compang-camping tetapi utuh.
 
 Juru Tebas menyimpan pisaunya. Ia menatap Nuri — dan untuk pertama kalinya, di matanya, ada sesuatu yang tidak bisa dibaca: bukan kemenangan, bukan kemarahan, tetapi keheningan yang aneh, seperti orang yang baru saja memotong sesuatu dan tidak tahu apakah ia melakukan hal yang benar.
 
@@ -97,9 +99,9 @@ Juru Tebas menyimpan pisaunya. Ia menatap Nuri — dan untuk pertama kalinya, di
 
 Ia berbalik dan pergi. Dan di baliknya, di atas air, akar-akar yang tidur — yang baru saja menoleh — kembali diam.
 
-Nuri berdiri di antara tali-tali yang terpotong. Di bawah kakinya, denyut itu — denyut yang baru saja bangun — tidak sepenuhnya tertidur lagi. Ia menggigil, seperti seseorang yang baru saja bermimpi, dan mengingat.
+Nuri berdiri di antara tali-tali yang sebagian terpotong dan sebagian masih mengikat. Di bawah kakinya, denyut itu — denyut yang baru saja bangun — tidak sepenuhnya tertidur lagi. Ia menggigil, seperti seseorang yang baru saja bermimpi, dan mengingat.
 
-Di kejauhan, rakyat Pulau Senja — yang datang bersama Juru Tebas — berdiri di pantai, menatap. Merta menatap tali-tali yang terpotong, dan kemudian menatap Nuri, dan untuk sesaat tidak ada yang bergerak.
+Di kejauhan, rakyat Pulau Senja — yang datang bersama Juru Tebas — berdiri di pantai, menatap. Merta menatap tali-tali yang sebagian terpotong dan sebagian masih bertahan, dan kemudian menatap Nuri, dan untuk sesaat tidak ada yang bergerak.
 
 "Kau lihat?" kata Merta pelan, kepada rakyatnya sendiri. "Itulah harapan. Ia datang, ia menyala, dan ia dipotong. Apa yang kau pelajari dari ini?"
 

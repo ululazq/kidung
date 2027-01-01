@@ -9,9 +9,11 @@ Nuri yang menamainya — bukan dengan nama di peta, tetapi dengan nama yang diuc
 
 Wibawa datang ke utara — perjalanan pertama seorang anggota Dewan ke luar Sarang dalam bertahun-tahun. Ia datang membawa peta dan stempel, dan di belakangnya, para penghubung asrama Sarang membawa tali-tali resmi — tali yang akan ditanam di setiap perhentian rute baru, supaya rute itu diakui, supaya rute itu tidak bisa lagi dilupakan.
 
-Di setiap perhentian — Ranting, Pangkal, ujung utara, Senja, Damar — Wibawa berhenti, dan menanam tali, dan menulis nama di peta. Di Ranting, Dina datang menyambut, dengan lengan kirinya yang tenang, dan Wibawa menanam tali pertama di pangkal Jembatan Utara yang hidup. Di Pangkal, Ayu berdiri di antara akar-akar, dan ia tidak bicara banyak — ia hanya menatap Nuri, dan tersenyum, seperti orang yang telah menebak akhir cerita ini sejak awal.
+Di setiap perhentian — Ranting, Pangkal, ujung utara, Damar, lalu Senja — Wibawa berhenti, dan menanam tali, dan menulis nama di peta. Di Ranting, Dina datang menyambut, dengan lengan kirinya yang tenang, dan Wibawa menanam tali pertama di pangkal Jembatan Utara yang hidup. Di Pangkal, Ayu berdiri di antara akar-akar, dan ia tidak bicara banyak — ia hanya menatap Nuri, dan tersenyum, seperti orang yang telah menebak akhir cerita ini sejak awal.
 
 Di ujung utara, Jaya menunggu — dengan tangan kanan yang masih dibalut, tetapi dengan mata yang menyala — dan Wibawa menanam tali di samping simpul yang diikat ulang tiga kali. "Simpul ini," kata Wibawa, "akan kucatat dalam arsip Dewan: diikat oleh seorang penghubung bebas, tiga kali, dengan tangan dan gigi. Ini bukan catatan tentang pisau. Ini catatan tentang tangan yang tidak menyerah." Ia berdiri di Titik Damar yang menyala, menatap peta yang ia bawa, dan dengan tangannya sendiri ia menggambar dua lingkaran baru di ujung utara — dua lingkaran yang tidak lagi ditulis *hanyut tanpa jejak*, tetapi ditulis dengan nama: *Damar. Senja.*
+
+Nuri menyerahkan serat pesan pertama yang kembali itu kepada Wibawa, bersama jawaban Juru Tebas: pisau telah diletakkan, dan pemangkas tertua kini belajar dari akar yang ia potong. Wibawa menerimanya dengan kedua tangan. "Pesan pertama Dewan ke utara telah tiba," katanya. "Dan ia diterima — terlambat, tetapi diterima."
 
 "Peta ini," kata Wibawa, "sudah tiga tahun tidak jujur. Ia bilang kalian tidak ada. Sekarang ia harus jujur lagi." Ia menatap Nuri. "Kau yang menemukan mereka. Kau yang membawa mereka pulang. Maka kau yang berhak menamai rute ini."
 
@@ -25,7 +27,7 @@ Nuri menatap peta itu — peta yang sama yang ia lihat di meja asrama, dengan ga
 
 "Rute yang pulang," ulang Wibawa. Dan di bawah stempel Dewan, ia menulis: *Rute Utara — dijaga oleh Nuri, penghubung asrama Sarang.* Ia menatap Nuri. "Ada satu hal lagi. Dewan ingin mengangkat seorang penjaga rute untuk utara — bukan penghubung biasa, tetapi seseorang yang tinggal di rute, yang menjaga simpul-simpulnya, yang tahu kapan akar-akar membutuhkan kaki. Aku tidak bisa memikirkan siapa pun yang lebih pantas selain kau."
 
-Nuri menatap peta itu. Rute yang membentang dari Sarang ke Damar — rute yang ia buat dengan dua ratus kaki, rute yang tidak bisa dipotong — dan untuk sesaat ia ingin berkata ya. Tetapi ia menggeleng.
+Nuri menatap peta itu. Rute yang membentang dari Sarang ke Damar — rute yang ia buat dengan empat ratus kaki, rute yang tidak bisa dipotong — dan untuk sesaat ia ingin berkata ya. Tetapi ia menggeleng.
 
 "Aku belum siap tinggal," katanya. "Aku masih punya banyak yang harus kulewati. Tapi aku tahu siapa yang siap tinggal — siapa yang telah menunggu rute ini selama tiga tahun, dan siapa yang menjaga pelitanya."
 
@@ -63,15 +65,19 @@ Di bawah pelita, Gita duduk di samping Arum, dengan tali jalin baru di pergelang
 
 Dan Nuri duduk di bawah pelita, dan mendengarkan lagu itu — lagu tentang dua pulau yang hanyut dan pulang, tentang kaki yang berjalan dan akar yang bangun, tentang rute yang tidak pernah mati — dan untuk sesaat ia merasa seperti ia mendengarkan dirinya sendiri.
 
-Di pagi harinya, Nuri pergi ke tanda utara — simpul tua yang diikat Arum, yang menuntunnya masuk ke Utara Senyap tiga minggu lalu. Ia berdiri di bawah simpul itu, dan untuk sesaat ia hanya menatap.
+Di pagi harinya, Nuri pergi ke tanda utara — simpul tua yang diikat Arum, yang menuntunnya masuk ke Utara Senyap pada hari ketiga perjalanannya. Ia berdiri di bawah simpul itu, dan untuk sesaat ia hanya menatap.
 
 Lalu ia melepas tali dari pinggangnya — tali Arum, tali yang telah ia bawa sepanjang jalan — dan ia mengikatnya di simpul itu, dengan simpul utara yang diajarkan Arum, tiga lilitan, satu ujung panjang.
 
 "Simpul ini," kata Nuri, kepada simpul yang lama, "telah menuntunku pulang. Sekarang ia akan menuntun orang lain." Ia menatap selatan — ke tempat Sarang berada, ke tempat asrama, ke tempat Bu Nilam, ke tempat Sami yang menunggu cerita tentang utara. "Dan aku — aku akan kembali. Karena penghubung selalu kembali."
 
-Di bawahnya, rute yang pulang membentang — dari Damar ke Senja, dari Senja ke ujung utara, dari ujung utara ke Pangkal, dari Pangkal ke Ranting, dari Ranting ke Sarang — dan di setiap perhentian, ada denyut yang menjawab, seperti nama yang dipanggil dan nama yang menyahut. Di salah satu perhentian, Arum berdiri — penjaga rute utara yang baru, dengan sabuk tua yang kini digantikan tali resmi Dewan — dan ia menatap ke arah Nuri, dan untuk sesaat mereka saling mengangguk, dua penghubung yang tidak perlu bicara.
+Di bawahnya, rute yang pulang membentang — dari Senja ke Damar, dari Damar ke ujung utara, dari ujung utara ke Pangkal, dari Pangkal ke Ranting, dari Ranting ke Sarang — dan di setiap perhentian, ada denyut yang menjawab, seperti nama yang dipanggil dan nama yang menyahut. Di salah satu perhentian, Arum berdiri — penjaga rute utara yang baru, dengan tali resmi Dewan di pinggangnya — sabuk tua Arum tetap terikat di pinggang Nuri — dan ia menatap ke arah Nuri, dan untuk sesaat mereka saling mengangguk, dua penghubung yang tidak perlu bicara.
 
-Dan di kejauhan, di atap asrama Sarang, Sami menatap utara — dan ia tidak tahu mengapa, tetapi untuk sesaat, ia merasa seperti mendengar lagu.
+---
+
+*Epilog — jauh di selatan, di atap asrama Sarang.*
+
+Sami menatap utara — dan ia tidak tahu mengapa, tetapi untuk sesaat, ia merasa seperti mendengar lagu.
 
 "Kau dengar juga?" tanya Raka, yang duduk di sampingnya.
 
@@ -81,6 +87,6 @@ Dan di kejauhan, di atap asrama Sarang, Sami menatap utara — dan ia tidak tahu
 
 Lagu itu tidak memiliki kata-kata yang ia kenal, tetapi ia tahu lagu itu — lagu tentang dua pulau yang hanyut dan pulang, tentang kaki yang berjalan dan akar yang bangun, tentang rute yang tidak pernah benar-benar mati. Sami tidak tahu dari mana ia mendengar lagu itu. Ia hanya tahu — dengan cara yang aneh dan pasti, seperti cara penghubung tahu arah — bahwa lagu itu datang dari utara, dan bahwa lagu itu akan menjadi lagu yang paling sering ia nyanyikan.
 
-Dan di ujung utara, di bawah pelita yang menyala di atas Titik yang hidup, Nuri duduk bersama Gita, dan mereka bernyanyi — lagu dua pulau, yang akhirnya selesai, dengan judul yang baru:
+Dan di utara, di bawah pelita yang menyala di atas Titik Damar yang hidup, Nuri duduk bersama Gita, dan mereka bernyanyi — lagu dua pulau, yang akhirnya selesai, dengan judul yang baru:
 
 *Rute yang Pulang.*

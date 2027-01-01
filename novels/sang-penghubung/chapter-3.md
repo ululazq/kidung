@@ -97,6 +97,6 @@ Ia menatap benang di pergelangan tangannya. Benang itu berdenyut pelan — bukan
 
 *Jangan mencari yang hanyut,* kata Bu Nilam di kepalanya.
 
-Nuri berdiri. Ia mengikat kembali simpul utara di pergelangan tangannya — tiga lilitan, satu ujung panjang, cara yang diajarkan Bu Nilam — dan melangkah ke utara, ke arah cahaya itu.
+Nuri berdiri. Ia mengikat kembali simpul utara tali seratnya di pergelangan kanan — tiga lilitan, satu ujung panjang, cara yang diajarkan Bu Nilam; benang penganyam Dina tetap berdenyut di pergelangan kirinya — dan melangkah ke utara, ke arah cahaya itu.
 
 Seperti pelita yang menunggu.

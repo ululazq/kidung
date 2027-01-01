@@ -55,7 +55,7 @@ Di pulau itu, tidak ada yang bergerak. Bahkan pelita itu tampak menahan napas.
 
 "Juru Potong meletakkan pisaunya," kata Juru Tebas, "karena ia lemah. Ia melihat sesuatu yang ia tidak mengerti — akar yang disambung, yang hidup dengan cara yang salah — dan ia takut. Aku tidak takut. Aku sudah memangkas selama enam puluh tahun, dan setiap potongan yang kubuat menyelamatkan yang hidup." Ia menatap pulau itu. "Pulau ini adalah buktinya. Tiga tahun lalu pulau ini sekarat — Titiknya redup, akarnya mati, racun Pangkal Layu ada di mana-mana. Aku memotongnya supaya penyakitnya tidak menyebar. Aku membiarkan yang mati hanyut, agar yang hidup bisa hidup."
 
-"Tapi mereka tidak mati!" kata Nuri. "Lihatlah! Pelitanya masih menyala! Anak-anak masih bermain! Gita masih bernyanyi! Kau bilang kau membiarkan yang mati hanyut — tetapi yang kau biarkan hanyut adalah yang hidup!"
+"Tapi mereka tidak mati!" kata Nuri. "Lihatlah! Pelitanya masih menyala! Anak-anak masih bermain! Gita masih bernyanyi! Dan di selatan, Jembatan Utara hidup kembali — dianyam Dina, dilewati pesan resmi pertama. Yang dipotong bisa disambung! Kau bilang kau membiarkan yang mati hanyut — tetapi yang kau biarkan hanyut adalah yang hidup!"
 
 Juru Tebas berhenti. Untuk sesaat, di wajahnya yang tua, ada sesuatu yang retak — kecil, nyaris tak terlihat, seperti retakan di akar yang kering. Lalu ia menutupnya.
 
@@ -71,7 +71,7 @@ Juru Tebas berhenti. Untuk sesaat, di wajahnya yang tua, ada sesuatu yang retak 
 
 "Yang mati," kata Arum, dengan suara yang tidak bergetar, "tidak bisa juga dipotong menjadi lebih mati, Juru Tebas. Dan kalau kau benar — kalau pulau ini benar-benar mati — maka potonganmu tidak menyelamatkan apa-apa. Kau hanya membuang yang hidup ke laut."
 
-Juru Tebas menatap Arum lama. Lalu ia berbalik, dan tanpa satu kata lagi, ia meluncur pergi ke selatan — cepat, seperti pisau yang diayunkan.
+Juru Tebas menatap Arum lama. Lalu ia berbalik, dan tanpa satu kata lagi, ia berjalan pergi ke selatan mengikuti simpul-simpul tanda Arum — cepat untuk akar yang tidur, seperti pisau yang diayunkan; di utara tidak ada yang bisa meluncur, bahkan dia.
 
 Nuri berdiri di pantai, menatap kepergiannya. Di dadanya, sesuatu yang besar dan dingin mulai tumbuh — tetapi di bawahnya, ada sesuatu yang lain: panas, keras, seperti pelita yang menolak padam.
 
@@ -85,11 +85,11 @@ Arum berdiri di sampingnya. "Kau dengar, anak? Ia tidak menyangkal. Ia bilang ia
 
 "Tapi pulau ini—"
 
-"Pulau ini sudah menunggu tiga tahun," kata Arum. "Ia bisa menunggu tiga hari lagi. Pergilah, Nuri. Pesanmu — pesan yang sebenarnya — belum tiba. Dan kalau jembatan itu jatuh, tidak akan ada rute untuk siapa pun, termasuk kami."
+"Pulau ini sudah menunggu tiga tahun," kata Arum. "Ia bisa menunggu lagi. Pergilah, Nuri. Pesanmu — pesan yang sebenarnya — belum tiba. Dan kalau jembatan itu jatuh, tidak akan ada rute untuk siapa pun, termasuk kami."
 
 Nuri menggenggam tabung di pinggangnya — tabung kosong, yang isinya kini ada di dalam baju Juru Tebas. Untuk sesaat ia merasa kosong, seperti tabung itu.
 
-"Pesan harus tiba," bisiknya, mengulang kata-kata Bu Nilam. "Aku gagal. Pesanku dirampas. Aku pulang dengan tangan kosong."
+"Pesan harus tiba," bisiknya, mengulang kata-kata Bu Nilam. "Aku gagal. Pesanku kuserahkan dan ditolak. Aku pulang dengan tangan kosong."
 
 "Kau tidak pulang dengan tangan kosong," kata Arum. "Kau pulang dengan kabar yang lebih penting dari pesan: bahwa jembatan akan dipotong lagi, bahwa pulau-pulau hidup, bahwa pemangkas tertua ada di selatan. Kabar itu — kabar itulah yang akan menyelamatkan mereka." Ia menatap Nuri. "Pesan tidak hilang, anak. Ia pindah. Pesan Wibawa ada di dalam baju Juru Tebas — dan itu mungkin tempat yang tepat untuknya, karena pesan itu harus sampai ke telinga yang memegang pisau. Tetapi pesan yang kau bawa — pesan tentang pulau-pulau — belum tiba. Dan kau belum selesai mengantarnya."
 
@@ -97,7 +97,7 @@ Nuri menggenggam tabung di pinggangnya — tabung kosong, yang isinya kini ada d
 
 "Aku tahu," kata Gita. "Laguku tidak akan lupa jalan, dan pelitaku tidak akan padam sebelum kau kembali."
 
-Nuri ingin berkata banyak hal. Ia ingin bilang bahwa ia tidak yakin, bahwa ia takut, bahwa pesannya telah dirampas dan ia pulang dengan tangan kosong. Tetapi ketika ia menatap Gita — gadis yang tidak pernah melihat selatan, yang tidak pernah meluncur, yang tidak pernah tahu seperti apa rute yang hidup — ia hanya bisa berkata:
+Nuri ingin berkata banyak hal. Ia ingin bilang bahwa ia tidak yakin, bahwa ia takut, bahwa pesannya telah diserahkan dan ditolak dan ia pulang dengan tangan kosong. Tetapi ketika ia menatap Gita — gadis yang tidak pernah melihat selatan, yang tidak pernah meluncur, yang tidak pernah tahu seperti apa rute yang hidup — ia hanya bisa berkata:
 
 "Kau tahu lagu tentang dua pulau yang pulang?"
 
@@ -105,4 +105,4 @@ Nuri ingin berkata banyak hal. Ia ingin bilang bahwa ia tidak yakin, bahwa ia ta
 
 "Kalau begitu," kata Nuri, "jangan selesaikan dulu. Aku akan membawakanmu akhirnya."
 
-Nuri meluncur ke selatan — bukan dengan cara utara yang pelan, tetapi dengan cara selatan, cara yang diajarkan asrama: cepat, seperti burung, seperti pesan yang harus tiba, seperti kabar yang tidak boleh terlambat. Di belakangnya, pelita itu menyala, dan di bawahnya, Arum berdiri, menatap kepergiannya dengan mata seorang penghubung yang telah lama menunggu.
+Nuri berjalan ke selatan mengikuti simpul-simpul Arum — secepat yang diizinkan akar yang tidur, langkah demi langkah, seperti pesan yang harus tiba dan kabar yang tidak boleh terlambat. Baru setelah Pangkal, ketika akar-akar hidup lagi di bawah kakinya, ia bisa meluncur. Di belakangnya, pelita itu menyala, dan di bawahnya, Arum berdiri, menatap kepergiannya dengan mata seorang penghubung yang telah lama menunggu.

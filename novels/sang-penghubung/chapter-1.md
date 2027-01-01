@@ -13,7 +13,7 @@ Bocah di sebelahnya — Sami, murid termuda yang baru masuk seminggu lalu — me
 
 "Bu Nilam bilang penghubung yang baik tidak menoleh ke belakang. Tapi Bu Nilam juga yang mengajariku lagu rute yang pertama, dan lagu itu menoleh ke belakang terus — *ke utara, ke utara, tempat akar tidur* — jadi menurutku Bu Nilam menyimpan rahasia. Semua orang menyimpan rahasia. Penghubung menyimpan rute, penjalin menyimpan ingatan, dan Bu Nilam menyimpan..."
 
-Di pagi harinya, sebelum matahari menyentuh puncak akar tertinggi Sarang, Nuri sudah berada di lapangan latihan — dan ia sudah kalah tiga kali.
+Pagi berikutnya, sebelum matahari menyentuh puncak akar tertinggi Sarang, Nuri sudah berada di lapangan latihan — dan ia sudah kalah tiga kali.
 
 Lawannya pagi itu adalah Raka, murid tertua asrama, yang akan lulus musim ini. Raka meluncur di antara tiang-tiang akar seperti air, tanpa suara, tanpa getaran, dan Nuri — yang meluncur dengan kecepatan yang membuat para penjaga pasar berhenti menatap — selalu tertinggal satu simpul di belakangnya.
 
@@ -30,6 +30,8 @@ Dari tepi lapangan, Bu Nilam menyaksikan tanpa berkata-kata. Ketika Nuri bangun 
 "Kau akan berhenti bicara suatu hari nanti, Nuri. Aku hanya berharap itu bukan karena kau kehilangan sesuatu."
 
 Nuri tidak mengerti kalimat itu saat itu. Ia menyimpannya di dalam dirinya, seperti ia menyimpan semua hal yang tidak ia mengerti, dan berlari kembali ke lapangan untuk kalah keempat kalinya.
+
+Malam berikutnya, Nuri kembali duduk di atap asrama bersama Sami, menatap lampu-lampu Sarang seperti malam sebelumnya.
 
 "Satu cangkir lagi," kata suara dari belakang mereka.
 
@@ -53,13 +55,13 @@ Nuri mengerutkan kening. "Tapi kita tidak tahu apakah mereka mati."
 
 Bu Nilam menatapnya lama. Lalu ia mendorong gulungan kecil di tangannya ke seberang meja.
 
-"Buka," katanya.
+"Buka," katanya. "Itu salinannya, untuk kau baca. Aslinya tersegel di dalam tabung, dan hanya boleh dibuka orang yang dituju."
 
 Nuri membukanya. Di dalamnya ada selembar serat tipis, digulung rapi, dengan tulisan yang baru — tulisan tangan yang rapi dan tegas, bukan tulisan Bu Nilam. Di bagian bawahnya ada stempel: lingkaran satu akar, stempel Dewan Jalin yang baru.
 
 "Wibawa," kata Nuri.
 
-"Dewan telah memutuskan sesuatu," kata Bu Nilam. "Tiga minggu lalu, di Ranting, seorang pemangkas tertua meletakkan pisaunya dan menjadi murid. Itu belum pernah terjadi dalam seratus dua puluh tahun. Dewan percaya ini awal dari sesuatu — bahwa pisau-pisau yang tersisa di utara bisa diletakkan juga, jika ada yang menawarkan jalan pulang." Ia menatap Nuri. "Pesan ini ditulis oleh Wibawa sendiri. Ia ditujukan kepada siapa pun yang masih memegang pisau di utara: *letakkan pisaumu. Jalinan mengingat anak-anaknya. Pulanglah, dan belajarlah*."
+"Dewan telah memutuskan sesuatu," kata Bu Nilam. "Belum lama ini, di Ranting, Juru Potong — murid pemangkas tertua — meletakkan pisaunya dan menjadi murid akar di Pangkal. Itu belum pernah terjadi dalam seratus dua puluh tahun. Dewan percaya ini awal dari sesuatu — bahwa pisau-pisau yang tersisa di utara bisa diletakkan juga, jika ada yang menawarkan jalan pulang." Ia menatap Nuri. "Pesan ini ditulis oleh Wibawa sendiri. Ia ditujukan kepada siapa pun yang masih memegang pisau di utara: *letakkan pisaumu. Jalinan mengingat anak-anaknya. Pulanglah, dan belajarlah*."
 
 Nuri membacanya dua kali. Kata-kata itu sederhana, tetapi di bawahnya ada sesuatu yang berat, seperti akar yang menggantung di atas air.
 
@@ -71,13 +73,13 @@ Di sudut ruangan, para murid asrama yang lebih tua saling memandang. Nuri tahu a
 
 "Kenapa aku?"
 
-"Karena kau paling cepat." Bu Nilam berhenti. "Dan karena kau tidak tahu cara berhenti. Pesan ini harus tiba, Nuri. Ia harus tiba di tangan seseorang, dan orang itu harus *mendengar* — bukan hanya menerima. Kau bicara sampai pesanmu sampai. Itu langka."
+"Bukan karena kau paling cepat — Raka lebih cepat darimu." Bu Nilam berhenti. "Karena kau tidak tahu cara berhenti. Pesan ini harus tiba, Nuri. Ia harus tiba di tangan seseorang, dan orang itu harus *mendengar* — bukan hanya menerima. Kau bicara sampai pesanmu sampai. Itu langka."
 
 Nuri merasa dadanya penuh. Ia ingin melompat, ingin memeluk Bu Nilam, ingin berlari ke atap dan berteriak ke lampu-lampu Sarang. Ia melakukan semuanya itu — di dalam kepalanya. Di luar, ia hanya berdiri, dan berkata:
 
 "Aku akan membawanya tiba. Aku janji."
 
-"Jangan berjanji," kata Bu Nilam. "Penghubung tidak berjanji. Penghubung mengantar. Janji adalah untuk orang yang bisa menunda." Ia mengambil tabung serap dari rak di belakangnya — tabung kayu tua, licin karena digenggam ribuan tangan — dan memasukkannya ke tangan Nuri. "Pesan ini sudah disegel. Ia hanya boleh dibuka oleh orang yang dituju. Kalau kau tidak menemukan orang itu, kau membawanya pulang. Pesan tidak boleh hilang. Pesan tidak boleh dibaca orang yang salah. Pesan harus tiba — atau kembali."
+"Jangan berjanji," kata Bu Nilam. "Penghubung tidak berjanji. Penghubung mengantar. Janji adalah untuk orang yang bisa menunda." Ia mengambil tabung serap dari rak di belakangnya — tabung kayu tua, licin karena digenggam ribuan tangan — dan memasukkannya ke tangan Nuri. "Pesan aslinya sudah tersegel di dalam tabung ini. Ia hanya boleh dibuka oleh orang yang dituju. Kalau kau tidak menemukan orang itu, kau membawanya pulang. Pesan tidak boleh hilang. Pesan tidak boleh dibaca orang yang salah. Pesan harus tiba — atau kembali."
 
 Nuri menggenggam tabung itu. Ringan, tetapi terasa berat. Di dalamnya ada kata-kata Wibawa — kata-kata yang mungkin bisa menghentikan pisau-pisau di utara. Dan di luar tabung, di atas meja, masih terbentang peta dengan dua lingkaran merah di ujung utara.
 

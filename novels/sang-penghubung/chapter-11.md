@@ -5,13 +5,15 @@ title: "Bab 11: Pulau Senja"
 
 Pulau Senja hampir mati.
 
-Nuri melihatnya ketika ia tiba di pagi hari — pulau yang lebih kecil dari Damar, dengan gubuk-gubuk yang lebih reyot, dengan akar-akar yang lebih pucat, dan di tengahnya, di atas tiang yang miring, sebuah pelita yang menyala dengan api yang kecil dan tidak sehat, seperti api yang tidak yakin apakah ia masih mau hidup.
+Rakyat Senja telah berjalan pulang dari Damar semalam, dalam gelap, setelah menyaksikan simpul-simpul itu dipotong satu demi satu. Pagi ini Nuri menyusul mereka berjalan ke utara, dan melihatnya ketika ia tiba — pulau yang lebih kecil dari Damar, dengan gubuk-gubuk yang lebih reyot, dengan akar-akar yang lebih pucat, dan di tengahnya, di atas tiang yang miring, sebuah pelita yang menyala dengan api yang kecil dan tidak sehat, seperti api yang tidak yakin apakah ia masih mau hidup.
 
 Rakyat Pulau Senja berkumpul di pantai ketika Nuri tiba — lebih sedikit dari rakyat Damar, dan lebih pucat, seperti orang yang sudah lama tidak makan cukup. Seorang anak perempuan memegang tangan ibunya dan menatap Nuri dengan mata yang tidak berkedip. Seorang lelaki muda — tidak lebih tua dari Nuri — duduk di atas akar, memegang sesuatu di tangannya, dan baru ketika Nuri mendekat ia melihat apa itu: seutas tali, dengan simpul-simpul yang setengah jadi, seperti orang yang mulai mengikat dan berhenti di tengah jalan.
 
 Merta berdiri di pantai, menunggunya, dengan tongkat di tangan dan wajah yang seperti tanah kering.
 
-"Kau datang," katanya. "Pemangkas itu bilang kau akan datang. Ia bilang kau akan membawa harapan, dan harapan adalah racun bagi kami."
+Nuri membuka tabungnya dan membacakan pesan kedua Wibawa kepada rakyat Senja yang berkumpul, sama seperti di Damar: *kalian tidak dilupakan... Pulanglah.* Merta mendengarkannya sampai selesai sebelum bicara.
+
+"Kau datang juga," katanya. "Kemarin di Damar aku melihat harapanmu dipotong. Pemangkas itu bilang kau akan datang kemari membawa harapan yang sama, dan harapan adalah racun bagi kami."
 
 "Harapan bukan racun," kata Nuri. "Putus asa yang racun."
 
@@ -39,7 +41,7 @@ Nuri membawanya ke tepi utara pulau Senja, tempat Titik Senja tidur di bawah aka
 
 "Itu karena kau tidak mendengarkan," kata Nuri. "Kau mendengarkan keheningan. Aku mendengarkan apa yang ada di balik keheningan." Ia membuka mata. "Titik Senja masih hidup, Merta. Ia lemah — lebih lemah dari Damar — tetapi ia hidup. Dan kalau kami bisa membuatnya bangun, seperti kami membuat Titik Damar bangun tadi malam—"
 
-"Juru Tebas akan memotongnya," kata Merta. "Kau lihat sendiri. Ia memotong simpul-simpul kalian — semua, dalam satu ayunan. Ia akan datang ke sini dan memotong apa pun yang kau ikat. Dan kemudian rakyatku akan melihat harapan mati untuk kedua kalinya — dan kali ini, mereka tidak akan bangun lagi."
+"Juru Tebas akan memotongnya," kata Merta. "Kau lihat sendiri. Ia memotong simpul-simpul kalian satu demi satu — dan anyaman kalian bertahan lebih lama dari yang ia kira, aku melihatnya sendiri. Ia akan datang ke sini dan memotong apa pun yang kau ikat. Dan kemudian rakyatku akan melihat harapan mati untuk kedua kalinya — dan kali ini, mereka tidak akan bangun lagi."
 
 "Kalau begitu," kata Nuri, "kita tidak akan mengikat di sini. Kita akan mengikat di tempat yang tidak bisa ia jangkau."
 
@@ -65,7 +67,7 @@ Nuri tidak mendesak. Ia hanya mengangguk, dan berkata: "Malam ini, di Damar, kam
 
 "Selamanya?" tanya Merta, dengan nada yang hampir tidak bisa disebut harapan.
 
-"Selamanya," kata Nuri. "Itulah bedanya rute dengan pesan, Merta. Pesan bisa dirampas, bisa hilang, bisa ditolak. Rute tidak. Rute menunggu — selama ada yang mau berjalan di atasnya."
+"Selamanya," kata Nuri. "Itulah bedanya rute dengan pesan, Merta. Pesan bisa hilang, bisa ditolak. Rute tidak. Rute menunggu — selama ada yang mau berjalan di atasnya."
 
 "Besok," kata Nuri. "Besok pagi, aku akan kembali ke Damar, dan kami akan mulai berjalan. Kalau rakyat Senja ingin ikut, mereka bisa bergabung di jalan. Kalau tidak..." Ia berhenti. "Kalau tidak, aku akan tetap berjalan. Dan aku akan kembali untuk kalian."
 
@@ -77,9 +79,9 @@ Dan untuk sesaat — Nuri tidak bisa memastikan apakah ia membayangkannya — de
 
 Nuri kembali ke Damar malam itu. Tetapi ketika ia tiba, Gita berlari ke arahnya dengan wajah pucat, dan di tangannya ada seutas benang — benang penganyam, yang diikat Dina di ujung utara.
 
-"Kabar dari selatan," kata Gita. "Dari Jaya. Benang ini tiba setengah jam yang lalu — ia membawa pesan."
+"Benangmu," kata Gita. "Sejak setengah jam lalu ia berdenyut aneh."
 
-Nuri mengambil benang itu. Di sepanjang tubuhnya, ada simpul-simpul kecil — kode penghubung, cara pesan diikat di serat. Nuri membacanya, dan jantungnya jatuh.
+Nuri menatap benang penganyam di pergelangan kirinya — benang yang sama yang ujung panjangnya pernah ia ikatkan di simpul yang menyala di ujung utara. Denyutnya datang berpola: kode penghubung, cara pesan dikirim lewat denyut simpul. Nuri membacanya, dan jantungnya jatuh.
 
 *Juru Tebas datang ke ujung utara. Ia memotong simpul yang menyala. Aku mencoba menahannya — ia memotongku juga. Aku tidak bisa meluncur. Tapi simpul itu sudah kuikat ulang, dan ia menyala lagi — redup, tapi menyala. Ujung utara masih terbuka. Tapi aku tidak bisa menahannya lagi. Bawakan aku rute — cepat.*
 

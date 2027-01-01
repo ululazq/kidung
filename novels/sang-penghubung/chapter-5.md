@@ -9,7 +9,7 @@ Gita menceritakannya sambil membawa Nuri ke tengah pulau, melewati gubuk-gubuk y
 
 Arum.
 
-"Tiga tahun," kata Arum, tanpa menatap Nuri, menatap pelita itu. "Tiga tahun, dan yang datang bukan rute — tetapi seorang gadis dengan simpul utara di pergelangannya." Ia menoleh. "Siapa yang mengajarimu simpul itu, anak?"
+"Tiga tahun," kata Arum, tanpa menatap Nuri, menatap pelita itu. "Tiga tahun, dan yang datang bukan rute — tetapi seorang gadis dengan simpul utara di pergelangan kanannya dan benang penganyam di pergelangan kirinya." Ia menoleh. "Siapa yang mengajarimu simpul itu, anak?"
 
 "Bu Nilam," kata Nuri. "Kepala asrama Sarang."
 
@@ -79,7 +79,7 @@ Dan ketika Gita selesai, Nuri menyadari sesuatu: ia tidak lagi mendengar lagu it
 
 "Aku tahu," kata Gita, dengan kesederhanaan yang membuat Nuri ingin menangis. "Kau penghubung. Penghubung tidak pernah meninggalkan pesan."
 
-Malam itu, sebelum tidur, Nuri menatap tabung kosong di pinggangnya, lalu menatap pelita yang menyala di tengah pulau, lalu menatap bintang-bintang yang tidak ia kenal — bintang-bintang utara, yang tidak pernah ia lihat dari atap asrama. Dan untuk pertama kalinya, ia berpikir: mungkin Bu Nilam mengirimnya ke utara bukan untuk mengantar pesan. Mungkin Bu Nilam mengirimnya ke utara supaya ia menemukan pesan. Dan pesan itu bukan kata-kata. Pesan itu adalah pulau ini — hidup, menunggu, dan ingin pulang.
+Malam itu, sebelum tidur, Nuri menatap tabung di pinggangnya — pesan Wibawa masih tersegel di dalamnya, belum diserahkan kepada siapa pun — lalu menatap pelita yang menyala di tengah pulau, lalu menatap bintang-bintang yang tidak ia kenal — bintang-bintang utara, yang tidak pernah ia lihat dari atap asrama. Dan untuk pertama kalinya, ia berpikir: mungkin Bu Nilam mengirimnya ke utara bukan untuk mengantar pesan. Mungkin Bu Nilam mengirimnya ke utara supaya ia menemukan pesan. Dan pesan itu bukan kata-kata. Pesan itu adalah pulau ini — hidup, menunggu, dan ingin pulang.
 
 "Lagu itu," kata Nuri pelan, "siapa yang membuatnya?"
 

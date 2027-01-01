@@ -7,7 +7,7 @@ Bu Nilam mengajar Nuri mengikat simpul utara sepanjang malam.
 
 Sebelum itu, Wibawa menemui Nuri di pondok — sendirian, dengan wajah yang berat. Ia membawa selembar serat baru dan meletakkannya di atas meja.
 
-"Pesan pertamamu dirampas," kata Wibawa. "Itu bukan salahmu — kau dihadapkan pada pisau tertua di utara, dan kau masih berdiri. Tetapi pesan itu belum tiba, dan pesan harus tiba. Maka aku menulis pesan yang kedua." Ia mendorong serat itu ke arah Nuri. "Baca."
+"Pesan pertamamu kuserahkan—" Wibawa berhenti. "Kau menyerahkannya, dan ia menolaknya. Itu bukan salahmu — kau dihadapkan pada pisau tertua di utara, dan kau masih berdiri. Tetapi pesan itu belum tiba, dan pesan harus tiba. Maka aku menulis pesan yang kedua." Ia mendorong serat itu ke arah Nuri. "Baca."
 
 Nuri membacanya. Serat itu pendek — jauh lebih pendek dari pesan pertama — dan ditujukan bukan kepada pemangkas, tetapi kepada nama-nama yang tidak pernah ditulis dalam pesan resmi mana pun:
 
@@ -17,7 +17,7 @@ Nuri menatap serat itu lama. "Ini... ini untuk pulau-pulau itu."
 
 "Ya," kata Wibawa. "Pesan pertama untuk pisau-pisau yang memotong. Pesan kedua untuk yang dipotong. Kau membawa keduanya, Nuri — pesan kedua di dalam tabungmu, dan pesan pertama di dalam caramu berdiri di depan Juru Tebas." Ia menatap Nuri. "Kalau kau bertemu pemangkas tua itu lagi, jangan menyerah. Dan kalau kau bertemu rakyat pulau-pulau itu, katakan pada mereka: Dewan tidak lagi berkata *jangan mencari yang hanyut*. Dewan berkata: *pulanglah*."
 
-Nuri memasukkan serat itu ke dalam tabungnya. Dan untuk pertama kalinya sejak Juru Tebas merampas pesan pertama, tabung itu terasa berat — berat dengan cara yang benar.
+Nuri memasukkan serat itu ke dalam tabungnya. Dan untuk pertama kalinya sejak Juru Tebas menolak pesan pertama, tabung itu terasa berat — berat dengan cara yang benar.
 
 Mereka duduk di tepi Ranting, di atas akar yang masih hidup, dengan pelita kecil di antara mereka. Bu Nilam mengeluarkan seutas tali — bukan tali biasa, tetapi tali yang dianyam dari banyak serat, sehingga tubuhnya tampak seperti jalinan kecil — dan meletakkannya di lutut Nuri.
 
@@ -37,7 +37,7 @@ Mereka duduk di tepi Ranting, di atas akar yang masih hidup, dengan pelita kecil
 
 "Dan kalau aku gagal?" tanya Nuri. "Kalau rakyat pulau itu berjalan, dan akar-akar tidak bangun, dan kami tersesat di Utara Senyap — dan Jaya terluka, dan jembatan mati, dan tidak ada yang datang menyelamatkan kami? Apa yang terjadi pada pesanku? Pada janjiku?"
 
-"Maka pesanmu tetap tiba," kata Bu Nilam. "Bukan di tangan orang yang kau tuju — tetapi di tangan orang yang kau bawa. Kau tidak mengerti, Nuri: pesan tidak hanya untuk penerimanya. Pesan adalah jalan yang dilalui si pembawa. Setiap langkah yang kau ambil menuju selatan adalah pesan kepada rakyat pulau itu bahwa mereka tidak sendirian. Bahkan jika kau jatuh di tengah jalan — bahkan jika kau tidak pernah sampai — pesanmu sudah tiba, karena mereka sudah melihatmu berjalan." Ia menatap Nuri. "Itulah sebabnya aku memilihmu. Bukan karena kau paling cepat. Tetapi karena ketika kau berjanji untuk berjalan, kau berjalan — sampai pesanmu tiba, atau sampai kakimu berhenti." "Kau tahu satu hal yang tidak diketahui siapa pun di pulau itu, Nuri: kau tahu bahwa di selatan, ada yang menunggu. Kau tahu bahwa Jembatan Utara sedang dianyam ulang oleh Dina. Kau tahu bahwa Jaya menahan ujung utara tetap terbuka. Kau tahu bahwa Bu Nilam duduk di sini, dan Wibawa di Sarang, dan Mbok Surti di dapur — dan semuanya menunggu rute itu tiba. Itu bukan arah. Itu jalan. Kau hanya belum berjalan di atasnya."
+"Maka pesanmu tetap tiba," kata Bu Nilam. "Bukan di tangan orang yang kau tuju — tetapi di tangan orang yang kau bawa. Kau tidak mengerti, Nuri: pesan tidak hanya untuk penerimanya. Pesan adalah jalan yang dilalui si pembawa. Setiap langkah yang kau ambil menuju selatan adalah pesan kepada rakyat pulau itu bahwa mereka tidak sendirian. Bahkan jika kau jatuh di tengah jalan — bahkan jika kau tidak pernah sampai — pesanmu sudah tiba, karena mereka sudah melihatmu berjalan." Ia menatap Nuri. "Itulah sebabnya aku memilihmu. Bukan karena kau paling cepat. Tetapi karena ketika kau berjanji untuk berjalan, kau berjalan — sampai pesanmu tiba, atau sampai kakimu berhenti." "Kau tahu satu hal yang tidak diketahui siapa pun di pulau itu, Nuri: kau tahu bahwa di selatan, ada yang menunggu. Kau tahu bahwa Jembatan Utara sedang dianyam ulang oleh Dina. Kau tahu bahwa Jaya menahan ujung utara tetap terbuka. Kau tahu bahwa Bu Nilam duduk di sini, dan Wibawa di sini, di Ranting, dan Mbok Surti di dapur — dan semuanya menunggu rute itu tiba. Itu bukan arah. Itu jalan. Kau hanya belum berjalan di atasnya."
 
 Nuri menatap tali di lututnya. Jalinan itu — sepuluh, dua puluh, seratus serat yang saling menahan — tampak seperti sesuatu yang hidup, seperti hal yang tumbuh, seperti pulau-pulau yang menunggu.
 
@@ -59,7 +59,7 @@ Lelaki itu memotong. Satu serat putus — tetapi jalinan itu tetap utuh. Ia memo
 
 "Itu," kata Bu Nilam, "adalah yang tidak bisa dimengerti Juru Tebas. Ia tahu cara memotong satu simpul. Ia tidak tahu cara memotong jalinan yang diikat oleh seratus tangan — karena untuk memotongnya, ia harus memotong seratus tangan, dan pisau tidak bisa memotong kepercayaan."
 
-Di pagi hari, kabar datang dari utara. Jaya — yang menahan ujung utara — mengirim pesan melalui benang penganyam yang diikat Dina di simpul yang menyala: *ujung utara masih menyala. Tapi pemangkas tua itu datang kemari. Ia melihatku. Ia tidak bicara. Ia hanya berdiri lama, menatap simpul itu, lalu pergi ke utara. Aku tidak tahu apa yang ia cari. Tapi ia pergi ke arah pulau-pulau.*
+Di pagi hari, kabar datang dari utara. Jaya — yang menahan ujung utara — mengirim kabar lewat denyut simpul yang menyala — denyut itu terasa di benang penganyam di pergelangan Nuri, yang ujung panjangnya pernah ia ikatkan sesaat di simpul itu: *ujung utara masih menyala. Tapi pemangkas tua itu datang kemari. Ia melihatku. Ia tidak bicara. Ia hanya berdiri lama, menatap simpul itu, lalu pergi ke utara. Aku tidak tahu apa yang ia cari. Tapi ia pergi ke arah pulau-pulau.*
 
 Nuri berdiri. "Ia mencari pulau-pulau itu."
 
@@ -73,7 +73,7 @@ Nuri berdiri. "Ia mencari pulau-pulau itu."
 
 Bu Nilam menatapnya lama. Lalu, untuk pertama kalinya, ia tersenyum — senyum yang membuat wajahnya tampak muda, senyum yang belum pernah dilihat Nuri.
 
-"Pergilah," kata Bu Nilam. "Bawakan aku rute, Nuri. Bukan pesan — rute. Pesan bisa dirampas. Rute tidak bisa."
+"Pergilah," kata Bu Nilam. "Bawakan aku rute, Nuri. Bukan pesan — rute. Pesan bisa ditolak. Rute tidak bisa."
 
 Sebelum berangkat, Nuri berdiri di depan Titik baru, menatap denyut Pak Leman. Ia tidak bisa mendengar kata-kata — tetapi ia merasa ia bisa mendengar maksudnya: denyut yang dalam, panjang, seperti tangan yang menepuk bahu.
 
@@ -81,6 +81,6 @@ Sebelum berangkat, Nuri berdiri di depan Titik baru, menatap denyut Pak Leman. I
 
 Denyut itu berubah — singkat, hangat, seperti tawa.
 
-Nuri meluncur ke utara, dan kali ini, di pergelangan tangannya, benang penganyam Dina berdenyut seperti jantung yang tidak sabar. Di pinggangnya, tabung itu berat dengan pesan kedua — pesan untuk pulau-pulau yang tidak mati — dan di hatinya, Bu Nilam berjalan bersamanya, dan Arum, dan Gita, dan pelita yang menyala selama tiga tahun.
+Nuri menyeberangi anyaman sementara Dina sendirian — anyaman itu hanya kuat untuk satu penghubung — lalu berjalan ke utara melewati Pangkal; di pergelangan kirinya, benang penganyam Dina berdenyut seperti jantung yang tidak sabar. Di pinggangnya, tabung itu berat dengan pesan kedua — pesan untuk pulau-pulau yang tidak mati — dan di hatinya, Bu Nilam berjalan bersamanya, dan Arum, dan Gita, dan pelita yang menyala selama tiga tahun.
 
-Di tepi Ranting, Nuri berhenti sekali lagi, menatap ke utara. Kali pertama ia ke sana, ia membawa pesan yang ditulis orang lain. Kali ini ia membawa pesan yang ia tulis sendiri — bukan dengan tinta, tetapi dengan langkah, dengan simpul, dengan janji yang tidak bisa dirampas. Dan untuk pertama kalinya, Nuri tidak takut.
+Di tepi Ranting, Nuri berhenti sekali lagi, menatap ke utara. Kali pertama ia ke sana, ia membawa pesan yang ditulis orang lain. Kali ini ia membawa pesan yang ia tulis sendiri — bukan dengan tinta, tetapi dengan langkah, dengan simpul, dengan janji yang tidak bisa ditolak. Dan untuk pertama kalinya, Nuri tidak takut.

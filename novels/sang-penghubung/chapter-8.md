@@ -5,9 +5,9 @@ title: "Bab 8: Jembatan yang Mati Lagi"
 
 Nuri terlambat.
 
-Ia meluncur secepat yang ia bisa — melewati simpul-simpul yang menyala, melewati Pangkal, melewati akar-akar tua yang berdenyut — dan ketika ia tiba di Ranting, langit sudah sore, dan jembatan itu sudah mati.
+Ia berjalan secepat yang diizinkan Utara Senyap, lalu meluncur melewati Pangkal dan akar-akar tua yang berdenyut — dan ketika ia tiba di seberang Ranting, langit sudah sore, dan jembatan itu sudah mati. Anyaman sementara Dina di atas potongan itu hanya kuat untuk satu penghubung; Nuri menyeberanginya sendirian, pelan, dan anyaman itu berderit di bawah kakinya.
 
-Ia tidak berhenti di Pangkal. Ia tidak berhenti di pos-pos yang masih menyala. Ia meluncur seperti pesan yang dikejar — tanpa napas, tanpa istirahat, dengan lutut yang gemetar dan paru-paru yang terbakar — dan ketika ia akhirnya berhenti di tepi Ranting, ia tahu, sebelum ia melihat apa pun: ia terlalu terlambat. Ada cara seorang penghubung merasakan rute — dan rute antara Ranting dan Pangkal, yang pagi ini masih berdenyut di bawah kakinya, kini sunyi. Sunyi dengan cara yang tidak bisa dilakukan oleh sesuatu yang hanya lelah.
+Ia tidak berhenti di Pangkal. Ia tidak berhenti di pos-pos yang masih menyala. Ia meluncur seperti pesan yang dikejar — tanpa napas, tanpa istirahat, dengan lutut yang gemetar dan paru-paru yang terbakar — dan ketika ia akhirnya berhenti di tepi Ranting, ia tahu, sebelum ia melihat apa pun: ia terlalu terlambat. Ada cara seorang penghubung merasakan rute — dan rute antara Ranting dan Pangkal, yang dulu berdenyut di bawah kakinya, kini sunyi. Sunyi dengan cara yang tidak bisa dilakukan oleh sesuatu yang hanya lelah.
 
 Bukan rusak. Bukan patah. Mati — dengan cara yang khusus, cara yang hanya bisa dilakukan oleh pisau yang tahu apa yang dilakukannya. Dua belas tahun lalu, Jembatan Utara dipotong oleh Mak Inah, dan dua belas tahun kemudian, Dina menganyamnya kembali. Sekarang, di tengah jembatan itu, ada sebuah potongan yang bersih — lurus, pasti, seperti garis yang digambar dengan pisau — dan di sekitar potongan itu, akar-akar yang tadinya hangat dan berdengung kini dingin dan bisu.
 
@@ -23,7 +23,7 @@ Di sekitar mereka, kampung mulai bergerak — orang-orang menyalakan obor, memba
 
 "Di mana Jaya?" tanya Nuri.
 
-"Di utara," kata suara dari belakang. Bu Nilam. Ia datang dari arah Sarang, dengan Wibawa di belakangnya — Wibawa, anggota Dewan baru, yang wajahnya kini lebih tua dari yang Nuri bayangkan. "Ia pergi begitu mendengar kabar — ia bilang, kalau jembatan ini dipotong, ujung utara harus tetap terbuka, atau semua yang di utara akan terkurung selamanya."
+"Di utara," kata suara dari belakang. Bu Nilam. Ia datang dari arah Sarang, dengan Wibawa di belakangnya — Wibawa, anggota Dewan baru, yang wajahnya kini lebih tua dari yang Nuri bayangkan. "Jaya sudah berada di sisi Pangkal ketika kabar itu datang. Ia pergi ke ujung utara begitu mendengar kabar — ia bilang, kalau jembatan ini dipotong, ujung utara harus tetap terbuka, atau semua yang di utara akan terkurung selamanya."
 
 "Aku meninggalkan pulau-pulau itu," kata Nuri, dan suaranya pecah. "Aku meninggalkan mereka untuk memperingatkan kalian. Dan sekarang—"
 
@@ -39,7 +39,7 @@ Ketika ia selesai, kampung itu sunyi. Wibawa duduk di atas akar, dengan wajah ya
 
 "Juru Tebas," katanya, "adalah pisau tertua dari semua pisau. Aku tidak tahu ia masih hidup. Dan aku tidak tahu ia yang memotong pulau-pulau itu." Ia menatap Nuri. "Kau membawa kabar yang tidak bisa kubantah, Nuri. Terima kasih."
 
-"Aku tidak bisa membiarkan mereka menunggu lagi," kata Nuri. "Arum sudah menunggu tiga tahun. Gita belum pernah terjalin — ia berumur tiga belas tahun bulan ini, dan ia belum pernah tahu seperti apa rasanya menjadi bagian dari Jalinan. Kalau aku kembali tanpa rute, aku kembali tanpa apa-apa."
+"Aku tidak bisa membiarkan mereka menunggu lagi," kata Nuri. "Arum sudah menunggu tiga tahun. Gita belum pernah terjalin — bulan ini ia genap tiga belas tahun — sekarang ia masih dua belas — dan ia belum pernah tahu seperti apa rasanya menjadi bagian dari Jalinan. Kalau aku kembali tanpa rute, aku kembali tanpa apa-apa."
 
 "Kau kembali dengan kabar," kata Wibawa. "Kabar bahwa dua pulau tidak mati. Kabar bahwa Juru Tebas ada di selatan. Kabar bahwa ia memotong jembatan ini. Itu bukan tidak apa-apa, Nuri. Itu segalanya."
 
@@ -71,7 +71,7 @@ Sebelum berangkat, Mbok Surti menyuruhnya makan — tiga kali, sampai perut Nuri
 
 "Jangan berjanji," kata Mbok Surti, dan untuk sesaat suaranya terdengar persis seperti Bu Nilam. "Lakukan."
 
-Di tangga asrama — tidak, di tangga pondok tempat para penghubung menumpang di Ranting — Nuri menatap ke utara, ke tempat yang akan ia tempuh lagi. Untuk kedua kalinya dalam seminggu, ia akan melintasi rute yang sama: Ranting, Pangkal, ujung utara, Utara Senyap. Tetapi kali ini ia tidak membawa pesan di dalam tabung. Kali ini ia membawa pesan di dalam dirinya — pesan tentang dua pulau yang tidak mati — dan ia tahu, dengan cara yang aneh dan tenang, bahwa kali ini ia tidak akan kembali sendirian.
+Di tangga asrama — tidak, di tangga pondok tempat para penghubung menumpang di Ranting — Nuri menatap ke utara, ke tempat yang akan ia tempuh lagi. Untuk kedua kalinya dalam perjalanan ini, ia akan melintasi rute yang sama: Ranting, Pangkal, ujung utara, Utara Senyap. Tetapi kali ini ia tidak membawa pesan di dalam tabung. Kali ini ia membawa pesan di dalam dirinya — pesan tentang dua pulau yang tidak mati — dan ia tahu, dengan cara yang aneh dan tenang, bahwa kali ini ia tidak akan kembali sendirian.
 
 Di pinggang Nuri, tabung itu masih kosong. Nuri menyentuhnya — dan untuk sesaat, ia ingin melepasnya, meninggalkannya di Ranting, karena apa gunanya tabung yang tidak berisi. Tetapi Bu Nilam berdiri di depannya.
 
@@ -79,12 +79,12 @@ Di pinggang Nuri, tabung itu masih kosong. Nuri menyentuhnya — dan untuk sesaa
 
 "Benang," kata Nuri, tiba-tiba ingat. "Benang penganyam yang kau berikan. Kau bilang ia mengingat jalan pulang."
 
-"Itu," kata Dina. "Ikatkan di sesuatu yang hidup di ujung utara — di simpul yang menyala, di akar yang masih terjaga — dan ia akan menuntunmu. Ia akan menemukan jalan kembali ke sini, apa pun yang terjadi di antara."
+"Itu," kata Dina. "Benang yang sama — tidak ada benang kedua. Saat kau melewati ujung utara, ikatkan ujung panjangnya sesaat di simpul yang menyala, lalu bawa lagi di pergelanganmu. Ia akan mengingat ujung utara juga, dan denyut simpul itu akan terasa lewat benang itu, sejauh apa pun kau berjalan."
 
 Nuri mengangkat pergelangan tangannya. Benang itu berdenyut — pelan, tetapi pasti, seperti jantung yang tidak takut.
 
 "Kalau begitu," kata Nuri, "aku pergi lagi. Dan kali ini, aku tidak akan kembali sendirian."
 
-"Tunggu," kata Dina. Ia mengeluarkan seutas benang lagi — benang yang sama dengan yang di pergelangan Nuri, tetapi lebih panjang, lebih tebal, dengan simpul-simpul kecil di sepanjang tubuhnya. "Ini bukan untukmu. Ini untuk simpul yang menyala di ujung utara. Ikatkan di sana — di akar yang masih hidup — dan benang ini akan menjadi jembatan kecil antara utara dan selatan. Ia tidak akan bisa membawa orang. Tapi ia akan mengingatkan akar-akar bahwa di selatan, masih ada yang menunggu." Ia mengikatnya di tangan Nuri, dengan simpul yang rumit. "Aku akan menganyam jembatan ini sampai ia utuh. Kau bawa rute pulang. Dan di tengah — di tempat kita bertemu — kita akan mengikat semuanya menjadi satu."
+"Tunggu," kata Dina. Ia mengikat ulang simpul benang yang sama di pergelangan kiri Nuri, dengan simpul yang rumit. "Anyaman sementaraku di atas potongan jembatan hanya kuat untuk satu penghubung — kau bisa menyeberang, rakyat pulau tidak bisa. Jangan bawa mereka lewat jembatan. Bawa mereka lewat rute yang kalian buat dari kaki, sampai ke ujung utara. Aku akan menganyam jembatan ini sampai ia utuh. Kau bawa rute pulang. Dan di tengah — di tempat kita bertemu — kita akan mengikat semuanya menjadi satu."
 
 Di Titik, denyut Pak Leman berubah — dalam, panjang, seperti kalimat perpisahan. Dan dari arah utara, kabar datang dari Jaya: *ujung utara masih menyala. Aku menahannya. Bawakan aku rute.*

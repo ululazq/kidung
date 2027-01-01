@@ -5,7 +5,7 @@ title: "Bab 12: Tali Arum"
 
 Malam itu, Arum membawa Nuri ke tepi utara pulau, dan untuk pertama kalinya, ia membuka rahasia yang ia simpan selama tiga tahun.
 
-"Aku tidak pernah berhenti menjaga rute," kata Arum. "Kau pikir aku menunggu di pulau ini karena aku tidak punya tempat lain? Anak, aku menjaga rute yang mati selama dua tahun — sendirian, berjalan bolak-balik di atas akar yang tidur, berharap suatu hari akar-akar itu akan bangun. Lalu pemangkas itu datang, dan ia memotong pulau ini, dan aku tahu: kalau aku tidak pulang, tidak ada yang menjaga pelita. Maka aku pulang. Dan sejak itu, setiap malam, aku melakukan satu hal yang tidak pernah kuceritakan kepada siapa pun."
+"Aku tidak pernah berhenti menjaga rute," kata Arum. "Kau pikir aku menunggu di pulau ini karena aku tidak punya tempat lain? Anak, lima tahun lalu aku pensiun dari rute resmi; dua tahun sesudahnya aku menjaga rute utara terakhir sendirian, berjalan bolak-balik di atas akar yang tidur, berharap suatu hari akar-akar itu akan bangun. Lalu, tiga tahun lalu, pemangkas itu datang dan memotong pulau ini, dan aku tahu: kalau aku tidak menetap di sini, tidak ada yang menjaga pelita. Maka aku menetap. Dan sejak itu, setiap malam, aku melakukan satu hal yang tidak pernah kuceritakan kepada siapa pun."
 
 Arum duduk di akar, dan mengeluarkan dari balik bajunya seutas tali — tali tua, pudar, dengan simpul-simpul yang tak terhitung jumlahnya di sepanjang tubuhnya.
 
@@ -41,7 +41,7 @@ Di sela-sela lagu, Nuri duduk di samping Arum, dan mereka membaca tali itu bersa
 
 Nuri menyentuh simpul itu. "Kau yakin ia masih di sana?"
 
-"Rute tidak berbohong," kata Arum. "Dan Jaya — aku tidak pernah bertemu dengannya, tetapi ia murid Bu Nilam, dan murid Bu Nilam tidak pernah meninggalkan rute." Ia menatap Nuri. "Seperti murid Bu Nilam yang sedang duduk di depanku."
+"Rute tidak berbohong," kata Arum. "Dan Jaya — aku pernah bertemu dengannya, lima tahun lalu di ujung utara. Waktu itu kami tidak saling tahu nama; ia hanya tahu aku penghubung tua yang pensiun. Tetapi ia murid Bu Nilam, dan murid Bu Nilam tidak pernah meninggalkan rute." Ia menatap Nuri. "Seperti murid Bu Nilam yang sedang duduk di depanku."
 
 Nuri tertawa — tawa pertama dalam berhari-hari. "Aku belum pernah membawa rute, Arum. Aku hanya seorang anak yang tidak bisa diam."
 

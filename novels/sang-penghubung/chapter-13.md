@@ -39,7 +39,7 @@ Di sore hari, barisan berhenti di atas akar-akar yang mulai berdenyut, dan merek
 
 Malam harinya, Juru Tebas datang.
 
-Ia tidak datang dari selatan — ia datang dari utara, meluncur di atas akar-akar yang tidur, dan berhenti di depan barisan dengan pisau di tangan. Di belakangnya, tidak ada apa-apa. Di depannya, dua ratus orang berhenti, dan keheningan jatuh seperti kabut.
+Ia tidak datang dari selatan — ia datang dari utara, berjalan di atas akar-akar yang tidur, dan berhenti di depan barisan dengan pisau di tangan. Di belakangnya, tidak ada apa-apa. Di depannya, dua ratus orang berhenti, dan keheningan jatuh seperti kabut.
 
 "Kau membawa mereka," kata Juru Tebas, menatap Nuri. "Kau membawa mereka berjalan ke kematian mereka."
 
@@ -59,9 +59,9 @@ Lalu ia melangkah. Ia melangkah ke potongan itu, dan berdiri di atas akar yang m
 
 "Dengar," kata Nuri, kepada rakyatnya, bukan kepada Juru Tebas. "Ia bisa memotong akar. Ia bisa memotong rute yang sudah dibuat. Tapi ia tidak bisa memotong kaki. Ia tidak bisa memotong langkah. Dan selama kita masih punya kaki, kita bisa berjalan — dan setiap langkah adalah rute yang baru."
 
-Ia menoleh ke Juru Tebas. "Kau bisa memotong sepanjang malam, Juru Tebas. Tapi setiap potonganmu akan kami jalani lagi, dan setiap langkah yang kami lewati akan membangunkan akar yang lebih dalam. Kau punya satu pisau. Kami punya dua ratus kaki. Dan kaki tidak bisa dipotong dengan pisau."
+Ia menoleh ke Juru Tebas. "Kau bisa memotong sepanjang malam, Juru Tebas. Tapi setiap potonganmu akan kami jalani lagi, dan setiap langkah yang kami lewati akan membangunkan akar yang lebih dalam. Kau punya satu pisau. Kami punya empat ratus kaki — dua ratus orang, empat ratus kaki. Dan kaki tidak bisa dipotong dengan pisau."
 
-Juru Tebas menatapnya lama. Untuk sesaat, di matanya, ada sesuatu yang tidak bisa dibaca — lalu ia mengayunkan pisaunya lagi, memotong akar-akar di belakang barisan, dan meluncur pergi ke utara tanpa satu kata pun.
+Juru Tebas menatapnya lama. Untuk sesaat, di matanya, ada sesuatu yang tidak bisa dibaca — lalu ia mengayunkan pisaunya lagi, memotong akar-akar di belakang barisan, dan berjalan pergi ke utara tanpa satu kata pun.
 
 Nuri menatap potongan di belakangnya — potongan yang kedua — dan untuk sesaat ia merasa tanah di bawahnya bergetar. Tetapi tidak ada yang berteriak. Tidak ada yang menangis. Rakyat Damar dan Senja berdiri di atas akar yang baru saja dipotong, dan mereka menatap Nuri, dan Nuri menyadari: mereka tidak lagi menunggu keputusan Nuri. Mereka menunggu langkah pertama.
 
@@ -69,7 +69,7 @@ Maka Nuri melangkah.
 
 "Kita jalan," katanya. "Kita jalan sampai tidak ada lagi yang bisa dipotong."
 
-Dan di belakangnya, dua ratus kaki mengikuti — dan di atas potongan yang kedua itu, di bawah kaki-kaki yang berjalan, denyut yang sama mulai bangun lagi. Mereka berjalan melewati potongan itu seperti melewati sungai yang membeku — hati-hati, satu per satu, saling memegang tangan — dan di belakang mereka, potongan itu tidak lagi terlihat seperti luka. Ia terlihat seperti jalan.
+Dan di belakangnya, empat ratus kaki mengikuti — dan di atas potongan yang kedua itu, di bawah kaki-kaki yang berjalan, denyut yang sama mulai bangun lagi. Mereka berjalan melewati potongan itu seperti melewati sungai yang membeku — hati-hati, satu per satu, saling memegang tangan — dan di belakang mereka, potongan itu tidak lagi terlihat seperti luka. Ia terlihat seperti jalan.
 
 Malam itu, mereka berjalan di atas potongan itu. Dan ketika Nuri melangkah di atas akar yang mati — ketika rakyatnya mengikuti, langkah demi langkah — ia merasakan sesuatu: di bawah potongan itu, di bawah akar yang mati, ada denyut. Dalam, seperti nadi yang tidak pernah benar-benar berhenti.
 
@@ -77,7 +77,7 @@ Malam itu, mereka berjalan di atas potongan itu. Dan ketika Nuri melangkah di at
 
 "Aku mendengarnya," kata Nuri. "Ia masih di sana. Di bawah potongan. Ia menunggu."
 
-Mereka berjalan semalaman. Nuri berjalan di depan, dengan Gita di sampingnya, dan di belakang mereka lagu itu tidak pernah berhenti — berganti-ganti suara, berganti-ganti lagu, dari lagu dua pulau ke lagu rute, dari lagu rute ke lagu-lagu yang lahir di jalan. Merta berjalan di tengah barisan, dan ketika Nuri menoleh, ia melihat lelaki tua itu berjalan tanpa tongkat — menyerahkannya kepada seorang anak yang kelelahan.
+Mereka berjalan semalaman. Nuri berjalan di depan, dengan Gita di sampingnya, dan di belakang mereka lagu itu tidak pernah berhenti — berganti-ganti suara, berganti-ganti lagu, dari lagu dua pulau ke lagu rute, dari lagu rute ke lagu-lagu yang lahir di jalan. Merta berjalan di tengah barisan, dan ketika Nuri menoleh, ia melihat perempuan tua itu berjalan tanpa tongkat — menyerahkannya kepada seorang anak yang kelelahan.
 
 Menjelang pagi, Gita tertidur sambil berjalan, dan Nuri menuntunnya, dan untuk sesaat — di antara dua langkah — ia mendengar sesuatu: denyut. Denyut yang dalam, di bawah semua akar yang mereka injak, seperti jantung yang besar yang baru saja membuka mata.
 
@@ -89,7 +89,7 @@ Gita menutup mata. Untuk sesaat tidak ada apa-apa — lalu wajahnya berubah: mat
 
 "Ia bangun," bisik Gita. "Ia bangun untuk kita."
 
-Dan di pagi hari, ketika matahari naik di atas Utara Senyap, akar-akar di bawah kaki mereka — akar-akar yang dipotong Juru Tebas, yang dijalani dua ratus kaki — bangun. Bukan samar. Bukan ragu. Bangun — dengan denyut yang dalam dan kuat, seperti jantung yang telah lama tidur dan kini bangun dengan lapar.
+Dan di pagi hari, ketika matahari naik di atas Utara Senyap, akar-akar di bawah kaki mereka — akar-akar yang dipotong Juru Tebas, yang dijalani empat ratus kaki — bangun. Bukan samar. Bukan ragu. Bangun — dengan denyut yang dalam dan kuat, seperti jantung yang telah lama tidur dan kini bangun dengan lapar.
 
 Dan di kejauhan, di selatan, dari tempat yang sama, datang denyut yang lain — denyut yang menjawab.
 

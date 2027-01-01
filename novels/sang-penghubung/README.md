@@ -23,7 +23,7 @@ Nuri adalah penghubung termuda asrama Sarang — cerewet, tidak pernah diam, dan
 
 Di balik ujung utara yang masih menyala, Nuri menemukan yang tidak seharusnya ia cari: Pulau Damar dan Pulau Senja — dua pulau yang "hanyut tanpa jejak" tiga tahun lalu. Ternyata mereka tidak hanyut: mereka dipotong. Juru Tebas, pemangkas tertua dan guru Juru Potong, memotongnya atas perintah Widura — karena yang mati harus dibiarkan mati. Tetapi pulau-pulau itu tidak mati. Mereka menunggu, dengan pelita yang menyala selama tiga tahun, dan sebuah lagu rute yang belum selesai.
 
-Untuk membawa mereka pulang, Nuri harus belajar hal yang tidak diajarkan asrama mana pun: di utara, rute tidak tumbuh dari akar — rute tumbuh dari kaki. Dan untuk melawan pisau yang memotong tanpa ragu, ia harus mengikat simpul yang tidak bisa dipotong sekali tebas: simpul yang diikat oleh banyak tangan, dinyanyikan oleh banyak suara, dan dijalani oleh dua ratus kaki yang pulang.
+Untuk membawa mereka pulang, Nuri harus belajar hal yang tidak diajarkan asrama mana pun: di utara, rute tidak tumbuh dari akar — rute tumbuh dari kaki. Dan untuk melawan pisau yang memotong tanpa ragu, ia harus mengikat simpul yang tidak bisa dipotong sekali tebas: simpul yang diikat oleh banyak tangan, dinyanyikan oleh banyak suara, dan dijalani oleh empat ratus kaki — dua ratus orang — yang pulang.
 
 ## Karakter
 
@@ -33,7 +33,7 @@ Untuk membawa mereka pulang, Nuri harus belajar hal yang tidak diajarkan asrama 
 - **Gita (12→13)**: gadis Pulau Damar, penjaga lagu rute; belum pernah terjalin; jalin pertama utara.
 - **Jaya**: penghubung bebas; menahan ujung utara tetap terbuka sampai tangannya terluka.
 - **Dina**: penganyam resmi; memberi benang yang mengingat jalan pulang; menganyam ulang jembatan.
-- **Merta (70)**: tetua Pulau Senja; hampir menyerah, akhirnya ikut berjalan.
+- **Merta (70)**: perempuan, tetua Pulau Senja; hampir menyerah, akhirnya ikut berjalan.
 - **Juru Tebas**: pemangkas tertua, guru Juru Potong, antagonis; percaya pemangkasan adalah belas kasih — sampai ia melihat yang ia potong tidak pernah mati.
 
 ## Sistem Jalin (spesifik novel)

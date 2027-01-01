@@ -53,7 +53,7 @@ Bukan ke selatan, bukan ke tempat asalnya. Ke utara — seperti sesuatu yang dit
 
 Ia meletakkan potongan itu kembali ke air, pelan, seperti meletakkan sesuatu yang hidup. Lalu ia berjalan lagi, mengikuti simpul-simpul, mengikuti arah yang ditinggalkan potongan itu.
 
-Di hari ketiga, Nuri mencoba meluncur.
+Di hari kedua di Utara Senyap, Nuri mencoba meluncur.
 
 Ia tidak tahan berjalan pelan lagi — ia ingin terbang, seperti burung, seperti yang diajarkan asrama. Ia menarik napas, memejamkan mata, dan meluncur di atas akar yang tidur.
 
@@ -63,7 +63,7 @@ Akar itu tidak bereaksi. Tidak ada yang membawanya, tidak ada yang mempercepat l
 
 Dan ia berjalan. Dan utara, untuk sesaat, terasa sedikit kurang sunyi.
 
-Pada pagi ketiga, kabut turun sangat tebal. Nuri tidak bisa melihat dua langkah di depannya, dan untuk sesaat ia berhenti, kebingungan — utara ada di mana-mana dan tidak ada di mana-mana. Benang di pergelangan tangannya berdenyut, tetapi denyutnya aneh: tidak menunjuk ke selatan, tidak menunjuk ke utara. Ia berputar, seperti jarum yang kehilangan arah.
+Pada pagi berikutnya — pagi kelima sejak ia berangkat dari Sarang — kabut turun sangat tebal. Nuri tidak bisa melihat dua langkah di depannya, dan untuk sesaat ia berhenti, kebingungan — utara ada di mana-mana dan tidak ada di mana-mana. Benang di pergelangan tangannya berdenyut, tetapi denyutnya aneh: tidak menunjuk ke selatan, tidak menunjuk ke utara. Ia berputar, seperti jarum yang kehilangan arah.
 
 Kemudian, di balik kabut, ia melihat cahaya.
 
@@ -73,7 +73,7 @@ Nuri berhenti di tepi akar terakhir. Di depannya, air terbentang gelap, dan di a
 
 Di pantai pulau itu, seseorang berdiri. Sosok kecil, kurus, menghadap ke arah Nuri — seolah ia sudah lama menunggu seseorang datang dari arah itu.
 
-Nuri berenang. Airnya dingin — lebih dingin dari apa pun yang pernah ia rasakan — tetapi pelita itu terus menyala, dan sosok di pantai itu tidak bergerak, dan Nuri berenang seperti ia berlari: tanpa berpikir, tanpa bicara, hanya tangan dan kaki dan jantung yang berteriak. Ketika tangannya menyentuh akar pantai pulau itu, ia menarik napas yang terasa seperti pertama kalinya dalam tiga hari.
+Nuri berenang. Airnya dingin — lebih dingin dari apa pun yang pernah ia rasakan — tetapi pelita itu terus menyala, dan sosok di pantai itu tidak bergerak, dan Nuri berenang seperti ia berlari: tanpa berpikir, tanpa bicara, hanya tangan dan kaki dan jantung yang berteriak. Ketika tangannya menyentuh akar pantai pulau itu, ia menarik napas yang terasa seperti pertama kalinya dalam dua hari.
 
 Ia berdiri. Sosok di depannya — seorang gadis, sedikit lebih muda darinya, dengan rambut yang diikat longgar dan mata yang lebar — tidak mundur, tidak bicara, hanya menatapnya seperti menatap sesuatu yang selama bertahun-tahun ia pikir hanya ada di dalam mimpi.
 
@@ -97,4 +97,3 @@ Pulau itu tidak mati.
 
 Pulau itu menunggu.
 
-Dan Nuri, yang telah diajari seumur hidup untuk tidak mencari yang hanyut, melompat ke air — dan berenang.

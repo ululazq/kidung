@@ -5,7 +5,7 @@ title: "Bab 2: Jembatan yang Hidup"
 
 Ranting tidak pernah terlihat seindah itu.
 
-Perjalanan dari Sarang memakan waktu dua hari — rute selatan yang biasa ia latih, yang ia tahu sebaik punggung tangannya, tetapi hari itu terasa berbeda. Akar-akar di sepanjang rute itu hidup kembali: di tempat yang dulu kusam, kini ada getah segar; di tempat yang dulu sunyi, kini ada denyut yang pelan. Sejak akar kedua disambung ke Pangkal, kata orang, Jalinan bangun dari tidur panjangnya — dan Nuri bisa merasakannya di setiap simpul yang ia lewati, seperti berjalan di atas tubuh yang baru pulih dari sakit.
+Perjalanan dari Sarang sejak kemarin — rute selatan yang biasa ia latih, yang ia tahu sebaik punggung tangannya, tetapi hari itu terasa berbeda. Akar-akar di sepanjang rute itu hidup kembali: di tempat yang dulu kusam, kini ada getah segar; di tempat yang dulu sunyi, kini ada denyut yang pelan. Sejak akar kedua disambung ke Pangkal, kata orang, Jalinan bangun dari tidur panjangnya — dan Nuri bisa merasakannya di setiap simpul yang ia lewati, seperti berjalan di atas tubuh yang baru pulih dari sakit.
 
 Di pos penghubung kedua, penjaga pos — seorang lelaki tua yang sudah bertugas tiga puluh tahun — berhenti di tengah kalimat ketika melihat tabung di pinggang Nuri.
 
@@ -43,7 +43,7 @@ Mbok Surti berhenti menuang air. "Hanyut," katanya, pelan. "Dua pulau kecil di u
 
 "Penasaran," ulang Mbok Surti, tanpa mempercayainya. "Penasaran adalah cara penghubung menyebut ketakutan, anak. Dan ketakutan adalah cara dunia menyebut kebenaran."
 
-"Tidak apa-apa," kata Nuri, mengulang kata-kata Mbok Surti tanpa sadar. "Penghubung boleh takut. Yang tidak boleh adalah berhenti." Ia meletakkan sebungkus bekal di tangan Nuri. "Untuk perjalanan. Dan kalau kau sampai di ujung utara — kalau kau melihat sesuatu yang tidak seharusnya ada — kau pulang dan ceritakan. Kau dengar?"
+"Tidak apa-apa," kata Mbok Surti. "Penghubung boleh takut. Yang tidak boleh adalah berhenti." Ia meletakkan sebungkus bekal di tangan Nuri. "Untuk perjalanan. Dan kalau kau sampai di ujung utara — kalau kau melihat sesuatu yang tidak seharusnya ada — kau pulang dan ceritakan. Kau dengar?"
 
 Nuri mengangguk. Di luar, matahari sudah bergeser, dan dari arah Titik datang seorang perempuan muda, berjalan pelan, dengan lengan kiri yang berbeda dari lengan kanannya — lengan yang dari siku ke bawah tampak seperti akar yang tenang, berselubung jemari yang kaku dan hangat sekaligus.
 
@@ -83,7 +83,7 @@ Di tengah jembatan, ia berhenti. Di selatan, di belakangnya: Ranting, Sarang, as
 
 Nuri menoleh. "Aku akan membawa pesan ini tiba."
 
-"Bukan itu yang kumaksud," kata Dina. Ia melangkah ke jembatan, dan dari balik bajunya ia mengeluarkan seutas benang tipis — bukan serat biasa; benang itu tampak seperti akar yang ditenun, halus dan hidup, dengan ujung yang menggantung seperti jari yang mencari pegangan. "Ini untukmu. Benang penganyam. Ia tidak bisa membawa pesan, dan ia tidak bisa membawamu. Tapi ia mengingat jalan pulang — ke Ranting, ke jalinan yang menenunnya." Ia mengikatkannya di pergelangan tangan Nuri, pelan, dengan simpul yang rumit. "Kalau kau tersesat di utara — kalau kau tidak tahu lagi mana jalan pulang — ikatkan ini di sesuatu yang hidup, dan ia akan menuntunmu. Dan Ranting akan mengingatmu."
+"Bukan itu yang kumaksud," kata Dina. Ia melangkah ke jembatan, dan dari balik bajunya ia mengeluarkan seutas benang tipis — bukan serat biasa; benang itu tampak seperti akar yang ditenun, halus dan hidup, dengan ujung yang menggantung seperti jari yang mencari pegangan. "Ini untukmu. Benang penganyam. Ia tidak bisa membawa pesan, dan ia tidak bisa membawamu. Tapi ia mengingat jalan pulang — ke Ranting, ke jalinan yang menenunnya." Ia mengikatkannya di pergelangan kiri Nuri, pelan, dengan simpul yang rumit — berbeda dari simpul utara tali serat yang selalu Nuri ikat di pergelangan kanannya. "Kalau kau tersesat di utara — kalau kau tidak tahu lagi mana jalan pulang — ikatkan ini di sesuatu yang hidup, dan ia akan menuntunmu. Dan Ranting akan mengingatmu."
 
 Nuri menatap benang itu. Di pergelangan tangannya, benang itu terasa hangat, seperti denyut yang lembut.
 
