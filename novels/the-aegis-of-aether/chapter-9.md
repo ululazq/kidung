@@ -5,7 +5,7 @@ chapter: 9
 
 Kabut subuh yang dingin merayap melintasi celah-celah palka terowongan bawah tanah Sektor 3 Bawah-Batavia. Di dalam saluran ventilasi batu peninggalan era benteng Kuno, suara berdesik pelan dari kipas angin pneumatik dan tetesan air tanah mengalun konstan. Udara di tempat ini berbau lumut basah, minyak pelumas perunggu tua, dan aroma tembaga yang dingin. Dinding-dinding bata tua berlapis jelaga batu bara menahan getaran permukaan jalan Neo-Batavia di atas kepala mereka. Cahaya lampu gantung tembaga tua yang remang-remang membias samar di sepanjang jalur pipa uap yang berderet rapi di atas plafon.
 
-Elian Vance merayap di lorong ventilasi bersama Maya Kirana, melangkah perlahan agar sepatu bot mereka tidak memicu getaran di atas pipa logam. Duka mendalam atas gugurnya Master Alistair di pertempuran Gang Kuningan kemarin malam masih membakar ingatan Elian. Serangan mendadak Baron Malakor dengan zirah raksasa *Heavy-Godframe* telah menghancurkan bengkel tua tempat mereka berlindung. Namun alih-alih melumpuhkannya, duka itu telah menempa tekad Elian menjadi sekeras baja. Di dalam saku mantelnya, Elian meresapi rasa hangat dari *Modul Aether Pulse Utama*—modul perunggu murni warisan Master Alistair yang diserahkan sebelum sang mentor menghembuskan napas terakhirnya di tengah kobaran api tempaan.
+Elian Vance merayap di lorong ventilasi bersama Maya Kirana, melangkah perlahan agar sepatu bot mereka tidak memicu getaran di atas pipa logam. Duka mendalam atas gugurnya Master Alistair di pertempuran Gang Kuningan kemarin malam masih membakar ingatan Elian. Serangan mendadak Baron Malakor dengan zirah raksasa *Heavy-Godframe* telah menghancurkan bengkel tua tempat mereka berlindung. Namun alih-alih melumpuhkannya, duka itu telah menempa tekad Elian menjadi sekeras baja. Di pergelangan tangan kirinya, Elian meresapi rasa hangat dari *Modul Aether Pulse Utama*—modul perunggu murni warisan Master Alistair yang dipasangkan sang mentor sebelum menghembuskan napas terakhirnya di tengah kobaran api tempaan.
 
 "Kita berada tepat di atas aula Laboratorium Benteng Kuno, Elian," bisik Maya seraya menyesuaikan pandangan kacamata pemindainya. "Di bawah sana ada empat pos pengintai prajurit Syndicate, tetapi radar pemindai elektromagnetik mereka tidak bisa menembus dinding timbal terowongan ini. Pengacak sinyal kita bekerja sangat sempurna."
 
@@ -23,7 +23,7 @@ Saat dua prajurit pengawal melangkah menjauhi area barat, Elian dan Maya membuka
 
 Mereka bergegas mendekati pintu brankas tembaga lima fase. Permukaan brankas itu diukir dengan simbol-simbol sirkuit Kuno yang rumit dan dilindungi lima lampu indikator pengunci elektromagnetik yang menyala merah membara.
 
-Elian menempelkan telapak tangan kirinya ke permukaan brankas tembaga. Di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar hangat, menyiarkan gelombang frekuensi penyeimbang. Elian mencabut *Modul Aether Pulse Utama* dari sakunya dan menempelkannya ke pusat katup elektromagnetik.
+Elian menempelkan telapak tangan kirinya ke permukaan brankas tembaga. Di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar hangat, menyiarkan gelombang frekuensi penyeimbang. Elian menempelkan *Modul Aether Pulse Utama* yang terpasang di pergelangan kirinya ke pusat katup elektromagnetik.
 
 "Sirkuit Aegis, penetrasi lima fase," bisik Elian tenang seraya memusatkan aliran energi hampa melalui napasnya.
 
@@ -63,7 +63,7 @@ Melihat dua prajurit *Heavy-Godframe* merangsek maju dengan pedang plasma, Elian
 
 *BRZZZZZZZZZZZZZT-FLASH!*
 
-Gelombang kejutan medan listrik keemasan berdaya raksasa membual melingkar menyapu seluruh isi laboratorium! Gelombang kejut listrik itu memicu hubungan pendek ekstrem pada sirkuit reaktor zirah *Heavy-Godframe*, melumpuhkan dan memadamkan kedua zirah berat musuh seketika!
+Gelombang kejutan medan listrik keemasan berdaya raksasa membuncah melingkar menyapu seluruh isi laboratorium! Gelombang kejut listrik itu memicu hubungan pendek ekstrem pada sirkuit reaktor zirah *Heavy-Godframe*, melumpuhkan dan memadamkan kedua zirah berat musuh seketika!
 
 Di tengah asap dan kejutan listrik yang melumpuhkan pasukan musuh, Elian dan Maya berlari menembus lorong palka pelarian terowongan uap. Penyusupan mereka sukses total—dengan direbutnya cetakan kunci sirkuit utama, rencana Baron Malakor untuk membangkitkan *Heavy-Godframe Prime* telah terpukul telak, dan barisan perlawanan Penempa Sangha kini memegang kendali atas takdir pertarungan Bawah-Batavia.
 
@@ -73,7 +73,7 @@ Di sepanjang lorong terowongan palka pelarian Sektor 3, udara pagi terasa segar 
 
 "Penyusupan ini membuktikan bahwa Master Alistair tidak gugur sia-sia," kata Maya seraya menatap Elian dengan senyuman penuh haru. "Dengan cetakan kunci sirkuit ini di tangan kita, Baron Malakor tidak akan bisa mengunci reaktor zirah raksasanya secara sempurna. Setiap saluran daya Heavy-Godframe Prime bisa kita retas dari jarak jauh."
 
-Elian memegang *Modul Aether Pulse Utama* di sakunya, merasakan getaran hangat yang ditinggalkan Master Alistair.
+Elian mengusap *Modul Aether Pulse Utama* di pergelangan kirinya, merasakan getaran hangat yang ditinggalkan Master Alistair.
 
 "Kita akan membawa cetakan kunci ini ke tempat kediaman rahasia Sektor Lima," kata Elian dengan nada suara yang mantap dan tenang. "Master Alistair telah mempercayakan tugas ini kepada kita. Kita akan meretas sirkuit zirah Malakor saat penyerbuan akhir nanti."
 

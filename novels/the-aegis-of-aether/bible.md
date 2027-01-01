@@ -13,7 +13,7 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | Elian Vance | protagonis, mekanik zirah tempa | 25 tahun. Pemegang relik Aegis Aether di lengan kiri. Mengintegrasikan Modul Aether Pulse Utama di bab 8. |
 | Maya Kirana | pendukung, kriptografer sejarah | 23 tahun. Peneliti perisai energi & peninggalan Empu Aether. |
 | Baron Malakor | antagonis, pimpinan Obsidian Syndicate | 45 tahun. Memimpin penyerangan Gang Kuningan berzirah Heavy-Godframe Prime. |
-| Kapten Varian | komandan komando Syndicate | Perwira zirah Heavy-Godframe, tangan kanan Malakor. Dilumpuhkan di bab 6. |
+| Kapten Varian | komandan komando Syndicate | Perwira zirah Heavy-Godframe, tangan kanan Malakor. Konvoinya dilumpuhkan di bab 6; Varian sendiri melarikan diri dan tidak muncul lagi. |
 | Master Alistair | mentor, veteran penempa sirkuit | 60 tahun. Pemilik bengkel tua Gang Kuningan. Gugur pasang badan menahan tebasan Malakor di bab 8. |
 | Pak Broto | pendukung, pemimpin warga galangan | Pedagang tua pemilik kapal Dermaga 7. Memimpin armada warga, pengalih perhatian, dan pembangunan stasiun (bab 10–15). |
 | Jodi | murid pertama stasiun | Teknisi muda 18 tahun, murid pertama BENGKEL & STASIUN PENEMPA PERISAI 13 (bab 15). |
@@ -102,3 +102,11 @@ Ejaan baku. Semua nama proper di bab mana pun harus ada di sini.
 | 15 | +3 minggu (Hari 8 dst.) | BENGKEL & STASIUN PENEMPA PERISAI 13 (Gang Kuningan) | Elian Vance, Maya Kirana, Pak Broto, Jodi, Ibu Elian |
 
 Catatan konvensi penomoran (selaras dengan the-shadow-compiler, the-aetherium-vow, dan the-cinder-relic): **Malam 1** = malam pertama cerita (bab 1–2); keesokan paginya = **Hari 2**. Bab 4 membentang pagi → malam pada hari yang sama (sumpah di Gang Kuningan, evakuasi ke Sektor 5); bab 5 = keesokan harinya (Hari 3). Bab 12–13 terjadi di Hari 7 yang sama (krisis pagi di reruntuhan → armada berangkat malam); bab 14 = fajar Hari 8. Versi lama tabel memakai "pagi berikutnya" tanpa penomoran absolut dan menempatkan bab 4–5 di hari yang sama — dikoreksi agar cocok dengan isi bab.
+
+## Keputusan kanon (audit ulang 2027-01-02)
+
+- **Modul Aether Pulse Utama terpasang permanen sejak bab 8**: referensi modul di saku/dada/sabuk bab 9–14 adalah drift dan sudah diselaraskan ke pergelangan kiri.
+- **Heavy-Godframe Prime bab 8 vs bab 11**: Prime yang menyerang Gang Kuningan rusak berat di sirkuit Overdrive-nya oleh Pulse Utama; pengisian ulang sampai 90% (bab 11) dan penuh (bab 14) adalah perbaikan + pengisian ulang, bukan zirah kedua.
+- **Jendela empat detik dipakai di klimaks**: katup pendingin bahu belakang terbuka, Maya menandainya dengan suar, Elian menghantamkan Pulse Utama ke katup itu (bab 14) — sesuai rencana bab 10–11.
+- **Harga relik tidak hilang di bab 4**: Harmonizer + Cincin Meterai meredakan dengung jauh; penyembuhan total baru bab 13 setelah penerimaan diri.
+- **Markas Sektor 5 ≠ bengkel Gang Kuningan**: sesudah evakuasi bab 4, Alistair bermarkas di Sektor 5; kepulangan bab 6–7 ke Gang Kuningan adalah untuk persiapan penyusupan, dan bab 8 terjadi di bengkel itu.

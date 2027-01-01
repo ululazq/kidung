@@ -5,13 +5,13 @@ chapter: 13
 
 Suara gemuruh uap panas dan desisan belerang menyelimuti reruntuhan Ruang Tempa Bawah Tanah Gang Kuningan Bawah-Batavia. Sinar matahari pagi yang menembus celah-celah langit-langit batu yang runtuh membiaskan debu halus di atas lantai perunggu yang dingin. Di sudut ruangan, tungku perapian tempa kuno yang pernah dinyalakan Master Alistair kini tinggal bara abu yang mereda redup. Serpihan perunggu garpu tala *Gema Kuningan* berserakan di atas lantai, mempertegas duka mendalam yang merayap di seluruh penjuru gedung. Pipa-pipa uap di dinding yang pecah mendesis panas, meratapi hancurnya bengkel tempat persembunyian mereka.
 
-Elian Vance berlutut tersungkur di atas lantai perunggu latihan. Tangan kanannya mencengkeram erat *Cincin Meterai Sangha* dan *Modul Aether Pulse Utama* pemberian gurunya, sementara lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* bergetar hebat tak terkontrol. Kulit di sekitar siku dan pergelangan tangannya memar kebiruan, disertai pendaran liar garis-garis sirkuit kuningan yang menyengat sarafnya. Air mata duka dan penyesalan menetes membasahi pelat besi lantai.
+Elian Vance berlutut tersungkur di atas lantai perunggu latihan. Tangan kanannya mencengkeram erat *Cincin Meterai Sangha*, sementara *Modul Aether Pulse Utama* pemberian gurunya terpasang di pergelangan kirinya, sementara lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* bergetar hebat tak terkontrol. Kulit di sekitar siku dan pergelangan tangannya memar kebiruan, disertai pendaran liar garis-garis sirkuit kuningan yang menyengat sarafnya. Air mata duka dan penyesalan menetes membasahi pelat besi lantai.
 
 Bayangan jeritan Maya Kirana yang terjerat jala elektromagnetik di Galangan Kapal Dermaga 7 satu jam lalu berbenturan hebat dengan kenangan kelam lima tahun lalu saat adiknya tewas di tengah ledakan uap meriam pneumatik. Dua kegagalan besar yang meremukkan jiwanya secara berturut-turut.
 
 "Kenapa..." bisik Elian dengan suara parau dan pecah, napasnya terengah-engah dalam kehampaan. "Kenapa setiap orang yang berada di dekatku selalu menjadi korban? Aku memegang perisai terkuat Bawah-Batavia... tapi aku tidak bisa melindungi siapa pun! Master Alistair gugur... dan sekarang Maya diculik Malakor karena aku! Aku hanya membawa sial bagi kalian semua!"
 
-Rasa bersalah yang mengendap dingin di dadanya membendung aliran energi *Aegis Aether*. Keyakinan salahnya—*Lie*—bahwa ia harus menanggung semua ancaman sendirian agar tidak ada lagi yang terancam, kini bertransformasi menjadi racun yang melumpuhkan jiwanya. Sirkuit kuningan di lengan kirinya memancarkan percikan listrik liar yang memicu rasa perih menusuk di sepanjang jaringan sarafnya, menolak kehendak Elian yang hancur oleh rasa putus asa.
+Rasa bersalah yang mengendap dingin di dadanya membendung aliran energi *Aegis Aether*. Keyakinan salahnya—bahwa ia harus menanggung semua ancaman sendirian agar tidak ada lagi yang terancam, kini bertransformasi menjadi racun yang melumpuhkan jiwanya. Sirkuit kuningan di lengan kirinya memancarkan percikan listrik liar yang memicu rasa perih menusuk di sepanjang jaringan sarafnya, menolak kehendak Elian yang hancur oleh rasa putus asa.
 
 ---
 
@@ -31,9 +31,9 @@ Seorang teknisi muda galangan melangkah maju, menyerahkan tabung kompresor uap c
 
 ---
 
-Kata-kata Pak Broto dan dukungan tulus para warga kanal meretakkan dinding keyakinan salah—*Lie*—yang selama ini membelenggu jiwa Elian.
+Kata-kata Pak Broto dan dukungan tulus para warga kanal meretakkan dinding keyakinan salah yang selama ini membelenggu jiwa Elian.
 
-Seketika itu juga, Elian menyadari kebenaran sejati—*Need*—yang pernah diajarkan Master Alistair: perisai sejati tidak pernah diciptakan untuk menanggung penderitaan secara terisolasi sendirian. Kekuatan *Aegis Aether* lahir dari kepercayaan, kebersamaan, dan keberanian untuk berdiri bersama orang-orang yang dicintai.
+Seketika itu juga, Elian menyadari kebenaran sejati yang pernah diajarkan Master Alistair: perisai sejati tidak pernah diciptakan untuk menanggung penderitaan secara terisolasi sendirian. Kekuatan *Aegis Aether* lahir dari kepercayaan, kebersamaan, dan keberanian untuk berdiri bersama orang-orang yang dicintai.
 
 Elian menarik napas dalam-dalam, melepaskan seluruh rasa bersalah dan penyesalan masa lalu atas kematian adiknya. Ia menerima luka-luka itu sebagai bagian dari perjalanan jiwanya sebagai penempa pelindung.
 
@@ -55,7 +55,7 @@ Dengan memimpin puluhan pekerja galangan kapal dan armada kargo warga, Elian Van
 
 Di Dermaga 7 yang luluh lantak, armada kapal kargo warga kanal Bawah-Batavia telah bersiap di sepanjang aliran air Sunda Kelapa. Dua puluh kapal kayu berpelat tembaga dengan kompresor uap raksasa memancarkan pendaran lampu perunggu yang gagah menjelang malam.
 
-Elian melangkah naik ke atas geladak kapal kargo utama bersama Pak Broto. Di dadanya, *Modul Aether Pulse Utama* terpasang kokoh di bawah lempengan *Aegis Aether*, siap melepaskan gelombang kejutan listrik berfrekuensi murni.
+Elian melangkah naik ke atas geladak kapal kargo utama bersama Pak Broto. Di pergelangan kirinya, *Modul Aether Pulse Utama* terpasang kokoh menyatu dengan lempengan *Aegis Aether*, siap melepaskan gelombang kejutan listrik berfrekuensi murni.
 
 "Seluruh jaringan kapal warga sudah terhubung dengan pengacak sinyal milik Maya," kata Pak Broto seraya memegang kemudi kapal. "Kita akan menembus barikade pelabuhan permukaan Sunda Kelapa dari tiga arah sekaligus."
 
@@ -71,7 +71,7 @@ Di atas geladak kapal kargo utama yang melaju menembus gelombang air Sunda Kelap
 
 "Apakah kamu merasa siap menghadapi zirah raksasa *Heavy-Godframe Prime* Malakor, Elian?" tanya Pak Broto dari balik kemudi kapal.
 
-Elian mengurut pelat perunggu *Aegis Aether* di lengan kirinya yang kini menyala keemasan hangat tanpa sedikit pun rasa sakit. "Saya siap, Pak Broto. Dengan terintegrasinya *Modul Aether Pulse Utama* dan dukungan seluruh warga kanal, sirkuit *Aegis Aether* berada dalam tingkat harmoni seratus persen. Kita punya kekuatan untuk meretalkan insulasi zirah Malakor dan merebut kembali Maya."
+Elian mengurut pelat perunggu *Aegis Aether* di lengan kirinya yang kini menyala keemasan hangat tanpa sedikit pun rasa sakit. "Saya siap, Pak Broto. Dengan terintegrasinya *Modul Aether Pulse Utama* dan dukungan seluruh warga kanal, sirkuit *Aegis Aether* berada dalam tingkat harmoni seratus persen. Kita punya kekuatan untuk meretakkan insulasi zirah Malakor dan merebut kembali Maya."
 
 Pak Broto tersenyum bangga, menepuk bahu mantel Elian. "Master Alistair pasti sangat bangga melihatmu berdiri di sini hari ini, Elian. Kamu telah menjadi penempa pelindung sejati bagi seluruh Bawah-Batavia."
 

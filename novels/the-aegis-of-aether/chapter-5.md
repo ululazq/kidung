@@ -77,13 +77,11 @@ Master Alistair mengangguk setuju, menyerahkan dua kapsul kejutan listrik *Aethe
 
 "Gunakan modul ini jika kamu harus melumpuhkan sirkuit zirah *Heavy-Godframe* dalam jarak dekat, Elian," pesan Master Alistair dengan hangat. "Ingat, tugas kita adalah melindungi warga dan mengamankan reaktor energi kota. Bawa kembali kemenangan bagi Bawah-Batavia."
 
-Elian menerima kapsul kejutan listrik tersebut dan menyematkannya di saku mantelnya. Bersama Maya, Elian melangkah keluar dari markas rahasia Sektor 5 menembus pintu terowongan uap, menyongsong misi pengadangan pertama mereka di bawah langit malam Neo-Batavia.
+Elian menerima kapsul kejutan listrik tersebut dan menyematkannya di saku mantelnya.
 
 ---
 
-Di perbatasan markas rahasia Sektor 5, lorong batu bermuara pada sebuah aula kubah raksasa peninggalan era benteng Kuno. Pilar-pilar tembaga raksasa yang menopang atap kubah diukir dengan simbol-simbol sirkuit perisai yang rumit. Di tengah ruangan, terdapat sebuah kolam air tempaan jernih memantulkan pendaran lampu perunggu gantung. Beberapa bekas teknisi dan penempa sirkuit Bawah-Batavia yang terasing tampak bekerja merawat kompresor uap cadangan.
-
-Maya meletakkan gulungan perkamen skematik Kuno di atas meja peta strategi, menyalakan kompor alkohol kecil untuk menyeduh teh melati hangat bagi mereka berdua sebelum berangkat.
+Sebelum berangkat, Maya menyeduh teh melati hangat bagi mereka berdua di meja peta strategi.
 
 "Sektor Tiga adalah tempat tinggal ratusan keluarga pekerja galangan kapal, Elian," kata Maya pelan seraya menyerahkan cangkir teh hangat kepada Elian. "Jika reaktor energi di sana sampai dirusak Syndicate, seluruh penerangan dan perisai pencegah air rob di Sektor Tiga akan mati total. Ribuan rumah warga akan terendam air garam."
 
@@ -93,7 +91,7 @@ Elian meminum teh hangat itu, merasakan dorongan ketenangan yang merayap di dada
 
 Master Alistair menepuk bahu mantel Elian dan Maya seraya menyerahkan dua pengacak sinyal radar magnetik portable buatan tangan Sangha. "Gunakan pengacak sinyal ini saat kalian mendekati Sektor Tiga. Alat ini akan menyamarkan kehadiran energi hampa *Aegis Aether* dari radar pemindai jarak jauh Syndicate hingga kalian tiba di posisi pengadangan. Pergilah dengan selamat, anak-anakku."
 
-Elian dan Maya menganggukkan kepala mereka dengan hormat, melangkah turun menembus lorong terowongan uap Sektor 5. Langkah kaki mereka mantap dan berirama, meninggalkan markas rahasia Gang Kuningan untuk melancarkan operasi pengadangan pertama terhadap konvoi Obsidian Syndicate di bawah tanah Neo-Batavia.
+Elian dan Maya menganggukkan kepala mereka dengan hormat, melangkah turun menembus lorong terowongan uap Sektor 5. Langkah kaki mereka mantap dan berirama, meninggalkan markas rahasia Sektor 5 untuk melancarkan operasi pengadangan pertama terhadap konvoi Obsidian Syndicate di bawah tanah Neo-Batavia.
 
 ---
 

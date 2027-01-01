@@ -5,7 +5,7 @@ chapter: 14
 
 Suara gemuruh laut dan cerobong kapal membahana. Sinar matahari pagi yang pucat menembus kabut laut di pelabuhan Sunda Kelapa Neo-Batavia. Gelombang air kanal bergolak keras dihantam haluan dua puluh kapal kargo baja warga Bawah-Batavia yang berlayar rapat dalam formasi perlawanan. Di atas geladak kapal utama, Pak Broto dan puluhan pekerja galangan mengarahkan meriam-meriam pneumatik berpelat tembaga ke arah gerbang Benteng Utama Malakor yang menjulang hitam di tepi dermaga. Hawa belerang, garam laut, dan uap batu bara memenuhi udara pelabuhan yang dingin. Sinar matahari pagi membiaskan pendaran logam pada lambung kapal-kapal kargo warga yang telah dilapisi pelat tembaga tempaan.
 
-Elian Vance berdiri di ujung anjungan kapal kargo utama, mantel mekaniknya berkibar kencang ditiup angin laut. Di lengan kirinya, sarung perunggu *Aegis Aether* memancarkan pendaran keemasan murni yang tenang dan bergetar selaras dengan detak nadinya. *Cincin Meterai Sangha* di jari manis tangan kanannya dan *Modul Aether Pulse Utama* pemberian Master Alistair terpasang rapat di sabuk taktisnya. Tidak ada lagi keraguan, rasa takut, atau bayangan penyesalan masa lalu di dalam jiwanya; ia berdiri sebagai penempa pelindung sejati yang menopang harapan seluruh warga Bawah-Batavia. Di belakangnya, puluhan teknisi dan pekerja galangan menatap Elian dengan rasa hormat dan keyakinan tinggi.
+Elian Vance berdiri di ujung anjungan kapal kargo utama, mantel mekaniknya berkibar kencang ditiup angin laut. Di lengan kirinya, sarung perunggu *Aegis Aether* memancarkan pendaran keemasan murni yang tenang dan bergetar selaras dengan detak nadinya. *Cincin Meterai Sangha* di jari manis tangan kanannya dan *Modul Aether Pulse Utama* pemberian Master Alistair terpasang rapat di pergelangan kirinya. Tidak ada lagi keraguan, rasa takut, atau bayangan penyesalan masa lalu di dalam jiwanya; ia berdiri sebagai penempa pelindung sejati yang menopang harapan seluruh warga Bawah-Batavia. Di belakangnya, puluhan teknisi dan pekerja galangan menatap Elian dengan rasa hormat dan keyakinan tinggi.
 
 "Benteng Malakor ada di depan mata, Elian!" seru Pak Broto dari samping kemudi seraya memutarkan tuas kompresor kapal. "Meriam pneumatik armada warga siap melepaskan tembakan pengalih perhatian ke menara pertahanan Syndicate!"
 
@@ -63,11 +63,13 @@ Perisai hampa Elian menyerap seratus persen daya benturan kinetik zirah raksasa 
 
 Malakor terbelalak dari balik kaca helm zirahnya. "Bagaimana mungkin manusia biasa sanggup menahan dorongan kinetik *Heavy-Godframe Prime*?!"
 
-"Karena perisai ini tidak berdiri sendirian, Malakor!" raung Elian seraya memasangkan *Modul Aether Pulse Utama* buatan Master Alistair ke pergelangan tangan kirinya!
+"Karena perisai ini tidak berdiri sendirian, Malakor!" raung Elian.
+
+Di bahu belakang zirah raksasa itu, katup pendingin sekunder mendesis terbuka—jendela empat detik yang mereka pelajari dari cetakan kunci. Dari balik konsol, Maya melepaskan tembakan suar penanda tepat ke katup itu. "Sekarang, Elian!"
 
 Sirkuit perunggu di lengan Elian membara keemasan menyilaukan, menyiarkan gelombang frekuensi murni yang bergema di seluruh ruangan!
 
-"Aether Pulse Resonansi Utama!" jerit Elian seraya menghantamkan telapak tangan kirinya langsung ke inti dada zirah raksasa Malakor!
+"Aether Pulse Resonansi Utama!" jerit Elian seraya menghantamkan telapak tangan kirinya langsung ke katup pendingin yang terbuka itu!
 
 *BRZZZZZZZZZZZZZZZZZZT-FLASH!*
 

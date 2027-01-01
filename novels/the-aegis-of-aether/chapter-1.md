@@ -27,7 +27,7 @@ Daun pintu palka kayu bengkel tersentak terbuka dengan kasar. Seorang gadis muda
 
 Elian melepaskan kacamata gogelnya, menatap kaget seraya meletakkan kunci pasnya. "Maya? Ada apa malam-malam begini? Kenapa kamu berlari seperti dikejar hantu?"
 
-Maya Kirana, kriptografer sejarah Bawah-Batavia yang dikenal Elian di perpustakaan arsip Kuno, mengunci selak pintu palka rapat-rapt. Sorot matanya gelisah di balik kacamata tipisnya. Ia mendekati meja kerja Elian dan meletakkan sebuah peti kayu berbalut pelat tembaga tebal berukir simbol-simbol geometris tua.
+Maya Kirana, kriptografer sejarah Bawah-Batavia yang dikenal Elian di perpustakaan arsip Kuno, mengunci selak pintu palka rapat-rapat. Sorot matanya gelisah di balik kacamata tipisnya. Ia mendekati meja kerja Elian dan meletakkan sebuah peti kayu berbalut pelat tembaga tebal berukir simbol-simbol geometris tua.
 
 "Aku dikejar agen paramiliter *The Obsidian Syndicate*, Elian!" bisik Maya seraya menyapu rambut pendeknya yang basah oleh air hujan. "Peti ini kutemukan di lorong laboratorium rahasia reruntuhan benteng Kuno Sektor Tiga. Pengunci elektromagnetik dan paku pasaknya terpasang rapat tanpa celah. Hanya mekanik dengan intuisi sirkuit sepertimu yang bisa membukanya sebelum mereka menemukan jejakku!"
 

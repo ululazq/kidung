@@ -71,13 +71,13 @@ Di saat katup pendorong uap *Overdrive* Malakor terbuka lebar memancarkan hawa p
 
 *BRZZZZZZZZZZZZZZZZT-FLASH!*
 
-Gelombang kejutan medan listrik keemasan raksasa membual menyembur dari pergelangan tangan Elian, menjalar cepat meretas seluruh sirkuit reaktor *Heavy-Godframe Prime*!
+Gelombang kejutan medan listrik keemasan raksasa membuncah menyembur dari pergelangan tangan Elian, menjalar cepat meretas seluruh sirkuit reaktor *Heavy-Godframe Prime*!
 
 *KLANG-BOOOOOOOOOOM!*
 
-Sirkuit pendorong *Overdrive* Malakor meledak hancur berhamburan dalam api kebiruan! Suhu panas ekstrem memicu kejut *overheating* masif yang memadamkan reaktor zirah raksasa Malakor, memaksa Malakor melepaskan pengunci kokpitnya dan retreat mundur kocar-kacir bersama sisa pasukannya di tengah kepulan uap pekat!
+Sirkuit pendorong *Overdrive* Malakor meledak hancur berhamburan dalam api kebiruan! Suhu panas ekstrem memicu kejut *overheating* masif yang memadamkan reaktor zirah raksasa Malakor, memaksa Malakor melepaskan pengunci kokpitnya dan mundur kocar-kacir bersama sisa pasukannya di tengah kepulan uap pekat!
 
-"Mundur! Retreat ke benteng permukaan!" raung Malakor seraya ditarik keluar oleh prajuritnya.
+"Mundur! Ke benteng permukaan!" raung Malakor seraya ditarik keluar oleh prajuritnya.
 
 Suasana bengkel yang luluh lantak mendadak menjadi hening. Air mata mengalir deras di pipi Maya saat ia berlutut di samping Master Alistair.
 

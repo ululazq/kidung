@@ -69,7 +69,7 @@ Elian menatap pendaran keemasan redup di pergelangan tangannya. Lima tahun lalu,
 
 Penerimaan penuh atas masa lalu adiknya dan dukungan warga telah mengubah *Aegis Aether* dari beban terkutuk menjadi pendorong kebaikan. Ia tidak lagi bertarung sendirian, melainkan berdiri bersama keluarga dan barisan perlawanan warga Bawah-Batavia.
 
-Ibu Elian, yang kini telah pulih dan tinggal di tempat kediaman baru yang aman dekat Gang Kuningan, berjalan menghampiri Elian seraya membawa semangkuk sup hangat. Matanya berbinar dengan rasa bangga saat memeluk putra sulungnya.
+Ibu Elian, yang kini tinggal di tempat kediaman baru yang aman dekat Gang Kuningan, berjalan menghampiri Elian seraya membawa semangkuk sup hangat. Matanya berbinar dengan rasa bangga saat memeluk putra sulungnya.
 
 "Ibu bangga padamu, Elian," bisik ibunya lembut seraya mengusap bahu mantel Elian. "Kamu tidak pernah menyerah pada penderitaanmu, dan sekarang kamu menjadi pelindung bagi begitu banyak orang. Master Alistair memilih orang yang sangat tepat untuk meneruskan perjuangan ini."
 

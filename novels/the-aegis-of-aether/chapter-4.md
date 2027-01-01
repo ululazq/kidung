@@ -23,7 +23,7 @@ Master Alistair menganggukkan kepalanya dengan raut wajah bangga. Pria tua itu m
 
 *KLIK-HUMMMMM!*
 
-Seketika itu juga, cincin meterai perunggu bergetar lembut, menyiarkan gelombang frekuensi rendah yang menyatu harmonis dengan sirkuit *Aegis Aether* di lengan kiri Elian. Pendaran keemasan di pergelangan tangannya menyala berkilau, mengunci modul *Aether Harmonizer* secara sempurna! Dengung tajam di telinganya hilang total, berganti nada getaran yang tenang dan menyejukkan.
+Seketika itu juga, cincin meterai perunggu bergetar lembut, menyiarkan gelombang frekuensi rendah yang menyatu harmonis dengan sirkuit *Aegis Aether* di lengan kiri Elian. Pendaran keemasan di pergelangan tangannya menyala berkilau, mengunci modul *Aether Harmonizer* secara sempurna! Dengung tajam di telinganya mereda jauh, berganti nada getaran yang tenang dan menyejukkan.
 
 ---
 

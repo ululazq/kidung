@@ -5,7 +5,7 @@ chapter: 11
 
 Kegelapan malam yang dingin dan lembap merayap menembus celah-celah palka saluran uap basemen dua Benteng Utama Malakor di permukaan pelabuhan Sunda Kelapa Neo-Batavia. Dinding-dinding beton raksasa berlapis pelat tembaga kedap sinyal menahan getaran lautan dan gema derum kompresor uap raksasa dari reaktor utama benteng. Bau oli mesin sintetis, terpentin, dan asap belerang menyengat udara lembap Bawah-Batavia. Tetesan air laut yang asin jatuh perlahan di sepanjang pipa-pipa sirkuit perunggu, memancarkan pendaran keemasan redup dari lampu gantung tembaga yang bergantung di dinding palka.
 
-Elian Vance dan Maya Kirana merayap di lorong perancah besi di atas saluran limbah basemen dua. Elian mengenakan mantel mekanik kulitnya yang bernoda oli, memegangi kunci pas perunggu dan pistol suar pneumatiknya dengan jemari yang kokoh. Lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* memancarkan denyut keemasan yang tenang dan stabil, sementara di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar hangat, menyiarkan nada penyeimbang ke seluruh persendian fisiknya. Di saku dalam mantelnya, *Modul Aether Pulse Utama* warisan Master Alistair memberikan pendaran energi yang hangat dan meyakinkan. Suasana basemen dua sangat sepi, diwarnai bunyi desisan uap dan bau oli sintetis yang menusuk hidung.
+Elian Vance dan Maya Kirana merayap di lorong perancah besi di atas saluran limbah basemen dua. Elian mengenakan mantel mekanik kulitnya yang bernoda oli, memegangi kunci pas perunggu dan pistol suar pneumatiknya dengan jemari yang kokoh. Lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* memancarkan denyut keemasan yang tenang dan stabil, sementara di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar hangat, menyiarkan nada penyeimbang ke seluruh persendian fisiknya. Di pergelangan kirinya, *Modul Aether Pulse Utama* warisan Master Alistair memberikan pendaran energi yang hangat dan meyakinkan. Suasana basemen dua sangat sepi, diwarnai bunyi desisan uap dan bau oli sintetis yang menusuk hidung.
 
 Di sampingnya, Maya Kirana mengamati konsol pintu gerbang basemen dua menggunakan kacamata pemindai gogelnya. Maya mengeluarkan modul cetakan kunci sirkuit utama *Heavy-Godframe Prime* yang berhasil mereka ambil dari brankas Laboratorium Benteng Kuno Sektor 3 kemarin subuh.
 
@@ -47,7 +47,7 @@ Lempengan perisai hampa keemasan melengkung membentang presisi di udara, menahan
 
 Komandan komando Syndicate terbelalak kaget dari balik helm zirahnya. "Perisai hampa itu... tidak hancur menahan gempuran sepuluh meriam kinetik?!"
 
-Elian melangkah maju menembus asap ledakan, mencabut *Modul Aether Pulse Utama* dari saku mantelnya dan menancapkannya langsung ke palka lantai besi basemen dua!
+Elian melangkah maju menembus asap ledakan dan menghantamkan pergelangan kirinya—tempat *Modul Aether Pulse Utama* terpasang—langsung ke palka lantai besi basemen dua!
 
 "Aether Pulse Resonansi Utama!" raung Elian!
 

@@ -49,7 +49,7 @@ Tiba-tiba, alat pemindai sinyal gelombang radio di sudut meja kerja Master Alist
 
 `[PERINGATAN: DETEKSI GELOMBANG ELEKTROMAGNETIK DI SEKTOR GANG KUNINGAN]`
 
-`[JARAK SUMBER SINYAL SYNICATE: LIMA RATUS METER]`
+`[JARAK SUMBER SINYAL SYNDICATE: LIMA RATUS METER]`
 
 "Master!" seru Maya seraya menatap layar pemindai dengan kaget. "Sensor gelombang elektromagnetik Syndicate mendeteksi pancaran sirkuit di sekitar Pintu Air Tiga! Pasukan patroli zirah ringan Syndicate mulai menyisir lorong-lorong Gang Kuningan! Mereka membawa pemindai frekuensi Kuno buatan Lupa Corp!"
 

@@ -65,7 +65,7 @@ Di tengah kepulan uap dan kepanikan prajurit Syndicate yang membatuk-batuk, Elia
 
 *BRZZZZZZZZZZZZZT-FLASH!*
 
-Gelombang kejutan medan listrik berwarna keemasan terang membual melingkar menyapu radius lima belas meter! Gelombang *Aether Pulse* meretas dan melumpuhkan seluruh sirkuit elektronik zirah ringan prajurit Syndicate, memicu hubungan pendek yang menjatuhkan mereka tersungkur ke atas lantai jembatan!
+Gelombang kejutan medan listrik berwarna keemasan terang membual melingkar menyapu radius sepuluh meter! Gelombang *Aether Pulse* meretas dan melumpuhkan seluruh sirkuit elektronik zirah ringan prajurit Syndicate, memicu hubungan pendek yang menjatuhkan mereka tersungkur ke atas lantai jembatan!
 
 Kapten Varian yang terdesak di balik zirah beratnya yang padam terbelalak kaget dari balik topeng besi, menatap Elian yang berdiri kokoh di depannya tanpa cedera sedikit pun.
 
@@ -85,7 +85,7 @@ Para warga kanal dan teknisi galangan yang tadinya bersembunyi perlahan-lahan ke
 
 Elian tersenyum tulus, menganggukkan kepalanya pelan. "Kami adalah Penempa Sangha, Pak. Selama kami berdiri di sini, Bawah-Batavia tidak akan dibiarkan hancur oleh siapa pun."
 
-Maya mengoperasikan radio pemancar terenkripsi di sabuknya, menghubungkan saluran komunikasi langsung ke markas rahasia Master Alistair di Gang Kuningan.
+Maya mengoperasikan radio pemancar terenkripsi di sabuknya, menghubungkan saluran komunikasi langsung ke markas rahasia Master Alistair di Sektor 5.
 
 "Master Alistair," panggil Maya melalui radio. "Sektor Tiga aman. Konvoi Varian dilumpuhkan total dan reaktor energi warga bekerja stabil kembali."
 
@@ -103,11 +103,11 @@ Elian mengamati *Cincin Meterai Sangha* di tangannya yang bersinar redup dan ten
 
 Maya tersenyum, menganggukkan kepalanya setuju. "Besok pagi kita pelajari peta laboratorium Kuno itu bersama Master Alistair di ruang tempa."
 
-Dengan langkah yang mantap dan hati yang penuh keberanian, Elian dan Maya melangkah menembus pintu rahasia Gang Kuningan. Barisan perlawanan Penempa Sangha kini berdiri kokoh, siap menghadapi gelombang pertarungan berikutnya demi mempertahankan kebebasan Bawah-Batavia.
+Dengan langkah yang mantap dan hati yang penuh keberanian, Elian dan Maya melangkah menembus pintu rahasia markas Sektor 5. Barisan perlawanan Penempa Sangha kini berdiri kokoh, siap menghadapi gelombang pertarungan berikutnya demi mempertahankan kebebasan Bawah-Batavia.
 
 ---
 
-Di ruang tempa bawah tanah Gang Kuningan, Master Alistair telah menyambut kedatangan mereka dengan dua mangkuk sup daging hangat dan teko teh melati yang berasap lembut. Perapian tempa kuno menyala terang, menerangi perunggu-perunggu ukiran di sekeliling dinding.
+Di markas rahasia Sektor 5, Master Alistair telah menyambut kedatangan mereka dengan dua mangkuk sup daging hangat dan teko teh melati yang berasap lembut. Perapian tempa kuno menyala terang, menerangi perunggu-perunggu ukiran di sekeliling dinding.
 
 "Duduklah, anak-anakku," kata Master Alistair seraya mendorong bangku kayu. "Pengadangan kalian di Pintu Air Lima telah menyebarkan kabar keberanian Penempa Sangha ke seluruh Sektor Tiga dan Empat. Warga kanal mulai percaya bahwa Syndicate bukanlah penguasa yang tak tertandingi."
 
@@ -117,5 +117,5 @@ Elian meminum sup hangat itu, merasakan kekuatan fisiknya kembali pulih. Pendara
 
 Master Alistair tersenyum bangga, menepuk bahu Elian. "Besok pagi, kita mulai latihan teknik pemukulan *Aether Pulse* tingkat lanjut."
 
-Di dalam bengkel bawah tanah yang hangat di Gang Kuningan, malam panjang itu berakhir dengan semangat perjuangan baru yang menyala abadi di dada para penjaga kota perunggu Bawah-Batavia.
+Di dalam markas bawah tanah yang hangat di Sektor 5, malam panjang itu berakhir dengan semangat perjuangan baru yang menyala abadi di dada para penjaga kota perunggu Bawah-Batavia.
 ---

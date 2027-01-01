@@ -11,7 +11,7 @@ Maya Kirana memasang kacamata pemindainya, menggeser jari-jarinya di atas layar 
 
 "Analisis dekripsi cetakan kunci sirkuit ini sudah selesai, Elian," kata Maya dengan suara jernih dan serius. "Zirah *Heavy-Godframe Prime* buatan Lupa Corp ini dirancang dengan perisai insulasi hampa tiga lapis. Malakor telah mengintegrasikan reaktor curian dari Sektor Tiga ke dalam inti dada zirah raksasa ini untuk menyuplai energi tempur seratus ribu megawatt."
 
-Elian menyandarkan badannya di tepi meja tempa, mengamati proyeksi biru keemasan zirah tersebut. Lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* memancarkan denyut keemasan yang tenang. Di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar lembut, menyelaraskan aliran energi relik dengan detak jantungnya. Di saku mantelnya, rasa hangat dari *Modul Aether Pulse Utama* warisan Master Alistair memberi Elian dorongan ketenangan yang murni.
+Elian menyandarkan badannya di tepi meja tempa, mengamati proyeksi biru keemasan zirah tersebut. Lengan kirinya yang terbungkus sarung perunggu *Aegis Aether* memancarkan denyut keemasan yang tenang. Di jari manis tangan kanannya, *Cincin Meterai Sangha* bergetar lembut, menyelaraskan aliran energi relik dengan detak jantungnya. Di pergelangan kirinya, rasa hangat dari *Modul Aether Pulse Utama* warisan Master Alistair memberi Elian dorongan ketenangan yang murni.
 
 "Setiap zirah tempa sekuat apa pun pasti memiliki titik lemah mekanis, Maya," kata Elian pelan seraya menunjuk bagian bahu belakang proyeksi zirah. "Bahkan kompresor tiga ratus psi di Pintu Air Lima punya katup pembuangan darurat. Di mana titik lemah sirkuit *Heavy-Godframe Prime* ini?"
 
@@ -53,7 +53,7 @@ Para pekerja galangan bersorak gembira, mengencangkan pegangan kunci pas mereka 
 
 ---
 
-Elian berdiri tegak di depan landasan tempa, memungut pistol suar pneumatik dan memasang *Modul Aether Pulse Utama* ke dalam klem khusus di pergelangan tangan kirinya.
+Elian berdiri tegak di depan landasan tempa, memungut pistol suar pneumatik dan mengunci *Modul Aether Pulse Utama* yang sudah terpasang di pergelangan tangan kirinya.
 
 *KLIK-HUMMMMM!*
 

@@ -27,7 +27,7 @@ Dinding lambung kapal kargo baja itu pecah terbelah dua! Dari dalam palka kapal,
 
 Di belakang Malakor, delapan prajurit zirah *Heavy-Godframe* mengepung pelataran dermaga, menutup seluruh rute pelarian warga!
 
-"Elian Vance!" tawa parau Malakor bergema parau menembus pengeras suara armor-nya. "Kuerit pahlawan Bawah-Batavia! Kamu telah meretas basemenku di permukaan, tapi di dermaga busuk ini, perjalananmu dan teman-temanmu berakhir!"
+"Elian Vance!" tawa parau Malakor bergema parau menembus pengeras suara armor-nya. "Pahlawan Bawah-Batavia! Kamu telah meretas basemenku di permukaan, tapi di dermaga busuk ini, perjalananmu dan teman-temanmu berakhir!"
 
 "Malakor!" raung Elian seraya melangkah maju ke garis depan pelataran dermaga!
 
@@ -69,7 +69,7 @@ Pak Broto dan beberapa pekerja galangan berlari menghampiri Elian, memegangi bah
 
 "Elian..." bisik Pak Broto dengan suara serak penuh keprihatinan. "Malakor menggunakan Maya sebagai umpan untuk memancingmu ke dalam jebakan utama di Benteng Neo-Batavia. Pria iblis itu ingin merebut relik perisai dari lenganmu."
 
-Elian menatap cincin meterai perunggu Penempa Sangha di jari manis tangan kanannya dan *Modul Aether Pulse Utama* di saku mantelnya. Bayangan duka atas kematian adiknya lima tahun lalu dan gugurnya Master Alistair di Gang Kuningan seolah berkelebat kembali di depan matanya. Selama ini, ia selalu percaya bahwa ia harus menanggung semua beban sendirian untuk melindungi orang-orang di sekitarnya. Namun penculikan Maya menyadarkannya pada kebenaran sejati: perisai sejati bukan sekadar menahan pukulan musuh secara pasif, melainkan keberanian untuk bertindak dan mempercayai ikatan persaudaraan yang telah terbentuk di Bawah-Batavia.
+Elian menatap cincin meterai perunggu Penempa Sangha di jari manis tangan kanannya dan *Modul Aether Pulse Utama* di pergelangan kirinya. Bayangan duka atas kematian adiknya lima tahun lalu dan gugurnya Master Alistair di Gang Kuningan seolah berkelebat kembali di depan matanya. Selama ini, ia selalu percaya bahwa ia harus menanggung semua beban sendirian untuk melindungi orang-orang di sekitarnya. Namun penculikan Maya menyadarkannya pada kebenaran sejati: perisai sejati bukan sekadar menahan pukulan musuh secara pasif, melainkan keberanian untuk bertindak dan mempercayai ikatan persaudaraan yang telah terbentuk di Bawah-Batavia.
 
 Elian berdiri perlahan, menyapu darah tipis di bibirnya. Pandangan matanya yang tadinya redup oleh duka kini menyala dengan keberanian murni yang dingin dan tak tergoyahkan.
 
@@ -89,7 +89,7 @@ Elian mengamati peta perairan benteng dengan ketelitian tinggi. "Terima kasih, P
 
 "Kami melakukan ini karena kamu telah menjadi pelindung bagi rumah-rumah kami, Elian," jawab Pak Broto tulus. "Sejak Master Alistair gugur, kamu adalah harapan terakhir Penempa Sangha bagi seluruh Bawah-Batavia. Kami percaya padamu sepenuhnya."
 
-Elian berdiri tegak, meresapi kehangatan *Cincin Meterai Sangha* dan *Modul Aether Pulse Utama* di dadanya. Rasa takut dan keraguan yang dulu mengurung jiwanya telah sirna. Ia tahu bahwa pertarungan malam ini di Benteng Utama Neo-Batavia akan menentukan nasib Maya dan seluruh rakyat Bawah-Batavia.
+Elian berdiri tegak, meresapi kehangatan *Cincin Meterai Sangha* dan *Modul Aether Pulse Utama* di pergelangan kirinya. Rasa takut dan keraguan yang dulu mengurung jiwanya telah sirna. Ia tahu bahwa pertarungan malam ini di Benteng Utama Neo-Batavia akan menentukan nasib Maya dan seluruh rakyat Bawah-Batavia.
 
 Dengan raungan mesin uap kapal kargo yang mulai memanas di dermaga, Elian dan para pekerja galangan bersiap membelah malam basah pelabuhan Sunda Kelapa, menyongsong penyerbuan klimaks yang akan mengukir takdir abadi kota perunggu mereka.
 
