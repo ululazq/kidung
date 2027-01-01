@@ -5,23 +5,21 @@ chapter: 14
 
 Mereka menulis ulang segel itu pada malam yang tidak bisa diukur dengan lilin.
 
-Tidak ada ritual yang diajarkan siapa pun. Tidak ada buku yang berisi langkah-langkahnya. Yang ada hanyalah pintu itu, tiga orang, dan satu kunci — dan pengetahuan yang lebih tua dari nama-nama, yang diturunkan melalui catatan, warisan lisan, dan darah: bahwa segel yang ditulis oleh tiga tangan dan satu kunci hanya bisa ditulis ulang dengan cara yang sama.
+Tidak ada ritual yang diajarkan siapa pun. Tidak ada buku yang berisi langkah-langkahnya. Yang ada hanyalah pintu itu, tiga tangan, satu kunci, dan Ossian yang menonton dari bayangan — dan pengetahuan yang lebih tua dari nama-nama, yang diturunkan melalui catatan, warisan lisan, dan darah: bahwa segel yang ditulis oleh tiga tangan dan satu kunci hanya bisa ditulis ulang dengan cara yang sama.
 
-Sorin berdiri di depan pintu itu, dan untuk sesaat ia hanya menatapnya — pintu yang telah ia perkuat, yang telah ia kunci, yang telah ia tinggalkan dan kembali lagi. Ia mengenal setiap garisnya sekarang: garis-garis yang ditulis oleh tiga tangan yang telah lama pergi, garis-garis yang menyala samar di permukaan obsidian, garis-garis yang telah menahan sesuatu di baliknya sejak sebelum nama-nama lahir. Dan ia mengenal tepi yang mengurai — kebocoran yang telah ia perkuat, yang telah ia saksikan tumbuh, yang kini menunggu untuk ditulis ulang.
-
-"Garis yang berdarah," katanya, menoleh ke Seren. "Itu garis Bloodline — darah yang diwariskan, yang tidak pernah bisa dipilih. Mulai dari sana."
+Sorin berdiri di depan pintu itu, dan untuk sesaat ia hanya menatapnya — pintu yang telah ia perkuat, yang telah ia kunci, yang telah ia tinggalkan dan kembali lagi. Ia mengenal setiap garisnya sekarang: garis-garis yang ditulis oleh tiga tangan yang telah lama pergi, garis-garis yang menyala samar di permukaan obsidian, garis-garis yang telah menahan sesuatu di baliknya sejak sebelum nama-nama lahir. Dan ia mengenal tepi yang mengurai — kebocoran yang telah ia perkuat, yang telah ia saksikan tumbuh, yang kini harus ditulis ulang.
 
 Sorin berdiri di depan pintu itu, the Compass menyala di telapaknya, batu the First Reach di tangannya. Di belakangnya, Tove, Seren, dan the Silence Keeper berdiri dalam setengah lingkaran — tiga lapis, tiga discipline, tiga cara yang berbeda untuk memegang dunia.
 
 "Garis yang berdarah," kata Sorin, menoleh ke Seren. "Itu garis Bloodline — darah yang diwariskan, yang tidak pernah bisa dipilih. Mulai dari sana."
 
-Seren melangkah maju. Di tangannya, Clanmark ranting abu menyala — penuh, terang, hidup — dan ia mengulurkan tangan ke permukaan pintu itu. Tidak ada yang mengajarinya apa yang harus dilakukan; ia hanya tahu, dengan cara yang sama seperti ia tahu cara bernapas. Jari-jarinya menyentuh batu yang mengurai, dan garis-garis mulai mengalir dari ujung jarinya — garis yang berdarah, merah tua-amber, yang merambat di permukaan pintu seperti akar yang mencari tanah. Ia menulis dengan darahnya sendiri — bukan darah yang tumpah, tapi darah yang diwariskan, yang telah mengalir di trahnya sejak sebelum trahnya punya nama.
+Seren melangkah maju. Di lengannya, Clanmark ranting abu menyala — penuh, terang, hidup — dan gelang pusaka Ashvale di pergelangannya bergetar samar; bukan gelang itu yang menulis, melainkan darahnya sendiri. Ia mengulurkan tangan ke permukaan pintu itu. Tidak ada yang mengajarinya apa yang harus dilakukan; ia hanya tahu, dengan cara yang sama seperti ia tahu cara bernapas. Jari-jarinya menyentuh batu yang mengurai, dan garis-garis mulai mengalir dari ujung jarinya — garis yang berdarah, merah tua-amber, yang merambat di permukaan pintu seperti akar yang mencari tanah. Ia menulis dengan darahnya sendiri — bukan darah yang tumpah, tapi darah yang diwariskan, yang telah mengalir di trahnya sejak sebelum trahnya punya nama.
 
 Tove melangkah maju berikutnya. "Garis yang ditenun," katanya, membuka jaring badai di lengannya. "Simpul yang tidak pernah lepas."
 
-Ia tidak menulis seperti Seren. Ia mengikat. Benang-benang jaring badai itu meleleh dari lengannya, menyala, dan mulai menenun diri mereka sendiri di permukaan pintu — simpul demi simpul, jaring yang menangkap kebocoran, yang menahannya, yang tidak pernah lepas. Tangan Tove bergerak seperti tangan yang telah tiga tahun di tali-temali dan bertahun-tahun di loteng layar: cepat, tenang, tanpa ragu. Setiap simpul yang ia ikat adalah garis; setiap garis adalah janji bahwa kebocoran itu akan ditahan.
+Ia tidak menulis seperti Seren. Ia mengikat. Benang-benang jaring badai itu meleleh dari lengannya, menyala, dan mulai menenun diri mereka sendiri di permukaan pintu — simpul demi simpul, jaring yang menangkap kebocoran, yang menahannya, yang tidak pernah lepas. Tangan Tove bergerak seperti tangan yang sejak kecil hidup di tali-temali dan loteng layar: cepat, tenang, tanpa ragu. Setiap simpul yang ia ikat adalah garis; setiap garis adalah janji bahwa kebocoran itu akan ditahan.
 
-the Silence Keeper melangkah maju terakhir. Ia tidak mengeluarkan apa pun — tidak ada jaring, tidak ada api. Ia hanya mengulurkan tangannya, dan di papan batunya, jari yang mencelupkan air mulai menulis — garis yang berjanji, Vowmark, yang mengalir dari ujung jarinya ke permukaan pintu seperti air yang mengikuti jalurnya sendiri. Ia menulis tanpa suara, seperti ia telah menulis sepanjang hidupnya, dan setiap garis yang ia tulis adalah kaul — kaul yang tidak pernah diucapkan, yang hanya bisa ditulis, yang dipegang selama bertahun-tahun tanpa pernah diingkari.
+the Silence Keeper melangkah maju terakhir. Ia tidak mengeluarkan apa pun — tidak ada jaring, tidak ada api. Ia hanya mengulurkan tangannya dan menyentuhkan jarinya langsung ke permukaan pintu, menulis garis kaulnya di abu tipis yang menempel di obsidian — garis yang berjanji, Vowmark, yang mengalir dari ujung jarinya mengikuti jalurnya sendiri. Ia menulis tanpa suara, seperti ia telah menulis sepanjang hidupnya, dan setiap garis yang ia tulis adalah kaul — kaul yang tidak pernah diucapkan, yang hanya bisa ditulis, yang dipegang selama bertahun-tahun tanpa pernah diingkari.
 
 Tiga garis. Tiga tangan. Dan di tengah semuanya, Sorin — kunci itu.
 
@@ -33,9 +31,9 @@ Untuk sesaat, ia menatap batu itu — batu yang telah ia bawa sepanjang perjalan
 
 Ia menekan batu itu ke permukaan pintu — dan batu itu meleleh. Tidak hancur, tidak pecah: meleleh, seperti sesuatu yang akhirnya pulang. Garis Mark pertama itu mengalir dari batu ke pintu, menyatu dengan garis-garis yang ditulis Seren, Tove, dan the Silence Keeper — dan untuk sesaat, pintu itu bersinar: tiga garis, satu titik, satu kunci, utuh.
 
-Lalu the Stillness bangun.
+Lalu tekanan the Stillness menguat.
 
-Sorin merasakannya lebih dulu — bukan dengan telinga, bukan dengan mata, tapi dengan tiga garis di dadanya yang berdenyut. Sesuatu di balik pintu itu bergeser. Sesuatu yang tidak pernah bergerak, yang hanya mengurai, yang telah menunggu — tidak, bukan menunggu; yang hanya ada, yang tidak peduli, yang tidak bisa peduli — bergeser, karena untuk pertama kalinya sejak the Sundering, pintu yang menahannya sedang terbuka untuk ditulis ulang.
+Sorin merasakannya lebih dulu — bukan dengan telinga, bukan dengan mata, tapi dengan the Sealmark di dadanya yang berdenyut. Di balik pintu itu tidak ada kehendak yang bangun; hanya keheningan yang mengurai, yang tidak peduli dan tidak bisa peduli, menekan lebih keras karena untuk pertama kalinya sejak the Sundering, pintu yang menahannya sedang ditulis ulang dan tepinya terbuka.
 
 "Jangan berhenti," kata Sorin. "Tulis. Tulis sampai selesai."
 
@@ -45,9 +43,11 @@ Tove mengikat lebih cepat. Seren menulis lebih dalam. the Silence Keeper menulis
 
 "Tahan," kata Sorin. "Tahan — kita hampir selesai."
 
-Ia merasakannya di dadanya — the Sealmark, yang telah padam sejak ia memperkuat segel, yang kini berdenyut pelan, seperti jantung yang baru saja bangun. Ia telah tahu bahwa ini akan terjadi: bahwa untuk menulis ulang segel, kunci harus dibuka — dan bahwa membuka kunci berarti mempertaruhkan apa yang dijaga. Tapi ia tidak punya pilihan. Tiga tangan telah menulis; sekarang kunci harus mengunci.
+Ia merasakannya di dadanya — the Sealmark, yang sejak ia memperkuat segel hanya berdenyut redup seperti tertidur, kini menyala penuh, seperti jantung yang baru saja bangun. Ia telah tahu bahwa ini akan terjadi: bahwa untuk menulis ulang segel, kunci harus dibuka — dan bahwa membuka kunci berarti mempertaruhkan apa yang dijaga. Tapi ia tidak punya pilihan. Tiga tangan telah menulis; sekarang kunci harus mengunci.
 
 "Tiga garis," bisiknya, mengulang kata-kata yang telah ia baca di catatan-catatan the Choir, di prasasti-prasasti the Long Stair, di ingatan yang lebih tua dari namanya sendiri. "Tiga jalur, satu kunci. Garis yang berdarah, garis yang berjanji, garis yang ditenun — dan di tengahnya, kunci yang mengunci."
+
+Sorin menempelkan telapaknya ke titik pertemuan tiga garis itu. the Sealmark menyala di dadanya — tiga garis yang menyatu ke satu titik, garis horizontal di bawahnya — dan garis yang sama mengalir dari dadanya ke permukaan pintu, mengunci ketiga garis tangan pada tempatnya. Ia merasakan kunci itu mulai terpakai, seperti lilin yang akhirnya dinyalakan untuk dibakar habis. Tapi tekanan dari balik pintu masih lebih cepat daripada tulisan mereka; garis-garis itu tetap terurai di tepinya.
 
 Lalu Ossian melangkah maju.
 

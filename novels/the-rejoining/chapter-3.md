@@ -7,9 +7,9 @@ Seren menemukannya di jendela, menatap Bloodpillar, dan untuk sesaat ia tidak be
 
 "Malam pertama kau di kota ini," kata Seren, "kau berdiri di jendela seperti ini. Di kamar yang sama, atau kamar yang hampir sama. Kau menatap poros itu, dan aku melihatmu dari lorong, dan aku bertanya-tanya: anak apa yang menatap poros tengah dunia seolah-olah ia sedang membaca surat?"
 
-"Aku tidak tahu bahwa ia akan menjadi bagian dari hidupku," kata Sorin. "Aku tidak tahu bahwa aku akan menghabiskan tiga buku mencoba menutup apa yang ada di bawahnya."
+"Aku tidak tahu bahwa ia akan menjadi bagian dari hidupku," kata Sorin. "Aku tidak tahu bahwa aku akan menghabiskan perjalanan sejauh ini mencoba menutup apa yang ada di bawahnya."
 
-"Kau tidak menghabiskan tiga buku," kata Seren. "Kau menghabiskan tiga buku mencari tahu apa yang harus ditutup. Itu hal yang berbeda."
+"Kau tidak menghabiskan perjalanan itu untuk menutupnya," kata Seren. "Kau menghabiskannya mencari tahu apa yang harus ditutup. Itu hal yang berbeda."
 
 "Ravin tidak akan berhenti," kata Seren akhirnya. "Ia tidak percaya padamu. Ia tidak percaya pada pintu. Ia percaya pada satu hal: bahwa sesuatu yang tidak bisa dihancurkan adalah sesuatu yang harus dimiliki — atau dimusnahkan. Dan karena ia tidak bisa memiliki pintu itu, ia ingin memusnahkannya."
 
@@ -37,9 +37,7 @@ Untuk sesaat, Seren tidak berkata apa-apa. Lalu ia duduk di lantai batu, menyand
 
 Sorin menatap Bloodpillar. "Aku melihat pintu yang harus dijaga," katanya. "Bukan karena aku tidak ingin membukanya — bukan karena aku takut pada apa yang ada di baliknya. Tapi karena aku telah melihat apa yang terjadi ketika pintu yang dijaga dibuka oleh orang yang salah: dunia yang mengurai, lapis demi lapis, tanpa ada yang tahu. Aku lebih suka menjadi orang yang tidak pernah membuka pintu daripada menjadi orang yang membukanya dan tidak bisa menutupnya lagi."
 
-"Dan kau?"
-
-"Aku melihat pintu yang harus dijaga." Seren menatapnya. "Ketika kau berada di bawah, aku membaca catatan-catatan yang ditinggalkan Maren — catatan House Veyr yang sebenarnya, yang ia simpan selama dua ratus tahun. Penjaga tidak pernah membuka pintu. Mereka tidak pernah menggunakannya. Mereka hanya berdiri di depannya, generasi demi generasi, dan memastikan bahwa tidak ada yang perlu dibuka."
+"Dan aku," kata Seren, "melihat pintu yang sama." Ia menatapnya. "Ketika kau berada di bawah, aku membaca catatan-catatan yang ditinggalkan Maren — catatan House Veyr yang sebenarnya, yang ia simpan selama dua ratus tahun. Penjaga tidak pernah membuka pintu. Mereka tidak pernah menggunakannya. Mereka hanya berdiri di depannya, generasi demi generasi, dan memastikan bahwa tidak ada yang perlu dibuka."
 
 "Dan sekarang pintu itu bocor," kata Sorin. "Dan penjaga terakhir telah menggunakannya."
 
@@ -73,7 +71,7 @@ Seren tersenyum — senyum yang pertama kali ia lihat sejak mereka bertemu kemba
 
 Sorin mengangguk. "Dan aku menepatinya."
 
-Malam itu, ketika Seren pergi untuk mempersiapkan perjalanan, Sorin tetap di jendela, menatap Bloodpillar. Ia memikirkan Maren, yang menunggu di bawah pohon di perbatasan barat. Ia memikirkan Ravin, yang ingin menghancurkan pintu. Ia memikirkan Ossian, yang sedang mempersiapkan the Rejoining di dasar dunia. Dan ia memikirkan kata-kata yang telah ia bawa sejak Book 1, dari lelaki tua di Aerie yang memberinya batu: *Turunlah, Sorin Veyr. Turunlah ke bawah.*
+Malam itu, ketika Seren pergi untuk mempersiapkan perjalanan, Sorin tetap di jendela, menatap Bloodpillar. Ia memikirkan Maren, yang menunggu di bawah pohon di perbatasan barat. Ia memikirkan Ravin, yang ingin menghancurkan pintu. Ia memikirkan Ossian, yang sedang mempersiapkan the Rejoining di dasar dunia. Dan ia memikirkan kata-kata yang telah ia bawa sejak meninggalkan Skyreach, dari peziarah pucat di Aerie yang memberinya batu: *Turunlah, Sorin Veyr. Turunlah ke bawah.*
 
 Ia telah turun. Sekarang ia harus naik — dan membawa dunia bersamanya.
 
@@ -83,4 +81,4 @@ Ia tidak pernah tahu apa yang dimaksudnya. Sekarang — sekarang ia mulai menger
 
 Ia menyimpan batu itu di balik jubahnya, dekat dengan cincin segel yang sudah tidak lagi hangat, dan ia berbaring menatap langit-langit. Di luar, Bloodpillar berdiri diam — poros yang menghubungkan tiga dunia, yang bergetar semakin keras setiap malam, seperti jantung dunia yang mulai berlari.
 
-Ia tidak bisa tidur. Di atas, langit Heartland berputar pelan; di bawah, pintu itu menunggu; dan di antara keduanya, seorang anak kosong dari tali-temali sedang belajar bahwa ia tidak lagi kosong — dan bahwa ia tidak takut untuk diisi, dan bahwa nama yang telah ia sembunyikan sepanjang hidupnya akhirnya punya alasan untuk ditulis.
+Ia tidak bisa tidur. Di atas, langit Heartland berputar pelan; di bawah, segel itu bocor; dan di antara keduanya, seorang anak kosong dari tali-temali sedang belajar bahwa ia tidak lagi kosong — dan bahwa ia tidak takut untuk diisi, dan bahwa nama yang telah ia sembunyikan sepanjang hidupnya akhirnya punya alasan untuk ditulis.

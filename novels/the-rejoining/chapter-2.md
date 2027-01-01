@@ -29,7 +29,7 @@ Seren menatapnya lama. "Dan kalau mereka tidak percaya?"
 
 "Maka kita beri tahu mereka lagi," kata Sorin. "Sampai mereka percaya. Itulah satu hal yang kupelajari di bawah: kebenaran tidak menjadi kurang benar hanya karena orang tidak mau mendengarnya. Ia hanya menjadi lebih berat untuk dibawa oleh orang yang mengetahuinya."
 
-"Dan kau — kau membawanya sendirian selama tiga buku?"
+"Dan kau — kau membawanya sendirian selama perjalanan turun itu?"
 
 "Tidak sendirian," kata Sorin. "Ada yang membantuku membawanya. Tove. Idrith. Maren. the Silence Keeper. Orang-orang yang memilih untuk percaya, dan yang membayar harganya dengan cara mereka sendiri. Itulah sebabnya aku di sini, Seren: karena aku tidak ingin membawanya sendirian lagi. Aku ingin dunia ikut membawanya."
 

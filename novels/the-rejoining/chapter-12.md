@@ -5,13 +5,13 @@ chapter: 12
 
 The Long Stair tidak berubah — tangga yang diukir oleh tangan-tangan yang sudah lama mati, yang turun menembus batu seperti air yang mengalir ke bawah, dengan dinding-dinding yang menjulang di kedua sisinya. Tapi udara di sekitarnya berubah. Setiap anak tangga terasa lebih berat, setiap langkah membawa mereka lebih dalam ke dalam keheningan yang tidak pernah benar-benar sunyi — keheningan yang bernapas.
 
-Ini adalah kedua kalinya Sorin menuruni tangga ini — dan untuk pertama kalinya, ia tidak menuruni sendirian. Di belakangnya, Tove dan Seren berjalan dengan langkah yang berbeda: Tove dengan mata yang terus bergerak, membaca setiap dinding, setiap ceruk, setiap bayangan; Seren dengan tenang yang kaku, seperti orang yang sedang menahan sesuatu. the Silence Keeper berjalan di depan mereka, tanpa suara, menulis petunjuk di papan batunya ketika jalan bercabang — garis-garis yang samar, yang menunjukkan arah, yang tidak pernah salah.
+Ini adalah kedua kalinya Sorin menuruni tangga ini — dan untuk pertama kalinya, ia tidak menuruni sendirian. Di belakangnya, Tove dan Seren berjalan dengan langkah yang berbeda: Tove dengan mata yang terus bergerak, membaca setiap dinding, setiap ceruk, setiap bayangan; Seren dengan tenang yang kaku, seperti orang yang sedang menahan sesuatu. the Silence Keeper tidak bersama mereka; penjaga terdalam itu tetap di posnya di dasar tangga, dan keputusan untuk menjadi tangan ketiga belum ia berikan.
 
-"Ia tidak pernah berbicara," bisik Tove, ketika penjaga itu berjalan beberapa langkah di depan. "Selama bertahun-tahun. Aku tidak bisa membayangkan."
+"Ia tidak pernah berbicara?" bisik Tove. "Penjaga di dasar itu. Selama bertahun-tahun. Aku tidak bisa membayangkan."
 
 "Ia berbicara," kata Sorin. "Hanya tidak dengan suara. Ia berbicara dengan apa yang ia tulis, dan dengan apa yang ia jaga — dan keduanya adalah bahasa yang sama."
 
-Tove berjalan di samping Sorin, dan untuk sesaat ia tidak berkata apa-apa. Lalu ia berkata, pelan: "Aku bisa merasakannya. Di bawah. Seperti sesuatu yang sedang menunggu."
+Tove berjalan di samping Sorin, dan untuk sesaat ia tidak berkata apa-apa. Lalu ia berkata, pelan: "Aku bisa merasakannya. Di bawah. Seperti tekanan yang makin berat."
 
 "Itu bukan sesuatu," kata Sorin. "Itu pintu."
 
@@ -37,7 +37,7 @@ Sorin menatapnya. *Ujian keheningan?*
 
 Mereka turun dalam keheningan setelah itu — Sorin di depan, Tove dan Seren di belakang, berjalan menembus tangga yang tidak pernah berakhir, dengan lilin-lilin yang menyala sendiri-sendiri di dinding-dinding. Tidak ada yang berbicara. Tove mengikat simpul-simpul di jaringnya dengan jari-jari yang terbiasa bekerja dalam diam. Seren mengecek Clanmarknya dengan mata, tanpa suara. Dan Sorin berjalan, the Compass menyala di telapaknya, menunjuk ke bawah — ke arah pintu, ke arah akhir.
 
-Keheningan itu, pikir Sorin, bukan kekosongan. Ia adalah ruang — ruang yang bisa menampung lebih banyak daripada yang bisa ditampung kata-kata. Di keheningan ini, ia bisa mendengar hal-hal yang selama ini ia tenggelamkan: langkah Tove yang mulai lelah, napas Seren yang semakin berat, detak jantungnya sendiri yang berdebar pelan — dan, di suatu tempat yang sangat jauh, di dasar tangga ini, sesuatu yang telah lama menunggu. Bukan the Stillness. Sesuatu yang lain. Sesuatu yang telah ia kenal sejak lama, yang telah ia bawa dalam pikirannya sepanjang perjalanan naik ini.
+Keheningan itu, pikir Sorin, bukan kekosongan. Ia adalah ruang — ruang yang bisa menampung lebih banyak daripada yang bisa ditampung kata-kata. Di keheningan ini, ia bisa mendengar hal-hal yang selama ini ia tenggelamkan: langkah Tove yang mulai lelah, napas Seren yang semakin berat, detak jantungnya sendiri yang berdebar pelan — dan, di suatu tempat yang sangat jauh, di dasar tangga ini, getaran yang telah ia kenal sejak the Pillars mulai bergetar. Bukan the Stillness yang berkehendak — hanya resonansi segel yang bocor, dan seseorang yang telah lebih dulu tiba di sana.
 
 Ossian.
 
@@ -57,7 +57,7 @@ Ia berhenti di anak tangga terakhir, dan untuk sesaat ia tidak bisa bergerak. Di
 
 "Aku perkuat," kata Sorin. "Tapi aku tidak menulis ulang. Penguatan itu sementara — seperti mengikat simpul di atas retakan. Simpul itu menahan, tapi retakan itu tetap tumbuh di bawahnya."
 
-Tove berjalan mendekat, berdiri di depan pintu itu, dan untuk sesaat ia tidak berkata apa-apa. Lalu ia berkata, pelan: "Aku bisa merasakannya. Di dalam. Seperti sesuatu yang sedang mengingat — tidak, bukan mengingat. Seperti sesuatu yang sedang menunggu untuk dilupakan." Ia menatap Sorin. "Aku tidak pernah merasakan yang seperti ini di Skyreach. Di sini, aku bisa merasakan bahwa dunia ini — bahwa segala sesuatu yang tertulis — sedang mencoba untuk tidak terurai."
+Tove berjalan mendekat, berdiri di depan pintu itu, dan untuk sesaat ia tidak berkata apa-apa. Lalu ia berkata, pelan: "Aku bisa merasakannya. Di dalam. Bukan kehendak — tekanan. Seperti tulisan yang terus dihapus dari halaman yang tidak bisa melawan." Ia menatap Sorin. "Aku tidak pernah merasakan yang seperti ini di Skyreach. Di sini, aku bisa merasakan bahwa dunia ini — bahwa segala sesuatu yang tertulis — sedang mencoba untuk tidak terurai."
 
 "Itulah yang terjadi ketika ia bocor," kata Sorin. "Semua yang tertulis di dekatnya mulai kehilangan bentuk. Marks, nama, ingatan. Itulah mengapa the Choir mencatat segalanya, dan mengapa ordo-ordo ini bersumpah diam: untuk melawan kebocoran dengan cara yang tidak bisa diurai — dengan mengingat."
 
@@ -65,13 +65,13 @@ Tove berjalan maju, berdiri di depan pintu itu, dan untuk sesaat ia hanya menata
 
 "Ia tahu kita di sini," kata Tove pelan. "Pintu itu. Ia tahu."
 
-"Ia selalu tahu," kata Sorin. "Sejak aku pertama kali menyentuh ambang the Order, sejak Marks-marks di dinding-dinding bangun ketika kunci mendekat. Pintu ini ditulis untuk mengenali kuncinya — dan ia telah menunggu lama untuk ditulis ulang."
+"Ia beresonansi," kata Sorin. "Sejak aku pertama kali menyentuh ambang the Order, Marks di dinding-dinding menyala ketika kunci mendekat. Pintu ini ditulis untuk mengenali kuncinya — itu bukan kehendak, itu gema tulisan lama."
 
-"Tiga tangan," kata Sorin. "Dan satu kunci. Itu yang ia butuhkan."
+"Tiga tangan," kata Sorin. "Dan satu kunci. Itu yang dibutuhkan untuk menulisnya ulang."
 
 Di tepi gua, di bayangan yang tidak pernah disentuh cahaya, sebuah sosok berdiri — jubah abu-abu, wajah yang tidak bisa dibaca, dan papan batu di tangannya. the Silence Keeper. Ia telah menunggu — dan ketika Sorin menoleh, ia menulis di papan batunya, dengan jari yang mencelupkan air:
 
-*Kau membawa tiga tangan. Dan kau membawa kunci. Tapi kau tidak membawa apa yang dibawa orang-orang sebelum kau.*
+*Kau membawa dua tangan. Dan kau membawa kunci. Tapi kau tidak membawa apa yang dibawa orang-orang sebelum kau.*
 
 Sorin menatapnya. *Apa yang mereka bawa?*
 
@@ -85,7 +85,9 @@ the Silence Keeper menatapnya lama. Lalu ia menulis: *Tiga tangan. Satu kunci. D
 
 Sorin menulis: *Aku tahu. Dan aku siap membayarnya.*
 
-the Silence Keeper melangkah keluar dari bayangan, berdiri di depan the First Seal, dan untuk sesaat — hanya sesaat — ia menatap pintu yang telah ia jaga selama lebih lama dari yang bisa dihitung siapa pun. Lalu ia menulis di papan batunya:
+Di balik jubah Sorin, batu the First Reach terasa panas — beresonansi dengan pintunya, lebih kuat daripada kapan pun sejak ia membawanya naik.
+
+the Silence Keeper melangkah keluar dari bayangan, berdiri di depan the First Seal, dan untuk sesaat — hanya sesaat — ia menatap pintu yang telah ia jaga selama lebih lama dari yang bisa dihitung siapa pun. Lalu ia berlutut, dan di abu tipis di lantai gua ia menulis persetujuannya — satu garis kaul, tanpa suara: ia akan menjadi tangan ketiga. Sesudah itu ia menulis di papan batunya:
 
 *Garis yang berdarah. Garis yang berjanji. Garis yang ditenun. Tiga garis, satu kunci. Di sinilah semuanya bertemu.*
 

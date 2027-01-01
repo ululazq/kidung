@@ -3,11 +3,15 @@ title: "Bab 11: The Trembling"
 chapter: 11
 ---
 
+Penyeberangan the Seam di ruas bawah Deeppillar adalah yang terberat sejauh ini. Bagi Seren, itu penyeberangan ketiganya; bagi Tove, kedua — dan seperti diperingatkan, rasa sakitnya tidak berkurang karena pernah dialami, melainkan makin dalam: Clanmark Seren berkedip sampai hampir padam, simpul-simpul Tove terurai lebih cepat daripada yang bisa ia ikat kembali, dan Sorin menuntun keduanya langkah demi langkah sampai udara berat Underreach menyambut mereka di sisi lain.
+
+Penyeberangan the Seam di ruas bawah Deeppillar adalah yang terberat sejauh ini. Bagi Seren, itu penyeberangan ketiganya; bagi Tove, kedua — dan seperti diperingatkan, rasa sakitnya tidak berkurang karena pernah dialami, melainkan makin dalam: Clanmark Seren berkedip sampai hampir padam, simpul-simpul Tove terurai lebih cepat daripada yang bisa ia ikat kembali, dan Sorin menuntun keduanya langkah demi langkah sampai udara berat Underreach menyambut mereka di sisi lain.
+
 Underreach telah berubah — dan tidak menjadi lebih baik.
 
 Sorin tahu apa yang ia harapkan ketika ia menuruni Deeppillar untuk ketiga kalinya: gua-gua yang sama, udara yang sama, kota-kota yang sama yang mengukur waktu dengan lilin. Yang ia temukan adalah dunia yang sedang sakit. Glow-grove di tepi jalan layu lebih cepat dari yang ia ingat — pohon-pohon yang minggu lalu masih menyala samar, kini kering seperti tulang. Lilin-lilin di kota-kota perlintasan menyala lebih redup, seperti sedang kehabisan napas. Dan di mana-mana, di dinding-dinding batu, ada garis-garis: Mark yang mengurai, yang kembali menjadi tidak tertulis, yang ditinggalkan oleh orang-orang yang telah lewat dan kehilangan sebagian dari diri mereka di sini.
 
-Tove dan Seren berjalan di belakangnya, dan ia bisa merasakan bahwa mereka melihat apa yang ia lihat — dan bahwa mereka mengerti, untuk pertama kalinya, mengapa ia telah menghabiskan tiga buku mencoba menyelamatkan dunia yang tidak bisa mereka lihat. Di Skyreach, kebocoran itu adalah kabar; di Heartland, ia adalah desas-desus; di sini, ia adalah kenyataan yang bisa mereka sentuh: dinding yang mengurai, glow-grove yang mati, lilin-lilin yang kehabisan napas. Dunia yang sedang mati, dalam bentuknya yang paling nyata.
+Tove dan Seren berjalan di belakangnya, dan ia bisa merasakan bahwa mereka melihat apa yang ia lihat — dan bahwa mereka mengerti, untuk pertama kalinya, mengapa ia telah menghabiskan perjalanan turunnya mencoba menyelamatkan dunia yang tidak bisa mereka lihat. Di Skyreach, kebocoran itu adalah kabar; di Heartland, ia adalah desas-desus; di sini, ia adalah kenyataan yang bisa mereka sentuh: dinding yang mengurai, glow-grove yang mati, lilin-lilin yang kehabisan napas. Dunia yang sedang mati, dalam bentuknya yang paling nyata.
 
 "Ini yang kau lihat," kata Seren pelan, ketika mereka melewati sebatang pohon yang batangnya penuh garis-garis putus. "Setiap hari. Selama berminggu-minggu."
 
@@ -23,7 +27,7 @@ Sorin berhenti di depan salah satunya, membaca nama-nama itu, dan untuk sesaat i
 
 "Sekarang mereka tahu," kata Sorin. "Dan mereka mengirim kita."
 
-Di kepala Deeppillar, di kota api yang tidak pernah padam, Fane of Embers menyambut mereka dengan api yang lebih redup dari yang ia tinggalkan. Sorin berjalan melewati pasar-pasar yang sepi, melewati kuil-kuil yang penuh orang berdoa, dan ia menemukan Keeper Verra di kuil itu — di depan lubang api yang tidak pernah padam, yang kini berkedip seperti lilin yang kehabisan minyak.
+Di kaki Deeppillar, di kota api yang tidak pernah padam, Fane of Embers menyambut mereka dengan api yang lebih redup dari yang ia tinggalkan. Sorin berjalan melewati pasar-pasar yang sepi, melewati kuil-kuil yang penuh orang berdoa, dan ia menemukan Keeper Verra di kuil itu — di depan lubang api yang tidak pernah padam, yang kini berkedip seperti lilin yang kehabisan minyak.
 
 "Kau kembali," kata Verra, tanpa menoleh. "Dengan dua tangan di sampingmu."
 
@@ -45,7 +49,7 @@ Sorin menatapnya. "the Silence Keeper."
 
 "Aku tidak memintanya meninggalkan posnya," kata Sorin. "Aku memintanya datang ke pintu yang ia jaga — untuk menulis, bukan untuk membuka. Untuk mengikat, bukan untuk melepaskan."
 
-Verra menatap api itu lama. Lalu ia berkata: "Ia akan memutuskan sendiri. Aku tidak bisa memerintahkannya — tidak ada yang bisa. Tapi aku bisa memberitahumu satu hal: the Silence Keeper telah berjaga di depan pintu itu selama lebih lama dari yang bisa dihitung siapa pun. Ia telah menyaksikan segel ditulis — lewat warisan lisan ordo, yang diturunkan dari penjaga ke penjaga. Dan ia telah menunggu — selama bertahun-tahun, ia telah menunggu — untuk melihat apakah akan ada orang yang datang dengan cara yang benar."
+Verra menatap api itu lama. Lalu ia berkata: "Ia akan memutuskan sendiri. Aku tidak bisa memerintahkannya — tidak ada yang bisa. Tapi aku bisa memberitahumu satu hal: the Silence Keeper telah berjaga di depan pintu itu selama lebih lama dari yang bisa dihitung siapa pun. Ia memegang warisan lisan ordo tentang bagaimana segel itu ditulis — diturunkan dari penjaga ke penjaga, bukan disaksikan sendiri. Dan selama bertahun-tahun ia berjaga untuk melihat apakah akan ada orang yang datang dengan cara yang benar."
 
 "Cara yang benar?"
 
@@ -57,7 +61,7 @@ Sorin menatapnya lama. "Kau tidak bertanya tentang Ossian," katanya. "Kau tidak 
 
 Malam itu, di Fane of Embers, Sorin bertemu Ilka lagi.
 
-Ia lebih tua — satu musim di bawah tanah membuat perbedaan pada orang-orang yang mengukur waktu dengan lilin — tapi matanya sama: blak-blakan, cepat tersenyum, dengan api yang tidak pernah padam di dalamnya. Ia berdiri di pasar yang sepi, dan ketika ia melihat Sorin, ia tersenyum.
+Ia tampak lebih tua — berminggu-minggu di bawah tanah membuat perbedaan pada orang-orang yang mengukur waktu dengan lilin — tapi matanya sama: blak-blakan, cepat tersenyum, dengan api yang tidak pernah padam di dalamnya. Ia berdiri di pasar yang sepi, dan ketika ia melihat Sorin, ia tersenyum.
 
 "Anak dari atas yang turun ke dasar dunia," katanya. "Aku mendengar kau pergi ke bawah. Aku mendengar kau kembali. Dan sekarang aku mendengar kau membawa dua orang asing dan meminta tangan ketiga."
 
@@ -73,21 +77,19 @@ Sorin mengangguk. "Kalau begitu, ia tidak akan menunggu lebih lama lagi."
 
 Ilka menatapnya lama, dan untuk sesaat senyumnya pudar. "Ketika kau turun pertama kali," katanya, "aku pikir kau akan menjadi salah satu dari mereka — orang-orang yang turun dan tidak pernah kembali, yang nama-namanya akhirnya terukir di dinding-dinding itu. Tapi kau kembali. Dan kau kembali dengan lebih banyak daripada yang kau bawa pergi." Ia menatap dua orang di belakang Sorin. "Bawa mereka ke bawah dengan selamat, anak dari atas. Dan bawa mereka kembali."
 
-"Ia masih di sana," kata Ilka. "Menunggu. Seperti yang ia lakukan selama bertahun-tahun. Dan ia tahu kau akan kembali — ia menulisnya, di papan batunya, hari kau pergi. *Ia akan kembali.*"
-
-Sorin merasakan sesuatu yang hangat di dadanya. "Kalau begitu," katanya, "aku akan membuktikan bahwa ia benar."
+Sorin merasakan sesuatu yang hangat di dadanya. "Kalau begitu," katanya, "aku akan membuktikan bahwa Kael benar."
 
 Keesokan paginya, Sorin, Tove, dan Seren berdiri di tepi kota, di depan bukaan dinding gua yang turun ke bawah — pintu the Order of the Deep Vow, tempat the Long Stair dimulai. Warden Kael duduk di kursi batunya, menatap mereka dengan mata yang tidak berkedip.
 
 Sorin mengambil jari batu itu, mencelupkannya ke dalam air, dan menulis di papan batu itu:
 
-*Aku kembali. Aku membawa tiga tangan. Aku butuh the Silence Keeper.*
+*Aku kembali. Aku membawa dua tangan. Tangan ketiga harus memutuskan sendiri: the Silence Keeper.*
 
 Kael membaca. Lalu ia menatap Sorin lama — dan ia menulis:
 
 *Ia tahu. Ia menunggu di dasar tangga. Turunlah.*
 
-Di belakang mereka, Fane of Embers berkedip — api yang tidak pernah padam selama seribu tahun, yang kini bernapas lebih cepat, seperti jantung yang sedang berlari. Dan di bawah, di dasar the Long Stair, di depan the First Seal, sesuatu sedang menunggu.
+Di belakang mereka, Fane of Embers berkedip — api yang tidak pernah padam selama seribu tahun, yang kini bernapas lebih cepat, seperti jantung yang sedang berlari. Dan di bawah, di dasar the Long Stair, di depan the First Seal, Ossian telah lebih dulu tiba.
 
 Sorin berdiri di ambang itu, menatap ke bawah, dan untuk sesaat ia merasakan berat dari apa yang ia bawa: dua tangan di belakangnya, satu tangan yang menunggu di dasar, satu kunci di dadanya yang hampir habis, dan satu batu dengan retakan di tangannya yang akan kembali ke tempatnya. Ia telah membawa banyak hal dalam perjalanan ini — kompas, kunci, rahasia, kebenaran — tapi ia belum pernah membawa sebanyak ini. Belum pernah membawa harapan tiga lapis.
 

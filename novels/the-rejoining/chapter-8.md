@@ -3,7 +3,7 @@ title: "Bab 8: The Choir's Record"
 chapter: 8
 ---
 
-Idrith datang malam itu, dengan jubah Lighterman yang sama yang ia pakai ketika ia pertama kali menitipkan the Sealed Compass — menyamar sebagai kurir, berjalan di antara orang-orang yang tidak mengenalnya. Ia menemukan Sorin di kantor Windwrights, di depan jendela yang menghadap ke laut awan, dan untuk sesaat mereka hanya berdiri di sana, dua orang yang telah membawa rahasia yang sama selama tiga buku.
+Idrith datang malam itu, dengan jubah Lighterman yang sama yang ia pakai ketika ia pertama kali menitipkan the Sealed Compass — menyamar sebagai kurir, berjalan di antara orang-orang yang tidak mengenalnya. Ia menemukan Sorin di kantor Windwrights, di depan jendela yang menghadap ke laut awan, dan untuk sesaat mereka hanya berdiri di sana, dua orang yang telah membawa rahasia yang sama sejak ia meninggalkan Highport.
 
 "Kau tahu," kata Sorin, "ketika aku pertama kali melihatmu, aku tidak tahu bahwa kau perempuan. Aku hanya melihat seorang Lighterman tua yang menitipkan kotak kayu untuk si kosong — kompas yang menunjuk ke bawah, dan surat yang mengubah segalanya."
 
@@ -35,11 +35,11 @@ Sorin menatapnya. "Kebenaran?"
 
 "Semuanya," kata Idrith. "Catatan the First Reach. Catatan the Sundering. Catatan House Veyr — siapa mereka, apa yang mereka jaga, dan siapa yang terakhir dari mereka." Ia menatap Sorin lama. "Choir telah menyimpan satu nama selama bertahun-tahun, Sorin Veyr. Nama yang dihapus dari catatan, yang diburu sampai hampir punah, yang disebar dan dilupakan. Malam ini, kami akan menuliskannya kembali."
 
-Sorin merasakan sesuatu yang aneh di dadanya — bukan the Sealmark, yang telah padam; bukan the Compass, yang menyala di telapaknya. Sesuatu yang lebih tua, yang telah ia bawa tanpa tahu apa namanya. "Dan kau pikir dunia siap mendengarnya?"
+Sorin merasakan sesuatu yang aneh di dadanya — bukan the Sealmark, yang hanya berdenyut redup; bukan the Compass, yang menyala di telapaknya. Sesuatu yang lebih tua, yang telah ia bawa tanpa tahu apa namanya. "Dan kau pikir dunia siap mendengarnya?"
 
 "Dunia tidak pernah siap mendengar kebenaran," kata Idrith. "Ia hanya siap mendengar kebenaran ketika kebohongan mulai membunuhnya."
 
-Malam itu, di kamar yang sama, Sorin duduk di tepi tempat tidur dan membaca catatan yang dibawa Idrith — salinan dari catatan yang akan diterbitkan. Halaman demi halaman tentang trahnya: House Veyr, penjaga segel, yang bersumpah tidak pernah turun, tidak pernah berbicara, tidak pernah menuliskan nama mereka. Tentang bagaimana mereka dihapus — diburu, dibuang, nama-namanya dibakar — agar tidak ada yang tahu bahwa kunci segel ada di dalam darah, bukan di dalam batu.
+Malam itu, di kamar yang sama, Sorin duduk di tepi tempat tidur dan membaca catatan yang dibawa Idrith — salinan dari catatan yang akan diterbitkan. Halaman demi halaman tentang trahnya: House Veyr, penjaga segel, yang bersumpah tidak pernah memakai kunci, tidak pernah membuka pintu, dan tidak pernah menuliskan nama mereka. Tentang bagaimana mereka dihapus — diburu, dibuang, nama-namanya dibakar — agar tidak ada yang tahu bahwa kunci segel ada di dalam darah, bukan di dalam batu.
 
 Dan di halaman terakhir, satu baris yang membuatnya berhenti:
 
@@ -47,7 +47,7 @@ Dan di halaman terakhir, satu baris yang membuatnya berhenti:
 
 Sorin membaca baris itu tiga kali. Di halaman-halaman sebelumnya, Choir telah menuliskan segalanya tentang trahnya: sumpah mereka, pengorbanan mereka, cara mereka dihapus dari sejarah. Tapi di halaman terakhir ini, nama itu sengaja tidak ditulis — bukan karena tidak diketahui, tapi karena tidak boleh. Itu bukan rahasia yang bisa diungkapkan orang lain. Itu keputusan yang hanya bisa dibuat oleh orang yang memegang nama itu.
 
-Ia menatap telapaknya, tempat the Compass menyala pelan, dan ia mencoba membayangkan seperti apa rasanya menuliskan nama itu: S-o-r-i-n. V-e-y-r. Empat huruf, empat suku kata, satu nama yang telah dihapus dan diburu dan disembunyikan selama dua ratus tahun. Ia telah menyebutnya, tentu — kepada Seren, kepada Tove, kepada Idrith, kepada Ossian. Tapi menyebutkan nama di depan orang yang kau percaya bukanlah hal yang sama dengan menuliskannya di tempat yang bisa dibaca semua orang.
+Ia menatap telapaknya, tempat the Compass menyala pelan, dan ia mencoba membayangkan seperti apa rasanya menuliskan nama itu: S-o-r-i-n. V-e-y-r. Sembilan huruf, satu nama yang telah dihapus dan diburu dan disembunyikan selama dua ratus tahun. Ia telah menyebutnya, tentu — kepada Seren, kepada Tove, kepada Idrith, kepada Ossian. Tapi menyebutkan nama di depan orang yang kau percaya bukanlah hal yang sama dengan menuliskannya di tempat yang bisa dibaca semua orang.
 
 Ia melipat halaman itu, menyimpannya di balik jubahnya, dan untuk sesaat ia duduk di tepi tempat tidur dengan mata tertutup. Di dalam dirinya, sesuatu yang telah lama menunggu — sesuatu yang lebih tua dari namanya, lebih tua dari House Veyr, lebih tua dari pintu yang telah ia jaga — mulai bergerak, seperti jarum kompas yang mulai berputar.
 
@@ -87,10 +87,10 @@ Sorin menatapnya lama. Ia tidak tahu apa yang harus dikatakan. Lalu ia berkata: 
 
 Sorin berjalan melewati mereka, dan untuk sesaat, ia merasakan sesuatu yang tidak pernah ia rasakan sebelumnya: bukan takut, bukan beban. Ruang. Ruang di mana nama yang dihapus bisa ditulis kembali — di mana seorang anak kosong dari tali-temali bisa menjadi orang yang namanya dipulihkan.
 
-Ia berhenti di tepi dermaga, menatap laut awan yang bergemuruh di bawah, dan untuk sesaat ia berdiri di sana tanpa berpikir — hanya merasakan. Angin, yang selama tiga buku terasa seperti sesuatu yang harus ia baca, kini terasa seperti sesuatu yang bisa ia hirup. Langit, yang selama tiga buku terasa seperti sesuatu yang ia tinggalkan, kini terasa seperti sesuatu yang ia miliki. Dan nama di balik jubahnya, yang selama ini terasa seperti beban, kini terasa seperti — seperti sesuatu yang bisa ia bagikan.
+Ia berhenti di tepi dermaga, menatap laut awan yang bergemuruh di bawah, dan untuk sesaat ia berdiri di sana tanpa berpikir — hanya merasakan. Angin, yang selama perjalanan turunnya terasa seperti sesuatu yang harus ia baca, kini terasa seperti sesuatu yang bisa ia hirup. Langit, yang selama itu terasa seperti sesuatu yang ia tinggalkan, kini terasa seperti sesuatu yang ia miliki. Dan nama di balik jubahnya, yang selama ini terasa seperti beban, kini terasa seperti — seperti sesuatu yang bisa ia bagikan.
 
 "Sorin Veyr," bisiknya, ke arah laut awan. "Aku Sorin Veyr. Dan aku menjaga pintu itu."
 
 Untuk pertama kalinya, kata-kata itu tidak terasa seperti rahasia. Ia mengatakannya dengan suara yang tenang, dan laut awan tidak menjawab, dan tidak ada yang mendengar — tapi di dalam dirinya, sesuatu berubah: bukan karena dunia mengenalnya, tapi karena ia mengenal dirinya sendiri.
 
-Di telapaknya, the Compass menyala pelan, menunjuk ke atas — ke arah pintu yang menunggu di dasar dunia, ke arah tiga tangan yang mulai berkumpul, ke arah nama yang menunggu untuk ditulis.
+Di telapaknya, the Compass menyala pelan, menunjuk ke atas — ke arah tangan kedua yang menunggu pengesahan, ke arah nama yang menunggu untuk ditulis; pintu di dasar dunia akan ia hadapi ketika ia memilih turun lagi.

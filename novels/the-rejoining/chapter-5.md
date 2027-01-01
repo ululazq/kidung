@@ -5,7 +5,7 @@ chapter: 5
 
 Pendakian Deeppillar itu lebih lambat dari turunan yang pernah ia lalui. Sorin berjalan di depan, dan di belakangnya, Seren berjalan dengan langkah yang semakin berat — bukan karena tangga itu curam, tapi karena udara itu sendiri mulai menolaknya.
 
-Ini adalah ketiga kalinya Sorin menaiki poros ini — dan setiap kali, poros itu terasa berbeda. Pertama kali, ia turun dengan ketakutan yang ia sembunyikan bahkan dari dirinya sendiri: turun ke tempat yang tidak bisa ia bayangkan, ke arah kompas yang menunjuk ke bawah. Kedua kalinya, ia naik sendirian, membawa kabar dan keputusan, dengan kompas yang menunjuk ke atas. Dan sekarang — sekarang ia naik dengan seorang pewaris Heartland di sampingnya, dengan dua tangan yang menunggu di atas, dengan pintu yang menunggu di bawah, dan dengan kompas yang menunjuk ke arah yang belum pernah ia lihat sebelumnya: ke arah yang ia pilih sendiri.
+Ini adalah ketiga kalinya Sorin menempuh ruas atas poros ini — dan setiap kali, poros itu terasa berbeda. Pertama kali, ia turun dengan ketakutan yang ia sembunyikan bahkan dari dirinya sendiri: turun ke tempat yang tidak bisa ia bayangkan, ke arah kompas yang menunjuk ke bawah. Kedua kalinya, ia naik sendirian dari Deepmarch, membawa kabar dan keputusan, dengan kompas yang menunjuk ke atas. Dan sekarang — sekarang ia naik lagi dengan seorang pewaris Heartland di sampingnya, dengan satu tangan yang masih harus ditemukan di atas, dengan pintu yang bocor jauh di bawah, dan dengan kompas yang menunjuk ke arah yang ia pilih sendiri.
 
 Di kota-kota perlintasan yang mereka lewati, orang-orang menatap mereka dengan cara yang berbeda. Para penjaga gerbang berdiri lebih tegak ketika mereka melihat Seren — darah Ashvale, pewaris yang memegang Hearthhold — dan beberapa membungkuk. Seren berjalan melewati mereka tanpa memperhatikan, dan Sorin melihat bahwa ia telah terbiasa dengan penghormatan yang tidak pernah ia minta.
 
@@ -13,13 +13,13 @@ Di kota-kota perlintasan yang mereka lewati, orang-orang menatap mereka dengan c
 
 "Aku tidak pernah menyukainya," kata Seren. "Penghormatan yang diberikan karena nama adalah penghormatan yang diberikan kepada bayangan — ia menghilang ketika nama itu pudar. Aku lebih suka penghormatan yang diberikan karena apa yang kau lakukan. Seperti yang kau terima di gerbang Hearthhold — bukan karena kau Sorin Veyr, tapi karena kau membawa kabar dan berdiri di depan pintu yang kau jaga."
 
-Itu dimulai di tengah poros, ketika cahaya di dinding-dinding berubah dari hangat menjadi pucat. Seren berhenti, menempelkan tangan ke dinding, dan untuk sesaat ia tidak bisa bergerak. "Ada apa-apa," katanya. "Aku tidak bisa merasakan apa-apa."
+Itu dimulai di tengah poros, ketika cahaya di dinding-dinding berubah dari hangat menjadi pucat. Seren berhenti, menempelkan tangan ke dinding, dan untuk sesaat ia tidak bisa bergerak. "Tidak ada apa-apa," katanya. "Aku tidak bisa merasakan apa-apa."
 
-The Seam. Mereka sedang mendekatinya — pita tempat resonance padam, tempat Marks orang terikat tidur. Sorin telah menembus the Seam tiga kali, dan setiap kali ia merasa seperti berjalan menembus hujan yang tidak pernah menyentuhnya. Seren merasakannya dengan cara yang berbeda: seperti kehilangan. Seperti sesuatu yang telah menjadi bagian dari dirinya sejak lahir — darahnya, warisannya, nama house-nya — sedang lepas satu per satu.
+The Seam. Mereka sedang mendekatinya — pita tempat resonance padam, tempat Marks orang terikat tidur. Sorin telah menembus the Seam berkali-kali — di Sunpillar, di kedua ruas Deeppillar — dan setiap kali ia merasa seperti berjalan menembus hujan yang tidak pernah menyentuhnya. Seren merasakannya dengan cara yang berbeda: seperti kehilangan. Seperti sesuatu yang telah menjadi bagian dari dirinya sejak lahir — darahnya, warisannya, nama house-nya — sedang lepas satu per satu.
 
 "Seren." Sorin berbalik, berdiri di depannya. "Kita bisa berhenti."
 
-"Kalau kita berhenti," kata Seren, "kita tidak akan sampai ke pintu. Dan pintu itu tidak menunggu."
+"Kalau kita berhenti," kata Seren, "kita tidak akan sampai ke pintu. Dan kebocoran itu tidak menunggu."
 
 Ia melangkah maju — dan masuk ke dalam badai itu.
 
@@ -53,7 +53,7 @@ Seren menatapnya. "Dan kau — kau berjalan melewatinya sendirian, tiga kali?"
 
 "Aku tidak pernah sendirian," kata Sorin. "Itu yang kupelajari di bawah: tidak ada yang berjalan sendirian. Ada yang berjalan di sampingmu, ada yang menunggumu di sisi lain, ada yang membawamu dalam doa-doanya tanpa kau tahu. Kau hanya perlu percaya bahwa mereka ada."
 
-"Kau menyeberang," kata Sorin. "Orang terikat tidak bisa menyeberang — mereka tidak berani. Kau melakukannya."
+"Kau menyeberang," kata Sorin. "Kebanyakan orang terikat tidak berani menyeberang — rasa sakitnya membuat mereka berbalik. Kau melakukannya."
 
 Seren menatapnya. "Aku tidak melakukannya sendirian," katanya. "Kau menuntunku. Dan kau memberi tahu aku bahwa kosong berarti punya ruang." Ia tersenyum — lemah, tapi nyata. "Itu kata-kata yang sama yang kau bawa dari langit, bukan? Dari windwright yang menunggumu di Highport?"
 
@@ -87,6 +87,6 @@ Sorin tersenyum — senyum yang pertama kali ia rasakan sejak ia meninggalkan Fa
 
 Mereka berjalan ke Deepeye, ke gerbang yang menuju ke kota-kota langit, ke arah Highport — ke arah Tove, ke arah Guilds' Council, ke arah keputusan yang harus dibuat lapis kedua dari tiga.
 
-Di telapaknya, the Compass menyala pelan, menunjuk ke atas — ke arah rumah, ke arah kota yang pernah menolaknya, ke arah teman yang telah menunggu selama tiga buku.
+Di telapaknya, the Compass menyala pelan, menunjuk ke atas — ke arah rumah, ke arah kota yang pernah menolaknya, ke arah teman yang telah menunggu sejak ia pergi.
 
 Untuk pertama kalinya, ia menunjuk ke arah rumah.

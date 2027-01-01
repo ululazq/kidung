@@ -21,7 +21,7 @@ Para rigger yang sedang bekerja berhenti ketika ia lewat. Seorang lelaki tua yan
 
 "Tangan yang bisa mengikat jaring yang tidak pernah lepas."
 
-Orang-orang menoleh ketika ia lewat. Bukan karena ia anak kosong yang mengambil cahaya — bukan karena cerita itu sudah tua. Karena di tangan mereka, di kios-kios mereka, di menara-menara navigasi, kompas-kompas menunjuk ke bawah.
+Seren berjalan beberapa langkah di belakangnya, jubah abunya asing di antara dermaga-dermaga langit; orang-orang menoleh ketika mereka lewat. Bukan karena ia anak kosong yang mengambil cahaya — bukan karena cerita itu sudah tua. Karena di tangan mereka, di kios-kios mereka, di menara-menara navigasi, kompas-kompas menunjuk ke bawah.
 
 "Sorin."
 
@@ -59,7 +59,7 @@ Tove tertawa — tawa yang sama yang tidak pernah berubah sejak mereka remaja di
 
 Malam itu, di kantor Windwrights — ruangan dengan jendela besar yang menghadap ke laut awan — Tove menunjukkan kepadanya sesuatu yang tidak pernah ia lihat sebelumnya: sebuah jaring, ditenun dari benang yang menyala samar, yang bergetar ketika angin melewatinya.
 
-Sorin menatapnya, dan untuk sesaat ia teringat hal-hal yang pernah ia pelajari di loteng yang sama: bahwa Marks lahir dari intensi, bahwa simpul-simpul Windwrights menangkap badai, bahwa ada hukum yang lebih tua dari guild mana pun. Tove telah tumbuh — jaring ini bukan mainan, bukan latihan; ia adalah sesuatu yang telah ia pikirkan selama bertahun-tahun, yang telah ia rajut dengan tangan yang tahu apa yang ia lakukan.
+Sorin menatapnya, dan untuk sesaat ia teringat hal-hal yang pernah ia pelajari di loteng yang sama: bahwa Marks lahir dari intensi, bahwa simpul-simpul Windwrights menangkap badai, bahwa ada hukum yang lebih tua dari guild mana pun. Tove telah tumbuh — jaring ini bukan mainan, bukan latihan; ia adalah sesuatu yang telah ia pikirkan setiap malam sejak Sorin pergi, yang telah ia rajut simpul demi simpul dengan tangan yang tahu apa yang ia lakukan.
 
 "Kapan kau mulai membuat ini?" tanya Sorin.
 
@@ -69,11 +69,11 @@ Sorin menatapnya, dan untuk sesaat ia teringat hal-hal yang pernah ia pelajari d
 
 Sorin menatap jaring itu. Di telapaknya, the Compass menyala pelan, menunjuk ke atas — dan untuk sesaat, ia melihat apa yang akan terjadi: tiga tangan di depan pintu, garis yang berdarah, garis yang berjanji, dan garis yang ditenun — simpul yang menangkap badai.
 
-"Tove," katanya. "Aku tidak turun ke bawah untuk membawa kabar. Aku turun ke bawah untuk membawa tiga tangan ke pintu itu. Dan aku pikir — aku pikir kau salah satunya."
+"Tove," katanya. "Aku tidak naik ke sini hanya untuk membawa kabar. Aku naik untuk mengumpulkan tiga tangan, lalu membawa mereka turun ke pintu itu. Seren sudah menjadi tangan pertama. Dan aku pikir — aku pikir kau tangan kedua."
 
 Tove menatapnya. "Aku?"
 
-"Skyreach adalah lapis Craft," kata Sorin. "Guildmark. Dan kau — kau adalah orang yang bisa mengikat jaring yang tidak pernah lepas. Stormlock yang menangkap badai. Di depan pintu itu, kita butuh garis yang ditenun oleh tangan yang diam — tangan yang bekerja, yang mengikat, yang tidak pernah menyerah. Kau, Tove. Bukan navigator, bukan penambang, bukan guild yang lebih besar. Kau."
+"Skyreach adalah lapis Craft," kata Sorin. "Guildmark. Dan kau — kau adalah orang yang bisa mengikat jaring yang tidak pernah lepas. Stormlock yang menangkap badai. Di depan pintu itu, kita butuh garis yang ditenun oleh tangan Craft — tangan yang bekerja, yang mengikat, yang tidak pernah menyerah. Kau, Tove. Bukan navigator, bukan penambang, bukan guild yang lebih besar. Kau."
 
 Tove menatap jaring itu lama. Lalu ia menatap Sorin. "Kau tahu," katanya, "ketika aku masih kecil, aku berpikir bahwa hal terbesar yang akan kulakukan adalah mengikat layar dengan benar. Lalu aku bertemu denganmu, dan aku belajar bahwa kosong itu artinya bisa diisi. Sekarang kau bilang aku harus mengikat dunia."
 
@@ -91,4 +91,4 @@ Tove menatapnya lama. Lalu ia tersenyum — senyum yang sama yang pernah ia beri
 
 "Kalau begitu," katanya, "kita akan mengisi tempat itu bersama-sama — dan kita akan mengikat pintu itu, dan kita akan pulang dengan dunia yang utuh."
 
-Sorin menatapnya lama. Di balik jendela, laut awan bergemuruh pelan, dan di kejauhan, lampu-lampu Highport berkelip seperti bintang-bintang yang jatuh ke bawah. Ia telah menghabiskan tiga buku belajar bahwa dunia ini patah — dan sekarang, untuk pertama kalinya, ia mulai percaya bahwa ia bisa diikat.
+Sorin menatapnya lama. Di balik jendela, laut awan bergemuruh pelan, dan di kejauhan, lampu-lampu Highport berkelip seperti bintang-bintang yang jatuh ke bawah. Ia telah menghabiskan perjalanan turunnya belajar bahwa dunia ini patah — dan sekarang, untuk pertama kalinya, ia mulai percaya bahwa ia bisa diikat.

@@ -18,7 +18,7 @@ Malam di Hearthhold; percakapan panjang Sorin–Seren dan Maren. Sejarah Veyr ya
 
 ### Bab 4: The Hand of Blood
 **Status**: selesai
-Dewan Houses memutuskan: Seren pergi sebagai tangan Heartland. Ravin tidak setuju — ia mengirim mata-mata/penyabot, atau mencoba menghentikan mereka di gerbang. Sorin + Seren lolos; perjalanan ke utara menuju Deeppillar (Deepmarch) untuk naik ke Skyreach. Seren membawa pusaka Ashvale (Clanmark ranting abu menyala penuh). Babak 1 menutup dengan keputusan: dunia tidak akan menunggu — kebocoran tidak menunggu.
+Dewan Houses memutuskan: Seren pergi sebagai tangan Heartland. Ravin tidak setuju — ia mengirim mata-mata/penyabot, atau mencoba menghentikan mereka di gerbang. Sorin + Seren lolos; perjalanan ke barat menuju Deepmarch dan Deeppillar untuk naik ke Skyreach. Seren membawa pusaka Ashvale (Clanmark ranting abu menyala penuh). Babak 1 menutup dengan keputusan: dunia tidak akan menunggu — kebocoran tidak menunggu.
 
 ### Bab 5: The Long Way Up
 **Status**: selesai
@@ -32,7 +32,7 @@ Kembali ke Highport — kota yang sama, Sorin yang berbeda. Reunion dengan Tove 
 
 ### Bab 7: The Guilds' Compass
 **Status**: selesai
-Guilds' Council memanggil Sorin — kini bukan sebagai terdakwa, tapi sebagai saksi. Master Voss: ingin "mengambil kembali" the Compass (Mark navigator = milik guild) — pertarungan lama yang belum selesai. Tove membela; Idrith (Choir) membawa catatan. Gejala di Skyreach: kompas-kompas tua menunjuk ke bawah (gema bible universe §4). Voss, ilmuwan, akhirnya harus mengakui apa yang tidak bisa ia bedah: Mark itu memilih.
+Guilds' Council memanggil Sorin — kini bukan sebagai terdakwa, tapi sebagai saksi. Master Voss: ingin "mengambil kembali" the Compass (Mark navigator = milik guild) — pertarungan lama yang belum selesai. Tove membela; Idrith (Choir) membawa catatan. Gejala di Skyreach: kompas-kompas tua menunjuk ke bawah (gema bible universe §4). Voss, ilmuwan, akhirnya harus mengakui apa yang tidak bisa ia bedah: Mark itu memilih. Tove mengajukan diri sebagai tangan Craft di sidang ini, tapi Council menunda keputusan resmi sampai catatan the Choir terbit.
 
 ### Bab 8: The Choir's Record
 **Status**: selesai
@@ -40,21 +40,21 @@ Idrith dan the Silent Choir: catatan lengkap the First Reach, the Sundering, Hou
 
 ### Bab 9: The Hand of Craft
 **Status**: selesai
-Skyreach memutuskan. Tove mengajukan diri sebagai tangan Craft — Guildmark windwright-nya (simpul; seni stormlock: mengikat jaring yang menangkap badai). Voss, di akhir, mengalah — bukan menyerah, tapi mengakui: ia memberikan jalan (izin gerbang, kapal/passage) alih-alih menghalangi. Motif: "simpul intensi lepas oleh intensi yang lebih tenang" (Book 1) — Tove tahu cara mengikat yang tidak pernah lepas.
+Skyreach memutuskan secara resmi (pengesahan pengajuan diri Tove di bab 7). Tove menjadi tangan Craft — Guildmark windwright-nya (simpul; seni stormlock: mengikat jaring yang menangkap badai). Voss, di akhir, mengalah — bukan menyerah, tapi mengakui: ia memberikan jalan (izin gerbang, kapal/passage) alih-alih menghalangi. Motif: "simpul intensi lepas oleh intensi yang lebih tenang" (Book 1) — Tove tahu cara mengikat yang tidak pernah lepas.
 
 ### Bab 10: Three Hands, One Road
 **Status**: selesai
-Tove + Seren + Sorin mulai turun. Dua orang terikat — setiap Seam terasa; mereka menderita, saling menopang. Kabar buruk di jalan: the Pillars bergetar lebih keras; Ossian telah mulai. Dunia merasakan getaran di ketiga lapis. Keputusan: mereka harus tiba sebelum the Rejoining selesai — atau dunia akan dirobek.
+Tove + Seren + Sorin mulai turun via Sunpillar (ruas atas Deeppillar ditutup penjaga Deepeye karena getaran poros menguat), ke Sunrest, lalu barat ke Deepmarch dan ruas bawah Deeppillar. Dua orang terikat — setiap Seam terasa dan makin menyakitkan pada penyeberangan berikutnya; mereka menderita, saling menopang. Kabar buruk di jalan: the Pillars bergetar lebih keras; Ossian telah mulai. Dunia merasakan getaran di ketiga lapis. Keputusan: mereka harus tiba sebelum the Rejoining selesai — atau dunia akan dirobek.
 
 ## Babak 3 — Konvergensi (bab 11–16)
 
 ### Bab 11: The Trembling
 **Status**: selesai
-Turun ke Underreach — keadaan jauh lebih buruk: Quiet Zones menyebar, glow-grove mati beruntun, Fane of Embers di bawah tekanan. Verra dan Ilka (cameo); sekte-sekte memilih tangan Vow: **the Silence Keeper** — penjaga terdalam yang menyaksikan (lewat warisan lisan) segel ditulis. Ia menulis persetujuannya di abu. Tangan ketiga ditemukan.
+Turun ke Underreach — keadaan jauh lebih buruk: Quiet Zones menyebar, glow-grove mati beruntun, Fane of Embers di bawah tekanan. Verra dan Ilka (cameo). Tangan Vow tidak dipilihkan sekte: **the Silence Keeper**, penjaga terdalam pemegang warisan lisan tentang penulisan segel, harus memutuskan sendiri di posnya di dasar the Long Stair. Sampai akhir bab ini tangan yang terkumpul masih dua.
 
 ### Bab 12: The Long Stair Again
 **Status**: selesai
-Turun the Long Stair bersama tiga tangan. Sumpah diam ordo; the Silence Keeper menulis jalan. Dekat dasar: the Seal terlihat — bocor lebih parah dari yang ditinggalkan Sorin; tepi yang mengurai semakin luas; batu the First Reach di tangan Sorin terasa panas (beresonansi dengan pintunya). Kedatangan mereka diketahui — sesuatu di dasar menunggu... bukan the Stillness: Ossian.
+Turun the Long Stair bersama dua tangan; the Silence Keeper menunggu di posnya di dasar dan di sanalah ia menulis persetujuannya di abu (tangan ketiga ditemukan, bab 12). Sumpah diam ordo dan ujian keheningan di tangga. Dekat dasar: the Seal terlihat — bocor lebih parah dari yang ditinggalkan Sorin; tepi yang mengurai semakin luas; batu the First Reach di tangan Sorin terasa panas (beresonansi dengan pintunya). Kedatangan mereka diketahui — sesuatu di dasar menunggu... bukan the Stillness: Ossian.
 
 ### Bab 13: Ossian's Rejoining
 **Status**: selesai
@@ -66,8 +66,8 @@ Penulisan ulang segel: Seren (darah/Bloodline), the Silence Keeper (kaul/Vow), T
 
 ### Bab 15: The Price
 **Status**: selesai
-Setelahnya: the Seal utuh; kebocoran berhenti; Quiet Zones berhenti tumbuh; dunia di atas merasakan ketenangan. Harga: the Sealmark Sorin terpakai ke dalam segel — kunci tidak lagi dibutuhkan; ia bukan "kunci" lagi. Ia masih Unbound, masih memegang the Compass — tapi kompas itu tidak lagi menunjuk ke bawah. Batu the First Reach menyatu dengan pintu. Tiga tangan selamat; Tove, Seren, the Silence Keeper pulang ke lapisnya masing-masing.
+Setelahnya: the Seal utuh; kebocoran berhenti; Quiet Zones berhenti tumbuh dan tepinya memudar perlahan (tidak hilang sekejap); dunia di atas merasakan ketenangan. Harga: the Sealmark Sorin terpakai ke dalam segel — kunci tidak lagi dibutuhkan; ia bukan "kunci" lagi. Ia masih Unbound, masih memegang the Compass — tapi kompas itu tidak lagi menunjuk ke bawah. Batu the First Reach menyatu dengan pintu. Tiga tangan selamat; Tove, Seren, the Silence Keeper pulang ke lapisnya masing-masing.
 
 ### Bab 16: The Ascent
 **Status**: selesai
-Pendakian terakhir. Perpisahan: the Silence Keeper, Verra, Ilka, Maren, Seren (kembali ke Hearthhold), Tove (kembali ke Highport — tapi ia tahu Sorin akan menyusul). The Choir telah menerbitkan kebenaran: nama Veyr dipulihkan; sejarah ditulis ulang. Sorin — bebas, bukan kunci, bukan buronan — menulis namanya sendiri untuk pertama kalinya. Kompas menunjuk ke atas. Akhir: Sorin berjalan naik ke cahaya — sang kosong yang akhirnya penuh, tanpa arah yang ditentukan — bebas memilih.
+Pendakian terakhir. Perpisahan: the Silence Keeper tetap di bawah, Verra dan Ilka di Fane, Maren di perbatasan barat, Seren berpisah di Deepmarch kembali ke Hearthhold; Sorin dan Tove lanjut via Sunrest–Sunpillar ke Highport. The Choir telah menerbitkan kebenaran: nama Veyr dipulihkan, nama Sorin sengaja dikosongkan. Di dermaga Highport, Sorin — bebas, bukan kunci, bukan buronan — menulis *Sorin Veyr* sendiri pada halaman catatan itu untuk pertama kalinya. Kompasnya bebas berputar, tidak lagi ditentukan arah mana pun. Akhir: Sorin berjalan naik ke cahaya — sang kosong yang akhirnya penuh, tanpa arah yang ditentukan — bebas memilih.

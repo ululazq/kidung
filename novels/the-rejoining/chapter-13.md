@@ -19,7 +19,7 @@ Sorin menatapnya. "Kau mempercepat kebocoran?"
 
 "Dan ketika ia benar-benar terbuka?" kata Sorin. "Ketika the Stillness keluar, dan Marks mulai terurai di seluruh dunia — apa yang kau lakukan kemudian?"
 
-"Kemudian aku menulis ulang segel," kata Ossian. "Di tengah robekan itu. Dengan kekuatan the Pillars — tiga poros, tiga lapis, yang menyatu kembali. Itulah the Rejoining, Sorin: bukan menambal luka, tapi menyembuhkannya. Menyatukan kembali apa yang dirobek, sehingga segel tidak perlu lagi menahan — karena tidak ada lagi yang perlu ditahan."
+"Kemudian tidak ada lagi segel yang perlu ditulis ulang," kata Ossian. "Dengan kekuatan the Pillars — tiga poros, tiga lapis, yang menyatu kembali. Itulah the Rejoining, Sorin: bukan menambal luka, tapi menyembuhkannya. Menyatukan kembali apa yang dirobek, sehingga tidak ada lagi pintu, dan tidak ada lagi yang perlu ditahan."
 
 "Dan the Stillness?"
 
@@ -33,7 +33,7 @@ Sorin menatapnya lama. "Kau benar tentang satu hal," katanya. "The Stillness tid
 
 "Kau pikir aku tidak tahu?" Ossian menatapnya. "Kau pikir aku belum menghitung risikonya? Aku telah menghitungnya selama berabad-abad, Sorin Veyr. Aku tahu bahwa ada kemungkinan — sekecil apa pun — bahwa robekan itu akan melepaskan the Stillness sepenuhnya, dan bahwa dunia ini akan terurai tanpa bisa diselamatkan. Aku tahu. Dan aku tetap memilih jalan ini, karena aku tahu juga bahwa kemungkinan yang lebih besar adalah ini: dunia yang terus mengurai pelan-pelan, tanpa ada yang bisa menghentikannya, sampai tidak ada lagi yang tersisa untuk diselamatkan. Aku tidak memilih antara aman dan berbahaya, nak. Aku memilih antara mati cepat dan mati pelan-pelan — dan aku memilih yang cepat, karena yang cepat masih punya kesempatan."
 
-"Aku tahu," kata Ossian. "Aku sudah hidup lebih lama dari yang bisa dihitung siapa pun, Sorin. Aku sudah melihat glow-grove mati, Quiet Zones tumbuh, dunia mengurai pelan-pelan selama berabad-abad. Aku tahu apa yang akan keluar. Aku tahu apa yang aku hadapi."
+"Aku sudah hidup lebih lama dari yang bisa dihitung siapa pun, Sorin," kata Ossian. "Aku sudah melihat glow-grove mati, Quiet Zones tumbuh, dunia mengurai pelan-pelan selama berabad-abad. Aku tahu apa yang akan keluar. Aku tahu apa yang aku hadapi."
 
 "Kalau kau tahu," kata Sorin, "kenapa kau tidak pernah mencoba cara lain?"
 
@@ -61,7 +61,7 @@ Ossian menatap tiga orang di belakang Sorin — Tove dengan jaringnya, Seren den
 
 "Kau membawa tiga lapis," katanya pelan. "Kau membawa mereka ke pintu ini — bukan untuk membuka, tapi untuk menulis. Dan kau siap membayar harganya sendiri." Ia menatap Sorin. "Itu yang tidak pernah kulakukan, Sorin Veyr. Selama berabad-abad, aku memutuskan untuk dunia — aku memutuskan bahwa ia harus dirobek agar bisa sembuh, bahwa aku yang tahu yang terbaik, bahwa beban itu terlalu berat untuk dibagikan. Aku tidak pernah bertanya."
 
-"Ia berkata, di reruntuhan kota itu," kata Sorin, "bahwa suatu hari, mungkin, ia akan bertanya, alih-alih memutuskan."
+"Kau berkata, di depan pintu ini," kata Sorin, "bahwa suatu hari, mungkin, kau akan bertanya, alih-alih memutuskan."
 
 Ossian menatapnya lama. Di balik bahunya, di tepi pintu yang mengurai, garis-garis itu berkedip — dan untuk sesaat, Sorin melihat sesuatu yang belum pernah ia lihat sebelumnya: bukan the Stillness yang mendesak keluar, tapi tanda bahwa kebocoran itu masih bisa ditahan — bahwa pintu ini, yang telah ditulis oleh tiga tangan dan satu kunci, masih bisa ditulis ulang oleh tiga tangan dan satu kunci yang lain. Itu bukan harapan yang ia bawa dari atas. Itu kenyataan yang ia lihat dengan matanya sendiri.
 
@@ -85,4 +85,4 @@ Keheningan. Tove menatap Ossian lama, lalu menatap Sorin. Seren menatap pintu it
 
 Sorin mengangguk. "Kalau begitu," katanya, "kita menulis."
 
-Di luar, jauh di atas, the Pillars bergetar — dan untuk pertama kalinya, getaran itu mulai mereda, seperti sesuatu yang telah lama berdebat, yang akhirnya mulai mendengarkan.
+Di luar, jauh di atas, the Pillars masih bergetar — tapi tarikan Ossian pada ketiganya telah berhenti, dan getaran itu mulai mereda.

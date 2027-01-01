@@ -3,7 +3,7 @@ title: "Bab 15: The Price"
 chapter: 15
 ---
 
-Sorin tidak ingat jatuh. Ia ingat pintu itu menjadi utuh — tiga garis yang menyatu ke satu titik, garis horizontal di bawahnya, seperti bekas dari sesuatu yang telah menjadi bagian dari segel itu sendiri. Ia ingat keheningan yang berubah: dari keheningan yang bernapas menjadi keheningan yang tenang. Dan ia ingat tiga garis di dadanya — the Sealmark, Mark yang telah ia bawa sejak Blood Trial di Hearthhold, yang telah bangkit di atap-atap dan di tangga-tangga dan di depan pintu ini — menjadi dingin.
+Sorin tidak ingat jatuh. Ia ingat pintu itu menjadi utuh — tiga garis yang menyatu ke satu titik, garis horizontal di bawahnya, seperti bekas dari sesuatu yang telah menjadi bagian dari segel itu sendiri. Ia ingat keheningan yang berubah: dari keheningan yang bernapas menjadi keheningan yang tenang. Dan ia ingat tiga garis di dadanya — the Sealmark, Mark warisan darahnya yang bangkit saat Blood Trial di Hearthhold dan menyertainya di atap-atap, di tangga-tangga, dan di depan pintu ini — menjadi dingin.
 
 Bukan padam. Dingin. Seperti sesuatu yang telah selesai, yang telah memberikan semua yang ia punya, yang tidak akan pernah menyala lagi.
 
@@ -31,17 +31,15 @@ Sorin menatapnya. Lalu ia menatap pintu itu — pintu yang utuh, yang telah ia k
 
 "Kau tidak perlu menjadi kunci lagi," kata Tove. "Pintu itu tidak perlu dibuka. Dan ia tidak akan terbuka dengan sendirinya — lihat."
 
-Ia menunjuk. Di tepi pintu, di tempat kebocoran itu dulu mengurai — garis-garis yang putus, lingkaran gelap yang meresap ke dalam batu — sekarang tidak ada apa-apa. Batu itu utuh. Garis-garisnya menyala samar, tenang, seperti sesuatu yang sedang tidur nyenyak. Dan di lantai gua, lingkaran-lingkaran gelap yang dulu tumbuh seperti air yang merembes — Quiet Zones — mulai memudar, garis demi garis, seperti kabut yang terkena matahari.
+Ia menunjuk. Di tepi pintu, di tempat kebocoran itu dulu mengurai — garis-garis yang putus, lingkaran gelap yang meresap ke dalam batu — sekarang tidak ada apa-apa. Batu itu utuh. Garis-garisnya menyala samar, tenang, seperti sesuatu yang sedang tidur nyenyak. Dan di lantai gua, lingkaran-lingkaran gelap yang dulu tumbuh seperti air yang merembes — Quiet Zones — berhenti membesar; tepinya mulai memudar perlahan, garis demi garis.
 
-Sorin berlutut di tepi lingkaran terakhir, dan untuk sesaat ia hanya menatapnya. Ia telah melihat Quiet Zones tumbuh — di glow-grove yang layu, di dinding-dinding the Long Stair, di tempat-tempat di mana Marks tidak bisa lahir. Ia belum pernah melihat satu pun memudar. Dan sekarang, di depan matanya, lingkaran itu mengecil, menyusut, dan hilang — seperti luka yang telah sembuh, yang tidak lagi meninggalkan bekas.
+Sorin berlutut di tepi lingkaran yang paling dekat, dan untuk sesaat ia hanya menatapnya. Ia telah melihat Quiet Zones tumbuh — di glow-grove yang layu, di dinding-dinding the Long Stair, di tempat-tempat di mana Marks tidak bisa lahir. Ia belum pernah melihat satu pun berhenti. Dan sekarang, di depan matanya, lingkaran itu tidak lagi merambat; tepinya memudar perlahan, seperti luka yang akhirnya berhenti berdarah — sembuhnya akan memakan waktu, tapi arahnya telah berbalik.
 
 "Ia sembuh," bisiknya. "Dunia ini. Ia sembuh."
 
 "Bukan ia," kata Seren, berdiri di sampingnya. "Kita yang menyembuhkannya."
 
-"Ia berhenti," bisik Seren. "Kebocoran itu. Ia berhenti."
-
-Sorin berdiri, berjalan ke pintu itu, dan untuk sesaat ia hanya berdiri di depannya. Ia mengulurkan tangan — telapak yang dulu memegang kunci, yang dulu menyentuh ambang the Order dan membuat ukiran-ukiran bangun — dan menyentuh permukaan pintu itu.
+Sorin berdiri, berjalan ke pintu itu, dan untuk sesaat ia hanya berdiri di depannya. Ia mengulurkan tangan — tangan yang dulu, bersama kunci di dadanya, menyentuh ambang the Order dan membuat ukiran-ukiran menyala — dan menyentuh permukaan pintu itu.
 
 Tidak terjadi apa-apa. Tidak ada garis yang menyala. Tidak ada yang merespons. Pintu itu hanya batu, hangat, utuh — seperti pintu yang telah ditutup dan tidak perlu dibuka lagi.
 
@@ -63,7 +61,7 @@ Sorin menatap pintu itu lama. "Aku tidak tahu," katanya. "Aku belum pernah punya
 
 Di luar gua, jauh di atas, the Pillars berhenti bergetar.
 
-Mereka merasakannya pada malam yang sama — bukan dengan mata, tapi dengan cara yang lebih dalam. Tove, yang jaring badainya telah kembali tenang di lengannya, berhenti di tengah langkah dan menatap ke atas. Seren, yang Clanmarknya menyala penuh untuk pertama kalinya sejak ia menyeberang the Seam, menggenggam lengannya sendiri. the Silence Keeper menulis satu kata di papan batunya, dan mengangkatnya:
+Mereka merasakannya pada malam yang sama — bukan dengan mata, tapi dengan cara yang lebih dalam. Tove, yang sisa benang jaring badainya — yang tidak ikut meleleh ke dalam segel — telah ia ikat kembali dengan tenang di lengannya, berhenti di tengah langkah dan menatap ke atas. Seren, yang Clanmarknya menyala lebih stabil untuk pertama kalinya sejak ia menyeberang the Seam, menggenggam lengannya sendiri. the Silence Keeper menulis satu kata di papan batunya, dan mengangkatnya:
 
 *Utuh.*
 
@@ -77,7 +75,7 @@ Dan untuk pertama kalinya sejak ia menuruni the Long Stair, ia percaya bahwa itu
 
 "Beristirahatlah dulu," kata Tove. "Kau baru saja —"
 
-"Aku tidak bisa beristirahat," kata Sorin. "Dunia di atas telah menunggu selama tiga buku untuk mendengar kabar ini. Aku tidak akan membuat mereka menunggu satu malam lagi."
+"Aku tidak bisa beristirahat," kata Sorin. "Dunia di atas telah menunggu terlalu lama untuk mendengar kabar ini. Aku tidak akan membuat mereka menunggu satu malam lagi."
 
 Sebelum mereka pergi, Sorin berdiri di depan pintu itu untuk terakhir kalinya. Ia mengulurkan tangan, dan untuk sesaat ia hanya menatapnya — pintu yang telah ia jaga, yang telah ia perebutkan, yang telah ia tulis ulang. Di permukaannya, tiga garis menyala samar: garis yang berdarah, garis yang berjanji, garis yang ditenun — dan di antara ketiganya, satu titik di mana mereka bertemu, dengan garis horizontal di bawahnya: bentuk yang sama dengan Mark yang pernah ia bawa di dadanya.
 
@@ -85,7 +83,7 @@ Sebelum mereka pergi, Sorin berdiri di depan pintu itu untuk terakhir kalinya. I
 
 Pintu itu tidak menjawab. Ia tidak perlu menjawab. Ia hanya ada — utuh, tenang, seperti sesuatu yang telah selesai dengan tugasnya.
 
-Mereka naik keesokan paginya — tiga tangan, satu kunci yang telah habis, dan seorang lelaki tua yang tidak lagi berjalan di antara mereka, tapi yang telah menjadi bagian dari pintu yang mereka tinggalkan. the Silence Keeper berdiri di dasar tangga, menatap mereka pergi, dan ketika Sorin menoleh untuk terakhir kalinya, ia melihat penjaga itu menulis satu kata di papan batunya — kata yang tidak akan bisa dibaca siapa pun dari kejauhan, tapi yang Sorin tahu tanpa perlu membaca: *Jaga.* the Silence Keeper tetap di bawah, di depan pintu yang ia jaga — penjaga terakhir yang tetap menjaga, menulis di papan batunya tanpa suara, memastikan bahwa keheningan itu tetap tenang.
+Mereka naik keesokan paginya — dua tangan yang pulang bersama kunci yang telah habis, tangan ketiga yang tetap di posnya, dan seorang lelaki tua yang tidak lagi berjalan di antara mereka, tapi yang telah menjadi bagian dari pintu yang mereka tinggalkan. the Silence Keeper berdiri di dasar tangga, menatap mereka pergi, dan ketika Sorin menoleh untuk terakhir kalinya, ia melihat penjaga itu menulis satu kata di papan batunya — kata yang tidak akan bisa dibaca siapa pun dari kejauhan, tapi yang Sorin tahu tanpa perlu membaca: *Jaga.* the Silence Keeper tetap di bawah, di depan pintu yang ia jaga — penjaga terakhir yang tetap menjaga, menulis di papan batunya tanpa suara, memastikan bahwa keheningan itu tetap tenang.
 
 Di anak tangga pertama the Long Stair, Sorin berhenti dan menoleh ke belakang — ke arah pintu yang utuh, ke arah garis-garis yang menyala samar, ke arah tempat Ossian telah menulis dirinya sendiri.
 

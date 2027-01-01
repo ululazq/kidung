@@ -3,7 +3,7 @@ title: "Bab 10: Three Hands, One Road"
 chapter: 10
 ---
 
-Mereka turun melalui Sunpillar — bukan jalan yang pernah Sorin lalui, tapi jalan yang paling cepat ke bawah: dari Aerie of the Sun, kota poros di kepala Sunpillar, menembus the Seam, ke Sunrest, lalu ke barat menuju Deepmarch dan Deeppillar. Jalan yang sama yang pernah ia lalui sendirian, tiga buku yang lalu — kini ia lalui dengan dua orang di sampingnya.
+Mereka turun melalui Sunpillar — bukan ruas atas Deeppillar yang mereka naiki, karena penjaga Deepeye telah menutup ruas itu sejak getaran poros menguat dan the Seam di sana mengganas. Jalan yang dibuka izin Voss adalah jalan lama Sorin: dari Aerie of the Sun, kota poros di kepala Sunpillar, menembus the Seam, ke Sunrest, lalu ke barat menuju Deepmarch dan ruas bawah Deeppillar. Jalan yang pernah ia lalui sendirian itu kini ia lalui dengan dua orang di sampingnya.
 
 Aerie of the Sun tidak berubah — kota poros yang sama dengan gerbang-gerbang yang sama, dengan jaring-jaring yang sama yang membentang di mulut poros, dengan penjaga-penjaga yang sama yang berjaga dalam lingkaran. Tapi ketika Sorin berjalan menuju gerbang itu, penjaga-penjaga itu tidak menghalanginya. Mereka memandang gulungan izin Voss — lalu memandang Sorin — lalu memandang gulungan itu lagi, dan membuka jalan.
 
@@ -27,7 +27,7 @@ Tove menderita dengan cara yang berbeda dari Seren. Seren kehilangan — Marks-n
 
 Di tengah badai itu, Sorin menyaksikan sesuatu yang belum pernah ia lihat: seorang windwright yang mengikat jaringnya sambil berjalan. Setiap kali keheningan mengurai satu simpul, Tove mengikatnya kembali — dengan jari yang gemetar, dengan napas yang tersengal, dengan kemauan yang tidak mau menyerah. Itu bukan kekuatan Mark. Itu kekuatan orang yang telah menghabiskan hidupnya untuk mengikat, dan yang tidak tahu cara lain untuk bertahan selain terus mengikat.
 
-"Aku tidak akan membiarkannya," kata Tove, giginya terkatup, ketika Sorin menawarkan untuk berhenti. "Aku mengikat simpul-simpul ini selama bertahun-tahun. Keheningan tidak akan mengurainya."
+"Aku tidak akan membiarkannya," kata Tove, giginya terkatup, ketika Sorin menawarkan untuk berhenti. "Aku mengikat simpul-simpul ini setiap malam sejak kau pergi. Keheningan tidak akan mengurainya."
 
 "Tove —"
 
@@ -51,7 +51,7 @@ Bukan getaran yang bisa dirasakan semua orang — bukan gempa. Sesuatu yang lebi
 
 Seren berdiri di sampingnya. "Kau yakin?"
 
-"Aku tahu caranya," kata Sorin. "Ia percaya satu-satunya obat adalah the Rejoining — menyatukan kembali lapis dengan kekuatan the Pillars. Ia akan menarik ketiganya, merobek dunia, dan menulis ulang segel di tengah robekan itu. Kalau ia berhasil — kalau dunia dirobek — the Stillness akan keluar sebelum segel bisa ditulis ulang."
+"Aku tahu caranya," kata Sorin. "Ia percaya satu-satunya obat adalah the Rejoining — menyatukan kembali lapis dengan kekuatan the Pillars. Ia akan menarik ketiganya dan merobek dunia agar lapis-lapis menyatu kembali — seolah segel tidak lagi perlu menahan apa pun. Kalau robekan itu terjadi lebih dulu, the Stillness akan keluar sebelum segel bisa ditulis ulang."
 
 "Dan kalau kalian sampai lebih dulu?"
 
@@ -65,15 +65,15 @@ Mereka berangkat lagi malam itu — tiga orang berjalan di bawah bintang-bintang
 
 Malam itu, di tepi api unggun, Tove duduk dengan jaring badai di pangkuannya, dan untuk sesaat ia tidak mengikat apa-apa. Ia hanya menatapnya. "Kau tahu," katanya, "aku menghabiskan bertahun-tahun belajar mengikat jaring yang menangkap badai. Aku tidak pernah membayangkan bahwa aku akan mengikat jaring yang menangkap dunia."
 
-"Kau tidak menangkap dunia," kata Sorin. "Kau menahan satu bagian darinya — bagian yang bocor, bagian yang harus diikat. Dan tiga tangan menahan tiga bagian, dan bersama-sama mereka menahan semuanya."
+"Kau tidak menangkap dunia," kata Sorin. "Kau menahan satu bagian darinya — bagian yang bocor, bagian yang harus diikat. Seren menahan garis darahnya, tangan Vow akan menahan garis kaulnya, dan bersama-sama tiga tangan menahan semuanya."
 
 "Dan kau?" tanya Tove. "Kau menahan apa?"
 
 Sorin menatap telapaknya. "Aku menahan kuncinya," katanya. "Dan ketika kunci itu habis, aku akan menahan apa pun yang tersisa."
 
-Malam itu, ketika mereka berhenti untuk beristirahat di lereng Sunpillar, dengan laut awan di atas dan tanah Heartland di bawah, Tove duduk di tepi batu, jaring badai di pangkuannya, dan menatap ke bawah.
+Beberapa malam kemudian, dalam perjalanan ke barat menuju Deepmarch, mereka berhenti untuk beristirahat di tepi jalan. Tove duduk di atas batu, jaring badai di pangkuannya, dan menatap tanah Heartland yang membentang gelap.
 
-"Aku tidak pernah sejauh ini dari langit," katanya. "Aku tidak pernah membayangkan bahwa dunia ini sebesar ini — dan bahwa aku akan menjadi bagian dari sesuatu yang lebih besar dari apa pun yang pernah kulakukan."
+"Aku tidak pernah membayangkan bahwa dunia ini sebesar ini," katanya. "Dan bahwa aku akan menjadi bagian dari sesuatu yang lebih besar dari apa pun yang pernah kulakukan."
 
 "Kau selalu menjadi bagian dari sesuatu yang lebih besar," kata Sorin. "Kau hanya tidak tahu."
 
@@ -91,7 +91,7 @@ Tove menatapnya lama. "Kau berubah," katanya. "Ketika aku terakhir melihatmu, ka
 
 Seren menatapnya lama. "Dan kau — kau adalah kuncinya. Apa yang terjadi pada kunci ketika tiga tangan selesai menulis?"
 
-Sorin menatap telapaknya. The Compass menyala — emas, hidup — dan jarumnya menunjuk ke bawah, ke arah pintu, ke arah akhir dari perjalanan yang telah ia tempuh sejak badai di the Gullsong, sejak lelaki tua itu meletakkan kompas di tangannya dan berbisik: *Bukan utara, nak. Ke bawah.*
+Sorin menatap telapaknya. The Compass menyala — emas, hidup — dan jarumnya menunjuk ke bawah, ke arah pintu, ke arah akhir dari perjalanan yang telah ia tempuh sejak badai di the Gullsong, sejak Mark Nahmi menetap di telapaknya dan bisikan terakhir navigator tua itu mengikutinya: *Bukan utara, nak. Ke bawah.*
 
 Ia telah menanyakan pertanyaan yang sama kepada dirinya sendiri, berulang kali, sejak Maren mengatakannya di bawah pohon di perbatasan barat: penjaga tidak pernah memakai kunci, dan kunci yang dipakai sampai habis tidak pernah menjadi apa-apa lagi. Ia telah memikirkannya di kamar-kamar istana, di tangga-tangga Deeppillar, di dermaga-dermaga Highport — dan ia tidak pernah menemukan jawaban yang membuatnya tenang. Mungkin tidak ada jawaban yang membuatnya tenang. Mungkin itulah harga yang harus dibayar untuk menjadi kunci: kau tidak pernah tahu apa yang tersisa setelahnya, dan kau tetap memakainya.
 
@@ -99,8 +99,8 @@ Ia telah menanyakan pertanyaan yang sama kepada dirinya sendiri, berulang kali, 
 
 Mereka berjalan lagi — ke arah bawah, ke arah Deeppillar, ke arah the First Seal — dan di belakang mereka, di ketiga lapis, the Pillars bergetar: getaran yang semakin keras, seperti jantung dunia yang mulai berdetak terlalu cepat.
 
-Di Sunrest, sebelum mereka menyeberang ke barat, Sorin berhenti di tepi kota dan menatap Sunpillar yang menjulang di belakangnya — poros yang pernah ia turuni sendirian, yang pernah ia menyeberang the Seam-nya seorang diri, yang kini ia tinggalkan dengan dua orang di sampingnya. Ia tidak tahu apakah ia akan melihatnya lagi. Ia tidak tahu apakah dunia ini akan tetap berdiri setelah pintu itu ditulis ulang. Yang ia tahu: untuk pertama kalinya, ia tidak berjalan sendirian — dan itu, pikirnya, adalah satu-satunya hal yang membuat perjalanan ini mungkin.
+Di jalan ke barat, Sorin berhenti dan menoleh ke Sunpillar yang menjulang jauh di belakang mereka — poros yang pernah ia turuni sendirian, yang the Seam-nya pernah ia seberangi seorang diri, dan yang kini telah ia tinggalkan dengan dua orang di sampingnya. Ia tidak tahu apakah ia akan melihatnya lagi. Ia tidak tahu apakah dunia ini akan tetap berdiri setelah pintu itu ditulis ulang. Yang ia tahu: untuk pertama kalinya, ia tidak berjalan sendirian — dan itu, pikirnya, adalah satu-satunya hal yang membuat perjalanan ini mungkin.
 
-Tove berjalan di sampingnya, mengikat simpul-simpul di jaringnya dengan jari yang terbiasa bekerja dalam diam. Seren berjalan di sisi yang lain, mengecek Clanmarknya dengan mata, tanpa suara. Dan di depan mereka, Deeppillar menunggu — poros barat, jalan ke bawah, jalan ke pintu — dengan the Seam di tengahnya yang akan menyakiti mereka, dan the First Seal di dasarnya yang menunggu untuk ditulis ulang.
+Tove berjalan di sampingnya, mengikat simpul-simpul di jaringnya dengan jari yang terbiasa bekerja dalam diam. Seren berjalan di sisi yang lain, mengecek Clanmarknya dengan mata, tanpa suara. Dan di depan mereka, Deeppillar menjulang — poros barat, jalan ke bawah, jalan ke pintu — dengan the Seam di ruas bawahnya yang akan menyakiti mereka, dan the First Seal jauh di dasarnya.
 
-Tiga tangan. Satu kunci. Satu pintu. Dan di balik pintu itu, sesuatu yang telah menunggu sejak sebelum nama-nama lahir — bukan untuk dibuka, tapi untuk ditulis ulang oleh tangan yang tidak takut menulis.
+Dua tangan terkumpul. Satu kunci. Satu pintu — dan tangan ketiga yang masih harus memutuskan sendiri di dasar dunia. Di balik pintu itu tidak ada kehendak yang menunggu; hanya keheningan yang mengurai, dan segel yang harus ditulis ulang oleh tangan yang tidak takut menulis.

@@ -3,7 +3,7 @@ title: "Bab 9: The Hand of Craft"
 chapter: 9
 ---
 
-Skyreach memutuskan pada hari ketiga.
+Skyreach memutuskan secara resmi dua hari setelah catatan the Choir terbit — pengajuan diri Tove di depan Council sebelumnya belum menjadi keputusan sampai hari itu.
 
 Guilds' Council berkumpul lagi — bukan untuk memanggil Sorin sebagai saksi, tapi untuk memilih tangan yang akan dikirim. Ada yang mengusulkan navigator, karena navigator membaca jalan. Ada yang mengusulkan penambang awan, karena penambang tahu batu. Ada yang mengusulkan penjaga, karena penjaga tahu cara melindungi. Ada yang mengusulkan master guild, karena master guild mewakili seluruh Skyreach. Dan ada yang mengusulkan orang yang tidak punya guild sama sekali — orang yang bisa menembus the Seam tanpa tersentuh, yang tahu jalan ke pintu itu lebih baik daripada siapa pun.
 
@@ -13,7 +13,7 @@ Tove berdiri di tengah aula, jaring badai tergulung di lengannya, dan ia berkata
 
 Keheningan. Para master menatapnya — windwright muda yang baru saja menjadi penuh, yang berani berbicara di depan Council.
 
-"Navigator membaca jalan," kata Sorin, dari bangku belakang, "tapi tidak ada peta untuk tempat yang tidak pernah dipetakan siapa pun. Penambang tahu batu, tapi pintu itu bukan batu. Penjaga tahu cara melindungi, tapi kau tidak bisa melindungi pintu yang sedang mengurai dari dalam. Dengarkan dia." Ia menatap Tove. "Aku telah melihat tiga lapis dunia ini. Aku telah melihat trah yang berperang, sekte yang bersumpah, guild yang berdagang. Dan aku telah belajar bahwa hal-hal yang paling kuat di dunia ini bukanlah yang paling tajam, bukan yang paling keras — tapi yang paling tahu cara menahan. Biarkan dia menjelaskan."
+"Dengarkan dia," kata Sorin, dari bangku belakang. Ia menatap Tove. "Aku telah melihat tiga lapis dunia ini. Aku telah melihat trah yang berperang, sekte yang bersumpah, guild yang berdagang. Dan aku telah belajar bahwa hal-hal yang paling kuat di dunia ini bukanlah yang paling tajam, bukan yang paling keras — tapi yang paling tahu cara menahan. Biarkan dia menjelaskan."
 
 "Navigator membaca jalan," kata Tove. "Tapi jalan ke bawah bukan jalan yang bisa dibaca — ia jalan yang harus diikat. Penambang tahu batu, tapi pintu itu bukan batu — ia tulisan yang mengurai. Penjaga tahu cara melindungi, tapi kalian tidak bisa melindungi sesuatu dengan berdiri di depannya ketika ia sedang bocor dari dalam."
 
@@ -23,7 +23,7 @@ Ia membuka jaring itu. Benang-benangnya menyala samar, bergetar ketika udara mel
 
 Dari bangku belakang, seorang master berkata: "Dan kau pikir kau bisa mengikat pintu itu?"
 
-"Aku tidak tahu," kata Tove. "Tapi aku tahu satu hal: aku telah mengikat jaring yang menangkap badai selama bertahun-tahun, dan tidak ada badai yang pernah lepas dari simpulku. Kalau pintu itu bocor, aku akan mengikatnya. Dan kalau ia bocor lagi, aku akan mengikatnya lagi. Selama aku bisa bernapas, aku akan mengikatnya."
+"Aku tidak tahu," kata Tove. "Tapi aku tahu satu hal: aku telah belajar mengikat jaring yang menangkap badai sejak kecil, dan jaring yang kubawa ini kurajut setiap malam sejak Sorin pergi. Kalau pintu itu bocor, aku akan mengikatnya. Dan kalau simpulku lepas, aku akan mengikatnya lagi."
 
 Seorang master dari bangku Cloudminers berdiri. "Dan kalau simpulmu lepas? Kalau keheningan itu mengurai jaringmu seperti ia mengurai Marks?"
 
@@ -41,7 +41,7 @@ Mereka berdiri di aula yang kosong — kepala Navigators' Guild dan anak kosong 
 
 "Dan sekarang?"
 
-"Sekarang aku melihat jarum itu menunjuk ke bawah, ke arah yang sama yang telah kau tuju sepanjang waktu." Voss menatapnya lama. "Aku telah menghabiskan seluruh hidupku mempelajari hal-hal yang bisa dimiliki — peta, angin, arah, hukum. Dan kau datang dari bawah dunia membawa hal yang tidak bisa dimiliki oleh siapa pun: kunci yang harus dipakai sampai habis. Aku tidak bisa membedah itu, Sorin Veyr. Tidak ada yang bisa."
+"Sekarang aku melihat kompas-kompas tua kami menunjuk ke bawah, dan kompas di telapakmu menunjuk ke atas — keduanya mengatakan hal yang sama: ada yang salah di dasar dunia, dan kau naik untuk mengatakannya." Voss menatapnya lama. "Aku telah menghabiskan seluruh hidupku mempelajari hal-hal yang bisa dimiliki — peta, angin, arah, hukum. Dan kau datang dari bawah dunia membawa hal yang tidak bisa dimiliki oleh siapa pun. Aku tidak bisa membedah itu, Sorin Veyr. Tidak ada yang bisa."
 
 Ia berbalik, berjalan ke arah pintu. Lalu ia berhenti.
 
@@ -49,15 +49,15 @@ Ia berbalik, berjalan ke arah pintu. Lalu ia berhenti.
 
 Sorin menatap punggungnya. "Kenapa?"
 
-Voss tidak menoleh. "Karena aku telah belajar, malam kau melarikan diri, bahwa ada hal-hal yang tidak bisa dimiliki. Dan karena aku telah belajar, minggu ini, bahwa ada hal-hal yang tidak bisa dihancurkan." Ia berhenti. "Mark itu memilihmu, Sorin Veyr. Aku tidak tahu kenapa. Tapi aku tahu bahwa jika aku menghalangi jalan ke pintu itu, aku akan menjadi orang yang sama dengan Ravin Thornmarch — orang yang takut pada pintu yang seharusnya ia jaga. Aku tidak akan menjadi orang itu."
+Voss tidak menoleh. "Karena aku telah belajar, malam kau melarikan diri, bahwa ada hal-hal yang tidak bisa dimiliki. Dan karena aku telah belajar, minggu ini, bahwa ada hal-hal yang tidak bisa dihancurkan." Ia berhenti. "Mark itu memilihmu, Sorin Veyr. Aku tidak tahu kenapa. Tapi aku tahu bahwa jika aku menghalangi jalan ke pintu itu, aku akan menjadi orang yang takut pada pintu yang seharusnya ia jaga. Aku tidak akan menjadi orang itu."
 
 Ia berjalan keluar. Dan Sorin berdiri di aula yang kosong, menatap pintu yang tertutup, dan untuk sesaat ia merasakan sesuatu yang aneh: bukan kemenangan, bukan kelegaan. Harapan — harapan bahwa dunia ini, yang telah memburu dan menolak dan membedahnya, masih bisa diajari untuk menjaga.
 
-Malam itu, di kantor Windwrights, tiga orang berkumpul di depan jendela yang menghadap ke laut awan: Sorin, Tove, dan Seren — tiga lapis, tiga discipline, tiga cara yang berbeda untuk memandang dunia yang sama. Di bawah mereka, laut awan bergemuruh pelan; di atas mereka, bintang-bintang Skyreach berkelip seperti lampu-lampu kota yang jauh; dan di antara keduanya, untuk sesaat, tidak ada yang berkata apa-apa — tiga orang yang telah berjalan dari tiga arah yang berbeda, yang kini berdiri di ambang perjalanan yang sama.
+Malam itu, di kantor Windwrights, tiga orang berkumpul di depan jendela yang menghadap ke laut awan: Sorin sang kunci, Tove tangan Craft, dan Seren tangan Bloodline — dua tangan terkumpul, tangan ketiga masih menunggu di bawah. Di bawah mereka, laut awan bergemuruh pelan; di atas mereka, bintang-bintang Skyreach berkelip seperti lampu-lampu kota yang jauh; dan di antara keduanya, untuk sesaat, tidak ada yang berkata apa-apa — tiga orang yang telah berjalan dari tiga arah yang berbeda, yang kini berdiri di ambang perjalanan yang sama.
 
 "Tiga lapis," kata Tove, menatap jaring badai yang tergulung di lengannya. "Heartland mengirim darah. Skyreach mengirim jaring. Dan di bawah — di bawah, siapa yang akan mengirim?"
 
-"Underreach," kata Sorin. "Di sana ada sekte-sekte — ordo yang telah menjaga tangga dan pintu selama berabad-abad. Salah satu dari mereka akan mengirim tangan: the Silence Keeper, penjaga terdalam, satu-satunya yang berjaga di depan the First Seal."
+"Underreach," kata Sorin. "Di sana ada sekte-sekte — ordo yang telah menjaga tangga dan pintu selama berabad-abad. Tangan Vow harus datang dari mereka. Aku berharap penjaga terdalamnya, the Silence Keeper, yang bersedia — tapi itu keputusannya sendiri, bukan perintah yang bisa kubawa."
 
 "Penjaga yang tidak bisa berbicara," kata Seren. "Kau pernah bercerita tentang dia."
 
@@ -67,7 +67,7 @@ Tove menatapnya lama. "Kau benar-benar percaya ini bisa berhasil, bukan? Tiga ta
 
 Sorin menatap telapaknya. The Compass menyala pelan, menunjuk ke atas. "Aku tidak tahu apakah ia bisa berhasil," katanya. "Tapi aku tahu bahwa ia adalah satu-satunya cara yang tidak melibatkan merobek dunia. Dan selama ada cara itu, aku akan mencobanya."
 
-Mereka berangkat keesokan paginya — tiga orang, tiga lapis, satu tujuan. Di belakang mereka, Highport mulai bangun: lampu-lampu menyala, kapal-kapal merapat, dan di dermaga-dermaga, halaman-halaman the Choir berkibar di angin, menceritakan kebenaran yang telah lama disembunyikan.
+Mereka berangkat keesokan paginya — tiga orang, dua tangan terkumpul, satu tujuan. Di belakang mereka, Highport mulai bangun: lampu-lampu menyala, kapal-kapal merapat, dan di dermaga-dermaga, halaman-halaman the Choir berkibar di angin, menceritakan kebenaran yang telah lama disembunyikan.
 
 Sebelum mereka pergi, Voss menemui mereka di gerbang — bukan dengan pengawalan, bukan dengan rombongan, tapi sendirian, dengan sebuah gulungan di tangannya. "Ini izin perlintasan," katanya, memberikan gulungan itu kepada Sorin. "Ditandatangani oleh kepala Navigators' Guild, disetujui oleh seluruh Council. Tidak ada gerbang di Skyreach yang akan menghalangi kalian, tidak ada tol yang akan dipungut, tidak ada hukum yang akan menahan. Skyreach mengirim tangannya — dan Skyreach tidak akan menghalangi jalan tangan itu."
 
@@ -81,6 +81,6 @@ Sorin menatapnya lama. Lalu ia mengangguk — bukan sebagai penghormatan, tapi s
 
 Di telapaknya, the Compass menyala pelan — dan untuk pertama kalinya sejak ia meninggalkan Fane of Embers, jarumnya bergeser. Pelan, seperti sesuatu yang sedang mengingat, jarum itu berputar — menjauh dari atas, menjauh dari rumah — dan menunjuk ke bawah.
 
-Sorin menatapnya lama. Ia tidak terkejut. Ia telah tahu bahwa ini akan terjadi — bahwa panggilan ke bawah tidak akan pernah benar-benar padam selama pintu itu masih menunggu, bahwa kompas ini akan selalu menunjuk ke arah yang harus ia tempuh. Yang mengejutkannya adalah bahwa ia tidak takut. Untuk pertama kalinya, ia menatap jarum yang menunjuk ke bawah dan merasakan bukan ketakutan, bukan beban — kepastian.
+Sorin menatapnya lama. Ia tidak terkejut. Ia telah tahu bahwa ini akan terjadi — bahwa jarum itu kini menunjuk ke bawah bukan karena panggilan lama yang menyeretnya, melainkan karena ia sendiri telah memilih jalan turun itu — kompas ini menunjuk ke arah yang ia tempuh dengan sadar. Yang mengejutkannya adalah bahwa ia tidak takut. Untuk pertama kalinya, ia menatap jarum yang menunjuk ke bawah dan merasakan bukan ketakutan, bukan beban — kepastian.
 
 Ke pintu. Ke keputusan. Ke tempat di mana semua jalan bertemu.

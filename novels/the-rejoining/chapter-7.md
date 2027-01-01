@@ -23,7 +23,7 @@ Sorin menatapnya. "Itu bukan kebetulan, Master Voss. Itu gejala."
 
 Keheningan. Voss menatapnya — dan untuk sesaat, di mata ilmuwan itu, Sorin melihat sesuatu yang tidak pernah ia lihat sebelumnya: bukan kemenangan, bukan keserakahan. Keraguan.
 
-"Navigators' Guild telah memegang peta angin selama enam generasi," kata Voss. "Kami membaca kompas sebelum kami bisa membaca huruf. Dan ketika kompas-kompas mulai menunjuk ke bawah — ketika Mark Nahmi, yang telah menjadi milik guild selama enam puluh tahun, menunjuk ke bawah — kami berpikir itu kerusakan. Rusak karena terlalu lama di tangan yang salah."
+"Navigators' Guild telah memegang peta angin selama enam generasi," kata Voss. "Kami membaca kompas sebelum kami bisa membaca huruf. Dan ketika kompas-kompas mulai menunjuk ke bawah, kami berpikir itu kerusakan. Rusak karena terlalu lama di tangan yang salah."
 
 "Mark Nahmi tidak rusak," kata Sorin. "Ia menunjuk ke bawah karena itulah arah yang harus ia tunjukkan. Karena di bawah dunia ini, ada pintu — dan pintu itu bocor."
 
@@ -31,15 +31,15 @@ Keheningan. Voss menatapnya — dan untuk sesaat, di mata ilmuwan itu, Sorin mel
 
 "Kalau itu dongeng," kata Sorin, "kenapa kompas-kompas kalian menunjuk ke bawah?"
 
-Ia mengeluarkan sesuatu dari balik jubahnya — bukan batu, bukan kunci. Sebuah kompas tua, yang diberikan the Silent Choir kepadanya di Book 1, yang telah ia bawa sepanjang perjalanan. Ia meletakkannya di meja panjang itu, dan jarumnya — jarum yang selama puluhan tahun menunjuk ke utara — berputar pelan, menjauh dari utara, dan menunjuk ke bawah.
+Ia mengeluarkan sesuatu dari balik jubahnya — bukan batu, bukan kunci. Sebuah kompas tua — the Sealed Compass, yang dititipkan the Silent Choir kepadanya sebelum ia turun, yang telah ia bawa sepanjang perjalanan. Ia meletakkannya di meja panjang itu, dan jarumnya — jarum yang selama puluhan tahun menunjuk ke utara — berputar pelan, menjauh dari utara, dan menunjuk ke bawah.
 
-"Satu kompas bisa rusak," kata Sorin. "Dua bisa rusak. Tapi kompas ini telah disimpan oleh the Silent Choir selama berabad-abad, dan ia baru mulai menunjuk ke bawah dua tahun yang lalu — ketika sesuatu di bawah dunia ini mulai mengurai lebih cepat. Kalian bisa memanggil ahli, kalian bisa memeriksa mekanismenya, kalian bisa menukar jarumnya. Ia akan tetap menunjuk ke bawah. Karena ia tidak rusak, Master Voss. Ia sedang memberi tahu kalian sesuatu."
+"Satu kompas bisa rusak," kata Sorin. "Dua bisa rusak. Tapi kompas ini telah disimpan oleh the Silent Choir selama berabad-abad, dan jarumnya baru beralih ke bawah ketika sesuatu di bawah dunia ini mulai mengurai lebih cepat — sama seperti kompas-kompas tua kalian. Kalian bisa memanggil ahli, kalian bisa memeriksa mekanismenya, kalian bisa menukar jarumnya. Ia akan tetap menunjuk ke bawah. Karena ia tidak rusak, Master Voss. Ia sedang memberi tahu kalian sesuatu."
 
 Voss menatap kompas itu lama. Lalu ia menatap Sorin — dan untuk pertama kalinya, ia bertanya dengan suara yang tidak seperti penuntut:
 
 "Apa yang ada di bawah?"
 
-Sorin menceritakannya. Tidak semua — tidak tentang Ossian, tidak tentang tiga tangan, tidak tentang harga yang harus dibayar — tapi yang cukup: the First Reach, the Sundering, the Stillness yang mengurai Marks, the Seal yang menjaga, dan kebocoran yang telah ia perkuat sementara. Ia menceritakannya dengan cara yang telah ia pelajari di bawah tanah: dengan fakta, bukan kata-kata yang dibungkus, karena dunia yang sedang mati tidak punya waktu untuk hiasan.
+Sorin menceritakannya. Tidak semua — tidak tentang Ossian, tidak tentang harga yang harus dibayar — tapi yang cukup: the First Reach, the Sundering, the Stillness yang mengurai Marks, the Seal yang menjaga, kebocoran yang telah ia perkuat sementara, dan cara menulisnya ulang: tiga tangan, satu dari tiap discipline, bersama kunci. Ia menceritakannya dengan cara yang telah ia pelajari di bawah tanah: dengan fakta, bukan kata-kata yang dibungkus, karena dunia yang sedang mati tidak punya waktu untuk hiasan.
 
 Ketika ia selesai, aula itu sunyi. Para master saling menatap, dan untuk sesaat, tidak ada yang berbicara.
 
@@ -51,7 +51,7 @@ Sorin menatapnya. "Karena aku tidak meminta kalian percaya padaku," katanya. "Ak
 
 Voss menatap kompas itu lama. Lalu ia menatap Sorin — dan sesuatu di mata ilmuwan itu berubah. Bukan menyerah. Bukan kalah. Pengakuan.
 
-"Mark Nahmi," katanya pelan, "telah menjadi milik Navigators' Guild selama enam puluh tahun. Aku pernah berpikir bahwa ia dicuri — bahwa kau mencurinya dari guild, dari hukum, dari tempatnya." Ia berhenti. "Sekarang aku melihat jarum itu menunjuk ke bawah, ke arah yang sama yang telah kau tuju sejak kau meninggalkan Highport — dan aku bertanya-tanya: mungkin ia tidak pernah dicuri. Mungkin ia memilih."
+"Mark Nahmi," katanya pelan, "telah dicatat Navigators' Guild sebagai miliknya selama puluhan tahun. Aku pernah berpikir bahwa ia dicuri — bahwa kau mencurinya dari guild, dari hukum, dari tempatnya." Ia berhenti. "Sekarang aku melihat jarum itu menunjuk ke bawah, ke arah yang sama yang telah kau tuju sejak kau meninggalkan Highport — dan aku bertanya-tanya: mungkin ia tidak pernah dicuri. Mungkin ia memilih."
 
 "Aku tidak mencurinya," kata Sorin. "Ia menetap di tanganku ketika Nahmi wafat. Aku tidak tahu kenapa. Mungkin karena aku kosong — karena tidak ada jalur yang mengklaimku, karena ia bisa tinggal tanpa mengkhianati apa pun. Atau mungkin karena ia tahu ke mana ia harus pergi — dan aku adalah satu-satunya yang bisa membawanya ke sana."
 
@@ -81,9 +81,9 @@ Tove berdiri di ambang pintu — jubah windwrightnya bersih, tali-temali di bahu
 
 Keheningan. Lalu, dari bangku belakang, suara yang sama yang pernah menentang Sorin: "Kau? Kau baru saja menjadi windwright penuh. Ada master-master yang telah mengikat jaring selama empat puluh tahun —"
 
-"Dan mereka akan mengikatnya selama empat puluh tahun lagi di sini," kata Tove, tenang. "Aku tidak membawa pengalaman. Aku membawa sesuatu yang tidak dimiliki master-master itu: aku tahu pintu itu. Aku tahu tempat di mana Marks tidak bisa menyala. Aku tahu apa artinya berjalan menembus keheningan yang mengurai — karena aku telah melihat orang yang melakukannya, dan aku telah belajar darinya bahwa kosong itu bukan kekalahan." Ia menatap Sorin. "Dan aku membawa jaring yang telah kurajut selama bertahun-tahun — jaring yang menangkap badai, yang menahan apa pun yang mencoba lepas. Kalau pintu itu bocor, aku akan mengikatnya. Dan kalau ia bocor lagi, aku akan mengikatnya lagi. Selama aku bisa bernapas, aku akan mengikatnya."
+"Dan mereka akan mengikatnya selama empat puluh tahun lagi di sini," kata Tove, tenang. "Aku tidak membawa pengalaman. Aku membawa sesuatu yang tidak dimiliki master-master itu: aku telah mendengar pintu itu dari orang yang berdiri di depannya, dan aku tahu tempat yang harus kutembus adalah tempat di mana Marks tidak bisa menyala. Aku belum pernah menyeberang the Seam — aku tidak akan berpura-pura sudah. Tapi aku telah belajar dari Sorin bahwa kosong itu bukan kekalahan." Ia menatap Sorin. "Dan aku membawa jaring yang telah kurajut setiap malam sejak ia pergi — jaring yang menangkap badai, yang menahan apa pun yang mencoba lepas. Kalau pintu itu bocor, aku akan mengikatnya. Dan kalau ia bocor lagi, aku akan mengikatnya lagi. Selama aku bisa bernapas, aku akan mengikatnya."
 
-Aula itu sunyi. Tidak ada yang menentang. Dan ketika Council bubar, Sorin berjalan keluar dengan Tove di sampingnya, dan untuk sesaat mereka tidak berkata apa-apa — sampai Tove berkata, pelan: "Aku tidak pernah bicara sebanyak itu di depan Council. Aku pikir aku akan gugup."
+Aula itu sunyi. Tidak ada yang langsung menentang, tapi tidak ada pula yang mengesahkan: Council menunda keputusan resmi tentang tangan Skyreach sampai catatan the Choir terbit. Sorin mengambil kembali the Sealed Compass dari meja panjang itu, lalu berjalan keluar dengan Tove di sampingnya, dan untuk sesaat mereka tidak berkata apa-apa — sampai Tove berkata, pelan: "Aku tidak pernah bicara sebanyak itu di depan Council. Aku pikir aku akan gugup."
 
 "Kau tidak gugup," kata Sorin.
 
@@ -91,4 +91,4 @@ Aula itu sunyi. Tidak ada yang menentang. Dan ketika Council bubar, Sorin berjal
 
 "Kau lebih berani dari yang kau kira," kata Sorin. "Dan kau lebih berani dari yang kau tahu. Dunia ini butuh orang yang gemetar tapi tetap bergerak."
 
-Tove menatapnya lama. "Dan kau — kau sudah bergerak selama tiga buku. Sekarang biarkan aku bergerak bersamamu."
+Tove menatapnya lama. "Dan kau — kau sudah bergerak sendirian terlalu lama. Sekarang biarkan aku bergerak bersamamu."

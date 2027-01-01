@@ -31,7 +31,7 @@ Seren menatapnya. "Kau mengatakannya seperti janji."
 
 "Itu janji," kata Sorin. "Janji yang sama yang kuucapkan di reruntuhan kota itu — dan aku menepatinya."
 
-Mereka berjalan ke barat, ke arah Deepmarch. Jalan itu panjang dan sepi — perang telah mengosongkannya — dan pada hari kedua, Sorin mulai merasakan bahwa mereka diikuti.
+Mereka berjalan ke barat, ke arah Deepmarch. Jalan itu panjang dan sepi — perang telah mengosongkannya — dan sejak sore pertama, Sorin mulai merasakan bahwa mereka diikuti.
 
 Seren berjalan dengan cara yang baru. Ia tidak lagi berjalan seperti pewaris yang berjalan di antara para penjaga — ia berjalan seperti orang yang sedang pergi dari rumah untuk terakhir kalinya, yang menyimpan setiap detail: warna tanah, bentuk bukit, arah angin. Sorin melihatnya, dan ia tidak berkata apa-apa. Ada perpisahan yang tidak bisa diucapkan, yang hanya bisa dijalani.
 
@@ -49,9 +49,9 @@ Seren tidak terkejut. "Thornmarch," katanya. "Ravin mengirim mata-mata. Atau leb
 
 Malam itu mereka tidak tidur. Mereka duduk di tepi api, saling menatap keheningan, dan ketika penyerang itu datang — tiga orang dengan duri di leher mereka, dengan Clanmark Thornmarch yang menyala di kulit mereka — Sorin sudah siap.
 
-Mereka tidak datang untuk berbicara. Mereka datang dengan pisau, dan mereka bergerak seperti orang yang telah dilatih untuk membunuh diam-diam. Tapi Sorin telah menghabiskan tiga buku belajar membaca orang seperti membaca tali: kendur, tegang, titik putus. Ia melihat titik putus mereka sebelum mereka melihatnya — kelelahan di bahu orang pertama, keraguan di mata orang kedua, kepercayaan diri berlebih pada orang ketiga.
+Mereka tidak datang untuk berbicara. Mereka datang dengan pisau, dan mereka bergerak seperti orang yang telah dilatih untuk membunuh diam-diam. Tapi Sorin telah menghabiskan perjalanan turunnya belajar membaca orang seperti membaca tali: kendur, tegang, titik putus. Ia melihat titik putus mereka sebelum mereka melihatnya — kelelahan di bahu orang pertama, keraguan di mata orang kedua, kepercayaan diri berlebih pada orang ketiga.
 
-Ia bergerak lebih dulu. Bukan dengan kekuatan — ia tidak punya kekuatan yang bisa dikendalikan, the Sealmark telah padam sejak ia memperkuat segel — tapi dengan kecepatan dan kecerdasan, dengan tangan yang telah tiga tahun di tali-temali dan tiga buku di tangga-tangga dunia. Ia menjatuhkan yang pertama dengan satu gerakan, melucuti yang kedua dengan simpul yang ia pelajari di kapal, dan berbalik ke arah yang ketiga — yang berdiri di belakang Seren.
+Ia bergerak lebih dulu. Bukan dengan kekuatan — ia tidak punya kekuatan yang bisa dikendalikan, the Sealmark hanya berdenyut redup sejak ia memperkuat segel, dan tidak pernah bisa ia perintah sebagai senjata — tapi dengan kecepatan dan kecerdasan, dengan tangan yang telah bertahun-tahun di tali-temali dan berbulan-bulan di tangga-tangga dunia. Ia menjatuhkan yang pertama dengan satu gerakan, melucuti yang kedua dengan simpul yang ia pelajari di kapal, dan berbalik ke arah yang ketiga — yang berdiri di belakang Seren.
 
 Seren tidak bergerak. Ia tidak perlu. Di tangannya, Clanmark ranting abu menyala — penuh, terang, hidup — dan duri-duri yang tumbuh dari lengan orang ketiga itu berhenti tumbuh ketika abu-abu merambat di kulitnya, menahannya seperti akar.
 
@@ -67,7 +67,7 @@ Penyerang itu pergi — dua orang menyeret yang ketiga — dan Sorin berdiri di 
 
 "Kau tidak pernah memberitahuku," katanya, "bahwa ranting abumu bisa melakukan itu."
 
-"Kau tidak pernah bertanya," kata Seren. "Dan kau tidak pernah memberitahuku bahwa kau bisa menjatuhkan tiga orang dengan tangan kosong."
+"Kau tidak pernah bertanya," kata Seren. "Dan kau tidak pernah memberitahuku bahwa kau bisa menjatuhkan dua orang dengan tangan kosong."
 
 "Aku tidak pernah punya alasan untuk menjatuhkan siapa pun," kata Sorin. "Sampai sekarang."
 
@@ -85,6 +85,6 @@ Seren menatapnya lama. Lalu ia tersenyum — senyum yang sama yang ia lihat di m
 
 "Kalau begitu," katanya, "bawa aku ke pintu itu, Sorin Veyr. Dan kita lihat tangan mana yang bisa menulis."
 
-Mereka berjalan menuju Deeppillar — ke arah bawah, ke arah the Seam yang akan menyakiti Seren, ke arah the First Seal yang menunggu di dasar dunia. Di belakang mereka, di gerbang kota yang mulai menghilang di kejauhan, para penjaga Ashvale berdiri berbaris, menatap punggung pewaris mereka sampai ia hilang di balik bukit — dan di antara mereka, seorang penjaga tua dengan bekas luka di wajahnya mengangkat tangannya, memberi salam yang tidak akan pernah dilihat Seren.
+Mereka berjalan menuju Deeppillar — ke arah poros yang akan mereka naiki ke Skyreach, ke arah the Seam yang akan menyakiti Seren, dan, jauh sesudahnya, ke arah the First Seal di dasar dunia. Di belakang mereka, di gerbang kota yang mulai menghilang di kejauhan, para penjaga Ashvale berdiri berbaris, menatap punggung pewaris mereka sampai ia hilang di balik bukit — dan di antara mereka, seorang penjaga tua dengan bekas luka di wajahnya mengangkat tangannya, memberi salam yang tidak akan pernah dilihat Seren.
 
 Di telapaknya, the Compass menyala pelan, menunjuk ke atas — ke arah Skyreach, ke arah Tove, ke arah tangan kedua yang menunggu untuk ditemukan. Dan di belakangnya, Heartland — tanah yang telah ia pelajari untuk berdiri di atasnya, trah yang telah ia pelajari untuk dipercaya — mulai memudar di kejauhan, seperti halaman yang tertutup.
